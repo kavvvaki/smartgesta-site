@@ -1,4 +1,4 @@
-# TECH ATLAS (рабочее имя) — правила для Claude
+# Smartgesta — правила для Claude
 
 Международная энциклопедия техники: каталог моделей и модификаций, новинки и новости, сравнение,
 «Где купить», цены по странам, медиафабрика для соцсетей. Сайт EN + RU, языки добавляются без переделки ядра.
@@ -33,7 +33,7 @@
 ## Сеть
 В чате claude.ai интернет открыт только для GitHub и пакетных реестров. Wikidata, EPA, NHTSA, EPREL, сайты производителей
 доступны в GitHub Actions и на VPS — сборщики пишутся так, чтобы работать там. Workflows запускать через REST:
-`gh api -X POST repos/soavtorapp-art/tech-atlas/actions/workflows/<file>.yml/dispatches -f ref=main` (GraphQL из чата не работает).
+`gh api -X POST repos/soavtorapp-art/smartgesta/actions/workflows/<file>.yml/dispatches -f ref=main` (GraphQL из чата не работает).
 
 ## Стек
 Next.js + TypeScript, PostgreSQL + Drizzle, pg-boss (очереди в Postgres), поиск Postgres FTS + pg_trgm,

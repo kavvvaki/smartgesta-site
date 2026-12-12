@@ -4,7 +4,7 @@
 Добавить категорию или характеристику = добавить строку сюда и перезапустить seed (он идемпотентен).
 """
 
-BRAND_NAME = "TECH ATLAS"  # рабочее название; меняется в одном месте
+BRAND_NAME = "Smartgesta"  # название бренда; меняется в одном месте
 
 LICENSES = [
     # code, name, commercial_ok, share_alike, attribution, api_resale_ok
