@@ -1,0 +1,9 @@
+.cache/
+.tools/
+.env
+__pycache__/
+*.pyc
+node_modules/
+.next/
+out/
+*.dump

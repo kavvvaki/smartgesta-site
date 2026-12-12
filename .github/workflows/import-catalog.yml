@@ -1,0 +1,38 @@
+# Полный импорт стартового каталога в чистую БД: проверка, что всё собирается с нуля,
+# и отчёт по числам. Результат (дамп + отчёт) кладётся артефактом и в ветку catalog-report.
+name: import-catalog
+on:
+  workflow_dispatch:
+  schedule: [{cron: "17 3 * * 1"}]   # раз в неделю, пн 03:17 UTC
+permissions: {contents: write}
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_USER: atlas, POSTGRES_PASSWORD: atlas, POSTGRES_DB: atlas}
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U atlas" --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://atlas:atlas@localhost:5432/atlas
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r pipeline/requirements.txt
+      - run: tools/fetch_sources.sh
+      - run: python pipeline/run_import.py | tee import.log
+      - name: report
+        run: |
+          psql "$DATABASE_URL" -c "SELECT c.slug, count(*) models, count(*) FILTER (WHERE r.publishable) publishable FROM model_readiness r JOIN category c ON c.id=r.category_id GROUP BY 1 ORDER BY 2 DESC" > report.txt
+          pg_dump -Fc "$DATABASE_URL" -f catalog.dump
+      - uses: actions/upload-artifact@v4
+        with: {name: catalog, path: "catalog.dump\nreport.txt\nimport.log"}
+      - name: push report
+        run: |
+          git config user.name atlas-bot; git config user.email atlas-bot@users.noreply.github.com
+          git fetch origin catalog-report || true
+          git checkout -B catalog-report
+          mkdir -p reports && cp report.txt import.log reports/
+          git add reports && git commit -qm "catalog report $(date -u +%F)" && git push -f origin catalog-report
