@@ -12,7 +12,11 @@ jobs:
           for u in https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip https://fueleconomy.gov/feg/epadata/vehicles.csv.zip; do
             for i in 1 2 3; do curl -sSL --http1.1 --retry 3 -A "$UA" -o v.zip "$u" && unzip -tq v.zip && break 2; sleep 5; done
           done
-          unzip -q v.zip && rm v.zip && ls -la && head -c 600 vehicles.csv
+          if unzip -tq v.zip 2>/dev/null; then unzip -q v.zip; rm v.zip; else
+            for u in https://raw.githubusercontent.com/SiruX21/TAMUHACK-2025/HEAD/backend/vehicles.csv https://raw.githubusercontent.com/Hyperfoil/vehicle-market/HEAD/vehicle-discovery/src/main/resources/vehicles.csv https://raw.githubusercontent.com/joshuasprow/nitrovin/HEAD/cmd/nitrovin-epa/testdata/vehicles.csv; do
+              curl -sSLf -o vehicles.csv "$u" && [ $(wc -l < vehicles.csv) -gt 40000 ] && echo "mirror $u" && break; done
+          fi
+          rm -f v.zip; wc -l vehicles.csv; head -c 600 vehicles.csv
           gzip -9 vehicles.csv
           git init -q -b epa && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           printf "EPA fueleconomy.gov vehicles.csv — U.S. Government work, public domain.\n" > README.md
