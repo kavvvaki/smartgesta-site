@@ -1,0 +1,17 @@
+name: epa
+# Характеристики автомобилей из EPA fueleconomy.gov (общественное достояние США) → ветка epa
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  epa:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out && cd out
+          curl -sSL -A "SmartgestaBot/0.1" -o v.zip https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip
+          unzip -q v.zip && rm v.zip && ls -la && head -c 600 vehicles.csv
+          gzip -9 vehicles.csv
+          git init -q -b epa && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          printf "EPA fueleconomy.gov vehicles.csv — U.S. Government work, public domain.\n" > README.md
+          git add -A && git commit -qm "epa $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" epa

@@ -1,0 +1,30 @@
+name: media2
+# Фото 2.0: Wikidata/Commons → отсев рук → вырезание → единый студийный фон. 8 параллельных частей, каждая в свою ветку media2-<n>.
+on:
+  workflow_dispatch:
+    inputs:
+      limit_min: { description: "Минут на поиск в каждой части", default: "110" }
+permissions:
+  contents: write
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix: { n: [0, 1, 2, 3, 4, 5, 6, 7] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install requests pillow "rembg[cpu]" mediapipe==0.10.14 numpy
+      - name: Fetch and process
+        env: { LIMIT_MIN: "${{ github.event.inputs.limit_min }}" }
+        run: python tools/media/media2.py ${{ matrix.n }} 8 out
+      - name: Push branch
+        run: |
+          cd out && git init -q -b media2-${{ matrix.n }}
+          git config user.name "smartgesta-bot"; git config user.email "bot@smartgesta.invalid"
+          git add -A && git commit -qm "media2 part ${{ matrix.n }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" media2-${{ matrix.n }}
+          du -sh .
