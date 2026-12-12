@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smartgesta — прототип сайта</title>
+<meta name="claude:search" content="Кликабельный прототип сайта Smartgesta — международной энциклопедии техники. Можно искать модели, листать каталог с фильтрами, открывать страницу модели с характеристиками-карточками, сравнивать модели и смотреть тарифы Pro. Похоже на каталог вроде GSMArena или каталога автомобилей, но с понятными шкалами вместо таблиц.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1413);--soft:light-dark(#f3f6f2,#16201e);--line:light-dark(#dfe5df,#26322f);--ink:light-dark(#121816,#eef3ef);--mute:light-dark(#5b6763,#9aa8a3);--brand:#00463c;--brand2:light-dark(#00463c,#0d6b5c);--lime:#e6f5c8;--acc:#ff6f59;--good:light-dark(#0b7a5a,#5fd3a8);--r:14px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;line-height:1.08;margin:0;letter-spacing:-.01em}
+a{color:inherit}button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}.scroll{overflow-x:auto}
+.mute{color:var(--mute)}.btn{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--bg);font-weight:600;display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#1a0d0a}.btn.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--brand);color:#fff}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:64px;flex-wrap:wrap;padding-block:8px}
+.logo{display:flex;align-items:center;gap:9px;text-decoration:none;font:700 21px "Inter Tight",sans-serif;letter-spacing:-.02em}
+.logo i{width:26px;height:26px;border-radius:8px;background:var(--lime);display:grid;place-items:center}
+.logo i b{width:10px;height:10px;border-radius:50%;background:var(--acc)}
+.hs{flex:1 1 260px;position:relative}
+.hs input{width:100%;height:44px;border-radius:999px;border:0;padding:0 18px 0 44px;background:#ffffff1f;color:#fff;font-size:16px}
+.hs input::placeholder{color:#d7e6df}.hs svg{position:absolute;left:15px;top:13px}
+nav.top{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+nav.top a,nav.top select{color:#fff;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border-radius:999px;font-weight:500;background:none;border:0}
+nav.top a:hover,nav.top a.cur{background:#ffffff1f}
+nav.top select{background:#ffffff1f;max-width:150px}nav.top select option{color:#111}
+.cnt{background:var(--acc);color:#1a0d0a;border-radius:99px;font-size:12px;font-weight:700;padding:1px 7px;margin-left:6px}
+.res{position:absolute;left:0;right:0;top:50px;background:var(--bg);color:var(--ink);border-radius:var(--r);box-shadow:0 18px 50px #0006;max-height:70vh;overflow:auto;display:none}
+.res.open{display:block}.res a{display:flex;gap:12px;align-items:center;padding:10px 14px;text-decoration:none;border-bottom:1px solid var(--line)}
+.res a:hover,.res a.sel{background:var(--soft)}.res small{color:var(--mute)}
+@media(max-width:700px){nav.top{flex-wrap:nowrap;overflow-x:auto;width:100%}nav.top a,nav.top select{flex:none}header{position:static}}
+.proto{background:var(--lime);color:#173d35;font-size:13px;text-align:center;padding:6px 12px}
+</style>
+<div class="proto" id="protoNote">Прототип для проверки дизайна и удобства. Данные настоящие, из нашей базы; фото, магазины и цены подключаются на следующих этапах.</div>
+<header><div class="wrap">
+<a class="logo" href="#home" aria-label="Smartgesta, на главную"><i><b></b></i>smartgesta</a>
+<div class="hs"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+<input id="q" type="search" autocomplete="off" placeholder="Найти модель, бренд или категорию" aria-label="Поиск"><div class="res" id="res" role="listbox"></div></div>
+<nav class="top" aria-label="Главное меню"><a href="#catalog" data-nav="catalog" data-t="catalog">Каталог</a><a href="#new" data-nav="new" data-t="new">Новинки</a><a href="#compare" data-nav="compare"><span data-t="compare">Сравнение</span><span class="cnt" id="cmpN">0</span></a><a href="#pro" data-nav="pro">Pro</a>
+<select id="lang" aria-label="Язык сайта"></select></nav>
+</div></header>
+<main id="app"><div class="wrap" style="padding:80px 20px"><h1 id="load">Загружаем каталог…</h1></div></main>
+<style>
+footer{background:var(--brand);color:#dcebe5;margin-top:80px}footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px;padding-block:44px}
+footer h3{color:#fff;font-size:16px;margin-bottom:10px}footer a{display:block;color:#dcebe5;text-decoration:none;padding:3px 0}footer p{margin:0;font-size:14px}
+</style>
+<footer><div class="wrap">
+<div><a class="logo" href="#home" style="color:#fff"><i><b></b></i>smartgesta</a><p style="margin-top:10px">Энциклопедия техники: модели, модификации и характеристики с источником у каждого значения.</p></div>
+<div><h3>Каталог</h3><a href="#c-phones">Смартфоны</a><a href="#c-laptops">Ноутбуки</a><a href="#c-gpus">Видеокарты</a><a href="#c-cars">Автомобили</a></div>
+<div><h3>Smartgesta</h3><a href="#about">Как мы проверяем данные</a><a href="#pro">Smartgesta Pro</a><a href="#about">Источники и лицензии</a></div>
+<div><h3>Данные</h3><p>Data from TechAPI (CC BY-SA 4.0). Автомобили: VehiclesDB (CC BY 4.0). Логотипы и названия принадлежат их владельцам.</p></div>
+</div></footer>
+<style>
+.hero{background:var(--brand);color:#fff;padding:56px 0 64px}
+.hero h1{font-size:clamp(34px,5.2vw,56px);max-width:900px}
+.hero p{color:#cfe2da;font-size:18px;max-width:680px}
+.bigs{display:flex;gap:10px;margin:26px 0 16px;max-width:760px}
+.bigs input{flex:1;height:58px;border-radius:999px;border:0;padding:0 24px;font-size:18px;background:#fff;color:#111}
+.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{border:1px solid #ffffff40;color:#fff;background:none;border-radius:999px;min-height:40px;padding:0 14px;text-decoration:none;display:inline-flex;align-items:center;font-size:14px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:2px;margin-top:40px;border-top:1px solid #ffffff30;padding-top:24px}
+.stats b{display:block;font:700 clamp(28px,3.4vw,40px) "Inter Tight",sans-serif;color:var(--lime)}.stats span{color:#cfe2da;font-size:14px}
+.sec{padding:52px 0 0}.sec h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}.sec>.wrap>p{margin:0 0 20px}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.cat{border:1px solid var(--line);border-radius:var(--r);padding:18px;text-decoration:none;display:flex;gap:14px;align-items:flex-start;background:var(--bg)}
+.cat:hover{border-color:var(--brand2)}.cat svg{flex:none;color:var(--brand2)}.cat h3{font-size:17px}.cat small{display:block;color:var(--mute);margin-top:4px}
+.grp{font:600 13px Inter;color:var(--mute);margin:24px 0 10px}
+.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.rail>*{scroll-snap-align:start;flex:0 0 250px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.step{background:var(--soft);border-radius:var(--r);padding:20px}.step b{font:700 30px "Inter Tight";color:var(--brand2);display:block}
+</style>
+<style>
+.card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;display:flex;flex-direction:column;background:var(--bg);position:relative}
+.card:hover{border-color:var(--brand2)}
+.ph{aspect-ratio:4/3;display:grid;place-items:center;position:relative;color:#fff}
+.ph .nm{position:absolute;left:12px;bottom:10px;right:12px;font:700 15px "Inter Tight";opacity:.92}
+.ph .tag{position:absolute;left:10px;top:10px;font-size:11px;background:#0005;padding:2px 8px;border-radius:99px}
+.card .bd{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px}
+.card h3{font-size:16px}.card .sub{font-size:13px;color:var(--mute)}
+.kv{display:flex;flex-wrap:wrap;gap:6px}.kv span{font-size:12.5px;background:var(--soft);border-radius:8px;padding:3px 8px}
+.add{position:absolute;right:8px;top:8px;width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:#111;font-weight:700;font-size:20px;display:grid;place-items:center;box-shadow:0 2px 8px #0003}
+.add.on{background:var(--acc)}
+.pend{font-size:12.5px;color:var(--acc);font-weight:600}
+</style>
+<style>
+.lay{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;margin-top:24px}
+@media(max-width:860px){.lay{grid-template-columns:minmax(0,1fr)}}
+.flt{display:flex;flex-direction:column;gap:18px}
+.flt details{border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}.flt summary{font-weight:600;cursor:pointer;min-height:28px}
+.flt label{display:flex;gap:8px;align-items:center;min-height:34px;font-size:15px}.flt label small{margin-left:auto;color:var(--mute)}
+.flt input[type=checkbox]{width:18px;height:18px;accent-color:var(--brand2)}
+.flt input[type=range]{width:100%;accent-color:var(--brand2)}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.bar select{min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--bg);padding:0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.crumbs{font-size:14px;color:var(--mute);padding-top:22px}.crumbs a{text-decoration:none}.crumbs a:hover{text-decoration:underline}
+.pagehead{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap;margin-top:8px}
+.pagehead h1{font-size:clamp(30px,4vw,44px)}
+.note{background:var(--soft);border-radius:var(--r);padding:14px 16px;font-size:14px}
+</style>
+<style>
+.mtop{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:32px;margin-top:18px}
+@media(max-width:900px){.mtop{grid-template-columns:minmax(0,1fr)}}
+.show{border-radius:20px;overflow:hidden;background:var(--soft)}
+.tabs{display:flex;gap:6px;padding:10px;flex-wrap:wrap}.tabs button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--bg);padding:0 14px;font-size:14px}
+.tabs button.on{background:var(--ink);color:var(--bg)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.slides>div{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:4/3;display:grid;place-items:center;position:relative;color:#fff;text-align:center}
+.lock{position:absolute;inset:0;display:grid;place-items:center;background:#0009;backdrop-filter:blur(6px);color:#fff;padding:20px}
+.lock div{max-width:340px}.lock h3{font-size:22px;margin-bottom:6px}
+.snav{display:flex;justify-content:space-between;padding:10px;align-items:center}.snav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--bg)}
+.mh h1{font-size:clamp(32px,4.4vw,50px)}.mh .sub{color:var(--mute);margin:6px 0 14px}
+.badge{display:inline-flex;gap:6px;align-items:center;font-size:13px;border-radius:99px;padding:4px 10px;background:var(--soft)}
+.badge.t{background:var(--lime);color:#173d35}
+.hl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0}
+.hl div{background:var(--soft);border-radius:var(--r);padding:14px}.hl b{font:700 26px "Inter Tight";display:block}.hl small{color:var(--mute);font-size:13px}
+.meter{height:6px;border-radius:9px;background:var(--line);margin-top:8px;overflow:hidden}.meter i{display:block;height:100%;background:var(--brand2);border-radius:9px}
+.meter.hi i{background:var(--acc)}
+.acts{display:flex;gap:8px;flex-wrap:wrap}
+.groups{columns:3 300px;column-gap:16px}.groups .g{break-inside:avoid;margin-bottom:16px}
+.g{border:1px solid var(--line);border-radius:var(--r);padding:18px}.g h3{font-size:19px;margin-bottom:6px}
+.row{padding:11px 0;border-top:1px solid var(--line)}.row:first-of-type{border-top:0}
+.row .l{display:flex;justify-content:space-between;gap:12px}.row .l span{color:var(--mute);font-size:14px}.row .l b{font-weight:600;text-align:right}
+.row details{font-size:13px;color:var(--mute);margin-top:4px}.row summary{cursor:pointer;width:max-content;max-width:100%}
+.dots{display:inline-flex;gap:3px;vertical-align:middle;margin-right:6px}.dots i{width:7px;height:7px;border-radius:50%;background:var(--line)}.dots i.f{background:var(--good)}
+.buy{border:1px dashed var(--line);border-radius:var(--r);padding:20px}
+</style>
+<style>
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{padding:12px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.cmp thead th{background:var(--bg)}
+.cmp td:first-child,.cmp th:first-child{color:var(--mute);font-weight:500;width:200px}
+.cmp .win{color:var(--good);font-weight:700}.cmp .win::after{content:" ✓"}
+.cmp tr.gh td{background:var(--soft);font:600 14px "Inter Tight";color:var(--ink)}
+.cmp .x{border:0;background:none;color:var(--mute);min-height:32px;padding:0}
+.addq{width:100%;height:44px;border-radius:999px;border:1px solid var(--line);background:var(--soft);padding:0 18px;font-size:16px}.pick{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:22px}
+.plan{border:1px solid var(--line);border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.plan.best{border:2px solid var(--acc)}.plan h3{font-size:24px}.price{font:700 40px "Inter Tight"}.price small{font:500 15px Inter;color:var(--mute)}
+.plan ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px}.seg button{min-height:40px;border:0;border-radius:999px;background:none;padding:0 16px}.seg button.on{background:var(--ink);color:var(--bg)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:12px;z-index:50;font-size:14px;display:none;max-width:90vw}
+</style>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let D=null, lang='ru', cmp=[];
+try{cmp=JSON.parse(localStorage.getItem('sg-cmp')||'[]')}catch(e){}
+try{lang=localStorage.getItem('sg-lang')||'ru'}catch(e){}
+const LANGS=[['en','English'],['ru','Русский'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['nl','Nederlands'],['pl','Polski'],['uk','Українська'],['kk','Қазақша'],['uz','Oʻzbekcha'],['az','Azərbaycan'],['ky','Кыргызча'],['tr','Türkçe'],['ar','العربية'],['he','עברית'],['fa','فارسی'],['ur','اردو'],['hi','हिन्दी'],['bn','বাংলা'],['ta','தமிழ்'],['te','తెలుగు'],['mr','मराठी'],['zh','中文(简体)'],['zh-TW','中文(繁體)'],['ja','日本語'],['ko','한국어'],['vi','Tiếng Việt'],['th','ไทย'],['id','Bahasa Indonesia'],['ms','Bahasa Melayu'],['fil','Filipino'],['sv','Svenska'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['cs','Čeština'],['sk','Slovenčina'],['hu','Magyar'],['ro','Română'],['bg','Български'],['sr','Српски'],['hr','Hrvatski'],['el','Ελληνικά'],['lt','Lietuvių'],['lv','Latviešu'],['et','Eesti'],['ka','ქართული'],['hy','Հայերեն'],['sw','Kiswahili']];
+const RTL=['ar','he','fa','ur'];
+const T={ru:{catalog:'Каталог',new:'Новинки',compare:'Сравнение'},en:{catalog:'Catalog',new:'New',compare:'Compare'}};
+const t=k=>(T[lang]||T.en)[k]||T.ru[k]||k;
+const ICON={phones:'<rect x="17" y="6" width="30" height="52" rx="6"/><path d="M28 52h8"/>',tablets:'<rect x="10" y="8" width="44" height="48" rx="6"/><path d="M28 50h8"/>',smartwatches:'<rect x="18" y="16" width="28" height="32" rx="8"/><path d="M24 16 26 6h12l2 10M24 48l2 10h12l2-10"/>',laptops:'<rect x="12" y="12" width="40" height="28" rx="3"/><path d="M6 48h52l-4-8H10z"/>',cpus:'<rect x="16" y="16" width="32" height="32" rx="4"/><rect x="25" y="25" width="14" height="14"/><path d="M24 8v8M32 8v8M40 8v8M24 48v8M32 48v8M40 48v8M8 24h8M8 32h8M8 40h8M48 24h8M48 32h8M48 40h8"/>','mobile-chips':'<rect x="16" y="16" width="32" height="32" rx="8"/><circle cx="32" cy="32" r="7"/><path d="M24 10v6M40 10v6M24 48v6M40 48v6M10 24h6M10 40h6M48 24h6M48 40h6"/>',gpus:'<rect x="6" y="18" width="52" height="26" rx="4"/><circle cx="22" cy="31" r="7"/><circle cx="42" cy="31" r="7"/><path d="M12 44v6h20v-6"/>',monitors:'<rect x="8" y="10" width="48" height="32" rx="3"/><path d="M26 42l-2 10h16l-2-10M20 54h24"/>',cars:'<path d="M8 40v-8l6-12h28l10 12h4v8z"/><circle cx="18" cy="42" r="5"/><circle cx="46" cy="42" r="5"/>',motorcycles:'<circle cx="16" cy="42" r="9"/><circle cx="48" cy="42" r="9"/><path d="M16 42l10-16h12l10 16M34 26l4-8h6"/>',trucks:'<path d="M6 16h32v26H6zM38 24h12l8 10v8H38z"/><circle cx="16" cy="44" r="5"/><circle cx="48" cy="44" r="5"/>'};
+const ALIAS={vans:'trucks',buses:'trucks','mopeds-scooters':'motorcycles','e-bikes':'motorcycles',tvs:'monitors',desktops:'monitors',servers:'cpus','pc-components':'cpus',networking:'cpus','e-readers':'tablets','fitness-trackers':'smartwatches'};
+ICON.aircraft='<path d="M32 6v20L8 38v6l24-8v12l-7 5v4l7-2 7 2v-4l-7-5V36l24 8v-6L32 26z"/>';ICON.helicopters=ICON.aircraft;ICON['aircraft-engines']=ICON.aircraft;
+ICON.drones='<circle cx="14" cy="14" r="7"/><circle cx="50" cy="14" r="7"/><circle cx="14" cy="50" r="7"/><circle cx="50" cy="50" r="7"/><rect x="24" y="24" width="16" height="16" rx="4"/><path d="M19 19l5 5M45 19l-5 5M19 45l5-5M45 45l-5-5"/>';
+ICON['boats-yachts']='<path d="M8 44h48l-8 10H16zM32 8v32M32 10l16 26H32"/>';ICON.rail='<rect x="14" y="8" width="36" height="38" rx="8"/><path d="M14 30h36M22 46l-6 10M42 46l6 10"/>';
+ICON.cameras='<rect x="6" y="18" width="52" height="34" rx="5"/><circle cx="32" cy="35" r="10"/><path d="M22 18l4-8h12l4 8"/>';ICON['action-cameras']=ICON.cameras;ICON.headphones='<path d="M12 40v-8a20 20 0 0 1 40 0v8"/><rect x="8" y="38" width="12" height="16" rx="4"/><rect x="44" y="38" width="12" height="16" rx="4"/>';
+ICON['home-appliances']='<rect x="14" y="6" width="36" height="52" rx="4"/><circle cx="32" cy="36" r="11"/><path d="M20 14h8"/>';
+ICON.excavators='<path d="M6 48h34v-14H18l-4 8H6z"/><path d="M28 34V22l18-12 10 18-8 4"/><circle cx="14" cy="52" r="4"/><circle cx="34" cy="52" r="4"/>';['tractors','loaders','combines','cranes','compact-equipment','mining-trucks','robots','3d-printers','power-tools'].forEach(k=>ICON[k]=ICON.excavators);
+const icon=(c,s=40)=>`<svg width="${s}" height="${s}" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${ICON[c]||ICON[ALIAS[c]]||'<circle cx="32" cy="32" r="20"/><path d="M32 20v12l8 6"/>'}</svg>`;
+const HUE={phones:'#00463c',tablets:'#0d5c6b',smartwatches:'#3b4a8a',laptops:'#1c3f63',cpus:'#4a3b6b',gpus:'#5c2f3e','mobile-chips':'#2f5c3e',monitors:'#2b4a5c',cars:'#5c3a1f',motorcycles:'#5c1f2a',trucks:'#3f4a1f'};
+const GEN={phones:'телефонов',tablets:'планшетов',smartwatches:'смарт-часов',laptops:'ноутбуков',cpus:'процессоров',gpus:'видеокарт','mobile-chips':'мобильных чипов',monitors:'мониторов'};
+const gen=c=>GEN[c]||'моделей категории';
+const catOf=s=>D.categories.find(c=>c.slug===s);
+const cname=s=>{const c=catOf(s);return c?(lang==='ru'&&c.ru?c.ru:c.en):s};
+const fmtN=n=>Number(n).toLocaleString(lang==='ru'?'ru-RU':'en-US');
+const toast=m=>{const e=$('#toast');e.textContent=m;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2600)};
+const LOWER=['weight_g','tdp_w','process_nm'];
+const NUM=['number','integer'];
+function specDefs(cat){return D.specs[cat]||[]}
+function sval(m,k){const s=m.specs&&m.specs[k];return s?s[0]:undefined}
+function fmtVal(def,v){
+  if(v===undefined||v===null) return '';
+  if(def.type==='date'&&typeof v==='string'){const d=new Date(v+'T12:00:00');return isNaN(d)?v:d.toLocaleDateString(lang==='ru'?'ru-RU':'en-US',{year:'numeric',month:'long',day:/-01-01$/.test(v)?undefined:'numeric'})}
+  const u=def.unit||'';
+  const one=x=>{ if(typeof x!=='number') return String(x);
+    if(u==='GB'&&x>=1024) return fmtN(+(x/1024).toFixed(1))+' TB';
+    if(u==='GB'&&x<1) return fmtN(Math.round(x*1024))+' MB';
+    if(u==='g'&&x>=1000) return fmtN(+(x/1000).toFixed(2))+' kg';
+    return fmtN(+x.toFixed(2))+(u?' '+u.replace('in','″').replace('″',"″"):'')};
+  if(Array.isArray(v)) return v.map(one).join(' / ').replace(/ GB \//g,' /');
+  return one(v).replace(' ″','″');
+}
+let PCT={};
+function pctOf(m,k){
+  const key=m.cat+'|'+k;
+  if(!PCT[key]) PCT[key]=D.models.filter(x=>x.cat===m.cat&&typeof sval(x,k)==='number').map(x=>sval(x,k)).sort((a,b)=>a-b);
+  const arr=PCT[key],v=sval(m,k); if(typeof v!=='number'||arr.length<20) return null;
+  let lo=0;while(lo<arr.length&&arr[lo]<v)lo++;
+  let p=lo/arr.length; if(LOWER.includes(k)) { let hi=0;while(hi<arr.length&&arr[hi]<=v)hi++; p=1-hi/arr.length }
+  return Math.round(p*100);
+}
+function keyChips(m){
+  return specDefs(m.cat).filter(d=>d.key_&&d.type!=='date'&&sval(m,d.key)!==undefined).slice(0,3)
+    .map(d=>`<span>${esc(fmtVal(d,sval(m,d.key)))}</span>`).join('');
+}
+function cover(m,big){
+  const h=HUE[m.cat]||'#00463c';
+  return `<div class="ph" style="background:linear-gradient(140deg,${h},${h}cc 60%,#000a)">${icon(m.cat,big?120:64)}<span class="nm">${esc(m.brand)} ${esc(m.name)}</span></div>`;
+}
+function card(m){
+  const on=cmp.includes(m.id);
+  return `<a class="card" href="#m-${m.id}">${cover(m)}<div class="bd"><h3>${esc(m.name)}</h3><div class="sub">${esc(m.brand)}${m.year?' · '+m.year:''}</div>
+  ${m.pending?'<div class="pend">Характеристики проверяются</div>':`<div class="kv">${keyChips(m)}</div>`}</div>
+  ${m.pending?'':`<button class="add${on?' on':''}" data-cmp="${m.id}" aria-label="Добавить к сравнению" title="К сравнению">${on?'✓':'+'}</button>`}</a>`;
+}
+function setCmp(id){
+  id=+id; const m=D.models.find(x=>x.id===id);
+  if(cmp.includes(id)) cmp=cmp.filter(x=>x!==id);
+  else{ const first=D.models.find(x=>x.id===cmp[0]);
+    if(first&&first.cat!==m.cat){cmp=[];toast('Сравнение начато заново: можно сравнивать модели одной категории')}
+    if(cmp.length>=4){toast('Можно сравнить до 4 моделей');return}
+    cmp.push(id); toast(`${m.name} добавлен к сравнению`)}
+  try{localStorage.setItem('sg-cmp',JSON.stringify(cmp))}catch(e){}
+  $('#cmpN').textContent=cmp.length;
+  document.querySelectorAll(`[data-cmp="${id}"]`).forEach(b=>{const o=cmp.includes(id);b.classList.toggle('on',o);if(b.classList.contains('add'))b.textContent=o?'✓':'+';else b.textContent=o?'✓ В сравнении':'+ Сравнить'});
+}
+/* ---------- views ---------- */
+function home(){
+  const tt=D.totals, top=D.categories.filter(c=>!c.parent);
+  const byc={};D.models.filter(m=>!m.pending&&m.year>=2026).sort((a,b)=>String(sval(b,'release_date')||'').localeCompare(String(sval(a,'release_date')||''))).forEach(m=>(byc[m.cat]=byc[m.cat]||[]).push(m));
+  const newest=[];for(let k=0;newest.length<14&&k<20;k++)for(const c of ['phones','laptops','gpus','tablets','smartwatches','cpus','monitors','mobile-chips'])if(byc[c]&&byc[c][k]&&newest.length<14)newest.push(byc[c][k]);
+  const cats=top.map(p=>{const ch=D.categories.filter(c=>c.parent===p.slug&&c.models>0).sort((a,b)=>b.models-a.models);
+    if(!ch.length) return '';
+    return `<div class="grp">${esc(lang==='ru'?p.ru:p.en)}</div><div class="cats">${ch.map(c=>`<a class="cat" href="#c-${c.slug}">${icon(c.slug,36)}<div><h3>${esc(lang==='ru'&&c.ru?c.ru:c.en)}</h3><small>${fmtN(c.models)} моделей${c.publishable?` · ${fmtN(c.publishable)} готовы`:' · данные проверяются'}</small></div></a>`).join('')}</div>`}).join('');
+  app.innerHTML=`<section class="hero"><div class="wrap">
+  <h1>${fmtN(tt.models)} моделей техники, и у каждой характеристики есть источник</h1>
+  <p>Смартфоны, ноутбуки, процессоры, видеокарты, автомобили, мотоциклы и ещё ${D.categories.filter(c=>c.parent&&c.models).length-6} категорий. Ищи, сравнивай и смотри, насколько модель сильнее остальных.</p>
+  <form class="bigs" id="bigf"><input id="bigq" type="search" placeholder="Например, Galaxy S24 Ultra или RTX 5080" aria-label="Поиск по каталогу"><button class="btn pri" style="min-height:58px;padding:0 26px">Найти</button></form>
+  <div class="chips">${['iPhone 17','Galaxy S25','MacBook Pro','RTX 5090','Ryzen 9','Pixel 10'].map(s=>`<a class="chip" href="#s-${encodeURIComponent(s).replace(/%/g,'_')}" data-q="${esc(s)}">${esc(s)}</a>`).join('')}</div>
+  <div class="stats"><div><b>${fmtN(tt.models)}</b><span>моделей в базе</span></div><div><b>${fmtN(tt.claims)}</b><span>значений характеристик</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(tt.publishable)}</b><span>страниц уже прошли проверку</span></div></div>
+  </div></section>
+  <section class="sec"><div class="wrap"><h2>Новинки 2026 года</h2><p class="mute">Свежие модели из базы, по дате выхода.</p>
+  <div class="rail" id="rail">${newest.map(card).join('')}</div></div></section>
+  <section class="sec"><div class="wrap"><h2>Все категории</h2><p class="mute">Числа — реальное содержимое базы сейчас. Категории без проверенных данных не попадают в поиск Google, пока не наберут минимум.</p>${cats}</div></section>
+  <section class="sec"><div class="wrap"><h2>Каждое значение проверяется</h2><p class="mute">Мы не выдумываем характеристики: у каждой цифры есть источник, лицензия и дата.</p>
+  <div class="steps"><div class="step"><b>${fmtN(tt.claims)}</b>значений собрано из открытых источников с указанием лицензии</div><div class="step"><b>${fmtN(tt.status.suspect||0)}</b>значений помечены как подозрительные: например, 1 ГБ памяти у телефона 2004 года. Они ждут ручной проверки</div><div class="step"><b>${fmtN(tt.publishable)}</b>моделей набрали минимум: год, 5 проверенных характеристик и ни одного спорного значения</div></div></div></section>
+  <section class="sec"><div class="wrap"><div class="note" style="background:var(--brand);color:#fff;padding:28px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center"><div><h2 style="color:#fff">Smartgesta Pro</h2><p style="margin:6px 0 0;color:#cfe2da">Поворот модели, восстановленные архивные фото, история цен и уведомления о снижении. 4,99 $ в месяц или 39 $ в год.</p></div><a class="btn pri" href="#pro">Посмотреть тарифы</a></div></div></section>`;
+  $('#bigf').onsubmit=e=>{e.preventDefault();openSearch($('#bigq').value)};
+}
+function catalogView(){
+  const top=D.categories.filter(c=>!c.parent);
+  app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / Каталог</div><div class="pagehead"><h1>Каталог</h1><span class="mute">${D.categories.filter(c=>c.parent).length} категорий, ${fmtN(D.totals.models)} моделей</span></div>
+  ${top.map(p=>{const ch=D.categories.filter(c=>c.parent===p.slug);return `<div class="grp">${esc(lang==='ru'?p.ru:p.en)}</div><div class="cats">${ch.map(c=>`<a class="cat" href="#c-${c.slug}">${icon(c.slug,32)}<div><h3>${esc(lang==='ru'&&c.ru?c.ru:c.en)}</h3><small>${c.models?fmtN(c.models)+' моделей':'собираем модели'}</small></div></a>`).join('')}</div>`}).join('')}</div>`;
+}
+let F={};
+function catView(slug){
+  const c=catOf(slug); if(!c){app.innerHTML='<div class="wrap sec"><h1>Категория не найдена</h1></div>';return}
+  const all=D.models.filter(m=>m.cat===slug);
+  if(F.slug!==slug) F={slug,brands:new Set(),sort:'new',ranges:{},limit:48};
+  const defs=specDefs(slug).filter(d=>NUM.includes(d.type)&&d.key_);
+  const rngs=defs.map(d=>{const v=all.map(m=>sval(m,d.key)).filter(x=>typeof x==='number');if(v.length<10)return null;return {d,min:Math.min(...v),max:Math.max(...v)}}).filter(Boolean).slice(0,3);
+  const bc={};all.forEach(m=>bc[m.brand]=(bc[m.brand]||0)+1);
+  const brands=Object.entries(bc).sort((a,b)=>b[1]-a[1]).slice(0,16);
+  const draw=()=>{
+    let list=all.filter(m=>(!F.brands.size||F.brands.has(m.brand))&&rngs.every(r=>{const f=F.ranges[r.d.key];if(f===undefined)return true;const v=sval(m,r.d.key);return typeof v==='number'&&v>=f}));
+    const s=F.sort;
+    list.sort(s==='name'?(a,b)=>(a.brand+a.name).localeCompare(b.brand+b.name):s.startsWith('spec:')?((k)=>(a,b)=>(sval(b,k)??-1e9)-(sval(a,k)??-1e9))(s.slice(5)):(a,b)=>(b.year||0)-(a.year||0)||String(sval(b,'release_date')||'').localeCompare(String(sval(a,'release_date')||'')));
+    $('#cnt').textContent=`Показано ${Math.min(list.length,F.limit)} из ${list.length}`;
+    $('#grid').innerHTML=list.slice(0,F.limit).map(card).join('')||'<p class="mute">Ничего не нашлось. Ослабь фильтры.</p>';
+    $('#more').style.display=list.length>F.limit?'':'none';
+  };
+  app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / <a href="#catalog">Каталог</a> / ${esc(cname(slug))}</div>
+  <div class="pagehead"><h1>${esc(cname(slug))}</h1><span class="mute">${fmtN(c.models)} моделей в базе${c.publishable?`, ${fmtN(c.publishable)} готовы к публикации`:''}</span></div>
+  ${all.some(m=>m.pending)?`<div class="note" style="margin-top:14px">По этой категории пока только названия и годы из VehiclesDB. Характеристики собираются из официальных источников (EPA, NHTSA, сайты производителей), а до этого страницы не индексируются. Так мы не публикуем пустых страниц.</div>`:''}
+  <div class="lay"><aside class="flt" aria-label="Фильтры">
+   <details open><summary>Бренд</summary>${brands.map(([b,n])=>`<label><input type="checkbox" data-b="${esc(b)}" ${F.brands.has(b)?'checked':''}>${esc(b)}<small>${n}</small></label>`).join('')}</details>
+   ${rngs.map(r=>`<details open><summary>${esc(lang==='ru'?r.d.ru:r.d.en)}: от <span id="rv-${r.d.key}">${esc(fmtVal(r.d,F.ranges[r.d.key]??r.min))}</span></summary><input type="range" data-r="${r.d.key}" min="${r.min}" max="${r.max}" step="${(r.max-r.min)/100}" value="${F.ranges[r.d.key]??r.min}" aria-label="${esc(r.d.ru)}"></details>`).join('')}
+   <button class="btn" id="reset">Сбросить фильтры</button>
+  </aside><div>
+   <div class="bar"><select id="sort" aria-label="Сортировка"><option value="new">Сначала новые</option><option value="name">По названию</option>${defs.map(d=>`<option value="spec:${d.key}">${esc(d.ru)}: больше</option>`).join('')}</select><span class="mute" id="cnt"></span></div>
+   <div class="grid" id="grid"></div><div style="text-align:center;margin-top:20px"><button class="btn" id="more">Показать ещё</button></div>
+   <p class="mute" style="font-size:13px;margin-top:18px">В прототипе загружена часть моделей категории (${fmtN(all.length)} из ${fmtN(c.models)}); на сайте фильтры работают по всей базе на сервере.</p>
+  </div></div></div>`;
+  $('#sort').value=F.sort;
+  $('#sort').onchange=e=>{F.sort=e.target.value;draw()};
+  app.querySelectorAll('[data-b]').forEach(i=>i.onchange=()=>{i.checked?F.brands.add(i.dataset.b):F.brands.delete(i.dataset.b);F.limit=48;draw()});
+  app.querySelectorAll('[data-r]').forEach(i=>i.oninput=()=>{const r=rngs.find(r=>r.d.key===i.dataset.r);F.ranges[i.dataset.r]=+i.value;$('#rv-'+i.dataset.r).textContent=fmtVal(r.d,+i.value);draw()});
+  $('#reset').onclick=()=>{F.slug=null;catView(slug)};
+  $('#more').onclick=()=>{F.limit+=48;draw()};
+  draw();
+}
+const GRP={general:'Основное',performance:'Производительность',display:'Экран',battery:'Батарея и зарядка',body:'Корпус',software:'Программы',memory:'Память',power:'Питание'};
+function modelView(id){
+  const m=D.models.find(x=>x.id===+id); if(!m){app.innerHTML='<div class="wrap sec"><h1>Модель не найдена</h1></div>';return}
+  const defs=specDefs(m.cat), have=defs.filter(d=>sval(m,d.key)!==undefined);
+  const hl=have.filter(d=>NUM.includes(d.type)&&pctOf(m,d.key)!==null).slice(0,4);
+  const ORD=['display','performance','memory','battery','power','body','software','general'];have.sort((a,b)=>ORD.indexOf(a.grp)-ORD.indexOf(b.grp));const groups={};have.forEach(d=>(groups[d.grp]=groups[d.grp]||[]).push(d));
+  const sim=D.models.filter(x=>x.cat===m.cat&&x.id!==m.id&&!x.pending).map(x=>({x,d:Math.abs((x.year||0)-(m.year||0))*3+(x.brand===m.brand?0:1)+Math.abs((sval(x,hl[0]?.key)||0)-(sval(m,hl[0]?.key)||0))/((sval(m,hl[0]?.key)||1))*5})).sort((a,b)=>a.d-b.d).slice(0,8).map(o=>o.x);
+  const on=cmp.includes(m.id);
+  const lic=(m.lic||[]).join(', ');
+  const srcName={techapi:'TechAPI',vehiclesdb:'VehiclesDB'};
+  app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / <a href="#c-${m.cat}">${esc(cname(m.cat))}</a> / <a href="#c-${m.cat}" data-brand="${esc(m.brand)}">${esc(m.brand)}</a> / ${esc(m.name)}</div>
+  <div class="mtop"><div>
+   <div class="show"><div class="tabs" role="tablist">${['Фото','Поворот','Было и стало','Видео'].map((n,i)=>`<button role="tab" data-tab="${i}" class="${i?'':'on'}">${n}${i&&i<3?' · Pro':''}</button>`).join('')}</div>
+   <div id="stage"></div></div>
+  </div><div class="mh">
+   <h1>${esc(m.brand)} ${esc(m.name)}</h1>
+   <div class="sub">${esc(cname(m.cat))}${m.year?' · '+m.year:''}${m.nvar>1?` · ${m.nvar} модификаций`:''}</div>
+   ${m.pending?'<span class="badge" style="background:#ff6f5926">Характеристики проверяются, страница скрыта от поиска</span>':`<span class="badge t">Проверено: ${have.length} характеристик · уровень доверия ${esc(m.trust||'—')}</span>`}
+   ${hl.length?`<div class="hl">${hl.map(d=>{const p=pctOf(m,d.key);return `<div><small>${esc(d.ru)}</small><b>${esc(fmtVal(d,sval(m,d.key)))}</b><small>${LOWER.includes(d.key)?'легче или экономнее':'больше'}, чем у ${p}% ${gen(m.cat)} в базе</small><div class="meter${p>=80?' hi':''}"><i style="width:${Math.max(p,3)}%"></i></div></div>`}).join('')}</div>`:''}
+   ${(m.vu=[...new Set(m.variants||[])]).length>1?`<p style="margin:6px 0 10px"><b>Модификации:</b> <span class="mute">${m.vu.map(esc).join(' · ')}${m.nvar>m.variants.length?` и ещё ${m.nvar-m.variants.length}`:''}</span></p>`:''}
+   <div class="acts">${m.pending?'':`<button class="btn${on?' on':''}" data-cmp="${m.id}">${on?'✓ В сравнении':'+ Сравнить'}</button>`}<button class="btn" id="watch">Следить за ценой · Pro</button><button class="btn" id="share">Скопировать ссылку</button></div>
+  </div></div>
+  ${have.length?`<section class="sec"><h2>Характеристики</h2><p class="mute" style="margin:0 0 18px">Полоска показывает место модели среди ${gen(m.cat)} в базе. Точки — сколько записей из источников совпали по этому значению; нажми, чтобы увидеть источник.</p>
+  <div class="groups">${Object.entries(groups).map(([g,ds])=>`<div class="g"><h3>${esc(GRP[g]||g)}</h3>${ds.map(d=>{const s=m.specs[d.key],p=NUM.includes(d.type)?pctOf(m,d.key):null,dots=Math.min(s[2],5),full=Math.round(s[1]/s[2]*dots);
+   return `<div class="row"><div class="l"><span>${esc(d.ru)}</span><b>${esc(fmtVal(d,s[0]))}</b></div>${p!==null?`<div class="meter${p>=80?' hi':''}"><i style="width:${Math.max(p,3)}%"></i></div>`:''}
+   <details><summary><span class="dots">${Array.from({length:dots},(_,i)=>`<i class="${i<full?'f':''}"></i>`).join('')}</span>${s[1]} из ${s[2]} записей совпадают</summary>Источник: ${esc((m.src||[]).map(x=>srcName[x]||x).join(', '))} · лицензия ${esc(lic)} · уровень доверия ${esc(m.trust)}. ${s[1]<s[2]?'Остальные записи относятся к другим модификациям или расходятся: они видны в истории значения.':''}</details></div>`}).join('')}</div>`).join('')}</div></section>`:`<section class="sec"><div class="note">Для этой модели пока есть только название и год. Характеристики появятся после сверки с официальными источниками. Мы не публикуем непроверенные цифры.</div></section>`}
+  <section class="sec"><h2>Где купить</h2><div class="buy"><div class="bar"><select aria-label="Страна"><option>Казахстан</option><option>США</option><option>Германия</option><option>Россия</option><option>Япония</option></select><span class="mute">Цены во всех странах в одной валюте</span></div>
+  <p style="margin:0">Здесь будут предложения проверенных магазинов с ценой, наличием и датой проверки, а ниже — история цены. Магазины и партнёрские программы подключаются на этапе 4, поэтому сейчас цен нет: показывать выдуманные мы не будем.</p></div></section>
+  ${sim.length?`<section class="sec"><h2>Похожие модели</h2><div class="rail">${sim.map(card).join('')}</div></section>`:''}
+  <p class="mute" style="font-size:13px;margin-top:30px">Data from ${esc((m.src||['VehiclesDB']).map(x=>srcName[x]||x).join(', '))} (${esc(lic||'CC BY 4.0')}). Фото и логотипы принадлежат их владельцам.</p></div>`;
+  const stage=$('#stage');
+  const tab=i=>{app.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('on',+b.dataset.tab===i));
+    const h=HUE[m.cat]||'#00463c';
+    if(i===0) stage.innerHTML=`<div class="slides" id="sl">${[0,1,2].map(k=>`<div style="background:linear-gradient(${140+k*40}deg,${h},${h}aa 60%,#000b)">${icon(m.cat,k?90:140)}<span class="tag" style="position:absolute;left:12px;top:12px;background:#0005;padding:3px 10px;border-radius:99px;font-size:12px">${k?'Ракурс '+(k+1):'Фирменная карточка'}</span></div>`).join('')}</div><div class="snav"><button aria-label="Назад" data-s="-1">‹</button><span class="mute" style="font-size:13px">Пресс-фото появятся после подключения пресс-китов</span><button aria-label="Вперёд" data-s="1">›</button></div>`;
+    else if(i===3) stage.innerHTML=`<div class="slides"><div style="background:#111">${icon('x',80)}<div class="lock" style="background:#000c"><div><h3>Официальное видео</h3><p>Здесь будет ролик производителя через плеер YouTube. Мы встраиваем официальные видео, а не перезаливаем их.</p></div></div></div></div>`;
+    else stage.innerHTML=`<div class="slides"><div style="background:linear-gradient(140deg,${h},#000)">${icon(m.cat,150)}<div class="lock"><div><h3>${i===1?'Поворот модели':'Было и стало'}</h3><p>${i===1?'Покрути модель пальцем: набор настоящих кадров со всех сторон, без 3D-подделок.':'Архивное фото и наша реставрация рядом, с меткой «Восстановлено».'}</p><a class="btn pri" href="#pro">Открыть в Pro</a></div></div></div></div>`;
+    const sl=$('#sl'); app.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>sl.scrollBy({left:+b.dataset.s*sl.clientWidth,behavior:'smooth'}));
+  };
+  app.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>tab(+b.dataset.tab)); tab(0);
+  $('#watch').onclick=()=>toast('Уведомления о цене входят в Pro: появятся вместе с магазинами');
+  $('#share').onclick=async()=>{try{await navigator.clipboard.writeText(location.href);toast('Ссылка скопирована')}catch(e){toast('Не получилось скопировать: скопируй адрес из строки браузера')}};
+  const bl=app.querySelector('[data-brand]'); if(bl) bl.onclick=()=>{F={slug:m.cat,brands:new Set([m.brand]),sort:'new',ranges:{},limit:48}};
+}
+function compareView(){
+  const ms=cmp.map(id=>D.models.find(x=>x.id===id)).filter(Boolean);
+  if(!ms.length){app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / Сравнение</div><div class="pagehead"><h1>Сравнение</h1></div><div class="note" style="margin-top:18px">Добавь модели кнопкой «+» на карточке или «Сравнить» на странице модели. Например, начни с <a href="#c-phones">смартфонов</a> или <a href="#c-gpus">видеокарт</a>.</div></div>`;return}
+  const cat=ms[0].cat, defs=specDefs(cat).filter(d=>ms.some(m=>sval(m,d.key)!==undefined));
+  let only=false;
+  const draw=()=>{let rows='',lastG='';
+   defs.forEach(d=>{const vals=ms.map(m=>sval(m,d.key));const fv=vals.map(v=>fmtVal(d,v));
+    if(only&&new Set(fv).size<2) return;
+    let win=-1; if(NUM.includes(d.type)&&vals.filter(v=>typeof v==='number').length>1){const nums=vals.map(v=>typeof v==='number'?v:null);const best=LOWER.includes(d.key)?Math.min(...nums.filter(x=>x!==null)):Math.max(...nums.filter(x=>x!==null));if(nums.filter(x=>x===best).length===1)win=nums.indexOf(best)}
+    if(d.grp!==lastG){rows+=`<tr class="gh"><td colspan="${ms.length+1}">${esc(GRP[d.grp]||d.grp)}</td></tr>`;lastG=d.grp}
+    rows+=`<tr><td>${esc(d.ru)}</td>${fv.map((v,i)=>`<td class="${i===win?'win':''}">${esc(v)||'<span class="mute">нет данных</span>'}</td>`).join('')}</tr>`});
+   $('#ct').innerHTML=`<thead><tr><th></th>${ms.map(m=>`<th><a href="#m-${m.id}" style="text-decoration:none"><b>${esc(m.brand)} ${esc(m.name)}</b></a><br><button class="x" data-rm="${m.id}">Убрать</button></th>`).join('')}</tr></thead><tbody>${rows}</tbody>`;
+   app.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{setCmp(b.dataset.rm);compareView()});
+  };
+  app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / Сравнение</div><div class="pagehead"><h1>Сравнение: ${esc(cname(cat).toLowerCase())}</h1>
+  <div class="seg"><button class="on" id="all">Все характеристики</button><button id="diff">Только различия</button></div></div>
+  <div class="pick">${ms.length<4?`<div class="hs" style="flex:0 1 380px"><input id="addq" class="addq" type="search" placeholder="Добавить ещё модель" aria-label="Добавить модель к сравнению"><div class="res" id="addres"></div></div>`:''}<span class="mute" style="align-self:center">Зелёным отмечено лучшее значение в строке</span></div>
+  <div class="scroll"><table class="cmp" id="ct"></table></div></div>`;
+  draw();
+  $('#all').onclick=()=>{only=false;$('#all').classList.add('on');$('#diff').classList.remove('on');draw()};
+  $('#diff').onclick=()=>{only=true;$('#diff').classList.add('on');$('#all').classList.remove('on');draw()};
+  const aq=$('#addq'); if(aq) aq.oninput=()=>{const r=find(aq.value,cat).slice(0,8);const box=$('#addres');box.innerHTML=r.map(m=>`<a href="#compare" data-add="${m.id}">${esc(m.brand)} ${esc(m.name)} <small>${m.year||''}</small></a>`).join('');box.classList.toggle('open',!!r.length);
+    box.querySelectorAll('[data-add]').forEach(a=>a.onclick=e=>{e.preventDefault();setCmp(a.dataset.add);compareView()})};
+}
+function newView(){
+  const list=D.models.filter(m=>!m.pending&&m.year>=2025).sort((a,b)=>String(sval(b,'release_date')||b.year).localeCompare(String(sval(a,'release_date')||a.year))).slice(0,96);
+  app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / Новинки</div><div class="pagehead"><h1>Новинки</h1><span class="mute">По дате выхода, все категории</span></div>
+  <div class="note" style="margin:16px 0">Здесь же будут новости о новинках и слухи с пометкой «слух». Утечка не становится фактом, пока её не подтвердит производитель.</div><div class="grid">${list.map(card).join('')}</div></div>`;
+}
+function proView(){
+  let yearly=true;
+  const draw=()=>{$('#plans').innerHTML=[
+   ['Free',0,0,['Вся энциклопедия и сравнение','Поиск и фильтры','Фото, видео производителей','Где купить и цены сегодня'],''],
+   ['Pro',4.99,39,['Поворот модели и HD-иллюстрации','Реставрация архивных фото','История цен по странам','Уведомления о снижении цены и новинках','Без рекламы'],'best'],
+   ['Business',49,490,['Всё из Pro для команды','Выгрузка данных и API','Отчёты по рынку и ценам','Размещение для магазинов и дилеров'],'']].map(([n,mo,yr,f,c])=>`<div class="plan ${c}"><h3>${n}</h3><div class="price">${mo?(yearly?yr+' $':mo.toString().replace('.',',')+' $'):'0 $'}<small>${mo?(yearly?' в год':' в месяц'):' навсегда'}</small></div>${mo&&yearly?`<small class="mute">Выгода ${Math.round((1-yr/(mo*12))*100)}% против помесячной оплаты</small>`:''}<ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn ${c?'pri':''}" data-buy="${n}">${mo?'Оформить':'Пользоваться бесплатно'}</button></div>`).join('');
+   app.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>toast('Оплата подключается через Paddle после запуска сайта'))};
+  app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / Pro</div><div class="pagehead"><h1>Smartgesta Pro</h1><div class="seg"><button id="m">Помесячно</button><button id="y" class="on">Годовой</button></div></div>
+  <p class="mute" style="max-width:640px">Энциклопедия бесплатна для всех. Платно только то, что делаем мы сами: поворот моделей, реставрация фото, история цен и инструменты для бизнеса.</p><div class="plans" id="plans"></div></div>`;
+  draw();
+  $('#m').onclick=()=>{yearly=false;$('#m').classList.add('on');$('#y').classList.remove('on');draw()};
+  $('#y').onclick=()=>{yearly=true;$('#y').classList.add('on');$('#m').classList.remove('on');draw()};
+}
+function aboutView(){
+  app.innerHTML=`<div class="wrap"><div class="crumbs"><a href="#home">Главная</a> / Как мы проверяем данные</div><div class="pagehead"><h1>Как мы проверяем данные</h1></div>
+  <div class="steps" style="margin-top:22px">${[['Источник','Каждое значение хранится с источником, ссылкой, лицензией и датой. Старые значения не стираются, а уходят в историю.'],['Сверка','Если источники расходятся, значение не выбирается наугад: оно уходит в очередь проверки.'],['Здравый смысл','Автоматические проверки ловят невозможное: 12 ГБ памяти у телефона 2008 года, турбо-частоту ниже базовой.'],['Публикация','Страница попадает в поиск, только когда у модели есть год, 5 проверенных характеристик и нет спорных значений.']].map(([h,p])=>`<div class="step"><h3 style="font-size:19px;margin-bottom:6px">${h}</h3>${p}</div>`).join('')}</div>
+  <section class="sec"><h2>Источники и лицензии</h2><p>Мобильные устройства и компьютеры: TechAPI, лицензия CC BY-SA 4.0, «Data from TechAPI». Автомобили, мотоциклы, грузовики: VehiclesDB, лицензия CC BY 4.0. Скоро: Wikidata, EPA, NHTSA, EPREL и официальные сайты производителей.</p></section></div>`;
+}
+/* ---------- search ---------- */
+const norm=s=>String(s).toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+function find(q,cat){
+  q=norm(q); if(!q) return [];
+  const toks=q.split(' ');
+  const out=[];
+  for(const m of D.models){ if(cat&&m.cat!==cat) continue;
+    const h=m._h||(m._h=norm(m.brand+' '+m.name));
+    if(toks.every(t=>h.includes(t))) out.push([h.startsWith(q)||norm(m.name).startsWith(q)?0:1,m.pending?1:0,-(m.year||0),m]);
+    if(out.length>400) break;}
+  return out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]).map(x=>x[3]);
+}
+function openSearch(q){const i=$('#q');i.value=q;i.focus();i.dispatchEvent(new Event('input'))}
+function initSearch(){
+  const i=$('#q'),r=$('#res');let sel=-1;
+  i.oninput=()=>{const q=i.value;sel=-1;
+    if(!q.trim()){r.classList.remove('open');return}
+    const cats=D.categories.filter(c=>c.parent&&norm((c.ru||'')+' '+c.en).includes(norm(q))).slice(0,3);
+    const ms=find(q).slice(0,9);
+    r.innerHTML=cats.map(c=>`<a href="#c-${c.slug}">${icon(c.slug,26)}<span>${esc(lang==='ru'&&c.ru?c.ru:c.en)} <small>категория</small></span></a>`).join('')+ms.map(m=>`<a href="#m-${m.id}">${icon(m.cat,26)}<span>${esc(m.brand)} ${esc(m.name)} <small>${esc(cname(m.cat))}${m.year?' · '+m.year:''}</small></span></a>`).join('')||`<a href="#catalog"><span>Ничего не нашлось в загруженной части. <small>На сайте поиск идёт по всем ${fmtN(D.totals.models)} моделям</small></span></a>`;
+    r.classList.add('open')};
+  i.onkeydown=e=>{const a=[...r.querySelectorAll('a')];if(!a.length)return;
+    if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a.forEach((x,k)=>x.classList.toggle('sel',k===sel))}
+    if(e.key==='Enter'){e.preventDefault();location.hash=(a[Math.max(sel,0)].getAttribute('href'));r.classList.remove('open');i.blur()}
+    if(e.key==='Escape') r.classList.remove('open')};
+  document.addEventListener('click',e=>{if(!e.target.closest('.hs')) document.querySelectorAll('.res').forEach(x=>x.classList.remove('open'))});
+  r.onclick=()=>{r.classList.remove('open');i.value=''};
+}
+/* ---------- routing ---------- */
+function route(){
+  const h=location.hash.slice(1)||'home';
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',h===a.dataset.nav));
+  if(h==='home') home(); else if(h==='catalog') catalogView(); else if(h==='compare') compareView(); else if(h==='pro') proView(); else if(h==='new') newView(); else if(h==='about') aboutView();
+  else if(h.startsWith('c-')) catView(h.slice(2)); else if(h.startsWith('m-')) modelView(h.slice(2));
+  else if(h.startsWith('s-')) {home();openSearch(decodeURIComponent(h.slice(2).replace(/_/g,'%')))}
+  else home();
+  window.scrollTo(0,0);
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-cmp]');if(b){e.preventDefault();e.stopPropagation();setCmp(b.dataset.cmp)}
+  const c=e.target.closest('[data-q]');if(c){e.preventDefault();openSearch(c.dataset.q)}});
+function initLang(){
+  const s=$('#lang');s.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${n}</option>`).join('');s.value=lang;
+  const apply=()=>{document.documentElement.lang=lang;document.documentElement.dir=RTL.includes(lang)?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t(e.dataset.t))};
+  s.onchange=()=>{lang=s.value;try{localStorage.setItem('sg-lang',lang)}catch(e){};apply();route();
+    if(!T[lang]) toast(`${LANGS.find(l=>l[0]===lang)[1]}: перевод интерфейса подключается на этапе 1. Направление текста ${RTL.includes(lang)?'справа налево':'слева направо'} уже работает`)};
+  apply();
+}
+(async()=>{
+  try{
+    const res=await fetch('data.json');const total=+res.headers.get('content-length')||1450000;const rd=res.body.getReader();let got=0,parts=[];
+    for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('#load').textContent=`Загружаем каталог… ${Math.min(99,Math.round(got/total*100))}%`}
+    const buf=new Uint8Array(got);let o=0;parts.forEach(p=>{buf.set(p,o);o+=p.length});
+    D=JSON.parse(new TextDecoder().decode(buf));
+  }catch(e){app.innerHTML='<div class="wrap sec"><h1>Не удалось загрузить данные</h1><p>Обнови страницу.</p></div>';return}
+  cmp=cmp.filter(id=>D.models.some(m=>m.id===id));$('#cmpN').textContent=cmp.length;
+  initLang();initSearch();route();window.addEventListener('hashchange',route);
+})();
+}
+</script>
+</body>
+</html>
