@@ -8,7 +8,10 @@ jobs:
     steps:
       - run: |
           mkdir out && cd out
-          curl -sSL -A "SmartgestaBot/0.1" -o v.zip https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+          for u in https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip https://fueleconomy.gov/feg/epadata/vehicles.csv.zip; do
+            for i in 1 2 3; do curl -sSL --http1.1 --retry 3 -A "$UA" -o v.zip "$u" && unzip -tq v.zip && break 2; sleep 5; done
+          done
           unzip -q v.zip && rm v.zip && ls -la && head -c 600 vehicles.csv
           gzip -9 vehicles.csv
           git init -q -b epa && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
