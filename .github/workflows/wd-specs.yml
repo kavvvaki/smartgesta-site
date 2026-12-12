@@ -1,0 +1,20 @@
+name: wd-specs
+# Характеристики из Wikidata (CC0) для моделей из веток media2-* → ветка wd-specs
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: |
+          mkdir -p m out
+          for n in 0 1 2 3 4 5 6 7; do
+            mkdir -p m/$n && git fetch -q --depth 1 origin media2-$n && git show FETCH_HEAD:media.json > m/$n/media.json || true
+          done
+          python tools/media/wd_specs.py m
+          cd out && git init -q -b wd-specs && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "wd-specs" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" wd-specs
