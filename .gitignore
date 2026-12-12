@@ -8,3 +8,4 @@ node_modules/
 out/
 *.dump
 web/prototype/v2/data/
+web/prototype/v3/data/
