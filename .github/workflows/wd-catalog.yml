@@ -1,0 +1,17 @@
+name: wd-catalog
+# Полный список моделей и производителей из Wikidata (CC0) → ветка wd-catalog
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - run: |
+          mkdir -p out && python tools/catalog/wd_catalog.py
+          cd out && git init -q -b wd-catalog && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "wd-catalog" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" wd-catalog
