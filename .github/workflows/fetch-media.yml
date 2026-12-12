@@ -1,0 +1,32 @@
+name: fetch-media
+# Настоящие фото моделей из Wikidata/Wikimedia Commons (свободные лицензии, автор указывается).
+# Результат — ветка media (media.json + webp). Запуск вручную.
+on:
+  workflow_dispatch:
+    inputs:
+      limit_min:
+        description: "Сколько минут искать"
+        default: "80"
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests pillow
+      - name: Fetch
+        env: { LIMIT_MIN: "${{ github.event.inputs.limit_min }}" }
+        run: python tools/media/commons_fetch.py out
+      - name: Publish to branch media
+        run: |
+          cd out
+          git init -q -b media
+          git config user.name "smartgesta-bot"; git config user.email "bot@smartgesta.invalid"
+          printf "# Фото моделей\nWikimedia Commons, свободные лицензии; автор и лицензия каждого файла — в media.json.\n" > README.md
+          git add -A; git commit -qm "media $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" media
+          du -sh .; ls card | wc -l; ls full | wc -l
