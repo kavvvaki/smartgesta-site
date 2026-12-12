@@ -13,7 +13,7 @@ from PIL import Image, ImageFilter, ImageDraw
 SH, NSH, OUT = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 LIMIT_MIN = float(os.environ.get("LIMIT_MIN", "110"))
 T0 = time.time()
-os.makedirs(f"{OUT}/card", exist_ok=True); os.makedirs(f"{OUT}/full", exist_ok=True)
+os.makedirs(f"{OUT}/card", exist_ok=True); os.makedirs(f"{OUT}/full", exist_ok=True); os.makedirs(f"{OUT}/cut", exist_ok=True)
 cfm.OUT = OUT
 
 TAGS = [("interior", r"interior|innenraum|cockpit|dashboard|cabin|inside view|seats|салон|intérieur|interieur"),
@@ -48,37 +48,79 @@ def has_hand(im):
 from rembg import remove, new_session
 SESS = new_session("isnet-general-use")
 RLOCK = threading.Lock()
-W, H = 1200, 900
-def studio_bg():
-    bg = Image.new("RGB", (W, H), (9, 11, 16))
+# --- фирменные студии по категориям (ТЗ, раздел 4) и пропорции (раздел 5) ---
+GROUP = {}
+for c in ("phones", "pdas", "e-readers", "fitness-trackers"): GROUP[c] = ("mobile", 720, 1280)
+for c in ("tablets",): GROUP[c] = ("mobile", 1000, 1250)
+for c in ("smartwatches", "cameras", "headphones"): GROUP[c] = ("mobile", 960, 1200)
+for c in ("laptops", "desktops", "monitors", "servers", "networking", "tvs", "3d-printers"): GROUP[c] = ("computing", 1100, 1100)
+for c in ("cpus", "gpus", "mobile-chips", "pc-components"): GROUP[c] = ("chips", 1100, 1100)
+for c in ("cars", "motorcycles", "trucks", "buses", "vans", "mopeds-scooters", "e-bikes", "rail"): GROUP[c] = ("auto", 1600, 900)
+for c in ("aircraft", "helicopters", "drones", "aircraft-engines"): GROUP[c] = ("air", 1600, 900)
+for c in ("boats-yachts",): GROUP[c] = ("marine", 1600, 900)
+for c in ("tractors", "excavators", "loaders", "combines", "cranes", "mining-trucks", "compact-equipment", "robots", "power-tools"): GROUP[c] = ("industrial", 1600, 900)
+PAL = {  # верх, низ, свет, пол
+ "mobile": ((52, 60, 74), (16, 19, 26), (120, 140, 170), (24, 28, 36)),
+ "computing": ((36, 44, 56), (12, 15, 20), (110, 150, 190), (20, 24, 31)),
+ "chips": ((30, 34, 40), (10, 11, 14), (90, 160, 150), (16, 18, 22)),
+ "auto": ((70, 74, 80), (20, 21, 24), (220, 225, 232), (44, 46, 51)),
+ "air": ((96, 112, 132), (30, 36, 46), (220, 232, 245), (58, 66, 78)),
+ "marine": ((44, 62, 76), (12, 20, 28), (150, 190, 210), (22, 34, 44)),
+ "industrial": ((62, 62, 60), (20, 20, 20), (210, 200, 180), (40, 40, 38)),
+}
+def grad(w, h, top, bot):
+    g = Image.new("RGB", (1, 256)); px = g.load()
+    for y in range(256):
+        t = y / 255; px[0, y] = tuple(int(top[i] * (1 - t) + bot[i] * t) for i in range(3))
+    return g.resize((w, h))
+BGS = {}
+def studio(group, W, H):
+    key = (group, W, H)
+    if key in BGS: return BGS[key]
+    top, bot, light, floor = PAL[group]
+    bg = grad(W, H, top, bot)
     glow = Image.new("L", (W, H), 0); d = ImageDraw.Draw(glow)
-    d.ellipse((W * .1, H * .05, W * .9, H * .95), fill=255)
-    glow = glow.filter(ImageFilter.GaussianBlur(160))
-    top = Image.new("RGB", (W, H), (30, 37, 48))
-    bg = Image.composite(top, bg, glow)
-    floor = Image.new("L", (W, H), 0); ImageDraw.Draw(floor).rectangle((0, H * .78, W, H), fill=70)
-    floor = floor.filter(ImageFilter.GaussianBlur(40))
-    return Image.composite(Image.new("RGB", (W, H), (4, 5, 8)), bg, floor)
-BG = studio_bg()
+    d.ellipse((W * .15, -H * .25, W * .85, H * .75), fill=110)
+    bg = Image.composite(Image.new("RGB", (W, H), light), bg, glow.filter(ImageFilter.GaussianBlur(min(W, H) * .18)))
+    horizon = int(H * (.70 if W > H else .78))
+    fl = Image.new("L", (W, H), 0); ImageDraw.Draw(fl).rectangle((0, horizon, W, H), fill=200)
+    bg = Image.composite(grad(W, H, floor, tuple(max(0, c - 14) for c in floor)), bg, fl.filter(ImageFilter.GaussianBlur(H * .06)))
+    if group in ("computing", "chips"):
+        d2 = ImageDraw.Draw(bg); step = 48 if group == "computing" else 32
+        for x in range(0, W, step): d2.line((x, 0, x, horizon), fill=tuple(min(255, c + 6) for c in top), width=1)
+        for y in range(0, horizon, step): d2.line((0, y, W, y), fill=tuple(min(255, c + 6) for c in top), width=1)
+        bg = bg.filter(ImageFilter.GaussianBlur(.6))
+    if group == "mobile":  # световая платформа
+        pl = Image.new("L", (W, H), 0); ImageDraw.Draw(pl).ellipse((W * .18, H * .80, W * .82, H * .90), fill=120)
+        bg = Image.composite(Image.new("RGB", (W, H), (150, 165, 190)), bg, pl.filter(ImageFilter.GaussianBlur(18)))
+    BGS[key] = (bg, horizon); return BGS[key]
 
-def cutout(im):
+def cutout(im, cat):
     with RLOCK:
         rgba = remove(im.convert("RGB"), session=SESS, post_process_mask=True)
     a = rgba.split()[-1]
     bbox = a.point(lambda v: 255 if v > 40 else 0).getbbox()
-    if not bbox: return None
+    if not bbox: return None, None
     fg_frac = sum(1 for v in a.resize((64, 48)).getdata() if v > 128) / (64 * 48)
     bw, bh = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    if fg_frac < 0.05 or fg_frac > 0.85 or bw < im.width * 0.25: return None
+    if fg_frac < 0.05 or fg_frac > 0.85 or bw < im.width * 0.25: return None, None
     obj = rgba.crop(bbox)
-    s = min(W * 0.82 / obj.width, H * 0.70 / obj.height)
-    obj = obj.resize((max(1, int(obj.width * s)), max(1, int(obj.height * s))), Image.LANCZOS)
-    x = (W - obj.width) // 2; y = int(H * 0.80) - obj.height
-    out = BG.copy()
-    sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).ellipse((x + obj.width * .08, H * .80 - 14, x + obj.width * .92, H * .80 + 18), fill=150)
+    group, W, H = GROUP.get(cat, ("auto", 1600, 900))
+    bg, horizon = studio(group, W, H)
+    s = min(W * 0.84 / obj.width, H * (0.62 if W > H else 0.70) / obj.height)
+    o = obj.resize((max(1, int(obj.width * s)), max(1, int(obj.height * s))), Image.LANCZOS)
+    x = (W - o.width) // 2; base = horizon + int(H * .04); y = base - o.height
+    out = bg.copy()
+    sh = Image.new("L", (W, H), 0); ImageDraw.Draw(sh).ellipse((x + o.width * .06, base - 12, x + o.width * .94, base + 16), fill=170)
     out.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(14)))
-    out.paste(obj, (x, y), obj)
-    return out
+    if group in ("auto", "air", "mobile", "computing"):  # мягкое отражение
+        rf = o.transpose(Image.FLIP_TOP_BOTTOM).crop((0, 0, o.width, int(o.height * .35)))
+        ra = rf.split()[-1].point(lambda v: v * 0.16)
+        grd = Image.linear_gradient("L").resize(rf.size).point(lambda v: 255 - v)
+        from PIL import ImageChops
+        rf.putalpha(ImageChops.multiply(ra, grd)); out.paste(rf, (x, base), rf)
+    out.paste(o, (x, y), o)
+    return out, obj
 
 def fetch_img(url):
     try:
@@ -108,14 +150,16 @@ def work(w):
         im = fetch_img(c.pop("thumb"))
         if im is None or min(im.size) < 360: continue
         if w["cat"] in ("phones", "tablets", "smartwatches", "laptops", "cameras", "headphones", "e-readers") and has_hand(im): continue
-        studio = None
+        studio = None; obj = None
         if c["tag"] not in NOCUT:
-            try: studio = cutout(im)
+            try: studio, obj = cutout(im, w["cat"])
             except Exception: studio = None
         final = studio or im
-        if final.width > 1200: final = final.resize((1200, round(final.height * 1200 / final.width)), Image.LANCZOS)
+        if final.width > 1600: final = final.resize((1600, round(final.height * 1600 / final.width)), Image.LANCZOS)
         n = len(ok)
-        final.save(f"{OUT}/full/{w['id']}_{n}.webp", "WEBP", quality=74, method=5)
+        final.save(f"{OUT}/full/{w['id']}_{n}.webp", "WEBP", quality=76, method=5)
+        if obj is not None:
+            obj.thumbnail((1400, 1400)); obj.save(f"{OUT}/cut/{w['id']}_{n}.webp", "WEBP", quality=82, method=5)
         c["studio"] = bool(studio); ok.append(c)
     if not ok: return None
     # главное фото: первое студийное, иначе первое
@@ -123,8 +167,9 @@ def work(w):
     if first:
         for a, b in ((0, "tmp"), (first, 0), ("tmp", first)):
             os.replace(f"{OUT}/full/{w['id']}_{a}.webp", f"{OUT}/full/{w['id']}_{b}.webp")
+            if os.path.exists(f"{OUT}/cut/{w['id']}_{a}.webp"): os.replace(f"{OUT}/cut/{w['id']}_{a}.webp", f"{OUT}/cut/{w['id']}_{b}.webp")
         ok[0], ok[first] = ok[first], ok[0]
-    Image.open(f"{OUT}/full/{w['id']}_0.webp").resize((480, 360) if ok[0]["studio"] else (480, round(480 * Image.open(f"{OUT}/full/{w['id']}_0.webp").height / Image.open(f"{OUT}/full/{w['id']}_0.webp").width))).save(f"{OUT}/card/{w['id']}.webp", "WEBP", quality=74)
+    cim = Image.open(f"{OUT}/full/{w['id']}_0.webp"); cim.thumbnail((640, 640), Image.LANCZOS); cim.save(f"{OUT}/card/{w['id']}.webp", "WEBP", quality=76)
     return str(w["id"]), dict(qid=qid, label=label, desc=desc, cat=w["cat"], images=ok)
 
 def main():
