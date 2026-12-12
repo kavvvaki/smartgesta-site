@@ -22,6 +22,8 @@
   5 характеристик — их даст Wikidata/EPA/NHTSA на этапе 2.
 - Навыки в `.claude/skills/` (62), лицензии сторонних наборов в `THIRD_PARTY.md`.
 
+- Секреты в smartgesta: GEMINI_API_KEY, GROQ_API_KEY, CF_AI_TOKEN, CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN (перенесены из disserio-autopost 13.12). Нет: Mistral, OpenRouter, Anthropic, xAI, Pollinations.
+
 ## Дальше (этап 0 → 1)
 1. ✅ Репозиторий soavtorapp-art/smartgesta создан, первый push. CI с тестами.
 2. GitHub Action `import-catalog`: качает источники, поднимает Postgres, гонит импорт, выкладывает дамп/отчёт.
