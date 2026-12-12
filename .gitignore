@@ -7,3 +7,4 @@ node_modules/
 .next/
 out/
 *.dump
+web/prototype/v2/data/

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Smartgesta — прототип сайта</title>
+<meta name="claude:search" content="Кликабельный прототип Smartgesta — международной энциклопедии техники с поиском по 67 576 моделям. Миры техники, умный поиск, понимающий запросы вроде «телефон с батареей от 6000 mAh», подбор под задачу, паспорт модели с линейкой поколений и соперниками, страницы брендов и сравнение. Тёмно-синий интерфейс в стиле продуктовых сайтов, похожий на GSMArena и каталоги автомобилей, но с наглядными шкалами вместо таблиц.">
+<link rel="icon" href="assets/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div id="bar" aria-hidden="true"></div>
+<header class="top">
+ <div class="in">
+  <a class="logo" href="#home" aria-label="Smartgesta, на главную"><img src="assets/icon.svg" alt="" width="34" height="34"><span>Smart<b>gesta</b></span></a>
+  <button class="worldsbtn" id="worldsBtn" aria-expanded="false" aria-controls="mega"><span data-t="worlds">Миры техники</span><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button>
+  <button class="searchbtn" id="searchBtn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><span data-t="searchPh">Модель, бренд или задача</span><kbd>Ctrl K</kbd></button>
+  <nav class="tn" aria-label="Разделы">
+   <a href="#finder" data-nav="finder" data-t="finder">Подбор</a>
+   <a href="#new" data-nav="new" data-t="new">Новинки</a>
+   <a href="#compare" data-nav="compare"><span data-t="compare">Сравнение</span> <i class="n" id="cmpN">0</i></a>
+   <a href="#saved" data-nav="saved" aria-label="Мой список"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.3 5.3 0 0 1 12 6a5.3 5.3 0 0 1 9.3 6c-2.3 4.6-9.3 9-9.3 9z"/></svg> <i class="n" id="savN">0</i></a>
+   <a href="#pro" class="pro" data-nav="pro">Pro</a>
+   <select id="lang" aria-label="Язык"></select>
+  </nav>
+ </div>
+ <div class="mega" id="mega" hidden></div>
+</header>
+<main id="app"><section class="load"><div class="in"><p>Загружаем Smartgesta…</p></div></section></main>
+<div class="tray" id="tray" hidden></div>
+<div class="pal" id="pal" hidden role="dialog" aria-modal="true" aria-label="Поиск">
+ <div class="palbox">
+  <div class="palin"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+  <input id="pq" type="search" autocomplete="off" placeholder="Например: телефон с батареей от 6000 mAh легче 200 г" aria-label="Поиск"><button class="x" id="palX" aria-label="Закрыть">Esc</button></div>
+  <div id="pres" class="pres"></div>
+ </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<footer class="foot"><div class="in">
+ <div><a class="logo" href="#home"><img src="assets/icon.svg" alt="" width="34" height="34"><span>Smart<b>gesta</b></span></a>
+ <p>Энциклопедия техники. У каждой цифры есть источник, лицензия и дата.</p></div>
+ <div><h3>Миры</h3><a href="#w-mobile">Мобильные устройства</a><a href="#w-computing">Компьютеры</a><a href="#w-transport">Транспорт</a><a href="#w-industrial">Промышленность</a></div>
+ <div><h3>Smartgesta</h3><a href="#finder">Подбор под задачу</a><a href="#about">Как мы проверяем данные</a><a href="#pro">Smartgesta Pro</a></div>
+ <div><h3>Данные</h3><p>Data from TechAPI (CC BY-SA 4.0). Транспорт: VehiclesDB (CC BY 4.0). Иллюстрации — наша графика, не фото моделей. Названия и марки принадлежат владельцам.</p></div>
+</div><div class="in proto">Прототип для проверки дизайна и удобства. Вся база загружена из настоящих данных; фото, магазины, цены и оплата подключаются на следующих этапах.</div></footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
