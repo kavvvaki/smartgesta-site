@@ -370,19 +370,19 @@ function home(){
   const QI={car:'<path d="M3 13l2-5h14l2 5v5H3z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/>',ph:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',pl:'<path d="M2 13l8-2 5-8h2l-2 8 5 1 2-2h1l-1 4 1 4h-1l-2-2-5 1 2 8h-2l-5-8-8-2z"/>'};
   const qi=(k,c)=>`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" aria-hidden="true">${QI[k]}</svg>`;
   app.innerHTML=`<section class="hero5"><div class="in"><div class="h5g"><div>
-   <a class="newtag" href="#m-phones-18218"><b>NEW</b><span>iPhone 17 Pro · A19 Pro · 4 252 мА·ч</span><span style="color:var(--cy)">→</span></a>
+   <a class="newtag" href="#m-phones-18228"><b>NEW</b><span>iPhone 17 Pro · A19 Pro · 4 252 мА·ч</span><span style="color:var(--cy)">→</span></a>
    <h1><span class="chrome">Вся техника с 2020 года.</span><br><span class="neon">От смартфонов до авиалайнеров</span></h1>
    <p class="sub">Каждая модель, вышедшая с 2020 года, — с характеристиками из проверенных источников. ${fmtN(nModels)} моделей от ${fmtN(tt.brands)} брендов, новинки добавляем по мере выхода.</p>
    <div class="ask5"><form id="askf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EE6FF" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><input id="askq" type="search" placeholder="Спросите о любой технике" aria-label="Спросить"><button>Найти</button></form></div>
    <div class="intent" id="intent" style="margin-top:10px"></div>
-   <div class="qs5"><a href="#m-phones-18218">${qi('ph','#2EE6FF')}iPhone 17 Pro</a><a href="#m-cars-64613">${qi('car','#FF2D87')}Bugatti Tourbillon</a><a href="#m-gpus-63044">${qi('chip','#9BD400')}GeForce RTX 5080</a><a href="#m-smartwatches-46898">${qi('ph','#B84DFF')}Apple Watch Ultra 3</a><button data-ask="ноутбук легче 1,3 кг">${qi('chip','#2EE6FF')}Ноутбук легче 1,3 кг</button></div>
+   <div class="qs5"><a href="#m-phones-18228">${qi('ph','#2EE6FF')}iPhone 17 Pro</a><a href="#c-cars">${qi('car','#FF2D87')}Bugatti Tourbillon</a><a href="#m-gpus-63044">${qi('chip','#9BD400')}GeForce RTX 5080</a><a href="#m-smartwatches-46898">${qi('ph','#B84DFF')}Apple Watch Ultra 3</a><button data-ask="ноутбук легче 1,3 кг">${qi('chip','#2EE6FF')}Ноутбук легче 1,3 кг</button></div>
   </div>
   <div class="side5"><div class="stage5"><div class="grid5"></div><div class="ring5"></div><div class="glow5"></div>
-   <a href="#m-phones-18218" aria-label="Apple iPhone 17 Pro"><img class="ph" src="assets/cut/iphone17pro.webp" alt="Apple iPhone 17 Pro"></a>
+   <a href="#m-phones-18228" aria-label="Apple iPhone 17 Pro"><img class="ph" src="assets/cut/iphone17pro.webp" alt="Apple iPhone 17 Pro"></a>
    <a href="#m-gpus-63044" aria-label="GeForce RTX 5080"><img class="gp" src="assets/cut/rtx50.webp" alt="GeForce RTX 5080"></a>
    <a href="#m-smartwatches-46898" aria-label="Apple Watch Ultra 3"><img class="wt5" src="assets/cut/watchultra3.webp" alt="Apple Watch Ultra 3"></a>
-   <a href="#m-cars-64613" aria-label="Bugatti Tourbillon"><img class="car" src="assets/cut/tourbillon.webp" alt="Bugatti Tourbillon"></a></div>
-   <div class="chips5"><a class="ch5 a" href="#m-phones-18218"><small>ЭКРАН · IPHONE 17 PRO</small><b>6,27″ · 460 ppi</b></a><a class="ch5 b" href="#m-gpus-63044"><small>ВИДЕОПАМЯТЬ · RTX 5080</small><b>16 ГБ GDDR7</b></a><a class="ch5 c" href="#m-cars-64613"><small>ГИПЕРКАР · BUGATTI</small><b>Tourbillon</b></a></div>
+   <a href="#c-cars" aria-label="Bugatti Tourbillon"><img class="car" src="assets/cut/tourbillon.webp" alt="Bugatti Tourbillon"></a></div>
+   <div class="chips5"><a class="ch5 a" href="#m-phones-18228"><small>ЭКРАН · IPHONE 17 PRO</small><b>6,27″ · 460 ppi</b></a><a class="ch5 b" href="#m-gpus-63044"><small>ВИДЕОПАМЯТЬ · RTX 5080</small><b>16 ГБ GDDR7</b></a><a class="ch5 c" href="#c-cars"><small>ГИПЕРКАР · BUGATTI</small><b>Tourbillon</b></a></div>
   </div></div>
   <div class="stats5"><div><b>${fmtN(nModels)}</b><span>моделей техники</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(Object.keys(MD.ids).length)}</b><span>моделей с фото</span></div><div><b>${fmtN(tt.lines)}</b><span>линеек и поколений</span></div></div>
   </div>
@@ -619,7 +619,7 @@ async function modelView(cat,id){
   $('#watch').onclick=()=>toast('Уведомления о цене — в Pro. Появятся вместе с магазинами');
   const vp=$('#vsprev');if(vp)vp.onclick=()=>{cmp=[{cat,id:prev[R.id],name:prev[R.n],brand},{cat,id,name:row[R.n],brand}];upd();location.hash='#compare'};
 }
-const CUTM={63044:'rtx50',18218:'iphone17pro',64613:'tourbillon',3051:'temerario',5358:'cybertruck',1628:'sf90',38969:'s26',18214:'iphone',63013:'rtx',46898:'watchultra3',48032:'mbp',48017:'mba',5360:'tesla',4604:'polestar',5470:'lc',6566:'s1000rr',6506:'gs'};
+const CUTM={63044:'rtx50',18228:'iphone17pro',64613:'tourbillon',3051:'temerario',5358:'cybertruck',1628:'sf90',38969:'s26',18214:'iphone',63013:'rtx',46898:'watchultra3',48032:'mbp',48017:'mba',5360:'tesla',4604:'polestar',5470:'lc',6566:'s1000rr',6506:'gs'};
 const PIC={display:'<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/>',battery:'<rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4M6 10v4M9 10v4"/>',memory:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',performance:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',body:'<path d="M4 20h16M6 20l2-12h8l2 12M9 8a3 3 0 0 1 6 0"/>',power:'<path d="M12 2v10M6 6a8 8 0 1 0 12 0"/>',software:'<path d="M4 5h16v14H4zM8 9l3 3-3 3M13 15h3"/>',general:'<circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/>'};
 function posterHTML(brand,name,cat,P){const W=P.w;return `<div class="poster5" style="--a:${W.c};--b:${W.c2}"><div class="p5t"><small>${esc(brand)}</small><h3>${esc(name)}</h3><span>${esc(cname(cat))}${P.y?' · '+P.y:''}</span></div>
 <ul class="p5s">${P.specs.map(([l,v,g])=>`<li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">${PIC[g]||PIC.general}</svg></i><span><b>${esc(v)}</b><small>${esc(l)}</small></span></li>`).join('')}</ul>

@@ -81,7 +81,22 @@ for cid, slug, en, ru, parent in cats:
     fk = FACET.get(slug)
     out_rows = []; shard = []; shard_no = 0; stems = {}; stem_list = []
     rows.sort(key=lambda r: r[0])
+    # одинаковые названия у одного бренда (напр. «MacBook Pro» разных лет) различаем годом, затем ключевой характеристикой
+    dupn = collections.Counter((r[1], r[2].strip().lower()) for r in rows)
+    disp = {}
+    for (mid0, br0, nm0, y0, _l) in rows:
+        if dupn[(br0, nm0.strip().lower())] > 1 and y0 and not re.search(r"\((?:19|20)\d\d\)", nm0): disp[mid0] = f"{nm0} ({y0})"
+    dup2 = collections.Counter((r[1], disp.get(r[0], r[2]).lower()) for r in rows)
+    for (mid0, br0, nm0, y0, _l) in rows:
+        cur_n = disp.get(mid0, nm0)
+        if dup2[(br0, cur_n.lower())] > 1:
+            sp0 = best(mid0)
+            for k in ("soc", "cpu_name", "cpu", "processor", "display_size_in", "screen_size_in"):
+                if k in sp0 and sp0[k][0] not in (None, ""):
+                    v = sp0[k][0]; v = f"{v}″" if k.endswith("_in") else str(v)
+                    disp[mid0] = f"{cur_n} · {v}"; break
     for i, (mid, brand, name, y, life) in enumerate(rows):
+        name = disp.get(mid, name)
         sp = best(mid)
         if isinstance(sp.get("release_date", [None])[0], str): rels[mid] = sp["release_date"][0]
         if y is None and isinstance(sp.get("release_date", [None])[0], str): y = int(sp["release_date"][0][:4])

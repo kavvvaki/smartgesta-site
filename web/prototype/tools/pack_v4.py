@@ -32,11 +32,14 @@ for root, _, files in os.walk(src):
 for c, v in dm.items(): put(f"d/{c}.txt", v)
 
 wanted = {w["id"]: w for w in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../../../media/wanted.json")))}
-md, mdir = {}, {}
+md, mdir, msrc = {}, {}, {}
+_mp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "../v2/merged.json")
+merged = json.load(open(_mp)) if os.path.exists(_mp) else {}   # слитые варианты отдают фото базовой модели
 for media in medias:
     if os.path.exists(f"{media}/media.json"):
-        for k, v in json.load(open(f"{media}/media.json")).items():
-            if k not in md or len(v["images"]) > len(md[k]["images"]): md[k] = v; mdir[k] = media
+        for k0, v in json.load(open(f"{media}/media.json")).items():
+            k = merged.get(k0, k0)
+            if k not in md or len(v["images"]) > len(md[k]["images"]): md[k] = v; mdir[k] = media; msrc[k] = k0
 in_export = set()
 for f in os.listdir(f"{src}/c"):
     for r in json.load(open(f"{src}/c/{f}"))["rows"]: in_export.add(r[0])
@@ -48,7 +51,7 @@ items = []
 for k, v in md.items():
     mid = int(k)
     media = mdir[k]
-    if v["cat"] in EXCL or not os.path.exists(f"{media}/card/{mid}.webp"): continue
+    if v["cat"] in EXCL or not os.path.exists(f"{media}/card/{msrc[k]}.webp"): continue
     if mid not in in_export: continue  # только модели, которые есть в каталоге (с 2020 года)
     w = wanted.get(mid, {})
     import re
@@ -75,7 +78,7 @@ for cat, mid, year, rd, v in order:
     if t_idx >= G * G:
         if atlas: atlas.save(f"{out}/img/a{a_idx}.webp", "WEBP", quality=64, method=5)
         a_idx += 1; t_idx = 0; atlas = Image.new("RGBA", (T * G, T * G), (0, 0, 0, 0))
-    im = Image.open(f"{mdir[str(mid)]}/card/{mid}.webp").convert("RGBA"); im.thumbnail((T, T), Image.LANCZOS)
+    im = Image.open(f"{mdir[str(mid)]}/card/{msrc[str(mid)]}.webp").convert("RGBA"); im.thumbnail((T, T), Image.LANCZOS)
     x = (t_idx % G) * T + (T - im.width) // 2; y = (t_idx // G) * T + (T - im.height) // 2
     atlas.paste(im, (x, y))
     cr = [[i.get("author", ""), i.get("license", ""), i.get("page", "")] for i in v["images"]]
@@ -105,7 +108,7 @@ while not done:
         mid = lst[pos[c]]; pos[c] += 1; done = False
         n = 0; add = []
         for i in range(int(os.environ.get("PER_MODEL", "6"))):
-            p = f"{mdir[str(mid)]}/full/{mid}_{i}.webp"
+            p = f"{mdir[str(mid)]}/full/{msrc[str(mid)]}_{i}.webp"
             if not os.path.exists(p): break
             add.append(p)
         if not add or files + len(add) > FULL_FILES_MAX or size + sum(os.path.getsize(p) for p in add) > FULL_BYTES_MAX: continue
