@@ -123,10 +123,10 @@ async function fullSrcs(id){const m=MD.ids[id];if(!m)return[];if(FULL[id])return
   if(m[2]>0&&m[4]>=0){const im=await strip(m[4]),W=MD.fw,H=MD.fh;return FULL[id]=Array.from({length:m[2]},(_,i)=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,(m[5]+i)*H,W,H,0,0,W,H);return cv.toDataURL('image/webp',0.9)})}
   const c=await cardSrc(id);return c?[c]:[]}
 const credit=(id,i=0)=>{const m=MD.ids[id];if(!m)return'';const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
-const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok')}})}),{rootMargin:'400px'});
+const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok');if(MD.ids[+el.dataset.ci]?.[7])el.classList.add('cutimg')}})}),{rootMargin:'400px'});
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;(n.matches?.('[data-ci]')?[n]:[]).concat([...n.querySelectorAll('[data-ci]')]).forEach(el=>{if(!el.src)lazy.observe(el)})}))).observe(document.body,{childList:true,subtree:true});
 // маленькая картинка для поиска, подбора, сравнения
-const thumb=(cat,id,brand,name)=>hasPh(id)?`<img class="th" data-ci="${id}" alt="${esc(brand+' '+name)}">`:`<span class="th poster" style="--h:${hue(brand)}"><b>${esc(String(brand).slice(0,1))}</b></span>`;
+const thumb=(cat,id,brand,name)=>hasPh(id)?`<img class="th" data-ci="${id}" alt="${esc(brand+' '+name)}">`:`<span class="th poster neoph">${neo(cat)}</span>`;
 
 /* ---------- карточка 3.0 ---------- */
 const ERA={};
@@ -190,7 +190,7 @@ async function quickView(cat,id){
   const box=document.createElement('div');box.className='qvw';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
   const line=lineOf(C,row);
   box.innerHTML=`<div class="qvb"><button class="x" aria-label="Закрыть">✕</button>
-   <div class="qvg">${imgs.length?`<div class="qmain" data-zoom="${id}|0"><img src="${imgs[0]}" alt="${esc(brand+' '+row[R.n])}"></div><div class="qth">${imgs.map((s,i)=>`<button data-qi="${i}" class="${i?'':'on'}"><img src="${s}" alt=""></button>`).join('')}</div><div class="qcr">${credit(id)}</div>`:`<div class="poster big" style="--h:${hue(brand)}"><span class="pb">${esc(brand)}</span><b class="nm">${esc(row[R.n])}</b><em>Фото готовится</em></div>`}</div>
+   <div class="qvg">${imgs.length?`<div class="qmain" data-zoom="${id}|0"><img src="${imgs[0]}" alt="${esc(brand+' '+row[R.n])}"></div><div class="qth">${imgs.map((s,i)=>`<button data-qi="${i}" class="${i?'':'on'}"><img src="${s}" alt=""></button>`).join('')}</div><div class="qcr">${credit(id)}</div>`:`<div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(row[R.n])}</b><em>Фото готовится</em></div>`}</div>
    <div class="qvi"><div class="meta">${esc(brand)} · ${esc(cname(cat))}${row[R.y]?' · '+row[R.y]:''}</div><h2>${esc(row[R.n])}</h2>
    <div class="cst">${st.map(x=>`<div class="st"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div><small class="mute">${LOWER.has(x.k)?(BETTER[x.k]||['лучше'])[0]:'больше'}, чем у ${x.p}% ровесников</small>`:''}</div>`).join('')||'<p class="mute">Характеристики проверяются.</p>'}</div>
    ${line.length>1?`<div class="qline">${line.slice(Math.max(0,line.findIndex(r=>r[R.id]===id)-3),Math.max(0,line.findIndex(r=>r[R.id]===id)-3)+7).map(r=>`<button data-qgo="${r[R.id]}" class="${r[R.id]===id?'on':''}">${esc(r[R.n])}<small>${r[R.y]||''}</small></button>`).join('')}</div>`:''}
@@ -389,7 +389,7 @@ function home(){
   <section class="sec"><div class="in"><div class="sh"><div><h2>Миры техники</h2><p class="lead">Все виды техники на одном экране. Внутри — модели, бренды, фильтры и подбор.</p></div><a href="#brands">Все бренды →</a></div>
   <div class="bento">${WORDER.map(w=>{const subs=M.categories.filter(c=>c.parent===w&&c.models).sort((a,b)=>b.models-a.models);if(!subs.length)return'';const W=WORLD[w];
    return `<div class="bw" style="--a:${W.c};--b:${W.c2}"><h3><i>${icon(W.ico,22)}</i>${esc(cname(w))} <small>${fmtN(subs.reduce((s,c)=>s+c.models,0))} моделей</small></h3><div class="bg2">${subs.map((c,k)=>{const ph=goodPh(c.slug)[0];const tb=(M.topBrands[c.slug]||[]).slice(0,3).map(b=>b[0]).join(', ');
-    const cu=CUT[c.slug];return `<a class="bt${k===0&&c.models>1000?' big':''}${cu?' cut':' neo'}" href="#c-${c.slug}" style="--a:${W.c};--b:${W.c2}">${cu?`<img class="cu ok" src="assets/cut/${cu}.webp" alt="">`:`<span class="bti">${neo(c.slug,W.c,W.c2)}</span>`}<em>${fmtN(c.models)}</em><b>${esc(cname(c.slug))}</b><span>${esc(tb)}</span></a>`}).join('')}</div></div>`}).join('')}</div></div></section>
+    const cu=CUT[c.slug];return `<a class="bt${k===0&&c.models>1000?' big':''}${cu?' cut':CATH[c.slug]?' hph':' neo'}" href="#c-${c.slug}" style="--a:${W.c};--b:${W.c2}">${cu?`<img class="cu ok" src="assets/cut/${cu}.webp" alt="">`:CATH[c.slug]?`<img class="hp ok" src="assets/cathero/${c.slug}.webp" alt="" loading="lazy"><small class="hcr">Фото: ${esc(CATH[c.slug][0].slice(0,28))} · ${esc(CATH[c.slug][1])}</small>`:`<span class="bti">${neo(c.slug,W.c,W.c2)}</span>`}<em>${fmtN(c.models)}</em><b>${esc(cname(c.slug))}</b><span>${esc(tb)}</span></a>`}).join('')}</div></div>`}).join('')}</div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="mgrid" id="hfeed"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Что умеет Smartgesta</h2><p class="lead">Не магазин, а справочник с инструментами: найти, понять, сравнить и следить.</p></div></div>
   <div class="caps">${CAPS.filter(c=>!/источник/i.test(c.t)).map(c=>`<a class="cap" href="${c.h}"${c.ask?` data-ask="${esc(c.ask)}"`:''}><span class="capi">${c.i}</span><b>${c.t}</b><span>${c.d}</span><em>${c.s?'Скоро':'Попробовать →'}</em></a>`).join('')}</div></div></section>
@@ -409,7 +409,7 @@ function home(){
   const ask=$('#askq');ask.oninput=()=>{const I=parseIntent(ask.value);const p=intentLabel(I);$('#intent').innerHTML=p.length?'Понял так: '+p.map(x=>`<b>${esc(x)}</b>`).join(' '):''};
   $('#askf').onsubmit=e=>{e.preventDefault();const I=parseIntent(ask.value);if(I.cat){presetFromIntent(I);location.hash='#c-'+I.cat}else openPal(ask.value)};
   lineDemo();
-  (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);const el=$('#hfeed');if(!el)return;el.innerHTML=FEED.filter(f=>hasPh(f.i)).slice(0,3).concat(FEED.filter(f=>!hasPh(f.i)).slice(0,3)).map(f=>`<a class="fi" style="grid-template-columns:minmax(0,1fr);margin:0" href="${href(f.c,f.i)}"><div class="fp" style="min-height:180px">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster" style="--h:${hue(f.b)}"><span class="pb">${esc(f.b)}</span></div>`}</div><div class="fb2" style="padding:0 16px 16px"><span class="k">${new Date(f.d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${esc(cname(f.c))}</span><h3>${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`).join('')})();
+  (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);const el=$('#hfeed');if(!el)return;el.innerHTML=FEED.filter(f=>hasPh(f.i)).slice(0,3).concat(FEED.filter(f=>!hasPh(f.i)).slice(0,3)).map(f=>`<a class="fi" style="grid-template-columns:minmax(0,1fr);margin:0" href="${href(f.c,f.i)}"><div class="fp" style="min-height:180px">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster neoph">${neo(f.c)}</div>`}</div><div class="fb2" style="padding:0 16px 16px"><span class="k">${new Date(f.d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${esc(cname(f.c))}</span><h3>${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`).join('')})();
 }
 const CUT={phones:'iphone17pro',cars:'temerario',motorcycles:'ducati899',gpus:'rtx50',smartwatches:'watchultra3',cpus:'threadripper','mobile-chips':'applem4',pdas:'treo'};
 const TOPB=['Apple','Samsung','Google','Xiaomi','Huawei','HONOR','OnePlus','OPPO','vivo','Sony','Nokia','Motorola','BlackBerry','Vertu','Nothing','Asus','Lenovo','Dell','HP','NVIDIA','AMD','Intel','Toyota','BMW','Mercedes-Benz','Tesla','Porsche','Ferrari','Lamborghini','Volkswagen','Honda','Ducati','Yamaha','Kawasaki','Boeing','Airbus','DJI','Caterpillar'];
@@ -629,7 +629,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
     let body='';const t=hasP?t0-1:t0;
     if(t===-1)body=posterHTML(brand,name,cat,P);
     else if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
-      :`<div class="sm"><div class="poster big" style="--h:${hue(brand)}"><span class="pb">${esc(brand)}</span><b class="nm">${esc(name)}</b><em>Фото готовится: ставим только снимки со свободной лицензией или из пресс-китов</em></div></div>`;
+      :`<div class="sm"><div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(name)}</b><em>Фото готовится — ставим только снимки со свободной лицензией</em></div></div>`;
     else if(t===3)body=`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Видео</h3><p>На сайте здесь будет встроенный официальный ролик и лучшие обзоры. В прототипе плеер YouTube недоступен, поэтому открываем подборку обзоров на YouTube.</p><a class="btn p" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">▶ Обзоры на YouTube</a></div></div></div>`;
     else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p><a class="btn p" href="#pro">Открыть в Pro</a></div></div></div>`;
     el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t0?'on':''}">${n}</button>`).join('')}</div>${body}`;
@@ -683,7 +683,7 @@ async function newsView(){
     $('#fw').innerHTML=WORDER.map(k=>`<button class="chip${w===k?' on':''}" data-fw="${k}">${esc(cname(k))}</button>`).join('');
     let list=FEED.filter(f=>(tab==='all'||f.c===tab)&&(!w||catWorld(f.c)===w)).slice(0,160);let mo='',html='';
     for(const f of list){const d=new Date(f.d+'T12:00:00'),m=d.toLocaleDateString('ru-RU',{month:'long',year:'numeric'});if(m!==mo){html+=`<div class="fmonth">${m[0].toUpperCase()+m.slice(1)}</div>`;mo=m}
-      html+=`<a class="fi" href="${href(f.c,f.i)}"><div class="fp">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster" style="--h:${hue(f.b)}"><span class="pb">${esc(f.b)}</span></div>`}</div><div class="fb2"><span class="k">${d.toLocaleDateString('ru-RU',{day:'numeric',month:'long'})} · ${esc(cname(f.c))}</span><h3>Вышел ${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`}
+      html+=`<a class="fi" href="${href(f.c,f.i)}"><div class="fp">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster neoph">${neo(f.c)}</div>`}</div><div class="fb2"><span class="k">${d.toLocaleDateString('ru-RU',{day:'numeric',month:'long'})} · ${esc(cname(f.c))}</span><h3>Вышел ${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`}
     $('#fl').innerHTML=html||'<p class="mute">Пока пусто.</p>';
     app.querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>{tab=b.dataset.ft;draw()});
     app.querySelectorAll('[data-fw]').forEach(b=>b.onclick=()=>{w=w===b.dataset.fw?null:b.dataset.fw;draw()})};
@@ -882,3 +882,10 @@ function initMode(){
   setTimeout(()=>getSearch(),2500);
 })();
 }
+
+/* шапка: вниз — скрыть, вверх — показать */
+(()=>{const h=document.querySelector('header.top');if(!h)return;let y0=scrollY,tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const y=scrollY,d=y-y0;
+if(y<80||d<-6)h.classList.remove('hide');else if(d>6&&!h.contains(document.activeElement)&&!document.querySelector('#mmenu:not([hidden]),.menu.open'))h.classList.add('hide');
+if(Math.abs(d)>6)y0=y;tick=false})},{passive:true});
+addEventListener('hashchange',()=>h.classList.remove('hide'))})();

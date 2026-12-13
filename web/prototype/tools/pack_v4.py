@@ -75,7 +75,7 @@ for cat, mid, year, rd, v in order:
     x = (t_idx % G) * T + (T - im.width) // 2; y = (t_idx // G) * T + (T - im.height) // 2
     atlas.paste(im, (x, y))
     cr = [[i.get("author", ""), i.get("license", ""), i.get("page", "")] for i in v["images"]]
-    ids[mid] = [a_idx, t_idx, 0, cr, -1, 0, [i.get("tag", "front") for i in v["images"]]]; top[cat].append(mid); t_idx += 1
+    ids[mid] = [a_idx, t_idx, 0, cr, -1, 0, [i.get("tag", "front") for i in v["images"]], 1 if v["images"][0].get("studio") else 0]; top[cat].append(mid); t_idx += 1
 if atlas: atlas.save(f"{out}/img/a{a_idx}.webp", "WEBP", quality=64, method=5)
 
 # полные снимки для витрины: по кругу из категорий, самые новые и проверенные

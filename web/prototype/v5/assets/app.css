@@ -649,3 +649,28 @@ html,body{overflow-x:clip}.hero5{overflow-x:clip}
 /* v5.5 фото карточек во всю площадь, без рамки и размытого ореола */
 .c3ph img.bg{display:none}
 .c3ph img.fg{object-fit:cover;object-position:50% 45%}
+/* шапка прячется при прокрутке вниз и возвращается при прокрутке вверх */
+header.top{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+header.top.hide{transform:translateY(calc(-100% - 8px))}
+/* единая заглушка без фото: неоновый рисунок категории */
+.poster.neoph{display:flex;align-items:center;justify-content:center;background:radial-gradient(70% 70% at 50% 60%,rgba(47,123,255,.22),transparent 70%),linear-gradient(160deg,#0D1120,#05060C)!important}
+.poster.neoph svg{width:62%;height:auto;max-height:92%;filter:drop-shadow(0 0 8px rgba(46,230,255,.45))}
+[data-fx="off"] .poster.neoph svg{filter:none}
+/* «Новинки и легенды» и витрины: фото во всю площадь */
+.spc img.bg{display:none}.spc img.fg{object-fit:cover;padding:0!important}
+/* вырезки на прозрачном фоне — целиком, фото — во всю площадь */
+.c3ph img.fg.cutimg,.spc img.fg.cutimg{object-fit:contain;padding:4% 6%!important}
+.fp img.cutimg,img.th.cutimg{object-fit:contain}
+.c3ph img.fg.cutimg,.spc img.fg.cutimg{object-fit:cover;padding:0!important}
+/* плитки с настоящим фото категории */
+.bt.hph img.hp{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:1;filter:saturate(1.05)}
+.bt.hph::after{background:linear-gradient(180deg,rgba(3,3,6,.05) 30%,rgba(3,3,6,.88) 92%)!important}
+.bt.hph:hover img.hp{transform:scale(1.05)}
+.bt .hcr{position:absolute;right:10px;top:12px;font-size:10px;color:#fffb;background:rgba(3,3,6,.5);padding:2px 8px;border-radius:99px;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* заглушки без фото: неон справа, текст слева внизу, без наложений */
+.poster.p5x .pgl{width:50%!important;right:4%!important;top:8%!important;left:auto!important;opacity:.95!important}
+.poster.p5x .pb{display:none}
+.poster.p5x b,.poster.p5x small{position:relative;z-index:1;text-shadow:0 2px 12px #000}
+.poster.neobig{background:radial-gradient(60% 60% at 70% 40%,rgba(47,123,255,.25),transparent 70%),linear-gradient(160deg,#0D1120,#05060C)!important;position:relative}
+.poster.neobig .pgl{position:absolute;right:6%;top:6%;width:52%;filter:drop-shadow(0 0 12px rgba(46,230,255,.5))}
+.poster.neobig .pgl svg{width:100%;height:auto}
