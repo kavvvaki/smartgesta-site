@@ -66,6 +66,7 @@ def main(path):
     mslugs = {(r[0], r[1], r[2]) for r in cur.execute("select category_id,brand_id,slug from model").fetchall()}
     linked = added = skipped = 0
     for q, it in items.items():
+        if it.get("cls") == "ship type": skipped += 1; continue
         c = cat_id.get(it["cat"]); label = it.get("en") or it.get("ru")
         if not c or not label or not it.get("mfr") or re.fullmatch(r"Q\d+", label): skipped += 1; continue
         if q in mq: linked += 1; continue
@@ -96,7 +97,8 @@ def main(path):
                        on conflict (source_id,external_key) do nothing""", (mid, src, q, f"https://www.wikidata.org/wiki/{q}"))
     cur.execute("insert into audit_log(actor,action,entity,entity_id,new) values('importer','wd_catalog','import',0,%s)",
                 (json.dumps(dict(added=added, linked=linked, skipped=skipped, new_brands=new_brands)),))
-    db.commit()
+    import os
+    (db.rollback if os.environ.get("DRY") else db.commit)()
     print(f"моделей добавлено {added}, связано {linked}, пропущено {skipped}, новых брендов {new_brands}")
 
 if __name__ == "__main__":
