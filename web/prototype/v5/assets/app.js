@@ -6,7 +6,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 let M=null, S=null, lang=store.get('sg-lang','ru');
 let cmp=store.get('sg-cmp2',[]), saved=store.get('sg-saved',[]);
 const CAT={}, DET={};
-const YEAR=2026;
+const YEAR=new Date().getFullYear();  /* «Новинка» — по текущему году, а не по зашитой константе */
 
 /* ---------- загрузка с прогрессом ---------- */
 let pending=0;
@@ -31,7 +31,9 @@ const WORLD={
  industrial:{c:'#F59E0B',c2:'#FF7A3D',ico:'excavators',d:'Стройка, сельское хозяйство, роботы'}};
 const BGW={mobile:'mobile',computing:'computers',transport:'transport',aviation:'aviation',marine:'water',electronics:'electronics',industrial:'industry'};
 const WORDER=['mobile','computing','transport','aviation','marine','electronics','industrial'];
-const LOWER=new Set(['weight_g','tdp_w','process_nm']);
+const LOWER=new Set(['weight_g','mass_kg','tdp_w','process_nm','consumption_l100km','co2_gkm','response_ms','noise_db','price_usd','msrp_usd','power_draw_w','fuel_consumption']);
+/* без «лучше/хуже»: габариты и прочие величины, где больше не значит лучше */
+const NEUTRAL=new Set(['length_mm','width_mm','height_mm','wheelbase_mm','depth_mm','thickness_mm','engine_cc','cylinders','seats','doors','capacity_people','year','display_ppi_x']);
 const BETTER={weight_g:['легче','тяжелее'],tdp_w:['экономнее','прожорливее'],process_nm:['тоньше','толще']};
 const GRP={display:'Экран',performance:'Производительность',memory:'Память',battery:'Батарея и зарядка',power:'Питание',body:'Корпус',software:'Программы',general:'Основное'};
 const GORD=['display','performance','memory','battery','power','body','software','general'];
@@ -164,7 +166,7 @@ function mcard(cat,row,C,from){
   const prev=line[li-1],next=line[li+1];
   const tags=[];if(row[R.y]>=YEAR)tags.push('<span class="tgb new">Новинка</span>');if(best&&best.p>=95)tags.push(`<span class="tgb top">Топ-${Math.max(1,100-best.p)}% · ${esc(sname(best.d).toLowerCase())}</span>`);if(next)tags.push(`<span class="tgb">Есть новее</span>`);
   const fromRow=from&&C?C.rows.find(r=>r[R.id]===from):null;
-  const delta=x=>{if(!fromRow)return'';const pv=fromRow[R.N+x.j];if(typeof pv!=='number'||pv===x.v)return'';const df=x.v-pv,good=LOWER.has(x.k)?df<0:df>0;return ` <i class="${good?'up':'dn'}">${df>0?'+':'−'}${esc(fmtVal(x.d,Math.abs(df)))}</i>`};
+  const delta=x=>{if(!fromRow)return'';const pv=fromRow[R.N+x.j];if(typeof pv!=='number'||pv===x.v)return'';const df=x.v-pv,good=LOWER.has(x.k)?df<0:df>0;return ` <i class="${NEUTRAL.has(x.k)?'nt':good?'up':'dn'}">${df>0?'+':'−'}${esc(fmtVal(x.d,Math.abs(df)))}</i>`};
   const ph=hasPh(id)
    ?`<img class="bg" data-ci="${id}" alt=""><img class="fg" data-ci="${id}" alt="${esc(brand+' '+row[R.n])}"><div class="segs" aria-hidden="true"></div>${credit(id)}`
    :`<div class="poster p5x" style="--h:${hue(brand)}"><span class="pgl">${neo(cat)}</span><span class="pb">${esc(brand)}</span>${show[0]?`<b>${esc(fmtVal(show[0].d,show[0].v))}</b><small>${esc(sname(show[0].d))}</small>`:`<b class="nm">${esc(row[R.n])}</b>`}<em>Фото подбирается</em></div>`;
@@ -366,7 +368,10 @@ function megaDraw(w){
   $('#mega').querySelectorAll('a').forEach(a=>a.onclick=()=>megaOpen(false));
 }
 $('#worldsBtn').onclick=()=>{const m=$('#mega');if(m.hidden){megaDraw('mobile');megaOpen(true)}else megaOpen(false)};
-document.addEventListener('click',e=>{if(!e.target.closest('#mega,#worldsBtn'))megaOpen(false)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-open-mega]')){const m=$('#mega');if(m.hidden){megaDraw('mobile');megaOpen(true)}else megaOpen(false);return}if(!e.target.closest('#mega,#worldsBtn'))megaOpen(false)});
+/* активная категория в полосе чипов */
+function chipsActive(){const h=location.hash||'#home';document.querySelectorAll('.ch8[href]').forEach(a=>{const t=a.getAttribute('href');a.classList.toggle('on',h===t||h.startsWith(t.replace('#c-','#m-')+'-'))})}
+addEventListener('hashchange',chipsActive);chipsActive();
 
 /* ---------- главная ---------- */
 function home(){
@@ -399,14 +404,14 @@ function home(){
   </div></div>
   <div class="stats5"><div><b>${fmtN(nModels)}</b><span>моделей техники</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(Object.keys(MD.ids).length)}</b><span>моделей с фото</span></div><div><b>${fmtN(tt.lines)}</b><span>линеек и поколений</span></div></div>
   </div>
-  <div class="mq5" aria-label="Бренды и категории"><div class="r1">${r1}${r1}</div><div class="r2">${r2}${r2}</div></div></section>
+  <div class="mq5" aria-label="Бренды и категории"><div class="r1">${r1}<span aria-hidden="true">${r1}</span></div><div class="r2">${r2}<span aria-hidden="true">${r2}</span></div></div></section>
   <section class="now7" aria-label="Главное сейчас"><div class="in"><div class="nh7"><h2>Главное сейчас</h2><span class="mute">новинки и флагманы по дате выхода</span><a href="#news">Вся лента →</a></div><div class="nr7" id="now7"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Вся техника</h2><p class="lead">Выберите раздел — внутри модели с 2020 года, бренды, фильтры и сравнение.</p></div><a href="#brands">Все бренды →</a></div>
   <div class="hm6">${homeMosaic(M,fmtN,esc)}</div><p class="ill6">Картинки разделов — иллюстрации, созданные по фото реальной техники. Фото конкретных моделей — на их страницах.</p></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="fl7" id="hfeed"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Что умеет Smartgesta</h2><p class="lead">Не магазин, а справочник с инструментами: найти, понять, сравнить и следить.</p></div></div>
   <div class="caps">${CAPS.filter(c=>!/источник/i.test(c.t)).map(c=>`<a class="cap" href="${c.h}"${c.ask?` data-ask="${esc(c.ask)}"`:''}><span class="capi">${c.i}</span><b>${c.t}</b><span>${c.d}</span><em>${c.s?'Скоро':'Попробовать →'}</em></a>`).join('')}</div></div></section>
-  <section class="sec"><div class="in"><div class="sh"><div><h2>Новинки и флагманы</h2><p class="lead">Наведи на фото — листай ракурсы. Стрелки внизу карточки переключают поколения прямо на месте.</p></div></div>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Новинки и флагманы</h2><p class="lead">Где есть несколько снимков — наведи на фото, чтобы листать. Стрелки внизу карточки переключают поколения прямо на месте.</p></div></div>
   <div class="chips" id="ntabs">${fcats.map((c,i)=>`<button class="chip${i?'':' on'}" data-nc="${c}">${esc(cname(c))}</button>`).join('')}</div><div class="rail cards" id="nrail" style="margin-top:16px"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Подбор под задачу</h2><p class="lead">Не знаешь модель — скажи, что важно. Взвесим характеристики и объясним выбор.</p></div><a href="#finder">Все сценарии →</a></div>
   <div class="tasks">${TASKS.map(x=>`<a class="task" href="#f-${x.id}"><b>${esc(x.t)}</b><span>${esc(x.d)}</span></a>`).join('')}</div></div></section>
@@ -586,7 +591,7 @@ function lineHTML(cat,C,rows,curId){
   const js=C.nums.map((k,j)=>j).filter(j=>rows.filter(r=>typeof r[R.N+j]==='number').length>=Math.min(3,rows.length)).slice(0,2);
   return `<div class="line">${rows.map((r,k)=>{const prev=rows[k-1];
     const ds=js.map(j=>{const d=defs.find(x=>x.key===C.nums[j]),v=r[R.N+j];if(typeof v!=='number')return'';const pv=prev?prev[R.N+j]:null;let delta='';
-      if(typeof pv==='number'&&pv!==v){const diff=v-pv,good=LOWER.has(d.key)?diff<0:diff>0;delta=` <span class="${good?'up':'dn'}">${diff>0?'+':'−'}${esc(fmtVal(d,Math.abs(diff)))}</span>`}
+      if(typeof pv==='number'&&pv!==v){const diff=v-pv,good=LOWER.has(d.key)?diff<0:diff>0;delta=` <span class="${NEUTRAL.has(d.key)?'nt':good?'up':'dn'}">${diff>0?'+':'−'}${esc(fmtVal(d,Math.abs(diff)))}</span>`}
       return `<div class="d">${esc(sname(d))}: <b>${esc(fmtVal(d,v))}</b>${delta}</div>`}).join('');
     return `<div class="ln${r[R.id]===curId?' cur':''}"><a class="lnp" href="${href(cat,r[R.id])}">${thumb(cat,r[R.id],bname(r[R.b]),r[R.n])}</a><a href="${href(cat,r[R.id])}">${esc(r[R.n])}</a><small>${r[R.y]||''}</small>${ds}</div>`}).join('')}</div>`;
 }
@@ -637,7 +642,7 @@ async function modelView(cat,id){
   const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)&&!['manufacturer','country','brand'].includes(d.key)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
   showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
-  $('#watch').onclick=()=>toast('Уведомления о цене — в Pro. Появятся вместе с магазинами');
+  $('#watch')&&($('#watch').disabled=true,$('#watch').title='Скоро: уведомления появятся вместе с магазинами');
   const vp=$('#vsprev');if(vp)vp.onclick=()=>{cmp=[{cat,id:prev[R.id],name:prev[R.n],brand},{cat,id,name:row[R.n],brand}];upd();location.hash='#compare'};
 }
 const CUTM={63044:'rtx50',18228:'iphone17pro',64613:'tourbillon',3051:'temerario',5358:'cybertruck',1628:'sf90',38969:'s26',18214:'iphone',63013:'rtx',46898:'watchultra3',48032:'mbp',48017:'mba',5360:'tesla',4604:'polestar',5470:'lc',6566:'s1000rr',6506:'gs'};
@@ -652,8 +657,8 @@ function showroom(cat,id,brand,name,imgs,P={}){
     if(t===-1)body=posterHTML(brand,name,cat,P);
     else if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
       :`<div class="sm"><div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(name)}</b><em>Фото готовится — ставим только снимки со свободной лицензией</em></div></div>`;
-    else if(t===3)body=`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Видео</h3><p>На сайте здесь будет встроенный официальный ролик и лучшие обзоры. В прототипе плеер YouTube недоступен, поэтому открываем подборку обзоров на YouTube.</p><a class="btn p" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">▶ Обзоры на YouTube</a></div></div></div>`;
-    else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p><a class="btn p" href="#pro">Открыть в Pro</a></div></div></div>`;
+    else if(t===3)body=`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Подтверждённого видео пока нет</h3><p>Здесь будет встроенный официальный ролик производителя для этой модели. Мы показываем только проверенные ролики точной модели — поиск YouTube за видео модели не выдаём.</p><a class="btn ghost" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">Поискать самому на YouTube ↗</a></div></div></div>`;
+    else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели — в разработке':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок. Пока функция не готова, и мы её не продаём.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p></div></div></div>`;
     el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t0?'on':''}">${n}</button>`).join('')}</div>${body}`;
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
     el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(hasP?1:0)});
@@ -820,7 +825,7 @@ function proView(){
   let yr=true;
   const P=[['Free',0,0,['Вся энциклопедия, поиск и подбор','Сравнение до 4 моделей','Официальные фото и видео','Где купить и сегодняшние цены']],['Pro',4.99,39,['Поворот моделей и HD-иллюстрации','История цен по странам','Уведомления о скидках и новинках','Без рекламы'],1],['Business',49,490,['Всё из Pro для команды','Выгрузки и API','Отчёты по рынку и ценам','Размещение для магазинов и дилеров']]];
   const draw=()=>{$('#plans').innerHTML=P.map(([n,mo,y,f,best])=>`<div class="plan${best?' best':''}"><h3>${n}</h3><div class="price">${mo?(yr?y+' $':String(mo).replace('.',',')+' $'):'0 $'}<small> ${mo?(yr?'в год':'в месяц'):'навсегда'}</small></div>${mo&&yr?`<small>Выгода ${Math.round((1-y/(mo*12))*100)}% против помесячной оплаты</small>`:''}<ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn ${best?'p':''}" data-buy="1">${mo?'Оформить':'Пользоваться'}</button></div>`).join('');
-   app.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>toast('Оплата подключается через Paddle после запуска сайта'))};
+   app.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>toast('Демо: оплата ещё не подключена — цены показаны для ознакомления'))};
   app.innerHTML=`<section class="hero"><div class="in"><div style="padding:36px 0 44px" class="sh"><div><h1 style="font-size:clamp(28px,4vw,48px)">Smartgesta Pro</h1><p class="sub" style="color:#c9cff3;margin:8px 0 0;max-width:640px">Энциклопедия бесплатна для всех. Платно только то, что делаем мы сами.</p></div><div class="seg" style="background:#ffffff12;border-color:#ffffff30"><button id="pm" style="color:#fff">Помесячно</button><button id="py" class="on" style="color:#fff">Годовой</button></div></div></div></section><div class="in"><div class="plans" id="plans"></div></div>`;
   draw();$('#pm').onclick=()=>{yr=false;$('#pm').classList.add('on');$('#py').classList.remove('on');draw()};$('#py').onclick=()=>{yr=true;$('#py').classList.add('on');$('#pm').classList.remove('on');draw()};
 }
@@ -855,9 +860,9 @@ const FTH=[{t:'Galaxy S26 на Exynos 2600: греется ли в играх?',
  {t:'Почему A350 тише в салоне, чем старые широкофюзеляжные',s:'Авиация и флот',m:['Airbus A350','#c-aircraft'],a:'avgeek',r:23,v:89,ok:0,f:0}];
 function forumView(){
   const pro=store.get('sg-pro',false);
-  app.innerHTML=`<section class="sec fsec"><div class="in"><div class="sh"><div><div class="eyebrow mono" style="color:var(--cy)">◆ ФОРУМ · DEMO</div><h2>Форум Smartgesta</h2><p class="lead">Обсуждайте технику, задавайте вопросы, делитесь опытом. Каждая ветка привязана к паспорту модели — цифры всегда под рукой.</p></div><a class="btn p" href="#forum">Новая тема</a></div>
+  app.innerHTML=`<section class="sec fsec"><div class="in"><div class="sh"><div><div class="eyebrow mono" style="color:var(--cy)">◆ ФОРУМ · DEMO</div><h2>Форум Smartgesta</h2><p class="lead">Обсуждайте технику, задавайте вопросы, делитесь опытом. Каждая ветка привязана к паспорту модели — цифры всегда под рукой.</p></div><button class="btn p" disabled title="Форум откроется после запуска аккаунтов">Новая тема · скоро</button></div>
   <div class="fsecs">${FSEC.map(([n,k,c,col])=>`<a class="fs" href="#forum" style="--a:${col}"><b>${esc(n)}</b><span class="mono">${fmtN(c)} тем</span></a>`).join('')}</div>
-  <div class="fwrap"><div class="flist">${FTH.map(t=>`<article class="ft"><div class="fv"><button aria-label="Полезно">▲</button><b>${t.v}</b></div><div class="fb2"><div class="fmeta"><span>${esc(t.s)}</span>${t.ok?'<span class="fok">✓ Есть решение</span>':''}<a class="fmod" href="${t.m[1]}">${esc(t.m[0])}</a></div><h3><a href="#forum">${esc(t.t)}</a></h3>${t.ai?`<p class="fai"><b>Кратко от ИИ:</b> ${esc(t.ai)}</p>`:''}<div class="fmeta2"><span>@${esc(t.a)}</span><span>${t.r} ответов</span>${t.f?`<span class="ffile">${pro?'📎':'🔒'} ${t.f} влож. ${pro?'':'· доступно в Pro'}</span>`:''}</div></div></article>`).join('')}</div>
+  <div class="fwrap"><div class="flist">${FTH.map(t=>`<article class="ft"><div class="fv"><button aria-label="Полезно" disabled title="Голосование появится вместе с аккаунтами">▲</button><b>${t.v}</b></div><div class="fb2"><div class="fmeta"><span>${esc(t.s)}</span>${t.ok?'<span class="fok">✓ Есть решение</span>':''}<a class="fmod" href="${t.m[1]}">${esc(t.m[0])}</a></div><h3><a href="#forum">${esc(t.t)}</a></h3>${t.ai?`<p class="fai"><b>Кратко от ИИ:</b> ${esc(t.ai)}</p>`:''}<div class="fmeta2"><span>@${esc(t.a)}</span><span>${t.r} ответов</span>${t.f?`<span class="ffile">${pro?'📎':'🔒'} ${t.f} влож. ${pro?'':'· доступно в Pro'}</span>`:''}</div></div></article>`).join('')}</div>
   <aside class="fside"><div class="glass fbox"><h3>Чем этот форум удобнее</h3><ul><li>Ветка связана с моделью: характеристики, сравнение и поколения в один клик</li><li>Режим «вопрос — ответ»: лучший ответ поднимается наверх и помечается решением</li><li>Краткий итог длинной ветки от ИИ — не нужно читать 30 страниц</li><li>Поиск по веткам с фильтрами по модели, бренду и году</li><li>Репутация по темам: видно, кто реально разбирается в машинах, а кто в смартфонах</li><li>Автоперевод: пишите на своём языке, читают на своём</li></ul></div>
   <div class="glass fbox"><h3>Файлы</h3><p>Писать и читать может каждый. Прикреплять и открывать файлы (фото, сметы, мануалы, прошивки) — по подписке <a href="#pro">Smartgesta Pro</a>.</p></div></aside></div></div></section>`;
 }
