@@ -31,7 +31,7 @@ jobs:
           {"id": "$KAGGLE_USERNAME/smartgesta-gen", "title": "smartgesta-gen", "code_file": "gen.py", "language": "python", "kernel_type": "script",
            "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
           JSON
-          kaggle kernels push -p k
+          kaggle kernels push -p k --accelerator NvidiaTeslaT4
       - name: collect
         if: github.event.inputs.action == 'collect'
         run: |
