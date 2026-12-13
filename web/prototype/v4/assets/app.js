@@ -1,0 +1,811 @@
+{
+/* Smartgesta — прототип 2.0. Данные: data/meta.json, data/search.json, data/c/<cat>.json, data/d/<cat>-<n>.json */
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let M=null, S=null, lang=store.get('sg-lang','ru');
+let cmp=store.get('sg-cmp2',[]), saved=store.get('sg-saved',[]);
+const CAT={}, DET={};
+const YEAR=2026;
+
+/* ---------- загрузка с прогрессом ---------- */
+let pending=0;
+function bar(on){pending+=on?1:-1;const b=$('#bar');b.style.width=pending>0?'70%':'100%';if(pending<=0)setTimeout(()=>{if(pending<=0)b.style.width='0'},300)}
+async function getJSON(u){bar(true);try{
+  if(u.startsWith('data/')){const r=await fetch(u.replace(/\.json$/,'.txt'));if(!r.ok)throw new Error(u);const b=Uint8Array.from(atob((await r.text()).trim()),c=>c.charCodeAt(0));
+    const st=new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'));return JSON.parse(await new Response(st).text())}
+  const r=await fetch(u);if(!r.ok)throw new Error(u);return await r.json()}finally{bar(false)}}
+const getCat=async c=>CAT[c]||(CAT[c]=await getJSON(`data/c/${c}.json`));
+const getShard=async(c,n)=>DET[c]||(DET[c]=await getJSON(`data/d/${c}.json`));
+let sP=null;const getSearch=()=>sP||(sP=getJSON('data/search.json').then(d=>{S=d;d.rows.forEach(r=>r[6]=norm(d.brands[r[2]]+' '+r[3]));return d}));
+
+/* ---------- справочники ---------- */
+const WORLD={
+ mobile:{c:'#3B6BFF',c2:'#2EE6FF',ico:'phones',d:'Смартфоны, планшеты, часы и всё, что носят с собой'},
+ computing:{c:'#7B5CFF',c2:'#C05CFF',ico:'laptops',d:'Ноутбуки, процессоры, видеокарты и мониторы'},
+ transport:{c:'#FF7A3D',c2:'#FF3D6E',ico:'cars',d:'Автомобили, мотоциклы, грузовики и автобусы'},
+ aviation:{c:'#14B8E6',c2:'#3B6BFF',ico:'aircraft',d:'Самолёты, вертолёты, дроны и двигатели'},
+ marine:{c:'#0EA5A4',c2:'#2EE6FF',ico:'boats-yachts',d:'Яхты, катера и суда'},
+ electronics:{c:'#E0459B',c2:'#FF7A3D',ico:'cameras',d:'Камеры, наушники, телевизоры'},
+ appliances:{c:'#10B981',c2:'#2EE6FF',ico:'home-appliances',d:'Бытовая техника для дома'},
+ industrial:{c:'#F59E0B',c2:'#FF7A3D',ico:'excavators',d:'Стройка, сельское хозяйство, роботы'}};
+const WORDER=['mobile','computing','transport','aviation','marine','electronics','industrial'];
+const LOWER=new Set(['weight_g','tdp_w','process_nm']);
+const BETTER={weight_g:['легче','тяжелее'],tdp_w:['экономнее','прожорливее'],process_nm:['тоньше','толще']};
+const GRP={display:'Экран',performance:'Производительность',memory:'Память',battery:'Батарея и зарядка',power:'Питание',body:'Корпус',software:'Программы',general:'Основное'};
+const GORD=['display','performance','memory','battery','power','body','software','general'];
+const GEN={phones:'телефонов',tablets:'планшетов',smartwatches:'часов',laptops:'ноутбуков',cpus:'процессоров',gpus:'видеокарт','mobile-chips':'мобильных чипов',monitors:'мониторов',cars:'автомобилей',motorcycles:'мотоциклов',trucks:'грузовиков'};
+const gen=c=>GEN[c]||'моделей';
+const LANGS=[['ru','Русский'],['en','English'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['nl','Nederlands'],['pl','Polski'],['uk','Українська'],['kk','Қазақша'],['uz','Oʻzbekcha'],['az','Azərbaycan'],['ky','Кыргызча'],['tr','Türkçe'],['ar','العربية'],['he','עברית'],['fa','فارسی'],['ur','اردو'],['hi','हिन्दी'],['bn','বাংলা'],['ta','தமிழ்'],['te','తెలుగు'],['mr','मराठी'],['zh','中文(简体)'],['zh-TW','中文(繁體)'],['ja','日本語'],['ko','한국어'],['vi','Tiếng Việt'],['th','ไทย'],['id','Bahasa Indonesia'],['ms','Bahasa Melayu'],['fil','Filipino'],['sv','Svenska'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['cs','Čeština'],['sk','Slovenčina'],['hu','Magyar'],['ro','Română'],['bg','Български'],['sr','Српски'],['hr','Hrvatski'],['el','Ελληνικά'],['lt','Lietuvių'],['lv','Latviešu'],['et','Eesti'],['ka','ქართული'],['hy','Հայերեն'],['sw','Kiswahili']];
+const RTL=['ar','he','fa','ur'];
+const T={en:{worlds:'Worlds of tech',searchPh:'Model, brand or task',finder:'Finder',new:'New',compare:'Compare'}};
+const t=(k,ru)=>(T[lang]&&T[lang][k])||ru;
+const catM=s=>M.categories.find(c=>c.slug===s);
+const cname=s=>{const c=catM(s);return c?(lang==='ru'&&c.ru?c.ru:c.en):s};
+const fmtN=n=>Number(n).toLocaleString(lang==='ru'?'ru-RU':'en-US');
+const norm=s=>String(s).toLowerCase().replace(/ё/g,'е').replace(/[^\p{L}\p{N}+]+/gu,' ').trim();
+const toast=m=>{const e=$('#toast');e.textContent=m;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2800)};
+const hue=s=>{let h=0;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))%360;return h};
+
+function fmtVal(def,v){
+  if(v===undefined||v===null||v==='') return '';
+  if(def.type==='date'&&typeof v==='string'){const d=new Date(v+'T12:00:00');if(isNaN(d))return v;return /-01-01$/.test(v)?String(d.getFullYear()):d.toLocaleDateString(lang==='ru'?'ru-RU':'en-US',{year:'numeric',month:'long',day:'numeric'})}
+  const u=def.unit||'';
+  const one=x=>{if(typeof x!=='number')return String(x);
+    if(u==='GB'&&x>=1024)return fmtN(+(x/1024).toFixed(1))+' ТБ';
+    if(u==='GB'&&x<1)return fmtN(Math.round(x*1024))+' МБ';
+    if(u==='GB')return fmtN(+x.toFixed(1))+' ГБ';
+    if(u==='g'&&x>=1000)return fmtN(+(x/1000).toFixed(2))+' кг';
+    if(u==='in')return fmtN(+x.toFixed(2))+'″';
+    if(u==='kg'&&x>=10000)return fmtN(+(x/1000).toFixed(1))+' т';if(u==='mm'&&x>=10000)return fmtN(+(x/1000).toFixed(2))+' м';
+    const U={g:'г',mAh:'mAh',W:'Вт',GHz:'ГГц',MHz:'МГц',MB:'МБ',Hz:'Гц',nm:'нм',kW:'кВт','km/h':'км/ч',kg:'кг',mm:'мм',m:'м',km:'км'}[u]??u;
+    if(u==='kW')return fmtN(+x.toFixed(0))+' кВт ('+fmtN(Math.round(x*1.36))+' л.с.)';
+    return fmtN(+x.toFixed(2))+(U?' '+U:'')};
+  if(Array.isArray(v))return v.map(one).join(' / ');
+  return one(v);
+}
+const sname=d=>lang==='ru'&&d.ru?d.ru:d.en;
+
+/* ---------- иллюстрации (наша графика, не фото) ---------- */
+function illo(cat,seed){
+  const h=hue(seed||cat),id='g'+Math.random().toString(36).slice(2,8);
+  const g=`<defs><linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h} 85% 62%)"/><stop offset="1" stop-color="hsl(${(h+50)%360} 80% 38%)"/></linearGradient><linearGradient id="${id}m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9ecf8"/><stop offset="1" stop-color="#9aa3c7"/></linearGradient></defs>`;
+  const G=`url(#${id})`,D='#0d1130',L='#3a4380';
+  const A={
+   phones:`<rect x="66" y="8" width="68" height="136" rx="16" fill="${G}"/><rect x="66" y="8" width="68" height="136" rx="16" fill="none" stroke="#ffffff55" stroke-width="1.5"/><rect x="73" y="16" width="30" height="40" rx="11" fill="${D}" opacity=".9"/><circle cx="88" cy="27" r="6" fill="#1d2350" stroke="#5a64a8" stroke-width="2"/><circle cx="88" cy="45" r="6" fill="#1d2350" stroke="#5a64a8" stroke-width="2"/><path d="M118 20v112" stroke="#ffffff33" stroke-width="4" stroke-linecap="round"/>`,
+   tablets:`<rect x="26" y="20" width="148" height="110" rx="14" fill="${D}" stroke="${L}" stroke-width="2"/><rect x="33" y="27" width="134" height="96" rx="8" fill="${G}"/><path d="M40 112 L90 40" stroke="#ffffff22" stroke-width="18"/>`,
+   smartwatches:`<rect x="82" y="2" width="36" height="146" rx="12" fill="#1f2657"/><rect x="64" y="38" width="72" height="74" rx="22" fill="${D}" stroke="${L}" stroke-width="2"/><rect x="71" y="45" width="58" height="60" rx="16" fill="${G}"/><rect x="136" y="64" width="7" height="18" rx="3" fill="#5a64a8"/><text x="100" y="82" text-anchor="middle" font-family="Onest,sans-serif" font-size="16" font-weight="700" fill="#fff">10:09</text>`,
+   laptops:`<rect x="38" y="16" width="124" height="84" rx="7" fill="${D}" stroke="${L}" stroke-width="2"/><rect x="44" y="22" width="112" height="72" rx="3" fill="${G}"/><path d="M20 102H180L190 116Q191 121 185 121H15Q9 121 10 116Z" fill="url(#${id}m)"/><rect x="86" y="102" width="28" height="4" rx="2" fill="#7a83ad"/>`,
+   monitors:`<rect x="20" y="12" width="160" height="100" rx="7" fill="${D}" stroke="${L}" stroke-width="2"/><rect x="26" y="18" width="148" height="86" rx="3" fill="${G}"/><path d="M90 112h20l6 22H84z" fill="url(#${id}m)"/><rect x="66" y="132" width="68" height="7" rx="3.5" fill="url(#${id}m)"/>`,
+   cpus:`${Array.from({length:9},(_,i)=>`<rect x="${46+i*12}" y="18" width="4" height="10" fill="#c8a24a"/><rect x="${46+i*12}" y="122" width="4" height="10" fill="#c8a24a"/>`).join('')}<rect x="38" y="26" width="124" height="98" rx="10" fill="#1c6b3a"/><rect x="52" y="34" width="96" height="82" rx="8" fill="url(#${id}m)"/><rect x="52" y="34" width="96" height="82" rx="8" fill="${G}" opacity=".35"/><text x="100" y="82" text-anchor="middle" font-family="Unbounded,Onest,sans-serif" font-size="13" font-weight="600" fill="#1b2150">${esc(String(seed||'').split(' ')[0].slice(0,9).toUpperCase())}</text>`,
+   'mobile-chips':`<rect x="52" y="26" width="96" height="96" rx="20" fill="${D}" stroke="${G}" stroke-width="4"/>${[0,1,2].map(i=>[0,1,2].map(j=>`<rect x="${68+i*22}" y="${42+j*22}" width="18" height="18" rx="4" fill="${G}" opacity="${.5+((i+j)%3)*.25}"/>`).join('')).join('')}`,
+   gpus:`<rect x="10" y="40" width="180" height="70" rx="12" fill="${D}" stroke="${L}" stroke-width="2"/><rect x="10" y="40" width="180" height="8" rx="4" fill="${G}"/>${[62,138].map(x=>`<circle cx="${x}" cy="77" r="27" fill="#161c45" stroke="#4a54a0" stroke-width="2"/>${[0,1,2,3,4,5,6].map(k=>`<path d="M${x} 77 L${x+24*Math.cos(k*0.9)} ${77+24*Math.sin(k*0.9)}" stroke="${G}" stroke-width="5" stroke-linecap="round"/>`).join('')}<circle cx="${x}" cy="77" r="7" fill="#0b0f2e"/>`).join('')}<rect x="40" y="110" width="80" height="8" fill="#c8a24a"/>`,
+   cars:`<path d="M14 104 L18 86 Q22 76 38 73 L66 68 Q84 50 106 48 L134 48 Q150 50 164 66 L180 70 Q190 73 190 86 L190 104 Z" fill="${G}"/><path d="M76 68 Q90 56 106 55 L130 55 Q142 56 152 68 Z" fill="${D}" opacity=".75"/><path d="M114 55v13" stroke="${G}" stroke-width="3"/><circle cx="56" cy="104" r="18" fill="${D}"/><circle cx="56" cy="104" r="8" fill="#9aa3c7"/><circle cx="154" cy="104" r="18" fill="${D}"/><circle cx="154" cy="104" r="8" fill="#9aa3c7"/><rect x="176" y="80" width="10" height="6" rx="3" fill="#fff" opacity=".8"/>`,
+   motorcycles:`<circle cx="48" cy="104" r="26" fill="none" stroke="${D}" stroke-width="9"/><circle cx="154" cy="104" r="26" fill="none" stroke="${D}" stroke-width="9"/><path d="M48 104 L82 64 L128 64 L154 104 M128 64 L136 44 L152 42" fill="none" stroke="${G}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 64 Q96 46 122 56 L128 64 Z" fill="${G}"/><rect x="74" y="70" width="40" height="22" rx="6" fill="${D}"/>`,
+   trucks:`<rect x="10" y="30" width="122" height="76" rx="6" fill="${G}"/><path d="M134 50h30l24 28v28h-54z" fill="${D}"/><path d="M142 56h20l16 20h-36z" fill="#9aa3c7" opacity=".7"/>${[38,74,162].map(x=>`<circle cx="${x}" cy="110" r="15" fill="${D}"/><circle cx="${x}" cy="110" r="6" fill="#9aa3c7"/>`).join('')}`,
+   aircraft:`<path d="M100 14 Q108 14 108 30 L108 66 L178 98 L178 108 L108 90 L108 120 L126 132 L126 140 L100 134 L74 140 L74 132 L92 120 L92 90 L22 108 L22 98 L92 66 L92 30 Q92 14 100 14Z" fill="${G}"/>`,
+  };
+  const al={vans:'trucks',buses:'trucks','mopeds-scooters':'motorcycles','e-bikes':'motorcycles',tvs:'monitors',desktops:'monitors',servers:'cpus','pc-components':'cpus',networking:'mobile-chips','e-readers':'tablets','fitness-trackers':'smartwatches',helicopters:'aircraft','aircraft-engines':'aircraft',drones:'aircraft'};
+  return g+(A[cat]||A[al[cat]]||`<rect x="50" y="25" width="100" height="100" rx="24" fill="${G}"/><path d="M50 60h100M85 25v100" stroke="#ffffff33" stroke-width="3"/>`);
+}
+const pic=(cat,seed,cls='')=>`<svg viewBox="0 0 200 150" class="${cls}" role="img" aria-label="Иллюстрация категории">${illo(cat,seed)}</svg>`;
+function icon(key,s=22,col='#fff'){
+  const P={phones:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',laptops:'<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19h20"/>',cars:'<path d="M3 16v-4l2-5h12l3 5v4z"/><circle cx="7.5" cy="16.5" r="2"/><circle cx="16.5" cy="16.5" r="2"/>',aircraft:'<path d="M12 2v7L3 14v2l9-3v5l-3 2v1.5l3-1 3 1V20l-3-2v-5l9 3v-2l-9-5z"/>','boats-yachts':'<path d="M3 17h18l-3 4H6zM12 3v12M12 4l7 10h-7"/>',cameras:'<rect x="3" y="7" width="18" height="12" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M8 7l1.5-3h5L16 7"/>','home-appliances':'<rect x="5" y="2" width="14" height="20" rx="2"/><circle cx="12" cy="13" r="4"/><path d="M8 5h3"/>',excavators:'<path d="M2 18h12v-5H7l-2 3H2zM10 13V8l7-5 4 7-3 2"/><circle cx="5" cy="20" r="1.5"/><circle cx="12" cy="20" r="1.5"/>'};
+  return `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="${col}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[key]||P.phones}</svg>`;
+}
+
+/* ---------- модели: строки категорий ---------- */
+// строка категории: [id, brandIx, name, year, ready, stem, shard, facet, ...nums]
+const R={id:0,b:1,n:2,y:3,ok:4,st:5,sh:6,f:7,N:8};
+const href=(cat,id)=>`#m-${cat}-${id}`;
+const bname=i=>M.brands[i];
+function keyChips(cat,row,C){
+  const defs=M.specs[cat]||[];
+  return C.nums.map((k,j)=>[k,row[R.N+j]]).filter(([k,v])=>v!==null&&v!==undefined).slice(0,3).map(([k,v])=>`<span>${esc(fmtVal(defs.find(d=>d.key===k),v))}</span>`).join('');
+}
+/* ---------- фото (Wikimedia Commons) ---------- */
+// data/media.json: {ids:{id:[atlas, tile, nFull, [[author,license,page],...]]}, top:{cat:[ids]}, t:tileSize, g:gridSize}
+let MD={ids:{},top:{},t:320,g:6};const ATL={},TILE={};
+const hasPh=id=>!!MD.ids[id];
+const goodPh=c=>{const t=MD.top[c]||[];return t.filter(id=>MD.ids[id][2]>=3).concat(t.filter(id=>MD.ids[id][2]<3))};
+const atlas=n=>ATL[n]||(ATL[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/img/a${n}.webp`}));
+async function cardSrc(id){const m=MD.ids[id];if(!m)return null;if(TILE[id])return TILE[id];
+  const im=await atlas(m[0]),t=MD.t,g=MD.g,cv=document.createElement('canvas');cv.width=cv.height=t;
+  cv.getContext('2d').drawImage(im,(m[1]%g)*t,Math.floor(m[1]/g)*t,t,t,0,0,t,t);return TILE[id]=cv.toDataURL('image/webp',0.92)}
+const STR={},FULL={};
+const strip=n=>STR[n]||(STR[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/full/s${n}.webp`}));
+async function fullSrcs(id){const m=MD.ids[id];if(!m)return[];if(FULL[id])return FULL[id];
+  if(m[2]>0&&m[4]>=0){const im=await strip(m[4]),W=MD.fw,H=MD.fh;return FULL[id]=Array.from({length:m[2]},(_,i)=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,(m[5]+i)*H,W,H,0,0,W,H);return cv.toDataURL('image/webp',0.9)})}
+  const c=await cardSrc(id);return c?[c]:[]}
+const credit=(id,i=0)=>{const m=MD.ids[id];if(!m)return'';const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
+const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok')}})}),{rootMargin:'400px'});
+new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;(n.matches?.('[data-ci]')?[n]:[]).concat([...n.querySelectorAll('[data-ci]')]).forEach(el=>{if(!el.src)lazy.observe(el)})}))).observe(document.body,{childList:true,subtree:true});
+// маленькая картинка для поиска, подбора, сравнения
+const thumb=(cat,id,brand,name)=>hasPh(id)?`<img class="th" data-ci="${id}" alt="${esc(brand+' '+name)}">`:`<span class="th poster" style="--h:${hue(brand)}"><b>${esc(String(brand).slice(0,1))}</b></span>`;
+
+/* ---------- карточка 3.0 ---------- */
+const ERA={};
+function eraSorted(cat,C,y,j){const k=cat+'|'+(y||0)+'|'+j;if(ERA[k])return ERA[k];const rows=eraRows(C,y);return ERA[k]=rows.map(x=>x[R.N+j]).filter(x=>typeof x==='number').sort((a,b)=>a-b)}
+function pctFast(arr,v,key){if(arr.length<15||typeof v!=='number')return null;let lo=0,hi=arr.length;while(lo<hi){const m=(lo+hi)>>1;if(arr[m]<v)lo=m+1;else hi=m}let lt=lo;lo=0;hi=arr.length;while(lo<hi){const m=(lo+hi)>>1;if(arr[m]<=v)lo=m+1;else hi=m}const le=lo;return Math.round((LOWER.has(key)?1-le/arr.length:lt/arr.length)*100)}
+function lineOf(C,row){
+  if(row[R.st]<0)return[row];
+  const rs=C.rows.filter(r=>r[R.b]===row[R.b]&&r[R.st]===row[R.st]);
+  rs.sort((a,b)=>lineNum(a[R.n])-lineNum(b[R.n])||(a[R.y]||0)-(b[R.y]||0)||(b[R.id]===row[R.id])-(a[R.id]===row[R.id])||a[R.n].length-b[R.n].length);
+  const seen=new Set();return rs.filter(r=>{const k=r[R.n].toLowerCase().replace(/\s+(5g|4g|lte)$/,'');if(seen.has(k)&&r[R.id]!==row[R.id])return false;seen.add(k);return true});
+}
+function cardStats(cat,C,row){
+  const defs=M.specs[cat]||[];
+  return C.nums.map((k,j)=>{const d=defs.find(x=>x.key===k),v=row[R.N+j];if(typeof v!=='number')return null;return {k,j,d,v,p:pctFast(eraSorted(cat,C,row[R.y],j),v,k)}}).filter(Boolean)
+   .sort((a,b)=>(b.d.key_?1:0)-(a.d.key_?1:0));
+}
+function mcard(cat,row,C,from){
+  const id=row[R.id],brand=bname(row[R.b]),inC=cmp.some(x=>x.id===id),inS=saved.some(x=>x.id===id);
+  const st=C?cardStats(cat,C,row):[];const show=st.slice(0,3);
+  const best=[...st].filter(x=>x.p!==null).sort((a,b)=>b.p-a.p)[0];
+  const line=C?lineOf(C,row):[row];const li=line.findIndex(r=>r[R.id]===id);
+  const prev=line[li-1],next=line[li+1];
+  const tags=[];if(row[R.y]>=YEAR)tags.push('<span class="tgb new">Новинка</span>');if(best&&best.p>=95)tags.push(`<span class="tgb top">Топ-${Math.max(1,100-best.p)}% · ${esc(sname(best.d).toLowerCase())}</span>`);if(next)tags.push(`<span class="tgb">Есть новее</span>`);
+  const fromRow=from&&C?C.rows.find(r=>r[R.id]===from):null;
+  const delta=x=>{if(!fromRow)return'';const pv=fromRow[R.N+x.j];if(typeof pv!=='number'||pv===x.v)return'';const df=x.v-pv,good=LOWER.has(x.k)?df<0:df>0;return ` <i class="${good?'up':'dn'}">${df>0?'+':'−'}${esc(fmtVal(x.d,Math.abs(df)))}</i>`};
+  const ph=hasPh(id)
+   ?`<img class="bg" data-ci="${id}" alt=""><img class="fg" data-ci="${id}" alt="${esc(brand+' '+row[R.n])}"><div class="segs" aria-hidden="true"></div>${credit(id)}`
+   :`<div class="poster" style="--h:${hue(brand)}"><span class="pb">${esc(brand)}</span>${show[0]?`<b>${esc(fmtVal(show[0].d,show[0].v))}</b><small>${esc(sname(show[0].d))}</small>`:`<b class="nm">${esc(row[R.n])}</b>`}<em>Фото готовится</em></div>`;
+  return `<article class="c3" data-cat="${cat}" data-id="${id}">
+  <div class="c3ph${hasPh(id)?' hasph':''}" data-scrub="${id}">${ph}
+   <div class="tags">${tags.slice(0,2).join('')}</div>
+   <div class="acts2"><button class="ib${inS?' on':''}" data-save="${cat}|${id}" aria-label="В мой список" title="В мой список">♥</button>${row[R.ok]?`<button class="ib${inC?' on':''}" data-cmp="${cat}|${id}" aria-label="К сравнению" title="К сравнению">${inC?'✓':'⇄'}</button>`:''}</div>
+   <button class="qv" data-qv="${cat}|${id}">Быстрый просмотр</button>
+  </div>
+  <div class="c3bd">
+   <div class="meta">${esc(brand)}${row[R.y]?' · '+row[R.y]:''}</div>
+   <h3><a href="${href(cat,id)}">${esc(row[R.n])}</a></h3>
+   ${row[R.ok]?(best&&best.p>=60?`<p class="verdict">${esc(sname(best.d))}: ${LOWER.has(best.k)?(BETTER[best.k]||['лучше'])[0]:'больше'}, чем у ${best.p}% ровесников</p>`:'<p class="verdict mute">Сбалансированная модель своего года</p>'):'<p class="verdict mute">Характеристики загружаются</p>'}
+   ${show.length?`<div class="cst">${show.map(x=>`<div class="st"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}${delta(x)}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div>`:''}</div>`).join('')}</div>`:''}
+   ${line.length>1?`<div class="gen"><button data-gen="${prev?prev[R.id]:''}" ${prev?'':'disabled'} aria-label="Предыдущее поколение">‹<span>${prev?esc(prev[R.n]):''}</span></button><small>${li+1} из ${line.length} в линейке</small><button data-gen="${next?next[R.id]:''}" ${next?'':'disabled'} aria-label="Следующее поколение"><span>${next?esc(next[R.n]):''}</span>›</button></div>`:''}
+  </div></article>`;
+}
+// переключение поколений прямо в карточке
+document.addEventListener('click',async e=>{
+  const g=e.target.closest('[data-gen]');if(g&&g.dataset.gen){e.preventDefault();const a=g.closest('.c3'),cat=a.dataset.cat,C=await getCat(cat),row=C.rows.find(r=>r[R.id]===+g.dataset.gen);if(row){a.outerHTML=mcard(cat,row,C,+a.dataset.id)}return}
+  const q=e.target.closest('[data-qv]');if(q){e.preventDefault();const[c,i]=q.dataset.qv.split('|');quickView(c,+i);return}
+  const z=e.target.closest('[data-zoom]');if(z){e.preventDefault();const[i,k]=z.dataset.zoom.split('|');lightbox(+i,+k||0)}
+});
+// листание фото движением мыши или касанием
+let scrubLoaded={};
+document.addEventListener('pointerover',async e=>{const p=e.target.closest('.c3ph.hasph');if(!p)return;const id=+p.dataset.scrub;if(scrubLoaded[id])return;scrubLoaded[id]=1;const s=await fullSrcs(id);p._imgs=s;const sg=p.querySelector('.segs');if(sg&&s.length>1)sg.innerHTML=s.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')});
+function scrubTo(p,i){const s=p._imgs;if(!s||s.length<2)return;i=(i+s.length)%s.length;if(p._i===i)return;p._i=i;p.querySelector('.fg').src=s[i];p.querySelectorAll('.segs i').forEach((x,k)=>x.classList.toggle('on',k===i));const id=+p.dataset.scrub,cr=p.querySelector('.cr');if(cr){const t=document.createElement('div');t.innerHTML=credit(id,i);cr.replaceWith(t.firstChild)}}
+document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const p=e.target.closest('.c3ph.hasph');if(!p||!p._imgs)return;const r=p.getBoundingClientRect();scrubTo(p,Math.min(p._imgs.length-1,Math.floor((e.clientX-r.left)/r.width*p._imgs.length)))});
+document.addEventListener('click',e=>{const p=e.target.closest('.c3ph.hasph');if(!p||e.target.closest('button,a'))return;if(p._imgs&&p._imgs.length>1)scrubTo(p,(p._i||0)+1);else{const a=p.closest('.c3');quickView(a.dataset.cat,+a.dataset.id)}});
+
+/* ---------- быстрый просмотр и лайтбокс ---------- */
+async function quickView(cat,id){
+  const C=await getCat(cat),row=C.rows.find(r=>r[R.id]===id);if(!row)return;
+  const D=(await getShard(cat,row[R.sh]))[id]||{s:{}};const brand=bname(row[R.b]);
+  const st=cardStats(cat,C,row).slice(0,6);const imgs=await fullSrcs(id);
+  const box=document.createElement('div');box.className='qvw';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
+  const line=lineOf(C,row);
+  box.innerHTML=`<div class="qvb"><button class="x" aria-label="Закрыть">✕</button>
+   <div class="qvg">${imgs.length?`<div class="qmain" data-zoom="${id}|0"><img src="${imgs[0]}" alt="${esc(brand+' '+row[R.n])}"></div><div class="qth">${imgs.map((s,i)=>`<button data-qi="${i}" class="${i?'':'on'}"><img src="${s}" alt=""></button>`).join('')}</div><div class="qcr">${credit(id)}</div>`:`<div class="poster big" style="--h:${hue(brand)}"><span class="pb">${esc(brand)}</span><b class="nm">${esc(row[R.n])}</b><em>Фото готовится</em></div>`}</div>
+   <div class="qvi"><div class="meta">${esc(brand)} · ${esc(cname(cat))}${row[R.y]?' · '+row[R.y]:''}</div><h2>${esc(row[R.n])}</h2>
+   <div class="cst">${st.map(x=>`<div class="st"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div><small class="mute">${LOWER.has(x.k)?(BETTER[x.k]||['лучше'])[0]:'больше'}, чем у ${x.p}% ровесников</small>`:''}</div>`).join('')||'<p class="mute">Характеристики проверяются.</p>'}</div>
+   ${line.length>1?`<div class="qline">${line.slice(Math.max(0,line.findIndex(r=>r[R.id]===id)-3),Math.max(0,line.findIndex(r=>r[R.id]===id)-3)+7).map(r=>`<button data-qgo="${r[R.id]}" class="${r[R.id]===id?'on':''}">${esc(r[R.n])}<small>${r[R.y]||''}</small></button>`).join('')}</div>`:''}
+   <div class="chips" style="margin-top:16px"><a class="btn c" href="${href(cat,id)}">Открыть паспорт</a>${row[R.ok]?`<button class="btn" data-cmp="${cat}|${id}">${cmp.some(x=>x.id===id)?'✓ В сравнении':'+ Сравнить'}</button>`:''}<button class="btn" data-save="${cat}|${id}">♥</button></div></div></div>`;
+  document.querySelectorAll('.qvw').forEach(x=>x.remove());document.body.appendChild(box);
+  const close=()=>{box.remove();document.removeEventListener('keydown',kd)};const kd=e=>{if(e.key==='Escape')close()};document.addEventListener('keydown',kd);
+  box.onclick=e=>{if(e.target===box||e.target.closest('.x'))close();const t=e.target.closest('[data-qi]');if(t){const i=+t.dataset.qi;box.querySelector('.qmain img').src=imgs[i];box.querySelector('.qmain').dataset.zoom=id+'|'+i;box.querySelectorAll('[data-qi]').forEach(b=>b.classList.toggle('on',b===t));box.querySelector('.qcr').innerHTML=credit(id,i)}
+   const g=e.target.closest('[data-qgo]');if(g){quickView(cat,+g.dataset.qgo)}if(e.target.closest('a[href^="#"]'))close()};
+}
+async function lightbox(id,i){
+  const imgs=await fullSrcs(id);if(!imgs.length)return;
+  const lb=document.createElement('div');lb.className='lb';lb.innerHTML=`<img alt=""><div class="lbbar"><button data-l="-1" aria-label="Назад">‹</button><span class="lbc"></span><button data-l="1" aria-label="Вперёд">›</button><button data-l="x" aria-label="Закрыть">✕</button></div><p class="lbh">Колесо или двойной клик — увеличить, тянуть — двигать</p>`;
+  document.body.appendChild(lb);const im=lb.querySelector('img');let s=1,x=0,y=0,drag=null;
+  const ap=()=>im.style.transform=`translate(${x}px,${y}px) scale(${s})`;
+  const show=k=>{i=(k+imgs.length)%imgs.length;im.src=imgs[i];s=1;x=y=0;ap();lb.querySelector('.lbc').innerHTML=`${i+1} / ${imgs.length} · ${credit(id,i)}`};
+  show(i);
+  lb.onwheel=e=>{e.preventDefault();s=Math.min(6,Math.max(1,s*(e.deltaY<0?1.15:0.87)));if(s===1)x=y=0;ap()};
+  im.ondblclick=()=>{s=s>1?1:2.5;x=y=0;ap()};
+  im.onpointerdown=e=>{drag=[e.clientX-x,e.clientY-y];im.setPointerCapture(e.pointerId)};im.onpointermove=e=>{if(drag&&s>1){x=e.clientX-drag[0];y=e.clientY-drag[1];ap()}};im.onpointerup=()=>drag=null;
+  const kd=e=>{if(e.key==='Escape')close();if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1)};document.addEventListener('keydown',kd);
+  const close=()=>{lb.remove();document.removeEventListener('keydown',kd)};
+  lb.onclick=e=>{const b=e.target.closest('[data-l]');if(b){b.dataset.l==='x'?close():show(i+ +b.dataset.l)}else if(e.target===lb)close()};
+}
+
+// карточка из «витрины» meta.featured: [id, brand, name, year, ...nums]
+function fcard(cat,f){
+  const C={nums:CATNUMS(cat)};const row=[f[0],M.brands.indexOf(f[1]),f[2],f[3],1,-1,0,null,...f.slice(4)];
+  return mcard(cat,row,C);
+}
+const CATNUMS=cat=>(M.specs[cat]||[]).filter(d=>d.type==='number'||d.type==='integer').map(d=>d.key);
+
+/* ---------- процентили ---------- */
+function eraRows(C,y){let r=C.rows.filter(x=>x[R.ok]&&y&&x[R.y]&&Math.abs(x[R.y]-y)<=1);if(r.length<40)r=C.rows.filter(x=>x[R.ok]);return r}
+function pct(C,rows,j,v,key){
+  const arr=rows.map(x=>x[R.N+j]).filter(x=>typeof x==='number');if(arr.length<15||typeof v!=='number')return null;
+  let lt=0,le=0;for(const x of arr){if(x<v)lt++;if(x<=v)le++}
+  return Math.round((LOWER.has(key)?1-le/arr.length:lt/arr.length)*100);
+}
+const eraLabel=(rows,y)=>rows.length&&y&&rows.every(x=>Math.abs(x[R.y]-y)<=1)?`${y-1}–${Math.min(y+1,YEAR)}`:'всех лет';
+
+/* ---------- сравнение и мой список ---------- */
+function upd(){$('#cmpN').textContent=cmp.length;$('#savN').textContent=saved.length;store.set('sg-cmp2',cmp);store.set('sg-saved',saved);tray()}
+async function toggleCmp(cat,id){
+  id=+id;
+  if(cmp.some(x=>x.id===id)){cmp=cmp.filter(x=>x.id!==id)}
+  else{
+    if(cmp.length&&cmp[0].cat!==cat){toast(`В сравнении уже ${gen(cmp[0].cat)}. Сравнивать можно модели одной категории — убери их или открой сравнение`);return}
+    if(cmp.length>=4){toast('Можно сравнить до 4 моделей');return}
+    const C=await getCat(cat),row=C.rows.find(r=>r[R.id]===id);
+    cmp.push({cat,id,name:row?row[R.n]:'',brand:row?bname(row[R.b]):''});toast('Добавлено к сравнению')}
+  upd();document.querySelectorAll(`[data-cmp="${cat}|${id}"]`).forEach(b=>{const on=cmp.some(x=>x.id===id);b.classList.toggle('on',on);if(b.classList.contains('ib'))b.textContent=on?'✓':'+';else b.textContent=on?'✓ В сравнении':'+ Сравнить'});
+}
+async function toggleSave(cat,id){
+  id=+id;
+  if(saved.some(x=>x.id===id)){saved=saved.filter(x=>x.id!==id);toast('Убрано из списка')}
+  else{const C=await getCat(cat),row=C.rows.find(r=>r[R.id]===id);saved.unshift({cat,id,name:row[R.n],brand:bname(row[R.b]),year:row[R.y]});toast('Сохранено в «Мой список»')}
+  upd();document.querySelectorAll(`[data-save="${cat}|${id}"]`).forEach(b=>b.classList.toggle('on',saved.some(x=>x.id===id)));
+}
+function tray(){
+  const el=$('#tray');const h=location.hash;
+  if(!cmp.length||h==='#compare'){el.hidden=true;return}
+  el.hidden=false;el.innerHTML=`<div class="tm">${cmp.map(x=>`<span>${esc(x.brand)} ${esc(x.name)}</span>`).join('')}</div><a class="btn c" href="#compare">Сравнить ${cmp.length}</a>`;
+}
+document.addEventListener('click',e=>{
+  const c=e.target.closest('[data-cmp]');if(c){e.preventDefault();const[a,b]=c.dataset.cmp.split('|');toggleCmp(a,b);return}
+  const s=e.target.closest('[data-save]');if(s){e.preventDefault();const[a,b]=s.dataset.save.split('|');toggleSave(a,b);return}
+  const q=e.target.closest('[data-ask]');if(q){e.preventDefault();openPal(q.dataset.ask)}
+});
+
+/* ---------- умный поиск ---------- */
+const CATW=[[/телефон|смартфон|smartphone|phone/,'phones'],[/ноутбук|laptop|notebook|макбук/,'laptops'],[/планшет|tablet/,'tablets'],[/часы|watch/,'smartwatches'],[/видеокарт|gpu|graphics card/,'gpus'],[/процессор|\bcpu\b/,'cpus'],[/монитор|monitor/,'monitors'],[/мотоцикл|motorcycle/,'motorcycles'],[/грузовик|truck/,'trucks'],[/автомобил|машин|\bcar\b/,'cars']];
+function parseIntent(q){
+  let s=' '+q.toLowerCase().replace(/ё/g,'е')+' ';let cat=null;
+  for(const[re,c]of CATW)if(re.test(s)){cat=c;s=s.replace(re,' ');break}
+  const cons=[];
+  const re=/(от|from|больше|более|не меньше|минимум|до|легче|меньше|не больше|under|max|макс)?\s*(\d+(?:[.,]\d+)?)\s*(mah|мач|ма·ч|тб|tb|гб|gb|кг|kg|грамм|г|g|дюйм\S*|″|"|inch|вт|w|ядер|ядра|cores|ггц|ghz|гц|hz)(?=\s|$|[,.])/g;
+  let m;const rest=[];
+  while((m=re.exec(s))){
+    const pre=(m[1]||''),up=/до|легче|меньше|не больше|under|max|макс/.test(pre),num=parseFloat(m[2].replace(',','.')),u=m[3];
+    let k=null,v=num,op=up?'max':'min';
+    if(/mah|мач|ма·ч/.test(u)){k='battery_mah';cat=cat||'phones'}
+    else if(/тб|tb/.test(u)){k=cat==='gpus'?'memory_gb':'storage_gb';v=num*1024;cat=cat||'laptops'}
+    else if(/гб|gb/.test(u)){cat=cat||'phones';k=cat==='gpus'?'memory_gb':(num>=64&&cat==='laptops'?'storage_gb':'ram_gb')}
+    else if(/кг|kg/.test(u)){k='weight_g';v=num*1000;if(!m[1])op='max'}
+    else if(/^(г|g|грамм)$/.test(u)){k='weight_g';if(!m[1])op='max'}
+    else if(/дюйм|″|"|inch/.test(u)){k='display_size_in'}
+    else if(/вт|^w$/.test(u)){cat=cat||'phones';k=cat==='phones'||cat==='tablets'?'charging_wired_w':'tdp_w';if(!m[1]&&k==='tdp_w')op='max'}
+    else if(/ядер|ядра|cores/.test(u)){k='cores';cat=cat||'cpus'}
+    else if(/ггц|ghz/.test(u)){k='boost_clock_ghz';cat=cat||'cpus'}
+    else if(/гц|hz/.test(u)){k='refresh_hz';cat=cat||'monitors'}
+    if(k)cons.push({k,op,v});
+  }
+  s=s.replace(re,' ');
+  const y=s.match(/\b(19[89]\d|20[0-3]\d)\b/);let year=null;if(y&&(cat||cons.length)){year=+y[1];s=s.replace(y[0],' ')}
+  s=s.replace(/\b(года|год|с|и|для|with|and|the|батаре\S*|памят\S*|экран\S*|весом|диагональ\S*)\b/g,' ');
+  return {cat,cons,year,rest:norm(s)};
+}
+function intentLabel(I){
+  const parts=[];if(I.cat)parts.push(cname(I.cat));
+  const defs=I.cat?M.specs[I.cat]||[]:[];
+  for(const c of I.cons){const d=defs.find(x=>x.key===c.k);if(!d)continue;parts.push(`${sname(d).toLowerCase()} ${c.op==='min'?'от':'до'} ${fmtVal(d,c.v)}`)}
+  if(I.year)parts.push(`с ${I.year} года`);
+  if(I.rest&&I.cat)parts.push(`«${I.rest}»`);
+  return parts;
+}
+let F=null;
+function presetFromIntent(I){
+  F={cat:I.cat,brands:new Set(),rng:{},year:[I.year||null,null],facet:null,ok:true,sort:'new',q:'',lim:48,view:'grid'};
+  for(const c of I.cons){F.rng[c.k]=F.rng[c.k]||[null,null];F.rng[c.k][c.op==='min'?0:1]=c.v}
+  if(I.rest){const bi=M.brands.findIndex(b=>norm(b)===I.rest);if(bi>=0)F.brands.add(bi);else F.q=I.rest}
+  if(F.rng.battery_mah||F.rng.weight_g)F.sort='spec:'+Object.keys(F.rng)[0];
+}
+function openPal(q=''){const p=$('#pal');p.hidden=false;const i=$('#pq');i.value=q;i.focus();palSearch();getSearch().then(()=>palSearch())}
+function closePal(){$('#pal').hidden=true}
+let psel=-1;
+async function palSearch(){
+  const q=$('#pq').value,box=$('#pres');psel=-1;
+  if(!q.trim()){box.innerHTML=`<div class="h">Попробуй спросить словами</div>${['телефон с батареей от 6000 mAh легче 200 г','ноутбук от 32 ГБ легче 1,5 кг','видеокарта от 16 ГБ','процессор от 16 ядер','Galaxy S25 Ultra','Apple'].map(x=>`<a href="#" data-ask="${esc(x)}"><span class="t">${esc(x)}</span></a>`).join('')}`;return}
+  const I=parseIntent(q);let html='';
+  if(I.cat&&(I.cons.length||I.year||!I.rest)){
+    const C=await getCat(I.cat);presetFromIntent(I);const n=filterRows(I.cat,C).length;
+    html+=`<a href="#c-${I.cat}" class="go" data-go="1"><span class="ic">${icon(WORLD[catWorld(I.cat)]?.ico||'phones',30,'#04102a')}</span><span class="t"><b>Понял так: ${intentLabel(I).map(esc).join(' · ')}</b><small>${fmtN(n)} подходящих моделей — открыть с фильтрами</small></span></a>`;
+  }
+  const nq=norm(q),cats=M.categories.filter(c=>c.parent&&c.models&&norm((c.ru||'')+' '+c.en).includes(nq)).slice(0,3);
+  if(cats.length)html+=`<div class="h">Категории</div>`+cats.map(c=>`<a href="#c-${c.slug}"><span class="t">${esc(cname(c.slug))}<small>${fmtN(c.models)} моделей</small></span></a>`).join('');
+  if(S){
+    const bs=M.brands.map((b,i)=>[b,i]).filter(([b])=>norm(b).startsWith(nq)).slice(0,3);
+    if(bs.length)html+=`<div class="h">Бренды</div>`+bs.map(([b,i])=>`<a href="#b-${i}"><span class="t">${esc(b)}<small>страница бренда: все категории и линейки</small></span></a>`).join('');
+    const ms=findModels(q,8);
+    if(ms.length)html+=`<div class="h">Модели</div>`+ms.map(r=>{const cat=S.cats[r[1]];return `<a href="${href(cat,r[0])}"><span class="ic">${thumb(cat,r[0],S.brands[r[2]],r[3])}</span><span class="t">${esc(S.brands[r[2]])} ${esc(r[3])}<small>${esc(cname(cat))}${r[4]?' · '+r[4]:''}${r[5]?'':' · проверяется'}</small></span></a>`}).join('');
+  }else html+=`<div class="h">Загружаем поиск по всем ${fmtN(M.totals.models)} моделям…</div>`;
+  if(!html)html=`<div class="h">Ничего не нашлось. Поиск идёт по всем ${fmtN(M.totals.models)} моделям базы.</div>`;
+  if($('#pq').value===q)box.innerHTML=html;
+}
+function findModels(q,lim){
+  const toks=norm(q).split(' ').filter(Boolean);if(!toks.length)return[];
+  const out=[];const nq=norm(q);
+  for(const r of S.rows){const h=r[6];if(toks.every(t=>h.includes(t)))out.push([h===nq?0:(h.includes(' '+nq)||h.startsWith(nq)?1:2),r[5]?0:1,-(r[4]||0),h.length,r])}
+  out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]||a[3]-b[3]);return out.slice(0,lim).map(x=>x[4]);
+}
+$('#searchBtn').onclick=()=>openPal();
+$('#palX').onclick=closePal;$('#pal').onclick=e=>{if(e.target.id==='pal')closePal()};
+$('#pq').oninput=palSearch;
+$('#pq').onkeydown=e=>{const a=[...$('#pres').querySelectorAll('a')];
+  if(e.key==='Escape')closePal();
+  if(!a.length)return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();psel=(psel+(e.key==='ArrowDown'?1:-1)+a.length)%a.length;a.forEach((x,k)=>x.classList.toggle('sel',k===psel));a[psel].scrollIntoView({block:'nearest'})}
+  if(e.key==='Enter'){e.preventDefault();a[Math.max(psel,0)].click()}};
+$('#pres').onclick=e=>{const a=e.target.closest('a');if(!a||a.dataset.ask)return;if(!a.dataset.go)F=null;closePal()};
+document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'||(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))){e.preventDefault();openPal()}});
+
+/* ---------- мега-меню миров ---------- */
+const catWorld=c=>catM(c)?.parent;
+function megaOpen(on){const m=$('#mega');m.hidden=!on;$('#worldsBtn').setAttribute('aria-expanded',on)}
+function megaDraw(w){
+  const W=WORLD[w],subs=M.categories.filter(c=>c.parent===w).sort((a,b)=>b.models-a.models);
+  $('#mega').innerHTML=`<div class="in"><div class="mw">${WORDER.map(k=>`<button data-w="${k}" class="${k===w?'on':''}"><i style="background:linear-gradient(135deg,${WORLD[k].c},${WORLD[k].c2})">${icon(WORLD[k].ico,18)}</i>${esc(cname(k))}</button>`).join('')}</div>
+  <div class="mc"><h3>${esc(cname(w))}</h3><p>${esc(W.d)} · <a href="#w-${w}" style="color:var(--cy)">весь мир</a></p><div class="mcs">${subs.map(c=>`<a href="#c-${c.slug}"><b>${esc(cname(c.slug))}</b><small>${c.models?fmtN(c.models)+' моделей':'собираем'}${(M.topBrands[c.slug]||[]).length?' · '+M.topBrands[c.slug].slice(0,3).map(b=>esc(b[0])).join(', '):''}</small></a>`).join('')}</div></div></div>`;
+  $('#mega').querySelectorAll('[data-w]').forEach(b=>{b.onmouseenter=b.onclick=()=>megaDraw(b.dataset.w)});
+  $('#mega').querySelectorAll('a').forEach(a=>a.onclick=()=>megaOpen(false));
+}
+$('#worldsBtn').onclick=()=>{const m=$('#mega');if(m.hidden){megaDraw('mobile');megaOpen(true)}else megaOpen(false)};
+document.addEventListener('click',e=>{if(!e.target.closest('#mega,#worldsBtn'))megaOpen(false)});
+
+/* ---------- главная ---------- */
+function home(){
+  const tt=M.totals,cats=M.categories.filter(c=>c.parent&&c.models);
+  const nModels=cats.reduce((s,c)=>s+c.models,0);
+  const fcats=['phones','cars','laptops','motorcycles','gpus','tablets','smartwatches','cpus'].filter(c=>(M.featured[c]||[]).length||(MD.top[c]||[]).length);
+  app.innerHTML=`<section class="hero"><div class="in"><div class="hgrid"><div>
+   <span class="eyebrow"><i></i>${fmtN(nModels)} моделей · ${fmtN(tt.brands)} брендов · ${cats.length} видов техники</span>
+   <h1>Найди любую технику <em>и узнай о ней всё</em></h1>
+   <p class="sub">Смартфоны, ноутбуки, видеокарты, автомобили, мотоциклы, самолёты и ещё ${cats.length-6} видов техники: поколения, характеристики, фото и сравнение в одном месте.</p>
+   <form class="ask" id="askf"><input id="askq" type="search" placeholder="телефон с батареей от 6000 mAh легче 200 г" aria-label="Спросить"><button class="btn p">Найти</button></form>
+   <div class="intent" id="intent"></div>
+   <div class="qs">${['BlackBerry','Vertu','iPhone','Toyota Land Cruiser','видеокарта от 16 ГБ','ноутбук легче 1,3 кг'].map(x=>`<button data-ask="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+  </div><div class="spot hspot" id="spot"></div></div>
+  <div class="stats"><div><b>${fmtN(nModels)}</b><span>моделей</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(Object.keys(MD.ids).length)}</b><span>моделей с фото</span></div><div><b>${fmtN(tt.lines)}</b><span>линеек и поколений</span></div></div>
+  </div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Вся техника Smartgesta</h2><p class="lead">Все виды техники на одном экране. Нажми на любой — внутри все модели, бренды, фильтры и подбор.</p></div><a href="#brands">Все бренды →</a></div>
+  <div class="bento">${WORDER.map(w=>{const subs=M.categories.filter(c=>c.parent===w&&c.models).sort((a,b)=>b.models-a.models);if(!subs.length)return'';const W=WORLD[w];
+   return `<div class="bw" style="--a:${W.c};--b:${W.c2}"><h3><i>${icon(W.ico,22)}</i>${esc(cname(w))} <small>${fmtN(subs.reduce((s,c)=>s+c.models,0))} моделей</small></h3><div class="bg2">${subs.map((c,k)=>{const ph=goodPh(c.slug)[0];const tb=(M.topBrands[c.slug]||[]).slice(0,3).map(b=>b[0]).join(', ');
+    return `<a class="bt${k===0&&c.models>1000?' big':''}" href="#c-${c.slug}" style="--a:${W.c};--b:${W.c2}">${ph?`<img data-ci="${ph}" alt="">`:''}<em>${fmtN(c.models)}</em><b>${esc(cname(c.slug))}</b><span>${esc(tb)}</span></a>`}).join('')}</div></div>`}).join('')}</div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="mgrid" id="hfeed"></div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Что умеет Smartgesta</h2><p class="lead">Не магазин, а справочник с инструментами: найти, понять, сравнить и следить.</p></div></div>
+  <div class="caps">${CAPS.filter(c=>!/источник/i.test(c.t)).map(c=>`<a class="cap" href="${c.h}"${c.ask?` data-ask="${esc(c.ask)}"`:''}><span class="capi">${c.i}</span><b>${c.t}</b><span>${c.d}</span><em>${c.s?'Скоро':'Попробовать →'}</em></a>`).join('')}</div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Новинки и легенды</h2><p class="lead">Наведи на фото — листай ракурсы. Стрелки внизу карточки переключают поколения прямо на месте.</p></div></div>
+  <div class="chips" id="ntabs">${fcats.map((c,i)=>`<button class="chip${i?'':' on'}" data-nc="${c}">${esc(cname(c))}</button>`).join('')}</div><div class="rail cards" id="nrail" style="margin-top:16px"></div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Подбор под задачу</h2><p class="lead">Не знаешь модель — скажи, что важно. Взвесим характеристики и объясним выбор.</p></div><a href="#finder">Все сценарии →</a></div>
+  <div class="tasks">${TASKS.map(x=>`<a class="task" href="#f-${x.id}"><b>${esc(x.t)}</b><span>${esc(x.d)}</span></a>`).join('')}</div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Бренды</h2><p class="lead">От Apple и Toyota до BlackBerry и Vertu.</p></div><a href="#brands">Все ${fmtN(tt.brands)} →</a></div><div class="brands">${TOPB.map(b=>{const i=M.brands.indexOf(b);return i<0?'':`<a href="#b-${i}">${esc(b)}</a>`}).join('')}</div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Эволюция линейки</h2><p class="lead">Поколение за поколением: что прибавилось, что убавилось. Нажми на любую модель.</p></div></div><div id="lineDemo" class="pc"></div></div></section>
+  <section class="sec"><div class="in"><div class="band"><div><h2>Smartgesta Pro</h2><p>Поворот моделей, реставрация архивных фото, история цен по странам и уведомления. 4,99 $ в месяц или 39 $ в год.</p></div><a class="btn p" href="#pro">Тарифы</a></div></div></section>`;
+  const nrail=async c=>{document.querySelectorAll('[data-nc]').forEach(b=>b.classList.toggle('on',b.dataset.nc===c));$('#nrail').innerHTML='<div class="mute" style="padding:30px">Загружаем…</div>';const C=await getCat(c);
+    const withPh=goodPh(c).slice(0,10).map(id=>C.rows.find(r=>r[R.id]===id)).filter(Boolean);
+    const fresh=(M.featured[c]||[]).map(f=>C.rows.find(r=>r[R.id]===f[0])).filter(Boolean);
+    const list=[...new Map([...withPh,...fresh].map(r=>[r[R.id],r])).values()].slice(0,16);
+    $('#nrail').innerHTML=list.map(r=>mcard(c,r,C)).join('')};
+  document.querySelectorAll('[data-nc]').forEach(b=>b.onclick=()=>nrail(b.dataset.nc));nrail(fcats[0]);
+  const ask=$('#askq');ask.oninput=()=>{const I=parseIntent(ask.value);const p=intentLabel(I);$('#intent').innerHTML=p.length?'Понял так: '+p.map(x=>`<b>${esc(x)}</b>`).join(' '):''};
+  $('#askf').onsubmit=e=>{e.preventDefault();const I=parseIntent(ask.value);if(I.cat){presetFromIntent(I);location.hash='#c-'+I.cat}else openPal(ask.value)};
+  spotlight();lineDemo();
+  (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);const el=$('#hfeed');if(!el)return;el.innerHTML=FEED.filter(f=>hasPh(f.i)).slice(0,3).concat(FEED.filter(f=>!hasPh(f.i)).slice(0,3)).map(f=>`<a class="fi" style="grid-template-columns:minmax(0,1fr);margin:0" href="${href(f.c,f.i)}"><div class="fp" style="min-height:180px">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster" style="--h:${hue(f.b)}"><span class="pb">${esc(f.b)}</span></div>`}</div><div class="fb2" style="padding:0 16px 16px"><span class="k">${new Date(f.d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${esc(cname(f.c))}</span><h3>${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`).join('')})();
+}
+const TOPB=['Apple','Samsung','Google','Xiaomi','Huawei','HONOR','OnePlus','OPPO','vivo','Sony','Nokia','Motorola','BlackBerry','Vertu','Nothing','Asus','Lenovo','Dell','HP','NVIDIA','AMD','Intel','Toyota','BMW','Mercedes-Benz','Tesla','Porsche','Ferrari','Lamborghini','Volkswagen','Honda','Ducati','Yamaha','Kawasaki','Boeing','Airbus','DJI','Caterpillar'];
+async function spotlight(){
+  const el=$('#spot');if(!el)return;
+  const picks=[];for(const c of ['phones','laptops','cars','gpus','smartwatches','motorcycles','tablets','aircraft'])for(const id of goodPh(c).filter(i=>MD.ids[i][2]>=1).slice(0,1))picks.push([c,id]);
+  if(!picks.length){el.innerHTML=`<div class="orbit"><div class="core"><img src="assets/mark.svg" alt=""></div></div>`;return}
+  const items=[];for(const[c,id]of picks){const C=await getCat(c).catch(()=>null);const row=C&&C.rows.find(r=>r[R.id]===id);if(row)items.push([c,row,C])}
+  let k=0,timer;
+  const draw=()=>{const[c,row,C]=items[k],st=cardStats(c,C,row)[0];
+    el.innerHTML=`<a class="spc" href="${href(c,row[R.id])}"><img class="bg" alt=""><img class="fg" alt="${esc(bname(row[R.b])+' '+row[R.n])}"><div class="spt"><small>${esc(cname(c))}${row[R.y]?' · '+row[R.y]:''}</small><b>${esc(bname(row[R.b]))} ${esc(row[R.n])}</b>${st?`<span>${esc(sname(st.d))}: ${esc(fmtVal(st.d,st.v))}</span>`:''}</div>${credit(row[R.id])}</a><div class="spd">${items.map((_,i)=>`<button data-sp="${i}" class="${i===k?'on':''}" aria-label="Слайд ${i+1}"></button>`).join('')}</div>`;
+    fullSrcs(row[R.id]).then(u=>{if(!u[0])return;el.querySelectorAll('.spc img').forEach(im=>{im.src=u[0];im.onload=()=>im.classList.add('ok')})});
+    el.querySelectorAll('[data-sp]').forEach(b=>b.onclick=()=>{k=+b.dataset.sp;draw();restart()})};
+  const restart=()=>{clearInterval(timer);timer=setInterval(()=>{if(!document.body.contains(el))return clearInterval(timer);k=(k+1)%items.length;draw()},5000)};
+  draw();restart();
+}
+async function lineDemo(){
+  const C=await getCat('phones');const bi=M.brands.indexOf('Samsung');const si=C.stems.indexOf('Galaxy S# Ultra');
+  const row=C.rows.filter(r=>r[R.b]===bi&&r[R.st]===si&&r[R.ok]).sort((a,b)=>(b[R.y]||0)-(a[R.y]||0))[0];
+  $('#lineDemo').innerHTML=row?`<h3>Samsung Galaxy S Ultra</h3>${lineHTML('phones',C,lineOf(C,row),row[R.id])}`:'';
+}
+
+const CAPS=[
+ {i:'⌕',t:'Поиск словами',d:'«телефон с батареей от 6000 mAh легче 200 г» — поймём и сразу отфильтруем всю базу',h:'#',ask:'телефон с батареей от 6000 mAh легче 200 г'},
+ {i:'◎',t:'Подбор под задачу',d:'Отметь, что важно, — получишь рейтинг с объяснением, почему модель наверху',h:'#f-phones-battery'},
+ {i:'⟿',t:'Линейки поколений',d:'Каждая модель на ленте поколений: что прибавилось, что убавилось',h:'#c-phones'},
+ {i:'⇄',t:'Честное сравнение',d:'До 4 моделей, шкалы в масштабе, режим «только различия»',h:'#compare'},
+ {i:'%',t:'Место среди ровесников',d:'«Экран больше, чем у 86% телефонов своего года» — вместо сухих таблиц',h:'#m-phones-38647'},
+ {i:'✓',t:'Каждая цифра с источником',d:'Лицензия, дата, уровень доверия. Спорное — на проверку, а не наугад',h:'#about'},
+ {i:'◷',t:'Новинки и слухи',d:'Новые модели каждый день; слухи — только с пометкой, пока не подтвердит производитель',h:'#new'},
+ {i:'$',t:'Цены по всему миру',d:'Где купить, цены в разных странах в одной валюте и история цены',h:'#pro',s:1},
+];
+function atlasMap(){
+  const el=$('#amap');if(!el)return;
+  const items=M.categories.filter(c=>c.parent&&c.models>0).map(c=>({c,v:Math.pow(c.models,.55)})).sort((a,b)=>b.v-a.v);
+  const W=el.clientWidth||600,H=el.clientHeight||460;
+  // squarified treemap
+  const out=[];const rect={x:0,y:0,w:W,h:H};const total=items.reduce((s,i)=>s+i.v,0);const scale=W*H/total;
+  let rest=items.map(i=>({...i,a:i.v*scale}));
+  const worst=(row,side)=>{const s=row.reduce((a,b)=>a+b.a,0),mx=Math.max(...row.map(r=>r.a)),mn=Math.min(...row.map(r=>r.a));return Math.max(side*side*mx/(s*s),(s*s)/(side*side*mn))};
+  while(rest.length){const side=Math.min(rect.w,rect.h);let row=[rest[0]],i=1;
+    while(i<rest.length&&worst([...row,rest[i]],side)<=worst(row,side)){row.push(rest[i]);i++}
+    rest=rest.slice(i);const s=row.reduce((a,b)=>a+b.a,0);
+    if(rect.w>=rect.h){const w=s/rect.h;let y=rect.y;row.forEach(r=>{const h=r.a/w;out.push({...r,x:rect.x,y,w,h});y+=h});rect.x+=w;rect.w-=w}
+    else{const h=s/rect.w;let x=rect.x;row.forEach(r=>{const w=r.a/h;out.push({...r,x,y:rect.y,w,h});x+=w});rect.y+=h;rect.h-=h}}
+  el.innerHTML=out.map(o=>{const W2=WORLD[o.c.parent]||WORLD.mobile,ph=goodPh(o.c.slug)[0],big=o.w>110&&o.h>70;
+    return `<a role="listitem" class="at${big?'':' sm'}" href="#c-${o.c.slug}" style="left:${o.x/W*100}%;top:${o.y/H*100}%;width:${o.w/W*100}%;height:${o.h/H*100}%;--a:${W2.c};--b:${W2.c2}" title="${esc(cname(o.c.slug))}: ${fmtN(o.c.models)}">${ph&&big?`<img data-ci="${ph}" alt="">`:''}${o.w>=62&&o.h>=30?`<span><b>${esc(cname(o.c.slug))}</b>${o.h>44?`<small>${fmtN(o.c.models)}</small>`:''}</span>`:''}</a>`}).join('');
+}
+/* ---------- мир ---------- */
+async function worldView(w){
+  const W=WORLD[w];if(!W)return notFound();
+  const subs=M.categories.filter(c=>c.parent===w).sort((a,b)=>b.models-a.models);
+  app.innerHTML=`<section class="hero" style="background:radial-gradient(120% 120% at 90% 0,${W.c}aa,var(--navy) 60%,#05071c)"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / ${esc(cname(w))}</div>
+  <div style="padding:20px 0 50px"><h1 style="font-size:clamp(32px,5vw,58px);margin:10px 0">${esc(cname(w))}</h1><p class="sub" style="color:#dfe3ff;max-width:640px;margin:0">${esc(W.d)}. ${fmtN(subs.reduce((s,c)=>s+c.models,0))} моделей в ${subs.length} категориях.</p></div></div></section>
+  <section class="sec"><div class="in"><div class="cats3">${subs.map(c=>{const h=M.hist[c.slug]||[];const yrs=h.length?`${h[0][0]}–${h[h.length-1][0]}`:'';const ph=goodPh(c.slug).slice(0,3);
+   return `<a class="cat3" href="#c-${c.slug}"><div class="cph">${ph.length?ph.map(id=>`<img data-ci="${id}" alt="">`).join(''):`<span class="ci">${icon(W.ico,40,'currentColor')}</span>`}</div><div class="cbd"><h3>${esc(cname(c.slug))}</h3><span>${c.models?`${fmtN(c.models)} моделей${yrs?' · '+yrs:''}`:'Собираем модели'}</span><span class="mute">${(M.topBrands[c.slug]||[]).slice(0,3).map(b=>esc(b[0])).join(' · ')}</span></div></a>`}).join('')}</div></div></section>`;
+}
+
+/* ---------- категория ---------- */
+function filterRows(cat,C){
+  const f=F,ni=k=>C.nums.indexOf(k);
+  const q=norm(f.q||'');
+  return C.rows.filter(r=>{
+    if(f.ok&&!r[R.ok])return false;if(f.ph&&!hasPh(r[R.id]))return false;
+    if(f.brands.size&&!f.brands.has(r[R.b]))return false;
+    if(f.year[0]&&(!r[R.y]||r[R.y]<f.year[0]))return false;
+    if(f.year[1]&&(!r[R.y]||r[R.y]>f.year[1]))return false;
+    if(f.facet&&r[R.f]!==f.facet)return false;
+    for(const k in f.rng){const j=ni(k);if(j<0)continue;const[a,b]=f.rng[k],v=r[R.N+j];if(a==null&&b==null)continue;if(typeof v!=='number')return false;if(a!=null&&v<a)return false;if(b!=null&&v>b)return false}
+    if(q&&!norm(bname(r[R.b])+' '+r[R.n]).includes(q))return false;
+    return true});
+}
+async function catView(cat){
+  const cm=catM(cat);if(!cm||!cm.models){return emptyCat(cat)}
+  app.innerHTML=`<section class="load"><div class="in">Загружаем все ${fmtN(cm.models)} моделей категории…</div></section>`;
+  const C=await getCat(cat);
+  if(!F||F.cat!==cat)F={cat,brands:new Set(),rng:{},year:[null,null],facet:null,ok:cm.ready>0,sort:'new',q:'',lim:48,view:'grid'};
+  const defs=M.specs[cat]||[],ndefs=C.nums.map(k=>defs.find(d=>d.key===k));
+  const bc=new Map();C.rows.forEach(r=>bc.set(r[R.b],(bc.get(r[R.b])||0)+1));const brands=[...bc].sort((a,b)=>b[1]-a[1]);
+  const fc=new Map();C.rows.forEach(r=>r[R.f]&&fc.set(r[R.f],(fc.get(r[R.f])||0)+1));
+  const hist=(M.hist[cat]||[]).filter(([y])=>y>=1990);const hmax=Math.max(1,...hist.map(h=>h[1]));
+  const rngInfo=ndefs.map((d,j)=>{const v=C.rows.map(r=>r[R.N+j]).filter(x=>typeof x==='number').sort((a,b)=>a-b);return v.length>20?{d,j,lo:v[Math.floor(v.length*.01)],hi:v[Math.floor(v.length*.99)]}:null}).filter(Boolean);
+  const W=WORLD[cm.parent]||WORLD.mobile;
+  app.innerHTML=`<section class="hero" style="background:radial-gradient(120% 140% at 95% 0,${W.c}99,var(--navy) 55%,#05071c)"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / <a href="#w-${cm.parent}">${esc(cname(cm.parent))}</a> / ${esc(cname(cat))}</div>
+  <div class="chead"><div><h1>${esc(cname(cat))}</h1><p style="color:#dfe3ff;margin:0">${fmtN(cm.models)} моделей от ${fmtN(bc.size)} брендов${cm.ready?` · ${fmtN(cm.ready)} с характеристиками`:''}</p>
+   <div class="chips" style="margin-top:16px">${C.nums.length>=3?`<a class="btn ghost" href="#f-${cat}">Подобрать под задачу</a>`:''}<button class="btn ghost" data-ask="${esc(cname(cat).toLowerCase())} ">Спросить словами</button></div></div>
+   ${hist.length>3?`<div><div style="font-size:13px;color:#aeb5e6;margin-bottom:6px">Модели по годам — нажми на год</div><div class="yh">${hist.map(([y,n])=>`<button data-yr="${y}" style="height:${Math.max(2,n/hmax*100)}%" title="${y}: ${n}" aria-label="${y}: ${n} моделей" class="${F.year[0]===y&&F.year[1]===y?'on':''}"></button>`).join('')}</div><div class="yhl"><span>${hist[0][0]}</span><span>${hist[hist.length-1][0]}</span></div></div>`:''}
+  </div></div></section>
+  <div class="in">${cm.ready?'':`<div class="note warn" style="margin-top:22px">Характеристики этой категории сейчас загружаются из официальных источников. Пока здесь названия, годы и фото.</div>`}
+  <div class="lay"><aside class="flt" aria-label="Фильтры">
+   <div class="fb"><input type="search" id="fq" placeholder="Искать в категории" value="${esc(F.q)}" aria-label="Искать в категории"></div>
+   ${cm.ready?`<div class="fb tg"><span>Только с характеристиками</span><input type="checkbox" class="sw" id="fok" ${F.ok?'checked':''} aria-label="Только с проверенными данными"></div>`:''}
+   <div class="fb tg"><span>Только с фото</span><input type="checkbox" class="sw" id="fph" ${F.ph?'checked':''} aria-label="Только с фото"></div>
+   <div class="fb"><h4>Бренд · ${fmtN(bc.size)}</h4><input type="search" id="fbq" placeholder="Найти бренд" aria-label="Найти бренд"><div id="fbl" style="max-height:340px;overflow:auto;margin-top:6px"></div></div>
+   ${fc.size?`<div class="fb"><h4>${esc(sname(defs.find(d=>d.key===C.facet)||{ru:'Тип'}))}</h4><div class="chips">${[...fc].sort((a,b)=>b[1]-a[1]).slice(0,8).map(([v,n])=>`<button class="chip${F.facet===v?' on':''}" data-fc="${esc(v)}">${esc(v)} <span class="mute">${fmtN(n)}</span></button>`).join('')}</div></div>`:''}
+   <div class="fb"><h4>Год выхода</h4><div class="mm"><input type="number" id="fy0" placeholder="от" value="${F.year[0]??''}" aria-label="Год от"><input type="number" id="fy1" placeholder="до" value="${F.year[1]??''}" aria-label="Год до"></div></div>
+   ${rngInfo.map(r=>`<div class="fb"><h4>${esc(sname(r.d))}${r.d.unit?`, ${esc(fmtVal(r.d,1).replace(/^1\s?/,''))}`:''}</h4><div class="mm"><input type="number" step="any" data-rk="${r.d.key}" data-i="0" placeholder="от ${esc(+r.lo.toFixed(2))}" value="${F.rng[r.d.key]?.[0]??''}" aria-label="${esc(sname(r.d))} от"><input type="number" step="any" data-rk="${r.d.key}" data-i="1" placeholder="до ${esc(+r.hi.toFixed(2))}" value="${F.rng[r.d.key]?.[1]??''}" aria-label="${esc(sname(r.d))} до"></div></div>`).join('')}
+   <button class="btn" id="freset">Сбросить фильтры</button>
+  </aside><div>
+   <div class="tb"><select id="fsort" aria-label="Сортировка"><option value="new">Сначала новые</option><option value="old">Сначала старые</option><option value="name">По названию</option>${rngInfo.map(r=>`<option value="spec:${r.d.key}">${esc(sname(r.d))}: ${LOWER.has(r.d.key)?'меньше':'больше'}</option>`).join('')}</select>
+   <div class="seg"><button id="vg" class="${F.view==='grid'?'on':''}">Плитки</button><button id="vl" class="${F.view==='list'?'on':''}">Список</button></div><b id="fcnt"></b></div>
+   <div class="chips" id="factive" style="margin-bottom:14px"></div>
+   <div id="fres"></div><div class="more"><button class="btn" id="fmore">Показать ещё</button></div>
+  </div></div></div>`;
+  const drawBrands=()=>{const q=norm($('#fbq').value);const list=brands.filter(([b])=>!q||norm(bname(b)).includes(q));
+    $('#fbl').innerHTML=list.map(([b,n])=>`<label><input type="checkbox" data-fb="${b}" ${F.brands.has(b)?'checked':''}>${esc(bname(b))}<small>${fmtN(n)}</small></label>`).join('');
+    $('#fbl').querySelectorAll('[data-fb]').forEach(i=>i.onchange=()=>{i.checked?F.brands.add(+i.dataset.fb):F.brands.delete(+i.dataset.fb);F.lim=48;draw()})};
+  const draw=()=>{
+    let list=filterRows(cat,C);const s=F.sort;
+    if(s.startsWith('spec:')){const k=s.slice(5),j=C.nums.indexOf(k),lo=LOWER.has(k);list.sort((a,b)=>{const x=a[R.N+j],y=b[R.N+j];if(x==null)return 1;if(y==null)return -1;return lo?x-y:y-x})}
+    else if(s==='name')list.sort((a,b)=>(bname(a[R.b])+a[R.n]).localeCompare(bname(b[R.b])+b[R.n]));
+    else list.sort((a,b)=>s==='old'?(a[R.y]||9999)-(b[R.y]||9999):(b[R.y]||0)-(a[R.y]||0)||hasPh(b[R.id])-hasPh(a[R.id])||b[R.ok]-a[R.ok]||b[R.id]-a[R.id]);
+    $('#fcnt').textContent=`${fmtN(list.length)} ${list.length===1?'модель':'моделей'}`;
+    $('#fres').className=F.view==='list'?'rows':'mgrid';
+    $('#fres').innerHTML=list.slice(0,F.lim).map(r=>mcard(cat,r,C)).join('')||`<div class="note">Ничего не подходит. Ослабь фильтры${F.ok?' или выключи «Только проверенные»':''}.</div>`;
+    $('#fmore').style.display=list.length>F.lim?'':'none';
+    const act=[];F.brands.forEach(b=>act.push([`${bname(b)}`,()=>F.brands.delete(b)]));
+    if(F.facet)act.push([F.facet,()=>F.facet=null]);
+    if(F.year[0]||F.year[1])act.push([`годы ${F.year[0]||'…'}–${F.year[1]||'…'}`,()=>F.year=[null,null]]);
+    for(const k in F.rng){const[a,b]=F.rng[k];if(a==null&&b==null)continue;const d=defs.find(x=>x.key===k);if(d)act.push([`${sname(d)} ${a!=null?'от '+fmtVal(d,a):''} ${b!=null?'до '+fmtVal(d,b):''}`,()=>delete F.rng[k]])}
+    if(F.q)act.push([`«${F.q}»`,()=>F.q='']);
+    $('#factive').innerHTML=act.map((a,i)=>`<button class="chip on" data-x="${i}">${esc(a[0])} ✕</button>`).join('');
+    $('#factive').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{act[+b.dataset.x][1]();catView(cat)});
+  };
+  drawBrands();$('#fbq').oninput=drawBrands;
+  $('#fsort').value=F.sort;$('#fsort').onchange=e=>{F.sort=e.target.value;draw()};
+  $('#fq').oninput=e=>{F.q=e.target.value;F.lim=48;draw()};
+  if($('#fok'))$('#fok').onchange=e=>{F.ok=e.target.checked;draw()};$('#fph').onchange=e=>{F.ph=e.target.checked;F.lim=48;draw()};
+  $('#fy0').onchange=e=>{F.year[0]=e.target.value?+e.target.value:null;draw()};$('#fy1').onchange=e=>{F.year[1]=e.target.value?+e.target.value:null;draw()};
+  app.querySelectorAll('[data-rk]').forEach(i=>i.onchange=()=>{const k=i.dataset.rk;F.rng[k]=F.rng[k]||[null,null];F.rng[k][+i.dataset.i]=i.value===''?null:+i.value;F.lim=48;draw()});
+  app.querySelectorAll('[data-fc]').forEach(b=>b.onclick=()=>{F.facet=F.facet===b.dataset.fc?null:b.dataset.fc;app.querySelectorAll('[data-fc]').forEach(x=>x.classList.toggle('on',x.dataset.fc===F.facet));draw()});
+  app.querySelectorAll('[data-yr]').forEach(b=>b.onclick=()=>{const y=+b.dataset.yr;F.year=F.year[0]===y&&F.year[1]===y?[null,null]:[y,y];$('#fy0').value=F.year[0]??'';$('#fy1').value=F.year[1]??'';app.querySelectorAll('[data-yr]').forEach(x=>x.classList.toggle('on',+x.dataset.yr===F.year[0]&&F.year[0]===F.year[1]));draw()});
+  $('#freset').onclick=()=>{F=null;catView(cat)};
+  $('#fmore').onclick=()=>{F.lim+=48;draw()};
+  $('#vg').onclick=()=>{F.view='grid';$('#vg').classList.add('on');$('#vl').classList.remove('on');draw()};
+  $('#vl').onclick=()=>{F.view='list';$('#vl').classList.add('on');$('#vg').classList.remove('on');draw()};
+  draw();
+}
+function emptyCat(cat){
+  const cm=catM(cat);if(!cm)return notFound();
+  app.innerHTML=`<section class="hero"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / ${cm.parent?`<a href="#w-${cm.parent}">${esc(cname(cm.parent))}</a> / `:''}${esc(cname(cat))}</div><div style="padding:24px 0 50px"><h1 style="font-size:clamp(30px,4vw,50px)">${esc(cname(cat))}</h1></div></div></section>
+  <div class="in"><div class="note warn" style="margin-top:22px">Категория в справочнике есть, но модели в неё ещё не загружены. Источники для неё подключаются на этапе 2. Пустую страницу мы не показываем поисковикам.</div></div>`;
+}
+
+/* ---------- линейка ---------- */
+function lineNum(n){const m=String(n).match(/\d+/);return m?+m[0]:0}
+function lineHTML(cat,C,rows,curId){
+  let i=rows.findIndex(r=>r[R.id]===curId);if(i<0)i=rows.length-1;
+  const from=Math.max(0,Math.min(i-5,rows.length-10));rows=rows.slice(from,from+10);
+  const defs=M.specs[cat]||[];
+  const js=C.nums.map((k,j)=>j).filter(j=>rows.filter(r=>typeof r[R.N+j]==='number').length>=Math.min(3,rows.length)).slice(0,2);
+  return `<div class="line">${rows.map((r,k)=>{const prev=rows[k-1];
+    const ds=js.map(j=>{const d=defs.find(x=>x.key===C.nums[j]),v=r[R.N+j];if(typeof v!=='number')return'';const pv=prev?prev[R.N+j]:null;let delta='';
+      if(typeof pv==='number'&&pv!==v){const diff=v-pv,good=LOWER.has(d.key)?diff<0:diff>0;delta=` <span class="${good?'up':'dn'}">${diff>0?'+':'−'}${esc(fmtVal(d,Math.abs(diff)))}</span>`}
+      return `<div class="d">${esc(sname(d))}: <b>${esc(fmtVal(d,v))}</b>${delta}</div>`}).join('');
+    return `<div class="ln${r[R.id]===curId?' cur':''}"><a class="lnp" href="${href(cat,r[R.id])}">${thumb(cat,r[R.id],bname(r[R.b]),r[R.n])}</a><a href="${href(cat,r[R.id])}">${esc(r[R.n])}</a><small>${r[R.y]||''}</small>${ds}</div>`}).join('')}</div>`;
+}
+
+/* ---------- паспорт модели ---------- */
+async function modelView(cat,id){
+  id=+id;app.innerHTML=`<section class="load"><div class="in">Открываем паспорт модели…</div></section>`;
+  const C=await getCat(cat);const row=C.rows.find(r=>r[R.id]===id);if(!row)return notFound();
+  const D=(await getShard(cat,row[R.sh]))[id]||{s:{}};
+  const defs=M.specs[cat]||[],brand=bname(row[R.b]),y=row[R.y];
+  const era=eraRows(C,y),eraL=eraLabel(era,y);
+  const ranked=cardStats(cat,C,row).filter(x=>x.p!==null);
+  const strong=[...ranked].filter(x=>x.p>=70).sort((a,b)=>b.p-a.p).slice(0,3),weak=[...ranked].filter(x=>x.p<=30).sort((a,b)=>a.p-b.p).slice(0,3);
+  const word=(x,good)=>{const w=BETTER[x.k]||['больше','меньше'];return good?`${w[0]}, чем у ${x.p}%`:`${w[1]}, чем у ${100-x.p}%`};
+  const big=ranked.slice(0,4);
+  const have=defs.filter(d=>D.s[d.key]).sort((a,b)=>GORD.indexOf(a.grp)-GORD.indexOf(b.grp));
+  const groups={};have.forEach(d=>(groups[d.grp]=groups[d.grp]||[]).push(d));
+  const line=lineOf(C,row),li=line.findIndex(r=>r[R.id]===id),prev=line[li-1],next=line[li+1];
+  const rng=C.nums.map((k,j)=>{const v=era.map(r=>r[R.N+j]).filter(x=>typeof x==='number');return v.length?[Math.min(...v),Math.max(...v)]:null});
+  const riv=row[R.ok]?era.filter(r=>r[R.b]!==row[R.b]&&r[R.ok]&&r[R.id]!==id).map(r=>{let s=0,n=0;C.nums.forEach((k,j)=>{const a=row[R.N+j],b=r[R.N+j];if(typeof a==='number'&&typeof b==='number'&&rng[j]&&rng[j][1]>rng[j][0]){s+=Math.abs(a-b)/(rng[j][1]-rng[j][0]);n++}});return [n>=2?s/n-(hasPh(r[R.id])?.02:0):9,r]}).sort((a,b)=>a[0]-b[0]).slice(0,8).map(x=>x[1]):[];
+  const inC=cmp.some(x=>x.id===id),inS=saved.some(x=>x.id===id);
+  const vu=[...new Set(D.v||[])];
+  const srcN={techapi:'TechAPI',vehiclesdb:'VehiclesDB','excel-gpt':'Подсказки (не публикуются)'};
+  const imgs=await fullSrcs(id);
+  app.innerHTML=`<section class="hero"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / <a href="#w-${catM(cat).parent}">${esc(cname(catM(cat).parent))}</a> / <a href="#c-${cat}">${esc(cname(cat))}</a> / <a href="#b-${row[R.b]}">${esc(brand)}</a></div>
+  <div class="mhero"><div><div class="show3" id="show3"></div></div><div class="mtitle">
+   <a href="#b-${row[R.b]}" style="color:var(--cy);text-decoration:none;font-weight:600">${esc(brand)}</a>
+   <h1>${esc(row[R.n])}</h1><div class="sub">${esc(cname(cat))}${y?' · '+y:''}${D.nv>1?` · ${D.nv} модификаций`:''}</div>
+   <div class="badges">${have.length?`<span class="badge">${have.length} характеристик</span>`:''}${hasPh(id)?`<span class="badge">${MD.ids[id][2]||1} фото</span>`:''}${D.nv>1?`<span class="badge">${D.nv} модификаций</span>`:''}</div>
+   ${line.length>1?`<div class="gennav">${prev?`<a href="${href(cat,prev[R.id])}">‹ ${esc(prev[R.n])}</a>`:'<span></span>'}<span>${li+1} из ${line.length} в линейке</span>${next?`<a href="${href(cat,next[R.id])}">${esc(next[R.n])} ›</a>`:'<span></span>'}</div>`:''}
+   ${big.length?`<div class="big4">${big.map(x=>`<div><small>${esc(sname(x.d))}</small><b>${esc(fmtVal(x.d,x.v))}</b><small>${esc(word(x,true))} ${gen(cat)} ${eraL}</small><div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(3,x.p)}%"></i></div></div>`).join('')}</div>`:''}
+   ${vu.length>1?`<div class="vchips">${vu.slice(0,6).map(v=>`<span>${esc(v)}</span>`).join('')}${D.nv>6?`<span>ещё ${D.nv-6}</span>`:''}</div>`:''}
+   <div class="chips">${row[R.ok]?`<button class="btn c" data-cmp="${cat}|${id}">${inC?'✓ В сравнении':'+ Сравнить'}</button>`:''}${prev&&row[R.ok]&&prev[R.ok]?`<button class="btn ghost" id="vsprev">Сравнить с ${esc(prev[R.n])}</button>`:''}<button class="btn ghost${inS?' on':''}" data-save="${cat}|${id}">♥ В мой список</button><button class="btn ghost" id="watch">Следить за ценой · Pro</button></div>
+  </div></div></div></section>
+  <nav class="subnav" aria-label="Разделы паспорта"><div class="in"><a href="#" data-go="ov">Обзор</a><a href="#" data-go="sp">Характеристики</a>${line.length>=3?'<a href="#" data-go="ln">Линейка</a>':''}${riv.length?'<a href="#" data-go="rv">Соперники</a>':''}<a href="#" data-go="buy">Где купить</a><a href="#" data-go="src">Источники</a></div></nav>
+  <div class="in">
+  <section class="sec" id="ov"><h2>Коротко о модели</h2><p class="lead">Сравниваем с ${gen(cat)} ${eraL} в нашей базе (${fmtN(era.length)} моделей).</p>
+  ${ranked.length?`<div class="sw2"><div class="pc plus"><h3>Сильные стороны</h3><ul>${strong.map(x=>`<li><i>+</i><span><b>${esc(sname(x.d))}: ${esc(fmtVal(x.d,x.v))}</b> — ${esc(word(x,true))} ${gen(cat)}</span></li>`).join('')||'<li class="mute">Явных преимуществ среди ровесников нет: модель в середине по всем показателям.</li>'}</ul></div>
+  <div class="pc minus"><h3>Слабые места</h3><ul>${weak.map(x=>`<li><i>−</i><span><b>${esc(sname(x.d))}: ${esc(fmtVal(x.d,x.v))}</b> — ${esc(word(x,false))} ${gen(cat)}</span></li>`).join('')||'<li class="mute">Заметных слабых мест среди ровесников нет.</li>'}</ul></div></div>`:`<div class="note">${row[R.ok]?'Для сравнения с ровесниками пока мало числовых данных.':'Пока есть название и год. Характеристики появятся после сверки с официальными источниками — непроверенные цифры мы не показываем.'}</div>`}
+  </section>
+  ${have.length?`<section class="sec" id="sp"></section>`:''}
+  ${line.length>=3?`<section class="sec" id="ln"><h2>Линейка ${esc(brand)} ${esc(C.stems[row[R.st]].replace('#','…'))}</h2><p class="lead">Все поколения подряд. Зелёным — что стало лучше, оранжевым — что ухудшилось. Нажми на модель, чтобы перейти.</p><div class="pc">${lineHTML(cat,C,line,id)}</div></section>`:''}
+  ${riv.length?`<section class="sec" id="rv"><h2>Соперники</h2><p class="lead">Модели других брендов тех же лет с самыми похожими характеристиками.</p><div class="rail cards">${riv.map(r=>mcard(cat,r,C)).join('')}</div></section>`:''}
+  <section class="sec" id="buy"><h2>Где купить</h2><div class="buy"><div class="tb"><select aria-label="Страна"><option>Казахстан</option><option>США</option><option>Германия</option><option>Россия</option><option>Япония</option></select><span class="mute">Цены всех стран в одной валюте</span></div>
+  <p style="margin:0">Здесь появятся предложения проверенных магазинов: цена, наличие, дата проверки и история цены. Магазины подключаются на этапе 4 — придумывать цены мы не будем.</p></div></section>
+  <section class="sec" id="src"><h2>Источники и лицензии</h2><div class="pc"><p style="margin:0">Характеристики: ${esc((D.src||[]).map(x=>srcN[x]||x).join(', ')||'—')} (${esc((D.lic||[]).join(', ')||'—')}). Каждое значение хранит ссылку, дату получения и уровень доверия от A (производитель) до E (подсказка). ${hasPh(id)?`Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.`:'Фото этой модели пока нет: мы ставим только снимки со свободной лицензией или из пресс-китов.'}</p></div></section>
+  </div>`;
+  showroom(cat,id,brand,row[R.n],imgs);if(have.length)specsUI(cat,C,row,D,groups,eraL);
+  app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
+  $('#watch').onclick=()=>toast('Уведомления о цене — в Pro. Появятся вместе с магазинами');
+  const vp=$('#vsprev');if(vp)vp.onclick=()=>{cmp=[{cat,id:prev[R.id],name:prev[R.n],brand},{cat,id,name:row[R.n],brand}];upd();location.hash='#compare'};
+}
+function showroom(cat,id,brand,name,imgs){
+  const el=$('#show3');const tabs=['Фото','Поворот · Pro','Было и стало · Pro','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
+  const draw=t=>{
+    let body='';
+    if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
+      :`<div class="sm"><div class="poster big" style="--h:${hue(brand)}"><span class="pb">${esc(brand)}</span><b class="nm">${esc(name)}</b><em>Фото готовится: ставим только снимки со свободной лицензией или из пресс-китов</em></div></div>`;
+    else if(t===3)body=`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Видео</h3><p>На сайте здесь будет встроенный официальный ролик и лучшие обзоры. В прототипе плеер YouTube недоступен, поэтому открываем подборку обзоров на YouTube.</p><a class="btn p" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">▶ Обзоры на YouTube</a></div></div></div>`;
+    else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p><a class="btn p" href="#pro">Открыть в Pro</a></div></div></div>`;
+    el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t?'on':''}">${n}</button>`).join('')}</div>${body}`;
+    el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
+    el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(0)});
+    el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(0)});
+  };draw(0);
+}
+
+/* ---------- характеристики: вкладки и плитки вместо длинного списка ---------- */
+const GICON={display:'▭',performance:'⚡',memory:'▤',battery:'▮',power:'⏻',body:'◰',software:'⌘',general:'ℹ'};
+function specsUI(cat,C,row,D,groups,eraL){
+  const el=$('#sp');if(!el)return;const keys=Object.keys(groups);let g=keys[0];
+  const tile=d=>{const s=D.s[d.key],j=C.nums.indexOf(d.key),p=j>=0&&typeof s[0]==='number'?pctFast(eraSorted(cat,C,row[R.y],j),s[0],d.key):null;
+    return `<div class="stile"><small>${esc(sname(d))}</small><b>${esc(fmtVal(d,s[0]))}</b>${p!==null?`<div class="meter${p>=80?' hi':''}"><i style="width:${Math.max(4,p)}%"></i></div><small>${LOWER.has(d.key)?(BETTER[d.key]||['лучше'])[0]:'больше'}, чем у ${p}% ${gen(cat)} ${eraL}</small>`:''}</div>`};
+  const draw=()=>{el.innerHTML=`<h2>Характеристики</h2><p class="lead">Разделы вместо длинного списка. Полоска — место среди ровесников.</p>
+   <div class="stabs2">${keys.map(k=>`<button class="chip${k===g?' on':''}" data-sg="${k}">${GICON[k]||'•'} ${esc(GRP[k]||k)} <span class="mute">${groups[k].length}</span></button>`).join('')}<button class="chip${g==='*'?' on':''}" data-sg="*">Все сразу</button></div>
+   <div class="sgrid">${(g==='*'?keys.flatMap(k=>groups[k]):groups[g]).map(tile).join('')}</div>`;
+   el.querySelectorAll('[data-sg]').forEach(b=>b.onclick=()=>{g=b.dataset.sg;draw()})};
+  draw();
+}
+
+/* ---------- бренды ---------- */
+async function brandsView(){
+  app.innerHTML=`<section class="hero"><div class="in"><div style="padding:36px 0 44px"><h1 style="font-size:clamp(30px,4.4vw,54px)">Все бренды</h1><p class="sub" style="color:#c7d0dc;margin:8px 0 0">${fmtN(M.brands.length)} производителей техники. Найди свой или листай по алфавиту.</p></div></div></section>
+  <div class="in"><section class="sec" style="padding-top:28px"><div class="fb" style="max-width:520px"><input type="search" id="bq" placeholder="Например, BlackBerry, Vertu, Toyota" aria-label="Найти бренд"></div><div class="az" id="az"></div><div class="bgrid" id="bl"><p class="mute">Загружаем…</p></div></section></div>`;
+  await getSearch();
+  const cnt=new Map(),cats=new Map();S.rows.forEach(r=>{cnt.set(r[2],(cnt.get(r[2])||0)+1);const m=cats.get(r[2])||new Map();m.set(r[1],(m.get(r[1])||0)+1);cats.set(r[2],m)});
+  const all=[...cnt].filter(([b])=>!(S.cats&&false)).sort((a,b)=>M.brands[a[0]].localeCompare(M.brands[b[0]]));
+  const letters=[...new Set(all.map(([b])=>M.brands[b][0].toUpperCase()))].sort();
+  let L=null;
+  const draw=()=>{const q=norm($('#bq').value);let list=all.filter(([b])=>(!q||norm(M.brands[b]).includes(q))&&(!L||M.brands[b][0].toUpperCase()===L));
+    if(!q&&!L)list=[...list].sort((a,b)=>b[1]-a[1]).slice(0,120);
+    $('#bl').innerHTML=list.slice(0,400).map(([b,n])=>{const cs=[...cats.get(b)].sort((x,y)=>y[1]-x[1]).slice(0,3).map(([c,k])=>`${cname(S.cats[c])} ${fmtN(k)}`).join(' · ');return `<a class="bcard" href="#b-${b}"><b>${esc(M.brands[b])}</b><span>${fmtN(n)} моделей</span><span>${esc(cs)}</span></a>`}).join('')||'<p class="mute">Не нашли такой бренд.</p>';
+    $('#az').innerHTML=`<button class="${L?'':'on'}" data-l="">Топ</button>`+letters.map(x=>`<button class="${L===x?'on':''}" data-l="${esc(x)}">${esc(x)}</button>`).join('');
+    $('#az').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{L=b.dataset.l||null;draw()})};
+  $('#bq').oninput=draw;draw();
+}
+
+/* ---------- лента ---------- */
+let FEED=null;
+async function newsView(){
+  app.innerHTML=`<section class="hero"><div class="in"><div style="padding:36px 0 44px"><h1 style="font-size:clamp(30px,4.4vw,54px)">Лента</h1><p class="sub" style="color:#c7d0dc;margin:8px 0 0;max-width:700px">Выходы новых моделей по дням, с главными цифрами. Скоро здесь же — анонсы производителей, обзоры и слухи с пометкой «слух».</p></div></div></section>
+  <div class="in"><div class="feed"><div><div class="chips" id="ft"></div><div id="fl"><p class="mute" style="padding:30px 0">Загружаем…</p></div></div>
+  <aside class="fside"><div class="pc"><h3>Фильтр по мирам</h3><div class="chips" id="fw"></div></div><div class="pc"><h3>Скоро в ленте</h3><p class="mute" style="margin:0">Пресс-релизы производителей, премьеры и слухи. Слух помечается отдельно и не меняет характеристики, пока производитель его не подтвердит.</p></div></aside></div></div>`;
+  FEED=FEED||await getJSON('data/feed.json');
+  let w=null,tab='all';
+  const tabs=[['all','Все выходы'],['phones','Смартфоны'],['laptops','Ноутбуки'],['gpus','Видеокарты'],['tablets','Планшеты'],['smartwatches','Часы'],['cpus','Процессоры']];
+  const draw=()=>{
+    $('#ft').innerHTML=tabs.map(([k,n])=>`<button class="chip${tab===k?' on':''}" data-ft="${k}">${n}</button>`).join('');
+    $('#fw').innerHTML=WORDER.map(k=>`<button class="chip${w===k?' on':''}" data-fw="${k}">${esc(cname(k))}</button>`).join('');
+    let list=FEED.filter(f=>(tab==='all'||f.c===tab)&&(!w||catWorld(f.c)===w)).slice(0,160);let mo='',html='';
+    for(const f of list){const d=new Date(f.d+'T12:00:00'),m=d.toLocaleDateString('ru-RU',{month:'long',year:'numeric'});if(m!==mo){html+=`<div class="fmonth">${m[0].toUpperCase()+m.slice(1)}</div>`;mo=m}
+      html+=`<a class="fi" href="${href(f.c,f.i)}"><div class="fp">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster" style="--h:${hue(f.b)}"><span class="pb">${esc(f.b)}</span></div>`}</div><div class="fb2"><span class="k">${d.toLocaleDateString('ru-RU',{day:'numeric',month:'long'})} · ${esc(cname(f.c))}</span><h3>Вышел ${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`}
+    $('#fl').innerHTML=html||'<p class="mute">Пока пусто.</p>';
+    app.querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>{tab=b.dataset.ft;draw()});
+    app.querySelectorAll('[data-fw]').forEach(b=>b.onclick=()=>{w=w===b.dataset.fw?null:b.dataset.fw;draw()})};
+  draw();
+}
+
+/* ---------- бренд ---------- */
+async function brandView(bi){
+  bi=+bi;const b=M.brands[bi];if(b===undefined)return notFound();
+  app.innerHTML=`<section class="load"><div class="in">Собираем всё о ${esc(b)}…</div></section>`;
+  await getSearch();
+  const rows=S.rows.filter(r=>r[2]===bi);
+  const byCat=new Map();rows.forEach(r=>byCat.set(r[1],(byCat.get(r[1])||0)+1));
+  const yrs=new Map();rows.forEach(r=>r[4]&&r[4]>=1990&&yrs.set(r[4],(yrs.get(r[4])||0)+1));const ys=[...yrs].sort((a,b)=>a[0]-b[0]);const ym=Math.max(1,...ys.map(x=>x[1]));
+  const newest=[...rows].filter(r=>r[5]).sort((a,b)=>(b[4]||0)-(a[4]||0)||b[0]-a[0]).slice(0,12);
+  app.innerHTML=`<section class="hero" style="background:radial-gradient(120% 120% at 90% 0,hsl(${hue(b)} 60% 35% / .6),var(--navy) 60%,#05071c)"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / Бренды / ${esc(b)}</div>
+  <div class="chead"><div><h1>${esc(b)}</h1><p style="color:#dfe3ff;margin:0">${fmtN(rows.length)} моделей в ${byCat.size} ${byCat.size===1?'категории':'категориях'}${ys.length?` · ${ys[0][0]}–${ys[ys.length-1][0]}`:''}</p></div>
+  ${ys.length>2?`<div><div style="font-size:13px;color:#aeb5e6;margin-bottom:6px">Выпуск моделей по годам</div><div class="yh">${ys.map(([y,n])=>`<button style="height:${Math.max(2,n/ym*100)}%" title="${y}: ${n}" aria-label="${y}: ${n}"></button>`).join('')}</div><div class="yhl"><span>${ys[0][0]}</span><span>${ys[ys.length-1][0]}</span></div></div>`:''}</div></div></section>
+  <div class="in"><section class="sec"><h2>Экосистема ${esc(b)}</h2><p class="lead">Все виды техники бренда в одном месте.</p>
+  <div class="brandh">${[...byCat].sort((a,b)=>b[1]-a[1]).map(([ci,n])=>{const c=S.cats[ci];return `<a class="task" href="#c-${c}" data-bf="${c}"><b>${esc(cname(c))}</b><span>${fmtN(n)} моделей</span></a>`}).join('')}</div></section>
+  ${newest.length?`<section class="sec"><h2>Новые модели</h2><div class="mgrid" id="bnew"></div></section>`:''}</div>`;
+  app.querySelectorAll('[data-bf]').forEach(a=>a.onclick=()=>{F={cat:a.dataset.bf,brands:new Set([bi]),rng:{},year:[null,null],facet:null,ok:false,sort:'new',q:'',lim:48,view:'grid'}});
+  if(newest.length){const cats=[...new Set(newest.map(r=>S.cats[r[1]]))];await Promise.all(cats.map(getCat));
+    $('#bnew').innerHTML=newest.map(r=>{const c=S.cats[r[1]],C=CAT[c],row=C.rows.find(x=>x[R.id]===r[0]);return row?mcard(c,row,C):''}).join('')}
+}
+
+/* ---------- подбор ---------- */
+const TASKS=[
+ {id:'phones-battery',cat:'phones',t:'Телефон, который дольше держит заряд',d:'Большая батарея и быстрая зарядка, свежие модели',w:{battery_mah:2,charging_wired_w:1,weight_g:0},y:2024},
+ {id:'phones-light',cat:'phones',t:'Компактный и лёгкий телефон',d:'Маленький вес и экран без потери плотности',w:{weight_g:2,display_ppi:1,display_size_in:0},y:2023},
+ {id:'laptops-light',cat:'laptops',t:'Лёгкий ноутбук с большой памятью',d:'Для поездок: мало весит, много оперативки',w:{weight_g:2,ram_gb:2,storage_gb:1},y:2024},
+ {id:'gpus-4k',cat:'gpus',t:'Видеокарта для игр в 4K',d:'Много видеопамяти и высокая производительность',w:{fp32_tflops:2,memory_gb:2,tdp_w:0},y:2023},
+ {id:'cpus-work',cat:'cpus',t:'Процессор для монтажа и 3D',d:'Больше ядер и потоков, высокая частота',w:{cores:2,threads:2,boost_clock_ghz:1},y:2023},
+ {id:'tablets-big',cat:'tablets',t:'Планшет с большим экраном',d:'Экран и батарея важнее веса',w:{display_size_in:2,battery_mah:1,display_ppi:1},y:2024},
+];
+const FCATS=['phones','laptops','tablets','gpus','cpus','smartwatches','monitors','mobile-chips'];
+async function finderView(arg){
+  let task=TASKS.find(x=>x.id===arg),cat=task?task.cat:(FCATS.includes(arg)?arg:'phones');
+  const C=await getCat(cat);const defs=M.specs[cat]||[];
+  const W={};C.nums.forEach(k=>W[k]=task?(task.w[k]??0):1);let yFrom=task?task.y:YEAR-2;let facet=null;
+  const fc=new Map();C.rows.forEach(r=>r[R.ok]&&r[R.f]&&fc.set(r[R.f],(fc.get(r[R.f])||0)+1));
+  app.innerHTML=`<section class="hero"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / Подбор</div><div style="padding:20px 0 44px"><h1 style="font-size:clamp(30px,4.4vw,54px);margin:10px 0">Подбор под задачу</h1><p class="sub" style="color:#c9cff3;max-width:640px;margin:0">Отметь, что для тебя важно. Мы сравним все подходящие модели и объясним, почему они наверху.</p>
+  <div class="chips" style="margin-top:18px">${TASKS.map(x=>`<a class="btn ghost${x.id===arg?' on':''}" href="#f-${x.id}">${esc(x.t)}</a>`).join('')}</div></div></div></section>
+  <div class="in"><div class="fgrid"><aside class="flt"><div class="fb"><h4>Что подбираем</h4><select id="fcat" style="width:100%;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 10px">${FCATS.map(c=>`<option value="${c}" ${c===cat?'selected':''}>${esc(cname(c))}</option>`).join('')}</select></div>
+  <div class="fb"><h4>Насколько важно</h4><div class="prio">${C.nums.map(k=>{const d=defs.find(x=>x.key===k);return `<div class="p"><span>${esc(sname(d))}${LOWER.has(k)?' <small class="mute">(меньше — лучше)</small>':''}</span><div class="seg" data-pk="${k}">${['Нет','Важно','Очень'].map((n,i)=>`<button data-pv="${i}" class="${W[k]===i?'on':''}">${n}</button>`).join('')}</div></div>`}).join('')}</div></div>
+  <div class="fb"><h4>Не старше</h4><div class="chips">${[YEAR-1,YEAR-2,YEAR-4,0].map(y=>`<button class="chip${yFrom===y?' on':''}" data-yf="${y}">${y?y+' года':'любые'}</button>`).join('')}</div></div>
+  ${fc.size?`<div class="fb"><h4>${esc(sname(defs.find(d=>d.key===C.facet)||{ru:'Тип'}))}</h4><div class="chips">${[...fc].sort((a,b)=>b[1]-a[1]).slice(0,6).map(([v])=>`<button class="chip" data-ff="${esc(v)}">${esc(v)}</button>`).join('')}</div></div>`:''}
+  </aside><div><div class="sh" style="margin-bottom:14px"><h2 style="font-size:24px" id="fhd"></h2></div><div class="res" id="fres"></div></div></div></div>`;
+  const run=()=>{
+    const cand=C.rows.filter(r=>r[R.ok]&&(!yFrom||(r[R.y]||0)>=yFrom)&&(!facet||r[R.f]===facet));
+    const act=C.nums.map((k,j)=>({k,j,w:W[k]})).filter(x=>x.w>0);
+    const sorted=act.map(x=>cand.map(r=>r[R.N+x.j]).filter(v=>typeof v==='number').sort((a,b)=>a-b));
+    const P=(x,i,v)=>{const a=sorted[i];if(typeof v!=='number'||!a.length)return null;let lo=0,hi=a.length;while(lo<hi){const m=(lo+hi)>>1;if(a[m]<v)lo=m+1;else hi=m}let p=lo/a.length;if(LOWER.has(x.k)){let l2=0,h2=a.length;while(l2<h2){const m=(l2+h2)>>1;if(a[m]<=v)l2=m+1;else h2=m}p=1-l2/a.length}return p};
+    const tw=act.reduce((s,x)=>s+x.w,0)||1;
+    const sc=cand.map(r=>{let s=0,miss=0;const why=act.map((x,i)=>{const p=P(x,i,r[R.N+x.j]);if(p===null){miss++;return null}s+=p*x.w;return [x,p]});return [s/tw-miss*0.15,r,why]}).sort((a,b)=>b[0]-a[0]).slice(0,15);
+    $('#fhd').textContent=`Лучшие из ${fmtN(cand.length)} ${gen(cat)}`;
+    $('#fres').innerHTML=act.length?sc.map(([s,r,why],i)=>`<div class="ri"><div class="rk">${i+1}</div><a class="pic" href="${href(cat,r[R.id])}" aria-hidden="true" tabindex="-1">${thumb(cat,r[R.id],bname(r[R.b]),r[R.n])}</a><div><a href="${href(cat,r[R.id])}" style="text-decoration:none"><b>${esc(bname(r[R.b]))} ${esc(r[R.n])}</b></a> <span class="mute">${r[R.y]||''}</span>
+     <div class="why">${why.filter(Boolean).map(([x,p])=>{const d=defs.find(z=>z.key===x.k);return `<div>${esc(sname(d))}: <b style="color:var(--ink)">${esc(fmtVal(d,r[R.N+x.j]))}</b><div class="meter${p>=.8?' hi':''}" style="background:var(--line)"><i style="width:${Math.max(3,p*100)}%"></i></div></div>`}).join('')}</div></div>
+     <div class="sc" title="Оценка из 100">${Math.max(0,Math.round(s*100))}</div></div>`).join(''):'<div class="note">Отметь хотя бы одну характеристику как важную.</div>';
+  };
+  app.querySelectorAll('[data-pk]').forEach(sg=>sg.querySelectorAll('[data-pv]').forEach(b=>b.onclick=()=>{W[sg.dataset.pk]=+b.dataset.pv;sg.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));run()}));
+  app.querySelectorAll('[data-yf]').forEach(b=>b.onclick=()=>{yFrom=+b.dataset.yf;app.querySelectorAll('[data-yf]').forEach(x=>x.classList.toggle('on',x===b));run()});
+  app.querySelectorAll('[data-ff]').forEach(b=>b.onclick=()=>{facet=facet===b.dataset.ff?null:b.dataset.ff;app.querySelectorAll('[data-ff]').forEach(x=>x.classList.toggle('on',x.dataset.ff===facet));run()});
+  $('#fcat').onchange=e=>location.hash='#f-'+e.target.value;
+  run();
+}
+
+/* ---------- сравнение ---------- */
+async function compareView(){
+  tray();
+  if(!cmp.length){app.innerHTML=`<section class="hero"><div class="in"><div style="padding:40px 0 50px"><h1 style="font-size:clamp(30px,4vw,50px)">Сравнение</h1><p class="sub" style="color:#c7d0dc">Выбери вид техники и добавь до 4 моделей — покажем разницу шкалами в масштабе.</p></div></div></section>
+  <div class="in"><div class="catpick">${M.categories.filter(c=>c.parent&&c.models).sort((a,b)=>b.models-a.models).map(c=>`<button class="bcard" data-cp="${c.slug}" style="text-align:left"><b>${esc(cname(c.slug))}</b><span>${fmtN(c.models)} моделей</span></button>`).join('')}</div></div>`;
+  app.querySelectorAll('[data-cp]').forEach(b=>b.onclick=()=>openPal(cname(b.dataset.cp).toLowerCase()+' '));return}
+  const cat=cmp[0].cat,C=await getCat(cat),defs=M.specs[cat]||[];
+  const rows=cmp.map(x=>C.rows.find(r=>r[R.id]===x.id)).filter(Boolean);
+  const dets=await Promise.all(rows.map(async r=>(await getShard(cat,r[R.sh]))[r[R.id]]||{s:{}}));
+  const use=defs.filter(d=>dets.some(D=>D.s[d.key])).sort((a,b)=>GORD.indexOf(a.grp)-GORD.indexOf(b.grp));
+  let only=false;
+  const draw=()=>{let html='',lg='';
+   use.forEach(d=>{const vs=dets.map(D=>D.s[d.key]?.[0]),fv=vs.map(v=>fmtVal(d,v));if(only&&new Set(fv).size<2)return;
+    const nums=vs.map(v=>typeof v==='number'?v:null),have=nums.filter(x=>x!==null);let best=null;
+    if(have.length>1&&new Set(have).size>1)best=LOWER.has(d.key)?Math.min(...have):Math.max(...have);const mx=Math.max(...have.map(Math.abs),0);
+    if(d.grp!==lg){html+=`<tr class="gh"><td colspan="${rows.length+1}">${esc(GRP[d.grp]||d.grp)}</td></tr>`;lg=d.grp}
+    html+=`<tr><td>${esc(sname(d))}</td>${fv.map((v,i)=>`<td class="${nums[i]!==null&&nums[i]===best?'win':''}"><b>${esc(v)||'<span class="mute">нет данных</span>'}</b>${nums[i]!==null&&mx?`<div class="cb"><i style="width:${Math.max(4,Math.abs(nums[i])/mx*100)}%"></i></div>`:''}</td>`).join('')}</tr>`});
+   $('#ct').innerHTML=`<thead><tr><th></th>${rows.map(r=>`<th><div class="cmph">${thumb(cat,r[R.id],bname(r[R.b]),r[R.n])}<a href="${href(cat,r[R.id])}" style="text-decoration:none"><b>${esc(bname(r[R.b]))} ${esc(r[R.n])}</b></a><span class="mute">${r[R.y]||''}</span><button class="chip" data-rm="${r[R.id]}">Убрать</button></div></th>`).join('')}</tr></thead><tbody>${html}</tbody>`;
+   app.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{toggleCmp(cat,b.dataset.rm).then(compareView)});
+  };
+  app.innerHTML=`<section class="hero"><div class="in"><div style="padding:30px 0 40px" class="sh"><div><h1 style="font-size:clamp(28px,4vw,48px)">Сравнение: ${esc(cname(cat).toLowerCase())}</h1><p class="sub" style="color:#c9cff3;margin:8px 0 0">Полоски показывают разницу в масштабе. Цветом отмечено лучшее значение только там, где «больше» или «меньше» однозначно лучше.</p></div>
+  <div class="seg" style="background:#ffffff12;border-color:#ffffff30"><button class="on" id="call" style="color:#fff">Всё</button><button id="cdiff" style="color:#fff">Только различия</button></div></div></div></section>
+  <div class="in"><div class="tb" style="margin-top:22px">${rows.length<4?`<button class="btn" data-ask="${esc(cname(cat).toLowerCase())} ">+ Добавить модель</button>`:''}<button class="btn" id="cclr">Очистить сравнение</button></div><div class="scroll"><table class="cmp" id="ct"></table></div></div>`;
+  draw();
+  $('#call').onclick=()=>{only=false;$('#call').classList.add('on');$('#cdiff').classList.remove('on');draw()};
+  $('#cdiff').onclick=()=>{only=true;$('#cdiff').classList.add('on');$('#call').classList.remove('on');draw()};
+  $('#cclr').onclick=()=>{cmp=[];upd();compareView()};
+}
+
+/* ---------- прочие страницы ---------- */
+async function savedView(){
+  app.innerHTML=`<section class="hero"><div class="in"><div style="padding:36px 0 44px"><h1 style="font-size:clamp(28px,4vw,48px)">Мой список</h1><p class="sub" style="color:#c9cff3;margin:8px 0 0">Модели, которые ты отметил ♥. Пока хранятся в этом браузере; с аккаунтом — на всех устройствах.</p></div></div></section><div class="in"><section class="sec"><div class="mgrid" id="sv"></div></section></div>`;
+  if(!saved.length){$('#sv').outerHTML='<div class="note">Пока пусто. Нажми ♥ на любой карточке.</div>';return}
+  const cats=[...new Set(saved.map(x=>x.cat))];await Promise.all(cats.map(getCat));
+  $('#sv').innerHTML=saved.map(x=>{const C=CAT[x.cat],r=C.rows.find(y=>y[R.id]===x.id);return r?mcard(x.cat,r,C):''}).join('');
+}
+async function newView(){
+  const cats=['phones','laptops','tablets','smartwatches','gpus','cpus','cars','motorcycles'];
+  app.innerHTML=`<section class="hero"><div class="in"><div style="padding:36px 0 44px"><h1 style="font-size:clamp(28px,4vw,48px)">Новинки</h1><p class="sub" style="color:#c9cff3;margin:8px 0 0;max-width:680px">Свежие модели по мирам. Скоро здесь же — новости производителей и слухи с явной пометкой «слух»: утечка не становится фактом, пока её не подтвердит производитель.</p></div></div></section><div class="in" id="nv"></div>`;
+  for(const c of cats){const C=await getCat(c).catch(()=>null);if(!C)continue;const f=(M.featured[c]||[]).map(x=>C.rows.find(r=>r[R.id]===x[0])).filter(Boolean);
+    const list=f.length?f:C.rows.filter(r=>hasPh(r[R.id])).sort((a,b)=>(b[R.y]||0)-(a[R.y]||0)).slice(0,12);if(!list.length)continue;
+    $('#nv')?.insertAdjacentHTML('beforeend',`<section class="sec"><div class="sh"><h2>${esc(cname(c))}</h2><a href="#c-${c}">Все ${fmtN(catM(c).models)} →</a></div><div class="rail cards" style="margin-top:14px">${list.map(r=>mcard(c,r,C)).join('')}</div></section>`)}
+}
+function proView(){
+  let yr=true;
+  const P=[['Free',0,0,['Вся энциклопедия, поиск и подбор','Сравнение до 4 моделей','Официальные фото и видео','Где купить и сегодняшние цены']],['Pro',4.99,39,['Поворот моделей и HD-иллюстрации','Реставрация архивных фото','История цен по странам','Уведомления о скидках и новинках','Без рекламы'],1],['Business',49,490,['Всё из Pro для команды','Выгрузки и API','Отчёты по рынку и ценам','Размещение для магазинов и дилеров']]];
+  const draw=()=>{$('#plans').innerHTML=P.map(([n,mo,y,f,best])=>`<div class="plan${best?' best':''}"><h3>${n}</h3><div class="price">${mo?(yr?y+' $':String(mo).replace('.',',')+' $'):'0 $'}<small> ${mo?(yr?'в год':'в месяц'):'навсегда'}</small></div>${mo&&yr?`<small>Выгода ${Math.round((1-y/(mo*12))*100)}% против помесячной оплаты</small>`:''}<ul>${f.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn ${best?'p':''}" data-buy="1">${mo?'Оформить':'Пользоваться'}</button></div>`).join('');
+   app.querySelectorAll('[data-buy]').forEach(b=>b.onclick=()=>toast('Оплата подключается через Paddle после запуска сайта'))};
+  app.innerHTML=`<section class="hero"><div class="in"><div style="padding:36px 0 44px" class="sh"><div><h1 style="font-size:clamp(28px,4vw,48px)">Smartgesta Pro</h1><p class="sub" style="color:#c9cff3;margin:8px 0 0;max-width:640px">Энциклопедия бесплатна для всех. Платно только то, что делаем мы сами.</p></div><div class="seg" style="background:#ffffff12;border-color:#ffffff30"><button id="pm" style="color:#fff">Помесячно</button><button id="py" class="on" style="color:#fff">Годовой</button></div></div></div></section><div class="in"><div class="plans" id="plans"></div></div>`;
+  draw();$('#pm').onclick=()=>{yr=false;$('#pm').classList.add('on');$('#py').classList.remove('on');draw()};$('#py').onclick=()=>{yr=true;$('#py').classList.add('on');$('#pm').classList.remove('on');draw()};
+}
+function aboutView(){
+  app.innerHTML=`<section class="hero"><div class="in"><div style="padding:36px 0 44px"><h1 style="font-size:clamp(28px,4vw,48px)">Как мы проверяем данные</h1></div></div></section>
+  <div class="in"><section class="sec"><div class="trust">${[['Источник','Каждое значение хранится с источником, ссылкой, лицензией и датой. Старые значения уходят в историю, а не стираются.'],['Сверка','Если источники расходятся, значение не выбирается наугад: оно уходит в очередь проверки.'],['Здравый смысл','Автопроверки ловят невозможное: 12 ГБ памяти у телефона 2008 года, турбо-частоту ниже базовой.'],['Публикация','Страница попадает в поиск, только когда у модели есть год, 5 проверенных характеристик и нет споров.']].map(([h,p])=>`<div><h3 style="font:600 18px Unbounded;margin-bottom:8px">${h}</h3>${p}</div>`).join('')}</div></section>
+  <section class="sec"><h2>Источники</h2><p class="lead">Мобильные устройства и компьютеры: TechAPI, CC BY-SA 4.0 («Data from TechAPI»). Транспорт: VehiclesDB, CC BY 4.0. Следующие: Wikidata, EPA, NHTSA, EPREL и сайты производителей.</p></section></div>`;
+}
+function notFound(){app.innerHTML=`<section class="hero"><div class="in"><div style="padding:60px 0"><h1>Страница не найдена</h1><p class="sub" style="color:#c9cff3"><a href="#home">На главную</a></p></div></div></section>`}
+
+/* ---------- маршруты и язык ---------- */
+async function route(){if(document.startViewTransition&&!route._busy){route._busy=1;try{await document.startViewTransition(()=>route2()).updateCallbackDone}finally{route._busy=0}}else await route2()}
+async function route2(){
+  const h=location.hash.slice(1)||'home';megaOpen(false);
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',h===a.dataset.nav||(a.dataset.nav==='finder'&&h.startsWith('f-'))));
+  window.scrollTo(0,0);
+  try{
+    if(h==='home')home();else if(h==='compare')await compareView();else if(h==='saved')await savedView();else if(h==='new'||h==='news')await newsView();else if(h==='brands')await brandsView();
+    else if(h==='pro')proView();else if(h==='about')aboutView();else if(h==='finder')await finderView('phones-battery');
+    else if(h.startsWith('w-'))worldView(h.slice(2));
+    else if(h.startsWith('c-'))await catView(h.slice(2));
+    else if(h.startsWith('f-'))await finderView(h.slice(2));
+    else if(h.startsWith('b-'))await brandView(h.slice(2));
+    else if(h.startsWith('m-')){const m=h.slice(2).match(/^(.+)-(\d+)$/);m?await modelView(m[1],m[2]):notFound()}
+    else home();
+  }catch(e){console.error(e);app.innerHTML=`<section class="hero"><div class="in"><div style="padding:60px 0"><h1>Не удалось загрузить</h1><p class="sub" style="color:#c9cff3">Проверь соединение и обнови страницу.</p></div></div></section>`}
+  tray();
+}
+function initLang(){
+  const s=$('#lang');s.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${n}</option>`).join('');s.value=lang;
+  const apply=()=>{document.documentElement.lang=lang;document.documentElement.dir=RTL.includes(lang)?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>{e.dataset.ru=e.dataset.ru||e.textContent;e.textContent=t(e.dataset.t,e.dataset.ru)})};
+  s.onchange=()=>{lang=s.value;store.set('sg-lang',lang);apply();route();if(lang!=='ru')toast(`${LANGS.find(l=>l[0]===lang)[1]}: полный перевод интерфейса появится в рабочей версии сайта. Направление текста уже переключается`)};
+  apply();
+}
+(async()=>{
+  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}))}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
+  initLang();upd();route();window.addEventListener('hashchange',route);
+  setTimeout(()=>getSearch(),2500);
+})();
+}

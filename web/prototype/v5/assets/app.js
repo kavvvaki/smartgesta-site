@@ -364,7 +364,7 @@ function home(){
   const QI={car:'<path d="M3 13l2-5h14l2 5v5H3z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/>',ph:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',pl:'<path d="M2 13l8-2 5-8h2l-2 8 5 1 2-2h1l-1 4 1 4h-1l-2-2-5 1 2 8h-2l-5-8-8-2z"/>'};
   const qi=(k,c)=>`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" aria-hidden="true">${QI[k]}</svg>`;
   app.innerHTML=`<section class="hero5"><div class="in"><div class="h5g"><div>
-   <a class="newtag" href="#m-phones-38969"><b>NEW</b><span>Galaxy S26 · Exynos 2600 · 4 300 мА·ч</span><span style="color:var(--cy)">→</span></a>
+   <a class="newtag" href="#m-phones-18218"><b>NEW</b><span>iPhone 17 Pro · A19 Pro · 4 252 мА·ч</span><span style="color:var(--cy)">→</span></a>
    <h1><span class="chrome">Техника в деталях.</span><br><span class="neon">От микросхем до авиалайнеров</span></h1>
    <p class="sub">Изучайте модели, технологии, поколения и устройство сложнейших машин. ${fmtN(nModels)} моделей от ${fmtN(tt.brands)} брендов.</p>
    <div class="ask5"><form id="askf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EE6FF" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><input id="askq" type="search" placeholder="Спросите о любой технике" aria-label="Спросить"><button>Найти</button></form></div>
@@ -372,11 +372,11 @@ function home(){
    <div class="qs5"><button data-ask="Toyota Land Cruiser">${qi('car','#2EE6FF')}Toyota Land Cruiser</button><button data-ask="BlackBerry">${qi('ph','#B84DFF')}BlackBerry</button><button data-ask="Vertu">${qi('ph','#FF2D87')}Vertu</button><button data-ask="видеокарта от 16 ГБ">${qi('chip','#9BD400')}Видеокарты от 16 ГБ</button><button data-ask="ноутбук легче 1,3 кг">${qi('chip','#2EE6FF')}Ноутбук легче 1,3 кг</button></div>
   </div>
   <div class="side5"><div class="stage5"><div class="grid5"></div><div class="ring5"></div><div class="glow5"></div>
-   <a href="#m-phones-38969" aria-label="Samsung Galaxy S26"><img class="ph" src="assets/cut/s26.webp" alt="Samsung Galaxy S26"></a>
+   <a href="#m-phones-18218" aria-label="Apple iPhone 17 Pro"><img class="ph" src="assets/cut/iphone17pro.webp" alt="Apple iPhone 17 Pro"></a>
    <a href="#m-gpus-63013" aria-label="GeForce RTX 4070 Ti Super"><img class="gp" src="assets/cut/rtx.webp" alt="GeForce RTX 4070 Ti Super"></a>
-   <a href="#m-smartwatches-46898" aria-label="Apple Watch Ultra 3"><img class="wt5" src="assets/cut/watch.webp" alt="Apple Watch Ultra 3"></a>
-   <a href="#c-cars" aria-label="Tesla Model S"><img class="car" src="assets/cut/tesla.webp" alt="Tesla Model S"></a></div>
-   <div class="chips5"><a class="ch5 a" href="#m-phones-38969"><small>ЭКРАН · GALAXY S26</small><b>6,3″ LTPO AMOLED</b></a><a class="ch5 b" href="#m-gpus-63013"><small>ВИДЕОПАМЯТЬ · RTX 4070 TI S</small><b>16 ГБ GDDR6X</b></a><a class="ch5 c" href="#c-cars"><small>TESLA MODEL S</small><b>2012 — 2026</b></a></div>
+   <a href="#m-smartwatches-46898" aria-label="Apple Watch Ultra 3"><img class="wt5" src="assets/cut/watchultra3.webp" alt="Apple Watch Ultra 3"></a>
+   <a href="#m-cars-64613" aria-label="Bugatti Tourbillon"><img class="car" src="assets/cut/tourbillon.webp" alt="Bugatti Tourbillon"></a></div>
+   <div class="chips5"><a class="ch5 a" href="#m-phones-18218"><small>ЭКРАН · IPHONE 17 PRO</small><b>6,27″ · 460 ppi</b></a><a class="ch5 b" href="#m-gpus-63013"><small>ВИДЕОПАМЯТЬ · RTX 4070 TI S</small><b>16 ГБ GDDR6X</b></a><a class="ch5 c" href="#m-cars-64613"><small>ГИПЕРКАР · BUGATTI</small><b>Tourbillon</b></a></div>
   </div></div>
   <div class="stats5"><div><b>${fmtN(nModels)}</b><span>моделей техники</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(Object.keys(MD.ids).length)}</b><span>моделей с фото</span></div><div><b>${fmtN(tt.lines)}</b><span>линеек и поколений</span></div></div>
   </div>
@@ -406,7 +406,7 @@ function home(){
   lineDemo();
   (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);const el=$('#hfeed');if(!el)return;el.innerHTML=FEED.filter(f=>hasPh(f.i)).slice(0,3).concat(FEED.filter(f=>!hasPh(f.i)).slice(0,3)).map(f=>`<a class="fi" style="grid-template-columns:minmax(0,1fr);margin:0" href="${href(f.c,f.i)}"><div class="fp" style="min-height:180px">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster" style="--h:${hue(f.b)}"><span class="pb">${esc(f.b)}</span></div>`}</div><div class="fb2" style="padding:0 16px 16px"><span class="k">${new Date(f.d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${esc(cname(f.c))}</span><h3>${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`).join('')})();
 }
-const CUT={phones:'s26',cars:'tesla',motorcycles:'s1000rr',laptops:'mbp',gpus:'rtx',smartwatches:'watch',tablets:null};
+const CUT={phones:'iphone17pro',cars:'temerario',motorcycles:'s1000rr',laptops:'mbp',gpus:'rtx',smartwatches:'watchultra3',tablets:null};
 const TOPB=['Apple','Samsung','Google','Xiaomi','Huawei','HONOR','OnePlus','OPPO','vivo','Sony','Nokia','Motorola','BlackBerry','Vertu','Nothing','Asus','Lenovo','Dell','HP','NVIDIA','AMD','Intel','Toyota','BMW','Mercedes-Benz','Tesla','Porsche','Ferrari','Lamborghini','Volkswagen','Honda','Ducati','Yamaha','Kawasaki','Boeing','Airbus','DJI','Caterpillar'];
 async function spotlight(){
   const el=$('#spot');if(!el)return;
@@ -606,13 +606,13 @@ async function modelView(cat,id){
   <p style="margin:0">Здесь появятся предложения проверенных магазинов: цена, наличие, дата проверки и история цены. Магазины подключаются на этапе 4 — придумывать цены мы не будем.</p></div></section>
   <section class="sec" id="src"><h2>Источники и лицензии</h2><div class="pc"><p style="margin:0">Характеристики: ${esc((D.src||[]).map(x=>srcN[x]||x).join(', ')||'—')} (${esc((D.lic||[]).join(', ')||'—')}). Каждое значение хранит ссылку, дату получения и уровень доверия от A (производитель) до E (подсказка). ${hasPh(id)?`Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.`:'Фото этой модели пока нет: мы ставим только снимки со свободной лицензией или из пресс-китов.'}</p></div></section>
   </div>`;
-  const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
+  const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)&&!['manufacturer','country','brand'].includes(d.key)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
   showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
   $('#watch').onclick=()=>toast('Уведомления о цене — в Pro. Появятся вместе с магазинами');
   const vp=$('#vsprev');if(vp)vp.onclick=()=>{cmp=[{cat,id:prev[R.id],name:prev[R.n],brand},{cat,id,name:row[R.n],brand}];upd();location.hash='#compare'};
 }
-const CUTM={38969:'s26',18214:'iphone',63013:'rtx',46898:'watch',48032:'mbp',48017:'mba',5360:'tesla',4604:'polestar',5470:'lc',6566:'s1000rr',6506:'gs'};
+const CUTM={18218:'iphone17pro',64613:'tourbillon',3051:'temerario',5358:'cybertruck',1628:'sf90',38969:'s26',18214:'iphone',63013:'rtx',46898:'watchultra3',48032:'mbp',48017:'mba',5360:'tesla',4604:'polestar',5470:'lc',6566:'s1000rr',6506:'gs'};
 const PIC={display:'<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/>',battery:'<rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4M6 10v4M9 10v4"/>',memory:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',performance:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',body:'<path d="M4 20h16M6 20l2-12h8l2 12M9 8a3 3 0 0 1 6 0"/>',power:'<path d="M12 2v10M6 6a8 8 0 1 0 12 0"/>',software:'<path d="M4 5h16v14H4zM8 9l3 3-3 3M13 15h3"/>',general:'<circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/>'};
 function posterHTML(brand,name,cat,P){const W=P.w;return `<div class="poster5" style="--a:${W.c};--b:${W.c2}"><div class="p5t"><small>${esc(brand)}</small><h3>${esc(name)}</h3><span>${esc(cname(cat))}${P.y?' · '+P.y:''}</span></div>
 <ul class="p5s">${P.specs.map(([l,v,g])=>`<li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">${PIC[g]||PIC.general}</svg></i><span><b>${esc(v)}</b><small>${esc(l)}</small></span></li>`).join('')}</ul>
