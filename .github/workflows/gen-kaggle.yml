@@ -14,9 +14,14 @@ jobs:
     env:
       KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
       KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_KEY }}
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q kaggle
+      - run: |
+          pip install -q -U kaggle
+          mkdir -p ~/.kaggle && printf '%s' "$KAGGLE_KEY" > ~/.kaggle/access_token && chmod 600 ~/.kaggle/access_token
+          printf '{"username":"%s","key":"%s"}' "$KAGGLE_USERNAME" "$KAGGLE_KEY" > ~/.kaggle/kaggle.json && chmod 600 ~/.kaggle/kaggle.json
+          kaggle kernels list --mine --page-size 1 >/dev/null && echo "kaggle auth ok"
       - name: start
         if: github.event.inputs.action == 'start'
         run: |
