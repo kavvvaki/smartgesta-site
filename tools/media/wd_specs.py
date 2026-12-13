@@ -25,6 +25,7 @@ qids = sorted(set(src.values())); ent = {}
 for i in range(0, len(qids), 50):
     d = get(dict(action="wbgetentities", ids="|".join(qids[i:i + 50]), props="claims", format="json"))
     ent.update(d.get("entities", {}))
+    if i % 5000 == 0: print("entities", i, flush=True)
 labels_needed = set(); out = {}
 for mid, q in src.items():
     c = ent.get(q, {}).get("claims", {}); props = {}

@@ -13,9 +13,11 @@ SUFFIX = re.compile(r"\b(motor company|motor corporation|motors?|automobiles?|au
 def norm(s):
     return re.sub(r"[^\w+]+", " ", str(s).lower().replace("ё", "е")).strip()
 
+STOP = {"general", "united", "national", "american", "international", "royal", "new", "standard", "british", "imperial", "universal", "first", "global", "china", "japan"}
 def bkey(s):
     k = norm(SUFFIX.sub(" ", norm(s)))
-    return k or norm(s)
+    if not k or k in STOP or len(k) < 3: return "§" + norm(s)
+    return k
 
 def main(path):
     d = json.load(open(path))
@@ -30,11 +32,16 @@ def main(path):
 
     # бренды: по Wikidata, по имени, по псевдонимам
     by_q, by_name = {}, {}
+    amb = set()
+    def put(k, bid):
+        if k in by_name and by_name[k] != bid: amb.add(k)
+        by_name.setdefault(k, bid)
     for bid, name, q in cur.execute("select id,name,wikidata_id from brand").fetchall():
         if q: by_q[q] = bid
-        by_name.setdefault(bkey(name), bid); by_name.setdefault(norm(name), bid)
+        put(bkey(name), bid); put(norm(name), bid)
     for bid, alias in cur.execute("select brand_id,alias from brand_alias").fetchall():
-        by_name.setdefault(bkey(alias), bid); by_name.setdefault(norm(alias), bid)
+        put(bkey(alias), bid); put(norm(alias), bid)
+    for k in amb: by_name.pop(k, None)
     slugs = {r[0] for r in cur.execute("select slug from brand").fetchall()}
     bname = dict(cur.execute("select id,name from brand").fetchall())
     new_brands = 0
@@ -45,7 +52,7 @@ def main(path):
         m = makers.get(q) or {}
         name = m.get("en") or m.get("ru")
         if not name or re.fullmatch(r"Q\d+", name): return None
-        for k in [bkey(name), norm(name)] + [bkey(a) for a in m.get("aka", [])]:
+        for k in [norm(name), bkey(name)] + [norm(a) for a in m.get("aka", [])] + [bkey(a) for a in m.get("aka", [])]:
             if k in by_name:
                 bid = by_name[k]
                 cur.execute("update brand set wikidata_id=%s where id=%s and wikidata_id is null and not exists(select 1 from brand where wikidata_id=%s)", (q, bid, q))
@@ -66,7 +73,7 @@ def main(path):
     mslugs = {(r[0], r[1], r[2]) for r in cur.execute("select category_id,brand_id,slug from model").fetchall()}
     linked = added = skipped = 0
     for q, it in items.items():
-        if it.get("cls") == "ship type": skipped += 1; continue
+        if it.get("cls") in ("ship type", "qid:Q29048322", "qid:Q15057021"): skipped += 1; continue
         c = cat_id.get(it["cat"]); label = it.get("en") or it.get("ru")
         if not c or not label or not it.get("mfr") or re.fullmatch(r"Q\d+", label): skipped += 1; continue
         if q in mq: linked += 1; continue
