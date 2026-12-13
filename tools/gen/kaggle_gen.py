@@ -8,7 +8,7 @@ T0 = time.time()
 REPO = os.environ.get("REPO", "kavvvaki/smartgesta-site"); START = int(os.environ.get("START", "0")); COUNT = int(os.environ.get("COUNT", "200"))
 MAX_MIN = float(os.environ.get("MAX_MIN", "690"))
 RAW = f"https://raw.githubusercontent.com/{REPO}/main/"
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "git+https://github.com/huggingface/diffusers", "transformers>=4.51", "accelerate", "bitsandbytes", "peft"], check=False)
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "git+https://github.com/huggingface/diffusers", "transformers>=4.51,<5", "accelerate", "bitsandbytes", "peft"], check=False)
 import torch
 from PIL import Image
 from diffusers import QwenImageEditPlusPipeline
@@ -43,6 +43,9 @@ add_hook_to_module(te, AlignDevicesHook(execution_device=torch.device("cuda:1"),
 pipe = QwenImageEditPlusPipeline.from_pretrained(M, transformer=tr, text_encoder=te, torch_dtype=dt)
 pipe.vae.to("cuda:0")
 print("devices: transformer cuda:0, text_encoder cuda:1, vae cuda:0", flush=True)
+for nm,mod in (("transformer",tr),("text_encoder",te),("vae",pipe.vae)):
+    meta=[n for n,t in list(mod.named_parameters())+list(mod.named_buffers()) if t.is_meta]
+    print("meta", nm, len(meta), meta[:8], flush=True)
 steps, cfg = 40, 4.0
 try:  # ускоритель Lightning (8 шагов), если доступен
     pipe.load_lora_weights("lightx2v/Qwen-Image-Lightning", weight_name="Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-8steps-V1.0-bf16.safetensors")
@@ -66,6 +69,8 @@ for j in jobs:
             out.append({**s, "gen": name, "sec": round(time.time() - t)}); print(j["id"], n, round(time.time() - t), "s", flush=True)
         except Exception as e:
             print("fail", j["id"], n, repr(e)[:300], flush=True)
+            import traceback as _tb
+            if not globals().get("_tbshown"): _tb.print_exc(); globals()["_tbshown"]=1
     if out: meta[j["id"]] = {"cat": j["cat"], "title": j["title"], "ai": True, "model": M, "prompt": "media/studio/PROMPTS.md#2", "images": out}
     json.dump(meta, open("/kaggle/working/out/meta.json", "w"), ensure_ascii=False)
 print("done", len(meta))
