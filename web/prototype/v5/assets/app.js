@@ -3,10 +3,12 @@
 const $=s=>document.querySelector(s), app=$('#app');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
-let M=null, S=null, lang=store.get('sg-lang','ru');
+/* язык: сохранённый выбор → язык браузера (если он у нас есть) → английский */
+const detectLang=()=>{try{for(const l of (navigator.languages||[navigator.language])){const c=String(l).toLowerCase().split('-')[0];if(c==='ru')return 'ru';if(c==='en')return 'en'}}catch(e){}return 'en'};
+let M=null, S=null, lang=store.get('sg-lang',detectLang());
 let cmp=store.get('sg-cmp2',[]), saved=store.get('sg-saved',[]);
 const CAT={}, DET={};
-let VIDS={};
+let VIDS={},OWN={};  /* OWN — фото, загруженные владельцем в режиме редактора (этот браузер) */
 const YEAR=new Date().getFullYear();  /* «Новинка» — по текущему году, а не по зашитой константе */
 
 /* ---------- загрузка с прогрессом ---------- */
@@ -40,9 +42,9 @@ const GRP={display:'Экран',performance:'Производительност�
 const GORD=['display','performance','memory','battery','power','body','software','general'];
 const GEN={phones:'телефонов',tablets:'планшетов',smartwatches:'часов',laptops:'ноутбуков',cpus:'процессоров',gpus:'видеокарт','mobile-chips':'мобильных чипов',monitors:'мониторов',cars:'автомобилей',motorcycles:'мотоциклов',trucks:'грузовиков'};
 const gen=c=>GEN[c]||'моделей';
-const LANGS=[['ru','Русский'],['en','English'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['nl','Nederlands'],['pl','Polski'],['uk','Українська'],['kk','Қазақша'],['uz','Oʻzbekcha'],['az','Azərbaycan'],['ky','Кыргызча'],['tr','Türkçe'],['ar','العربية'],['he','עברית'],['fa','فارسی'],['ur','اردو'],['hi','हिन्दी'],['bn','বাংলা'],['ta','தமிழ்'],['te','తెలుగు'],['mr','मराठी'],['zh','中文(简体)'],['zh-TW','中文(繁體)'],['ja','日本語'],['ko','한국어'],['vi','Tiếng Việt'],['th','ไทย'],['id','Bahasa Indonesia'],['ms','Bahasa Melayu'],['fil','Filipino'],['sv','Svenska'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['cs','Čeština'],['sk','Slovenčina'],['hu','Magyar'],['ro','Română'],['bg','Български'],['sr','Српски'],['hr','Hrvatski'],['el','Ελληνικά'],['lt','Lietuvių'],['lv','Latviešu'],['et','Eesti'],['ka','ქართული'],['hy','Հայերեն'],['sw','Kiswahili']];
+const LANGS=[['en','English'],['ru','Русский'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['nl','Nederlands'],['pl','Polski'],['uk','Українська'],['kk','Қазақша'],['uz','Oʻzbekcha'],['az','Azərbaycan'],['ky','Кыргызча'],['tr','Türkçe'],['ar','العربية'],['he','עברית'],['fa','فارسی'],['ur','اردو'],['hi','हिन्दी'],['bn','বাংলা'],['ta','தமிழ்'],['te','తెలుగు'],['mr','मराठी'],['zh','中文(简体)'],['zh-TW','中文(繁體)'],['ja','日本語'],['ko','한국어'],['vi','Tiếng Việt'],['th','ไทย'],['id','Bahasa Indonesia'],['ms','Bahasa Melayu'],['fil','Filipino'],['sv','Svenska'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['cs','Čeština'],['sk','Slovenčina'],['hu','Magyar'],['ro','Română'],['bg','Български'],['sr','Српски'],['hr','Hrvatski'],['el','Ελληνικά'],['lt','Lietuvių'],['lv','Latviešu'],['et','Eesti'],['ka','ქართული'],['hy','Հայերեն'],['sw','Kiswahili']];
 const RTL=['ar','he','fa','ur'];
-const T={en:{worlds:'Worlds of tech',searchPh:'Model, brand or task',finder:'Finder',new:'New',compare:'Compare'}};
+const T={en:{worlds:'Catalog',searchPh:'Search',finder:'Finder',new:'New',compare:'Compare'}};
 const t=(k,ru)=>(T[lang]&&T[lang][k])||ru;
 const catM=s=>M.categories.find(c=>c.slug===s);
 const cname=s=>{const c=catM(s);if(lang!=='ru'&&I18.categories&&I18.categories[s])return I18.categories[s];return c?(lang==='ru'&&c.ru?c.ru:c.en):s};
@@ -127,18 +129,19 @@ function keyChips(cat,row,C){
 /* ---------- фото (Wikimedia Commons) ---------- */
 // data/media.json: {ids:{id:[atlas, tile, nFull, [[author,license,page],...]]}, top:{cat:[ids]}, t:tileSize, g:gridSize}
 let MD={ids:{},top:{},t:320,g:6};const ATL={},TILE={};
-const hasPh=id=>!!MD.ids[id];
+const hasPh=id=>!!(OWN[id]&&OWN[id].length)||!!MD.ids[id];
 const goodPh=c=>{const t=MD.top[c]||[];return t.filter(id=>MD.ids[id][2]>=3).concat(t.filter(id=>MD.ids[id][2]<3))};
 const atlas=n=>ATL[n]||(ATL[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/img/a${n}.webp`}));
-async function cardSrc(id){const m=MD.ids[id];if(!m)return null;if(TILE[id])return TILE[id];
+async function cardSrc(id){if(OWN[id]&&OWN[id].length)return OWN[id][0];const m=MD.ids[id];if(!m)return null;if(TILE[id])return TILE[id];
   const im=await atlas(m[0]),t=MD.t,g=MD.g,cv=document.createElement('canvas');cv.width=cv.height=t;
   cv.getContext('2d').drawImage(im,(m[1]%g)*t,Math.floor(m[1]/g)*t,t,t,0,0,t,t);return TILE[id]=cv.toDataURL('image/webp',0.92)}
 const STR={},FULL={};
 const strip=n=>STR[n]||(STR[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/full/s${n}.webp`}));
-async function fullSrcs(id){const m=MD.ids[id];if(!m)return[];if(FULL[id])return FULL[id];
+async function fullSrcs(id){const own=OWN[id]||[];const m=MD.ids[id];if(!m)return own;if(own.length)return [...own,...(await fullSrcs0(id))];return fullSrcs0(id)}
+async function fullSrcs0(id){const m=MD.ids[id];if(!m)return[];if(FULL[id])return FULL[id];
   if(m[2]>0&&m[4]>=0){const im=await strip(m[4]),W=MD.fw,H=MD.fh;return FULL[id]=Array.from({length:m[2]},(_,i)=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,(m[5]+i)*H,W,H,0,0,W,H);return cv.toDataURL('image/webp',0.9)})}
   const c=await cardSrc(id);return c?[c]:[]}
-const credit=(id,i=0)=>{const m=MD.ids[id];if(!m)return'';const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
+const credit=(id,i=0)=>{if(OWN[id]&&OWN[id].length&&i<OWN[id].length)return'<span class="cr">Фото владельца сайта</span>';const m=MD.ids[id];if(!m)return'';i-=(OWN[id]||[]).length;const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
 const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok');if(MD.ids[+el.dataset.ci]?.[7])el.classList.add('cutimg')}})}),{rootMargin:'400px'});
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;(n.matches?.('[data-ci]')?[n]:[]).concat([...n.querySelectorAll('[data-ci]')]).forEach(el=>{if(!el.src)lazy.observe(el)})}))).observe(document.body,{childList:true,subtree:true});
 // маленькая картинка для поиска, подбора, сравнения
@@ -181,7 +184,7 @@ function mcard(cat,row,C,from){
    <div class="meta">${esc(brand)}${row[R.y]?' · '+row[R.y]:''}</div>
    <h3><a href="${href(cat,id)}">${esc(row[R.n])}</a></h3>
    ${row[R.ok]?(best&&best.p>=60?`<p class="verdict">${esc(sname(best.d))}: ${LOWER.has(best.k)?(BETTER[best.k]||['лучше'])[0]:'больше'}, чем у ${best.p}% ровесников</p>`:'<p class="verdict mute">Сбалансированная модель своего года</p>'):'<p class="verdict mute">Характеристики загружаются</p>'}
-   ${show.length?`<div class="cst">${show.map(x=>`<div class="st"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}${delta(x)}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div>`:''}</div>`).join('')}</div>`:''}
+   ${show.length?`<div class="cst">${show.map(x=>`<div class="st" data-k="${x.k}"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}${delta(x)}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div>`:''}</div>`).join('')}</div>`:''}
    ${line.length>1?`<div class="gen"><button data-gen="${prev?prev[R.id]:''}" ${prev?'':'disabled'} aria-label="Предыдущее поколение">‹<span>${prev?esc(prev[R.n]):''}</span></button><small>${li+1} из ${line.length} в линейке</small><button data-gen="${next?next[R.id]:''}" ${next?'':'disabled'} aria-label="Следующее поколение"><span>${next?esc(next[R.n]):''}</span>›</button></div>`:''}
   </div></article>`;
 }
@@ -208,7 +211,7 @@ async function quickView(cat,id){
   box.innerHTML=`<div class="qvb"><button class="x" aria-label="Закрыть">✕</button>
    <div class="qvg">${imgs.length?`<div class="qmain" data-zoom="${id}|0"><img src="${imgs[0]}" alt="${esc(brand+' '+row[R.n])}"></div><div class="qth">${imgs.map((s,i)=>`<button data-qi="${i}" class="${i?'':'on'}"><img src="${s}" alt=""></button>`).join('')}</div><div class="qcr">${credit(id)}</div>`:`<div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(row[R.n])}</b><em>Фото готовится</em></div>`}</div>
    <div class="qvi"><div class="meta">${esc(brand)} · ${esc(cname(cat))}${row[R.y]?' · '+row[R.y]:''}</div><h2>${esc(row[R.n])}</h2>
-   <div class="cst">${st.map(x=>`<div class="st"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div><small class="mute">${LOWER.has(x.k)?(BETTER[x.k]||['лучше'])[0]:'больше'}, чем у ${x.p}% ровесников</small>`:''}</div>`).join('')||'<p class="mute">Характеристики проверяются.</p>'}</div>
+   <div class="cst">${st.map(x=>`<div class="st" data-k="${x.k}"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div><small class="mute">${LOWER.has(x.k)?(BETTER[x.k]||['лучше'])[0]:'больше'}, чем у ${x.p}% ровесников</small>`:''}</div>`).join('')||'<p class="mute">Характеристики проверяются.</p>'}</div>
    ${line.length>1?`<div class="qline">${line.slice(Math.max(0,line.findIndex(r=>r[R.id]===id)-3),Math.max(0,line.findIndex(r=>r[R.id]===id)-3)+7).map(r=>`<button data-qgo="${r[R.id]}" class="${r[R.id]===id?'on':''}">${esc(r[R.n])}<small>${r[R.y]||''}</small></button>`).join('')}</div>`:''}
    <div class="chips" style="margin-top:16px"><a class="btn c" href="${href(cat,id)}">Открыть паспорт</a>${row[R.ok]?`<button class="btn" data-cmp="${cat}|${id}">${cmp.some(x=>x.id===id)?'✓ В сравнении':'+ Сравнить'}</button>`:''}<button class="btn" data-save="${cat}|${id}">♥</button></div></div></div>`;
   document.querySelectorAll('.qvw').forEach(x=>x.remove());document.body.appendChild(box);
@@ -432,7 +435,7 @@ function home(){
   $('#askf').onsubmit=e=>{e.preventDefault();const I=parseIntent(ask.value);if(I.cat){presetFromIntent(I);location.hash='#c-'+I.cat}else openPal(ask.value)};
   lineDemo();
   (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);
-   const dt=d=>new Date(d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'short',year:'numeric'});
+   const dt=d=>new Date(d+'T12:00:00').toLocaleDateString(lang==='ru'?'ru-RU':lang,{day:'numeric',month:'short',year:'numeric'});
    const ph=f=>hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<span class="neoph">${neo(f.c)}</span>`;
    const card=f=>`<a class="n7" href="${href(f.c,f.i)}"><span class="p7">${ph(f)}</span><span class="t7"><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>${esc(f.b)} ${esc(f.n)}</b><i>${f.s.slice(0,2).map(esc).join(' · ')}</i></span></a>`;
    const hn=$('#hubN');if(hn)hn.innerHTML=FEED.slice(0,4).map(f=>`<a class="hr8" href="${href(f.c,f.i)}"><i style="background:#2ee6ff"></i><span><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>Вышел ${esc(f.b)} ${esc(f.n)}</b></span></a>`).join('');
@@ -634,7 +637,7 @@ async function modelView(cat,id){
   <div class="mhero"><div><div class="show3" id="show3"></div></div><div class="mtitle">
    <a href="#b-${row[R.b]}" style="color:var(--cy);text-decoration:none;font-weight:600">${esc(brand)}</a>
    <h1>${esc(row[R.n])}</h1><div class="sub">${esc(cname(cat))}${y?' · '+y:''}${D.nv>1?` · ${D.nv} модификаций`:''}</div>
-   <div class="badges">${have.length?`<span class="badge">${have.length} характеристик</span>`:''}${hasPh(id)?`<span class="badge">${MD.ids[id][2]||1} фото</span>`:''}${D.nv>1?`<span class="badge">${D.nv} модификаций</span>`:''}</div>
+   <div class="badges">${have.length?`<span class="badge">${have.length} характеристик</span>`:''}${hasPh(id)?`<span class="badge">${((OWN[id]||[]).length+((MD.ids[id]||[])[2]||0))||1} фото</span>`:''}${D.nv>1?`<span class="badge">${D.nv} модификаций</span>`:''}</div>
    ${line.length>1?`<div class="gennav">${prev?`<a href="${href(cat,prev[R.id])}">‹ ${esc(prev[R.n])}</a>`:'<span></span>'}<span>${li+1} из ${line.length} в линейке</span>${next?`<a href="${href(cat,next[R.id])}">${esc(next[R.n])} ›</a>`:'<span></span>'}</div>`:''}
    ${big.length?`<div class="big4">${big.map(x=>`<div><small>${esc(sname(x.d))}</small><b>${esc(fmtVal(x.d,x.v))}</b><small>${esc(word(x,true))} ${gen(cat)} ${eraL}</small><div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(3,x.p)}%"></i></div></div>`).join('')}</div>`:''}
    ${vu.length>1?`<div class="vchips">${vu.slice(0,6).map(v=>`<span>${esc(v)}</span>`).join('')}${D.nv>6?`<span>ещё ${D.nv-6}</span>`:''}</div>`:''}
@@ -724,8 +727,8 @@ async function newsView(){
     $('#ft').innerHTML=tabs.map(([k,n])=>`<button class="chip${tab===k?' on':''}" data-ft="${k}">${n}</button>`).join('');
     $('#fw').innerHTML=WORDER.map(k=>`<button class="chip${w===k?' on':''}" data-fw="${k}">${esc(cname(k))}</button>`).join('');
     let list=FEED.filter(f=>(tab==='all'||f.c===tab)&&(!w||catWorld(f.c)===w)).slice(0,160);let mo='',html='';
-    for(const f of list){const d=new Date(f.d+'T12:00:00'),m=d.toLocaleDateString('ru-RU',{month:'long',year:'numeric'});if(m!==mo){html+=`<div class="fmonth">${m[0].toUpperCase()+m.slice(1)}</div>`;mo=m}
-      html+=`<a class="fi" href="${href(f.c,f.i)}"><div class="fp">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster neoph">${neo(f.c)}</div>`}</div><div class="fb2"><span class="k">${d.toLocaleDateString('ru-RU',{day:'numeric',month:'long'})} · ${esc(cname(f.c))}</span><h3>Вышел ${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`}
+    for(const f of list){const d=new Date(f.d+'T12:00:00'),m=d.toLocaleDateString(lang==='ru'?'ru-RU':lang,{month:'long',year:'numeric'});if(m!==mo){html+=`<div class="fmonth">${m[0].toUpperCase()+m.slice(1)}</div>`;mo=m}
+      html+=`<a class="fi" href="${href(f.c,f.i)}"><div class="fp">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster neoph">${neo(f.c)}</div>`}</div><div class="fb2"><span class="k">${d.toLocaleDateString(lang==='ru'?'ru-RU':lang,{day:'numeric',month:'long'})} · ${esc(cname(f.c))}</span><h3>Вышел ${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`}
     $('#fl').innerHTML=html||'<p class="mute">Пока пусто.</p>';
     app.querySelectorAll('[data-ft]').forEach(b=>b.onclick=()=>{tab=b.dataset.ft;draw()});
     app.querySelectorAll('[data-fw]').forEach(b=>b.onclick=()=>{w=w===b.dataset.fw?null:b.dataset.fw;draw()})};
@@ -901,14 +904,20 @@ async function route2(){
   tray();
 }
 let I18={};
-function trNode(root){if(lang==='ru'||!I18.ui)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const t=n.nodeValue.trim();if(t&&I18.ui[t])n.nodeValue=n.nodeValue.replace(t,I18.ui[t])}
+const CYR=/[А-Яа-яЁё]/;
+function trStr(t){if(!t||!CYR.test(t))return t;const k=t.replace(/\s+/g,' ').trim();if(I18.ui[k]!==undefined)return I18.ui[k];
+ let o=k;for(const [re,to] of (I18.rx||[]))if(re.test(o)){o=o.replace(re,to);break}
+ if(CYR.test(o))o=o.split(' · ').map(p=>{const q=p.trim();if(I18.ui[q]!==undefined)return I18.ui[q];let r=q;for(const [re,to] of (I18.units||[]))r=r.replace(re,to);return I18.ui[r]??r}).join(' · ');
+ return o}
+function trNode(root){if(lang==='ru'||!I18.ui)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const v=n.nodeValue;if(!CYR.test(v)||n.parentElement?.closest('script,style,[data-notr]'))continue;const t=v.trim();const r=trStr(t);if(r!==t)n.nodeValue=v.replace(t,r)}
+ (root.querySelectorAll?root.querySelectorAll('[placeholder],[aria-label],[title]'):[]).forEach(e=>['placeholder','aria-label','title'].forEach(a=>{const x=e.getAttribute(a);if(x&&CYR.test(x)){const r=trStr(x);if(r!==x)e.setAttribute(a,r)}}))
  root.querySelectorAll&&root.querySelectorAll('[placeholder],[aria-label]').forEach(e=>{for(const a of['placeholder','aria-label']){const v=e.getAttribute(a);if(v&&I18.ui[v])e.setAttribute(a,I18.ui[v])}})}
 const trObs=new MutationObserver(ms=>{if(lang==='ru')return;for(const m of ms)m.addedNodes.forEach(x=>{if(x.nodeType===1)trNode(x)})});
-async function loadI18(){I18={};if(lang==='ru')return;try{I18=await getJSON(`data/i18n/${lang}.json`)}catch(e){I18={}}}
+async function loadI18(){I18={};if(lang==='ru')return;if(lang!=='en'){try{I18=await getJSON(`data/i18n/${lang}.json`)}catch(e){I18={}}}if(!I18.ui&&window.I18_EN)I18=window.I18_EN}
 function initLang(){
   const s=$('#lang');s.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${n}</option>`).join('');s.value=lang;
   const apply=()=>{document.documentElement.lang=lang;document.documentElement.dir=RTL.includes(lang)?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>{e.dataset.ru=e.dataset.ru||e.textContent;e.textContent=t(e.dataset.t,e.dataset.ru)})};
-  s.onchange=async()=>{lang=s.value;store.set('sg-lang',lang);await loadI18();apply();await route();trNode(document.body);if(lang!=='ru'&&!I18.ui)toast(`${LANGS.find(l=>l[0]===lang)[1]}: перевод ещё готовится`)};
+  s.onchange=async()=>{lang=s.value;store.set('sg-lang',lang);await loadI18();apply();await route();trNode(document.body);if(!['ru','en'].includes(lang))toast(`${LANGS.find(l=>l[0]===lang)[1]}: translation in progress — showing English for now`)};
   apply();loadI18().then(()=>trNode(document.body));trObs.observe(document.body,{childList:true,subtree:true});
 }
 function initMode(){
@@ -920,8 +929,58 @@ function initMode(){
 }
 (async()=>{
   try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));getJSON('data/videos.json').then(v=>VIDS=v).catch(()=>{})}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
-  initLang();initMode();upd();route();window.addEventListener('hashchange',route);
+  initLang();initMode();upd();try{OWN=await ownLoad()}catch(e){}route();window.addEventListener('hashchange',route);
   setTimeout(()=>getSearch(),2500);
+/* ===================== Режим редактора (для владельца) =====================
+   Включается: Подвал → «Режим редактора» или адрес #edit-on. Фото хранятся в этом браузере (IndexedDB);
+   «Экспорт правок» скачивает файл — его можно передать, чтобы правки попали на сайт для всех. */
+const SBG={"gpus":.72,"jet-skis":.8,"computing":.78,"buses":.86,"helicopters":.86,"industrial":.86,"trucks":.86,"cars":.84,"phones":.78,"drones":.8,"marine":.8,"desktops":.74,"ships":.82,"rail":.86,"monitors":.71,"mopeds-scooters":.86,"motorcycles":.86,"laptops":.8,"tablets":.8,"cpus":.66,"robots":.86,"aircraft":.84,"cameras":.84,"vans":.86,"smartwatches":.66,"mobile-chips":.66,"boats-yachts":.84};
+const SBG_ALIAS={excavators:'industrial',loaders:'industrial',cranes:'industrial','compact-equipment':'industrial',tractors:'industrial',combines:'industrial','mining-trucks':'industrial',headphones:'smartwatches',tvs:'monitors',pdas:'phones','e-readers':'tablets'};
+function idb(){return new Promise((ok,no)=>{const r=indexedDB.open('sg-editor',1);r.onupgradeneeded=()=>r.result.createObjectStore('own');r.onsuccess=()=>ok(r.result);r.onerror=()=>no(r.error)})}
+async function ownLoad(){const db=await idb();return new Promise(ok=>{const out={};const tx=db.transaction('own');const c=tx.objectStore('own').openCursor();c.onsuccess=()=>{const x=c.result;if(x){out[x.key]=x.value.map(i=>i.out);x.continue()}else ok(out)}})}
+async function ownGet(id){const db=await idb();return new Promise(ok=>{const r=db.transaction('own').objectStore('own').get(String(id));r.onsuccess=()=>ok(r.result||[])})}
+async function ownPut(id,list){const db=await idb();return new Promise(ok=>{const tx=db.transaction('own','readwrite');list.length?tx.objectStore('own').put(list,String(id)):tx.objectStore('own').delete(String(id));tx.oncomplete=()=>{OWN[id]=list.map(i=>i.out);if(!list.length)delete OWN[id];ok()}})}
+const editorOn=()=>{try{return localStorage.getItem('sg-editor')==='1'}catch(e){return false}};
+addEventListener('hashchange',()=>{if(location.hash==='#edit-on'){try{localStorage.setItem('sg-editor','1')}catch(e){}toast('Режим редактора включён');history.back()}if(location.hash==='#edit-off'){try{localStorage.removeItem('sg-editor')}catch(e){}toast('Режим редактора выключен');history.back()}});
+function edBtn(){document.getElementById('ed8b')?.remove();const m=/^#m-([a-z0-9-]+)-(\d+)$/.exec(location.hash);if(!m||!editorOn())return;
+ const b=document.createElement('button');b.id='ed8b';b.className='ed8b';b.textContent='✎ Фото модели';b.onclick=()=>edOpen(m[1],+m[2]);document.body.appendChild(b)}
+addEventListener('hashchange',()=>setTimeout(edBtn,300));setTimeout(edBtn,1500);
+let RMBG=null;async function removeBg(blob){if(!RMBG){toast('Загружаю нейросеть для удаления фона (один раз, ~40 МБ)…');RMBG=await import('https://cdn.jsdelivr.net/npm/@imgly/background-removal@1.5.5/+esm')}
+ return RMBG.removeBackground(blob,{publicPath:'https://cdn.jsdelivr.net/npm/@imgly/background-removal-data@1.5.5/dist/',output:{format:'image/png'}})}
+const loadImg=src=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});
+const b2u=b=>new Promise(ok=>{const r=new FileReader();r.onload=()=>ok(r.result);r.readAsDataURL(b)});
+async function compose(it,cat){const bgKey=it.bg==='none'?null:(it.bg||SBG_ALIAS[cat]||cat);const src=await loadImg(it.cut||it.src);
+ let W=1600,H=1200,bg=null;if(bgKey&&SBG[bgKey]!==undefined){bg=await loadImg(`assets/studio/${bgKey}.webp`);W=bg.naturalWidth;H=bg.naturalHeight}
+ const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');if(bg)g.drawImage(bg,0,0,W,H);else if(!it.cut){g.fillStyle='#0c0e18';g.fillRect(0,0,W,H)}
+ const floor=bgKey?SBG[bgKey]:.88,sc=(it.scale||70)/100,fit=Math.min(W*.9/src.width,H*.8/src.height)*sc/.7;const w=src.width*fit,h=src.height*fit;
+ const x=(W-w)/2+(it.dx||0)/100*W,y=H*floor-h+(it.dy||0)/100*H;
+ if(it.cut&&bg){g.save();g.globalAlpha=.45;g.filter='blur(18px)';g.fillStyle='#000';g.beginPath();g.ellipse(x+w/2,y+h,w*.42,h*.035+8,0,0,Math.PI*2);g.fill();g.restore()}
+ g.drawImage(src,x,y,w,h);return c.toDataURL('image/webp',.9)}
+async function edOpen(cat,id){let list=await ownGet(id);const box=document.createElement('div');box.className='ed8';box.innerHTML=`<div class="ed8w" role="dialog" aria-label="Фото модели">
+ <div class="ed8h"><b>Фото модели · редактор</b><span class="mute">сохраняются в этом браузере</span><button class="x8" data-x>×</button></div>
+ <div class="ed8t"><label class="btn p">+ Добавить фото<input type="file" accept="image/*" multiple hidden data-add></label><button class="btn ghost" data-exp>Экспорт всех правок</button><span class="mute">Первое фото — главное. Источник и права на фото — на вашей ответственности.</span></div>
+ <div class="ed8l" data-list></div></div>`;document.body.appendChild(box);
+ const render=()=>{const L=box.querySelector('[data-list]');if(!list.length){L.innerHTML='<p class="mute" style="padding:20px">Фото пока нет. Нажмите «Добавить фото».</p>';return}
+  L.innerHTML=list.map((it,i)=>`<div class="ed8i" data-i="${i}"><img src="${it.out}" alt=""><div class="ed8c">
+   <div class="row"><button class="btn ghost" data-act="rmbg">${it.cut?'✓ Фон удалён':'Удалить фон'}</button><select data-act="bg"><option value="">Фон раздела</option><option value="none"${it.bg==='none'?' selected':''}>Без фона</option>${Object.keys(SBG).map(k=>`<option value="${k}"${it.bg===k?' selected':''}>${k}</option>`).join('')}</select></div>
+   <label>Размер <input type="range" min="20" max="140" value="${it.scale||70}" data-act="scale"></label>
+   <label>Влево / вправо <input type="range" min="-40" max="40" value="${it.dx||0}" data-act="dx"></label>
+   <label>Вверх / вниз <input type="range" min="-40" max="40" value="${it.dy||0}" data-act="dy"></label>
+   <div class="row"><button class="btn ghost" data-act="first"${i?'':' disabled'}>Сделать главным</button><button class="btn ghost" data-act="del">Удалить</button></div></div></div>`).join('')};
+ const save=async()=>{await ownPut(id,list);FULL[id]=null;TILE[id]=null};
+ const redo=async i=>{list[i].out=await compose(list[i],cat);render();await save()};
+ box.addEventListener('click',async e=>{const t=e.target;if(t.dataset.x!==undefined||t===box){box.remove();route();return}
+  if(t.dataset.exp!==undefined){const db=await idb();const all={};await new Promise(ok=>{const c=db.transaction('own').objectStore('own').openCursor();c.onsuccess=()=>{const x=c.result;if(x){all[x.key]=x.value.map(v=>({out:v.out,bg:v.bg,scale:v.scale,dx:v.dx,dy:v.dy,name:v.name}));x.continue()}else ok()}});
+   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({smartgesta_edits:1,at:new Date().toISOString(),models:all})],{type:'application/json'}));a.download='smartgesta-edits.json';a.click();return}
+  const it=t.closest('[data-i]');if(!it)return;const i=+it.dataset.i,act=t.dataset.act;
+  if(act==='del'){list.splice(i,1);render();await save()}
+  if(act==='first'){list.unshift(...list.splice(i,1));render();await save()}
+  if(act==='rmbg'&&!list[i].cut){t.disabled=true;t.textContent='Удаляю фон…';try{const blob=await (await fetch(list[i].src)).blob();list[i].cut=await b2u(await removeBg(blob));await redo(i)}catch(err){console.error(err);toast('Не удалось удалить фон: нейросеть не загрузилась');render()}}});
+ box.addEventListener('change',async e=>{const t=e.target;if(t.dataset.add!==undefined){for(const f of t.files){const src=await b2u(f);const item={src,name:f.name,scale:70,dx:0,dy:0,bg:''};item.out=await compose(item,cat);list.push(item)}render();await save();return}
+  const it=t.closest('[data-i]');if(!it)return;const i=+it.dataset.i;const act=t.dataset.act;if(act==='bg'){list[i].bg=t.value;await redo(i)}});
+ let tm;box.addEventListener('input',e=>{const t=e.target;const it=t.closest('[data-i]');if(!it||t.type!=='range')return;const i=+it.dataset.i;list[i][t.dataset.act]=+t.value;clearTimeout(tm);tm=setTimeout(()=>redo(i),250)});
+ render()}
+
 })();
 }
 

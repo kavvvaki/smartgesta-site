@@ -102,5 +102,193 @@
    "embed_allowed": true,
    "verified_at": "2026-12-13"
   }
+ ],
+ "234024": [
+  {
+   "video_id": "5Fi65k2K3Mw",
+   "title": "Introducing #ZEROe",
+   "channel": "Airbus",
+   "channel_id": "UCkfZz95mfqPnzquatVpDTsQ",
+   "published_at": "2020-09-21T12:30:00Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "ERcwLt1alJY",
+   "title": "Airbus #ZEROe Series trailer",
+   "channel": "Airbus",
+   "channel_id": "UCkfZz95mfqPnzquatVpDTsQ",
+   "published_at": "2022-09-22T07:34:25Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "esMV-T1T6ug",
+   "title": "Introducing the ZEROe demonstrator",
+   "channel": "Airbus",
+   "channel_id": "UCkfZz95mfqPnzquatVpDTsQ",
+   "published_at": "2022-02-22T15:11:06Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268462": [
+  {
+   "video_id": "qz3FYqvWBBA",
+   "title": "EXHILARATION｜JET SKI SX-X 160",
+   "channel": "Kawasaki",
+   "channel_id": "UCFh2kpaGkqu6Za5l1zIMmXw",
+   "published_at": "2026-09-19T00:00:34Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268461": [
+  {
+   "video_id": "SGXYEvfoKus",
+   "title": "The All-New 2026 Jet Ski SX-X 160 | Official Video",
+   "channel": "Kawasaki USA",
+   "channel_id": "UC6La6rXZWTIQEJYOn-N0Yhw",
+   "published_at": "2024-12-18T00:21:00Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "qz3FYqvWBBA",
+   "title": "EXHILARATION｜JET SKI SX-X 160",
+   "channel": "Kawasaki",
+   "channel_id": "UCFh2kpaGkqu6Za5l1zIMmXw",
+   "published_at": "2026-09-19T00:00:34Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "EWAuiAYp1q0",
+   "title": "Jet Ski SX-X 160",
+   "channel": "Kawasaki USA",
+   "channel_id": "UC6La6rXZWTIQEJYOn-N0Yhw",
+   "published_at": "2026-11-01T17:00:32Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268460": [
+  {
+   "video_id": "YC1EzSLzj1c",
+   "title": "New 2027 Kawasaki JET SKI STX 310 | Product Walk Around",
+   "channel": "Kawasaki USA",
+   "channel_id": "UC6La6rXZWTIQEJYOn-N0Yhw",
+   "published_at": "2026-09-19T00:06:29Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "U6dIUlKRKM0",
+   "title": "NEW 2027 JET SKI STX 310RX | Supersonic",
+   "channel": "Kawasaki USA",
+   "channel_id": "UC6La6rXZWTIQEJYOn-N0Yhw",
+   "published_at": "2026-09-19T00:06:25Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268332": [
+  {
+   "video_id": "EaT9LWne1eQ",
+   "title": "Walkaround | THE NEW BMW iX4 and THE NEW BMW iX3 M60 xDrive.",
+   "channel": "BMW",
+   "channel_id": "UCYwrS5QvBY_JbSdbINLey6Q",
+   "published_at": "2026-10-07T22:01:14Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268484": [
+  {
+   "video_id": "bjc8PYM6d78",
+   "title": "When the Map Keeps Shrinking | DJI Lito X1",
+   "channel": "DJI",
+   "channel_id": "UCsNGtpqGsyw0U6qEG-WHadA",
+   "published_at": "2026-11-18T21:01:49Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "Us4_qJVpn1s",
+   "title": "Wait A Moment For... | DJI Lito X1",
+   "channel": "DJI",
+   "channel_id": "UCsNGtpqGsyw0U6qEG-WHadA",
+   "published_at": "2026-11-28T21:01:13Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268458": [
+  {
+   "video_id": "BfVMy-kCK48",
+   "title": "Jet Ski STX 160LX",
+   "channel": "Kawasaki USA",
+   "channel_id": "UC6La6rXZWTIQEJYOn-N0Yhw",
+   "published_at": "2026-04-23T16:00:42Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "BR6lt-gZ5EA",
+   "title": "Kawasaki Jet Ski STX 160LX",
+   "channel": "Kawasaki UK",
+   "channel_id": "UC_ENj_ryDxhnr22e82sRieQ",
+   "published_at": "2026-02-26T11:00:20Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  },
+  {
+   "video_id": "BTIswLxasbA",
+   "title": "The new Kawasaki Jet Ski STX 160LX",
+   "channel": "Kawasaki UK",
+   "channel_id": "UC_ENj_ryDxhnr22e82sRieQ",
+   "published_at": "2026-04-16T10:05:59Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268457": [
+  {
+   "video_id": "BfVMy-kCK48",
+   "title": "Jet Ski STX 160LX",
+   "channel": "Kawasaki USA",
+   "channel_id": "UC6La6rXZWTIQEJYOn-N0Yhw",
+   "published_at": "2026-04-23T16:00:42Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
+ ],
+ "268456": [
+  {
+   "video_id": "Jv0hWUkCy0E",
+   "title": "The All-New 2025 Kawasaki Jet Ski Ultra 160LX-S Angler | Official Video",
+   "channel": "Kawasaki USA",
+   "channel_id": "UC6La6rXZWTIQEJYOn-N0Yhw",
+   "published_at": "2024-01-24T03:12:49Z",
+   "source_type": "manufacturer",
+   "embed_allowed": true,
+   "verified_at": "2026-12-13"
+  }
  ]
 }
