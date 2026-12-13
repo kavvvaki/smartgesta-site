@@ -1,0 +1,19 @@
+name: i18n
+# Перевод интерфейса на все языки сайта (Gemini, бесплатная квота) → ветка i18n; запускать повторно, пока все языки не будут готовы
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install requests
+      - env: { GEMINI_API_KEY: "${{ secrets.GEMINI_API_KEY }}" }
+        run: |
+          mkdir -p out && (git fetch -q --depth 1 origin i18n && git archive FETCH_HEAD | tar -x -C out) || true
+          python tools/i18n/translate.py
+          cd out && git init -q -b i18n && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "i18n" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" i18n
