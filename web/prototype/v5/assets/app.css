@@ -632,3 +632,20 @@ html,body{overflow-x:clip}.hero5{overflow-x:clip}
 .ffile{padding:3px 9px;border-radius:999px;border:1px dashed var(--line)}
 .fbox{border-radius:20px;padding:18px;margin-bottom:12px}.fbox h3{margin:0 0 10px;font-size:17px}.fbox ul{margin:0;padding-left:18px;color:var(--mute);font-size:14px;line-height:1.6}.fbox p{margin:0;color:var(--mute);font-size:14px;line-height:1.55}
 @media(max-width:900px){.fsecs{grid-template-columns:repeat(2,minmax(0,1fr))}.fwrap{grid-template-columns:minmax(0,1fr)}}
+
+/* v5.5 неоновые иллюстрации категорий */
+.bt.neo .bti{opacity:1;top:4%;right:-2%;bottom:auto;width:62%;filter:none}
+.bt.big.neo .bti{width:44%;top:2%;right:4%}
+.bt.neo::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(60% 55% at 72% 38%,color-mix(in srgb,var(--a) 22%,transparent),transparent 70%),linear-gradient(transparent 60%,color-mix(in srgb,var(--b) 10%,transparent));pointer-events:none}
+.bt.neo:hover .bti{transform:translateY(-6px) scale(1.04)}.bt .bti{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.poster.p5x .pgl{opacity:.9;right:-4%;bottom:auto;top:6%;width:70%}
+[data-fx="off"] .bt.neo .bti{filter:none}
+.bt.neo .bti{filter:none!important;mix-blend-mode:normal}
+.bt.neo .bti svg{overflow:visible;display:block}
+.bt.neo .bti svg{filter:drop-shadow(0 0 10px color-mix(in srgb,var(--a) 70%,transparent))}
+[data-fx="off"] .bt.neo .bti svg{filter:none}
+.bt.cut img.cu{right:5%;top:10%;max-height:52%;max-width:62%}
+.bt.big.cut img.cu{max-height:66%;max-width:52%;right:6%}
+/* v5.5 фото карточек во всю площадь, без рамки и размытого ореола */
+.c3ph img.bg{display:none}
+.c3ph img.fg{object-fit:cover;object-position:50% 45%}
