@@ -943,3 +943,12 @@ i.nt,span.nt{color:var(--mute);font-style:normal}
 .vl9{display:flex;flex-direction:column;gap:6px;margin-top:10px}
 .vl9 button{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;padding:10px 12px;border-radius:12px;border:1px solid rgba(140,150,255,.16);background:rgba(255,255,255,.03);color:var(--ink);font:inherit;cursor:pointer}
 .vl9 button.on{border-color:rgba(46,230,255,.6)}.vl9 small{color:var(--mute);font-size:12px}
+/* ленты с прокруткой вбок */
+.hsw{position:relative}
+.hsa{position:absolute;top:50%;transform:translateY(-50%);z-index:5;width:44px;height:44px;border-radius:50%;border:1px solid rgba(140,150,255,.35);background:rgba(17,19,42,.92);color:#fff;font-size:24px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.hsa[hidden]{display:none}.hsa.l{left:-6px}.hsa.r{right:-6px}.hsa:hover{border-color:#2ee6ff}
+.hsw.fr>:first-child{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.hsw.fl.fr>:first-child{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 88%,transparent)}
+.hsw.fl:not(.fr)>:first-child{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%);mask-image:linear-gradient(90deg,transparent,#000 8%)}
+.drag{cursor:grabbing;user-select:none}.drag *{pointer-events:none}
+@media(hover:none){.hsa{display:none}}

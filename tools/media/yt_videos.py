@@ -19,7 +19,11 @@ norm = lambda s: re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
 def get(ep, **p):
     p["key"] = KEY
     with urllib.request.urlopen(API + ep + "?" + urllib.parse.urlencode(p), timeout=30) as r: return json.load(r)
-wanted = json.load(open(sys.argv[1])); out = {}; used = 0
+wanted = json.load(open(sys.argv[1])); used = 0
+prev = sys.argv[2] if len(sys.argv) > 2 else None   # папка с прошлым результатом (ветка videos): дописываем, проверенные не повторяем
+out = json.load(open(f"{prev}/videos.json")) if prev and os.path.exists(f"{prev}/videos.json") else {}
+checked = set(json.load(open(f"{prev}/checked.json"))) if prev and os.path.exists(f"{prev}/checked.json") else set()
+wanted = [w for w in wanted if str(w["id"]) not in checked]
 for w in wanted:
     b = norm(w["brand"]); names = OFFICIAL.get(b)
     if not names: continue
@@ -39,9 +43,11 @@ for w in wanted:
         hits.append({"video_id": it["id"]["videoId"], "title": sn["title"], "channel": sn["channelTitle"], "channel_id": sn["channelId"],
                      "published_at": sn["publishedAt"], "source_type": "manufacturer", "embed_allowed": True,
                      "verified_at": datetime.date.today().isoformat()})
+    checked.add(str(w["id"]))
     if hits: out[str(w["id"])] = hits[:3]
     print(w["brand"], w["name"], len(hits), flush=True)
     if used > 9000: break
     time.sleep(0.3)
 os.makedirs("out", exist_ok=True); json.dump(out, open("out/videos.json", "w"), ensure_ascii=False, indent=1)
+json.dump(sorted(checked), open("out/checked.json", "w"))
 print("models with video:", len(out))

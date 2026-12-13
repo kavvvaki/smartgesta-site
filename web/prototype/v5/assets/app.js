@@ -678,7 +678,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
     el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(hasP?1:0)});
     el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(hasP?1:0)});
-  };draw(0);
+  };draw((VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:0);  /* есть официальное видео — открываем его первым */
 }
 
 /* ---------- характеристики: вкладки и плитки вместо длинного списка ---------- */
@@ -982,3 +982,19 @@ function plural(n,a,b,c){n=Math.abs(n)%100;const n1=n%10;if(n>10&&n<20)return c;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const box=document.getElementById('vid9');if(!box)return;const id=b.dataset.v;
  if(!/^[\w-]{6,20}$/.test(id))return;box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Видео" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>`;
  document.querySelectorAll('.vl9 [data-v]').forEach(x=>x.classList.toggle('on',x.dataset.v===id))});
+
+/* ===== Горизонтальные ленты по всему сайту: стрелки, колесо мыши, перетаскивание ===== */
+(()=>{const SEL='.rail,.nr7,.rv,.chips,.mrow,.lrail,.hscroll,[data-hs],.sth,.cards-row,#rv .mgrid,.gen-rail';
+ function hs(el){const cs=getComputedStyle(el);return /(auto|scroll)/.test(cs.overflowX)&&el.scrollWidth>el.clientWidth+8}
+ function enhance(el){if(el._hs||el.closest('.chips8,.tn8,.pal'))return;el._hs=1;
+  const wrap=document.createElement('div');wrap.className='hsw';el.parentNode.insertBefore(wrap,el);wrap.appendChild(el);
+  const mk=(d,t)=>{const b=document.createElement('button');b.type='button';b.className='hsa '+d;b.setAttribute('aria-label',t);b.textContent=d==='l'?'‹':'›';b.onclick=()=>el.scrollBy({left:(d==='l'?-1:1)*el.clientWidth*.85,behavior:'smooth'});wrap.appendChild(b);return b};
+  const L=mk('l','Прокрутить влево'),R=mk('r','Прокрутить вправо');
+  const upd=()=>{const can=el.scrollWidth>el.clientWidth+8;L.hidden=!can||el.scrollLeft<=4;R.hidden=!can||el.scrollLeft+el.clientWidth>=el.scrollWidth-4;wrap.classList.toggle('fl',!L.hidden);wrap.classList.toggle('fr',!R.hidden)};
+  el.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);setTimeout(upd,300);upd();
+  el.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)||e.shiftKey)return;const dir=Math.sign(e.deltaY);const atEnd=dir>0?el.scrollLeft+el.clientWidth>=el.scrollWidth-2:el.scrollLeft<=0;if(atEnd)return;el.scrollLeft+=e.deltaY;e.preventDefault()},{passive:false});
+  let down=null;el.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;down={x:e.clientX,s:el.scrollLeft,m:0}});
+  addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-down.x;if(Math.abs(dx)>5){down.m=1;el.scrollLeft=down.s-dx;el.classList.add('drag')}});
+  addEventListener('pointerup',()=>{if(down&&down.m){const stop=ev=>{ev.preventDefault();ev.stopPropagation()};el.addEventListener('click',stop,{capture:true,once:true});setTimeout(()=>el.removeEventListener('click',stop,true),50)}down=null;el.classList.remove('drag')})}
+ const scan=()=>document.querySelectorAll('#app *').forEach(el=>{if(!el._hs&&(el.matches(SEL)||(el.children.length>2&&hs(el))))if(hs(el))enhance(el)});
+ let t;new MutationObserver(()=>{clearTimeout(t);t=setTimeout(scan,250)}).observe(document.getElementById('app'),{childList:true,subtree:true});addEventListener('load',scan);setTimeout(scan,1500)})();
