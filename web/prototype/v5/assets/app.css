@@ -745,3 +745,8 @@ aside.flt .ftg{display:none;width:100%;justify-content:center;min-height:46px;bo
 .ht6.r-m{grid-column:span 1;grid-row:span 3}.ht6.r-S{grid-column:span 2;grid-row:span 4}.ht6.r-W{grid-column:span 4;grid-row:span 3}
 .ht6.r-w{grid-column:span 2;grid-row:span 2}.ht6.r-s{grid-column:span 1;grid-row:span 2}
 @media(max-width:900px){.ht6.r-m{grid-row:span 3}.ht6.r-S{grid-column:span 2;grid-row:span 3}.ht6.r-W,.ht6.r-w{grid-column:span 2;grid-row:span 2}.ht6.r-s{grid-row:span 2}}
+/* объект целиком: высокие картинки не обрезаем сверху */
+.ht6 img{object-position:50% 50%}
+.ht6[href="#c-robots"] img{object-position:50% 0}
+.ht6[href="#c-headphones"] img,.ht6[href="#c-phones"] img{object-position:50% 30%}
+@media(max-width:900px){.ht6[href="#c-robots"]{grid-row:span 4}.ht6[href="#c-robots"] img{object-fit:cover;object-position:50% 8%}}
