@@ -11,7 +11,7 @@ CLASSES = {  # английская метка класса Wikidata -> наша
  "locomotive class": "rail", "multiple unit class": "rail", "tram model": "rail",
  "aircraft model": "aircraft", "aircraft family": "aircraft", "helicopter model": "helicopters",
  "aircraft engine model": "aircraft-engines", "unmanned aerial vehicle model": "drones",
- "ship class": "ships", "ship type": "ships", "yacht model": "boats-yachts", "boat model": "boats-yachts",
+ "ship class": "ships", "car model": "cars", "automobile model": "cars", "sports car model": "cars", "yacht model": "boats-yachts", "boat model": "boats-yachts",
  "smartphone model": "phones", "mobile phone model": "phones", "tablet computer model": "tablets",
  "laptop model": "laptops", "smartwatch model": "smartwatches", "camera model": "cameras",
  "digital camera model": "cameras", "graphics card model": "gpus", "microprocessor model": "cpus",
@@ -43,6 +43,11 @@ for r in rows:
     l, c, n = r["l"]["value"], qid(r["c"]["value"]), int(r["n"]["value"])
     if n and (l not in best or n > best[l][1]): best[l] = (c, n)
 classes = {l: dict(qid=c, count=n, cat=CLASSES[l]) for l, (c, n) in best.items()}
+for q, cat in {"Q3231690": "cars", "Q59773381": "cars", "Q15057021": "aircraft-engines", "Q29048322": "cars"}.items():
+    if not any(v["qid"] == q for v in classes.values()):
+        n = sparql(f"SELECT (COUNT(?i) AS ?n) WHERE {{ ?i wdt:P31 wd:{q} }}")
+        cnt = int(n[0]["n"]["value"]) if n else 0
+        if cnt: classes["qid:" + q] = dict(qid=q, count=cnt, cat=cat)
 for l, v in sorted(classes.items(), key=lambda x: -x[1]["count"]): print(f"{v['count']:7d}  {v['qid']:12s} {l} -> {v['cat']}", flush=True)
 items = {}
 for l, v in classes.items():
@@ -51,7 +56,7 @@ for l, v in classes.items():
     for r in res:
         q = qid(r["i"]["value"])
         if q in items: continue
-        items[q] = dict(cat=v["cat"], mfr=qid(r["mfr"]["value"]) if "mfr" in r else None,
+        items[q] = dict(cat=v["cat"], cls=l, mfr=qid(r["mfr"]["value"]) if "mfr" in r else None,
                         year=int(float(r["y"]["value"])) if "y" in r else None)
     print(l, len(res), flush=True)
 def labels(ids, dst):
