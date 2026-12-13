@@ -45,35 +45,6 @@
 ]
 },
 {
-"id": "30193",
-"cat": "phones",
-"title": "Moto G (3rd generation)",
-"bg": "media/studio/bg/phones.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moto_G_2015.jpg?width=1600",
-"file": "Moto G 2015.jpg",
-"author": "AviationFever",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Moto_G_2015.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moto_G_3rd_XT1543_%282%29.jpg?width=1600",
-"file": "Moto G 3rd XT1543 (2).jpg",
-"author": "JulianVilla26",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Moto_G_3rd_XT1543_(2).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moto_G_3rd_gen.jpg?width=1600",
-"file": "Moto G 3rd gen.jpg",
-"author": "Pmsyyz",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Moto_G_3rd_gen.jpg"
-}
-]
-},
-{
 "id": "44185",
 "cat": "phones",
 "title": "Xiaomi 17",
@@ -739,42 +710,6 @@
 ]
 },
 {
-"id": "67534",
-"cat": "cars",
-"title": "Range Rover (1st generation)",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%271986%27_Land_Rover_Range_Rover_3.9_V8_Classic_%2851045593433%29.jpg?width=1600",
-"file": "'1986' Land Rover Range Rover 3.9 V8 Classic (51045593433).jpg",
-"author": "Rutger van der Maar",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:%271986%27_Land_Rover_Range_Rover_3.9_V8_Classic_(51045593433).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%271975%27_Land_Rover_Range_Rover_V8_%2853008048752%29.jpg?width=1600",
-"file": "'1975' Land Rover Range Rover V8 (53008048752).jpg",
-"author": "Rutger van der Maar",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:%271975%27_Land_Rover_Range_Rover_V8_(53008048752).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%271973%27_Range_Rover_%2825275350733%29.jpg?width=1600",
-"file": "'1973' Range Rover (25275350733).jpg",
-"author": "Niels de Wit from Ede, The Netherlands",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:%271973%27_Range_Rover_(25275350733).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1970_Range_Rover_%2877380%29.jpg?width=1600",
-"file": "1970 Range Rover (77380).jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1970_Range_Rover_(77380).jpg"
-}
-]
-},
-{
 "id": "67531",
 "cat": "cars",
 "title": "Land Rover Discovery 4",
@@ -966,42 +901,6 @@
 "author": "Kevauto",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2024_BMW_530i_xDrive,_rear_1.29.23.jpg"
-}
-]
-},
-{
-"id": "67486",
-"cat": "cars",
-"title": "BMW 5 Series",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2714_BMW_5-Series_%28MIAS_%2714%29.jpg?width=1600",
-"file": "'14 BMW 5-Series (MIAS '14).jpg",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2714_BMW_5-Series_(MIAS_%2714).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2715_BMW_5-Series_%28MIAS_%2715%29.jpg?width=1600",
-"file": "'15 BMW 5-Series (MIAS '15).jpg",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2715_BMW_5-Series_(MIAS_%2715).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/BMW_535i_%28F10%29_front_20100425.jpg?width=1600",
-"file": "BMW 535i (F10) front 20100425.jpg",
-"author": "M 93",
-"license": "Attribution",
-"page": "https://commons.wikimedia.org/wiki/File:BMW_535i_(F10)_front_20100425.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/00_bmw_520_1.jpg?width=1600",
-"file": "00 bmw 520 1.jpg",
-"author": "Benespit",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:00_bmw_520_1.jpg"
 }
 ]
 },
@@ -1408,114 +1307,6 @@
 "author": "Alexander-93",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_43_(W206)_IMG_7393.jpg"
-}
-]
-},
-{
-"id": "67411",
-"cat": "cars",
-"title": "Mercedes-Benz W114",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1972_Mercedes_280_E.jpg?width=1600",
-"file": "1972 Mercedes 280 E.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1972_Mercedes_280_E.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2025-08-09_10-35-30_MHIBA-Belfort.jpg?width=1600",
-"file": "2025-08-09 10-35-30 MHIBA-Belfort.jpg",
-"author": "Thomas Bresson",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2025-08-09_10-35-30_MHIBA-Belfort.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_Christian_Militia_on_Patrol_along_the_Lebanese_border_%28FL45948907%29.jpg?width=1600",
-"file": "A Christian Militia on Patrol along the Lebanese border (FL45948907).jpg",
-"author": "IPPA photographer",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:A_Christian_Militia_on_Patrol_along_the_Lebanese_border_(FL45948907).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abandoned_Mercedes-Benz_W114_or_W115_-_Kanagawa_Japan_2026_July_12.jpeg?width=1600",
-"file": "Abandoned Mercedes-Benz W114 or W115 - Kanagawa Japan 2026 July 12.jpeg",
-"author": "Nesnad",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Abandoned_Mercedes-Benz_W114_or_W115_-_Kanagawa_Japan_2026_July_12.jpeg"
-}
-]
-},
-{
-"id": "67406",
-"cat": "cars",
-"title": "Mercedes-Benz W110",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/032_Til%C2%B7ler_de_la_Concepci%C3%B3.jpg?width=1600",
-"file": "032 Til·ler de la Concepció.jpg",
-"author": "Enfo",
-"license": "CC BY-SA 3.0 es",
-"page": "https://commons.wikimedia.org/wiki/File:032_Til%C2%B7ler_de_la_Concepci%C3%B3.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Heckflosse110.jpg?width=1600",
-"file": "Heckflosse110.jpg",
-"author": "Thomas Keller --> Heckflosse",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Heckflosse110.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/18-06-23-Roadrunners_Race_61_Finowfurt_RRK5214.jpg?width=1600",
-"file": "18-06-23-Roadrunners Race 61 Finowfurt RRK5214.jpg",
-"author": "Ralf Roletschek",
-"license": "GFDL 1.2",
-"page": "https://commons.wikimedia.org/wiki/File:18-06-23-Roadrunners_Race_61_Finowfurt_RRK5214.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/02018.07.14_Mercedes_from_the_homeless.jpg?width=1600",
-"file": "02018.07.14 Mercedes from the homeless.jpg",
-"author": "Silar",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:02018.07.14_Mercedes_from_the_homeless.jpg"
-}
-]
-},
-{
-"id": "67404",
-"cat": "cars",
-"title": "Mercedes-Benz W108",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/02014_Mercedes-Benz_vehicles_in_Sanok.JPG?width=1600",
-"file": "02014 Mercedes-Benz vehicles in Sanok.JPG",
-"author": "Silar",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:02014_Mercedes-Benz_vehicles_in_Sanok.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1971_280SE.jpg?width=1600",
-"file": "1971 280SE.jpg",
-"author": "Bretbmorgan",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1971_280SE.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes-Benz_280_SE.jpg?width=1600",
-"file": "Mercedes-Benz 280 SE.jpg",
-"author": "klugesmarketing",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_280_SE.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1968_Mercedes-Benz_230S_CHRIZB_%40_UWA_Car_Park_9%2CCrawley.jpg?width=1600",
-"file": "1968 Mercedes-Benz 230S CHRIZB @ UWA Car Park 9,Crawley.jpg",
-"author": "ZidaneHartono",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1968_Mercedes-Benz_230S_CHRIZB_@_UWA_Car_Park_9,Crawley.jpg"
 }
 ]
 },
@@ -2466,42 +2257,6 @@
 "author": "LuvsMG481",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2024_Mahindra_Scorpio_Z8L_front.jpg"
-}
-]
-},
-{
-"id": "66046",
-"cat": "cars",
-"title": "Tata Hexa",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tata_Hexa_%2810%29.JPG?width=1600",
-"file": "Tata Hexa (10).JPG",
-"author": "El monty",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Tata_Hexa_(10).JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tata_Hexa_%2812%29.JPG?width=1600",
-"file": "Tata Hexa (12).JPG",
-"author": "El monty",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Tata_Hexa_(12).JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tata_Hexa_%2811%29.JPG?width=1600",
-"file": "Tata Hexa (11).JPG",
-"author": "El monty",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Tata_Hexa_(11).JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/HEXA_SIDE.jpg?width=1600",
-"file": "HEXA SIDE.jpg",
-"author": "Thebanerscave",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:HEXA_SIDE.jpg"
 }
 ]
 },
@@ -4511,35 +4266,6 @@
 ]
 },
 {
-"id": "64621",
-"cat": "cars",
-"title": "Cadillac Escalade",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Cadillac_Escalade_ESV.jpg?width=1600",
-"file": "2026 Cadillac Escalade ESV.jpg",
-"author": "BuickCentury04",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Escalade_ESV.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C_Cadillac_Escalade_white%2C_Aug_2026_03.jpg?width=1600",
-"file": "Moscow, Cadillac Escalade white, Aug 2026 03.jpg",
-"author": "Retired electrician",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow,_Cadillac_Escalade_white,_Aug_2026_03.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C_Cadillac_Escalade_white%2C_Aug_2026_02.jpg?width=1600",
-"file": "Moscow, Cadillac Escalade white, Aug 2026 02.jpg",
-"author": "Retired electrician",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow,_Cadillac_Escalade_white,_Aug_2026_02.jpg"
-}
-]
-},
-{
 "id": "64613",
 "cat": "cars",
 "title": "Bugatti Tourbillon",
@@ -5006,42 +4732,6 @@
 ]
 },
 {
-"id": "62584",
-"cat": "gpus",
-"title": "GTX 1070",
-"bg": "media/studio/bg/gpus.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/ASUS_GTX_1070_Ti.jpg?width=1600",
-"file": "ASUS GTX 1070 Ti.jpg",
-"author": "Tiia Monto",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:ASUS_GTX_1070_Ti.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/NVIDIA-GTX-1070-FoundersEdition-FL.jpg?width=1600",
-"file": "NVIDIA-GTX-1070-FoundersEdition-FL.jpg",
-"author": "Evan-Amos",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:NVIDIA-GTX-1070-FoundersEdition-FL.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/HP_GTX_1070_installed_into_a_computer.jpg?width=1600",
-"file": "HP GTX 1070 installed into a computer.jpg",
-"author": "TzarN64",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:HP_GTX_1070_installed_into_a_computer.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/ZOTAC_GeForce_GTX_1060_6GB_Single_Fan.jpg?width=1600",
-"file": "ZOTAC GeForce GTX 1060 6GB Single Fan.jpg",
-"author": "Shinji",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:ZOTAC_GeForce_GTX_1060_6GB_Single_Fan.jpg"
-}
-]
-},
-{
 "id": "60949",
 "cat": "gpus",
 "title": "Radeon RX 7900 XTX",
@@ -5147,42 +4837,6 @@
 "author": "MoreThanTech",
 "license": "CC BY 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:RYZEN_9_9950X_-_DOVRESTI_COMPRARLO%C2%BF_%F0%9F%95%B9%EF%B8%8F_(1920p_25fps_VP9_LQ-160kbit_Opus)-00.00.03.600_(MoreThanTech).png"
-}
-]
-},
-{
-"id": "53515",
-"cat": "monitors",
-"title": "Dell E2210",
-"bg": "media/studio/bg/monitors.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dell_E2210f-2127_%28cropped%29.jpg?width=1600",
-"file": "Dell E2210f-2127 (cropped).jpg",
-"author": "Raimond Spekking",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Dell_E2210f-2127_(cropped).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dell_E2210f-2127.jpg?width=1600",
-"file": "Dell E2210f-2127.jpg",
-"author": "Raimond Spekking",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Dell_E2210f-2127.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dell_E2210f-2131.jpg?width=1600",
-"file": "Dell E2210f-2131.jpg",
-"author": "Raimond Spekking",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Dell_E2210f-2131.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dell_E2210f-2125.jpg?width=1600",
-"file": "Dell E2210f-2125.jpg",
-"author": "Raimond Spekking",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Dell_E2210f-2125.jpg"
 }
 ]
 },
@@ -5302,36 +4956,6 @@
 "author": "惟①刻¾",
 "license": "CC BY-SA 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Palm_Pixi_Sprint.jpg"
-}
-]
-},
-{
-"id": "47520",
-"cat": "pdas",
-"title": "Palm Treo Pro",
-"bg": "media/studio/bg/phones.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/SprintTreoPro.jpg?width=1600",
-"file": "SprintTreoPro.jpg",
-"author": "Richard31585",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:SprintTreoPro.jpg"
-}
-]
-},
-{
-"id": "47508",
-"cat": "pdas",
-"title": "Treo 700w",
-"bg": "media/studio/bg/phones.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Treo700p.png?width=1600",
-"file": "Treo700p.png",
-"author": "ScaredPoet, ScaredPoet.com",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Treo700p.png"
 }
 ]
 },
@@ -5470,42 +5094,6 @@
 "author": "hi-tech.mail.ru",
 "license": "CC BY 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:%D0%A3%D0%BC%D0%BD%D1%8B%D0%B5_%D1%87%D0%B0%D1%81%D1%8B.jpg"
-}
-]
-},
-{
-"id": "47071",
-"cat": "smartwatches",
-"title": "LG Watch Urbane",
-"bg": "media/studio/bg/smartwatches.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/LG_Watch_Urbane_%2816948841860%29.jpg?width=1600",
-"file": "LG Watch Urbane (16948841860).jpg",
-"author": "Maurizio Pesce from Milan, Italia",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:LG_Watch_Urbane_(16948841860).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/LG_Watch_Urbane_%2817136390985%29.jpg?width=1600",
-"file": "LG Watch Urbane (17136390985).jpg",
-"author": "Maurizio Pesce from Milan, Italia",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:LG_Watch_Urbane_(17136390985).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/LG_Watch_Urbane.jpg?width=1600",
-"file": "LG Watch Urbane.jpg",
-"author": "https://www.flickr.com/people/lge/",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:LG_Watch_Urbane.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/LG_Watch_Urbane_%2817134831192%29.jpg?width=1600",
-"file": "LG Watch Urbane (17134831192).jpg",
-"author": "Maurizio Pesce from Milan, Italia",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:LG_Watch_Urbane_(17134831192).jpg"
 }
 ]
 },
@@ -6103,35 +5691,6 @@
 ]
 },
 {
-"id": "31713",
-"cat": "phones",
-"title": "Nokia 3210",
-"bg": "media/studio/bg/phones.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/MiNe-M_100-3345U.jpg?width=1600",
-"file": "MiNe-M 100-3345U.jpg",
-"author": "MiNe",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:MiNe-M_100-3345U.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/CSIRO_ScienceImage_2935_Nokia_mobile_phone.jpg?width=1600",
-"file": "CSIRO ScienceImage 2935 Nokia mobile phone.jpg",
-"author": "Tracey Nicholls, CSIRO",
-"license": "CC BY 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2935_Nokia_mobile_phone.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/59120064_German_whores_in_backstage%2C_freshing_up_their_Make-Up%2C_Berlin_2001.JPG?width=1600",
-"file": "59120064 German whores in backstage, freshing up their Make-Up, Berlin 2001.JPG",
-"author": "Julica da Costa",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:59120064_German_whores_in_backstage,_freshing_up_their_Make-Up,_Berlin_2001.JPG"
-}
-]
-},
-{
 "id": "31643",
 "cat": "phones",
 "title": "Nokia 8210",
@@ -6164,42 +5723,6 @@
 "author": "krystof.k (Twitter) & nmuseum",
 "license": "CC BY-SA 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Nokia_8210_in_light_cover.jpg"
-}
-]
-},
-{
-"id": "31639",
-"cat": "phones",
-"title": "Nokia 105",
-"bg": "media/studio/bg/phones.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013_Nokia_105_-_07.jpg?width=1600",
-"file": "2013 Nokia 105 - 07.jpg",
-"author": "Alessandro Antonelli",
-"license": "CC BY 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2013_Nokia_105_-_07.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013_Nokia_105_-_08.jpg?width=1600",
-"file": "2013 Nokia 105 - 08.jpg",
-"author": "Alessandro Antonelli",
-"license": "CC BY 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2013_Nokia_105_-_08.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2_Nokia_dumb_phones.jpg?width=1600",
-"file": "2 Nokia dumb phones.jpg",
-"author": "Kskhh",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2_Nokia_dumb_phones.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013_Nokia_105_-_02.jpg?width=1600",
-"file": "2013 Nokia 105 - 02.jpg",
-"author": "Alessandro Antonelli",
-"license": "CC BY 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2013_Nokia_105_-_02.jpg"
 }
 ]
 },
@@ -7293,21 +6816,6 @@
 "author": "2022mmbcu",
 "license": "CC BY 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Cagiva_Elefant_900_ie_Parigi-Dakar_1990.jpg"
-}
-]
-},
-{
-"id": "6663",
-"cat": "motorcycles",
-"title": "BSA Thunderbolt",
-"bg": "media/studio/bg/motorcycles.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/BSA_Thunderbolt.jpg?width=1600",
-"file": "BSA Thunderbolt.jpg",
-"author": "Codes84",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:BSA_Thunderbolt.jpg"
 }
 ]
 },
@@ -8601,42 +8109,6 @@
 "author": "Yehudit Garinkol",
 "license": "CC BY 2.5",
 "page": "https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_45118_Transport_in_Israel_.JPG"
-}
-]
-},
-{
-"id": "5967",
-"cat": "cars",
-"title": "Porsche 914",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1970_Porsche_914_%2874281%29.jpg?width=1600",
-"file": "1970 Porsche 914 (74281).jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1970_Porsche_914_(74281).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/12-08_Trips-Fahrt_Nils_09.JPG?width=1600",
-"file": "12-08 Trips-Fahrt Nils 09.JPG",
-"author": "Nils Thorben (talk)",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:12-08_Trips-Fahrt_Nils_09.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/12-08_Trips-Fahrt_34.JPG?width=1600",
-"file": "12-08 Trips-Fahrt 34.JPG",
-"author": "Achim Raschka (talk)",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:12-08_Trips-Fahrt_34.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VW-Porsche_914_am_17.06.2007.jpg?width=1600",
-"file": "VW-Porsche 914 am 17.06.2007.jpg",
-"author": "неизвестен",
-"license": "CC BY-SA 2.0 de",
-"page": "https://commons.wikimedia.org/wiki/File:VW-Porsche_914_am_17.06.2007.jpg"
 }
 ]
 },
@@ -10024,28 +9496,6 @@
 ]
 },
 {
-"id": "5686",
-"cat": "cars",
-"title": "Vauxhall Astra",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017_Vauxhall_Astra_Design_1.4_Front.jpg?width=1600",
-"file": "2017 Vauxhall Astra Design 1.4 Front.jpg",
-"author": "Makizox",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2017_Vauxhall_Astra_Design_1.4_Front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bonser_and_Co_warehouse%2C_Digbeth.JPG?width=1600",
-"file": "Bonser and Co warehouse, Digbeth.JPG",
-"author": "Erebus555",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Bonser_and_Co_warehouse,_Digbeth.JPG"
-}
-]
-},
-{
 "id": "5685",
 "cat": "cars",
 "title": "Opel Antara",
@@ -10669,28 +10119,6 @@
 "author": "Andrew Bone",
 "license": "CC BY 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:1934_Triumph_Gloria_Monte_Carlo_-_43122946614.jpg"
-}
-]
-},
-{
-"id": "5594",
-"cat": "cars",
-"title": "Triumph 2000",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1971_Triumph_2000_sedan_front_modified.jpg?width=1600",
-"file": "1971 Triumph 2000 sedan front modified.jpg",
-"author": "Paul Brown",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1971_Triumph_2000_sedan_front_modified.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/A_tremendous_new_move_in_the_power_game_%2851108365694%29.jpg?width=1600",
-"file": "A tremendous new move in the power game (51108365694).jpg",
-"author": "Andrew Bone from Weymouth, England",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:A_tremendous_new_move_in_the_power_game_(51108365694).jpg"
 }
 ]
 },
@@ -11717,21 +11145,6 @@
 "author": "TTTNIS",
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:1996-1998_Toyota_Chaser.jpg"
-}
-]
-},
-{
-"id": "5405",
-"cat": "cars",
-"title": "Toyota Celica",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Toyota_Celica_T230_GT-S_%28XLS_887%29_%281%29.jpg?width=1600",
-"file": "Toyota Celica T230 GT-S (XLS 887) (1).jpg",
-"author": "Ethan Llamas",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Toyota_Celica_T230_GT-S_(XLS_887)_(1).jpg"
 }
 ]
 },
@@ -13946,42 +13359,6 @@
 ]
 },
 {
-"id": "5101",
-"cat": "cars",
-"title": "Škoda Rapid",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2013_Skoda_Rapid_S_TSi.jpg?width=1600",
-"file": "2013 Skoda Rapid S TSi.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2013_Skoda_Rapid_S_TSi.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Abrex_%C5%A0koda_Rapid.jpg?width=1600",
-"file": "Abrex Škoda Rapid.jpg",
-"author": "Oostblokblik",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Abrex_%C5%A0koda_Rapid.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2014_Skoda_Rapid_SE_TDi_CR.jpg?width=1600",
-"file": "2014 Skoda Rapid SE TDi CR.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2014_Skoda_Rapid_SE_TDi_CR.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2012_%C5%A0koda_Rapid_%28NH%29_sedan_%282012-10-26%29.jpg?width=1600",
-"file": "2012 Škoda Rapid (NH) sedan (2012-10-26).jpg",
-"author": "OSX",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:2012_%C5%A0koda_Rapid_(NH)_sedan_(2012-10-26).jpg"
-}
-]
-},
-{
 "id": "5098",
 "cat": "cars",
 "title": "Škoda Peaq",
@@ -14079,21 +13456,6 @@
 "author": "HJ Mitchell",
 "license": "CC BY 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Saturday,_Eastbourne_999_Weekend_2025_58.jpg"
-}
-]
-},
-{
-"id": "5092",
-"cat": "cars",
-"title": "Škoda Felicia",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/SkodaFelicia1.jpg?width=1600",
-"file": "SkodaFelicia1.jpg",
-"author": "en:User:SunStar Net",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:SkodaFelicia1.jpg"
 }
 ]
 },
@@ -15408,42 +14770,6 @@
 ]
 },
 {
-"id": "4890",
-"cat": "cars",
-"title": "Rolls-Royce Silver Ghost",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1909_Rolls-Royce_Silver_Ghost_%27Roi_de_Belges%27%2C_front_left_%28Greenwich_2024%29.jpg?width=1600",
-"file": "1909 Rolls-Royce Silver Ghost 'Roi de Belges', front left (Greenwich 2024).jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1909_Rolls-Royce_Silver_Ghost_%27Roi_de_Belges%27,_front_left_(Greenwich_2024).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1909_Rolls-Royce_Silver_Ghost_Roi_De_Belges.jpg?width=1600",
-"file": "1909 Rolls-Royce Silver Ghost Roi De Belges.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1909_Rolls-Royce_Silver_Ghost_Roi_De_Belges.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1910_Rolls_Royce_Silver_Ghost_landaulette_%289577761517%29.jpg?width=1600",
-"file": "1910 Rolls Royce Silver Ghost landaulette (9577761517).jpg",
-"author": "sv1ambo",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1910_Rolls_Royce_Silver_Ghost_landaulette_(9577761517).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rolls_Royce_Silver_Ghost_Roi_des_Belges_-_Villa_d%27Este_2014_-_%2814425244555%29.jpg?width=1600",
-"file": "Rolls Royce Silver Ghost Roi des Belges - Villa d'Este 2014 - (14425244555).jpg",
-"author": "Marco 56",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Silver_Ghost_Roi_des_Belges_-_Villa_d%27Este_2014_-_(14425244555).jpg"
-}
-]
-},
-{
 "id": "4883",
 "cat": "cars",
 "title": "Rolls-Royce Silver Cloud",
@@ -16340,78 +15666,6 @@
 ]
 },
 {
-"id": "4762",
-"cat": "cars",
-"title": "Renault Caravelle",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Renault_Caravelle_1100_Cabriolet_dutch_licence_registration_AL-83-26_pic03.JPG?width=1600",
-"file": "Renault Caravelle 1100 Cabriolet dutch licence registration AL-83-26 pic03.JPG",
-"author": "AlfvanBeem",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Renault_Caravelle_1100_Cabriolet_dutch_licence_registration_AL-83-26_pic03.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Renault_Caravelle_IMG_3151.jpg?width=1600",
-"file": "Renault Caravelle IMG 3151.jpg",
-"author": "Alexander Migl",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Renault_Caravelle_IMG_3151.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Renault_Caravelle_1100_Cabriolet_dutch_licence_registration_AL-83-26_pic04.JPG?width=1600",
-"file": "Renault Caravelle 1100 Cabriolet dutch licence registration AL-83-26 pic04.JPG",
-"author": "AlfvanBeem",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Renault_Caravelle_1100_Cabriolet_dutch_licence_registration_AL-83-26_pic04.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1964_Renault_Caravelle_1100_conv._R1133.jpg?width=1600",
-"file": "1964 Renault Caravelle 1100 conv. R1133.jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1964_Renault_Caravelle_1100_conv._R1133.jpg"
-}
-]
-},
-{
-"id": "4760",
-"cat": "cars",
-"title": "Renault Captur",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Tenerife_2026_023.jpg?width=1600",
-"file": "At Tenerife 2026 023.jpg",
-"author": "Photograph by Mike Peel (www.mikepeel.net).",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2026_023.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Tenerife_2026_024.jpg?width=1600",
-"file": "At Tenerife 2026 024.jpg",
-"author": "Photograph by Mike Peel (www.mikepeel.net).",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2026_024.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2024_Renault_Captur_II_IMG_9306.jpg?width=1600",
-"file": "2024 Renault Captur II IMG 9306.jpg",
-"author": "Alexander-93",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2024_Renault_Captur_II_IMG_9306.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/At_Tenerife_2026_022.jpg?width=1600",
-"file": "At Tenerife 2026 022.jpg",
-"author": "Photograph by Mike Peel (www.mikepeel.net).",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:At_Tenerife_2026_022.jpg"
-}
-]
-},
-{
 "id": "4756",
 "cat": "cars",
 "title": "Renault Avantime",
@@ -16664,42 +15918,6 @@
 ]
 },
 {
-"id": "4737",
-"cat": "cars",
-"title": "Renault 21",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1990_Renault_21_GTS_%28post-facelift%29.jpg?width=1600",
-"file": "1990 Renault 21 GTS (post-facelift).jpg",
-"author": "LikeDrinkingPoison",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1990_Renault_21_GTS_(post-facelift).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1989_Renault_21_1.7.jpg?width=1600",
-"file": "1989 Renault 21 1.7.jpg",
-"author": "Rutger van der Maar",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1989_Renault_21_1.7.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Renault_21_front_20080108.jpg?width=1600",
-"file": "Renault 21 front 20080108.jpg",
-"author": "Rudolf Stricker",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Renault_21_front_20080108.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_Renault_21_1.7_GTS_-_53059014572.jpg?width=1600",
-"file": "1991 Renault 21 1.7 GTS - 53059014572.jpg",
-"author": "kieranwhite599",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1991_Renault_21_1.7_GTS_-_53059014572.jpg"
-}
-]
-},
-{
 "id": "4735",
 "cat": "cars",
 "title": "Renault 19",
@@ -16869,42 +16087,6 @@
 "author": "Andrew Bone from Weymouth, England",
 "license": "CC BY 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:1957_Reliant_Regal_Drophead_(16365691159).jpg"
-}
-]
-},
-{
-"id": "4720",
-"cat": "cars",
-"title": "Chevrolet Cobalt (2011)",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevrolet_Cobalt_2013_in_Russia.JPG?width=1600",
-"file": "Chevrolet Cobalt 2013 in Russia.JPG",
-"author": "Milhouse35",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Cobalt_2013_in_Russia.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/After_polishing_int_the_painting_of_Chevrolet._%2824872172236%29.jpg?width=1600",
-"file": "After polishing int the painting of Chevrolet. (24872172236).jpg",
-"author": "Marinelson Almeida - Traveling through Brazil from Niteroi, Brasil",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:After_polishing_int_the_painting_of_Chevrolet._(24872172236).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Casas_em_volta_largo.jpg?width=1600",
-"file": "Casas em volta largo.jpg",
-"author": "Romeumiguel",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Casas_em_volta_largo.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20230606_Tashkent073.jpg?width=1600",
-"file": "20230606 Tashkent073.jpg",
-"author": "Jean Housen",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:20230606_Tashkent073.jpg"
 }
 ]
 },
@@ -17300,71 +16482,6 @@
 ]
 },
 {
-"id": "4659",
-"cat": "cars",
-"title": "Porsche 914",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1970_Porsche_914_%2874281%29.jpg?width=1600",
-"file": "1970 Porsche 914 (74281).jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1970_Porsche_914_(74281).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/12-08_Trips-Fahrt_Nils_09.JPG?width=1600",
-"file": "12-08 Trips-Fahrt Nils 09.JPG",
-"author": "Nils Thorben (talk)",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:12-08_Trips-Fahrt_Nils_09.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/12-08_Trips-Fahrt_34.JPG?width=1600",
-"file": "12-08 Trips-Fahrt 34.JPG",
-"author": "Achim Raschka (talk)",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:12-08_Trips-Fahrt_34.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VW-Porsche_914_am_17.06.2007.jpg?width=1600",
-"file": "VW-Porsche 914 am 17.06.2007.jpg",
-"author": "неизвестен",
-"license": "CC BY-SA 2.0 de",
-"page": "https://commons.wikimedia.org/wiki/File:VW-Porsche_914_am_17.06.2007.jpg"
-}
-]
-},
-{
-"id": "4658",
-"cat": "cars",
-"title": "Porsche 912",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Porsche_912_%281967%29_%2855672474839%29.jpg?width=1600",
-"file": "Porsche 912 (1967) (55672474839).jpg",
-"author": "Charles",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Porsche_912_(1967)_(55672474839).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Roter_Porsche_912_Baujahr_1968.jpg?width=1600",
-"file": "Roter Porsche 912 Baujahr 1968.jpg",
-"author": "Rizzo",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Roter_Porsche_912_Baujahr_1968.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Porsche_912_%281966%29_%2855672474824%29.jpg?width=1600",
-"file": "Porsche 912 (1966) (55672474824).jpg",
-"author": "Charles",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Porsche_912_(1966)_(55672474824).jpg"
-}
-]
-},
-{
 "id": "4657",
 "cat": "cars",
 "title": "Porsche 911",
@@ -17601,21 +16718,6 @@
 "author": "Greg Gjerdingen from Willmar, USA",
 "license": "CC BY 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:1948_Pontiac_Silver_Streak_(35578876485).jpg"
-}
-]
-},
-{
-"id": "4635",
-"cat": "cars",
-"title": "Pontiac Phoenix",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Phoenixwax.jpg?width=1600",
-"file": "Phoenixwax.jpg",
-"author": "Havoc1482",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Phoenixwax.jpg"
 }
 ]
 },
@@ -17933,21 +17035,6 @@
 ]
 },
 {
-"id": "4602",
-"cat": "cars",
-"title": "Plymouth Voyager",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plymouth-Grand-Voyager.jpg?width=1600",
-"file": "Plymouth-Grand-Voyager.jpg",
-"author": "IFCAR",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Plymouth-Grand-Voyager.jpg"
-}
-]
-},
-{
 "id": "4592",
 "cat": "cars",
 "title": "Chevrolet Suburban",
@@ -18075,21 +17162,6 @@
 "author": "Gwafton",
 "license": "CC BY-SA 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Talbot_Horizon_Lahti5.JPG"
-}
-]
-},
-{
-"id": "4570",
-"cat": "cars",
-"title": "Plymouth Voyager",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plymouth-Grand-Voyager.jpg?width=1600",
-"file": "Plymouth-Grand-Voyager.jpg",
-"author": "IFCAR",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Plymouth-Grand-Voyager.jpg"
 }
 ]
 },
@@ -18624,42 +17696,6 @@
 ]
 },
 {
-"id": "4502",
-"cat": "cars",
-"title": "Peugeot 403",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peugeot_403_2014-09-07_13-01-55.jpg?width=1600",
-"file": "Peugeot 403 2014-09-07 13-01-55.jpg",
-"author": "Berthold Werner",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Peugeot_403_2014-09-07_13-01-55.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chassieu_-_69680_-_2025.11.07_-_Peugeot_403_%C2%A9_Anthony_Levrot.jpg?width=1600",
-"file": "Chassieu - 69680 - 2025.11.07 - Peugeot 403 © Anthony Levrot.jpg",
-"author": "Anthony Levrot",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chassieu_-_69680_-_2025.11.07_-_Peugeot_403_%C2%A9_Anthony_Levrot.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/02.11.1965._Fernandel_tourne_La_Bourse_ou_la_Vie_._%281965%29_-_53Fi2461.jpg?width=1600",
-"file": "02.11.1965. Fernandel tourne La Bourse ou la Vie . (1965) - 53Fi2461.jpg",
-"author": "André Cros",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:02.11.1965._Fernandel_tourne_La_Bourse_ou_la_Vie_._(1965)_-_53Fi2461.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peugeot_403_%C3%A0_Pralognan%2C_2019_%286%29.jpg?width=1600",
-"file": "Peugeot 403 à Pralognan, 2019 (6).jpg",
-"author": "Ibex73",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Peugeot_403_%C3%A0_Pralognan,_2019_(6).jpg"
-}
-]
-},
-{
 "id": "4498",
 "cat": "cars",
 "title": "Peugeot 308",
@@ -18894,42 +17930,6 @@
 "author": "User:Arnaud 25",
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:Peugeot_207_02.jpg"
-}
-]
-},
-{
-"id": "4478",
-"cat": "cars",
-"title": "Peugeot 203",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Peugeot_203_Coupe.jpg?width=1600",
-"file": "Peugeot 203 Coupe.jpg",
-"author": "No machine-readable author provided. Sfoskett~commonswiki assumed (based on copyright claims).",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Peugeot_203_Coupe.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Export_of_Cars_-_DPLA_-_eaac45bada525528691fa2b7f477d12f.jpg?width=1600",
-"file": "Export of Cars - DPLA - eaac45bada525528691fa2b7f477d12f.jpg",
-"author": "Department of State. Agency for International Development. 1961-10/1/1979",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Export_of_Cars_-_DPLA_-_eaac45bada525528691fa2b7f477d12f.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Manoir_de_l%27Automobile_-_152_-_Peugeot_203.jpg?width=1600",
-"file": "Manoir de l'Automobile - 152 - Peugeot 203.jpg",
-"author": "Koreller",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Manoir_de_l%27Automobile_-_152_-_Peugeot_203.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/MAUBEUGE_%28Nord%29_PLACE_DE_LA_GRISOELLE.jpg?width=1600",
-"file": "MAUBEUGE (Nord) PLACE DE LA GRISOELLE.jpg",
-"author": "AnonymousUnknown author",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:MAUBEUGE_(Nord)_PLACE_DE_LA_GRISOELLE.jpg"
 }
 ]
 },
@@ -20067,42 +19067,6 @@
 ]
 },
 {
-"id": "4346",
-"cat": "cars",
-"title": "Runabout",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1926_Pierce-Arrow_Series_33_Runabout_-_Nethercutt_Collection_-_Los_Angeles%2C_CA_-_DSC02182.jpg?width=1600",
-"file": "1926 Pierce-Arrow Series 33 Runabout - Nethercutt Collection - Los Angeles, CA - DSC02182.jpg",
-"author": "Daderot",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:1926_Pierce-Arrow_Series_33_Runabout_-_Nethercutt_Collection_-_Los_Angeles,_CA_-_DSC02182.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1905_Pope-Tribune_Runabout_ALAM_Handbook.jpg?width=1600",
-"file": "1905 Pope-Tribune Runabout ALAM Handbook.jpg",
-"author": "Association of Licensed Automobile Manufacturers",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:1905_Pope-Tribune_Runabout_ALAM_Handbook.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1917_Mercer_Model_22-73_Runabout.jpg?width=1600",
-"file": "1917 Mercer Model 22-73 Runabout.jpg",
-"author": "Aaron headly",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1917_Mercer_Model_22-73_Runabout.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1905_Northern_Runabout.jpg?width=1600",
-"file": "1905 Northern Runabout.jpg",
-"author": "Association of Licensed Automobile Manufacturers",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:1905_Northern_Runabout.jpg"
-}
-]
-},
-{
 "id": "4339",
 "cat": "cars",
 "title": "Oldsmobile Intrigue",
@@ -20230,21 +19194,6 @@
 "author": "IFCAR",
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:02-04_Oldsmobile_Bravada.jpg"
-}
-]
-},
-{
-"id": "4306",
-"cat": "cars",
-"title": "Oldsmobile Aurora",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1997_Oldsmobile_Aurora.jpg?width=1600",
-"file": "1997 Oldsmobile Aurora.jpg",
-"author": "The Oldsmobile Edge",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1997_Oldsmobile_Aurora.jpg"
 }
 ]
 },
@@ -21335,123 +20284,6 @@
 ]
 },
 {
-"id": "4105",
-"cat": "cars",
-"title": "Morris Minor",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Datgymalu%27r_hen_reilffordd_o%27r_Bala_i_Drawsfynydd_%2817400542751%29.jpg?width=1600",
-"file": "Datgymalu'r hen reilffordd o'r Bala i Drawsfynydd (17400542751).jpg",
-"author": "Geoff Charles",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Datgymalu%27r_hen_reilffordd_o%27r_Bala_i_Drawsfynydd_(17400542751).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Minor_MM.jpg?width=1600",
-"file": "Morris Minor MM.jpg",
-"author": "Sicnag",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Minor_MM.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1960_Morris_Minor_Hot_Wheels_Legends_Tour_San_Francisco_2026.jpg?width=1600",
-"file": "1960 Morris Minor Hot Wheels Legends Tour San Francisco 2026.jpg",
-"author": "TaurusEmerald",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1960_Morris_Minor_Hot_Wheels_Legends_Tour_San_Francisco_2026.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Austine_Morris_of_the_late_Julius_Nyerere.jpg?width=1600",
-"file": "Austine Morris of the late Julius Nyerere.jpg",
-"author": "Luhazi",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Austine_Morris_of_the_late_Julius_Nyerere.jpg"
-}
-]
-},
-{
-"id": "4099",
-"cat": "cars",
-"title": "Mini",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Mini-Minor_1959_%28621_AOK%29.jpg?width=1600",
-"file": "Morris Mini-Minor 1959 (621 AOK).jpg",
-"author": "DeFacto",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VGN2R_BL_Mini_owned_by_Cilla_Black.jpg?width=1600",
-"file": "VGN2R BL Mini owned by Cilla Black.jpg",
-"author": "kitmasterbloke",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:VGN2R_BL_Mini_owned_by_Cilla_Black.jpg"
-}
-]
-},
-{
-"id": "4098",
-"cat": "cars",
-"title": "Mini Hatch",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Hatch_%28J01%29_John_Cooper_Works_DSC_9696.jpg?width=1600",
-"file": "Mini Hatch (J01) John Cooper Works DSC 9696.jpg",
-"author": "Alexander Migl",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_(J01)_John_Cooper_Works_DSC_9696.jpg"
-}
-]
-},
-{
-"id": "4097",
-"cat": "cars",
-"title": "Mini",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Mini-Minor_1959_%28621_AOK%29.jpg?width=1600",
-"file": "Morris Mini-Minor 1959 (621 AOK).jpg",
-"author": "DeFacto",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VGN2R_BL_Mini_owned_by_Cilla_Black.jpg?width=1600",
-"file": "VGN2R BL Mini owned by Cilla Black.jpg",
-"author": "kitmasterbloke",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:VGN2R_BL_Mini_owned_by_Cilla_Black.jpg"
-}
-]
-},
-{
-"id": "4089",
-"cat": "cars",
-"title": "Mini",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Mini-Minor_1959_%28621_AOK%29.jpg?width=1600",
-"file": "Morris Mini-Minor 1959 (621 AOK).jpg",
-"author": "DeFacto",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VGN2R_BL_Mini_owned_by_Cilla_Black.jpg?width=1600",
-"file": "VGN2R BL Mini owned by Cilla Black.jpg",
-"author": "kitmasterbloke",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:VGN2R_BL_Mini_owned_by_Cilla_Black.jpg"
-}
-]
-},
-{
 "id": "4085",
 "cat": "cars",
 "title": "Morris Isis",
@@ -21586,42 +20418,6 @@
 "author": "Arpingstone",
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:Carvair_and_ambassador_at_bristol_airport_1965_arp.jpg"
-}
-]
-},
-{
-"id": "4065",
-"cat": "cars",
-"title": "Morris Minor",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Datgymalu%27r_hen_reilffordd_o%27r_Bala_i_Drawsfynydd_%2817400542751%29.jpg?width=1600",
-"file": "Datgymalu'r hen reilffordd o'r Bala i Drawsfynydd (17400542751).jpg",
-"author": "Geoff Charles",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Datgymalu%27r_hen_reilffordd_o%27r_Bala_i_Drawsfynydd_(17400542751).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Minor_MM.jpg?width=1600",
-"file": "Morris Minor MM.jpg",
-"author": "Sicnag",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Minor_MM.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1960_Morris_Minor_Hot_Wheels_Legends_Tour_San_Francisco_2026.jpg?width=1600",
-"file": "1960 Morris Minor Hot Wheels Legends Tour San Francisco 2026.jpg",
-"author": "TaurusEmerald",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1960_Morris_Minor_Hot_Wheels_Legends_Tour_San_Francisco_2026.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Austine_Morris_of_the_late_Julius_Nyerere.jpg?width=1600",
-"file": "Austine Morris of the late Julius Nyerere.jpg",
-"author": "Luhazi",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Austine_Morris_of_the_late_Julius_Nyerere.jpg"
 }
 ]
 },
@@ -22480,42 +21276,6 @@
 "author": "Thomas's Pics",
 "license": "CC BY 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Alvis_grey_lady_convertible_(28965121045).jpg"
-}
-]
-},
-{
-"id": "3936",
-"cat": "cars",
-"title": "Mini Clubman",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_clubman.jpg?width=1600",
-"file": "Mini clubman.jpg",
-"author": "User SteveBaker on en.wikipedia",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Mini_clubman.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1974_Austin_Mini_Clubman_%2833227035453%29.jpg?width=1600",
-"file": "1974 Austin Mini Clubman (33227035453).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1974_Austin_Mini_Clubman_(33227035453).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1977_Leyland_Mini_Clubman_%2811364004114%29.jpg?width=1600",
-"file": "1977 Leyland Mini Clubman (11364004114).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1977_Leyland_Mini_Clubman_(11364004114).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1973_Leyland_Mini_Clubman_GT_%2835001667795%29.jpg?width=1600",
-"file": "1973 Leyland Mini Clubman GT (35001667795).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1973_Leyland_Mini_Clubman_GT_(35001667795).jpg"
 }
 ]
 },
@@ -23636,21 +22396,6 @@
 ]
 },
 {
-"id": "3784",
-"cat": "cars",
-"title": "Mercedes-Benz W251",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mercedes_R_350_CDI_4MATIC_Lang_%28V251%29_Facelift_front_20101017.jpg?width=1600",
-"file": "Mercedes R 350 CDI 4MATIC Lang (V251) Facelift front 20101017.jpg",
-"author": "M 93",
-"license": "Attribution",
-"page": "https://commons.wikimedia.org/wiki/File:Mercedes_R_350_CDI_4MATIC_Lang_(V251)_Facelift_front_20101017.jpg"
-}
-]
-},
-{
 "id": "3760",
 "cat": "cars",
 "title": "Mercedes-Benz G-Class",
@@ -23869,78 +22614,6 @@
 ]
 },
 {
-"id": "3571",
-"cat": "cars",
-"title": "Mercedes-Benz W 113",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/01423Krak%C3%B3w.JPG?width=1600",
-"file": "01423Kraków.JPG",
-"author": "Rj1979",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:01423Krak%C3%B3w.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/0.2014_Mercedes-Benz_vehicle%2C_Sanok.JPG?width=1600",
-"file": "0.2014 Mercedes-Benz vehicle, Sanok.JPG",
-"author": "Silar",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:0.2014_Mercedes-Benz_vehicle,_Sanok.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20110625Bertha-Benz-Fahrt_Neulussheim17.jpg?width=1600",
-"file": "20110625Bertha-Benz-Fahrt Neulussheim17.jpg",
-"author": "AnRo0002",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:20110625Bertha-Benz-Fahrt_Neulussheim17.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/0173-1-vinilos-decorativos.jpg?width=1600",
-"file": "0173-1-vinilos-decorativos.jpg",
-"author": "nadia martínez",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:0173-1-vinilos-decorativos.jpg"
-}
-]
-},
-{
-"id": "3555",
-"cat": "cars",
-"title": "Mercedes-Benz W 113",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/01423Krak%C3%B3w.JPG?width=1600",
-"file": "01423Kraków.JPG",
-"author": "Rj1979",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:01423Krak%C3%B3w.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/0.2014_Mercedes-Benz_vehicle%2C_Sanok.JPG?width=1600",
-"file": "0.2014 Mercedes-Benz vehicle, Sanok.JPG",
-"author": "Silar",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:0.2014_Mercedes-Benz_vehicle,_Sanok.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20110625Bertha-Benz-Fahrt_Neulussheim17.jpg?width=1600",
-"file": "20110625Bertha-Benz-Fahrt Neulussheim17.jpg",
-"author": "AnRo0002",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:20110625Bertha-Benz-Fahrt_Neulussheim17.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/0173-1-vinilos-decorativos.jpg?width=1600",
-"file": "0173-1-vinilos-decorativos.jpg",
-"author": "nadia martínez",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:0173-1-vinilos-decorativos.jpg"
-}
-]
-},
-{
 "id": "3535",
 "cat": "cars",
 "title": "Mercedes-Benz W187",
@@ -24081,42 +22754,6 @@
 "author": "Stribrohorak",
 "license": "CC BY-SA 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Akce_Cihelna_2014_E09._HlavniUkazkaSobota.jpg"
-}
-]
-},
-{
-"id": "3468",
-"cat": "cars",
-"title": "Mercedes-Benz W123",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/123-Mercedes_Grand_taxi_%C3%A0_Chefchaouen_2012.jpg?width=1600",
-"file": "123-Mercedes Grand taxi à Chefchaouen 2012.jpg",
-"author": "JalilArfaoui",
-"license": "CC BY 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:123-Mercedes_Grand_taxi_%C3%A0_Chefchaouen_2012.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/123_280E_0477110307_%2814wik%29.JPG?width=1600",
-"file": "123 280E 0477110307 (14wik).JPG",
-"author": "VBTC at German Wikipedia\n\n(Original text: Beck Wiesbaden)",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:123_280E_0477110307_(14wik).JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1979-1982_Mercedes-Benz_W123_in_Champagne_Metallic%2C_front_right%2C_2023-07-27.jpg?width=1600",
-"file": "1979-1982 Mercedes-Benz W123 in Champagne Metallic, front right, 2023-07-27.jpg",
-"author": "Elise240SX",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1979-1982_Mercedes-Benz_W123_in_Champagne_Metallic,_front_right,_2023-07-27.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1979-1982_Mercedes-Benz_W123_in_Champagne_Metallic%2C_rear_right%2C_2023-07-27.jpg?width=1600",
-"file": "1979-1982 Mercedes-Benz W123 in Champagne Metallic, rear right, 2023-07-27.jpg",
-"author": "Elise240SX",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1979-1982_Mercedes-Benz_W123_in_Champagne_Metallic,_rear_right,_2023-07-27.jpg"
 }
 ]
 },
@@ -25586,42 +24223,6 @@
 ]
 },
 {
-"id": "3296",
-"cat": "cars",
-"title": "Maserati Biturbo",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1985_Maserati_Biturbo_E_%2814210693496%29.jpg?width=1600",
-"file": "1985 Maserati Biturbo E (14210693496).jpg",
-"author": "Vetatur Fumare",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1985_Maserati_Biturbo_E_(14210693496).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2786_Maserati_Biturbo_%28Toronto_Spring_%2712_Classic_Car_Auction%29.JPG?width=1600",
-"file": "'86 Maserati Biturbo (Toronto Spring '12 Classic Car Auction).JPG",
-"author": "Bull-Doser at English Wikipedia",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2786_Maserati_Biturbo_(Toronto_Spring_%2712_Classic_Car_Auction).JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_Maserati_BiTurbo_%289064722459%29.jpg?width=1600",
-"file": "1983 Maserati BiTurbo (9064722459).jpg",
-"author": "Niels de Wit from Lunteren, The Netherlands",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1983_Maserati_BiTurbo_(9064722459).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_Maserati_BiTurbo_%289064724495%29.jpg?width=1600",
-"file": "1983 Maserati BiTurbo (9064724495).jpg",
-"author": "Niels de Wit from Lunteren, The Netherlands",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1983_Maserati_BiTurbo_(9064724495).jpg"
-}
-]
-},
-{
 "id": "3294",
 "cat": "cars",
 "title": "Berlinetta",
@@ -26610,42 +25211,6 @@
 "author": "sv1ambo",
 "license": "CC BY 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:1973_Leyland_P76_Executive_sedan_(6108175703).jpg"
-}
-]
-},
-{
-"id": "3180",
-"cat": "cars",
-"title": "Mini Clubman",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_clubman.jpg?width=1600",
-"file": "Mini clubman.jpg",
-"author": "User SteveBaker on en.wikipedia",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Mini_clubman.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1974_Austin_Mini_Clubman_%2833227035453%29.jpg?width=1600",
-"file": "1974 Austin Mini Clubman (33227035453).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1974_Austin_Mini_Clubman_(33227035453).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1977_Leyland_Mini_Clubman_%2811364004114%29.jpg?width=1600",
-"file": "1977 Leyland Mini Clubman (11364004114).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1977_Leyland_Mini_Clubman_(11364004114).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1973_Leyland_Mini_Clubman_GT_%2835001667795%29.jpg?width=1600",
-"file": "1973 Leyland Mini Clubman GT (35001667795).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1973_Leyland_Mini_Clubman_GT_(35001667795).jpg"
 }
 ]
 },
@@ -27738,21 +26303,6 @@
 ]
 },
 {
-"id": "3059",
-"cat": "cars",
-"title": "Lancia 2000",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lancia_2000_registered_July_1973_1991cc.JPG?width=1600",
-"file": "Lancia 2000 registered July 1973 1991cc.JPG",
-"author": "Charles01",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Lancia_2000_registered_July_1973_1991cc.JPG"
-}
-]
-},
-{
 "id": "3053",
 "cat": "cars",
 "title": "Lamborghini Urus",
@@ -27893,42 +26443,6 @@
 "author": "BrokenSphere",
 "license": "CC BY-SA 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:2005_blue_Lamborghini_Murcielago_Roadster_front.JPG"
-}
-]
-},
-{
-"id": "3047",
-"cat": "cars",
-"title": "Lamborghini LM002",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1989_Lamborghini_LM002_in_Long_Island%2C_front_view.jpg?width=1600",
-"file": "1989 Lamborghini LM002 in Long Island, front view.jpg",
-"author": "Vetatur Fumare",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1989_Lamborghini_LM002_in_Long_Island,_front_view.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1990_Lamborghini_LM_American_in_Black%2C_rear_right_%28Greenwich_2021%29.jpg?width=1600",
-"file": "1990 Lamborghini LM American in Black, rear right (Greenwich 2021).jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1990_Lamborghini_LM_American_in_Black,_rear_right_(Greenwich_2021).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1990_Lamborghini_LM_American_in_Black%2C_front_left_%28Greenwich_2021%29.jpg?width=1600",
-"file": "1990 Lamborghini LM American in Black, front left (Greenwich 2021).jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1990_Lamborghini_LM_American_in_Black,_front_left_(Greenwich_2021).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_Lamborghini_LM002_FOS23.jpg?width=1600",
-"file": "1991 Lamborghini LM002 FOS23.jpg",
-"author": "MrWalkr",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1991_Lamborghini_LM002_FOS23.jpg"
 }
 ]
 },
@@ -28361,42 +26875,6 @@
 "author": "David Merrett from Daventry, England",
 "license": "CC BY 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:1936_Lagonda_LG45_(39909082883).jpg"
-}
-]
-},
-{
-"id": "3013",
-"cat": "cars",
-"title": "Lada Vesta",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Lada_Vesta_GFL120_grey_front.jpg?width=1600",
-"file": "2016 Lada Vesta GFL120 grey front.jpg",
-"author": "Throwawayacc222",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Lada_Vesta_GFL120_grey_front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Lada_Vesta_GFL130_green_front.jpg?width=1600",
-"file": "2016 Lada Vesta GFL130 green front.jpg",
-"author": "Throwawayacc222",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Lada_Vesta_GFL130_green_front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Lada_Vesta_50_Anniversary_front.jpg?width=1600",
-"file": "2016 Lada Vesta 50 Anniversary front.jpg",
-"author": "pailand",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Lada_Vesta_50_Anniversary_front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Lada_Vesta_GFL120_grey_rear.jpg?width=1600",
-"file": "2016 Lada Vesta GFL120 grey rear.jpg",
-"author": "Throwawayacc222",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Lada_Vesta_GFL120_grey_rear.jpg"
 }
 ]
 },
@@ -30806,21 +29284,6 @@
 ]
 },
 {
-"id": "2814",
-"cat": "cars",
-"title": "Jaguar S-Type",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar_S-Type_front_20080517.jpg?width=1600",
-"file": "Jaguar S-Type front 20080517.jpg",
-"author": "Rudolf Stricker",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Jaguar_S-Type_front_20080517.jpg"
-}
-]
-},
-{
 "id": "2808",
 "cat": "cars",
 "title": "Jaguar Mark 2",
@@ -31505,42 +29968,6 @@
 ]
 },
 {
-"id": "2768",
-"cat": "cars",
-"title": "Izh Comby",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/IZH_2125_Combi_%287915541548%29.jpg?width=1600",
-"file": "IZH 2125 Combi (7915541548).jpg",
-"author": "Andrew Bone from Weymouth, England",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:IZH_2125_Combi_(7915541548).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/IZH-2125_in_Seversk_%28cropped%29.JPG?width=1600",
-"file": "IZH-2125 in Seversk (cropped).JPG",
-"author": "Ilya Plekhanov",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:IZH-2125_in_Seversk_(cropped).JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Izh_2125_brown_front.jpg?width=1600",
-"file": "Izh 2125 brown front.jpg",
-"author": "trolleyfan",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Izh_2125_brown_front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/IZH_2125_Combi_%287915554118%29.jpg?width=1600",
-"file": "IZH 2125 Combi (7915554118).jpg",
-"author": "Andrew Bone from Weymouth, England",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:IZH_2125_Combi_(7915554118).jpg"
-}
-]
-},
-{
 "id": "2767",
 "cat": "cars",
 "title": "Opel Frontera",
@@ -31595,21 +30022,6 @@
 "author": "先従隗始",
 "license": "CC0",
 "page": "https://commons.wikimedia.org/wiki/File:Isuzu_E-UGS25DW_Vehicross_(No.33)_(24091413343).jpg"
-}
-]
-},
-{
-"id": "2764",
-"cat": "cars",
-"title": "Isuzu Trooper",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isuzu_Trooper_3.0_LS_Dragon_Green_Light_Silver.jpg?width=1600",
-"file": "Isuzu Trooper 3.0 LS Dragon Green Light Silver.jpg",
-"author": "Ethan Llamas",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Isuzu_Trooper_3.0_LS_Dragon_Green_Light_Silver.jpg"
 }
 ]
 },
@@ -31684,21 +30096,6 @@
 "author": "Alexander-93",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2024_Isuzu_D-Max_(third_generation)_GIMS_2024_1X7A2056.jpg"
-}
-]
-},
-{
-"id": "2753",
-"cat": "cars",
-"title": "Isuzu Trooper",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isuzu_Trooper_3.0_LS_Dragon_Green_Light_Silver.jpg?width=1600",
-"file": "Isuzu Trooper 3.0 LS Dragon Green Light Silver.jpg",
-"author": "Ethan Llamas",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Isuzu_Trooper_3.0_LS_Dragon_Green_Light_Silver.jpg"
 }
 ]
 },
@@ -31927,28 +30324,6 @@
 ]
 },
 {
-"id": "2742",
-"cat": "cars",
-"title": "International Harvester Scout",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1970s_International_Scout_SUV.jpg?width=1600",
-"file": "1970s International Scout SUV.jpg",
-"author": "Thomasfan1916",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1970s_International_Scout_SUV.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/International_Harvester_Scout_800_4%C3%974_%281967%29_%2854873483552%29.jpg?width=1600",
-"file": "International Harvester Scout 800 4×4 (1967) (54873483552).jpg",
-"author": "Charles from Port Chester, New York",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:International_Harvester_Scout_800_4%C3%974_(1967)_(54873483552).jpg"
-}
-]
-},
-{
 "id": "2741",
 "cat": "cars",
 "title": "Innocenti Mini",
@@ -32077,42 +30452,6 @@
 "author": "IFCAR",
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:97-00_Infiniti_QX4.jpg"
-}
-]
-},
-{
-"id": "2733",
-"cat": "cars",
-"title": "Infiniti QX30",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2717_Infiniti_QX30_%28MIAS_%2717%29.jpg?width=1600",
-"file": "'17 Infiniti QX30 (MIAS '17).jpg",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2717_Infiniti_QX30_(MIAS_%2717).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2017_Infiniti_QX30_arriere_%2824115617179%29.jpg?width=1600",
-"file": "2017 Infiniti QX30 arriere (24115617179).jpg",
-"author": "Zytonits",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2017_Infiniti_QX30_arriere_(24115617179).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Infiniti_QX30_S_%2825717030866%29.jpg?width=1600",
-"file": "2016 Infiniti QX30 S (25717030866).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Infiniti_QX30_S_(25717030866).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Infiniti_QX30_S_%2825442338950%29.jpg?width=1600",
-"file": "2016 Infiniti QX30 S (25442338950).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Infiniti_QX30_S_(25442338950).jpg"
 }
 ]
 },
@@ -34939,21 +33278,6 @@
 ]
 },
 {
-"id": "2520",
-"cat": "cars",
-"title": "Honda Legend",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Honda_Legend_KC2_3.5_Sport_Hybrid_SH-AWD_Crystal_Black_Pearl_03.jpg?width=1600",
-"file": "Honda Legend KC2 3.5 Sport Hybrid SH-AWD Crystal Black Pearl 03.jpg",
-"author": "Ethan Llamas",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Honda_Legend_KC2_3.5_Sport_Hybrid_SH-AWD_Crystal_Black_Pearl_03.jpg"
-}
-]
-},
-{
 "id": "2519",
 "cat": "cars",
 "title": "Honda LaGreat",
@@ -35534,42 +33858,6 @@
 ]
 },
 {
-"id": "2458",
-"cat": "cars",
-"title": "Honda Beat",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_Honda_Beat_front.jpg?width=1600",
-"file": "1991 Honda Beat front.jpg",
-"author": "DestinationFearFan",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1991_Honda_Beat_front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991_Honda_Beat_%282547453876%29.jpg?width=1600",
-"file": "1991 Honda Beat (2547453876).jpg",
-"author": "dave_7 from Lethbridge, Canada",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1991_Honda_Beat_(2547453876).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1992_Honda_Beat_front.jpg?width=1600",
-"file": "1992 Honda Beat front.jpg",
-"author": "DestinationFearFan",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1992_Honda_Beat_front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1991HondaBeat-front.jpg?width=1600",
-"file": "1991HondaBeat-front.jpg",
-"author": "dave_7",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1991HondaBeat-front.jpg"
-}
-]
-},
-{
 "id": "2457",
 "cat": "cars",
 "title": "Honda City",
@@ -36045,21 +34333,6 @@
 ]
 },
 {
-"id": "2418",
-"cat": "cars",
-"title": "Isuzu Trooper",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Isuzu_Trooper_3.0_LS_Dragon_Green_Light_Silver.jpg?width=1600",
-"file": "Isuzu Trooper 3.0 LS Dragon Green Light Silver.jpg",
-"author": "Ethan Llamas",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Isuzu_Trooper_3.0_LS_Dragon_Green_Light_Silver.jpg"
-}
-]
-},
-{
 "id": "2417",
 "cat": "cars",
 "title": "Holden HZ",
@@ -36427,42 +34700,6 @@
 "author": "Sicbird",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:1962-63_EJ_Sedan%3D%3D.JPG"
-}
-]
-},
-{
-"id": "2396",
-"cat": "cars",
-"title": "Holden EH",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1964_Holden_EH_limo.jpg?width=1600",
-"file": "1964 Holden EH limo.jpg",
-"author": "Matthew Paul  Argall",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1964_Holden_EH_limo.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1964_Holden_EH_limousine.jpg?width=1600",
-"file": "1964 Holden EH limousine.jpg",
-"author": "Matthew Paul  Argall",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1964_Holden_EH_limousine.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Holden_EH_Special_%2816221238745%29.jpg?width=1600",
-"file": "Holden EH Special (16221238745).jpg",
-"author": "Jeremy from Sydney, Australia",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Holden_EH_Special_(16221238745).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Min_Min_Store_Camel%27s_Rest_Coffee_Shop_Herbert_St_Boulia_Central_Western_Queensland_P1080557.jpg?width=1600",
-"file": "Min Min Store Camel's Rest Coffee Shop Herbert St Boulia Central Western Queensland P1080557.jpg",
-"author": "John Robert McPherson",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Min_Min_Store_Camel%27s_Rest_Coffee_Shop_Herbert_St_Boulia_Central_Western_Queensland_P1080557.jpg"
 }
 ]
 },
@@ -38385,42 +36622,6 @@
 ]
 },
 {
-"id": "2263",
-"cat": "cars",
-"title": "GAZ-24-10",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Architecture_of_Ekaterinburg%2C_Russia._-_panoramio_%28117%29.jpg?width=1600",
-"file": "Architecture of Ekaterinburg, Russia. - panoramio (117).jpg",
-"author": "Svetlov Artem",
-"license": "CC BY 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Architecture_of_Ekaterinburg,_Russia._-_panoramio_(117).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20150506_Sochi_automobile_museum_58.jpg?width=1600",
-"file": "20150506 Sochi automobile museum 58.jpg",
-"author": "Sergey A.",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:20150506_Sochi_automobile_museum_58.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1990_GAZ_24-10_beige_rear.jpg?width=1600",
-"file": "1990 GAZ 24-10 beige rear.jpg",
-"author": "Throwawayacc222",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:1990_GAZ_24-10_beige_rear.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1979_GAZ-24_Volga_1X7A2563.jpg?width=1600",
-"file": "1979 GAZ-24 Volga 1X7A2563.jpg",
-"author": "Alexander-93",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1979_GAZ-24_Volga_1X7A2563.jpg"
-}
-]
-},
-{
 "id": "2261",
 "cat": "cars",
 "title": "GAZ-24",
@@ -39361,21 +37562,6 @@
 "author": "Upstateherd",
 "license": "CC BY-SA 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Cleveland_County_Training_School.jpg"
-}
-]
-},
-{
-"id": "2179",
-"cat": "cars",
-"title": "Ford Scorpio",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ford_Scorpio_front_20080214.jpg?width=1600",
-"file": "Ford Scorpio front 20080214.jpg",
-"author": "Rudolf Stricker",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Ford_Scorpio_front_20080214.jpg"
 }
 ]
 },
@@ -43963,42 +42149,6 @@
 ]
 },
 {
-"id": "1641",
-"cat": "cars",
-"title": "Fiat 124 Spider",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Fiat_124_Convertible_2.jpg?width=1600",
-"file": "2016 Fiat 124 Convertible 2.jpg",
-"author": "MTSRider18",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Fiat_124_Convertible_2.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Fiat_124_Spider_Lusso%2B_1.4_Front.jpg?width=1600",
-"file": "2016 Fiat 124 Spider Lusso+ 1.4 Front.jpg",
-"author": "Vauxford",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Fiat_124_Spider_Lusso%2B_1.4_Front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Fiat_124_Convertible.jpg?width=1600",
-"file": "2016 Fiat 124 Convertible.jpg",
-"author": "MTSRider18",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Fiat_124_Convertible.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2016_Fiat_124_Spider_1.4_MultiAir_%2846305663514%29.jpg?width=1600",
-"file": "2016 Fiat 124 Spider 1.4 MultiAir (46305663514).jpg",
-"author": "Rutger van der Maar",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2016_Fiat_124_Spider_1.4_MultiAir_(46305663514).jpg"
-}
-]
-},
-{
 "id": "1640",
 "cat": "cars",
 "title": "Fiat 124",
@@ -44076,21 +42226,6 @@
 "author": "A3bla",
 "license": "CC0",
 "page": "https://commons.wikimedia.org/wiki/File:Fiat1100_abbandonata.jpg"
-}
-]
-},
-{
-"id": "1631",
-"cat": "cars",
-"title": "Ferrari TR",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg?width=1600",
-"file": "1961 Ferrari 250 TR 61 Spyder Fantuzzi 34 left 2.jpg",
-"author": "User:Sfoskett~commonswiki",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1961_Ferrari_250_TR_61_Spyder_Fantuzzi_34_left_2.jpg"
 }
 ]
 },
@@ -44502,114 +42637,6 @@
 "author": "Calreyn88",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2025_Ferrari_F80.jpg"
-}
-]
-},
-{
-"id": "1608",
-"cat": "cars",
-"title": "Ferrari F8",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_2.jpg?width=1600",
-"file": "2020 Ferrari F8 2.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_2.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_S-A_3.9_Front.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo S-A 3.9 Front.jpg",
-"author": "Dylan Johnson",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_S-A_3.9_Front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_in_yellow%2C_front_right_%28Amagansett%29.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo in yellow, front right (Amagansett).jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_in_yellow,_front_right_(Amagansett).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_2.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo 2.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_2.jpg"
-}
-]
-},
-{
-"id": "1607",
-"cat": "cars",
-"title": "Ferrari F8",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_2.jpg?width=1600",
-"file": "2020 Ferrari F8 2.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_2.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_S-A_3.9_Front.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo S-A 3.9 Front.jpg",
-"author": "Dylan Johnson",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_S-A_3.9_Front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_in_yellow%2C_front_right_%28Amagansett%29.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo in yellow, front right (Amagansett).jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_in_yellow,_front_right_(Amagansett).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_2.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo 2.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_2.jpg"
-}
-]
-},
-{
-"id": "1606",
-"cat": "cars",
-"title": "Ferrari F8",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_2.jpg?width=1600",
-"file": "2020 Ferrari F8 2.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_2.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_S-A_3.9_Front.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo S-A 3.9 Front.jpg",
-"author": "Dylan Johnson",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_S-A_3.9_Front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_in_yellow%2C_front_right_%28Amagansett%29.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo in yellow, front right (Amagansett).jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_in_yellow,_front_right_(Amagansett).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2020_Ferrari_F8_Tributo_2.jpg?width=1600",
-"file": "2020 Ferrari F8 Tributo 2.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2020_Ferrari_F8_Tributo_2.jpg"
 }
 ]
 },
@@ -45942,21 +43969,6 @@
 "author": "неизвестен",
 "license": "CC BY-SA 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:Ferrari-250-GT-Berlinetta-1.jpg"
-}
-]
-},
-{
-"id": "1509",
-"cat": "cars",
-"title": "Ferrari 166",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferrari_166_MM_front.jpg?width=1600",
-"file": "Ferrari 166 MM front.jpg",
-"author": "David Merrett from Daventry, England",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Ferrari_166_MM_front.jpg"
 }
 ]
 },
@@ -47541,21 +45553,6 @@
 ]
 },
 {
-"id": "1387",
-"cat": "cars",
-"title": "Dodge Custom 880",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1964_Dodge_880_four_door_front.jpg?width=1600",
-"file": "1964 Dodge 880 four door front.jpg",
-"author": "Theodulf",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1964_Dodge_880_four_door_front.jpg"
-}
-]
-},
-{
 "id": "1386",
 "cat": "cars",
 "title": "Dodge Custom",
@@ -47827,108 +45824,6 @@
 "author": "Calreyn88",
 "license": "CC BY 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:1967_Dodge_A_Series_3.7L.jpg"
-}
-]
-},
-{
-"id": "1363",
-"cat": "cars",
-"title": "Dodge 600",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1984_Dodge_600_%2829326684900%29.jpg?width=1600",
-"file": "1984 Dodge 600 (29326684900).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1984_Dodge_600_(29326684900).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1984_Dodge_600_convertible_-_Flickr_-_dave_7.jpg?width=1600",
-"file": "1984 Dodge 600 convertible - Flickr - dave 7.jpg",
-"author": "dave_7 from Canada",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1984_Dodge_600_convertible_-_Flickr_-_dave_7.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1984_Dodge_600_%2829616875065%29.jpg?width=1600",
-"file": "1984 Dodge 600 (29616875065).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1984_Dodge_600_(29616875065).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1984_Dodge_600_%2829616954075%29.jpg?width=1600",
-"file": "1984 Dodge 600 (29616954075).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1984_Dodge_600_(29616954075).jpg"
-}
-]
-},
-{
-"id": "1362",
-"cat": "cars",
-"title": "Dodge 440",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1963_Dodge_440_%287457997584%29.jpg?width=1600",
-"file": "1963 Dodge 440 (7457997584).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1963_Dodge_440_(7457997584).jpg"
-}
-]
-},
-{
-"id": "1361",
-"cat": "cars",
-"title": "Dodge 400",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1982_Dodge_400_Convertible_%289678156382%29.jpg?width=1600",
-"file": "1982 Dodge 400 Convertible (9678156382).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1982_Dodge_400_Convertible_(9678156382).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2782_Dodge_400_Coupe_%28Orange_Julep%29.JPG?width=1600",
-"file": "'82 Dodge 400 Coupe (Orange Julep).JPG",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2782_Dodge_400_Coupe_(Orange_Julep).JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_400.jpg?width=1600",
-"file": "Dodge 400.jpg",
-"author": "Hotelbelmont at English Wikipedia",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Dodge_400.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1983_Dodge_400_Convertible%2C_front_left_%28Hershey_2019%29.jpg?width=1600",
-"file": "1983 Dodge 400 Convertible, front left (Hershey 2019).jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1983_Dodge_400_Convertible,_front_left_(Hershey_2019).jpg"
-}
-]
-},
-{
-"id": "1360",
-"cat": "cars",
-"title": "Dodge 330",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dodge_330_Model.jpg?width=1600",
-"file": "Dodge 330 Model.jpg",
-"author": "Jonrev at English Wikipedia",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Dodge_330_Model.jpg"
 }
 ]
 },
@@ -50959,42 +48854,6 @@
 ]
 },
 {
-"id": "1142",
-"cat": "cars",
-"title": "Citroën Évasion",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Citroen_Evasion_%2835976%29.jpg?width=1600",
-"file": "Citroen Evasion (35976).jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Citroen_Evasion_(35976).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Citroen_Evasion_%2852222412343%29.jpg?width=1600",
-"file": "Citroen Evasion (52222412343).jpg",
-"author": "crash71100",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Citroen_Evasion_(52222412343).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Citroen_Evasion_front.jpg?width=1600",
-"file": "Citroen Evasion front.jpg",
-"author": "неизвестен",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Citroen_Evasion_front.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999_Citroen_Synergie_TD_X_1.9_Rear.jpg?width=1600",
-"file": "1999 Citroen Synergie TD X 1.9 Rear.jpg",
-"author": "Vauxford",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1999_Citroen_Synergie_TD_X_1.9_Rear.jpg"
-}
-]
-},
-{
 "id": "1138",
 "cat": "cars",
 "title": "Citroën Saxo",
@@ -51373,42 +49232,6 @@
 "author": "Vauxford",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2018_DS_7_Crossback_Ultra_Prestige_PTC_1.6_Rear.jpg"
-}
-]
-},
-{
-"id": "1100",
-"cat": "cars",
-"title": "Citroën DS",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/12-16_oct._66._1re_visite_de_la_princesse_du_Danemark_chez_les_Montpesat_%281966%29_-_53Fi5524.jpg?width=1600",
-"file": "12-16 oct. 66. 1re visite de la princesse du Danemark chez les Montpesat (1966) - 53Fi5524.jpg",
-"author": "André Cros",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:12-16_oct._66._1re_visite_de_la_princesse_du_Danemark_chez_les_Montpesat_(1966)_-_53Fi5524.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/12-16_oct._66._1re_visite_de_la_princesse_du_Danemark_chez_les_Montpesat_%281966%29_-_53Fi5521.jpg?width=1600",
-"file": "12-16 oct. 66. 1re visite de la princesse du Danemark chez les Montpesat (1966) - 53Fi5521.jpg",
-"author": "André Cros",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:12-16_oct._66._1re_visite_de_la_princesse_du_Danemark_chez_les_Montpesat_(1966)_-_53Fi5521.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/13._AC-Hof_ADAC_Young-_und_Oldtimertreffen_20230514_HOF02997_RAW-Export.png?width=1600",
-"file": "13. AC-Hof ADAC Young- und Oldtimertreffen 20230514 HOF02997 RAW-Export.png",
-"author": "PantheraLeo1359531",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:13._AC-Hof_ADAC_Young-_und_Oldtimertreffen_20230514_HOF02997_RAW-Export.png"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/12-03-01-autostadtr-by-RalfR-25_6_7_8_9_fused_edit.jpg?width=1600",
-"file": "12-03-01-autostadtr-by-RalfR-25 6 7 8 9 fused edit.jpg",
-"author": "Ralf Roletschek",
-"license": "FAL",
-"page": "https://commons.wikimedia.org/wiki/File:12-03-01-autostadtr-by-RalfR-25_6_7_8_9_fused_edit.jpg"
 }
 ]
 },
@@ -52004,42 +49827,6 @@
 ]
 },
 {
-"id": "1061",
-"cat": "cars",
-"title": "Citroën Traction Avant",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20151108_163828ok.jpg?width=1600",
-"file": "20151108 163828ok.jpg",
-"author": "Fedeesse",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:20151108_163828ok.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Traction_11_BL_1950.jpg?width=1600",
-"file": "Traction 11 BL 1950.jpg",
-"author": "Palauenc05",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Traction_11_BL_1950.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20150124_110826OK.jpg?width=1600",
-"file": "20150124 110826OK.jpg",
-"author": "Fedeesse",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:20150124_110826OK.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/-i---i-_%285769128863%29.jpg?width=1600",
-"file": "-i---i- (5769128863).jpg",
-"author": "Luiz Pantoja from São Paulo",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:-i---i-_(5769128863).jpg"
-}
-]
-},
-{
 "id": "1046",
 "cat": "cars",
 "title": "Citroën Dyane",
@@ -52108,78 +49895,6 @@
 "author": "Cjp24",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Citro%C3%ABn_Tr%C3%A8fle,_1925_(1).jpg"
-}
-]
-},
-{
-"id": "1039",
-"cat": "cars",
-"title": "Citroën Traction Avant",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20151108_163828ok.jpg?width=1600",
-"file": "20151108 163828ok.jpg",
-"author": "Fedeesse",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:20151108_163828ok.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Traction_11_BL_1950.jpg?width=1600",
-"file": "Traction 11 BL 1950.jpg",
-"author": "Palauenc05",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Traction_11_BL_1950.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/20150124_110826OK.jpg?width=1600",
-"file": "20150124 110826OK.jpg",
-"author": "Fedeesse",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:20150124_110826OK.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/-i---i-_%285769128863%29.jpg?width=1600",
-"file": "-i---i- (5769128863).jpg",
-"author": "Luiz Pantoja from São Paulo",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:-i---i-_(5769128863).jpg"
-}
-]
-},
-{
-"id": "1029",
-"cat": "cars",
-"title": "Lancia Ypsilon I",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2003_Lancia_Ypsilon.jpg?width=1600",
-"file": "2003 Lancia Ypsilon.jpg",
-"author": "https://www.flickr.com/photos/tonysphotos/",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2003_Lancia_Ypsilon.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22_11_-_ITALY_-_Lancia_Ypsilon_bicolor_white_and_black_hatchback.jpg?width=1600",
-"file": "\" 11 - ITALY - Lancia Ypsilon bicolor white and black hatchback.jpg",
-"author": "1000zen",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:%22_11_-_ITALY_-_Lancia_Ypsilon_bicolor_white_and_black_hatchback.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/-_01_ITALY_Lancia_Ypsilon_in_snow_in_Milan.JPG?width=1600",
-"file": "- 01 ITALY Lancia Ypsilon in snow in Milan.JPG",
-"author": "Andrea Pavanello",
-"license": "CC BY-SA 3.0 it",
-"page": "https://commons.wikimedia.org/wiki/File:-_01_ITALY_Lancia_Ypsilon_in_snow_in_Milan.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lancia_Ypsilon_2010.jpg?width=1600",
-"file": "Lancia Ypsilon 2010.jpg",
-"author": "Corvettec6r",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Lancia_Ypsilon_2010.jpg"
 }
 ]
 },
@@ -52534,35 +50249,6 @@
 ]
 },
 {
-"id": "1002",
-"cat": "cars",
-"title": "Chrysler New Yorker",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foto_Hist%C3%B3rica_Fachada_Escuela_Bermejo_Avenida_Callao_628.jpg?width=1600",
-"file": "Foto Histórica Fachada Escuela Bermejo Avenida Callao 628.jpg",
-"author": "Unknown",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Foto_Hist%C3%B3rica_Fachada_Escuela_Bermejo_Avenida_Callao_628.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_New_Yorker_5.jpg?width=1600",
-"file": "Chrysler New Yorker 5.jpg",
-"author": "User:Morven",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker_5.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_New_Yorker_%2826877769969%29.jpg?width=1600",
-"file": "Chrysler New Yorker (26877769969).jpg",
-"author": "Triple-green",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker_(26877769969).jpg"
-}
-]
-},
-{
 "id": "1001",
 "cat": "cars",
 "title": "Chrysler Neon",
@@ -52574,21 +50260,6 @@
 "author": "IFCAR",
 "license": "Public domain",
 "page": "https://commons.wikimedia.org/wiki/File:1st-Dodge-Neon.jpg"
-}
-]
-},
-{
-"id": "1000",
-"cat": "cars",
-"title": "Chrysler LHS",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/LHS_1995-97.JPG?width=1600",
-"file": "LHS 1995-97.JPG",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:LHS_1995-97.JPG"
 }
 ]
 },
@@ -52706,21 +50377,6 @@
 "author": "Alexander-93",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_(WL)_IMG_7791.jpg"
-}
-]
-},
-{
-"id": "987",
-"cat": "cars",
-"title": "Chrysler Fifth Avenue",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/84ChryslerFifthAvenue.jpg?width=1600",
-"file": "84ChryslerFifthAvenue.jpg",
-"author": "Hkw2121",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:84ChryslerFifthAvenue.jpg"
 }
 ]
 },
@@ -53350,100 +51006,6 @@
 "author": "Sicnag",
 "license": "CC BY 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:1929_Chrysler_62_Six.jpg"
-}
-]
-},
-{
-"id": "955",
-"cat": "cars",
-"title": "Chrysler 300M",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999_Chrysler_300_M_V_6_%287911624976%29.jpg?width=1600",
-"file": "1999 Chrysler 300 M V 6 (7911624976).jpg",
-"author": "free photos & art",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1999_Chrysler_300_M_V_6_(7911624976).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1999_Chrysler_300M_%2814925409587%29.jpg?width=1600",
-"file": "1999 Chrysler 300M (14925409587).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1999_Chrysler_300M_(14925409587).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/02-04_Chrysler_300M.jpg?width=1600",
-"file": "02-04 Chrysler 300M.jpg",
-"author": "IFCAR",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:02-04_Chrysler_300M.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/04_Chrysler_300M_%289885235603%29.jpg?width=1600",
-"file": "04 Chrysler 300M (9885235603).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:04_Chrysler_300M_(9885235603).jpg"
-}
-]
-},
-{
-"id": "952",
-"cat": "cars",
-"title": "Chrysler 300",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/01258jfIntramuros_Manila_Landmarks_Wedding_Cars_Buildingsfvf_33.jpg?width=1600",
-"file": "01258jfIntramuros Manila Landmarks Wedding Cars Buildingsfvf 33.jpg",
-"author": "Judgefloro",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:01258jfIntramuros_Manila_Landmarks_Wedding_Cars_Buildingsfvf_33.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/01258jfIntramuros_Manila_Landmarks_Wedding_Cars_Buildingsfvf_34.jpg?width=1600",
-"file": "01258jfIntramuros Manila Landmarks Wedding Cars Buildingsfvf 34.jpg",
-"author": "Judgefloro",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:01258jfIntramuros_Manila_Landmarks_Wedding_Cars_Buildingsfvf_34.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2708_Chrysler_300.jpg?width=1600",
-"file": "'08 Chrysler 300.jpg",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2708_Chrysler_300.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler_300_SRT8_%28LX%29_Washington_DC_Metro_Area%2C_USA.jpg?width=1600",
-"file": "Chrysler 300 SRT8 (LX) Washington DC Metro Area, USA.jpg",
-"author": "OWS Photography",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Chrysler_300_SRT8_(LX)_Washington_DC_Metro_Area,_USA.jpg"
-}
-]
-},
-{
-"id": "951",
-"cat": "cars",
-"title": "Chrysler 200",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chrysler200yeahrip.jpg?width=1600",
-"file": "Chrysler200yeahrip.jpg",
-"author": "Jackson2161",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Chrysler200yeahrip.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2015_Chrysler_200_Limited_2.4L_front_1.27.18.jpg?width=1600",
-"file": "2015 Chrysler 200 Limited 2.4L front 1.27.18.jpg",
-"author": "Kevauto",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2015_Chrysler_200_Limited_2.4L_front_1.27.18.jpg"
 }
 ]
 },
@@ -55072,28 +52634,6 @@
 "author": "dave_7 from Lethbridge, Canada",
 "license": "CC BY-SA 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Citation_(7002709835).jpg"
-}
-]
-},
-{
-"id": "822",
-"cat": "cars",
-"title": "Chevrolet Cheyenne",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chevy_Cheyenne.JPG?width=1600",
-"file": "Chevy Cheyenne.JPG",
-"author": "No machine-readable author provided. Covinan assumed (based on copyright claims).",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Chevy_Cheyenne.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2003_Detroit_Auto_Show_%282193338089%29.jpg?width=1600",
-"file": "2003 Detroit Auto Show (2193338089).jpg",
-"author": "Joe Ross from Lansing, Michigan",
-"license": "CC BY-SA 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2003_Detroit_Auto_Show_(2193338089).jpg"
 }
 ]
 },
@@ -57004,35 +54544,6 @@
 ]
 },
 {
-"id": "688",
-"cat": "cars",
-"title": "Cadillac Escalade",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2026_Cadillac_Escalade_ESV.jpg?width=1600",
-"file": "2026 Cadillac Escalade ESV.jpg",
-"author": "BuickCentury04",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2026_Cadillac_Escalade_ESV.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C_Cadillac_Escalade_white%2C_Aug_2026_03.jpg?width=1600",
-"file": "Moscow, Cadillac Escalade white, Aug 2026 03.jpg",
-"author": "Retired electrician",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow,_Cadillac_Escalade_white,_Aug_2026_03.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C_Cadillac_Escalade_white%2C_Aug_2026_02.jpg?width=1600",
-"file": "Moscow, Cadillac Escalade white, Aug 2026 02.jpg",
-"author": "Retired electrician",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow,_Cadillac_Escalade_white,_Aug_2026_02.jpg"
-}
-]
-},
-{
 "id": "687",
 "cat": "cars",
 "title": "Cadillac ELR",
@@ -57065,42 +54576,6 @@
 "author": "Dave S That Hartford Guy",
 "license": "CC BY-SA 2.0",
 "page": "https://commons.wikimedia.org/wiki/File:2014_Cadillac_ELR_coupe.jpg"
-}
-]
-},
-{
-"id": "683",
-"cat": "cars",
-"title": "Cadillac DTS",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/06_Cadillac_DTS_%287417419900%29.jpg?width=1600",
-"file": "06 Cadillac DTS (7417419900).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:06_Cadillac_DTS_(7417419900).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/06_Cadillac_DTS_%287417423696%29.jpg?width=1600",
-"file": "06 Cadillac DTS (7417423696).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:06_Cadillac_DTS_(7417423696).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/06_Cadillac_DTS_%287417422404%29.jpg?width=1600",
-"file": "06 Cadillac DTS (7417422404).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:06_Cadillac_DTS_(7417422404).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/06_Cadillac_DTS_%287417417308%29_%28cropped%29.jpg?width=1600",
-"file": "06 Cadillac DTS (7417417308) (cropped).jpg",
-"author": "Greg Gjerdingen from Willmar, USA",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:06_Cadillac_DTS_(7417417308)_(cropped).jpg"
 }
 ]
 },
@@ -57260,42 +54735,6 @@
 "author": "Dwight Burdette",
 "license": "CC BY 3.0",
 "page": "https://commons.wikimedia.org/wiki/File:1959_Cadillac_hearse_Janowiak_funeral_home_Ypsilanti_Michigan.JPG"
-}
-]
-},
-{
-"id": "675",
-"cat": "cars",
-"title": "Cadillac Cimarron",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cadillac_Cimarron_%285723405726%29.jpg?width=1600",
-"file": "Cadillac Cimarron (5723405726).jpg",
-"author": "Spanish Coches",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:Cadillac_Cimarron_(5723405726).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1988_Cadillac_Cimarron.jpg?width=1600",
-"file": "1988 Cadillac Cimarron.jpg",
-"author": "Dustin W. Adams",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:1988_Cadillac_Cimarron.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1986_Cadillac_Cimarron_in_brown_and_silver%2C_front_left.jpg?width=1600",
-"file": "1986 Cadillac Cimarron in brown and silver, front left.jpg",
-"author": "Accord14",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1986_Cadillac_Cimarron_in_brown_and_silver,_front_left.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1988_Cadillac_Cimarron_in_Bluish_Silver%2C_front_right.jpg?width=1600",
-"file": "1988 Cadillac Cimarron in Bluish Silver, front right.jpg",
-"author": "Mr.choppers",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:1988_Cadillac_Cimarron_in_Bluish_Silver,_front_right.jpg"
 }
 ]
 },
@@ -57828,21 +55267,6 @@
 ]
 },
 {
-"id": "649",
-"cat": "cars",
-"title": "Sealion",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Navire_SEALION_en_mer.jpg?width=1600",
-"file": "Navire SEALION en mer.jpg",
-"author": "Farid mernissi",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Navire_SEALION_en_mer.jpg"
-}
-]
-},
-{
 "id": "648",
 "cat": "cars",
 "title": "BYD Seal U",
@@ -58293,21 +55717,6 @@
 ]
 },
 {
-"id": "612",
-"cat": "cars",
-"title": "Buick Skyhawk",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buick_Skyhawk_4-door_white.jpg?width=1600",
-"file": "Buick Skyhawk 4-door white.jpg",
-"author": "CZmarlin  — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used an",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Buick_Skyhawk_4-door_white.jpg"
-}
-]
-},
-{
 "id": "611",
 "cat": "cars",
 "title": "Buick Roadmaster",
@@ -58555,42 +55964,6 @@
 ]
 },
 {
-"id": "602",
-"cat": "cars",
-"title": "Buick Lucerne",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buick_Lucerne_V8_Washington_DC_Metro_Area%2C_USA_%281%29.jpg?width=1600",
-"file": "Buick Lucerne V8 Washington DC Metro Area, USA (1).jpg",
-"author": "OWS Photography",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Buick_Lucerne_V8_Washington_DC_Metro_Area,_USA_(1).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2006_Buick_Lucerne.jpg?width=1600",
-"file": "2006 Buick Lucerne.jpg",
-"author": "No machine-readable author provided. Sfoskett~commonswiki assumed (based on copyright claims).",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:2006_Buick_Lucerne.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wiki_cars_129.jpg?width=1600",
-"file": "Wiki cars 129.jpg",
-"author": "Karrmann",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Wiki_cars_129.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2006_Buick_Lucerne_CX_in_Sandstone_Metallic%2C_Front_Right%2C_04-21-2022.jpg?width=1600",
-"file": "2006 Buick Lucerne CX in Sandstone Metallic, Front Right, 04-21-2022.jpg",
-"author": "Elise240SX",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:2006_Buick_Lucerne_CX_in_Sandstone_Metallic,_Front_Right,_04-21-2022.jpg"
-}
-]
-},
-{
 "id": "600",
 "cat": "cars",
 "title": "Buick LeSabre",
@@ -58726,21 +56099,6 @@
 "author": "Erik Drost",
 "license": "CC BY 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:2026_Cleveland_Auto_Show_(55120881609).jpg"
-}
-]
-},
-{
-"id": "594",
-"cat": "cars",
-"title": "Buick Envision",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Buick_Envision_Plus_IMG001.jpg?width=1600",
-"file": "Buick Envision Plus IMG001.jpg",
-"author": "Anonymousfox36",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Buick_Envision_Plus_IMG001.jpg"
 }
 ]
 },
@@ -59862,58 +57220,6 @@
 ]
 },
 {
-"id": "527",
-"cat": "cars",
-"title": "Mini Hatch",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Hatch_%28J01%29_John_Cooper_Works_DSC_9696.jpg?width=1600",
-"file": "Mini Hatch (J01) John Cooper Works DSC 9696.jpg",
-"author": "Alexander Migl",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_(J01)_John_Cooper_Works_DSC_9696.jpg"
-}
-]
-},
-{
-"id": "526",
-"cat": "cars",
-"title": "Mini",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Mini-Minor_1959_%28621_AOK%29.jpg?width=1600",
-"file": "Morris Mini-Minor 1959 (621 AOK).jpg",
-"author": "DeFacto",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VGN2R_BL_Mini_owned_by_Cilla_Black.jpg?width=1600",
-"file": "VGN2R BL Mini owned by Cilla Black.jpg",
-"author": "kitmasterbloke",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:VGN2R_BL_Mini_owned_by_Cilla_Black.jpg"
-}
-]
-},
-{
-"id": "525",
-"cat": "cars",
-"title": "Mini Hatch",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Hatch_%28J01%29_John_Cooper_Works_DSC_9696.jpg?width=1600",
-"file": "Mini Hatch (J01) John Cooper Works DSC 9696.jpg",
-"author": "Alexander Migl",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_(J01)_John_Cooper_Works_DSC_9696.jpg"
-}
-]
-},
-{
 "id": "524",
 "cat": "cars",
 "title": "BMW M8",
@@ -60437,42 +57743,6 @@
 ]
 },
 {
-"id": "486",
-"cat": "cars",
-"title": "BMW 5 Series",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2714_BMW_5-Series_%28MIAS_%2714%29.jpg?width=1600",
-"file": "'14 BMW 5-Series (MIAS '14).jpg",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2714_BMW_5-Series_(MIAS_%2714).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2715_BMW_5-Series_%28MIAS_%2715%29.jpg?width=1600",
-"file": "'15 BMW 5-Series (MIAS '15).jpg",
-"author": "Bull-Doser",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:%2715_BMW_5-Series_(MIAS_%2715).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/BMW_535i_%28F10%29_front_20100425.jpg?width=1600",
-"file": "BMW 535i (F10) front 20100425.jpg",
-"author": "M 93",
-"license": "Attribution",
-"page": "https://commons.wikimedia.org/wiki/File:BMW_535i_(F10)_front_20100425.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/00_bmw_520_1.jpg?width=1600",
-"file": "00 bmw 520 1.jpg",
-"author": "Benespit",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:00_bmw_520_1.jpg"
-}
-]
-},
-{
 "id": "483",
 "cat": "cars",
 "title": "BMW 8 Series",
@@ -60615,57 +57885,6 @@
 "author": "Alexander Migl",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:BMW_G20_(2022)_1X7A6120.jpg"
-}
-]
-},
-{
-"id": "475",
-"cat": "cars",
-"title": "BMW 2002",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/14._ADAC_Stormarn_Retro%2C_Luetjensee_%2820250405-TR257047%29.jpg?width=1600",
-"file": "14. ADAC Stormarn Retro, Luetjensee (20250405-TR257047).jpg",
-"author": "Matti Blume",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:14._ADAC_Stormarn_Retro,_Luetjensee_(20250405-TR257047).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1973_BMW_2002_Tii_ph25.jpg?width=1600",
-"file": "1973 BMW 2002 Tii ph25.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1973_BMW_2002_Tii_ph25.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1972_BMW_2002_1.jpg?width=1600",
-"file": "1972 BMW 2002 1.jpg",
-"author": "Calreyn88",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:1972_BMW_2002_1.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/BMW_2002_ti_%2802%29.jpg?width=1600",
-"file": "BMW 2002 ti (02).jpg",
-"author": "OlliFoolish",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:BMW_2002_ti_(02).jpg"
-}
-]
-},
-{
-"id": "474",
-"cat": "cars",
-"title": "BMW 2 Series",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/BMW_G42_1X7A0370.jpg?width=1600",
-"file": "BMW G42 1X7A0370.jpg",
-"author": "Alexander Migl",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:BMW_G42_1X7A0370.jpg"
 }
 ]
 },
@@ -61860,101 +59079,6 @@
 "author": "Calreyn88",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:1986_Austin_Montego_HL.jpg"
-}
-]
-},
-{
-"id": "384",
-"cat": "cars",
-"title": "Mini Hatch",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_Hatch_%28J01%29_John_Cooper_Works_DSC_9696.jpg?width=1600",
-"file": "Mini Hatch (J01) John Cooper Works DSC 9696.jpg",
-"author": "Alexander Migl",
-"license": "CC BY-SA 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:Mini_Hatch_(J01)_John_Cooper_Works_DSC_9696.jpg"
-}
-]
-},
-{
-"id": "383",
-"cat": "cars",
-"title": "Mini",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Mini-Minor_1959_%28621_AOK%29.jpg?width=1600",
-"file": "Morris Mini-Minor 1959 (621 AOK).jpg",
-"author": "DeFacto",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VGN2R_BL_Mini_owned_by_Cilla_Black.jpg?width=1600",
-"file": "VGN2R BL Mini owned by Cilla Black.jpg",
-"author": "kitmasterbloke",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:VGN2R_BL_Mini_owned_by_Cilla_Black.jpg"
-}
-]
-},
-{
-"id": "382",
-"cat": "cars",
-"title": "Mini Clubman",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mini_clubman.jpg?width=1600",
-"file": "Mini clubman.jpg",
-"author": "User SteveBaker on en.wikipedia",
-"license": "Public domain",
-"page": "https://commons.wikimedia.org/wiki/File:Mini_clubman.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1974_Austin_Mini_Clubman_%2833227035453%29.jpg?width=1600",
-"file": "1974 Austin Mini Clubman (33227035453).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1974_Austin_Mini_Clubman_(33227035453).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1977_Leyland_Mini_Clubman_%2811364004114%29.jpg?width=1600",
-"file": "1977 Leyland Mini Clubman (11364004114).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1977_Leyland_Mini_Clubman_(11364004114).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1973_Leyland_Mini_Clubman_GT_%2835001667795%29.jpg?width=1600",
-"file": "1973 Leyland Mini Clubman GT (35001667795).jpg",
-"author": "Riley from Christchurch, New Zealand",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1973_Leyland_Mini_Clubman_GT_(35001667795).jpg"
-}
-]
-},
-{
-"id": "380",
-"cat": "cars",
-"title": "Mini",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Morris_Mini-Minor_1959_%28621_AOK%29.jpg?width=1600",
-"file": "Morris Mini-Minor 1959 (621 AOK).jpg",
-"author": "DeFacto",
-"license": "CC BY-SA 2.5",
-"page": "https://commons.wikimedia.org/wiki/File:Morris_Mini-Minor_1959_(621_AOK).jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/VGN2R_BL_Mini_owned_by_Cilla_Black.jpg?width=1600",
-"file": "VGN2R BL Mini owned by Cilla Black.jpg",
-"author": "kitmasterbloke",
-"license": "CC BY 4.0",
-"page": "https://commons.wikimedia.org/wiki/File:VGN2R_BL_Mini_owned_by_Cilla_Black.jpg"
 }
 ]
 },
@@ -66106,42 +63230,6 @@
 ]
 },
 {
-"id": "97",
-"cat": "cars",
-"title": "Alfa Romeo Brera",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%2213_-_ITALY_-_Brera_in_the_mirror.jpg?width=1600",
-"file": "\"13 - ITALY - Brera in the mirror.jpg",
-"author": "User:Pava",
-"license": "CC BY-SA 3.0 it",
-"page": "https://commons.wikimedia.org/wiki/File:%2213_-_ITALY_-_Brera_in_the_mirror.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22_12_-_ITALY_-_Alfa_Romeo_Brera_Milan_Design_Week.JPG?width=1600",
-"file": "\" 12 - ITALY - Alfa Romeo Brera Milan Design Week.JPG",
-"author": "Pava",
-"license": "CC BY-SA 3.0 it",
-"page": "https://commons.wikimedia.org/wiki/File:%22_12_-_ITALY_-_Alfa_Romeo_Brera_Milan_Design_Week.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/%22_12_Alfa_Romeo_Brera_durante_il_Fuorisalone_2012_01.JPG?width=1600",
-"file": "\" 12 Alfa Romeo Brera durante il Fuorisalone 2012 01.JPG",
-"author": "Pava",
-"license": "CC BY-SA 3.0 it",
-"page": "https://commons.wikimedia.org/wiki/File:%22_12_Alfa_Romeo_Brera_durante_il_Fuorisalone_2012_01.JPG"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/2007_Alfa_Romeo_Brera_V6_coupe_%2823416268426%29.jpg?width=1600",
-"file": "2007 Alfa Romeo Brera V6 coupe (23416268426).jpg",
-"author": "Jeremy from Sydney, Australia",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:2007_Alfa_Romeo_Brera_V6_coupe_(23416268426).jpg"
-}
-]
-},
-{
 "id": "96",
 "cat": "cars",
 "title": "Alfa Romeo 1750",
@@ -66561,42 +63649,6 @@
 ]
 },
 {
-"id": "63",
-"cat": "cars",
-"title": "Alfa Romeo 2000",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1957_Alfa_Romeo_2000_Giardinetta_Museo_Nazionale_dell%27Automobile_Torino_02.jpg?width=1600",
-"file": "1957 Alfa Romeo 2000 Giardinetta Museo Nazionale dell'Automobile Torino 02.jpg",
-"author": "Rahil Rupawala",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1957_Alfa_Romeo_2000_Giardinetta_Museo_Nazionale_dell%27Automobile_Torino_02.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1957_Alfa_Romeo_2000_Giardinetta_Museo_Nazionale_dell%27Automobile_Torino_03.jpg?width=1600",
-"file": "1957 Alfa Romeo 2000 Giardinetta Museo Nazionale dell'Automobile Torino 03.jpg",
-"author": "Rahil Rupawala",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1957_Alfa_Romeo_2000_Giardinetta_Museo_Nazionale_dell%27Automobile_Torino_03.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/1957_Alfa_Romeo_2000_Giardinetta_Museo_Nazionale_dell%27Automobile_Torino_01.jpg?width=1600",
-"file": "1957 Alfa Romeo 2000 Giardinetta Museo Nazionale dell'Automobile Torino 01.jpg",
-"author": "Rahil Rupawala",
-"license": "CC BY 2.0",
-"page": "https://commons.wikimedia.org/wiki/File:1957_Alfa_Romeo_2000_Giardinetta_Museo_Nazionale_dell%27Automobile_Torino_01.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Alfa_2000_touring_spider.JPG?width=1600",
-"file": "Alfa 2000 touring spider.JPG",
-"author": "неизвестен",
-"license": "CC BY-SA 3.0",
-"page": "https://commons.wikimedia.org/wiki/File:Alfa_2000_touring_spider.JPG"
-}
-]
-},
-{
 "id": "61",
 "cat": "cars",
 "title": "Alfa Romeo 1900",
@@ -66738,28 +63790,6 @@
 "author": "Calreyn88",
 "license": "CC BY-SA 4.0",
 "page": "https://commons.wikimedia.org/wiki/File:1993_Alfa_Romeo_155_Twinspark_2.0L_16v.jpg"
-}
-]
-},
-{
-"id": "48",
-"cat": "cars",
-"title": "Alfa Romeo 147",
-"bg": "media/studio/bg/cars.webp",
-"src": [
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C_Alfa_Romeo_147%2C_flat_tire%2C_Aug_2025_01.jpg?width=1600",
-"file": "Moscow, Alfa Romeo 147, flat tire, Aug 2025 01.jpg",
-"author": "Retired electrician",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow,_Alfa_Romeo_147,_flat_tire,_Aug_2025_01.jpg"
-},
-{
-"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Moscow%2C_Alfa_Romeo_147%2C_flat_tire%2C_Aug_2025_03.jpg?width=1600",
-"file": "Moscow, Alfa Romeo 147, flat tire, Aug 2025 03.jpg",
-"author": "Retired electrician",
-"license": "CC0",
-"page": "https://commons.wikimedia.org/wiki/File:Moscow,_Alfa_Romeo_147,_flat_tire,_Aug_2025_03.jpg"
 }
 ]
 },

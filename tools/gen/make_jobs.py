@@ -2,7 +2,7 @@
 Вход: папки с media.json от сборщика фото (Commons: файл, автор, лицензия), лента новинок сайта (порядок), studio.json (фоны).
 Выход: media/gen/jobs.json — [{id, cat, title, bg, src:[{url,file,author,license,page}]}], сначала модели из ленты на главной.
 Запуск: python tools/gen/make_jobs.py <feed.txt> <папка_с_media.json>...  """
-import base64, gzip, json, sys, glob, os, urllib.parse
+import base64, gzip, json, sys, glob, os, re, urllib.parse
 feed_path, dirs = sys.argv[1], sys.argv[2:]
 st = json.load(open("media/studio/studio.json"))
 def bg_for(cat):
@@ -19,6 +19,9 @@ seen, jobs = set(), []
 def add(k):
     if k in seen or k not in media: return
     v = media[k]; bg = bg_for(v["cat"])
+    yrs = [int(y) for y in re.findall(r"\b(19[5-9]\d|20[0-4]\d)\b", (v.get("desc") or "") + " " + (v.get("label") or ""))]
+    if yrs and min(yrs) < 2020: return                      # снимок старой модели (ошибка сопоставления) — не перерисовываем
+    if re.search(r"\b(1st|2nd|3rd|[4-9]th) generation\b", v.get("label") or "", re.I) and not yrs: return
     if not bg: return
     src = []
     for im in v["images"]:
