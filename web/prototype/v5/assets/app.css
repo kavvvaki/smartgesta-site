@@ -686,3 +686,35 @@ aside.flt .ftg{display:none;width:100%;justify-content:center;min-height:46px;bo
 .bt.wbg::before{background:radial-gradient(60% 55% at 70% 40%,color-mix(in srgb,var(--a) 14%,transparent),transparent 70%)!important}
 .bt.wbg::after{background:linear-gradient(180deg,transparent 45%,rgba(3,3,6,.82))!important}
 .bt.wbg.cut img.cu{filter:drop-shadow(0 24px 30px rgba(0,0,0,.75)) drop-shadow(0 0 22px color-mix(in srgb,var(--a) 35%,transparent))}
+
+/* ===== Герой 2: готовые вырезки владельца, слои, параллакс, блик ===== */
+.stage5 .hit{position:absolute;display:block;z-index:var(--z);text-decoration:none;
+ transform:translate3d(calc(var(--px,0)*var(--k,10px)),calc(var(--py,0)*var(--k,10px)),0);transition:transform .5s cubic-bezier(.2,.7,.2,1);
+ animation:in6 1.1s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d)}
+.stage5 .hit .fl{display:block;position:relative;animation:fl6 var(--f) ease-in-out infinite;animation-delay:calc(var(--d)*-4)}
+.stage5 .hit img{position:static;display:block;width:100%;height:auto;filter:drop-shadow(0 26px 30px rgba(0,0,0,.55)) drop-shadow(0 0 1px rgba(255,255,255,.08));transition:filter .4s,transform .4s}
+.stage5 .hit:hover img{transform:scale(1.03);filter:drop-shadow(0 30px 36px rgba(0,0,0,.6)) drop-shadow(0 0 22px rgba(46,230,255,.35))}
+.stage5 .hit .sh{position:absolute;inset:0;pointer-events:none;-webkit-mask:var(--m) center/100% 100% no-repeat;mask:var(--m) center/100% 100% no-repeat;overflow:hidden}
+.stage5 .hit .sh::before{content:"";position:absolute;top:-20%;bottom:-20%;width:38%;left:0;background:linear-gradient(100deg,transparent,rgba(255,255,255,.32) 45%,rgba(255,255,255,.08) 55%,transparent);animation:sh6 7s ease-in-out infinite;animation-delay:calc(var(--d)*6)}
+/* раскладка: телефон по центру, видеокарта справа сверху, часы слева, авто на первом плане */
+.stage5 .h-ph{left:30%;top:0;width:44%;--k:8px}
+.stage5 .h-gp{right:-2%;top:44px;width:38%;--k:16px}.stage5 .h-gp .fl{rotate:-7deg}
+.stage5 .h-wt{left:-1%;top:96px;width:25%;--k:18px}.stage5 .h-wt .fl{rotate:8deg}
+.stage5 .h-car{left:-4%;right:-4%;bottom:-6px;width:108%;--k:22px}
+.stage5 .h-car .fl{animation-name:dr6}
+.stage5 .h-car .flr{position:absolute;left:12%;right:12%;bottom:4%;height:12%;border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.65),transparent);filter:blur(6px);z-index:-1;animation:dr6s var(--f) ease-in-out infinite}
+.stage5 .ill5{position:absolute;left:0;bottom:-26px;font:500 11px/1.2 'JetBrains Mono',monospace;color:var(--mute);opacity:.75;letter-spacing:.02em}
+@keyframes in6{from{opacity:0;translate:0 40px;scale:.94;filter:blur(8px)}to{opacity:1;translate:0 0;scale:1;filter:none}}
+@keyframes fl6{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes dr6{0%,100%{translate:0 0}50%{translate:-10px -4px}}
+@keyframes dr6s{0%,100%{transform:scaleX(1);opacity:.9}50%{transform:scaleX(.94) translateX(-10px);opacity:.7}}
+@keyframes sh6{0%{transform:translateX(-120%) }35%,100%{transform:translateX(320%)}}
+@media(max-width:900px){.stage5{height:430px}.stage5 .h-ph{left:31%;width:40%}.stage5 .h-gp{top:20px;width:36%}.stage5 .h-wt{top:60px;width:24%}.stage5 .h-car{left:-2%;width:104%}.stage5 .ill5{bottom:-20px}}
+@media(prefers-reduced-motion:reduce){.stage5 .hit,.stage5 .hit .fl,.stage5 .hit .sh::before,.stage5 .h-car .flr{animation:none}}
+:root[data-fx=off] .stage5 .hit,:root[data-fx=off] .stage5 .hit .fl,:root[data-fx=off] .stage5 .h-car .flr{animation:none}
+:root[data-fx=off] .stage5 .hit .sh{display:none}
+.stage5 .h-car{left:1%;right:auto;width:98%;bottom:0}
+.chips5{position:absolute;inset:0;pointer-events:none;z-index:6}.chips5 .ch5{pointer-events:auto;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.ch5.a{left:-8px;top:18px}.ch5.b{right:-6px;top:-4px}.ch5.c{right:-6px;top:auto;bottom:36px}
+@media(max-width:900px){.chips5{position:static;display:flex;pointer-events:auto}}
+@media(max-width:900px){.stage5{height:460px;margin-top:10px}.stage5 .h-ph{top:24px}.stage5 .h-gp{top:44px}.stage5 .h-wt{top:84px}.chips5{margin-top:34px}}

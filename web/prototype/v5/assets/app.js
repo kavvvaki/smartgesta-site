@@ -378,11 +378,12 @@ function home(){
    <div class="qs5"><a href="#m-phones-18228">${qi('ph','#2EE6FF')}iPhone 17 Pro</a><a href="#c-cars">${qi('car','#FF2D87')}Bugatti Tourbillon</a><a href="#m-gpus-63044">${qi('chip','#9BD400')}GeForce RTX 5080</a><a href="#m-smartwatches-46898">${qi('ph','#B84DFF')}Apple Watch Ultra 3</a><button data-ask="ноутбук легче 1,3 кг">${qi('chip','#2EE6FF')}Ноутбук легче 1,3 кг</button></div>
   </div>
   <div class="side5"><div class="stage5"><div class="grid5"></div><div class="ring5"></div><div class="glow5"></div>
-   <a href="#m-phones-18228" aria-label="Apple iPhone 17 Pro"><img class="ph" src="assets/cut/iphone17pro.webp" alt="Apple iPhone 17 Pro"></a>
-   <a href="#m-gpus-63044" aria-label="GeForce RTX 5080"><img class="gp" src="assets/cut/rtx50.webp" alt="GeForce RTX 5080"></a>
-   <a href="#m-smartwatches-46898" aria-label="Apple Watch Ultra 3"><img class="wt5" src="assets/cut/watchultra3.webp" alt="Apple Watch Ultra 3"></a>
-   <a href="#c-cars" aria-label="Bugatti Tourbillon"><img class="car" src="assets/cut/tourbillon.webp" alt="Bugatti Tourbillon"></a></div>
-   <div class="chips5"><a class="ch5 a" href="#m-phones-18228"><small>ЭКРАН · IPHONE 17 PRO</small><b>6,27″ · 460 ppi</b></a><a class="ch5 b" href="#m-gpus-63044"><small>ВИДЕОПАМЯТЬ · RTX 5080</small><b>16 ГБ GDDR7</b></a><a class="ch5 c" href="#c-cars"><small>ГИПЕРКАР · BUGATTI</small><b>Tourbillon</b></a></div>
+   <a class="hit h-ph" href="#c-phones" aria-label="Смартфоны" style="--d:.15s;--z:1;--f:7s"><span class="fl"><img src="assets/hero/phone.webp" alt="Смартфон" width="494" height="900"><i class="sh" style="--m:url(assets/hero/phone.webp)"></i></span></a>
+   <a class="hit h-gp" href="#m-gpus-63044" aria-label="GeForce RTX 5080" style="--d:.35s;--z:2;--f:6s"><span class="fl"><img src="assets/hero/gpu.webp" alt="Видеокарта GeForce RTX" width="760" height="588"><i class="sh" style="--m:url(assets/hero/gpu.webp)"></i></span></a>
+   <a class="hit h-wt" href="#c-smartwatches" aria-label="Смарт-часы" style="--d:.5s;--z:2;--f:8s"><span class="fl"><img src="assets/hero/watch.webp" alt="Смарт-часы (иллюстрация)" width="520" height="555"><i class="sh" style="--m:url(assets/hero/watch.webp)"></i></span></a>
+   <a class="hit h-car" href="#c-cars" aria-label="Автомобили" style="--d:.7s;--z:3;--f:9s"><span class="fl"><img src="assets/hero/car.webp" alt="Спорткар (иллюстрация)" width="1400" height="769"><i class="sh" style="--m:url(assets/hero/car.webp)"></i></span><b class="flr"></b></a>
+   <span class="ill5">Часы и автомобиль — иллюстрации</span></div>
+   <div class="chips5"><a class="ch5 a" href="#m-phones-18228"><small>ЭКРАН · IPHONE 17 PRO</small><b>6,27″ · 460 ppi</b></a><a class="ch5 b" href="#m-gpus-63044"><small>ВИДЕОПАМЯТЬ · RTX 5080</small><b>16 ГБ GDDR7</b></a><a class="ch5 c" href="#c-cars"><small>АВТО · С 2020 ГОДА</small><b>${fmtN((M.categories.find(c=>c.slug==='cars')||{}).models||0)} моделей</b></a></div>
   </div></div>
   <div class="stats5"><div><b>${fmtN(nModels)}</b><span>моделей техники</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(Object.keys(MD.ids).length)}</b><span>моделей с фото</span></div><div><b>${fmtN(tt.lines)}</b><span>линеек и поколений</span></div></div>
   </div>
@@ -890,3 +891,11 @@ addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()
 if(y<80||d<-6)h.classList.remove('hide');else if(d>6&&!h.contains(document.activeElement)&&!document.querySelector('#mmenu:not([hidden]),.menu.open'))h.classList.add('hide');
 if(Math.abs(d)>6)y0=y;tick=false})},{passive:true});
 addEventListener('hashchange',()=>h.classList.remove('hide'))})();
+
+/* Герой: параллакс за курсором (только где есть мышь и движение не отключено) */
+(()=>{if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ let raf=0,tx=0,ty=0;
+ addEventListener('pointermove',e=>{const st=document.querySelector('.stage5');if(!st||document.documentElement.dataset.fx==='off')return;
+  const r=st.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
+  tx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width/1.4)));ty=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/(r.height/1.4)));
+  if(!raf)raf=requestAnimationFrame(()=>{raf=0;st.style.setProperty('--px',tx.toFixed(3));st.style.setProperty('--py',ty.toFixed(3))})},{passive:true})})();
