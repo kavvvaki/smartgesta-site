@@ -31,7 +31,10 @@ for w in wanted:
     hits = []
     for it in r.get("items", []):
         sn = it["snippet"]; ch = norm(sn["channelTitle"]); title = norm(sn["title"])
-        if not any(ch == n or ch.startswith(n + " ") for n in names): continue
+        REG = {"global","europe","india","indonesia","usa","us","uk","japan","korea","china","france","germany","italy","spain","mexico","brasil","brazil","malaysia","philippines","thailand","vietnam","arabia","mena","official","mobile"}
+        rest = [ch[len(n):].strip(" |") for n in names if ch == n or ch.startswith(n + " ")]
+        if not rest: continue
+        if not any(r == "" or set(r.split()) <= REG or r in {"xperia", "camera channel", "geforce", "surface"} for r in rest): continue
         if not all(t in title.split() or t in title for t in mtoks): continue
         hits.append({"video_id": it["id"]["videoId"], "title": sn["title"], "channel": sn["channelTitle"], "channel_id": sn["channelId"],
                      "published_at": sn["publishedAt"], "source_type": "manufacturer", "embed_allowed": True,

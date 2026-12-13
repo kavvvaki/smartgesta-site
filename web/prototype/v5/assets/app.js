@@ -6,6 +6,7 @@ const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e)
 let M=null, S=null, lang=store.get('sg-lang','ru');
 let cmp=store.get('sg-cmp2',[]), saved=store.get('sg-saved',[]);
 const CAT={}, DET={};
+let VIDS={};
 const YEAR=new Date().getFullYear();  /* «Новинка» — по текущему году, а не по зашитой константе */
 
 /* ---------- загрузка с прогрессом ---------- */
@@ -406,11 +407,9 @@ function home(){
   </div>
   <div class="mq5" aria-label="Бренды и категории"><div class="r1">${r1}<span aria-hidden="true">${r1}</span></div><div class="r2">${r2}<span aria-hidden="true">${r2}</span></div></div></section>
   <section class="now7" aria-label="Главное сейчас"><div class="in"><div class="nh7"><h2>Главное сейчас</h2><span class="mute">новинки и флагманы по дате выхода</span><a href="#news">Вся лента →</a></div><div class="nr7" id="now7"></div></div></section>
-  <section class="hub8" aria-label="Новости, статьи и форум"><div class="in"><div class="hg8">
-   <div class="hc8"><div class="hh8"><h3>Новости</h3><a href="#news">Все →</a></div><div id="hubN"></div></div>
-   <div class="hc8"><div class="hh8"><h3>Статьи и советы</h3><a href="#tips">Все →</a></div>${TIPS.slice(0,4).map(t=>`<a class="hr8" href="#tips"><i style="background:${t.c}"></i><span><small>${esc(t.tag)} · ${esc(t.d)}</small><b>${esc(t.t)}</b></span></a>`).join('')}</div>
-   <div class="hc8"><div class="hh8"><h3>Форум <em class="demo8">DEMO</em></h3><a href="#forum">Все →</a></div>${FTH.slice(0,4).map(t=>`<a class="hr8" href="#forum"><i style="background:#7b5cff"></i><span><small>${esc(t.s)} · ${t.r} ответов</small><b>${esc(t.t)}</b></span></a>`).join('')}</div>
-  </div></div></section>
+  <section class="hub9" aria-label="Новости, статьи и форум"><div class="in"><div class="hb9">
+   <div class="ht9"><h2>Читать</h2><div class="tabs9" role="tablist"><button role="tab" class="on" data-h9="n">Новости</button><button role="tab" data-h9="t">Статьи и советы</button><button role="tab" data-h9="f">Форум <em class="demo8">DEMO</em></button></div><a id="h9all" href="#news">Все новости →</a></div>
+   <div class="hg9" id="h9"></div></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Вся техника</h2><p class="lead">Выберите раздел — внутри модели с 2020 года, бренды, фильтры и сравнение.</p></div><a href="#brands">Все бренды →</a></div>
   <div class="hm6">${homeMosaic(M,fmtN,esc)}</div><p class="ill6">Картинки разделов — иллюстрации, созданные по фото реальной техники. Фото конкретных моделей — на их страницах.</p></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="fl7" id="hfeed"></div></div></section>
@@ -437,6 +436,15 @@ function home(){
    const ph=f=>hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<span class="neoph">${neo(f.c)}</span>`;
    const card=f=>`<a class="n7" href="${href(f.c,f.i)}"><span class="p7">${ph(f)}</span><span class="t7"><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>${esc(f.b)} ${esc(f.n)}</b><i>${f.s.slice(0,2).map(esc).join(' · ')}</i></span></a>`;
    const hn=$('#hubN');if(hn)hn.innerHTML=FEED.slice(0,4).map(f=>`<a class="hr8" href="${href(f.c,f.i)}"><i style="background:#2ee6ff"></i><span><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>Вышел ${esc(f.b)} ${esc(f.n)}</b></span></a>`).join('');
+   const h9=$('#h9');if(h9){
+    const CPn=new Set(['phones','tablets','smartwatches','laptops','gpus','cars','motorcycles','cameras','drones','headphones','monitors']);
+    const news=FEED.filter(f=>CPn.has(f.c)).slice(0,6);
+    const R9={n:()=>news.map(f=>`<a class="c9" href="${href(f.c,f.i)}"><span class="i9">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<span class="neoph">${neo(f.c)}</span>`}</span><span class="b9"><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>Вышел ${esc(f.b)} ${esc(f.n)}</b><i>${f.s.slice(0,3).map(esc).join(' · ')}</i></span></a>`).join(''),
+     t:()=>TIPS.slice(0,6).map(t=>`<a class="c9" href="#tips"><span class="i9" style="--a:${t.c}"><img src="assets/cut/${t.cut}.webp" alt="" loading="lazy"></span><span class="b9"><small>${esc(t.tag)} · ${esc(t.d)}</small><b>${esc(t.t)}</b><i>${esc(t.b.slice(0,90))}…</i></span></a>`).join(''),
+     f:()=>FTH.slice(0,6).map(t=>`<a class="c9" href="#forum"><span class="i9 f9"><b>${t.v}</b><small>полезно</small></span><span class="b9"><small>${esc(t.s)} · ${t.r} ответов${t.ok?' · ✓ решено':''}</small><b>${esc(t.t)}</b><i>${esc(t.m[0])}</i></span></a>`).join('')};
+    const AL={n:['#news','Все новости →'],t:['#tips','Все статьи →'],f:['#forum','Весь форум →']};
+    const show=k=>{h9.innerHTML=R9[k]();document.querySelectorAll('[data-h9]').forEach(b=>{b.classList.toggle('on',b.dataset.h9===k);b.setAttribute('aria-selected',b.dataset.h9===k)});const a=$('#h9all');a.href=AL[k][0];a.textContent=AL[k][1]};
+    document.querySelectorAll('[data-h9]').forEach(b=>b.onclick=()=>show(b.dataset.h9));show('n')}
    const n=$('#now7');if(n){const CP={phones:5,tablets:3,smartwatches:3,laptops:4,gpus:4,cars:4,motorcycles:2,cameras:2,drones:2,headphones:1,monitors:1,'mobile-chips':1,aircraft:2,helicopters:2};
     const BIG=new Set(['Apple','Samsung','Google','Xiaomi','Huawei','OnePlus','Sony','NVIDIA','AMD','Intel','Tesla','BMW','Porsche','Ferrari','Lamborghini','Mercedes-Benz','Toyota','BYD','DJI','Canon','Nikon','Garmin','Microsoft','ASUS','Lenovo','Dell','HP','Honor','OPPO','vivo','Nothing','Ducati','Airbus','Boeing']);
     const now=Date.now(),sc=f=>(CP[f.c]||0)*2+(BIG.has(f.b)?6:0)+(hasPh(f.i)?2:0)-Math.max(0,(now-Date.parse(f.d))/864e5-30)/30;
@@ -663,7 +671,8 @@ function showroom(cat,id,brand,name,imgs,P={}){
     if(t===-1)body=posterHTML(brand,name,cat,P);
     else if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
       :`<div class="sm"><div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(name)}</b><em>Фото готовится — ставим только снимки со свободной лицензией</em></div></div>`;
-    else if(t===3)body=`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Подтверждённого видео пока нет</h3><p>Здесь будет встроенный официальный ролик производителя для этой модели. Мы показываем только проверенные ролики точной модели — поиск YouTube за видео модели не выдаём.</p><a class="btn ghost" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">Поискать самому на YouTube ↗</a></div></div></div>`;
+    else if(t===3){const V=(VIDS&&VIDS[id])||[];body=V.length?`<div class="sm vid9" id="vid9"><button class="vp9" data-v="${esc(V[0].video_id)}" aria-label="Смотреть: ${esc(V[0].title)}"><img src="https://i.ytimg.com/vi/${esc(V[0].video_id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span>▶</span></button></div><div class="vl9">${V.map((v,i)=>`<button class="${i?'':'on'}" data-v="${esc(v.video_id)}"><b>${esc(v.title)}</b><small>${esc(v.channel)} · официальный канал · ${esc(v.published_at.slice(0,10))}</small></button>`).join('')}</div>`
+      :`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Подтверждённого видео пока нет</h3><p>Показываем только официальные ролики производителя для этой модели. Как только найдём — появится здесь.</p><a class="btn ghost" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">Поискать самому на YouTube ↗</a></div></div></div>`}
     else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели — в разработке':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок. Пока функция не готова, и мы её не продаём.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p></div></div></div>`;
     el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t0?'on':''}">${n}</button>`).join('')}</div>${body}`;
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
@@ -910,7 +919,7 @@ function initMode(){
   document.addEventListener('click',e=>{if(!m.hidden&&!e.target.closest('.mode')){m.hidden=true;b.setAttribute('aria-expanded',false)}});
 }
 (async()=>{
-  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}))}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
+  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));getJSON('data/videos.json').then(v=>VIDS=v).catch(()=>{})}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
   initLang();initMode();upd();route();window.addEventListener('hashchange',route);
   setTimeout(()=>getSearch(),2500);
 })();
@@ -968,3 +977,8 @@ function plural(n,a,b,c){n=Math.abs(n)%100;const n1=n%10;if(n>10&&n<20)return c;
  if(off)return;setTimeout(()=>{if(!/^#pro/.test(location.hash))p.hidden=false},3000);
  p.querySelector('.x8').onclick=()=>{p.hidden=true;try{sessionStorage.setItem('sg-pro8','0')}catch(e){}};
  addEventListener('hashchange',()=>{if(/^#pro/.test(location.hash))p.hidden=true})})();
+
+/* Видео: настоящий проигрыватель только по клику (youtube-nocookie), только проверенные ролики */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-v]');if(!b)return;const box=document.getElementById('vid9');if(!box)return;const id=b.dataset.v;
+ if(!/^[\w-]{6,20}$/.test(id))return;box.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Видео" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>`;
+ document.querySelectorAll('.vl9 [data-v]').forEach(x=>x.classList.toggle('on',x.dataset.v===id))});
