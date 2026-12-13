@@ -66,7 +66,7 @@ def main(path):
             n += 1
         if v["props"].get("P571") or v["props"].get("P606"):
             y = (v["props"].get("P571") or v["props"].get("P606"))[0][:4]
-            if y.isdigit(): cur.execute("update model set year_start=coalesce(year_start,%s) where id=%s", (int(y), mid))
+            if y.isdigit() and 1800 <= int(y) <= 2100: cur.execute("update model set year_start=coalesce(year_start,%s) where id=%s", (int(y), mid))
     db.commit(); print("claims", n)
 
 if __name__ == "__main__":
