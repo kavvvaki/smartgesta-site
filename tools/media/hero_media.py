@@ -10,14 +10,16 @@ S = requests.Session(); S.headers.update(UA)
 FREE = ("cc-by", "cc by", "cc0", "public domain", "pd", "cc-by-sa", "cc by-sa")
 HERO = {  # ключ: (категория, [запросы])
  "iphone17promax": ("phones", ["iPhone 17 Pro Max", "iPhone 17 Pro"]),
- "iphone18pro": ("phones", ["iPhone 18 Pro Max", "iPhone 18 Pro"]),
+ "iphone18pro": ("phones", ["iPhone 18 Pro Max", "iPhone 18 Pro", "iPhone Air"]),
  "s26ultra": ("phones", ["Galaxy S26 Ultra", "Galaxy S25 Ultra"]),
  "pixel10pro": ("phones", ["Pixel 10 Pro", "Pixel 9 Pro"]),
  "watchultra": ("smartwatches", ["Apple Watch Ultra 3", "Apple Watch Ultra 2", "Apple Watch Ultra"]),
  "rtx5090": ("gpus", ["GeForce RTX 5090", "RTX 5090", "RTX 4090"]),
  "macbookpro": ("laptops", ["MacBook Pro M4", "MacBook Pro 2024", "MacBook Pro 16"]),
  "porsche911": ("cars", ["Porsche 911 992 GT3", "Porsche 911 992"]),
- "ferrari": ("cars", ["Ferrari SF90", "Ferrari 296 GTB", "Ferrari 12Cilindri"]),
+ "ferrari": ("cars", ["Ferrari F80", "Ferrari 12Cilindri", "Ferrari SF90", "Ferrari 296 GTB"]),
+ "mclaren": ("cars", ["McLaren W1", "McLaren 750S", "McLaren Artura"]),
+ "bugatti": ("cars", ["Bugatti Tourbillon", "Bugatti Chiron Super Sport"]),
  "lamborghini": ("cars", ["Lamborghini Revuelto", "Lamborghini Huracan Sterrato"]),
  "gclass": ("cars", ["Mercedes-AMG G 63 2024", "Mercedes-Benz G-Class W465"]),
  "landcruiser": ("cars", ["Toyota Land Cruiser 300", "Land Cruiser 250"]),
@@ -89,7 +91,7 @@ def main():
         for c in cands:
             try:
                 im = Image.open(io.BytesIO(S.get(c["url"], timeout=60).content)).convert("RGB")
-                im.thumbnail((2000, 2000))
+                im.thumbnail((1800, 1800))
                 cut = remove(im, session=sess, post_process_mask=True)
                 s, why = score(cut)
                 print(k, c["title"][:60], round(s, 1), why, flush=True)

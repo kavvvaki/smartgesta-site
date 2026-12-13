@@ -13,7 +13,7 @@ jobs:
       - env: { CF_AI_TOKEN: "${{ secrets.CF_AI_TOKEN }}", CLOUDFLARE_ACCOUNT_ID: "${{ secrets.CLOUDFLARE_ACCOUNT_ID }}" }
         run: |
           mkdir -p hero out
-          for n in 0 1 2 3; do git fetch -q --depth 1 origin hero-media-$n && git archive FETCH_HEAD | tar -x -C hero || true; done
+          for n in 0 1 2 3 4 5; do git fetch -q --depth 1 origin hero-media-$n && git archive FETCH_HEAD | tar -x -C hero || true; done
           python tools/media/ai_render.py hero
           cd out && git init -q -b ai-render && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm "ai-render" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" ai-render
