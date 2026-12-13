@@ -586,3 +586,17 @@ html,body{overflow-x:clip}.hero5{overflow-x:clip}
 .bt.cut img.cu{top:12%;bottom:auto;right:-3%;max-height:62%;width:auto;max-width:70%}
 .bt.big.cut img.cu{max-height:70%;max-width:62%;top:8%}
 .bti{opacity:.32;top:10%;bottom:auto;width:56%}
+/* постер модели */
+.poster5{position:relative;aspect-ratio:4/3;overflow:hidden;background:radial-gradient(70% 70% at 72% 58%,color-mix(in srgb,var(--a) 55%,transparent),transparent 70%),radial-gradient(60% 60% at 10% 0%,color-mix(in srgb,var(--b) 40%,transparent),transparent 70%),linear-gradient(160deg,#0B0E1C,#05060C);color:#fff;isolation:isolate}
+.poster5::before{content:"";position:absolute;inset:0;background:conic-gradient(from 200deg at 75% 30%,transparent,rgba(255,255,255,.12),transparent 25%);z-index:-1}
+.p5t{position:absolute;left:5%;top:7%;max-width:48%}.p5t small{display:block;font:800 13px 'JetBrains Mono',monospace;letter-spacing:.24em;text-transform:uppercase;opacity:.85}
+.p5t h3{font:800 clamp(28px,4.2vw,54px)/.95 Geologica,sans-serif;letter-spacing:-.04em;margin:8px 0 6px;background:linear-gradient(180deg,#fff 30%,#AEB6D3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.p5t span{font-size:13px;color:#C4CAE0}
+.p5s{position:absolute;left:5%;bottom:9%;margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;max-width:46%}
+.p5s li{display:flex;align-items:center;gap:10px}.p5s i{flex:none;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:var(--a)}
+.p5s svg{width:19px;height:19px}.p5s b{display:block;font:700 clamp(14px,1.5vw,18px) Geologica,sans-serif;line-height:1.1}.p5s small{font-size:11.5px;color:#B5BCD4}
+.p5st{position:absolute;right:3%;top:8%;bottom:8%;width:52%;display:flex;align-items:flex-end;justify-content:center}
+.p5st img{position:relative;max-width:100%;max-height:96%;object-fit:contain;filter:drop-shadow(0 30px 30px rgba(0,0,0,.6));animation:fl5 7s ease-in-out infinite;z-index:1}
+.p5st .pod{position:absolute;left:8%;right:8%;bottom:0;height:16%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 70%,#fff 10%),transparent);opacity:.55;filter:blur(6px)}
+.p5n{position:absolute;right:12px;bottom:8px;font-size:10px;color:#ffffff99}
+@media(max-width:600px){.poster5{aspect-ratio:3/4}.p5t{max-width:90%}.p5st{left:20%;right:-4%;width:auto;top:26%;bottom:24%}.p5s{flex-direction:row;flex-wrap:wrap;max-width:92%;bottom:4%;gap:8px}.p5s li{width:calc(50% - 4px)}}

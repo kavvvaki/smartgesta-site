@@ -606,23 +606,30 @@ async function modelView(cat,id){
   <p style="margin:0">Здесь появятся предложения проверенных магазинов: цена, наличие, дата проверки и история цены. Магазины подключаются на этапе 4 — придумывать цены мы не будем.</p></div></section>
   <section class="sec" id="src"><h2>Источники и лицензии</h2><div class="pc"><p style="margin:0">Характеристики: ${esc((D.src||[]).map(x=>srcN[x]||x).join(', ')||'—')} (${esc((D.lic||[]).join(', ')||'—')}). Каждое значение хранит ссылку, дату получения и уровень доверия от A (производитель) до E (подсказка). ${hasPh(id)?`Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.`:'Фото этой модели пока нет: мы ставим только снимки со свободной лицензией или из пресс-китов.'}</p></div></section>
   </div>`;
-  showroom(cat,id,brand,row[R.n],imgs);if(have.length)specsUI(cat,C,row,D,groups,eraL);
+  const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
+  showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
   $('#watch').onclick=()=>toast('Уведомления о цене — в Pro. Появятся вместе с магазинами');
   const vp=$('#vsprev');if(vp)vp.onclick=()=>{cmp=[{cat,id:prev[R.id],name:prev[R.n],brand},{cat,id,name:row[R.n],brand}];upd();location.hash='#compare'};
 }
-function showroom(cat,id,brand,name,imgs){
-  const el=$('#show3');const tabs=['Фото','Поворот · Pro','Было и стало · Pro','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
-  const draw=t=>{
-    let body='';
-    if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
+const CUTM={38969:'s26',18214:'iphone',63013:'rtx',46898:'watch',48032:'mbp',48017:'mba',5360:'tesla',4604:'polestar',5470:'lc',6566:'s1000rr',6506:'gs'};
+const PIC={display:'<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/>',battery:'<rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 10v4M6 10v4M9 10v4"/>',memory:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',performance:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',body:'<path d="M4 20h16M6 20l2-12h8l2 12M9 8a3 3 0 0 1 6 0"/>',power:'<path d="M12 2v10M6 6a8 8 0 1 0 12 0"/>',software:'<path d="M4 5h16v14H4zM8 9l3 3-3 3M13 15h3"/>',general:'<circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/>'};
+function posterHTML(brand,name,cat,P){const W=P.w;return `<div class="poster5" style="--a:${W.c};--b:${W.c2}"><div class="p5t"><small>${esc(brand)}</small><h3>${esc(name)}</h3><span>${esc(cname(cat))}${P.y?' · '+P.y:''}</span></div>
+<ul class="p5s">${P.specs.map(([l,v,g])=>`<li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">${PIC[g]||PIC.general}</svg></i><span><b>${esc(v)}</b><small>${esc(l)}</small></span></li>`).join('')}</ul>
+<div class="p5st"><div class="pod"></div><img src="assets/cut/${P.cut}.webp" alt="${esc(brand+' '+name)}"></div><span class="p5n">Снимок: Wikimedia Commons · фон и оформление Smartgesta</span></div>`}
+function showroom(cat,id,brand,name,imgs,P={}){
+  const el=$('#show3');const hasP=!!P.cut;const tabs=[...(hasP?['Постер']:[]),'Фото','Поворот · Pro','Было и стало · Pro','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
+  const draw=t0=>{
+    let body='';const t=hasP?t0-1:t0;
+    if(t===-1)body=posterHTML(brand,name,cat,P);
+    else if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
       :`<div class="sm"><div class="poster big" style="--h:${hue(brand)}"><span class="pb">${esc(brand)}</span><b class="nm">${esc(name)}</b><em>Фото готовится: ставим только снимки со свободной лицензией или из пресс-китов</em></div></div>`;
     else if(t===3)body=`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Видео</h3><p>На сайте здесь будет встроенный официальный ролик и лучшие обзоры. В прототипе плеер YouTube недоступен, поэтому открываем подборку обзоров на YouTube.</p><a class="btn p" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">▶ Обзоры на YouTube</a></div></div></div>`;
     else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p><a class="btn p" href="#pro">Открыть в Pro</a></div></div></div>`;
-    el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t?'on':''}">${n}</button>`).join('')}</div>${body}`;
+    el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t0?'on':''}">${n}</button>`).join('')}</div>${body}`;
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
-    el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(0)});
-    el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(0)});
+    el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(hasP?1:0)});
+    el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(hasP?1:0)});
   };draw(0);
 }
 
