@@ -12,7 +12,6 @@ subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "git+https:/
 import torch
 from PIL import Image
 from diffusers import QwenImageEditPlusPipeline
-from diffusers.quantizers import PipelineQuantizationConfig
 
 def get(url, tries=4):
     err = None
@@ -32,11 +31,18 @@ print("gpus:", torch.cuda.device_count(), [torch.cuda.get_device_name(i) for i i
 
 M = "Qwen/Qwen-Image-Edit-2509"
 dt = torch.bfloat16
-pq = PipelineQuantizationConfig(quant_backend="bitsandbytes_4bit",
-        quant_kwargs={"load_in_4bit": True, "bnb_4bit_quant_type": "nf4", "bnb_4bit_compute_dtype": dt},
-        components_to_quantize=["transformer", "text_encoder"])
-pipe = QwenImageEditPlusPipeline.from_pretrained(M, torch_dtype=dt, quantization_config=pq, device_map="balanced")
-print("devices:", getattr(pipe, "hf_device_map", None), flush=True)
+# модель (4 бит) — на первой T4, текстовый энкодер (4 бит) — на второй; без выгрузки в CPU (с 4 битами она ломается)
+from diffusers import QwenImageTransformer2DModel, BitsAndBytesConfig as DBnb
+from transformers import Qwen2_5_VLForConditionalGeneration, BitsAndBytesConfig as TBnb
+from accelerate.hooks import AlignDevicesHook, add_hook_to_module
+tr = QwenImageTransformer2DModel.from_pretrained(M, subfolder="transformer", torch_dtype=dt, device_map={"": 0},
+        quantization_config=DBnb(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=dt))
+te = Qwen2_5_VLForConditionalGeneration.from_pretrained(M, subfolder="text_encoder", torch_dtype=dt, device_map={"": 1},
+        quantization_config=TBnb(load_in_4bit=True, bnb_4bit_quant_type="nf4", bnb_4bit_compute_dtype=dt))
+add_hook_to_module(te, AlignDevicesHook(execution_device=torch.device("cuda:1"), io_same_device=True))
+pipe = QwenImageEditPlusPipeline.from_pretrained(M, transformer=tr, text_encoder=te, torch_dtype=dt)
+pipe.vae.to("cuda:0")
+print("devices: transformer cuda:0, text_encoder cuda:1, vae cuda:0", flush=True)
 steps, cfg = 40, 4.0
 try:  # ускоритель Lightning (8 шагов), если доступен
     pipe.load_lora_weights("lightx2v/Qwen-Image-Lightning", weight_name="Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-8steps-V1.0-bf16.safetensors")
