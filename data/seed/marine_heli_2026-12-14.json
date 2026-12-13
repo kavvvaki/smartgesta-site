@@ -1,0 +1,423 @@
+{
+ "note": "Ручной сбор с официальных страниц производителей и справочных статей; год = модельный год/год сертификации из источника. Без источника значения не вносятся.",
+ "categories": [
+  {
+   "slug": "jet-skis",
+   "parent": "marine",
+   "en": "Personal watercraft",
+   "ru": "Гидроциклы",
+   "sort": 22
+  }
+ ],
+ "specs": {
+  "jet-skis": [
+   [
+    "power_hp",
+    "number",
+    "hp",
+    "Engine power",
+    "Мощность двигателя",
+    "powertrain"
+   ],
+   [
+    "engine_cc",
+    "number",
+    "cc",
+    "Engine displacement",
+    "Рабочий объём",
+    "powertrain"
+   ],
+   [
+    "msrp_usd",
+    "number",
+    "USD",
+    "Base price (MSRP, USA)",
+    "Базовая цена (MSRP, США)",
+    "price"
+   ],
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ]
+  ],
+  "helicopters": [
+   [
+    "certification",
+    "text",
+    null,
+    "Type certification",
+    "Сертификация типа",
+    "general"
+   ],
+   [
+    "first_flight",
+    "date",
+    null,
+    "First flight",
+    "Первый полёт",
+    "general"
+   ],
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ]
+  ]
+ },
+ "models": [
+  {
+   "cat": "helicopters",
+   "brand": "Airbus Helicopters",
+   "name": "H160",
+   "year": 2020,
+   "url": "https://en.wikipedia.org/wiki/Airbus_Helicopters_H160",
+   "specs": {
+    "certification": "EASA, July 2020",
+    "first_flight": "2015-06-13"
+   }
+  },
+  {
+   "cat": "helicopters",
+   "brand": "Airbus Helicopters",
+   "name": "ACH160",
+   "year": 2020,
+   "url": "https://www.helis.com/database/manufacturer/98/"
+  },
+  {
+   "cat": "helicopters",
+   "brand": "Airbus Helicopters",
+   "name": "H160M",
+   "year": 2025,
+   "url": "https://www.helis.com/database/manufacturer/98/"
+  },
+  {
+   "cat": "helicopters",
+   "brand": "Airbus Helicopters",
+   "name": "H140",
+   "year": 2026,
+   "url": "https://www.helis.com/database/manufacturer/98/"
+  },
+  {
+   "cat": "helicopters",
+   "brand": "Airbus Helicopters",
+   "name": "ACH140",
+   "year": 2026,
+   "url": "https://www.helis.com/database/manufacturer/98/"
+  },
+  {
+   "cat": "helicopters",
+   "brand": "Airbus Helicopters",
+   "name": "H145M / BK117D3M",
+   "year": 2022,
+   "url": "https://www.helis.com/database/manufacturer/98/"
+  },
+  {
+   "cat": "helicopters",
+   "brand": "Turkish Aerospace",
+   "name": "T625 Gökbey",
+   "year": 2024,
+   "url": "https://en.wikipedia.org/wiki/TAI_T625_G%C3%B6kbey",
+   "specs": {
+    "first_flight": "2018-09-06"
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "Spark",
+   "year": 2026,
+   "url": "https://www.brp-world.com/cy/en/brands/sea-doo/models-2026.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "Spark Trixx",
+   "year": 2026,
+   "url": "https://www.brp-world.com/qa/ar/brands/sea-doo/models-2026.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "GTI",
+   "year": 2026,
+   "url": "https://www.brp-world.com/qa/ar/brands/sea-doo/models-2026.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "GTI SE",
+   "year": 2026,
+   "url": "https://www.brp-world.com/cy/en/brands/sea-doo/models-2026.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "GTR",
+   "year": 2026,
+   "url": "https://www.brp-world.com/bh/en/brands/sea-doo/models-2026.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "GTR-X 300",
+   "year": 2026,
+   "url": "https://www.brp-world.com/bh/en/brands/sea-doo/models-2026.html",
+   "specs": {
+    "power_hp": 300
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "GTX",
+   "year": 2026,
+   "url": "https://www.brp-world.com/id/en/brands/sea-doo/models-2026.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "GTX Limited",
+   "year": 2026,
+   "url": "https://www.brp-world.com/ba/bs/marke/sea-doo/models-2026.html",
+   "specs": {
+    "power_hp": 325
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "RXP-X 325",
+   "year": 2026,
+   "url": "https://www.brp-world.com/my/en/brands/sea-doo/models-2026.html",
+   "specs": {
+    "power_hp": 325
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "RXT-X 325",
+   "year": 2026,
+   "url": "https://www.brp-world.com/my/en/brands/sea-doo/models-2026.html",
+   "specs": {
+    "power_hp": 325
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "Explorer Pro",
+   "year": 2026,
+   "url": "https://www.brp-world.com/bh/en/brands/sea-doo/models-2026.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "Spark X Trixx",
+   "year": 2027,
+   "url": "https://sea-doo.brp.com/au/en/"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Sea-Doo",
+   "name": "Wake Pro",
+   "year": 2027,
+   "url": "https://sea-doo.brp.com/nz/en/models.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner FX Limited SVHO",
+   "year": 2026,
+   "url": "https://www.allatsea.co.uk/?p=38497"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner FX Cruiser SVHO",
+   "year": 2026,
+   "url": "https://www.yamaha-motor.com.au/discover/news-and-events/news/watercraft/2026/august/2026-waverunner-lineup"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner FX SVHO",
+   "year": 2026,
+   "url": "https://www.yamaha-motor.com.au/discover/news-and-events/news/watercraft/2026/august/2026-waverunner-lineup"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner FX Cruiser HO",
+   "year": 2026,
+   "url": "https://www.yamaha-motor.com.au/discover/news-and-events/news/watercraft/2026/august/2026-waverunner-lineup"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner FX HO",
+   "year": 2026,
+   "url": "https://www.yamaha-motor.com.au/discover/news-and-events/news/watercraft/2026/august/2026-waverunner-lineup"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner VX Cruiser HO",
+   "year": 2026,
+   "url": "https://www.yamaha-motor.com.au/discover/news-and-events/news/watercraft/2026/august/2026-waverunner-lineup"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner VX Cruiser",
+   "year": 2026,
+   "url": "https://www.yamaha-motor.com.au/discover/news-and-events/news/watercraft/2026/august/2026-waverunner-lineup"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner VX Deluxe",
+   "year": 2026,
+   "url": "https://www.yamaha-motor.com.au/discover/news-and-events/news/watercraft/2026/august/2026-waverunner-lineup"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner VX Limited HO",
+   "year": 2026,
+   "url": "https://www.superyacht24.it/en/2025/08/20/yamaha-waverunner-2026-tecnologia-e-funzionalita-anche-per-i-garage-dei-superyacht/"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner JetBlaster LTD",
+   "year": 2026,
+   "url": "https://marineindustrynews.co.uk/new-colours-and-models-for-yamahas-2026-waverunner-lineup/"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner JetBlaster PRO",
+   "year": 2026,
+   "url": "https://global.yamaha-motor.com/jp/news/2025/1127/wv.html"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner GP SVHO",
+   "year": 2026,
+   "url": "https://www.allatsea.co.uk/?p=38497"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner GP HO",
+   "year": 2026,
+   "url": "https://www.allatsea.co.uk/?p=38497"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner WaveBlaster",
+   "year": 2027,
+   "url": "https://global.yamaha-motor.com/business/outboards/chantey/pdf/chantey188_en.pdf"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Yamaha",
+   "name": "WaveRunner CrossWave",
+   "year": 2027,
+   "url": "https://global.yamaha-motor.com/business/outboards/chantey/pdf/chantey188_en.pdf"
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski Ultra 160LX",
+   "year": 2026,
+   "url": "https://content2.kawasaki.com/ContentStorage/KMC/PressReleases/826/9a8ba011-bde3-4cfd-ab4f-c9b8a248928d.pdf",
+   "specs": {
+    "msrp_usd": 18799
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski Ultra 160LX-S",
+   "year": 2026,
+   "url": "https://content2.kawasaki.com/ContentStorage/KMC/PressReleases/826/9a8ba011-bde3-4cfd-ab4f-c9b8a248928d.pdf",
+   "specs": {
+    "msrp_usd": 17799
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski STX 160",
+   "year": 2026,
+   "url": "https://powersportsbusiness.com/news/kawasaki/2025/10/07/kawasaki-updates-2026-jet-ski-stx-160-and-st-160-lineup/",
+   "specs": {
+    "power_hp": 160,
+    "engine_cc": 1498
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski STX 160LX",
+   "year": 2026,
+   "url": "https://www.kawasaki.co.uk/en/ATV_Mule_JetSki/jet-ski.html",
+   "specs": {
+    "power_hp": 160,
+    "engine_cc": 1498
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski ST 160",
+   "year": 2026,
+   "url": "https://motorsportsnewswire.com/?p=202489",
+   "specs": {
+    "engine_cc": 1498
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski STX 310",
+   "year": 2027,
+   "url": "https://www.popsci.com/technology/2027-kawasaki-jet-skis/",
+   "specs": {
+    "power_hp": 310
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski SX-X 160",
+   "year": 2027,
+   "url": "https://www.kawasaki.com/EN-US/watercraft/jetski",
+   "specs": {
+    "msrp_usd": 11999
+   }
+  },
+  {
+   "cat": "jet-skis",
+   "brand": "Kawasaki",
+   "name": "Jet Ski SX-R 160",
+   "year": 2027,
+   "url": "https://www.kawasaki.com/en-us/products/ProductSpecSheetPDF/2027-jet-ski-sx-r-160",
+   "specs": {
+    "msrp_usd": 11999,
+    "engine_cc": 1498
+   }
+  }
+ ]
+}

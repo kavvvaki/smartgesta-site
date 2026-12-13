@@ -1,0 +1,223 @@
+{
+ "note": "Яхты — премьеры выставок 2025–2026 (год премьеры из источника); дроны — Wikidata (CC0).",
+ "specs": {
+  "boats-yachts": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ]
+  ],
+  "drones": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ]
+  ]
+ },
+ "models": [
+  {
+   "cat": "boats-yachts",
+   "brand": "Bluegame",
+   "name": "BGX83",
+   "year": 2026,
+   "url": "https://www.boatinternational.com/boat-pro/news/boot-dusseldorf-2026-global-superyacht-market-roundup"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Ferretti Yachts",
+   "name": "720",
+   "year": 2026,
+   "url": "https://www.boatinternational.com/boat-pro/news/boot-dusseldorf-2026-global-superyacht-market-roundup"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Sunseeker",
+   "name": "134",
+   "year": 2026,
+   "url": "https://www.boatinternational.com/boat-pro/news/boot-dusseldorf-2026-global-superyacht-market-roundup"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Sunseeker",
+   "name": "Manhattan 94",
+   "year": 2026,
+   "url": "https://itboat.com/en/articles/cannes-yachting-festival-2026-review-part-1"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Sunseeker",
+   "name": "Manhattan 56",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en-us/news/new-releases/2026?page=3"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Princess",
+   "name": "X90",
+   "year": 2026,
+   "url": "https://itboat.com/en/articles/cannes-yachting-festival-2026-review-part-1"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Princess",
+   "name": "C48",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en-gb/news/the-hottest-new-yachts-of-2026"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Princess",
+   "name": "Y95",
+   "year": 2025,
+   "url": "https://yachtstyle.co/monaco-yacht-show-2025-preview/"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Nautor Swan",
+   "name": "Swan 80",
+   "year": 2026,
+   "url": "https://itboat.com/en/articles/cannes-yachting-festival-2026-review-part-1"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Azimut",
+   "name": "Grande 44M",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en/news/must-see-new-yachts-at-the-cannes-yachting-festival-2026"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Azimut",
+   "name": "Seadeck 9",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en-gb/news/the-hottest-new-yachts-of-2026"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Azimut",
+   "name": "Grande 30M",
+   "year": 2025,
+   "url": "https://yachtstyle.co/monaco-yacht-show-2025-preview/"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Benetti",
+   "name": "B.Now 67M",
+   "year": 2025,
+   "url": "https://yachtstyle.co/monaco-yacht-show-2025-preview/"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Riva",
+   "name": "54Metri",
+   "year": 2025,
+   "url": "https://yachtstyle.co/world-premieres-2025-motoryachts-part-1"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Ocean Alexander",
+   "name": "35R",
+   "year": 2025,
+   "url": "https://www.boatinternational.com/yachts/news/fort-lauderdale-international-boat-show-yacht-debuts-2025"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Pershing",
+   "name": "GTX90",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en/news/new-releases/2026?page=3"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Itama",
+   "name": "70",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en/news/new-releases/2026?page=3"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Pearl",
+   "name": "73",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en-us/news/new-releases/2026?page=3"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Astondoa",
+   "name": "577 Coupe",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en-us/news/yacht-shows-and-awards/2026?page=6"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Baglietto",
+   "name": "DOM155",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en-us/news/new-releases/2026?page=3"
+  },
+  {
+   "cat": "boats-yachts",
+   "brand": "Pardo",
+   "name": "43R",
+   "year": 2026,
+   "url": "https://www.yachtbuyer.com/en-us/news/yacht-shows-and-awards/2026?page=6"
+  },
+  {
+   "cat": "drones",
+   "brand": "DJI",
+   "name": "Mavic 4 Pro",
+   "year": 2025,
+   "url": "https://www.wikidata.org/wiki/Q135397488"
+  },
+  {
+   "cat": "drones",
+   "brand": "DJI",
+   "name": "Air 2S",
+   "year": 2021,
+   "url": "https://www.wikidata.org/wiki/Q107674157"
+  },
+  {
+   "cat": "drones",
+   "brand": "Skydio",
+   "name": "X2",
+   "year": 2020,
+   "url": "https://www.wikidata.org/wiki/Q134696555"
+  },
+  {
+   "cat": "drones",
+   "brand": "DJI",
+   "name": "Lito 1",
+   "year": 2026,
+   "url": "https://www.wikidata.org/wiki/Q139603707"
+  },
+  {
+   "cat": "drones",
+   "brand": "DJI",
+   "name": "Lito X1",
+   "year": 2026,
+   "url": "https://www.wikidata.org/wiki/Q139603708"
+  },
+  {
+   "cat": "drones",
+   "brand": "Boeing Australia",
+   "name": "MQ-28 Ghost Bat",
+   "year": 2022,
+   "url": "https://www.wikidata.org/wiki/Q63994866"
+  },
+  {
+   "cat": "drones",
+   "brand": "General Atomics",
+   "name": "Mojave",
+   "year": 2021,
+   "url": "https://www.wikidata.org/wiki/Q110128851"
+  }
+ ]
+}
