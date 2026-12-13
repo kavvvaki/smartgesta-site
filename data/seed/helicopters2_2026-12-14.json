@@ -1,0 +1,21 @@
+{
+  "note": "Вертолёты 2020+ по пресс-релизам производителей и сообщениям авиавластей. Год = год сертификации типа/модели. AW09 и Bell 525 не добавлены: на 14.12.2026 сертификация не завершена.",
+  "categories": [],
+  "specs": {
+    "helicopters": [
+      ["certification", "text", null, "Type certification", "Сертификация типа", "general"],
+      ["engines", "text", null, "Engines", "Двигатели", "powertrain"]
+    ]
+  },
+  "models": [
+    {"cat": "helicopters", "brand": "Airbus Helicopters", "name": "H145 D3 (five-bladed)", "year": 2020,
+     "url": "https://www.airbus.com/en/newsroom/press-releases/2020-06-five-bladed-h145-receives-type-certification-by-easa",
+     "specs": {"certification": "EASA, 19 June 2020; FAA, December 2020", "engines": "2 × Safran Arriel 2E"}},
+    {"cat": "helicopters", "brand": "Mil Moscow Helicopter Plant", "name": "Mi-171A3", "year": 2022,
+     "url": "https://www.interfax.ru/russia/879183",
+     "specs": {"certification": "Rosaviatsia type certificate, 29 December 2022 (offshore cargo); import-substituted configuration approved March 2026"}},
+    {"cat": "helicopters", "brand": "Kazan Helicopters", "name": "Ansat-M", "year": 2022,
+     "url": "https://xn--90aivcdt6dxbc.xn--p1ai/articles/news/rossiyskie_grazhdanskie_samolety_poluchili_odobritelnye_dokumenty/",
+     "specs": {"certification": "Rosaviatsia, 29 December 2022 (new model added to the Ansat type certificate)"}}
+  ]
+}
