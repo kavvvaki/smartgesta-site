@@ -37,6 +37,6 @@ jobs:
         run: |
           kaggle kernels status "$KAGGLE_USERNAME/smartgesta-gen"
           mkdir -p o && kaggle kernels output "$KAGGLE_USERNAME/smartgesta-gen" -p o
-          ls o | head; cd o && find . -name '*.log' -delete
+          ls o | head; cd o && for f in *.log; do [ -f "$f" ] && tail -c 60000 "$f" > "${f%.log}.log.txt" && rm "$f"; done; true
           git init -q -b gen-${{ github.event.inputs.start }} && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm "gen ${{ github.event.inputs.start }}" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gen-${{ github.event.inputs.start }}
