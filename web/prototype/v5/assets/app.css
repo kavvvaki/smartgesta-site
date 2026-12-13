@@ -504,8 +504,8 @@ header.top>.in{background:var(--card);border:1px solid var(--line);border-radius
 .ask5 input{flex:1;border:0;background:none;outline:0;font-size:16px;min-height:48px;color:var(--ink)}
 .ask5 button{min-height:48px;padding:0 22px;border-radius:14px;border:0;background:var(--ink);color:var(--bg);font-weight:700}
 .hero5 .intent{color:var(--mute)}.hero5 .intent b{background:var(--card2);color:var(--ink)}
-.qs5{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.qs5 button{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:13px;backdrop-filter:blur(20px)}
-.qs5 button:hover{border-color:var(--cy)}
+.qs5{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.qs5 button,.qs5 a{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 13px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:13px;backdrop-filter:blur(20px)}
+.qs5 button:hover,.qs5 a:hover{border-color:var(--cy)}
 .stage5{position:relative;height:620px}
 .stage5 .grid5{position:absolute;left:-12%;right:-12%;bottom:-30px;height:250px;background-image:linear-gradient(color-mix(in srgb,var(--cy) 38%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--cy) 38%,transparent) 1px,transparent 1px);background-size:64px 64px;transform:perspective(500px) rotateX(68deg);transform-origin:bottom;animation:run5 2.4s linear infinite;mask-image:linear-gradient(transparent,#000 70%);-webkit-mask-image:linear-gradient(transparent,#000 70%)}
 .stage5 .ring5{position:absolute;left:50%;top:44%;width:80%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:conic-gradient(from 0deg,transparent,rgba(46,230,255,.6),transparent 30%,rgba(255,45,135,.5),transparent 60%);mask-image:radial-gradient(circle,transparent 64%,#000 65%,#000 66.5%,transparent 67.5%);-webkit-mask-image:radial-gradient(circle,transparent 64%,#000 65%,#000 66.5%,transparent 67.5%);animation:rot5 9s linear infinite}
@@ -674,3 +674,10 @@ header.top.hide{transform:translateY(calc(-100% - 8px))}
 .poster.neobig{background:radial-gradient(60% 60% at 70% 40%,rgba(47,123,255,.25),transparent 70%),linear-gradient(160deg,#0D1120,#05060C)!important;position:relative}
 .poster.neobig .pgl{position:absolute;right:6%;top:6%;width:52%;filter:drop-shadow(0 0 12px rgba(46,230,255,.5))}
 .poster.neobig .pgl svg{width:100%;height:auto}
+
+.qs5 a{text-decoration:none;color:var(--ink)}
+/* мобильный: фильтры свёрнуты, карточки сразу видны */
+
+aside.flt .ftg{display:none;width:100%;justify-content:center;min-height:46px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;align-items:center;gap:8px;margin-bottom:10px}
+@media(max-width:560px){.bt .hcr{font-size:9px;max-width:48%;top:10px}}
+@media(max-width:900px){aside.flt.fold>*:not(.ftg){display:none}aside.flt>.ftg{display:flex}}
