@@ -1,0 +1,240 @@
+{
+ "backgrounds": {
+  "gpus": {
+   "bg": "media/studio/bg/gpus.webp",
+   "floor": 0.72,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "jet-skis": {
+   "bg": "media/studio/bg/jet-skis.webp",
+   "floor": 0.8,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "computing": {
+   "bg": "media/studio/bg/computing.webp",
+   "floor": 0.78,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "buses": {
+   "bg": "media/studio/bg/buses.webp",
+   "floor": 0.86,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "helicopters": {
+   "bg": "media/studio/bg/helicopters.webp",
+   "floor": 0.86,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "industrial": {
+   "bg": "media/studio/bg/industrial.webp",
+   "floor": 0.86,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "trucks": {
+   "bg": "media/studio/bg/trucks.webp",
+   "floor": 0.86,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "cars": {
+   "bg": "media/studio/bg/cars.webp",
+   "floor": 0.84,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "phones": {
+   "bg": "media/studio/bg/phones.webp",
+   "floor": 0.78,
+   "size": [
+    756,
+    1344
+   ]
+  },
+  "drones": {
+   "bg": "media/studio/bg/drones.webp",
+   "floor": 0.8,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "marine": {
+   "bg": "media/studio/bg/marine.webp",
+   "floor": 0.8,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "desktops": {
+   "bg": "media/studio/bg/desktops.webp",
+   "floor": 0.74,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "ships": {
+   "bg": "media/studio/bg/ships.webp",
+   "floor": 0.82,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "rail": {
+   "bg": "media/studio/bg/rail.webp",
+   "floor": 0.86,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "monitors": {
+   "bg": "media/studio/bg/monitors.webp",
+   "floor": 0.71,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "mopeds-scooters": {
+   "bg": "media/studio/bg/mopeds-scooters.webp",
+   "floor": 0.86,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "motorcycles": {
+   "bg": "media/studio/bg/motorcycles.webp",
+   "floor": 0.86,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "laptops": {
+   "bg": "media/studio/bg/laptops.webp",
+   "floor": 0.8,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "tablets": {
+   "bg": "media/studio/bg/tablets.webp",
+   "floor": 0.8,
+   "size": [
+    895,
+    1120
+   ]
+  },
+  "cpus": {
+   "bg": "media/studio/bg/cpus.webp",
+   "floor": 0.66,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "robots": {
+   "bg": "media/studio/bg/robots.webp",
+   "floor": 0.86,
+   "size": [
+    895,
+    1120
+   ]
+  },
+  "aircraft": {
+   "bg": "media/studio/bg/aircraft.webp",
+   "floor": 0.84,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "cameras": {
+   "bg": "media/studio/bg/cameras.webp",
+   "floor": 0.84,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "vans": {
+   "bg": "media/studio/bg/vans.webp",
+   "floor": 0.86,
+   "size": [
+    1344,
+    756
+   ]
+  },
+  "smartwatches": {
+   "bg": "media/studio/bg/smartwatches.webp",
+   "floor": 0.66,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "mobile-chips": {
+   "bg": "media/studio/bg/mobile-chips.webp",
+   "floor": 0.66,
+   "size": [
+    1024,
+    1024
+   ]
+  },
+  "boats-yachts": {
+   "bg": "media/studio/bg/boats-yachts.webp",
+   "floor": 0.84,
+   "size": [
+    1344,
+    756
+   ]
+  }
+ },
+ "alias": {
+  "excavators": "industrial",
+  "loaders": "industrial",
+  "cranes": "industrial",
+  "mining-trucks": "industrial",
+  "compact-equipment": "industrial",
+  "tractors": "industrial",
+  "combines": "industrial",
+  "headphones": "smartwatches",
+  "fitness-trackers": "smartwatches",
+  "e-readers": "tablets",
+  "pdas": "phones",
+  "pc-components": "computing",
+  "servers": "computing",
+  "networking": "computing",
+  "action-cameras": "cameras",
+  "tvs": "monitors",
+  "aircraft-engines": "aircraft",
+  "e-bikes": "mopeds-scooters"
+ }
+}

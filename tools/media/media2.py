@@ -95,6 +95,24 @@ def studio(group, W, H):
         bg = Image.composite(Image.new("RGB", (W, H), (150, 165, 190)), bg, pl.filter(ImageFilter.GaussianBlur(18)))
     BGS[key] = (bg, horizon); return BGS[key]
 
+# Фоны владельца (media/studio): если для раздела есть свой фон — ставим объект на его пол/подиум
+STUDIO = {}
+try:
+    STUDIO = json.load(open(os.path.join(os.path.dirname(__file__), "..", "..", "media", "studio", "studio.json")))
+except Exception:
+    pass
+OWN_BG = {}
+def own_bg(cat):
+    if not STUDIO: return None
+    key = cat if cat in STUDIO["backgrounds"] else STUDIO["alias"].get(cat)
+    if not key or key not in STUDIO["backgrounds"]: return None
+    if key not in OWN_BG:
+        b = STUDIO["backgrounds"][key]
+        path = os.path.join(os.path.dirname(__file__), "..", "..", b["bg"])
+        try: OWN_BG[key] = (Image.open(path).convert("RGB"), b["floor"])
+        except Exception: OWN_BG[key] = None
+    return OWN_BG[key]
+
 def cutout(im, cat):
     with RLOCK:
         rgba = remove(im.convert("RGB"), session=SESS, post_process_mask=True)
@@ -106,7 +124,11 @@ def cutout(im, cat):
     if fg_frac < 0.05 or fg_frac > 0.85 or bw < im.width * 0.25: return None, None
     obj = rgba.crop(bbox)
     group, W, H = GROUP.get(cat, ("auto", 1600, 900))
-    bg, horizon = studio(group, W, H)
+    ob = own_bg(cat)
+    if ob:
+        bg, floor = ob; W, H = bg.size; horizon = int(H * floor) - int(H * .04)
+    else:
+        bg, horizon = studio(group, W, H)
     s = min(W * 0.84 / obj.width, H * (0.62 if W > H else 0.70) / obj.height)
     o = obj.resize((max(1, int(obj.width * s)), max(1, int(obj.height * s))), Image.LANCZOS)
     x = (W - o.width) // 2; base = horizon + int(H * .04); y = base - o.height

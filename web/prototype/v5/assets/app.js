@@ -388,10 +388,8 @@ function home(){
   <div class="stats5"><div><b>${fmtN(nModels)}</b><span>моделей техники</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(Object.keys(MD.ids).length)}</b><span>моделей с фото</span></div><div><b>${fmtN(tt.lines)}</b><span>линеек и поколений</span></div></div>
   </div>
   <div class="mq5" aria-label="Бренды и категории"><div class="r1">${r1}${r1}</div><div class="r2">${r2}${r2}</div></div></section>
-  <section class="sec"><div class="in"><div class="sh"><div><h2>Миры техники</h2><p class="lead">Вся техника, вышедшая с 2020 года, на одном экране. Внутри — модели, бренды, фильтры и подбор.</p></div><a href="#brands">Все бренды →</a></div>
-  <div class="bento">${WORDER.map(w=>{const subs=M.categories.filter(c=>c.parent===w&&c.models).sort((a,b)=>b.models-a.models);if(!subs.length)return'';const W=WORLD[w];
-   return `<div class="bw" style="--a:${W.c};--b:${W.c2}"><h3><i>${icon(W.ico,22)}</i>${esc(cname(w))} <small>${fmtN(subs.reduce((s,c)=>s+c.models,0))} моделей</small></h3><div class="bg2">${subs.map((c,k)=>{const ph=goodPh(c.slug)[0];const tb=(M.topBrands[c.slug]||[]).slice(0,3).map(b=>b[0]).join(', ');
-    const cu=CUT[c.slug];return `<a class="bt${k===0&&c.models>1000?' big':''}${cu?' cut':' neo'} wbg" href="#c-${c.slug}" style="--a:${W.c};--b:${W.c2};background-image:url(assets/bg/${BGW[w]||'mobile'}.webp)">${cu?`<img class="cu ok" src="assets/cut/${cu}.webp" alt="">`:`<span class="bti">${neo(c.slug,W.c,W.c2)}</span>`}<em>${fmtN(c.models)}</em><b>${esc(cname(c.slug))}</b><span>${esc(tb)}</span></a>`}).join('')}</div></div>`}).join('')}</div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Вся техника</h2><p class="lead">Выберите раздел — внутри модели с 2020 года, бренды, фильтры и сравнение.</p></div><a href="#brands">Все бренды →</a></div>
+  <div class="hm6">${homeMosaic(M,fmtN,esc)}</div><p class="ill6">Картинки разделов — иллюстрации, созданные по фото реальной техники. Фото конкретных моделей — на их страницах.</p></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="mgrid" id="hfeed"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Что умеет Smartgesta</h2><p class="lead">Не магазин, а справочник с инструментами: найти, понять, сравнить и следить.</p></div></div>
   <div class="caps">${CAPS.filter(c=>!/источник/i.test(c.t)).map(c=>`<a class="cap" href="${c.h}"${c.ask?` data-ask="${esc(c.ask)}"`:''}><span class="capi">${c.i}</span><b>${c.t}</b><span>${c.d}</span><em>${c.s?'Скоро':'Попробовать →'}</em></a>`).join('')}</div></div></section>
@@ -899,3 +897,20 @@ addEventListener('hashchange',()=>h.classList.remove('hide'))})();
   const r=st.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
   tx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/(r.width/1.4)));ty=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/(r.height/1.4)));
   if(!raf)raf=requestAnimationFrame(()=>{raf=0;st.style.setProperty('--px',tx.toFixed(3));st.style.setProperty('--py',ty.toFixed(3))})},{passive:true})})();
+
+
+/* Главная: мозаика разделов с готовыми картинками владельца (assets/home/<раздел>.webp) */
+const HM=[
+ ['Мобильные устройства',[['phones','Смартфоны','m'],['tablets','Планшеты','m'],['smartwatches','Умные часы','m'],['headphones','Наушники и аксессуары','m']]],
+ ['Компьютеры и комплектующие',[['desktops','Настольные ПК','S'],['laptops','Ноутбуки','w'],['monitors','Мониторы','w'],['gpus','Видеокарты','w'],['cpus','Процессоры','s'],['mobile-chips','Мобильные чипы','s']]],
+ ['Транспорт',[['cars','Легковые автомобили','W'],['motorcycles','Мотоциклы','s'],['mopeds-scooters','Мопеды и скутеры','s'],['trucks','Грузовики и тягачи','w'],['buses','Автобусы','w'],['vans','Фургоны и минивэны','w'],['rail','Поезда','W']]],
+ ['Авиация',[['drones','Дроны','S'],['aircraft','Самолёты','w'],['helicopters','Вертолёты','w']]],
+ ['Водный транспорт',[['boats-yachts','Яхты и катера','w'],['jet-skis','Гидроциклы','w'],['ships','Суда и паромы','W']]],
+ ['Спецтехника, роботы и камеры',[['industrial','Спецтехника','W','Экскаваторы, погрузчики, тракторы, комбайны, краны'],['robots','Роботы','S'],['cameras','Фото- и видеокамеры','S']]]];
+function homeMosaic(M,fmtN,esc){
+ const cnt=slug=>{if(slug==='industrial')return M.categories.filter(c=>c.parent==='industrial').reduce((s,c)=>s+(c.models||0),0);const c=M.categories.find(c=>c.slug===slug);return c?c.models||0:0};
+ return HM.map(([title,items])=>{const tot=items.reduce((s,it)=>s+cnt(it[0]),0);
+  return `<div class="hw6"><h3>${esc(title)}<small>${tot?fmtN(tot)+' '+plural(tot,'модель','модели','моделей'):''}</small></h3><div class="hg6">${items.map(([slug,name,r,sub])=>{const n=cnt(slug);const href=slug==='industrial'?'#w-industrial':'#c-'+slug;
+   const tb=sub||(M.topBrands[slug]||[]).slice(0,3).map(b=>b[0]).join(', ');
+   return `<a class="ht6 r-${r}${n?'':' soon'}" href="${href}"><img src="assets/home/${slug}.webp" alt="${esc(name)}" decoding="async"><span class="tx"><b>${esc(name)}</b><em>${n?fmtN(n)+' '+plural(n,'модель','модели','моделей'):'Скоро'}</em>${tb?`<i>${esc(tb)}</i>`:''}</span></a>`}).join('')}</div></div>`}).join('')}
+function plural(n,a,b,c){n=Math.abs(n)%100;const n1=n%10;if(n>10&&n<20)return c;if(n1>1&&n1<5)return b;if(n1===1)return a;return c}
