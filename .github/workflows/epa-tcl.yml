@@ -1,5 +1,5 @@
 name: epa-tcl
-# EPA Test Car List 2020–2026 (www.epa.gov, работа правительства США, общественное достояние) → ветка epa-tcl
+# EPA Test Car List 2018–2026 (2018–2019 — только чтобы отсечь старые модели) (www.epa.gov, работа правительства США, общественное достояние) → ветка epa-tcl
 on: { workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
@@ -20,6 +20,8 @@ jobs:
           2022 https://www.epa.gov/system/files/documents/2023-06/22-testcar-2023-06-13.xlsx
           2021 https://www.epa.gov/system/files/documents/2022-04/21-tstcar-2022-04-15.xlsx
           2020 https://www.epa.gov/sites/default/files/2021-03/20tstcar-2021-03-02.xlsx
+          2019 https://www.epa.gov/sites/default/files/2020-10/19tstcar-2020-10-02.xlsx
+          2018 https://www.epa.gov/sites/default/files/2018-10/18tstcar-2018-10-24.xlsx
           EOF
           ls -la
           printf "EPA Test Car List data, https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy — U.S. Government work, public domain.\n" > README.md
