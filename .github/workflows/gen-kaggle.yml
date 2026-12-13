@@ -1,0 +1,37 @@
+name: gen-kaggle
+# Перерисовка фото по промпту владельца на бесплатном GPU Kaggle (Qwen-Image-Edit-2509).
+# Нужны секреты KAGGLE_USERNAME и KAGGLE_KEY. Шаг 1 (action=start): отправить блокнот. Шаг 2 (action=collect): забрать результат в ветку gen-<start>.
+on:
+  workflow_dispatch:
+    inputs:
+      action: { description: "start | collect", default: "start" }
+      start: { description: "С какого задания", default: "0" }
+      count: { description: "Сколько заданий", default: "150" }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q kaggle
+      - name: start
+        if: github.event.inputs.action == 'start'
+        run: |
+          mkdir k && cp tools/gen/kaggle_gen.py k/gen.py
+          sed -i "1i import os; os.environ.update(START='${{ github.event.inputs.start }}', COUNT='${{ github.event.inputs.count }}', REPO='${{ github.repository }}')" k/gen.py
+          cat > k/kernel-metadata.json <<JSON
+          {"id": "$KAGGLE_USERNAME/smartgesta-gen", "title": "smartgesta-gen", "code_file": "gen.py", "language": "python", "kernel_type": "script",
+           "is_private": true, "enable_gpu": true, "enable_internet": true, "dataset_sources": [], "competition_sources": [], "kernel_sources": []}
+          JSON
+          kaggle kernels push -p k
+      - name: collect
+        if: github.event.inputs.action == 'collect'
+        run: |
+          kaggle kernels status "$KAGGLE_USERNAME/smartgesta-gen"
+          mkdir -p o && kaggle kernels output "$KAGGLE_USERNAME/smartgesta-gen" -p o
+          ls o | head; cd o && find . -name '*.log' -delete
+          git init -q -b gen-${{ github.event.inputs.start }} && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "gen ${{ github.event.inputs.start }}" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" gen-${{ github.event.inputs.start }}
