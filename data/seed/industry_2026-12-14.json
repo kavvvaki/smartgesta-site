@@ -1,0 +1,477 @@
+{
+ "note": "Промышленная и сельхозтехника: премьеры 2024–2026 из пресс-релизов производителей и отраслевых изданий.",
+ "specs": {
+  "combines": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ],
+   [
+    "power_hp",
+    "number",
+    "hp",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ],
+   [
+    "power_kw",
+    "number",
+    "kW",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ]
+  ],
+  "compact-equipment": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ],
+   [
+    "power_hp",
+    "number",
+    "hp",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ],
+   [
+    "power_kw",
+    "number",
+    "kW",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ]
+  ],
+  "cranes": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ],
+   [
+    "power_hp",
+    "number",
+    "hp",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ],
+   [
+    "power_kw",
+    "number",
+    "kW",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ]
+  ],
+  "excavators": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ],
+   [
+    "power_hp",
+    "number",
+    "hp",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ],
+   [
+    "power_kw",
+    "number",
+    "kW",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ]
+  ],
+  "loaders": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ],
+   [
+    "power_hp",
+    "number",
+    "hp",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ],
+   [
+    "power_kw",
+    "number",
+    "kW",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ]
+  ],
+  "tractors": [
+   [
+    "manufacturer",
+    "text",
+    null,
+    "Manufacturer",
+    "Производитель",
+    "general"
+   ],
+   [
+    "power_hp",
+    "number",
+    "hp",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ],
+   [
+    "power_kw",
+    "number",
+    "kW",
+    "Engine power",
+    "Мощность",
+    "powertrain"
+   ]
+  ]
+ },
+ "models": [
+  {
+   "cat": "tractors",
+   "brand": "John Deere",
+   "name": "8R 540",
+   "year": 2026,
+   "url": "https://www.fwi.co.uk/machinery/the-biggest-farm-machinery-launches-of-2026",
+   "specs": {
+    "power_hp": 634
+   }
+  },
+  {
+   "cat": "tractors",
+   "brand": "John Deere",
+   "name": "9RX 830",
+   "year": 2024,
+   "url": "https://www.producer.com/machinery/2026-high-horsepower-tractor-guide-whats-new-in-300-h-p-and-up/",
+   "specs": {
+    "power_hp": 830
+   }
+  },
+  {
+   "cat": "tractors",
+   "brand": "John Deere",
+   "name": "9RX 770",
+   "year": 2024,
+   "url": "https://www.producer.com/machinery/2026-high-horsepower-tractor-guide-whats-new-in-300-h-p-and-up/",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "John Deere",
+   "name": "9RX 710",
+   "year": 2024,
+   "url": "https://www.producer.com/machinery/2026-high-horsepower-tractor-guide-whats-new-in-300-h-p-and-up/",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "John Deere",
+   "name": "9S.425",
+   "year": 2024,
+   "url": "https://www.producer.com/machinery/2026-high-horsepower-tractor-guide-whats-new-in-300-h-p-and-up/",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "John Deere",
+   "name": "6M 185",
+   "year": 2024,
+   "url": "https://www.fwi.co.uk/machinery/the-biggest-farm-machinery-launches-of-2024",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "Case IH",
+   "name": "Steiger 785 Quadtrac",
+   "year": 2025,
+   "url": "https://www.producer.com/machinery/2026-high-horsepower-tractor-guide-whats-new-in-300-h-p-and-up/",
+   "specs": {
+    "power_hp": 853
+   }
+  },
+  {
+   "cat": "tractors",
+   "brand": "Case IH",
+   "name": "Optum 440",
+   "year": 2025,
+   "url": "https://www.farmmachinerysales.com.au/editorial/details/top-tractor-launches-at-agritechnica-2025-150931",
+   "specs": {
+    "power_hp": 435
+   }
+  },
+  {
+   "cat": "tractors",
+   "brand": "Case IH",
+   "name": "Puma 185",
+   "year": 2026,
+   "url": "https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/02/09/agco-releases-fy-2025-financials-new",
+   "specs": {
+    "power_hp": 185
+   }
+  },
+  {
+   "cat": "tractors",
+   "brand": "Fendt",
+   "name": "1000 Vario (4-е поколение)",
+   "year": 2025,
+   "url": "https://www.farmmachinerysales.com.au/editorial/details/top-tractor-launches-at-agritechnica-2025-150931",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "Fendt",
+   "name": "832 Vario (5-е поколение)",
+   "year": 2025,
+   "url": "https://www.farmersjournal.ie/top-tractor-launches-at-agritechnica-894747",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "Claas",
+   "name": "Axion 9",
+   "year": 2025,
+   "url": "https://www.farms.com/ag-industry-news/claas-drives-innovation-and-growth-in-2026-272.aspx",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "Claas",
+   "name": "Axos 3",
+   "year": 2025,
+   "url": "https://www.fwi.co.uk/machinery/biggest-farm-machinery-launches-of-2025-to-debut-at-lamma",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "JCB",
+   "name": "Fastrac 6300",
+   "year": 2025,
+   "url": "https://www.farmprogress.com/farming-equipment/these-tractors-prioritize-power-comfort-and-efficiency",
+   "specs": {
+    "power_hp": 335
+   }
+  },
+  {
+   "cat": "tractors",
+   "brand": "Massey Ferguson",
+   "name": "8S Xtra",
+   "year": 2025,
+   "url": "https://www.dtnpf.com/agriculture/web/ag/equipment/article/2025/07/10/massey-ferguson-unveils-8s-xtra-10",
+   "specs": {}
+  },
+  {
+   "cat": "tractors",
+   "brand": "New Holland",
+   "name": "T7 Standard Wheelbase",
+   "year": 2026,
+   "url": "https://www.dtnpf.com/agriculture/web/ag/equipment/article/2026/02/09/agco-releases-fy-2025-financials-new",
+   "specs": {}
+  },
+  {
+   "cat": "combines",
+   "brand": "Claas",
+   "name": "Lexion 8500",
+   "year": 2026,
+   "url": "https://www.claas.com/en-et/press/press-releases/2025-07-15-lexion",
+   "specs": {}
+  },
+  {
+   "cat": "combines",
+   "brand": "Claas",
+   "name": "Lexion 8900 Terra Trac",
+   "year": 2026,
+   "url": "https://www.mynewsdesk.com/dk/danishagro/pressreleases/more-grain-tank-volume-new-engines-and-additional-model-for-lexion-high-performance-combine-harvesters-from-claas-3395167",
+   "specs": {
+    "power_hp": 790
+   }
+  },
+  {
+   "cat": "combines",
+   "brand": "Claas",
+   "name": "Jaguar 1200",
+   "year": 2025,
+   "url": "https://www.farms.com/ag-industry-news/claas-drives-innovation-and-growth-in-2026-272.aspx",
+   "specs": {}
+  },
+  {
+   "cat": "combines",
+   "brand": "John Deere",
+   "name": "F9 1000",
+   "year": 2025,
+   "url": "https://www.fwi.co.uk/machinery/biggest-farm-machinery-launches-of-2025-to-debut-at-lamma",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Caterpillar",
+   "name": "321 (Next Gen, India)",
+   "year": 2025,
+   "url": "https://www.cat.com/en_IN/news/machine-press-releases/efficiency-reimagined-the-next-generation-cat-321-322-324-excavators.html",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Caterpillar",
+   "name": "322 (Next Gen, India)",
+   "year": 2025,
+   "url": "https://www.cat.com/en_IN/news/machine-press-releases/efficiency-reimagined-the-next-generation-cat-321-322-324-excavators.html",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Caterpillar",
+   "name": "324 (Next Gen, India)",
+   "year": 2025,
+   "url": "https://www.cat.com/en_IN/news/machine-press-releases/efficiency-reimagined-the-next-generation-cat-321-322-324-excavators.html",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Caterpillar",
+   "name": "330 UHD",
+   "year": 2025,
+   "url": "https://cat.com/en_IN/news/machine-press-releases/versatile-next-generation-cat-330-uhd-puts-focus-on-functionality-and-safety.html",
+   "specs": {
+    "power_kw": 205
+   }
+  },
+  {
+   "cat": "excavators",
+   "brand": "Caterpillar",
+   "name": "395 Front Shovel",
+   "year": 2025,
+   "url": "https://www.cat.com/en_GB/news/machine-press-releases/caterpillar-unveils-cat-395-front-shovel-large-excavator-at-bauma-2025.html",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Caterpillar",
+   "name": "M323 (Next Gen)",
+   "year": 2025,
+   "url": "https://www.cat.com/en_GB/news/machine-press-releases/caterpillar-announces-next-generation-m323-specifically-designed-for-railroad-applications.html",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Liebherr",
+   "name": "A 909 Compact",
+   "year": 2025,
+   "url": "https://liebherr.com/en-ch/n/press-kit-bauma-2025-134592-4709303",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Liebherr",
+   "name": "A 911 Compact",
+   "year": 2025,
+   "url": "https://liebherr.com/en-ch/n/press-kit-bauma-2025-134592-4709303",
+   "specs": {}
+  },
+  {
+   "cat": "excavators",
+   "brand": "Liebherr",
+   "name": "RE 25 M Litronic",
+   "year": 2025,
+   "url": "https://liebherr.com/en-cz/n/press-kit-bauma-2025-134592-3736502",
+   "specs": {}
+  },
+  {
+   "cat": "loaders",
+   "brand": "Caterpillar",
+   "name": "D8 (Next Gen)",
+   "year": 2025,
+   "url": "https://www.cat.com/en_AU/news/machine-press-releases/caterpillar-celebrates-100-years-at-bauma-munich-2025.html",
+   "specs": {}
+  },
+  {
+   "cat": "loaders",
+   "brand": "Liebherr",
+   "name": "PR 776 Generation 8",
+   "year": 2025,
+   "url": "https://liebherr.com/en-cz/n/press-kit-bauma-2025-134592-3736502",
+   "specs": {}
+  },
+  {
+   "cat": "compact-equipment",
+   "brand": "Liebherr",
+   "name": "T 38-7s",
+   "year": 2025,
+   "url": "https://www.liebherr.com/en-kr/n/bauma-2025-liebherr-demonstrates-the-future-of-construction-and-mining-with-‘hands-on-the-future’-155392-5461608",
+   "specs": {}
+  },
+  {
+   "cat": "compact-equipment",
+   "brand": "Liebherr",
+   "name": "T 48-8s",
+   "year": 2025,
+   "url": "https://liebherr.com/en-ch/n/press-kit-bauma-2025-134592-4709303",
+   "specs": {}
+  },
+  {
+   "cat": "cranes",
+   "brand": "Liebherr",
+   "name": "LTM 1150-5.4E",
+   "year": 2025,
+   "url": "https://www.liebherr.com/en-is/n/zero-emissions-full-power-liebherr-ltm-1150-5-4e-mobile-crane-with-electric-drive-152000-5400887",
+   "specs": {
+    "power_kw": 400
+   }
+  },
+  {
+   "cat": "cranes",
+   "brand": "Liebherr",
+   "name": "43 K",
+   "year": 2025,
+   "url": "https://www.liebherr.com/en-ca/n/bauma-2025-liebherr-demonstrates-the-future-of-construction-and-mining-with-‘hands-on-the-future’-155392-3721326",
+   "specs": {}
+  },
+  {
+   "cat": "cranes",
+   "brand": "Liebherr",
+   "name": "61 K",
+   "year": 2025,
+   "url": "https://www.liebherr.com/en-ca/n/bauma-2025-liebherr-demonstrates-the-future-of-construction-and-mining-with-‘hands-on-the-future’-155392-3721326",
+   "specs": {}
+  },
+  {
+   "cat": "cranes",
+   "brand": "Liebherr",
+   "name": "91 K",
+   "year": 2025,
+   "url": "https://www.liebherr.com/en-ca/n/bauma-2025-liebherr-demonstrates-the-future-of-construction-and-mining-with-‘hands-on-the-future’-155392-3721326",
+   "specs": {}
+  }
+ ]
+}
