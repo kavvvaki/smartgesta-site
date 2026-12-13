@@ -1,0 +1,18 @@
+name: hero-media
+# Флагманы для витрины: Commons в высоком разрешении + вырезка BiRefNet с отбраковкой → ветки hero-media-N
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: { fail-fast: false, matrix: { n: [0, 1, 2, 3] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install "rembg[cpu]" requests scipy pillow numpy
+      - run: |
+          mkdir -p out && python tools/media/hero_media.py ${{ matrix.n }} 4 out
+          cd out && git init -q -b hero-media-${{ matrix.n }} && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "hero-media ${{ matrix.n }}" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" hero-media-${{ matrix.n }}
