@@ -1,0 +1,667 @@
+[
+{
+"id": 18235,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone Duo",
+"date": "2026-10-23"
+},
+{
+"id": 46621,
+"cat": "tablets",
+"brand": "Samsung",
+"name": "Galaxy Tab S12+",
+"date": "2026-10-07"
+},
+{
+"id": 18233,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 18 Pro Max",
+"date": "2026-09-18"
+},
+{
+"id": 18234,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 18 Pro",
+"date": "2026-09-18"
+},
+{
+"id": 38979,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy s26 fe",
+"date": "2026-09-04"
+},
+{
+"id": 38977,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A18",
+"date": "2026-09-01"
+},
+{
+"id": 40820,
+"cat": "phones",
+"brand": "Sony",
+"name": "Xperia 10 VIII",
+"date": "2026-08-25"
+},
+{
+"id": 21203,
+"cat": "phones",
+"brand": "Google",
+"name": "Pixel 11 Pro XL",
+"date": "2026-08-20"
+},
+{
+"id": 21204,
+"cat": "phones",
+"brand": "Google",
+"name": "Pixel 11 Pro",
+"date": "2026-08-20"
+},
+{
+"id": 38980,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 8",
+"date": "2026-08-07"
+},
+{
+"id": 47173,
+"cat": "smartwatches",
+"brand": "Samsung",
+"name": "Galaxy Watch Ultra 2",
+"date": "2026-08-07"
+},
+{
+"id": 47174,
+"cat": "smartwatches",
+"brand": "Samsung",
+"name": "Galaxy Watch9 40mm",
+"date": "2026-08-07"
+},
+{
+"id": 47175,
+"cat": "smartwatches",
+"brand": "Samsung",
+"name": "Galaxy Watch9 44mm",
+"date": "2026-08-07"
+},
+{
+"id": 61005,
+"cat": "gpus",
+"brand": "AMD",
+"name": "Steam Machine GPU",
+"date": "2026-06-22"
+},
+{
+"id": 40819,
+"cat": "phones",
+"brand": "Sony",
+"name": "Xperia 1 VIII",
+"date": "2026-06-19"
+},
+{
+"id": 21723,
+"cat": "phones",
+"brand": "HONOR",
+"name": "X70 Pro Max",
+"date": "2026-06-15"
+},
+{
+"id": 41570,
+"cat": "phones",
+"brand": "Tecno Mobile",
+"name": "Tecno Pova 8 5G",
+"date": "2026-06-11"
+},
+{
+"id": 34620,
+"cat": "phones",
+"brand": "realme",
+"name": "P4R 5G",
+"date": "2026-06-10"
+},
+{
+"id": 44237,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "17T 5G",
+"date": "2026-05-28"
+},
+{
+"id": 34611,
+"cat": "phones",
+"brand": "realme",
+"name": "16T 5G",
+"date": "2026-05-22"
+},
+{
+"id": 32901,
+"cat": "phones",
+"brand": "OPPO",
+"name": "Find X9s 5G",
+"date": "2026-05-21"
+},
+{
+"id": 34640,
+"cat": "phones",
+"brand": "REDMAGIC",
+"name": "11S Pro Plus",
+"date": "2026-05-18"
+},
+{
+"id": 34641,
+"cat": "phones",
+"brand": "REDMAGIC",
+"name": "Red Magic 11S Pro",
+"date": "2026-05-18"
+},
+{
+"id": 30219,
+"cat": "phones",
+"brand": "Motorola",
+"name": "Razr Fold",
+"date": "2026-05-13"
+},
+{
+"id": 30220,
+"cat": "phones",
+"brand": "Motorola",
+"name": "Razr Fold FIFA World Cup 26 Edition",
+"date": "2026-05-13"
+},
+{
+"id": 61006,
+"cat": "gpus",
+"brand": "AMD",
+"name": "Instinct MI350P",
+"date": "2026-05-07"
+},
+{
+"id": 32033,
+"cat": "phones",
+"brand": "OnePlus",
+"name": "Nord CE 6 5G",
+"date": "2026-05-07"
+},
+{
+"id": 32034,
+"cat": "phones",
+"brand": "OnePlus",
+"name": "Nord CE 6 Lite 5G",
+"date": "2026-05-07"
+},
+{
+"id": 23426,
+"cat": "phones",
+"brand": "Huawei",
+"name": "Nova 15 Max 4G",
+"date": "2026-05-01"
+},
+{
+"id": 34612,
+"cat": "phones",
+"brand": "realme",
+"name": "C100i",
+"date": "2026-04-30"
+},
+{
+"id": 23411,
+"cat": "phones",
+"brand": "Huawei",
+"name": "Nova 15 Pro 4G",
+"date": "2026-04-28"
+},
+{
+"id": 23425,
+"cat": "phones",
+"brand": "Huawei",
+"name": "Mate 80 Pro Max Wind Edition",
+"date": "2026-04-27"
+},
+{
+"id": 43136,
+"cat": "phones",
+"brand": "vivo",
+"name": "Y600 Pro 5G",
+"date": "2026-04-27"
+},
+{
+"id": 44238,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "Poco C81 Pro",
+"date": "2026-04-27"
+},
+{
+"id": 44239,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "POCO C81",
+"date": "2026-04-23"
+},
+{
+"id": 44240,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "POCO C81x",
+"date": "2026-04-23"
+},
+{
+"id": 47110,
+"cat": "smartwatches",
+"brand": "OnePlus",
+"name": "Watch 4",
+"date": "2026-04-22"
+},
+{
+"id": 32906,
+"cat": "phones",
+"brand": "OPPO",
+"name": "Find X9 Ultra",
+"date": "2026-04-21"
+},
+{
+"id": 32908,
+"cat": "phones",
+"brand": "OPPO",
+"name": "Find X9s",
+"date": "2026-04-21"
+},
+{
+"id": 43126,
+"cat": "phones",
+"brand": "vivo",
+"name": "T5 Pro 5G",
+"date": "2026-04-15"
+},
+{
+"id": 34614,
+"cat": "phones",
+"brand": "realme",
+"name": "Narzo 100 Lite 5G",
+"date": "2026-04-14"
+},
+{
+"id": 34615,
+"cat": "phones",
+"brand": "realme",
+"name": "Narzo 100 Lite",
+"date": "2026-04-14"
+},
+{
+"id": 38964,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A57 5G",
+"date": "2026-04-10"
+},
+{
+"id": 23421,
+"cat": "phones",
+"brand": "Huawei",
+"name": "Enjoy 90",
+"date": "2026-04-09"
+},
+{
+"id": 21717,
+"cat": "phones",
+"brand": "HONOR",
+"name": "500 Smart",
+"date": "2026-04-09"
+},
+{
+"id": 32032,
+"cat": "phones",
+"brand": "OnePlus",
+"name": "Nord 6 5G",
+"date": "2026-04-07"
+},
+{
+"id": 43129,
+"cat": "phones",
+"brand": "vivo",
+"name": "X300 Ultra",
+"date": "2026-04-03"
+},
+{
+"id": 43133,
+"cat": "phones",
+"brand": "vivo",
+"name": "Y11 5G",
+"date": "2026-03-26"
+},
+{
+"id": 43134,
+"cat": "phones",
+"brand": "vivo",
+"name": "Y21 5G",
+"date": "2026-03-26"
+},
+{
+"id": 38962,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A37 5G",
+"date": "2026-03-25"
+},
+{
+"id": 38963,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A57",
+"date": "2026-03-25"
+},
+{
+"id": 23423,
+"cat": "phones",
+"brand": "Huawei",
+"name": "Enjoy 90 Pro Max 4G",
+"date": "2026-03-23"
+},
+{
+"id": 47121,
+"cat": "smartwatches",
+"brand": "OPPO",
+"name": "Watch X3",
+"date": "2026-03-20"
+},
+{
+"id": 34618,
+"cat": "phones",
+"brand": "realme",
+"name": "P4 Lite 5G",
+"date": "2026-03-19"
+},
+{
+"id": 32898,
+"cat": "phones",
+"brand": "OPPO",
+"name": "A6s 5G",
+"date": "2026-03-17"
+},
+{
+"id": 32902,
+"cat": "phones",
+"brand": "OPPO",
+"name": "K14 5G",
+"date": "2026-03-17"
+},
+{
+"id": 38967,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M17e 5G",
+"date": "2026-03-17"
+},
+{
+"id": 43127,
+"cat": "phones",
+"brand": "vivo",
+"name": "T5x 5G",
+"date": "2026-03-17"
+},
+{
+"id": 44245,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "Poco X8 Pro Max 5G",
+"date": "2026-03-17"
+},
+{
+"id": 24038,
+"cat": "phones",
+"brand": "iQOO",
+"name": "Z11x 5G",
+"date": "2026-03-12"
+},
+{
+"id": 18232,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 17e",
+"date": "2026-03-11"
+},
+{
+"id": 48026,
+"cat": "laptops",
+"brand": "Apple",
+"name": "MacBook Air 13-inch (2026)",
+"date": "2026-03-11"
+},
+{
+"id": 48027,
+"cat": "laptops",
+"brand": "Apple",
+"name": "MacBook Air 15-inch (2026)",
+"date": "2026-03-11"
+},
+{
+"id": 48028,
+"cat": "laptops",
+"brand": "Apple",
+"name": "MacBook Neo",
+"date": "2026-03-11"
+},
+{
+"id": 44241,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "Poco C85x 5G",
+"date": "2026-03-10"
+},
+{
+"id": 44242,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "Poco C85x",
+"date": "2026-03-10"
+},
+{
+"id": 34613,
+"cat": "phones",
+"brand": "realme",
+"name": "C83 5G",
+"date": "2026-03-06"
+},
+{
+"id": 21205,
+"cat": "phones",
+"brand": "Google",
+"name": "Pixel 10a",
+"date": "2026-03-05"
+},
+{
+"id": 31760,
+"cat": "phones",
+"brand": "Nothing",
+"name": "Phone (4a) Pro",
+"date": "2026-03-05"
+},
+{
+"id": 41569,
+"cat": "phones",
+"brand": "Tecno Mobile",
+"name": "Tecno Camon 50 Ultra",
+"date": "2026-03-02"
+},
+{
+"id": 23874,
+"cat": "phones",
+"brand": "Infinix Mobile",
+"name": "Infinix Note 60",
+"date": "2026-03-01"
+},
+{
+"id": 32900,
+"cat": "phones",
+"brand": "OPPO",
+"name": "Find N6",
+"date": "2026-03-01"
+},
+{
+"id": 21402,
+"cat": "phones",
+"brand": "HMD Global",
+"name": "Luma",
+"date": "2026-02-27"
+},
+{
+"id": 34617,
+"cat": "phones",
+"brand": "realme",
+"name": "P4 Lite 4G",
+"date": "2026-02-20"
+},
+{
+"id": 38986,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F70e 5G 2026",
+"date": "2026-02-16"
+},
+{
+"id": 32904,
+"cat": "phones",
+"brand": "OPPO",
+"name": "K14x 5G",
+"date": "2026-02-10"
+},
+{
+"id": 38966,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F70e 5G",
+"date": "2026-02-09"
+},
+{
+"id": 38978,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F70e",
+"date": "2026-02-09"
+},
+{
+"id": 30217,
+"cat": "phones",
+"brand": "Motorola",
+"name": "Moto G67",
+"date": "2026-01-29"
+},
+{
+"id": 34619,
+"cat": "phones",
+"brand": "realme",
+"name": "P4 Power 5G",
+"date": "2026-01-29"
+},
+{
+"id": 43135,
+"cat": "phones",
+"brand": "vivo",
+"name": "Y31d",
+"date": "2026-01-28"
+},
+{
+"id": 43132,
+"cat": "phones",
+"brand": "vivo",
+"name": "X200T",
+"date": "2026-01-27"
+},
+{
+"id": 38972,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 7 Olympic Edition",
+"date": "2026-01-26"
+},
+{
+"id": 32913,
+"cat": "phones",
+"brand": "OPPO",
+"name": "Reno15 FS",
+"date": "2026-01-20"
+},
+{
+"id": 45298,
+"cat": "phones",
+"brand": "ZTE",
+"name": "Blade V80 Max",
+"date": "2026-01-20"
+},
+{
+"id": 18722,
+"cat": "phones",
+"brand": "ASUS",
+"name": "ROG Phone 10 Pro Edition",
+"date": "2026-01-15"
+},
+{
+"id": 32895,
+"cat": "phones",
+"brand": "OPPO",
+"name": "A6 5G",
+"date": "2026-01-13"
+},
+{
+"id": 32899,
+"cat": "phones",
+"brand": "OPPO",
+"name": "A6t 5G",
+"date": "2026-01-13"
+},
+{
+"id": 38961,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A07 5G",
+"date": "2026-01-13"
+},
+{
+"id": 44243,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "Poco M8 Pro",
+"date": "2026-01-08"
+},
+{
+"id": 23427,
+"cat": "phones",
+"brand": "Huawei",
+"name": "Nova 15 Ultra 4G",
+"date": "2026-01-06"
+},
+{
+"id": 34610,
+"cat": "phones",
+"brand": "realme",
+"name": "16 Pro Plus 5G",
+"date": "2026-01-06"
+},
+{
+"id": 21718,
+"cat": "phones",
+"brand": "HONOR",
+"name": "Power2",
+"date": "2026-01-05"
+},
+{
+"id": 23412,
+"cat": "phones",
+"brand": "Huawei",
+"name": "Nova 15 Pro 4G Kunlun Glass Edition",
+"date": "2025-12-27"
+},
+{
+"id": 44184,
+"cat": "phones",
+"brand": "Xiaomi",
+"name": "17 Ultra",
+"date": "2025-12-27"
+}
+]
