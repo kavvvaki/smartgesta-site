@@ -681,3 +681,8 @@ header.top.hide{transform:translateY(calc(-100% - 8px))}
 aside.flt .ftg{display:none;width:100%;justify-content:center;min-height:46px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:600;align-items:center;gap:8px;margin-bottom:10px}
 @media(max-width:560px){.bt .hcr{font-size:9px;max-width:48%;top:10px}}
 @media(max-width:900px){aside.flt.fold>*:not(.ftg){display:none}aside.flt>.ftg{display:flex}}
+/* фирменный фон мира под каждой плиткой */
+.bt.wbg{background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important;background-color:#05060c!important;backdrop-filter:none!important}
+.bt.wbg::before{background:radial-gradient(60% 55% at 70% 40%,color-mix(in srgb,var(--a) 14%,transparent),transparent 70%)!important}
+.bt.wbg::after{background:linear-gradient(180deg,transparent 45%,rgba(3,3,6,.82))!important}
+.bt.wbg.cut img.cu{filter:drop-shadow(0 24px 30px rgba(0,0,0,.75)) drop-shadow(0 0 22px color-mix(in srgb,var(--a) 35%,transparent))}

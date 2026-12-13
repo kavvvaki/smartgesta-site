@@ -29,6 +29,7 @@ const WORLD={
  electronics:{c:'#E0459B',c2:'#FF7A3D',ico:'cameras',d:'Камеры, наушники, телевизоры'},
  appliances:{c:'#10B981',c2:'#2EE6FF',ico:'home-appliances',d:'Бытовая техника для дома'},
  industrial:{c:'#F59E0B',c2:'#FF7A3D',ico:'excavators',d:'Стройка, сельское хозяйство, роботы'}};
+const BGW={mobile:'mobile',computing:'computers',transport:'transport',aviation:'aviation',marine:'water',electronics:'electronics',industrial:'industry'};
 const WORDER=['mobile','computing','transport','aviation','marine','electronics','industrial'];
 const LOWER=new Set(['weight_g','tdp_w','process_nm']);
 const BETTER={weight_g:['легче','тяжелее'],tdp_w:['экономнее','прожорливее'],process_nm:['тоньше','толще']};
@@ -389,7 +390,7 @@ function home(){
   <section class="sec"><div class="in"><div class="sh"><div><h2>Миры техники</h2><p class="lead">Вся техника, вышедшая с 2020 года, на одном экране. Внутри — модели, бренды, фильтры и подбор.</p></div><a href="#brands">Все бренды →</a></div>
   <div class="bento">${WORDER.map(w=>{const subs=M.categories.filter(c=>c.parent===w&&c.models).sort((a,b)=>b.models-a.models);if(!subs.length)return'';const W=WORLD[w];
    return `<div class="bw" style="--a:${W.c};--b:${W.c2}"><h3><i>${icon(W.ico,22)}</i>${esc(cname(w))} <small>${fmtN(subs.reduce((s,c)=>s+c.models,0))} моделей</small></h3><div class="bg2">${subs.map((c,k)=>{const ph=goodPh(c.slug)[0];const tb=(M.topBrands[c.slug]||[]).slice(0,3).map(b=>b[0]).join(', ');
-    const cu=CUT[c.slug];return `<a class="bt${k===0&&c.models>1000?' big':''}${cu?' cut':CATH[c.slug]?' hph':' neo'}" href="#c-${c.slug}" style="--a:${W.c};--b:${W.c2}">${cu?`<img class="cu ok" src="assets/cut/${cu}.webp" alt="">`:CATH[c.slug]?`<img class="hp ok" src="assets/cathero/${c.slug}.webp" alt="" loading="lazy"><small class="hcr">Фото: ${esc(CATH[c.slug][0].slice(0,28))} · ${esc(CATH[c.slug][1])}</small>`:`<span class="bti">${neo(c.slug,W.c,W.c2)}</span>`}<em>${fmtN(c.models)}</em><b>${esc(cname(c.slug))}</b><span>${esc(tb)}</span></a>`}).join('')}</div></div>`}).join('')}</div></div></section>
+    const cu=CUT[c.slug];return `<a class="bt${k===0&&c.models>1000?' big':''}${cu?' cut':' neo'} wbg" href="#c-${c.slug}" style="--a:${W.c};--b:${W.c2};background-image:url(assets/bg/${BGW[w]||'mobile'}.webp)">${cu?`<img class="cu ok" src="assets/cut/${cu}.webp" alt="">`:`<span class="bti">${neo(c.slug,W.c,W.c2)}</span>`}<em>${fmtN(c.models)}</em><b>${esc(cname(c.slug))}</b><span>${esc(tb)}</span></a>`}).join('')}</div></div>`}).join('')}</div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="mgrid" id="hfeed"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Что умеет Smartgesta</h2><p class="lead">Не магазин, а справочник с инструментами: найти, понять, сравнить и следить.</p></div></div>
   <div class="caps">${CAPS.filter(c=>!/источник/i.test(c.t)).map(c=>`<a class="cap" href="${c.h}"${c.ask?` data-ask="${esc(c.ask)}"`:''}><span class="capi">${c.i}</span><b>${c.t}</b><span>${c.d}</span><em>${c.s?'Скоро':'Попробовать →'}</em></a>`).join('')}</div></div></section>
