@@ -359,7 +359,7 @@ document.addEventListener('click',e=>{if(!e.target.closest('#mega,#worldsBtn'))m
 function home(){
   const tt=M.totals,cats=M.categories.filter(c=>c.parent&&c.models);
   const nModels=cats.reduce((s,c)=>s+c.models,0);
-  const fcats=['phones','cars','laptops','motorcycles','gpus','tablets','smartwatches','cpus'].filter(c=>(M.featured[c]||[]).length||(MD.top[c]||[]).length);
+  const fcats=['phones','cars','laptops','motorcycles','gpus','tablets','smartwatches','cpus'].filter(c=>(MD.top[c]||[]).length>=4);
   const bagg={};for(const c of Object.keys(M.topBrands||{}))for(const[b,n]of M.topBrands[c])bagg[b]=(bagg[b]||0)+n;
   const MQB=[...new Set(['Apple','Samsung','BlackBerry','Vertu',...Object.entries(bagg).sort((x,y)=>y[1]-x[1]).map(x=>x[0])])].slice(0,26);
   const MQC=cats.slice().sort((x,y)=>y.models-x.models).slice(0,16);
@@ -401,15 +401,15 @@ function home(){
   <section class="sec"><div class="in"><div class="sh"><div><h2>Эволюция линейки</h2><p class="lead">Поколение за поколением: что прибавилось, что убавилось. Нажми на любую модель.</p></div></div><div id="lineDemo" class="pc"></div></div></section>
   <section class="sec"><div class="in"><div class="band"><div><h2>Smartgesta Pro</h2><p>Поворот моделей, реставрация архивных фото, история цен по странам и уведомления. 4,99 $ в месяц или 39 $ в год.</p></div><a class="btn p" href="#pro">Тарифы</a></div></div></section>`;
   const nrail=async c=>{document.querySelectorAll('[data-nc]').forEach(b=>b.classList.toggle('on',b.dataset.nc===c));$('#nrail').innerHTML='<div class="mute" style="padding:30px">Загружаем…</div>';const C=await getCat(c);
-    const withPh=goodPh(c).slice(0,10).map(id=>C.rows.find(r=>r[R.id]===id)).filter(Boolean);
-    const fresh=(M.featured[c]||[]).map(f=>C.rows.find(r=>r[R.id]===f[0])).filter(Boolean);
+    const withPh=goodPh(c).map(id=>C.rows.find(r=>r[R.id]===id)).filter(Boolean).sort((a,b)=>(b[R.y]||0)-(a[R.y]||0)||b[R.ok]-a[R.ok]).slice(0,14);
+    const fresh=(M.featured[c]||[]).filter(f=>hasPh(f[0])).map(f=>C.rows.find(r=>r[R.id]===f[0])).filter(Boolean);
     const list=[...new Map([...withPh,...fresh].map(r=>[r[R.id],r])).values()].slice(0,16);
     $('#nrail').innerHTML=list.map(r=>mcard(c,r,C)).join('')};
   document.querySelectorAll('[data-nc]').forEach(b=>b.onclick=()=>nrail(b.dataset.nc));nrail(fcats[0]);
   const ask=$('#askq');ask.oninput=()=>{const I=parseIntent(ask.value);const p=intentLabel(I);$('#intent').innerHTML=p.length?'Понял так: '+p.map(x=>`<b>${esc(x)}</b>`).join(' '):''};
   $('#askf').onsubmit=e=>{e.preventDefault();const I=parseIntent(ask.value);if(I.cat){presetFromIntent(I);location.hash='#c-'+I.cat}else openPal(ask.value)};
   lineDemo();
-  (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);const el=$('#hfeed');if(!el)return;el.innerHTML=FEED.filter(f=>hasPh(f.i)).slice(0,3).concat(FEED.filter(f=>!hasPh(f.i)).slice(0,3)).map(f=>`<a class="fi" style="grid-template-columns:minmax(0,1fr);margin:0" href="${href(f.c,f.i)}"><div class="fp" style="min-height:180px">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster neoph">${neo(f.c)}</div>`}</div><div class="fb2" style="padding:0 16px 16px"><span class="k">${new Date(f.d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${esc(cname(f.c))}</span><h3>${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`).join('')})();
+  (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);const el=$('#hfeed');if(!el)return;el.innerHTML=FEED.filter(f=>hasPh(f.i)).concat(FEED.filter(f=>!hasPh(f.i))).slice(0,8).map(f=>`<a class="fi" style="grid-template-columns:minmax(0,1fr);margin:0" href="${href(f.c,f.i)}"><div class="fp" style="min-height:180px">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster neoph">${neo(f.c)}</div>`}</div><div class="fb2" style="padding:0 16px 16px"><span class="k">${new Date(f.d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${esc(cname(f.c))}</span><h3>${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`).join('')})();
 }
 const CUT={phones:'iphone17pro',cars:'temerario',motorcycles:'ducati899',gpus:'rtx50',smartwatches:'watchultra3',cpus:'threadripper','mobile-chips':'applem4',pdas:'treo'};
 const TOPB=['Apple','Samsung','Google','Xiaomi','Huawei','HONOR','OnePlus','OPPO','vivo','Sony','Nokia','Motorola','BlackBerry','Vertu','Nothing','Asus','Lenovo','Dell','HP','NVIDIA','AMD','Intel','Toyota','BMW','Mercedes-Benz','Tesla','Porsche','Ferrari','Lamborghini','Volkswagen','Honda','Ducati','Yamaha','Kawasaki','Boeing','Airbus','DJI','Caterpillar'];
