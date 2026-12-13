@@ -1,0 +1,28 @@
+name: epa-tcl
+# EPA Test Car List 2020–2026 (www.epa.gov, работа правительства США, общественное достояние) → ветка epa-tcl
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  tcl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - run: |
+          mkdir out && cd out
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+          while read y u; do
+            curl -sSLf --retry 3 -A "$UA" -o "tcl_$y.xlsx" "$u" && echo "ok $y $(stat -c%s tcl_$y.xlsx)" || echo "FAIL $y"
+          done <<'EOF'
+          2026 https://www.epa.gov/system/files/documents/2026-11/26-testcar-2026-11-24.xlsx
+          2025 https://www.epa.gov/system/files/documents/2026-01/25-testcar-2026-01-21.xlsx
+          2024 https://www.epa.gov/system/files/documents/2025-05/24-testcar-2025-05.xlsx
+          2023 https://www.epa.gov/system/files/documents/2024-05/23-testcar-2024-05-17_0.xlsx
+          2022 https://www.epa.gov/system/files/documents/2023-06/22-testcar-2023-06-13.xlsx
+          2021 https://www.epa.gov/system/files/documents/2022-04/21-tstcar-2022-04-15.xlsx
+          2020 https://www.epa.gov/sites/default/files/2021-03/20tstcar-2021-03-02.xlsx
+          EOF
+          ls -la
+          printf "EPA Test Car List data, https://www.epa.gov/compliance-and-fuel-economy-data/data-cars-used-testing-fuel-economy — U.S. Government work, public domain.\n" > README.md
+          git init -q -b epa-tcl && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "epa-tcl $(date -u +%F)"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" epa-tcl
