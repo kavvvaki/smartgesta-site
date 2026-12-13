@@ -2,7 +2,7 @@
 Выход: out/wd_catalog.json {classes:{label:{qid,count,cat}}, items:{qid:{cat,en,ru,mfr,year}}, makers:{qid:{en,ru}}}
 Запуск в GitHub Actions (из чата Wikidata недоступна)."""
 import json, time, sys, requests
-UA = {"User-Agent": "SmartgestaBot/0.1 (https://github.com/soavtorapp-art/smartgesta) requests"}
+UA = {"User-Agent": "SmartgestaBot/0.1 (https://smartgesta.com) requests"}
 SP = "https://query.wikidata.org/sparql"; WD = "https://www.wikidata.org/w/api.php"
 S = requests.Session(); S.headers.update(UA)
 CLASSES = {  # английская метка класса Wikidata -> наша категория

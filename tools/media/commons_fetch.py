@@ -10,7 +10,7 @@ import json, re, time, io, sys, os, html, concurrent.futures as cf
 import requests
 from PIL import Image
 
-UA = {"User-Agent": "SmartgestaBot/0.1 (https://github.com/soavtorapp-art/smartgesta; encyclopedia of technology) requests"}
+UA = {"User-Agent": "SmartgestaBot/0.1 (https://smartgesta.com; encyclopedia of technology) requests"}
 WD = "https://www.wikidata.org/w/api.php"
 CM = "https://commons.wikimedia.org/w/api.php"
 OUT = sys.argv[1] if len(sys.argv) > 1 else "out"

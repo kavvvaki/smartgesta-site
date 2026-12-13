@@ -4,7 +4,7 @@
 import io, json, os, sys, time, requests, numpy as np
 from PIL import Image, ImageDraw, ImageFilter
 from scipy import ndimage
-UA = {"User-Agent": "SmartgestaBot/0.1 (https://github.com/soavtorapp-art/smartgesta) requests"}
+UA = {"User-Agent": "SmartgestaBot/0.1 (https://smartgesta.com) requests"}
 API = "https://commons.wikimedia.org/w/api.php"
 S = requests.Session(); S.headers.update(UA)
 FREE = ("cc-by", "cc by", "cc0", "public domain", "pd", "cc-by-sa", "cc by-sa")

@@ -42,7 +42,7 @@
 ## Сеть
 В чате claude.ai интернет открыт только для GitHub и пакетных реестров. Wikidata, EPA, NHTSA, EPREL, сайты производителей
 доступны в GitHub Actions и на сервере — сборщики пишутся так, чтобы работать там. Workflows запускать через REST:
-`gh api -X POST repos/soavtorapp-art/smartgesta/actions/workflows/<file>.yml/dispatches -f ref=main` (GraphQL из чата не работает).
+`gh api -X POST repos/kavvvaki/smartgesta-site/actions/workflows/<file>.yml/dispatches -f ref=main` (GraphQL из чата не работает).
 
 ## Стек
 Next.js + TypeScript, PostgreSQL + Drizzle, pg-boss (очереди в Postgres), поиск Postgres FTS + pg_trgm,

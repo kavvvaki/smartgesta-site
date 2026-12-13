@@ -2,7 +2,7 @@
 Вход: файлы media.json (ветки media2-*), выход: out/wd_specs.json {model_id: {qid, props:{P: [[amount, unitLabel] | label | date]}}}
 """
 import json, sys, glob, time, requests
-UA = {"User-Agent": "SmartgestaBot/0.1 (https://github.com/soavtorapp-art/smartgesta) requests"}
+UA = {"User-Agent": "SmartgestaBot/0.1 (https://smartgesta.com) requests"}
 WD = "https://www.wikidata.org/w/api.php"
 QP = ["P2109", "P2067", "P2043", "P2049", "P2048", "P2052", "P2073", "P2050", "P1092", "P3039", "P1083", "P2230", "P4140", "P2101"]
 IP = ["P516", "P176", "P495", "P1269"]
