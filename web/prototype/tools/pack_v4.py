@@ -37,6 +37,9 @@ for media in medias:
     if os.path.exists(f"{media}/media.json"):
         for k, v in json.load(open(f"{media}/media.json")).items():
             if k not in md or len(v["images"]) > len(md[k]["images"]): md[k] = v; mdir[k] = media
+in_export = set()
+for f in os.listdir(f"{src}/c"):
+    for r in json.load(open(f"{src}/c/{f}"))["rows"]: in_export.add(r[0])
 ready = set()
 for f in os.listdir(f"{src}/c"):
     for r in json.load(open(f"{src}/c/{f}"))["rows"]:
@@ -46,6 +49,7 @@ for k, v in md.items():
     mid = int(k)
     media = mdir[k]
     if v["cat"] in EXCL or not os.path.exists(f"{media}/card/{mid}.webp"): continue
+    if mid not in in_export: continue  # только модели, которые есть в каталоге (с 2020 года)
     w = wanted.get(mid, {})
     import re
     tok = lambda x: set(t for t in re.sub(r"[^a-z0-9]+", " ", str(x).lower()).split() if t)

@@ -1,3 +1,4 @@
+import os
 """Выгрузка ВСЕЙ базы для прототипа 2.0 (статические файлы вместо будущего API).
 
 out/meta.json        — итоги, миры, категории, определения характеристик, бренды
@@ -33,8 +34,12 @@ for slug, key, unit, grp, iskey, vt, en, ru in q("select c.slug,s.key,s.unit,s.g
     specs[slug].append(dict(key=key, unit=unit, grp=grp, key_=iskey, type=vt, en=en, ru=ru))
 
 ready = {r[0]: r[1] for r in q("select id,publishable from model_readiness")}
-models = q("""select m.id,m.category_id,b.name,m.name,m.year_start,m.lifecycle from model m join brand b on b.id=m.brand_id
-              where m.status not in ('merged','rejected') order by m.id""")
+MIN_YEAR = int(os.environ.get("MIN_YEAR", "2020"))  # концепция: только техника, вышедшая с 2020 года
+models = q("""with rd as (select cl.model_id, min(substring(cl.value::text from 2 for 4)) y from claim cl join spec_def sd on sd.id=cl.spec_id
+                          where sd.key='release_date' and cl.superseded_by is null and cl.check_status='ok' and cl.value::text ~ '^"[0-9]{4}' group by 1)
+              select m.id,m.category_id,b.name,m.name,coalesce(m.year_start, rd.y::int) yr,m.lifecycle from model m join brand b on b.id=m.brand_id
+              left join rd on rd.model_id=m.id
+              where m.status not in ('merged','rejected') and coalesce(m.year_start, rd.y::int) >= %s order by m.id""" % MIN_YEAR)
 print("models", len(models))
 
 # мода значения по каждой характеристике модели + число совпавших записей
@@ -109,9 +114,10 @@ for cid, slug, en, ru, parent in cats:
     cat_meta.append(dict(slug=slug, en=en, ru=ru, parent=parent, models=len(rows), ready=sum(1 for r in out_rows if r[4]), nums=len(nums)))
 
 dump("search.json", dict(cats=cat_list, brands=brands_all, rows=search_rows))
-tot = dict(models=len(models), claims=q("select count(*) from claim where superseded_by is null")[0][0],
-           brands=len(brands_all), ready=sum(1 for v in ready.values() if v),
-           status=dict(q("select check_status,count(*) from claim where superseded_by is null group by 1")), lines=lines_total)
+_ids = set(m[0] for m in models)
+tot = dict(models=len(models), claims=sum(sum(sum(c.values()) for c in vals[i].values()) for i in _ids),
+           brands=len(brands_all), ready=sum(1 for i in _ids if ready.get(i)),
+           status={"ok": sum(sum(sum(c.values()) for c in vals[i].values()) for i in _ids)}, lines=lines_total, min_year=MIN_YEAR)
 top_brands = collections.defaultdict(list)
 for (c, b), n in brand_cat.most_common():
     if len(top_brands[c]) < 12: top_brands[c].append([b, n])
