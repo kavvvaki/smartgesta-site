@@ -17,6 +17,8 @@ def get(params):
         time.sleep(2 + 3 * i)
     return {}
 src = {}
+import os
+if os.path.exists("tools/catalog/qids.json"): src.update(json.load(open("tools/catalog/qids.json")))
 for f in glob.glob(sys.argv[1] + "/*/media.json"):
     for k, v in json.load(open(f)).items(): src[k] = v["qid"]
 qids = sorted(set(src.values())); ent = {}
