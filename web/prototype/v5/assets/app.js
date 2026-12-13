@@ -41,7 +41,7 @@ const RTL=['ar','he','fa','ur'];
 const T={en:{worlds:'Worlds of tech',searchPh:'Model, brand or task',finder:'Finder',new:'New',compare:'Compare'}};
 const t=(k,ru)=>(T[lang]&&T[lang][k])||ru;
 const catM=s=>M.categories.find(c=>c.slug===s);
-const cname=s=>{const c=catM(s);return c?(lang==='ru'&&c.ru?c.ru:c.en):s};
+const cname=s=>{const c=catM(s);if(lang!=='ru'&&I18.categories&&I18.categories[s])return I18.categories[s];return c?(lang==='ru'&&c.ru?c.ru:c.en):s};
 const fmtN=n=>Number(n).toLocaleString(lang==='ru'?'ru-RU':'en-US');
 const norm=s=>String(s).toLowerCase().replace(/ё/g,'е').replace(/[^\p{L}\p{N}+]+/gu,' ').trim();
 const toast=m=>{const e=$('#toast');e.textContent=m;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2800)};
@@ -64,7 +64,7 @@ function fmtVal(def,v){
   if(Array.isArray(v))return v.map(one).join(' / ');
   return one(v);
 }
-const sname=d=>lang==='ru'&&d.ru?d.ru:d.en;
+const sname=d=>lang!=='ru'&&I18.specs&&I18.specs[d.key]?I18.specs[d.key]:(lang==='ru'&&d.ru?d.ru:d.en);
 
 /* ---------- иллюстрации (наша графика, не фото) ---------- */
 function illo(cat,seed){
@@ -821,11 +821,16 @@ async function route2(){
   }catch(e){console.error(e);app.innerHTML=`<section class="hero"><div class="in"><div style="padding:60px 0"><h1>Не удалось загрузить</h1><p class="sub" style="color:#c9cff3">Проверь соединение и обнови страницу.</p></div></div></section>`}
   tray();
 }
+let I18={};
+function trNode(root){if(lang==='ru'||!I18.ui)return;const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const t=n.nodeValue.trim();if(t&&I18.ui[t])n.nodeValue=n.nodeValue.replace(t,I18.ui[t])}
+ root.querySelectorAll&&root.querySelectorAll('[placeholder],[aria-label]').forEach(e=>{for(const a of['placeholder','aria-label']){const v=e.getAttribute(a);if(v&&I18.ui[v])e.setAttribute(a,I18.ui[v])}})}
+const trObs=new MutationObserver(ms=>{if(lang==='ru')return;for(const m of ms)m.addedNodes.forEach(x=>{if(x.nodeType===1)trNode(x)})});
+async function loadI18(){I18={};if(lang==='ru')return;try{I18=await getJSON(`data/i18n/${lang}.json`)}catch(e){I18={}}}
 function initLang(){
   const s=$('#lang');s.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${n}</option>`).join('');s.value=lang;
   const apply=()=>{document.documentElement.lang=lang;document.documentElement.dir=RTL.includes(lang)?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>{e.dataset.ru=e.dataset.ru||e.textContent;e.textContent=t(e.dataset.t,e.dataset.ru)})};
-  s.onchange=()=>{lang=s.value;store.set('sg-lang',lang);apply();route();if(lang!=='ru')toast(`${LANGS.find(l=>l[0]===lang)[1]}: полный перевод интерфейса появится в рабочей версии сайта. Направление текста уже переключается`)};
-  apply();
+  s.onchange=async()=>{lang=s.value;store.set('sg-lang',lang);await loadI18();apply();await route();trNode(document.body);if(lang!=='ru'&&!I18.ui)toast(`${LANGS.find(l=>l[0]===lang)[1]}: перевод ещё готовится`)};
+  apply();loadI18().then(()=>trNode(document.body));trObs.observe(document.body,{childList:true,subtree:true});
 }
 function initMode(){
   const d=document.documentElement,b=$('#modeBtn'),m=$('#mmenu');if(!b)return;
