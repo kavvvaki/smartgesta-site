@@ -45,6 +45,18 @@ const catM=s=>M.categories.find(c=>c.slug===s);
 const cname=s=>{const c=catM(s);if(lang!=='ru'&&I18.categories&&I18.categories[s])return I18.categories[s];return c?(lang==='ru'&&c.ru?c.ru:c.en):s};
 const fmtN=n=>Number(n).toLocaleString(lang==='ru'?'ru-RU':'en-US');
 const norm=s=>String(s).toLowerCase().replace(/ё/g,'е').replace(/[^\p{L}\p{N}+]+/gu,' ').trim();
+/* Поиск на любом языке: народные названия брендов/линеек → латиница, плюс транслитерация кириллицы */
+const QSYN={'айфон':'iphone','ифон':'iphone','айпад':'ipad','макбук':'macbook','аймак':'imac','эпл':'apple','эппл':'apple','апл':'apple','яблоко':'apple',
+ 'самсунг':'samsung','самсон':'samsung','галакси':'galaxy','гэлэкси':'galaxy','сяоми':'xiaomi','ксиаоми':'xiaomi','шаоми':'xiaomi','редми':'redmi','поко':'poco',
+ 'хуавей':'huawei','хуавэй':'huawei','хонор':'honor','реалми':'realme','оппо':'oppo','виво':'vivo','ванплас':'oneplus','ван плас':'oneplus','пиксель':'pixel','гугл':'google',
+ 'нокиа':'nokia','моторола':'motorola','сони':'sony','асус':'asus','леново':'lenovo','делл':'dell','эйсер':'acer','асер':'acer','интел':'intel','амд':'amd','нвидиа':'nvidia','нвидия':'nvidia','джифорс':'geforce','радеон':'radeon','райзен':'ryzen','снапдрагон':'snapdragon',
+ 'тесла':'tesla','тойота':'toyota','бмв':'bmw','мерседес':'mercedes','ауди':'audi','фольксваген':'volkswagen','порше':'porsche','феррари':'ferrari','ламборгини':'lamborghini','бугатти':'bugatti','хендай':'hyundai','хундай':'hyundai','киа':'kia','лада':'lada','шкода':'skoda','рено':'renault','ниссан':'nissan','хонда':'honda','мазда':'mazda','субару':'subaru','лексус':'lexus','вольво':'volvo','форд':'ford','шевроле':'chevrolet','джили':'geely','чери':'chery','хавал':'haval','бид':'byd','ли авто':'li auto','зикр':'zeekr',
+ 'дукати':'ducati','ямаха':'yamaha','кавасаки':'kawasaki','сузуки':'suzuki','харлей':'harley','катерпиллер':'caterpillar','кат':'cat','джон дир':'john deere','либхер':'liebherr','боинг':'boeing','эйрбас':'airbus','аэробус':'airbus','диджиай':'dji','гопро':'gopro','кэнон':'canon','кенон':'canon','никон':'nikon','фуджи':'fujifilm','гармин':'garmin',
+ 'про':'pro','макс':'max','ультра':'ultra','плюс':'plus','мини':'mini','эйр':'air','фолд':'fold','флип':'flip','ноут':'note','дуо':'duo'};
+const TR={'а':'a','б':'b','в':'v','г':'g','д':'d','е':'e','ж':'zh','з':'z','и':'i','й':'y','к':'k','л':'l','м':'m','н':'n','о':'o','п':'p','р':'r','с':'s','т':'t','у':'u','ф':'f','х':'h','ц':'ts','ч':'ch','ш':'sh','щ':'sch','ъ':'','ы':'y','ь':'','э':'e','ю':'yu','я':'ya','і':'i','ї':'yi','є':'e','ә':'a','ғ':'g','қ':'k','ң':'n','ө':'o','ұ':'u','ү':'u','һ':'h'};
+function qx(q){const n=norm(q);const out=new Set([n]);
+  let a=' '+n+' ';for(const [k,v] of Object.entries(QSYN).sort((x,y)=>y[0].length-x[0].length))a=a.split(' '+k+' ').join(' '+v+' ');out.add(a.trim());
+  out.add([...a.trim()].map(c=>TR[c]??c).join(''));return [...out].filter(Boolean)}
 const toast=m=>{const e=$('#toast');e.textContent=m;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',2800)};
 const hue=s=>{let h=0;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))%360;return h};
 
@@ -318,7 +330,7 @@ async function palSearch(){
   const nq=norm(q),cats=M.categories.filter(c=>c.parent&&c.models&&norm((c.ru||'')+' '+c.en).includes(nq)).slice(0,3);
   if(cats.length)html+=`<div class="h">Категории</div>`+cats.map(c=>`<a href="#c-${c.slug}"><span class="t">${esc(cname(c.slug))}<small>${fmtN(c.models)} моделей</small></span></a>`).join('');
   if(S){
-    const bs=M.brands.map((b,i)=>[b,i]).filter(([b])=>norm(b).startsWith(nq)).slice(0,3);
+    const qv=qx(q);const bs=M.brands.map((b,i)=>[b,i]).filter(([b])=>qv.some(v=>norm(b).startsWith(v.split(' ')[0])&&v.split(' ').length<=2)).slice(0,3);
     if(bs.length)html+=`<div class="h">Бренды</div>`+bs.map(([b,i])=>`<a href="#b-${i}"><span class="t">${esc(b)}<small>страница бренда: все категории и линейки</small></span></a>`).join('');
     const ms=findModels(q,8);
     if(ms.length)html+=`<div class="h">Модели</div>`+ms.map(r=>{const cat=S.cats[r[1]];return `<a href="${href(cat,r[0])}"><span class="ic">${thumb(cat,r[0],S.brands[r[2]],r[3])}</span><span class="t">${esc(S.brands[r[2]])} ${esc(r[3])}<small>${esc(cname(cat))}${r[4]?' · '+r[4]:''}${r[5]?'':' · проверяется'}</small></span></a>`}).join('');
@@ -327,9 +339,9 @@ async function palSearch(){
   if($('#pq').value===q)box.innerHTML=html;
 }
 function findModels(q,lim){
-  const toks=norm(q).split(' ').filter(Boolean);if(!toks.length)return[];
-  const out=[];const nq=norm(q);
-  for(const r of S.rows){const h=r[6];if(toks.every(t=>h.includes(t)))out.push([h===nq?0:(h.includes(' '+nq)||h.startsWith(nq)?1:2),r[5]?0:1,-(r[4]||0),h.length,r])}
+  const vs=qx(q);if(!vs.length)return[];const seen=new Set(),out=[];
+  for(const nq of vs){const toks=nq.split(' ').filter(Boolean);if(!toks.length)continue;
+   for(const r of S.rows){if(seen.has(r))continue;const h=r[6];if(toks.every(t=>h.includes(t))){seen.add(r);out.push([h===nq?0:(h.includes(' '+nq)||h.startsWith(nq)?1:2),r[5]?0:1,-(r[4]||0),h.length,r])}}}
   out.sort((a,b)=>a[0]-b[0]||a[1]-b[1]||a[2]-b[2]||a[3]-b[3]);return out.slice(0,lim).map(x=>x[4]);
 }
 $('#searchBtn').onclick=()=>openPal();
@@ -370,27 +382,28 @@ function home(){
   const QI={car:'<path d="M3 13l2-5h14l2 5v5H3z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/>',ph:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',pl:'<path d="M2 13l8-2 5-8h2l-2 8 5 1 2-2h1l-1 4 1 4h-1l-2-2-5 1 2 8h-2l-5-8-8-2z"/>'};
   const qi=(k,c)=>`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" aria-hidden="true">${QI[k]}</svg>`;
   app.innerHTML=`<section class="hero5"><div class="in"><div class="h5g"><div>
-   <a class="newtag" href="#m-phones-18228"><b>NEW</b><span>iPhone 17 Pro · A19 Pro · 4 252 мА·ч</span><span style="color:var(--cy)">→</span></a>
+   <a class="newtag" href="#m-phones-18235"><b>NEW</b><span>iPhone Duo — первый складной iPhone · экран 7,6″ · A20 Pro</span><span style="color:var(--cy)">→</span></a>
    <h1><span class="chrome">Вся техника с 2020 года.</span><br><span class="neon">От смартфонов до авиалайнеров</span></h1>
    <p class="sub">Каждая модель, вышедшая с 2020 года, — с характеристиками из проверенных источников. ${fmtN(nModels)} моделей от ${fmtN(tt.brands)} брендов, новинки добавляем по мере выхода.</p>
    <div class="ask5"><form id="askf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EE6FF" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><input id="askq" type="search" placeholder="Спросите о любой технике" aria-label="Спросить"><button>Найти</button></form></div>
    <div class="intent" id="intent" style="margin-top:10px"></div>
-   <div class="qs5"><a href="#m-phones-18228">${qi('ph','#2EE6FF')}iPhone 17 Pro</a><a href="#c-cars">${qi('car','#FF2D87')}Bugatti Tourbillon</a><a href="#m-gpus-63044">${qi('chip','#9BD400')}GeForce RTX 5080</a><a href="#m-smartwatches-46898">${qi('ph','#B84DFF')}Apple Watch Ultra 3</a><button data-ask="ноутбук легче 1,3 кг">${qi('chip','#2EE6FF')}Ноутбук легче 1,3 кг</button></div>
+   <div class="qs5"><a href="#m-phones-18233">${qi('ph','#2EE6FF')}iPhone 18 Pro Max</a><a href="#m-phones-18235">${qi('ph','#FF2D87')}iPhone Duo</a><a href="#m-gpus-63044">${qi('chip','#9BD400')}GeForce RTX 5080</a><a href="#m-smartwatches-46898">${qi('ph','#B84DFF')}Apple Watch Ultra 3</a><button data-ask="ноутбук легче 1,3 кг">${qi('chip','#2EE6FF')}Ноутбук легче 1,3 кг</button></div>
   </div>
   <div class="side5"><div class="stage5"><div class="grid5"></div><div class="ring5"></div><div class="glow5"></div>
    <a class="hit h-ph" href="#c-phones" aria-label="Смартфоны" style="--d:.15s;--z:1;--f:7s"><span class="fl"><img src="assets/hero/phone.webp" alt="Смартфон" width="494" height="900"><i class="sh" style="--m:url(assets/hero/phone.webp)"></i></span></a>
    <a class="hit h-gp" href="#m-gpus-63044" aria-label="GeForce RTX 5080" style="--d:.35s;--z:2;--f:6s"><span class="fl"><img src="assets/hero/gpu.webp" alt="Видеокарта GeForce RTX" width="760" height="588"><i class="sh" style="--m:url(assets/hero/gpu.webp)"></i></span></a>
    <a class="hit h-wt" href="#c-smartwatches" aria-label="Смарт-часы" style="--d:.5s;--z:2;--f:8s"><span class="fl"><img src="assets/hero/watch.webp" alt="Смарт-часы (иллюстрация)" width="520" height="555"><i class="sh" style="--m:url(assets/hero/watch.webp)"></i></span></a>
-   <a class="hit h-car" href="#c-cars" aria-label="Автомобили" style="--d:.7s;--z:3;--f:9s"><span class="fl"><img src="assets/hero/car.webp" alt="Спорткар (иллюстрация)" width="1400" height="769"><i class="sh" style="--m:url(assets/hero/car.webp)"></i></span><b class="flr"></b></a>
+   <a class="hit h-car" href="#c-cars" aria-label="Автомобили" style="--d:.7s;--z:3;--f:9s"><span class="fl"><img src="assets/hero/car.webp" alt="Спорткар (иллюстрация)" width="1400" height="658"><i class="sh" style="--m:url(assets/hero/car.webp)"></i></span><b class="flr"></b></a>
    <span class="ill5">Часы и автомобиль — иллюстрации</span></div>
-   <div class="chips5"><a class="ch5 a" href="#m-phones-18228"><small>ЭКРАН · IPHONE 17 PRO</small><b>6,27″ · 460 ppi</b></a><a class="ch5 b" href="#m-gpus-63044"><small>ВИДЕОПАМЯТЬ · RTX 5080</small><b>16 ГБ GDDR7</b></a><a class="ch5 c" href="#c-cars"><small>АВТО · С 2020 ГОДА</small><b>${fmtN((M.categories.find(c=>c.slug==='cars')||{}).models||0)} моделей</b></a></div>
+   <div class="chips5"><a class="ch5 a" href="#m-phones-18235"><small>НОВИНКА · IPHONE DUO</small><b>Складной · 7,6″</b></a><a class="ch5 b" href="#m-gpus-63044"><small>ВИДЕОПАМЯТЬ · RTX 5080</small><b>16 ГБ GDDR7</b></a><a class="ch5 c" href="#c-cars"><small>АВТО · С 2020 ГОДА</small><b>${fmtN((M.categories.find(c=>c.slug==='cars')||{}).models||0)} моделей</b></a></div>
   </div></div>
   <div class="stats5"><div><b>${fmtN(nModels)}</b><span>моделей техники</span></div><div><b>${fmtN(tt.brands)}</b><span>брендов</span></div><div><b>${fmtN(Object.keys(MD.ids).length)}</b><span>моделей с фото</span></div><div><b>${fmtN(tt.lines)}</b><span>линеек и поколений</span></div></div>
   </div>
   <div class="mq5" aria-label="Бренды и категории"><div class="r1">${r1}${r1}</div><div class="r2">${r2}${r2}</div></div></section>
+  <section class="now7" aria-label="Главное сейчас"><div class="in"><div class="nh7"><h2>Главное сейчас</h2><span class="mute">новинки и флагманы по дате выхода</span><a href="#news">Вся лента →</a></div><div class="nr7" id="now7"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Вся техника</h2><p class="lead">Выберите раздел — внутри модели с 2020 года, бренды, фильтры и сравнение.</p></div><a href="#brands">Все бренды →</a></div>
   <div class="hm6">${homeMosaic(M,fmtN,esc)}</div><p class="ill6">Картинки разделов — иллюстрации, созданные по фото реальной техники. Фото конкретных моделей — на их страницах.</p></div></section>
-  <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="mgrid" id="hfeed"></div></div></section>
+  <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="fl7" id="hfeed"></div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Что умеет Smartgesta</h2><p class="lead">Не магазин, а справочник с инструментами: найти, понять, сравнить и следить.</p></div></div>
   <div class="caps">${CAPS.filter(c=>!/источник/i.test(c.t)).map(c=>`<a class="cap" href="${c.h}"${c.ask?` data-ask="${esc(c.ask)}"`:''}><span class="capi">${c.i}</span><b>${c.t}</b><span>${c.d}</span><em>${c.s?'Скоро':'Попробовать →'}</em></a>`).join('')}</div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Новинки и флагманы</h2><p class="lead">Наведи на фото — листай ракурсы. Стрелки внизу карточки переключают поколения прямо на месте.</p></div></div>
@@ -406,10 +419,19 @@ function home(){
     const list=[...new Map([...withPh,...fresh].map(r=>[r[R.id],r])).values()].slice(0,16);
     $('#nrail').innerHTML=list.map(r=>mcard(c,r,C)).join('')};
   document.querySelectorAll('[data-nc]').forEach(b=>b.onclick=()=>nrail(b.dataset.nc));nrail(fcats[0]);
-  const ask=$('#askq');ask.oninput=()=>{const I=parseIntent(ask.value);const p=intentLabel(I);$('#intent').innerHTML=p.length?'Понял так: '+p.map(x=>`<b>${esc(x)}</b>`).join(' '):''};
+  const ask=$('#askq');ask.oninput=()=>{const I=parseIntent(ask.value);const p=intentLabel(I);$('#intent').innerHTML=p.length?'Понял так: '+p.map(x=>`<b>${esc(x)}</b>`).join(' '):'';if(ask.value.trim().length>=2&&!p.length){const v=ask.value;ask.value='';$('#intent').innerHTML='';openPal(v)}};
   $('#askf').onsubmit=e=>{e.preventDefault();const I=parseIntent(ask.value);if(I.cat){presetFromIntent(I);location.hash='#c-'+I.cat}else openPal(ask.value)};
   lineDemo();
-  (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);const el=$('#hfeed');if(!el)return;el.innerHTML=FEED.filter(f=>hasPh(f.i)).concat(FEED.filter(f=>!hasPh(f.i))).slice(0,8).map(f=>`<a class="fi" style="grid-template-columns:minmax(0,1fr);margin:0" href="${href(f.c,f.i)}"><div class="fp" style="min-height:180px">${hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<div class="poster neoph">${neo(f.c)}</div>`}</div><div class="fb2" style="padding:0 16px 16px"><span class="k">${new Date(f.d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'})} · ${esc(cname(f.c))}</span><h3>${esc(f.b)} ${esc(f.n)}</h3><div class="sp">${f.s.slice(0,3).map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></a>`).join('')})();
+  (async()=>{FEED=FEED||await getJSON('data/feed.json').catch(()=>[]);
+   const dt=d=>new Date(d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'short',year:'numeric'});
+   const ph=f=>hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<span class="neoph">${neo(f.c)}</span>`;
+   const card=f=>`<a class="n7" href="${href(f.c,f.i)}"><span class="p7">${ph(f)}</span><span class="t7"><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>${esc(f.b)} ${esc(f.n)}</b><i>${f.s.slice(0,2).map(esc).join(' · ')}</i></span></a>`;
+   const n=$('#now7');if(n){const CP={phones:5,tablets:3,smartwatches:3,laptops:4,gpus:4,cars:4,motorcycles:2,cameras:2,drones:2,headphones:1,monitors:1,'mobile-chips':1,aircraft:2,helicopters:2};
+    const BIG=new Set(['Apple','Samsung','Google','Xiaomi','Huawei','OnePlus','Sony','NVIDIA','AMD','Intel','Tesla','BMW','Porsche','Ferrari','Lamborghini','Mercedes-Benz','Toyota','BYD','DJI','Canon','Nikon','Garmin','Microsoft','ASUS','Lenovo','Dell','HP','Honor','OPPO','vivo','Nothing','Ducati','Airbus','Boeing']);
+    const now=Date.now(),sc=f=>(CP[f.c]||0)*2+(BIG.has(f.b)?6:0)+(hasPh(f.i)?2:0)-Math.max(0,(now-Date.parse(f.d))/864e5-30)/30;
+    const top=FEED.filter(f=>CP[f.c]).map(f=>[sc(f),f]).sort((a,b)=>b[0]-a[0]).slice(0,12).map(x=>x[1]).sort((a,b)=>b.d.localeCompare(a.d));
+    n.innerHTML=top.map(card).join('')}
+   const el=$('#hfeed');if(el){el.innerHTML=FEED.slice(0,12).map(card).join('')}})();
 }
 const CUT={phones:'iphone17pro',cars:'temerario',motorcycles:'ducati899',gpus:'rtx50',smartwatches:'watchultra3',cpus:'threadripper','mobile-chips':'applem4',pdas:'treo'};
 const TOPB=['Apple','Samsung','Google','Xiaomi','Huawei','HONOR','OnePlus','OPPO','vivo','Sony','Nokia','Motorola','BlackBerry','Vertu','Nothing','Asus','Lenovo','Dell','HP','NVIDIA','AMD','Intel','Toyota','BMW','Mercedes-Benz','Tesla','Porsche','Ferrari','Lamborghini','Volkswagen','Honda','Ducati','Yamaha','Kawasaki','Boeing','Airbus','DJI','Caterpillar'];
@@ -840,7 +862,7 @@ function forumView(){
   <div class="glass fbox"><h3>Файлы</h3><p>Писать и читать может каждый. Прикреплять и открывать файлы (фото, сметы, мануалы, прошивки) — по подписке <a href="#pro">Smartgesta Pro</a>.</p></div></aside></div></div></section>`;
 }
 
-async function route(){if(document.startViewTransition&&!route._busy){route._busy=1;try{await document.startViewTransition(()=>route2()).updateCallbackDone}finally{route._busy=0}}else await route2()}
+async function route(){await route2()}  /* без View Transitions: они замораживали страницу, пока грузятся данные */
 async function route2(){
   const h=location.hash.slice(1)||'home';megaOpen(false);
   document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',h===a.dataset.nav||(a.dataset.nav==='finder'&&h.startsWith('f-'))));
@@ -912,5 +934,9 @@ function homeMosaic(M,fmtN,esc){
  return HM.map(([title,items])=>{const tot=items.reduce((s,it)=>s+cnt(it[0]),0);
   return `<div class="hw6"><h3>${esc(title)}<small>${tot?fmtN(tot)+' '+plural(tot,'модель','модели','моделей'):''}</small></h3><div class="hg6">${items.map(([slug,name,r,sub])=>{const n=cnt(slug);const href=slug==='industrial'?'#w-industrial':'#c-'+slug;
    const tb=sub||(M.topBrands[slug]||[]).slice(0,3).map(b=>b[0]).join(', ');
-   return `<a class="ht6 r-${r}${n?'':' soon'}" href="${href}"><img src="assets/home/${slug}.webp" alt="${esc(name)}" decoding="async"><span class="tx"><b>${esc(name)}</b><em>${n?fmtN(n)+' '+plural(n,'модель','модели','моделей'):'Скоро'}</em>${tb?`<i>${esc(tb)}</i>`:''}</span></a>`}).join('')}</div></div>`}).join('')}
+   return `<a class="ht6 r-${r}${n?'':' soon'}" href="${href}"><img src="assets/home/${slug}.webp" alt="${esc(name)}" loading="lazy" decoding="async"><span class="tx"><b>${esc(name)}</b><em>${n?fmtN(n)+' '+plural(n,'модель','модели','моделей'):'Скоро'}</em>${tb?`<i>${esc(tb)}</i>`:''}</span></a>`}).join('')}</div></div>`}).join('')}
 function plural(n,a,b,c){n=Math.abs(n)%100;const n1=n%10;if(n>10&&n<20)return c;if(n1>1&&n1<5)return b;if(n1===1)return a;return c}
+
+/* Скорость: анимации первого экрана работают, только пока он виден */
+(()=>{const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));
+ new MutationObserver(()=>{const h=document.querySelector('.hero5:not([data-io])');if(h){h.dataset.io=1;io.observe(h)}}).observe(document.getElementById('app'),{childList:true})})();

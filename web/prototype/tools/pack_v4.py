@@ -1,3 +1,4 @@
+import re
 """Сборка данных прототипа 3.0: сжатые данные (.txt = base64(gzip(json))) + фото (атласы карточек и полные снимки).
 
 python pack_v3.py <json_dir(v2/data)> <media_dir(ветка media)> <out_dir(v3/data)>
@@ -39,6 +40,8 @@ for media in medias:
     if os.path.exists(f"{media}/media.json"):
         for k0, v in json.load(open(f"{media}/media.json")).items():
             k = merged.get(k0, k0)
+            _y = [int(y) for y in re.findall(r"\b(19[5-9]\d|20[01]\d)\b", (v.get("desc") or "") + " " + (v.get("label") or ""))]
+            if _y or re.search(r"\b(1st|2nd|3rd|[4-9]th) generation\b", v.get("label") or "", re.I): continue  # фото старой модели — не показываем
             if k not in md or len(v["images"]) > len(md[k]["images"]): md[k] = v; mdir[k] = media; msrc[k] = k0
 in_export = set()
 for f in os.listdir(f"{src}/c"):

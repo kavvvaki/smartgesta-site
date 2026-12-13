@@ -750,3 +750,38 @@ aside.flt .ftg{display:none;width:100%;justify-content:center;min-height:46px;bo
 .ht6[href="#c-robots"] img{object-position:50% 0}
 .ht6[href="#c-headphones"] img,.ht6[href="#c-phones"] img{object-position:50% 30%}
 @media(max-width:900px){.ht6[href="#c-robots"]{grid-row:span 4}.ht6[href="#c-robots"] img{object-fit:cover;object-position:50% 8%}}
+
+/* ===== «Главное сейчас» — полоса сразу под первым экраном ===== */
+.now7{padding:6px 0 8px}
+.nh7{display:flex;align-items:baseline;gap:14px;margin:0 0 12px}.nh7 h2{margin:0;font-size:clamp(20px,2vw,26px);letter-spacing:-.02em}
+.nh7 .mute{font-size:13px;color:var(--mute)}.nh7 a{margin-left:auto;font-weight:600;color:var(--cy);text-decoration:none;white-space:nowrap}
+.nr7{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,300px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;scrollbar-width:thin}
+.n7{scroll-snap-align:start;display:flex;gap:12px;align-items:center;padding:10px;border-radius:16px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:border-color .2s,transform .2s}
+.n7:hover{border-color:color-mix(in srgb,var(--cy) 55%,transparent);transform:translateY(-2px)}
+.p7{flex:0 0 72px;height:72px;border-radius:12px;overflow:hidden;background:#0b0e16;display:grid;place-items:center}
+.p7 img{width:100%;height:100%;object-fit:cover}.p7 .neoph svg{width:44px;height:44px}
+.t7{display:flex;flex-direction:column;gap:2px;min-width:0}
+.t7 small{font:500 11.5px 'JetBrains Mono',monospace;color:var(--mute)}
+.t7 b{font-size:15px;line-height:1.2;font-weight:700;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.t7 i{font-style:normal;font-size:12.5px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* лента новинок внизу — компактный список в 3 колонки */
+.fl7{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:1100px){.fl7{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.fl7{grid-template-columns:minmax(0,1fr)}.nr7{grid-auto-columns:82%}}
+/* поезда: видно верх состава */
+.ht6[href="#c-rail"] img{object-position:50% 0}
+@media(max-width:900px){.ht6[href="#c-rail"] img{object-position:50% 50%}}
+/* подвал */
+.foot .fg7{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.4fr;gap:28px}
+.foot .flogo{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.foot .flogo img{border-radius:10px;flex:0 0 auto}
+.foot nav{display:flex;flex-direction:column;gap:8px}.foot nav h3,.foot .fb7 h3{margin:0 0 4px}
+.foot .lic{font-size:13px;line-height:1.5;color:var(--mute);margin:8px 0 0}
+.fsrch{margin-top:14px;min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;cursor:pointer}
+.fbot7{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between;font-size:13px;color:var(--mute);border-top:1px solid var(--line);margin-top:28px;padding-top:18px}
+@media(max-width:900px){.foot .fg7{grid-template-columns:1fr 1fr}.foot .fb7{grid-column:1/-1}}
+@media(max-width:520px){.foot .fg7{grid-template-columns:1fr}}
+/* скорость: ниже первого экрана рисуем по мере прокрутки; анимации героя стоят, когда его не видно */
+.sec,.now7,.foot{content-visibility:auto;contain-intrinsic-size:auto 800px}
+.hero5.off *{animation-play-state:paused!important}
+@media(max-width:900px),(prefers-reduced-motion:reduce){.ch5,.n7,.bw,.fi,.card,.mc{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}}
