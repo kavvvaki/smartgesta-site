@@ -406,6 +406,11 @@ function home(){
   </div>
   <div class="mq5" aria-label="Бренды и категории"><div class="r1">${r1}<span aria-hidden="true">${r1}</span></div><div class="r2">${r2}<span aria-hidden="true">${r2}</span></div></div></section>
   <section class="now7" aria-label="Главное сейчас"><div class="in"><div class="nh7"><h2>Главное сейчас</h2><span class="mute">новинки и флагманы по дате выхода</span><a href="#news">Вся лента →</a></div><div class="nr7" id="now7"></div></div></section>
+  <section class="hub8" aria-label="Новости, статьи и форум"><div class="in"><div class="hg8">
+   <div class="hc8"><div class="hh8"><h3>Новости</h3><a href="#news">Все →</a></div><div id="hubN"></div></div>
+   <div class="hc8"><div class="hh8"><h3>Статьи и советы</h3><a href="#tips">Все →</a></div>${TIPS.slice(0,4).map(t=>`<a class="hr8" href="#tips"><i style="background:${t.c}"></i><span><small>${esc(t.tag)} · ${esc(t.d)}</small><b>${esc(t.t)}</b></span></a>`).join('')}</div>
+   <div class="hc8"><div class="hh8"><h3>Форум <em class="demo8">DEMO</em></h3><a href="#forum">Все →</a></div>${FTH.slice(0,4).map(t=>`<a class="hr8" href="#forum"><i style="background:#7b5cff"></i><span><small>${esc(t.s)} · ${t.r} ответов</small><b>${esc(t.t)}</b></span></a>`).join('')}</div>
+  </div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Вся техника</h2><p class="lead">Выберите раздел — внутри модели с 2020 года, бренды, фильтры и сравнение.</p></div><a href="#brands">Все бренды →</a></div>
   <div class="hm6">${homeMosaic(M,fmtN,esc)}</div><p class="ill6">Картинки разделов — иллюстрации, созданные по фото реальной техники. Фото конкретных моделей — на их страницах.</p></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Лента новинок</h2><p class="lead">Что вышло недавно — по дням.</p></div><a href="#news">Вся лента →</a></div><div class="fl7" id="hfeed"></div></div></section>
@@ -431,6 +436,7 @@ function home(){
    const dt=d=>new Date(d+'T12:00:00').toLocaleDateString('ru-RU',{day:'numeric',month:'short',year:'numeric'});
    const ph=f=>hasPh(f.i)?`<img data-ci="${f.i}" alt="">`:`<span class="neoph">${neo(f.c)}</span>`;
    const card=f=>`<a class="n7" href="${href(f.c,f.i)}"><span class="p7">${ph(f)}</span><span class="t7"><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>${esc(f.b)} ${esc(f.n)}</b><i>${f.s.slice(0,2).map(esc).join(' · ')}</i></span></a>`;
+   const hn=$('#hubN');if(hn)hn.innerHTML=FEED.slice(0,4).map(f=>`<a class="hr8" href="${href(f.c,f.i)}"><i style="background:#2ee6ff"></i><span><small>${dt(f.d)} · ${esc(cname(f.c))}</small><b>Вышел ${esc(f.b)} ${esc(f.n)}</b></span></a>`).join('');
    const n=$('#now7');if(n){const CP={phones:5,tablets:3,smartwatches:3,laptops:4,gpus:4,cars:4,motorcycles:2,cameras:2,drones:2,headphones:1,monitors:1,'mobile-chips':1,aircraft:2,helicopters:2};
     const BIG=new Set(['Apple','Samsung','Google','Xiaomi','Huawei','OnePlus','Sony','NVIDIA','AMD','Intel','Tesla','BMW','Porsche','Ferrari','Lamborghini','Mercedes-Benz','Toyota','BYD','DJI','Canon','Nikon','Garmin','Microsoft','ASUS','Lenovo','Dell','HP','Honor','OPPO','vivo','Nothing','Ducati','Airbus','Boeing']);
     const now=Date.now(),sc=f=>(CP[f.c]||0)*2+(BIG.has(f.b)?6:0)+(hasPh(f.i)?2:0)-Math.max(0,(now-Date.parse(f.d))/864e5-30)/30;
@@ -898,7 +904,7 @@ function initLang(){
 }
 function initMode(){
   const d=document.documentElement,b=$('#modeBtn'),m=$('#mmenu');if(!b)return;
-  const mark=()=>m.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x.dataset.themeSet===d.dataset.theme||x.dataset.fxSet===d.dataset.fx));
+  const mark=()=>m.querySelectorAll('button').forEach(x=>{const on=x.dataset.themeSet?x.dataset.themeSet===d.dataset.theme:x.dataset.fxSet===d.dataset.fx;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});mark();
   b.onclick=e=>{e.stopPropagation();m.hidden=!m.hidden;b.setAttribute('aria-expanded',!m.hidden);mark()};
   m.onclick=e=>{const x=e.target.closest('button');if(!x)return;if(x.dataset.themeSet){d.dataset.theme=x.dataset.themeSet;store.set('sg-theme',d.dataset.theme)}if(x.dataset.fxSet){d.dataset.fx=x.dataset.fxSet;store.set('sg-fx',d.dataset.fx)}mark()};
   document.addEventListener('click',e=>{if(!m.hidden&&!e.target.closest('.mode')){m.hidden=true;b.setAttribute('aria-expanded',false)}});
@@ -945,3 +951,20 @@ function plural(n,a,b,c){n=Math.abs(n)%100;const n1=n%10;if(n>10&&n<20)return c;
 /* Скорость: анимации первого экрана работают, только пока он виден */
 (()=>{const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('off',!e.isIntersecting)));
  new MutationObserver(()=>{const h=document.querySelector('.hero5:not([data-io])');if(h){h.dataset.io=1;io.observe(h)}}).observe(document.getElementById('app'),{childList:true})})();
+
+/* ===== Полоса категорий: то, что не влезло, — в «Ещё»; колесо мыши листает вбок ===== */
+(()=>{const nav=document.querySelector('.chips8'),more=document.querySelector('.more8');if(!nav||!more)return;
+ const btn=more.querySelector('.mbtn8'),list=more.querySelector('.mlist8');const all=[...nav.children];
+ function fit(){all.forEach(c=>{c.hidden=false;nav.appendChild(c)});list.innerHTML='';if(innerWidth<=900){more.hidden=true;return}
+  const max=nav.parentElement.clientWidth-more.offsetWidth-24;let w=0,over=[];
+  all.forEach(c=>{w+=c.offsetWidth+8;if(w>max&&!c.classList.contains('all'))over.push(c)});
+  over.forEach(c=>{c.hidden=true;const a=c.cloneNode(true);a.hidden=false;a.classList.add('mi8');list.appendChild(a)});more.hidden=!over.length}
+ btn.onclick=e=>{e.stopPropagation();list.hidden=!list.hidden;btn.setAttribute('aria-expanded',!list.hidden)};
+ document.addEventListener('click',e=>{if(!e.target.closest('.more8')){list.hidden=true;btn.setAttribute('aria-expanded',false)}});
+ nav.addEventListener('wheel',e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)&&nav.scrollWidth>nav.clientWidth){nav.scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
+ let t;addEventListener('resize',()=>{clearTimeout(t);t=setTimeout(fit,150)});document.fonts?.ready.then(fit);fit()})();
+/* ===== Плашка Pro: появляется через 3 с, закрывается и не мешает ===== */
+(()=>{const p=document.getElementById('pro8');if(!p)return;let off=false;try{off=sessionStorage.getItem('sg-pro8')==='0'||localStorage.getItem('sg-pro')}catch(e){}
+ if(off)return;setTimeout(()=>{if(!/^#pro/.test(location.hash))p.hidden=false},3000);
+ p.querySelector('.x8').onclick=()=>{p.hidden=true;try{sessionStorage.setItem('sg-pro8','0')}catch(e){}};
+ addEventListener('hashchange',()=>{if(/^#pro/.test(location.hash))p.hidden=true})})();

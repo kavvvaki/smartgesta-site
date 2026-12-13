@@ -843,3 +843,76 @@ i.nt,span.nt{color:var(--mute);font-style:normal}
 .tn8>a[data-nav=home] span,.tn8>a[data-nav=news] span,.tn8>a[data-nav=finder] span,.tn8>a[data-nav=about] span{display:none}
 @media(min-width:1600px){.tn8>a[data-nav=news] span,.tn8>a[data-nav=about] span{display:inline}}
 .tp8 .searchbtn{flex:0 1 210px}.tn8>a,.tn8>.worldsbtn{padding:0 10px}
+
+/* ===== Скорость прокрутки: фон без живого размытия, шапка без размытия ===== */
+.fx .aur{animation:none!important;filter:none!important;left:0;top:0;width:100%;height:100%;
+ background:radial-gradient(60% 50% at 15% 0%,rgba(10,61,255,.35),transparent 70%),radial-gradient(50% 45% at 90% 10%,rgba(123,45,255,.32),transparent 70%),radial-gradient(45% 40% at 70% 95%,rgba(255,45,135,.16),transparent 70%)!important}
+.fx .dots{display:none}
+.tp8 .in.r1,.tp8 .in.r2{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:rgba(13,14,30,.94)!important}
+.c3,.n7,.fi,.st,.stile,.plan,.ft,.tip{box-shadow:inset 0 1px 0 rgba(255,255,255,.06)!important}
+.c3:hover,.n7:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 0 0 1px rgba(123,92,255,.35)!important}
+.mq5 .r1,.mq5 .r2{will-change:transform}
+
+/* ===== Навигация: подписи у всех пунктов; поиск — компактная кнопка ===== */
+.tn8>a span,.tn8>.worldsbtn span{display:inline!important}
+.tp8 .searchbtn{flex:0 0 auto;min-width:0;width:auto;padding:0 14px}
+.tp8 .searchbtn kbd{display:none}
+@media(max-width:1180px){.tn8>a,.tn8>.worldsbtn{flex-direction:column;gap:2px;height:52px;padding:4px 8px;font-size:11px}.tn8>.worldsbtn svg:last-child{display:none}.tn8 .n{position:absolute!important;top:2px;right:0}}
+@media(max-width:900px){.tn8{justify-content:space-between}.tn8>a,.tn8>.worldsbtn{flex:1 1 0!important;padding:4px 2px;font-size:10.5px}.tn8>a.on::after{display:none}}
+
+/* ===== «Ещё» в полосе категорий ===== */
+.tp8 .in.r2{display:flex;align-items:center;gap:8px}.chips8{flex:1 1 auto;min-width:0}
+.more8{position:relative;flex:0 0 auto}.more8[hidden]{display:none}
+.mlist8{position:absolute;right:0;top:50px;z-index:80;min-width:220px;padding:8px;border-radius:16px;background:#12142b;border:1px solid rgba(140,150,255,.25);box-shadow:0 20px 50px rgba(0,0,0,.5);display:flex;flex-direction:column;gap:4px}
+.mlist8[hidden]{display:none}.mlist8 .ch8{width:100%;justify-content:flex-start;border-color:transparent}
+@media(max-width:900px){.more8{display:none}}
+
+/* ===== Меню оформления: два переключателя, поверх всего ===== */
+.tp8 .in.r1{position:relative;z-index:30}.tp8 .in.r2{position:relative;z-index:20}
+.mm8{width:280px;gap:10px;padding:14px;z-index:200;top:50px}
+.mm8 .mg small{display:block;padding:0 2px 6px}
+.seg8{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:12px;background:rgba(127,127,160,.14)}
+.seg8 button{justify-content:center;min-height:38px;border-radius:9px;font-weight:600}
+.seg8 button.on{background:linear-gradient(100deg,#7b5cff,#3b6bff);color:#fff}.seg8 button.on::after{content:none!important}
+
+/* ===== Светлая тема: шапка и поля читаемы ===== */
+:root[data-theme=dim] .tp8 .in.r1,:root[data-theme=dim] .tp8 .in.r2{background:rgba(248,249,253,.97)!important;border-color:rgba(60,70,140,.14)!important}
+:root[data-theme=dim] .tn8>a,:root[data-theme=dim] .tn8>.worldsbtn,:root[data-theme=dim] .ch8{color:#272c48}
+:root[data-theme=dim] .ch8{background:#fff;border-color:rgba(60,70,140,.16)}
+:root[data-theme=dim] .ch8.all{color:#fff}
+:root[data-theme=dim] .tools8 select,:root[data-theme=dim] .tp8 .searchbtn{background-color:#fff;color:#272c48;border-color:rgba(60,70,140,.2)}
+:root[data-theme=dim] .tools8 select option{background:#fff;color:#272c48}
+:root[data-theme=dim] .mlist8{background:#fff}
+
+/* ===== Новости · Статьи · Форум на главной ===== */
+.hub8{padding:18px 0 6px}
+.hg8{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.hc8{padding:16px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.05),rgba(255,255,255,.015));border:1px solid rgba(140,150,255,.16)}
+.hh8{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}.hh8 h3{margin:0;font-size:19px}.hh8 a{color:var(--cy);text-decoration:none;font-weight:600;font-size:14px}
+.demo8{font-style:normal;font:600 10px 'JetBrains Mono',monospace;color:#ffd27a;border:1px solid #ffd27a66;border-radius:6px;padding:1px 5px;vertical-align:middle}
+.hr8{display:flex;gap:10px;align-items:flex-start;padding:9px 6px;border-radius:12px;text-decoration:none;color:var(--ink)}
+.hr8:hover{background:rgba(255,255,255,.05)}
+.hr8 i{flex:0 0 8px;height:8px;border-radius:50%;margin-top:7px}
+.hr8 span{display:flex;flex-direction:column;gap:2px;min-width:0}.hr8 small{font-size:12px;color:var(--mute)}.hr8 b{font-size:14.5px;line-height:1.3;font-weight:600}
+@media(max-width:1000px){.hg8{grid-template-columns:minmax(0,1fr)}}
+
+/* ===== Плашка Pro ===== */
+.pro8{position:fixed;right:18px;bottom:18px;z-index:90;max-width:300px;border-radius:18px;padding:2px;background:linear-gradient(120deg,#7b5cff,#2ee6ff);box-shadow:0 18px 50px rgba(40,30,120,.45);animation:pin8 .5s cubic-bezier(.2,.8,.2,1)}
+.pro8[hidden]{display:none}
+.pro8 a{display:flex;flex-direction:column;gap:3px;padding:14px 40px 14px 16px;border-radius:16px;background:#11132a;color:#fff;text-decoration:none}
+.pro8 b{font-size:16px}.pro8 span{font-size:13px;color:#b9bde0}.pro8 em{font-style:normal;font-weight:700;color:#2ee6ff;margin-top:4px}
+.pro8 .x8{position:absolute;right:8px;top:8px;width:28px;height:28px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font-size:18px;line-height:1;cursor:pointer}
+@keyframes pin8{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@media(max-width:640px){.pro8{left:12px;right:12px;bottom:12px;max-width:none}}
+:root[data-fx=off] .pro8{animation:none}
+.tp8 .in.r2{display:flex!important;flex-wrap:nowrap!important;grid-template-columns:none!important}
+.chips8{flex:1 1 0!important;width:auto!important}
+:root[data-theme=dim] .ch8.all{background:linear-gradient(100deg,#7b5cff,#3b6bff 55%,#2ee6ff)!important;color:#fff;border:0}
+.ch8[hidden]{display:none!important}
+@media(max-width:1500px){.tn8>a[data-nav=about]{display:none!important}}
+@media(max-width:1300px){.tn8>a,.tn8>.worldsbtn{padding:0 7px;font-size:14px}.tp8 .searchbtn span{display:none}}
+@media(max-width:900px){.tp8 .searchbtn span{display:inline}.tp8 .searchbtn{justify-content:flex-start}
+ .tn8>a,.tn8>.worldsbtn{font-size:10px!important;position:relative}.tn8 .n{position:absolute!important;top:0;right:12%;min-width:15px;height:15px;font-size:9.5px}
+ .tn8>a span,.tn8>.worldsbtn span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+.sx8{display:none}@media(max-width:900px){.sx8{display:inline}}
+@media(max-width:900px){.tp8 .searchbtn{flex:1 1 100%!important;width:100%!important}}
