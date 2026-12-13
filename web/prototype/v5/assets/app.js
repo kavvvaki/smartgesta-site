@@ -487,7 +487,7 @@ async function catView(cat){
   const cm=catM(cat);if(!cm||!cm.models){return emptyCat(cat)}
   app.innerHTML=`<section class="load"><div class="in">Загружаем все ${fmtN(cm.models)} моделей категории…</div></section>`;
   const C=await getCat(cat);
-  if(!F||F.cat!==cat)F={cat,brands:new Set(),rng:{},year:[null,null],facet:null,ok:cm.ready>0,sort:'photo',q:'',lim:48,view:'grid'};
+  if(!F||F.cat!==cat)F={cat,brands:new Set(),rng:{},year:[null,null],facet:null,ok:cm.ready>cm.models*0.5,sort:'photo',q:'',lim:48,view:'grid'};
   const defs=M.specs[cat]||[],ndefs=C.nums.map(k=>defs.find(d=>d.key===k));
   const bc=new Map();C.rows.forEach(r=>bc.set(r[R.b],(bc.get(r[R.b])||0)+1));const brands=[...bc].sort((a,b)=>b[1]-a[1]);
   const fc=new Map();C.rows.forEach(r=>r[R.f]&&fc.set(r[R.f],(fc.get(r[R.f])||0)+1));

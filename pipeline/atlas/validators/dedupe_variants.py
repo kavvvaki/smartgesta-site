@@ -7,7 +7,7 @@ from atlas.normalize import slugify
 DB = "postgresql://atlas:atlas@localhost:5432/atlas"
 CODE = r"[A-Z]{1,4}-?[A-Z]?[0-9]{3,}[0-9A-Z/-]*"
 TAIL = re.compile(r"^(?P<base>.+?)(?:\s+" + CODE + r")+$")          # «iPhone 8 Plus A1864», «LG G5 H831»
-HEAD = re.compile(r"^" + CODE + r"\s+(?P<base>.+)$")                 # «SM-A716U Galaxy A71 5G»
+HEAD = re.compile(r"^(?:[A-Z]{2,4}-[A-Z]?[0-9]{3,}[0-9A-Z/-]*|LM[A-Z0-9]{5,}|[A-Z]{1,2}[0-9]{4,}[A-Z]?)\s+(?P<base>[A-Za-z][^/]*\S\s+\S.*)$")  # «SM-A716U Galaxy A71 5G», «LMG710EM G7 ThinQ»
 NET5G = re.compile(r"^(?P<base>.+?)\s+5G$")                          # только для марок, где «5G» — не отдельная модель
 BRANDS_5G_SAME = {"apple", "google"}
 def base_of(name, brand):
@@ -16,7 +16,7 @@ def base_of(name, brand):
     if m: n = m.group("base"); out.append(n)
     m = TAIL.match(n)
     if m and (re.search(r"\d", m.group("base")) or len(m.group("base").split()) >= 2): n = m.group("base").strip(); out.append(n)
-    if brand.lower() in BRANDS_5G_SAME:
+    if brand.lower() in BRANDS_5G_SAME or out:   # с кодом модели «5G» — тот же аппарат
         m = NET5G.match(n)
         if m: n = m.group("base"); out.append(n)
     return out[::-1]   # от самой короткой базы к длинной
@@ -47,6 +47,27 @@ def main():
         cur.execute("insert into variant(model_id,slug,name) select %s,%s,%s where not exists(select 1 from variant where model_id=%s and slug=%s)",
                     (tid, vs, n, tid, vs))
         merge(mid, tid, f"вариант «{n}» → «{base}»")
+    # 1б) модели только с кодом в начале («SM-S948W Galaxy S26 Ultra 5G»), без базовой: одна становится базовой с чистым названием,
+    #     остальные с тем же названием сливаются в неё
+    rows2 = cur.execute("""select m.id,m.category_id,m.brand_id,m.name from model m where m.status not in ('merged','rejected') and m.category_id = any(%s)""",
+                        ([cat[c] for c in ('phones','tablets','smartwatches') if c in cat],)).fetchall()
+    names = {(c, b, n.strip().lower()) for _, c, b, n in rows2}
+    grp = collections.defaultdict(list)
+    for mid, c, b, n in rows2:
+        m = HEAD.match(n.strip())
+        if m:
+            clean = re.sub(r"\s+5G$", "", m.group("base").strip())
+            if (c, b, clean.lower()) not in names: grp[(c, b, clean)].append((mid, n))
+    for (c, b, clean), lst in grp.items():
+        lst.sort(); keep = lst[0][0]
+        cur.execute("update model set name=%s where id=%s", (clean, keep))
+        cur.execute("insert into audit_log(actor,action,entity,entity_id,old,new) values('validator','rename','model',%s,%s,%s)",
+                    (keep, json.dumps({"name": lst[0][1]}), json.dumps({"name": clean, "why": "код модели вынесен в модификации"})))
+        st["renamed"] += 1
+        for mid, n in lst:
+            vs = slugify(n) or "v"
+            cur.execute("insert into variant(model_id,slug,name) select %s,%s,%s where not exists(select 1 from variant where model_id=%s and slug=%s)", (keep, vs, n, keep, vs))
+            if mid != keep: merge(mid, keep, f"вариант «{n}» → «{clean}»")
     # 2) iPad в телефонах → планшеты
     if 'tablets' in cat:
         for mid, c, b, n, y, bn in rows:

@@ -7,7 +7,9 @@ from atlas.importers.wd_catalog import norm, bkey
 DB = "postgresql://atlas:atlas@localhost:5432/atlas"
 CAT = {"Motorcycle": "motorcycles", "Truck": "trucks", "Bus": "buses", "Passenger Car": "cars", "Multipurpose Passenger Vehicle (MPV)": "cars"}
 def main(path):
-    items = json.load(open(path))["items"]
+    D = json.load(open(path)); prev = set(D.get("prev", []))
+    # модель уже продавалась до MIN_YEAR — это не новинка 2020+, пропускаем
+    items = [i for i in D["items"] if f"{i['type']}|{i['make_id']}|{i['model_id']}" not in prev]
     per_make = collections.Counter((i["type"], i["make"]) for i in items)
     db = psycopg.connect(DB); cur = db.cursor()
     cur.execute("insert into source(code,name,url,kind,license_code,trust) values('nhtsa-vpic','NHTSA vPIC','https://vpic.nhtsa.dot.gov','api','US-PD','B') on conflict (code) do nothing")

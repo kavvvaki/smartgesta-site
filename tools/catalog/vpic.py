@@ -17,18 +17,21 @@ def get(path):
 out = sys.argv[1] if len(sys.argv) > 1 else "out/vpic.json"
 os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
 items, seen = [], set()
+from concurrent.futures import ThreadPoolExecutor
+def job(args):
+    t, mid, mk, y = args
+    return t, mid, mk, y, get(f"GetModelsForMakeIdYear/makeId/{mid}/modelyear/{y}/vehicletype/{t}")
 for t in TYPES:
     makes = get(f"GetMakesForVehicleType/{t}") or []
     print(t, "марок:", len(makes), flush=True)
-    for m in makes:
-        mid, mk = m.get("MakeId"), (m.get("MakeName") or "").strip()
-        for y in range(MIN_YEAR, MAX_YEAR + 1):
-            res = get(f"GetModelsForMakeIdYear/makeId/{mid}/modelyear/{y}/vehicletype/{t}")
+    tasks = [(t, m.get("MakeId"), (m.get("MakeName") or "").strip(), y) for m in makes for y in range(MIN_YEAR, MAX_YEAR + 1)]
+    with ThreadPoolExecutor(int(os.environ.get("THREADS", "8"))) as ex:
+        for n, (t_, mid, mk, y, res) in enumerate(ex.map(job, tasks)):
             for r in res or []:
-                k = (t, mid, r.get("Model_ID"))
+                k = (t_, mid, r.get("Model_ID"))
                 if k in seen: continue
                 seen.add(k)
-                items.append(dict(type=t, make=mk, make_id=mid, model=(r.get("Model_Name") or "").strip(), model_id=r.get("Model_ID"), year=y))
-            time.sleep(0.15)
+                items.append(dict(type=t_, make=mk, make_id=mid, model=(r.get("Model_Name") or "").strip(), model_id=r.get("Model_ID"), year=y))
+            if n % 2000 == 0: print(t, n, len(tasks), len(items), flush=True)
     json.dump({"items": items}, open(out, "w"), ensure_ascii=False)
 print("моделей:", len(items))
