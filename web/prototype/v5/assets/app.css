@@ -600,3 +600,9 @@ html,body{overflow-x:clip}.hero5{overflow-x:clip}
 .p5st .pod{position:absolute;left:8%;right:8%;bottom:0;height:16%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--a) 70%,#fff 10%),transparent);opacity:.55;filter:blur(6px)}
 .p5n{position:absolute;right:12px;bottom:8px;font-size:10px;color:#ffffff99}
 @media(max-width:600px){.poster5{aspect-ratio:3/4}.p5t{max-width:90%}.p5st{left:20%;right:-4%;width:auto;top:26%;bottom:24%}.p5s{flex-direction:row;flex-wrap:wrap;max-width:92%;bottom:4%;gap:8px}.p5s li{width:calc(50% - 4px)}}
+/* карточки: пропорции по категориям, заглушки без фото */
+.c3[data-cat=phones] .c3ph,.c3[data-cat=tablets] .c3ph,.c3[data-cat=smartwatches] .c3ph,.c3[data-cat=pdas] .c3ph,.c3[data-cat=e-readers] .c3ph,.c3[data-cat=fitness-trackers] .c3ph{aspect-ratio:4/5}
+.c3[data-cat=cars] .c3ph,.c3[data-cat=motorcycles] .c3ph,.c3[data-cat=trucks] .c3ph,.c3[data-cat=buses] .c3ph,.c3[data-cat=vans] .c3ph,.c3[data-cat=rail] .c3ph,.c3[data-cat=aircraft] .c3ph,.c3[data-cat=helicopters] .c3ph,.c3[data-cat=ships] .c3ph,.c3[data-cat=boats-yachts] .c3ph,.c3[data-cat=mopeds-scooters] .c3ph,.c3[data-cat=tractors] .c3ph{aspect-ratio:16/10}
+.poster.p5x{background:radial-gradient(80% 80% at 75% 70%,hsl(var(--h) 70% 45% / .45),transparent 65%),linear-gradient(160deg,#0D1120,#05060C)}
+.poster.p5x .pgl{position:absolute;right:-6%;bottom:-6%;width:72%;opacity:.28}.poster.p5x .pgl svg{width:100%;height:auto}
+.poster.p5x .pb{font-family:Geologica,sans-serif;opacity:.14;font-weight:800}

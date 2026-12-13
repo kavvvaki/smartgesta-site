@@ -149,7 +149,7 @@ function mcard(cat,row,C,from){
   const delta=x=>{if(!fromRow)return'';const pv=fromRow[R.N+x.j];if(typeof pv!=='number'||pv===x.v)return'';const df=x.v-pv,good=LOWER.has(x.k)?df<0:df>0;return ` <i class="${good?'up':'dn'}">${df>0?'+':'−'}${esc(fmtVal(x.d,Math.abs(df)))}</i>`};
   const ph=hasPh(id)
    ?`<img class="bg" data-ci="${id}" alt=""><img class="fg" data-ci="${id}" alt="${esc(brand+' '+row[R.n])}"><div class="segs" aria-hidden="true"></div>${credit(id)}`
-   :`<div class="poster" style="--h:${hue(brand)}"><span class="pb">${esc(brand)}</span>${show[0]?`<b>${esc(fmtVal(show[0].d,show[0].v))}</b><small>${esc(sname(show[0].d))}</small>`:`<b class="nm">${esc(row[R.n])}</b>`}<em>Фото готовится</em></div>`;
+   :`<div class="poster p5x" style="--h:${hue(brand)}"><span class="pgl">${pic(cat,id)}</span><span class="pb">${esc(brand)}</span>${show[0]?`<b>${esc(fmtVal(show[0].d,show[0].v))}</b><small>${esc(sname(show[0].d))}</small>`:`<b class="nm">${esc(row[R.n])}</b>`}<em>Фото подбирается</em></div>`;
   return `<article class="c3" data-cat="${cat}" data-id="${id}">
   <div class="c3ph${hasPh(id)?' hasph':''}" data-scrub="${id}">${ph}
    <div class="tags">${tags.slice(0,2).join('')}</div>
