@@ -804,6 +804,36 @@ function aboutView(){
 function notFound(){app.innerHTML=`<section class="hero"><div class="in"><div style="padding:60px 0"><h1>Страница не найдена</h1><p class="sub" style="color:#c9cff3"><a href="#home">На главную</a></p></div></div></section>`}
 
 /* ---------- маршруты и язык ---------- */
+
+/* ===== Советы дня ===== */
+const TIPS=[
+ {d:'13.12.2026',cut:'s26',c:'#B84DFF',tag:'Что выбрать',t:'Galaxy S26 или Galaxy S25',b:'У S26 экран больше (6,3″ против 6,2″), батарея ёмче на 300 мА·ч (4 300 против 4 000), но он тяжелее на 5 г. Чип другой: Exynos 2600 вместо Snapdragon 8 Elite. Если важна автономность — берите S26; если цена — S25 после снижения.',m:'#m-phones-38969',src:'Характеристики: TechAPI'},
+ {d:'12.12.2026',cut:'iphone',c:'#2EE6FF',tag:'Уход',t:'Как батарея смартфона проживёт дольше',b:'Литий-ионные аккумуляторы быстрее стареют от жары и от долгого хранения на 100%. Включите оптимизированную зарядку, не оставляйте телефон на солнце и под подушкой при зарядке, а для долгого хранения оставляйте около половины заряда.',src:'Общие рекомендации по Li-ion'},
+ {d:'11.12.2026',cut:'rtx',c:'#C8FF2E',tag:'Что выбрать',t:'Когда видеокарте нужны 16 ГБ памяти',b:'16 ГБ, как у RTX 4070 Ti Super, пригодятся для игр в 4K с текстурами на максимуме, монтажа и локальных нейросетей. Для 1080p хватает 8–12 ГБ. Не забудьте про питание: у этой карты TDP 285 Вт — блок питания берите с запасом по рекомендации производителя.',m:'#m-gpus-63013',src:'Характеристики: TechAPI'},
+ {d:'10.12.2026',cut:'tesla',c:'#FF2D87',tag:'Зима',t:'Проверьте давление в шинах после морозов',b:'Холодный воздух сжимается: давление падает примерно на 0,1 бар на каждые 10 °C. Мерьте на холодных шинах и ориентируйтесь на табличку в проёме двери, а не на цифру на боковине шины.',src:'Общие рекомендации'},
+ {d:'09.12.2026',cut:'mbp',c:'#2F7BFF',tag:'Уход',t:'Ноутбук греется и шумит? Три шага',b:'Не ставьте его на мягкое — одеяло перекрывает воздухозаборники. Раз в год–два чистите вентиляторы от пыли. Проверьте, какое приложение грузит процессор, прежде чем винить железо.',src:'Общие рекомендации'},
+ {d:'08.12.2026',cut:'watch',c:'#FFB547',tag:'Материалы',t:'Зачем часам титановый корпус',b:'Титан прочнее алюминия и легче стали. Apple Watch Ultra 3 в титане весят 61,6 г при экране 1,98″. Минус — цена и то, что царапины на матовом титане заметнее, чем кажется в магазине.',m:'#m-smartwatches-46898',src:'Характеристики: TechAPI'}];
+function tipsView(){
+  app.innerHTML=`<section class="sec tipsec"><div class="in"><div class="sh"><div><div class="eyebrow mono" style="color:var(--cy)">◆ ЛЕНТА СОВЕТОВ</div><h2>Совет дня</h2><p class="lead">Каждый день новый совет: что выбрать, как обслуживать, чем отличаются технологии. Цифры — из паспортов моделей.</p></div></div>
+  <div class="tipgrid">${TIPS.map((t,i)=>`<article class="tip${i===0?' big':''}" style="--a:${t.c}"><div class="tipimg"><img src="assets/cut/${t.cut}.webp" alt="" loading="lazy"></div><div class="tipbd"><div class="tipm"><span class="tgb">${esc(t.tag)}</span><span class="mono">${t.d}</span></div><h3>${esc(t.t)}</h3><p>${esc(t.b)}</p><div class="tipf"><small>${esc(t.src)}</small>${t.m?`<a href="${t.m}">Паспорт модели →</a>`:''}</div></div></article>`).join('')}</div>
+  <p class="note" style="margin-top:20px">Пилот ленты: 6 советов. В рабочей версии советы готовит ИИ раз в день по нашей базе (сравнения, поколения, уход) с картинкой из галереи модели; редакция может поправить или отклонить совет до публикации.</p></div></section>`;
+}
+/* ===== Форум ===== */
+const FSEC=[['Смартфоны и гаджеты','mobile',1284,'#B84DFF'],['Компьютеры и комплектующие','computing',946,'#2EE6FF'],['Авто и мото','transport',1520,'#FF2D87'],['Авиация и флот','aviation',212,'#7FD3FF'],['Ремонт и обслуживание','repair',688,'#C8FF2E'],['Покупка и выбор','buy',1105,'#FFB547']];
+const FTH=[{t:'Galaxy S26 на Exynos 2600: греется ли в играх?',s:'Смартфоны и гаджеты',m:['Galaxy S26','#m-phones-38969'],a:'kirill_t',r:42,v:118,ok:1,f:2,ai:'Большинство владельцев пишут, что заметный нагрев появляется только в тяжёлых играх после 20+ минут.'},
+ {t:'Собираю ПК для монтажа 4K: 4070 Ti Super или ждать?',s:'Компьютеры и комплектующие',m:['RTX 4070 Ti Super','#m-gpus-63013'],a:'montage_pro',r:67,v:203,ok:0,f:1},
+ {t:'Land Cruiser 300: опыт эксплуатации 3 года',s:'Авто и мото',m:['Toyota Land Cruiser','#c-cars'],a:'lc_owner',r:131,v:540,ok:1,f:6,ai:'Ветка — отчёт владельца: расход, ТО, слабые места. 6 вложений с фото и сметами.'},
+ {t:'Как отличить оригинальный аккумулятор iPhone от копии',s:'Ремонт и обслуживание',m:['iPhone','#b-0'],a:'fixer',r:58,v:176,ok:1,f:3},
+ {t:'Почему A350 тише в салоне, чем старые широкофюзеляжные',s:'Авиация и флот',m:['Airbus A350','#c-aircraft'],a:'avgeek',r:23,v:89,ok:0,f:0}];
+function forumView(){
+  const pro=store.get('sg-pro',false);
+  app.innerHTML=`<section class="sec fsec"><div class="in"><div class="sh"><div><div class="eyebrow mono" style="color:var(--cy)">◆ ФОРУМ · DEMO</div><h2>Форум Smartgesta</h2><p class="lead">Обсуждайте технику, задавайте вопросы, делитесь опытом. Каждая ветка привязана к паспорту модели — цифры всегда под рукой.</p></div><a class="btn p" href="#forum">Новая тема</a></div>
+  <div class="fsecs">${FSEC.map(([n,k,c,col])=>`<a class="fs" href="#forum" style="--a:${col}"><b>${esc(n)}</b><span class="mono">${fmtN(c)} тем</span></a>`).join('')}</div>
+  <div class="fwrap"><div class="flist">${FTH.map(t=>`<article class="ft"><div class="fv"><button aria-label="Полезно">▲</button><b>${t.v}</b></div><div class="fb2"><div class="fmeta"><span>${esc(t.s)}</span>${t.ok?'<span class="fok">✓ Есть решение</span>':''}<a class="fmod" href="${t.m[1]}">${esc(t.m[0])}</a></div><h3><a href="#forum">${esc(t.t)}</a></h3>${t.ai?`<p class="fai"><b>Кратко от ИИ:</b> ${esc(t.ai)}</p>`:''}<div class="fmeta2"><span>@${esc(t.a)}</span><span>${t.r} ответов</span>${t.f?`<span class="ffile">${pro?'📎':'🔒'} ${t.f} влож. ${pro?'':'· доступно в Pro'}</span>`:''}</div></div></article>`).join('')}</div>
+  <aside class="fside"><div class="glass fbox"><h3>Чем этот форум удобнее</h3><ul><li>Ветка связана с моделью: характеристики, сравнение и поколения в один клик</li><li>Режим «вопрос — ответ»: лучший ответ поднимается наверх и помечается решением</li><li>Краткий итог длинной ветки от ИИ — не нужно читать 30 страниц</li><li>Поиск по веткам с фильтрами по модели, бренду и году</li><li>Репутация по темам: видно, кто реально разбирается в машинах, а кто в смартфонах</li><li>Автоперевод: пишите на своём языке, читают на своём</li></ul></div>
+  <div class="glass fbox"><h3>Файлы</h3><p>Писать и читать может каждый. Прикреплять и открывать файлы (фото, сметы, мануалы, прошивки) — по подписке <a href="#pro">Smartgesta Pro</a>.</p></div></aside></div></div></section>`;
+}
+
 async function route(){if(document.startViewTransition&&!route._busy){route._busy=1;try{await document.startViewTransition(()=>route2()).updateCallbackDone}finally{route._busy=0}}else await route2()}
 async function route2(){
   const h=location.hash.slice(1)||'home';megaOpen(false);
@@ -811,6 +841,7 @@ async function route2(){
   window.scrollTo(0,0);
   try{
     if(h==='home')home();else if(h==='compare')await compareView();else if(h==='saved')await savedView();else if(h==='new'||h==='news')await newsView();else if(h==='brands')await brandsView();
+    else if(h==='tips')tipsView();else if(h==='forum')forumView();
     else if(h==='pro')proView();else if(h==='about')aboutView();else if(h==='finder')await finderView('phones-battery');
     else if(h.startsWith('w-'))worldView(h.slice(2));
     else if(h.startsWith('c-'))await catView(h.slice(2));
