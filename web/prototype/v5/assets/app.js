@@ -461,7 +461,7 @@ function home(){
   <div class="tasks">${TASKS.map(x=>`<a class="task" href="#f-${x.id}"><b>${esc(x.t)}</b><span>${esc(x.d)}</span></a>`).join('')}</div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Бренды</h2><p class="lead">От Apple и Samsung до Airbus и Caterpillar.</p></div><a href="#brands">Все ${fmtN(tt.brands)} →</a></div><div class="brands">${TOPB.map(b=>{const i=M.brands.indexOf(b);return i<0?'':`<a href="#b-${i}">${esc(b)}</a>`}).join('')}</div></div></section>
   <section class="sec"><div class="in"><div class="sh"><div><h2>Эволюция линейки</h2><p class="lead">Поколение за поколением: что прибавилось, что убавилось. Нажми на любую модель.</p></div></div><div id="lineDemo" class="pc"></div></div></section>
-  <section class="sec"><div class="in"><div class="band"><div><h2>Smartgesta Pro</h2><p>Поворот моделей, HD-иллюстрации, история цен по странам и уведомления о новинках. 4,99 $ в месяц или 39 $ в год.</p></div><a class="btn p" href="#pro">Тарифы</a></div></div></section>`;
+  <section class="sec"><div class="in"><div class="band"><div><h2>Smartgesta Pro</h2><p>3D-модели, HD-иллюстрации, история цен по странам и уведомления о новинках. 4,99 $ в месяц или 39 $ в год.</p></div><a class="btn p" href="#pro">Тарифы</a></div></div></section>`;
   const nrail=async c=>{document.querySelectorAll('[data-nc]').forEach(b=>b.classList.toggle('on',b.dataset.nc===c));$('#nrail').innerHTML='<div class="mute" style="padding:30px">Загружаем…</div>';const C=await getCat(c);
     const withPh=goodPh(c).map(id=>C.rows.find(r=>r[R.id]===id)).filter(Boolean).sort((a,b)=>(b[R.y]||0)-(a[R.y]||0)||b[R.ok]-a[R.ok]).slice(0,14);
     const fresh=(M.featured[c]||[]).filter(f=>hasPh(f[0])).map(f=>C.rows.find(r=>r[R.id]===f[0])).filter(Boolean);
@@ -749,7 +749,7 @@ async function buyUI(id,brand,name){const el=$('#buy9');if(!el)return;
   el.querySelectorAll('[data-cond]').forEach(b=>b.onclick=()=>{cond=b.dataset.cond;draw()})};
  draw()}
 function showroom(cat,id,brand,name,imgs,P={}){
-  const el=$('#show3');const hasP=!!P.cut;const RI=(ROTN[id]>=2?imgs.slice(0,ROTN[id]):imgs);const tabs=[...(hasP?['Постер']:[]),'Фото','Поворот','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
+  const el=$('#show3');const hasP=!!P.cut;const RI=(ROTN[id]>=2?imgs.slice(0,ROTN[id]):imgs);const tabs=[...(hasP?['Постер']:[]),'Фото','3D-модель','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
   const draw=t0=>{
     let body='';let t=hasP?t0-1:t0;if(t===2)t=3;
     if(t===-1)body=posterHTML(brand,name,cat,P);
@@ -762,7 +762,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
        <span class="rh8">⟲ Крутите пальцем · 3D</span>${L.length>1?`<div class="m3dc">${L.map((x,i)=>`<button data-m3="${i}" class="${i===j?'on':''}">${esc(x[1]||('Вариант '+(i+1)))}</button>`).join('')}</div>`:''}
        ${M3D[id].d?`<small class="m3ds">3D-модель того же дизайна: ${esc(M3D[id].d)}</small>`:''}</div>`}
     else if(t===1&&RI.length>=2)body=`<div class="sm rot8" id="rot8"><img class="bg" src="${RI[0]}" alt=""><img class="fg" id="rot8i" src="${RI[0]}" alt="${esc(brand+' '+name)}" draggable="false"><span class="rh8">⟷ Тяните, чтобы повернуть · ${RI.length} официальных ракурсов</span><input type="range" min="0" max="${RI.length-1}" value="0" id="rot8r" aria-label="Ракурс">${PRESS[id]&&PRESS[id].p?`<a class="r3d8" href="${esc(PRESS[id].p)}" target="_blank" rel="noopener">Анимация на сайте ${esc(PRESS[id].b)} ↗</a>`:''}</div>`;
-    else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели — в разработке':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок. Пока функция не готова, и мы её не продаём.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p></div></div></div>`;
+    else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'3D-модель скоро появится':'Было и стало'}</h3><p>${t===1?'Для этой модели мы ещё подбираем качественную 3D-модель. Как только найдём — её можно будет крутить пальцем и разглядывать со всех сторон.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p></div></div></div>`;
     el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t0?'on':''}">${n}</button>`).join('')}</div>${body}`;
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
     const rot=el.querySelector('#rot8');if(rot){let i=0,x0=null,i0=0;const imgs=RI;const im=rot.querySelector('#rot8i'),rg=rot.querySelector('#rot8r');const set=n=>{i=((n%imgs.length)+imgs.length)%imgs.length;im.src=imgs[i];rg.value=i};
