@@ -1,0 +1,19 @@
+name: yt-brand
+on:
+  workflow_dispatch:
+    inputs:
+      models: { default: data/seed/samsung_models_yt.json }
+      out: { default: data/seed/yt_samsung.json }
+      brand: { default: Samsung }
+      limit: { default: "60" }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}", BRAND: "${{ inputs.brand }}", LIMIT: "${{ inputs.limit }}" }
+        run: python tools/media/yt_brand.py "${{ inputs.models }}" "${{ inputs.out }}"
+      - run: |
+          git config user.name "Claude B"; git config user.email "claude-b@smartgesta.local"
+          git add "${{ inputs.out }}" && git commit -m "videos: ${{ inputs.brand }}" && git pull --rebase && git push || true
