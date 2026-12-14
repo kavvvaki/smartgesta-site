@@ -47,13 +47,16 @@ for root in roots:
         if k in out: continue
         if not v.get("found") or not v.get("colors"): continue
         cols = sorted(v["colors"].items(), key=lambda kv: -len(kv[1]["imgs"]))
-        frames, cs = [], {}
+        frames, cs, sigs = [], {}, []
         for c, x in cols:
             idx = []
             for i in x["imgs"]:
                 try:
                     fr = frame(f"{root}/{i['f']}")
-                    if fr is not None: frames.append(fr); idx.append(len(frames) - 1)
+                    if fr is not None:
+                        sig = list(fr.convert("L").resize((24, 24)).getdata()) if not hasattr(fr, "get_flattened_data") else list(fr.convert("L").resize((24, 24)).get_flattened_data())
+                        if any(sum(abs(a - b) for a, b in zip(sig, o)) / 576 < 6 for o in sigs): continue   # тот же кадр в другом размере
+                        sigs.append(sig); frames.append(fr); idx.append(len(frames) - 1)
                 except Exception: pass
             if idx:
                 fs = x["imgs"]; back = Image.open(f"{root}/{fs[min(2, len(fs)-1)]['f']}").convert("RGBA")
