@@ -12,7 +12,8 @@ for s in range(0, len(rows), PER):
     part = rows[s:s + PER]; sh = Image.new("RGB", (LW + 6 * TW, TH * len(part)), "white"); d = ImageDraw.Draw(sh)
     for r, (k, v) in enumerate(part):
         d.text((6, r * TH + 6), f"{v.get('year','')} {v['brand']}\n{v['name']}"[:80], fill="black")
-        for c, im in enumerate(v["colors"]["commons"]["imgs"][:6]):
+        allim = [im for col in v["colors"].values() for im in col["imgs"]]
+        for c, im in enumerate(allim[:6]):
             try:
                 t = Image.open(f"{OUT}/{im['f']}"); t.thumbnail((TW - 4, TH - 4)); sh.paste(t, (LW + c * TW, r * TH + 2))
             except Exception: pass
