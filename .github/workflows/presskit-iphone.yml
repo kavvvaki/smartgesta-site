@@ -1,0 +1,14 @@
+name: presskit-iphone
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p out && python tools/media/apple_iphone_guess.py out
+          cd out && git init -q -b presskit-iphone && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "iphone $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-iphone
