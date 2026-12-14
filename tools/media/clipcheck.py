@@ -40,3 +40,21 @@ def is_device(img, cat="phones", thr=0.55):
     npos = len(POS.get(cat, POS["phones"]))
     score = float(p[:npos].sum()); best = labels[int(p.argmax())]
     return score >= thr, score, best
+
+VIEWS = ["the front of a smartphone showing its screen", "a smartphone at an angle", "the thin side edge of a smartphone",
+         "the back of a smartphone with cameras"]
+def view_rank(img):
+    """Порядок для «Поворота»: экран → под углом → торец → спинка. Возвращает 0..3."""
+    m, pre, tok, torch, cache = _load()
+    if "_views" not in cache:
+        with torch.no_grad():
+            t = m.encode_text(tok(VIEWS)); t /= t.norm(dim=-1, keepdim=True)
+        cache["_views"] = t
+    im = img.convert("RGBA")
+    a = np.array(im)[..., 3]; ys, xs = np.where(a > 128)
+    if len(ys) and (xs.max() - xs.min() + 1) / (ys.max() - ys.min() + 1) < 0.3: return 2
+    bg = Image.new("RGBA", im.size, (235, 235, 238, 255)); bg.alpha_composite(im)
+    with torch.no_grad():
+        v = m.encode_image(pre(bg.convert("RGB")).unsqueeze(0)); v /= v.norm(dim=-1, keepdim=True)
+        p = (100 * v @ cache["_views"].T).softmax(dim=-1)[0].numpy()
+    return int(p.argmax())

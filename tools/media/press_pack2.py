@@ -125,7 +125,9 @@ def pieces(a):
         al = a[y:y + h, x:x + w, 3]
         k = max(2, int(min(w, h) * 0.025))
         corners = [al[:k, :k], al[:k, -k:], al[-k:, :k], al[-k:, -k:]]
-        if sum(c.mean() < 60 for c in corners) < 4:      # у целого устройства углы скруглены и прозрачны; иначе это фон или срез
+        slim = min(w, h) / max(w, h) < 0.3                 # вид сбоку/сверху: у плоских граней углы почти прямые
+        inside = x > 1 and y > 1 and x + w < W - 1 and y + h < H - 1
+        if sum(c.mean() < 60 for c in corners) < (2 if slim and inside else 4):      # у целого устройства углы скруглены и прозрачны; иначе это фон или срез
             continue
         sol = 0.0
         cnts, _ = cv2.findContours(cm0.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
@@ -237,6 +239,10 @@ for root in roots:
                     if dup(s, sigs) or not device_ok(fr): continue
                     sigs.append(s); frames.append(fr); idx.append(len(frames) - 1); fs.append(srcid(srcs, i))
                     if hexsrc is None and len(ps) >= 1 and sub is ps[-1]: hexsrc = fr
+            if idx and USE_CLIP:
+                from clipcheck import view_rank
+                rk = {j: view_rank(frames[j]) for j in idx}
+                idx = sorted(idx, key=lambda j: (rk[j], idx.index(j)))      # экран → угол → торец → спинка
             if idx:
                 cs[c] = {"i": idx, "h": hexof(hexsrc or frames[idx[-1]]), "n": x.get("name", c)}
         for c, x in v["colors"].items():
