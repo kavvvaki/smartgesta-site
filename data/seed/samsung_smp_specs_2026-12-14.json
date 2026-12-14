@@ -1,0 +1,2052 @@
+{
+ "note": "Samsung Mobile Press, Tech Specs; значения переведены на русский",
+ "models": {
+  "38084": {
+   "name": "Galaxy A13",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a13?tab=specs",
+   "specs": {
+    "depth_mm": 8.8,
+    "width_mm": 76.4,
+    "height_mm": 165.1,
+    "weight_g": 195.0,
+    "soc": "Octa Core (2.2GHz + 2GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38085": {
+   "name": "Galaxy A13 5G 2021",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a13?tab=specs",
+   "specs": {
+    "depth_mm": 8.8,
+    "width_mm": 76.4,
+    "height_mm": 165.1,
+    "weight_g": 195.0,
+    "soc": "Octa Core (2.2GHz + 2GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38144": {
+   "name": "Galaxy S21 Ultra",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s21-ultra?tab=specs",
+   "specs": {
+    "display_size_in": 6.8,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 8.9,
+    "width_mm": 75.6,
+    "height_mm": 165.1,
+    "weight_g": 229.0,
+    "soc": "5nm 64-bit Octa-Core Processor 2.9GHz (Maximum Clock Speed) + 2.8GHz + 2.2GHz",
+    "battery_mah": 5000,
+    "wireless_charging": "есть",
+    "os": "Android 11",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 6E",
+    "ip_rating": "IP68"
+   }
+  },
+  "38151": {
+   "name": "Galaxy Z Fold3",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold3-5g?tab=specs",
+   "specs": {
+    "display_outer": "6.2″",
+    "weight_g": 271.0,
+    "camera_main_mp": 12,
+    "camera_lenses": [
+     "12 Мп широкоугольная",
+     "12 Мп телефото"
+    ],
+    "soc": "5㎚ 64-bit Octa-Core Processor ※ 2.84GHz (Maximum Clock Speed) + 2.4GHz+ 1.8GHz",
+    "battery_mah": 4400,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 11",
+    "colors": [
+     "Phantom Black",
+     "Phantom Green",
+     "Phantom Silver"
+    ]
+   }
+  },
+  "38266": {
+   "name": "Galaxy A04 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "HD+",
+    "depth_mm": 9.1,
+    "width_mm": 76.3,
+    "height_mm": 164.4,
+    "weight_g": 192.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38269": {
+   "name": "Galaxy A04",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "HD+",
+    "depth_mm": 9.1,
+    "width_mm": 76.3,
+    "height_mm": 164.4,
+    "weight_g": 192.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38270": {
+   "name": "Galaxy A04e 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04e?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "HD+",
+    "display_type": "LCD",
+    "depth_mm": 9.1,
+    "width_mm": 75.9,
+    "height_mm": 164.2,
+    "weight_g": 188.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38273": {
+   "name": "Galaxy A04e",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04e?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "HD+",
+    "display_type": "LCD",
+    "depth_mm": 9.1,
+    "width_mm": 75.9,
+    "height_mm": 164.2,
+    "weight_g": 188.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38274": {
+   "name": "Galaxy A04s 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04s?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "HD+",
+    "depth_mm": 9.1,
+    "width_mm": 76.7,
+    "height_mm": 164.7,
+    "weight_g": 195.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38279": {
+   "name": "Galaxy A04s",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a04s?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "HD+",
+    "depth_mm": 9.1,
+    "width_mm": 76.7,
+    "height_mm": 164.7,
+    "weight_g": 195.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38280": {
+   "name": "Galaxy A13 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a13?tab=specs",
+   "specs": {
+    "depth_mm": 8.8,
+    "width_mm": 76.4,
+    "height_mm": 165.1,
+    "weight_g": 195.0,
+    "soc": "Octa Core (2.2GHz + 2GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38292": {
+   "name": "Galaxy A23",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a23?tab=specs",
+   "specs": {
+    "depth_mm": 8.44,
+    "width_mm": 76.9,
+    "height_mm": 165.4,
+    "weight_g": 195.0,
+    "soc": "Octa Core (2.4GHz + 1.9GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38293": {
+   "name": "Galaxy A23 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a23-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "depth_mm": 8.4,
+    "width_mm": 76.9,
+    "height_mm": 165.4,
+    "weight_g": 197.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI 4.1"
+   }
+  },
+  "38296": {
+   "name": "Galaxy A23 4G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a23?tab=specs",
+   "specs": {
+    "depth_mm": 8.44,
+    "width_mm": 76.9,
+    "height_mm": 165.4,
+    "weight_g": 195.0,
+    "soc": "Octa Core (2.4GHz + 1.9GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38311": {
+   "name": "Galaxy A33 5G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a33-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.4,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 90,
+    "depth_mm": 8.1,
+    "width_mm": 74.0,
+    "height_mm": 159.7,
+    "weight_g": 186.0,
+    "soc": "Octa-Core (2.4GHz, 2GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP67"
+   }
+  },
+  "38312": {
+   "name": "Galaxy A33 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a33-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.4,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 90,
+    "depth_mm": 8.1,
+    "width_mm": 74.0,
+    "height_mm": 159.7,
+    "weight_g": 186.0,
+    "soc": "Octa-Core (2.4GHz, 2GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP67"
+   }
+  },
+  "38313": {
+   "name": "Galaxy A53 5G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a53-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 8.1,
+    "width_mm": 74.8,
+    "height_mm": 159.6,
+    "weight_g": 189.0,
+    "soc": "Octa-Core (2.4GHz, 2GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP67"
+   }
+  },
+  "38315": {
+   "name": "Galaxy A53 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a53-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.5,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 8.1,
+    "width_mm": 74.8,
+    "height_mm": 159.6,
+    "weight_g": 189.0,
+    "soc": "Octa-Core (2.4GHz, 2GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP67"
+   }
+  },
+  "38316": {
+   "name": "Galaxy A73 5G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a73-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 7.6,
+    "width_mm": 76.1,
+    "height_mm": 163.7,
+    "weight_g": 181.0,
+    "soc": "Octa-Core (2.4GHz, 1.8GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP67"
+   }
+  },
+  "38318": {
+   "name": "Galaxy A73 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a73-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 7.6,
+    "width_mm": 76.1,
+    "height_mm": 163.7,
+    "weight_g": 181.0,
+    "soc": "Octa-Core (2.4GHz, 1.8GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP67"
+   }
+  },
+  "38331": {
+   "name": "Galaxy M13 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m13?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "depth_mm": 8.4,
+    "width_mm": 76.9,
+    "height_mm": 165.4,
+    "weight_g": 192.0,
+    "soc": "Octa-core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38336": {
+   "name": "Galaxy M13",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m13?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "depth_mm": 8.4,
+    "width_mm": 76.9,
+    "height_mm": 165.4,
+    "weight_g": 192.0,
+    "soc": "Octa-core",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI Core 4.1"
+   }
+  },
+  "38339": {
+   "name": "Galaxy M23",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m23?tab=specs",
+   "specs": {
+    "depth_mm": 8.4,
+    "width_mm": 77.0,
+    "height_mm": 165.5,
+    "weight_g": 198.0,
+    "soc": "Octa Core (2.2GHz + 1.8GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38340": {
+   "name": "Galaxy M23 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m23?tab=specs",
+   "specs": {
+    "depth_mm": 8.4,
+    "width_mm": 77.0,
+    "height_mm": 165.5,
+    "weight_g": 198.0,
+    "soc": "Octa Core (2.2GHz + 1.8GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38343": {
+   "name": "Galaxy M33",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m33?tab=specs",
+   "specs": {
+    "depth_mm": 9.4,
+    "width_mm": 76.9,
+    "height_mm": 165.4,
+    "weight_g": 215.0,
+    "soc": "Octa Core (2.4GHz + 2GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38345": {
+   "name": "Galaxy M53",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m53-5g?tab=specs",
+   "specs": {
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 7.4,
+    "width_mm": 77.0,
+    "height_mm": 164.7,
+    "weight_g": 176.0,
+    "soc": "Octa-core (2x2.4GHz + 6x2GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1"
+   }
+  },
+  "38346": {
+   "name": "Galaxy M53 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m53-5g?tab=specs",
+   "specs": {
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 7.4,
+    "width_mm": 77.0,
+    "height_mm": 164.7,
+    "weight_g": 176.0,
+    "soc": "Octa-core (2x2.4GHz + 6x2GHz)",
+    "battery_mah": 5000,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1"
+   }
+  },
+  "38355": {
+   "name": "Galaxy S22+",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s22-plus?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.6,
+    "width_mm": 75.8,
+    "height_mm": 157.4,
+    "weight_g": 196.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 10,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Advanced 4nm Processing",
+    "battery_mah": 4500,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38357": {
+   "name": "Galaxy S22 Ultra",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s22-ultra?tab=specs",
+   "specs": {
+    "display_size_in": 6.8,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 229.0,
+    "camera_main_mp": 108,
+    "front_camera_mp": 40,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "108 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 10.0,
+    "soc": "Advanced 4nm Processing",
+    "battery_mah": 5000,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38360": {
+   "name": "Galaxy S22",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s22?tab=specs",
+   "specs": {
+    "display_size_in": 6.1,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.6,
+    "width_mm": 70.6,
+    "height_mm": 146.0,
+    "weight_g": 168.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 10,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Advanced 4nm Processing",
+    "battery_mah": 3700,
+    "charging_wired_w": 25,
+    "os": "Android 12 · One UI 4.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38365": {
+   "name": "Galaxy XCover6 Pro",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover6-pro?tab=specs",
+   "specs": {
+    "os": "Android 12.0",
+    "depth_mm": 9.9,
+    "width_mm": 79.9,
+    "height_mm": 168.8,
+    "weight_g": 235.0,
+    "soc": "6nm Octa-Core Processor"
+   }
+  },
+  "38366": {
+   "name": "Galaxy XCover6 Pro 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover6-pro?tab=specs",
+   "specs": {
+    "os": "Android 12.0",
+    "depth_mm": 9.9,
+    "width_mm": 79.9,
+    "height_mm": 168.8,
+    "weight_g": 235.0,
+    "soc": "6nm Octa-Core Processor"
+   }
+  },
+  "38371": {
+   "name": "Galaxy Z Flip4",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip4?tab=specs",
+   "specs": {
+    "display_outer": "1.9″",
+    "weight_g": 187.0,
+    "soc": "4㎚ Octa-Core Processor",
+    "battery_mah": 3700,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 12 · One UI 4.1.1",
+    "colors": [
+     "Bora Purple",
+     "Graphite",
+     "Pink Gold",
+     "Blue"
+    ]
+   }
+  },
+  "38389": {
+   "name": "Galaxy Z Fold4",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold4?tab=specs",
+   "specs": {
+    "display_outer": "6.2″",
+    "weight_g": 263.0,
+    "soc": "4㎚ Octa-Core Processor",
+    "battery_mah": 4400,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 12L · One UI 4.1.1",
+    "colors": [
+     "Graygreen",
+     "Phantom Black",
+     "Beige"
+    ]
+   }
+  },
+  "38432": {
+   "name": "Galaxy M33 5G 2022",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-m33?tab=specs",
+   "specs": {
+    "depth_mm": 9.4,
+    "width_mm": 76.9,
+    "height_mm": 165.4,
+    "weight_g": 215.0,
+    "soc": "Octa Core (2.4GHz + 2GHz)",
+    "os": "Android 12.0 · One UI 4.1"
+   }
+  },
+  "38463": {
+   "name": "Galaxy A14 4G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a14-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "depth_mm": 9.1,
+    "width_mm": 78.0,
+    "height_mm": 167.7,
+    "weight_g": 202.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 13.0 · One UI Core 5.0"
+   }
+  },
+  "38464": {
+   "name": "Galaxy A14 5G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a14-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "depth_mm": 9.1,
+    "width_mm": 78.0,
+    "height_mm": 167.7,
+    "weight_g": 202.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 13.0 · One UI Core 5.0"
+   }
+  },
+  "38466": {
+   "name": "Galaxy A14 4G 2023",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a14-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "depth_mm": 9.1,
+    "width_mm": 78.0,
+    "height_mm": 167.7,
+    "weight_g": 202.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 13.0 · One UI Core 5.0"
+   }
+  },
+  "38471": {
+   "name": "Galaxy A14 5G 2023",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a14-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "depth_mm": 9.1,
+    "width_mm": 78.0,
+    "height_mm": 167.7,
+    "weight_g": 202.0,
+    "soc": "Octa-Core",
+    "battery_mah": 5000,
+    "os": "Android 13.0 · One UI Core 5.0"
+   }
+  },
+  "38487": {
+   "name": "Galaxy A34",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a34-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "weight_g": 199.0,
+    "camera_main_mp": 48,
+    "front_camera_mp": 13,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "48 Мп основная",
+     "5 Мп макро"
+    ],
+    "soc": "Octa-core",
+    "battery_mah": 5000,
+    "os": "Android 13 · One UI 5.1"
+   }
+  },
+  "38488": {
+   "name": "Galaxy A34 5G 2023",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a34-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "weight_g": 199.0,
+    "camera_main_mp": 48,
+    "front_camera_mp": 13,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "48 Мп основная",
+     "5 Мп макро"
+    ],
+    "soc": "Octa-core",
+    "battery_mah": 5000,
+    "os": "Android 13 · One UI 5.1"
+   }
+  },
+  "38496": {
+   "name": "Galaxy A54",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a54-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.4,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "weight_g": 202.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 32,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "soc": "Octa-core",
+    "battery_mah": 5000,
+    "os": "Android 13 · One UI 5.1"
+   }
+  },
+  "38497": {
+   "name": "Galaxy A54 5G 2023",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a54-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.4,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "weight_g": 202.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 32,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "soc": "Octa-core",
+    "battery_mah": 5000,
+    "os": "Android 13 · One UI 5.1"
+   }
+  },
+  "38525": {
+   "name": "Galaxy S23",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s23?tab=specs",
+   "specs": {
+    "display_size_in": 6.1,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.6,
+    "width_mm": 70.9,
+    "height_mm": 146.3,
+    "weight_g": 168.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Snapdragon 8 Gen 2 Mobile Platform for Galaxy",
+    "battery_mah": 3900,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 13 · One UI 5.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38526": {
+   "name": "Galaxy S23 FE",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s23-fe?tab=specs",
+   "specs": {
+    "display_size_in": 6.4,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 209.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 10,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "8 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Advanced 4nm Processing",
+    "battery_mah": 4500,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 13",
+    "ip_rating": "IP68"
+   }
+  },
+  "38527": {
+   "name": "Galaxy S23+",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s23-plus?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.6,
+    "width_mm": 76.2,
+    "height_mm": 157.8,
+    "weight_g": 196.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Snapdragon 8 Gen 2 Mobile Platform for Galaxy",
+    "battery_mah": 4700,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "os": "Android 13 · One UI 5.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38528": {
+   "name": "Galaxy S23 Ultra",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s23-ultra?tab=specs",
+   "specs": {
+    "display_size_in": 6.8,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 234.0,
+    "camera_main_mp": 200,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "200 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 10.0,
+    "soc": "Snapdragon 8 Gen 2 Mobile Platform for Galaxy",
+    "battery_mah": 5000,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "os": "Android 13 · One UI 5.1",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 6E",
+    "bluetooth": "5.3",
+    "ip_rating": "IP68"
+   }
+  },
+  "38557": {
+   "name": "Galaxy Z Flip5",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip5?tab=specs",
+   "specs": {
+    "display_outer": "3.4″",
+    "weight_g": 187.0,
+    "soc": "Snapdragon 8 Gen 2 Mobile Platform for Galaxy",
+    "battery_mah": 3700,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 13 · One UI 5.1.1",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 6E",
+    "bluetooth": "5.3",
+    "colors": [
+     "Mint",
+     "Graphite",
+     "Cream",
+     "Lavender"
+    ]
+   }
+  },
+  "38559": {
+   "name": "Galaxy Z Fold5",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold5?tab=specs",
+   "specs": {
+    "display_outer": "6.2″",
+    "weight_g": 253.0,
+    "soc": "Snapdragon 8 Gen 2 Mobile Platform for Galaxy",
+    "battery_mah": 4400,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 13 · One UI 5.1.1",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 6E",
+    "bluetooth": "5.3",
+    "colors": [
+     "Icy Blue",
+     "Phantom Black",
+     "Cream"
+    ]
+   }
+  },
+  "38624": {
+   "name": "Galaxy A35",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a35-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 8.2,
+    "width_mm": 78.0,
+    "height_mm": 161.7,
+    "weight_g": 209.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 13,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 5000,
+    "os": "Android 14 · One UI 6.1"
+   }
+  },
+  "38626": {
+   "name": "Galaxy A55",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a55-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 8.2,
+    "width_mm": 77.4,
+    "height_mm": 161.1,
+    "weight_g": 213.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 32,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "os": "Android 14 · One UI 6.1"
+   }
+  },
+  "38644": {
+   "name": "Galaxy S24",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s24?tab=specs",
+   "specs": {
+    "display_size_in": 6.2,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.6,
+    "width_mm": 70.6,
+    "height_mm": 147.0,
+    "weight_g": 168.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "ram_gb": 8,
+    "battery_mah": 4000,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 14 · One UI 6.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38645": {
+   "name": "Galaxy S24 FE",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s24-fe?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 213.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 10,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "8 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Exynos 2400e (4nm)",
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "ram_gb": 8,
+    "battery_mah": 4700,
+    "os": "Android 14 · One UI 6.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38646": {
+   "name": "Galaxy S24+",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s24-plus?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.7,
+    "width_mm": 75.9,
+    "height_mm": 158.5,
+    "weight_g": 197.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4900,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "os": "Android 14 · One UI 6.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38647": {
+   "name": "Galaxy S24 Ultra",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s24-ultra?tab=specs",
+   "specs": {
+    "display_size_in": 6.8,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 8.6,
+    "width_mm": 79.0,
+    "height_mm": 162.3,
+    "weight_g": 233.0,
+    "camera_main_mp": 200,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "200 Мп широкоугольная",
+     "50 Мп телефото",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 5.0,
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "os": "Android 14 · One UI 6.1",
+    "ip_rating": "IP68"
+   }
+  },
+  "38649": {
+   "name": "Galaxy XCover7",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover7?tab=specs",
+   "specs": {
+    "os": "Android 14",
+    "depth_mm": 10.2,
+    "width_mm": 80.1,
+    "height_mm": 169.0,
+    "weight_g": 240.0,
+    "soc": "6nm Octa-Core Processor"
+   }
+  },
+  "38650": {
+   "name": "Galaxy Z Flip6",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip6?tab=specs",
+   "specs": {
+    "display_outer": "3.4″",
+    "weight_g": 187.0,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная"
+    ],
+    "soc": "Snapdragon 8 Gen 3 Mobile Platform for Galaxy",
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4000,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 14 · One UI 6.1.1",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 6E",
+    "bluetooth": "5.3",
+    "colors": [
+     "Silver Shadow",
+     "Yellow",
+     "Blue",
+     "Mint"
+    ]
+   }
+  },
+  "38652": {
+   "name": "Galaxy Z Fold6",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold6?tab=specs",
+   "specs": {
+    "display_outer": "6.3″",
+    "weight_g": 239.0,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная"
+    ],
+    "soc": "Snapdragon 8 Gen 3 Mobile Platform for Galaxy",
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4400,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 14 · One UI 6.1.1",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 6E",
+    "bluetooth": "5.3",
+    "colors": [
+     "Silver Shadow",
+     "Pink",
+     "Navy"
+    ]
+   }
+  },
+  "38658": {
+   "name": "Galaxy Ring",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-ring?tab=specs",
+   "specs": {
+    "colors": [
+     "Titanium Black",
+     "Titanium Silver",
+     "Titanium Gold"
+    ],
+    "ip_rating": "IP68"
+   }
+  },
+  "38690": {
+   "name": "Galaxy A35 5G 2024",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a35-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 8.2,
+    "width_mm": 78.0,
+    "height_mm": 161.7,
+    "weight_g": 209.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 13,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 5000,
+    "os": "Android 14 · One UI 6.1"
+   }
+  },
+  "38698": {
+   "name": "Galaxy A55 5G 2024",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a55-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "Super AMOLED",
+    "refresh_hz": 120,
+    "depth_mm": 8.2,
+    "width_mm": 77.4,
+    "height_mm": 161.1,
+    "weight_g": 213.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 32,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "os": "Android 14 · One UI 6.1"
+   }
+  },
+  "38727": {
+   "name": "Galaxy XCover7 5G 2024",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover7?tab=specs",
+   "specs": {
+    "os": "Android 14",
+    "depth_mm": 10.2,
+    "width_mm": 80.1,
+    "height_mm": 169.0,
+    "weight_g": 240.0,
+    "soc": "6nm Octa-Core Processor"
+   }
+  },
+  "38778": {
+   "name": "Galaxy A07 4G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a07-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "HD+",
+    "depth_mm": 8.2,
+    "width_mm": 77.4,
+    "height_mm": 167.4,
+    "weight_g": 199.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 8,
+    "camera_lenses": [
+     "50 Мп основная",
+     "2 Мп датчик глубины"
+    ],
+    "soc": "Dimensity 6300 (6nm)",
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 6000,
+    "colors": [
+     "Black"
+    ]
+   }
+  },
+  "38782": {
+   "name": "Galaxy A26",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a26-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "depth_mm": 7.7,
+    "width_mm": 77.5,
+    "height_mm": 164.0,
+    "weight_g": 200.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 13,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "2 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 5000,
+    "os": "Android 15",
+    "ip_rating": "IP67"
+   }
+  },
+  "38783": {
+   "name": "Galaxy A36",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a36-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "depth_mm": 7.4,
+    "width_mm": 78.2,
+    "height_mm": 162.9,
+    "weight_g": 195.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "os": "Android 15",
+    "ip_rating": "IP67"
+   }
+  },
+  "38786": {
+   "name": "Galaxy A56",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a56-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "depth_mm": 7.4,
+    "width_mm": 77.5,
+    "height_mm": 162.2,
+    "weight_g": 198.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "os": "Android 15",
+    "ip_rating": "IP67"
+   }
+  },
+  "38810": {
+   "name": "Galaxy S25 Edge",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25-edge?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 163.0,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная"
+    ],
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 3900,
+    "os": "Android 15, One UI 7",
+    "ip_rating": "IP68"
+   }
+  },
+  "38811": {
+   "name": "Galaxy S25 FE",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25-fe?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 190.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "8 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Exynos 2400 (4nm)",
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "ram_gb": 8,
+    "battery_mah": 4900,
+    "os": "Android 16 · One UI 8",
+    "ip_rating": "IP68",
+    "colors": [
+     "Icyblue",
+     "Jetblack",
+     "Navy",
+     "White*"
+    ]
+   }
+  },
+  "38812": {
+   "name": "Galaxy S25+",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25-plus?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.3,
+    "width_mm": 75.8,
+    "height_mm": 158.4,
+    "weight_g": 190.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4900,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "os": "Android 15 · One UI 7",
+    "ip_rating": "IP68"
+   }
+  },
+  "38813": {
+   "name": "Galaxy S25 Ultra",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25-ultra?tab=specs",
+   "specs": {
+    "display_size_in": 6.9,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 218.0,
+    "camera_main_mp": 200,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "50 Мп сверхширокоугольная",
+     "200 Мп широкоугольная",
+     "50 Мп телефото",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 5.0,
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "os": "Android 15 · One UI 7",
+    "ip_rating": "IP68"
+   }
+  },
+  "38814": {
+   "name": "Galaxy S25",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s25?tab=specs",
+   "specs": {
+    "display_size_in": 6.2,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "depth_mm": 7.2,
+    "width_mm": 70.5,
+    "height_mm": 146.9,
+    "weight_g": 162.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4000,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 15 · One UI 7",
+    "ip_rating": "IP68"
+   }
+  },
+  "38816": {
+   "name": "Galaxy XCover7 Pro",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover7-pro?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "TFT LCD",
+    "refresh_hz": 120,
+    "os": "Android 15",
+    "depth_mm": 10.2,
+    "width_mm": 79.9,
+    "height_mm": 168.6,
+    "weight_g": 240.0,
+    "soc": "Snapdragon 7s Gen 3 Mobile Platform* (4nm Octa-Core)"
+   }
+  },
+  "38822": {
+   "name": "Galaxy Z Fold7",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold7?tab=specs",
+   "specs": {
+    "display_outer": "6.5″",
+    "weight_g": 215.0,
+    "camera_main_mp": 200,
+    "camera_lenses": [
+     "200 Мп широкоугольная"
+    ],
+    "soc": "Snapdragon 8 Elite for Galaxy",
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "ram_gb": 16,
+    "battery_mah": 4400,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 16 · One UI 8",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 7",
+    "bluetooth": "5.4",
+    "colors": [
+     "Blue Shadow",
+     "Silver Shadow",
+     "Jetblack*"
+    ]
+   }
+  },
+  "38823": {
+   "name": "Galaxy Z TriFold",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-trifold?tab=specs",
+   "specs": {
+    "display_outer": "6.5″",
+    "weight_g": 309.0,
+    "soc": "Snapdragon 8 Elite Mobile Platform for Galaxy (3 nm)",
+    "storage_options_gb": [
+     512,
+     1024
+    ],
+    "ram_gb": 16,
+    "battery_mah": 5600,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 16 · One UI 8",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 7",
+    "bluetooth": "5.4",
+    "colors": [
+     "Crafted Black"
+    ]
+   }
+  },
+  "38833": {
+   "name": "Galaxy A07 4G 2025",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a07-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "HD+",
+    "depth_mm": 8.2,
+    "width_mm": 77.4,
+    "height_mm": 167.4,
+    "weight_g": 199.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 8,
+    "camera_lenses": [
+     "50 Мп основная",
+     "2 Мп датчик глубины"
+    ],
+    "soc": "Dimensity 6300 (6nm)",
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 6000,
+    "colors": [
+     "Black"
+    ]
+   }
+  },
+  "38853": {
+   "name": "Galaxy A26 5G 2025",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a26-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "depth_mm": 7.7,
+    "width_mm": 77.5,
+    "height_mm": 164.0,
+    "weight_g": 200.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 13,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "2 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 5000,
+    "os": "Android 15",
+    "ip_rating": "IP67"
+   }
+  },
+  "38858": {
+   "name": "Galaxy A36 5G 2025",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a36-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "depth_mm": 7.4,
+    "width_mm": 78.2,
+    "height_mm": 162.9,
+    "weight_g": 195.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "os": "Android 15",
+    "ip_rating": "IP67"
+   }
+  },
+  "38870": {
+   "name": "Galaxy A56 5G 2025",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a56-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "depth_mm": 7.4,
+    "width_mm": 77.5,
+    "height_mm": 162.2,
+    "weight_g": 198.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп основная",
+     "5 Мп макро"
+    ],
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 12,
+    "battery_mah": 5000,
+    "os": "Android 15",
+    "ip_rating": "IP67"
+   }
+  },
+  "38882": {
+   "name": "Galaxy Z Flip7 FE",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip7-fe?tab=specs",
+   "specs": {
+    "display_outer": "3.4″",
+    "weight_g": 187.0,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная"
+    ],
+    "soc": "Exynos 2400",
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 4000,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 16 · One UI 8",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 6E",
+    "bluetooth": "5.4",
+    "colors": [
+     "Black",
+     "White"
+    ]
+   }
+  },
+  "38887": {
+   "name": "Galaxy Z Flip7",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip7?tab=specs",
+   "specs": {
+    "display_outer": "4.1″",
+    "weight_g": 188.0,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная"
+    ],
+    "soc": "Exynos 2500",
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4300,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 16 · One UI 8",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 7",
+    "bluetooth": "5.4",
+    "colors": [
+     "Blue Shadow",
+     "Jetblack",
+     "Coralred"
+    ]
+   }
+  },
+  "38907": {
+   "name": "Galaxy XCover7 Pro 5G 2025",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-xcover7-pro?tab=specs",
+   "specs": {
+    "display_size_in": 6.6,
+    "display_resolution": "FHD+",
+    "display_type": "TFT LCD",
+    "refresh_hz": 120,
+    "os": "Android 15",
+    "depth_mm": 10.2,
+    "width_mm": 79.9,
+    "height_mm": 168.6,
+    "weight_g": 240.0,
+    "soc": "Snapdragon 7s Gen 3 Mobile Platform* (4nm Octa-Core)"
+   }
+  },
+  "38961": {
+   "name": "Galaxy A07 5G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a07-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "HD+",
+    "depth_mm": 8.2,
+    "width_mm": 77.4,
+    "height_mm": 167.4,
+    "weight_g": 199.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 8,
+    "camera_lenses": [
+     "50 Мп основная",
+     "2 Мп датчик глубины"
+    ],
+    "soc": "Dimensity 6300 (6nm)",
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 6000,
+    "colors": [
+     "Black"
+    ]
+   }
+  },
+  "38962": {
+   "name": "Galaxy A37 5G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a37-5g?tab=specs",
+   "specs": {
+    "depth_mm": 7.4,
+    "width_mm": 78.2,
+    "height_mm": 162.9,
+    "weight_g": 196.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "8 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "5 Мп макро"
+    ],
+    "battery_mah": 5000,
+    "os": "Android 16 · One UI 8.5",
+    "ip_rating": "IP68"
+   }
+  },
+  "38964": {
+   "name": "Galaxy A57 5G",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a57-5g?tab=specs",
+   "specs": {
+    "depth_mm": 6.9,
+    "width_mm": 76.8,
+    "height_mm": 161.5,
+    "weight_g": 179.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "5 Мп макро"
+    ],
+    "battery_mah": 5000,
+    "os": "Android 16 · One UI 8.5",
+    "ip_rating": "IP68"
+   }
+  },
+  "38969": {
+   "name": "Galaxy S26",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s26?tab=specs",
+   "specs": {
+    "display_size_in": 6.3,
+    "display_resolution": "FHD+",
+    "depth_mm": 7.2,
+    "width_mm": 71.7,
+    "height_mm": 149.6,
+    "weight_g": 167.0,
+    "soc": "Snapdragon 8 Elite Gen 5 for Galaxy, Exynos 2600 Type of AP may vary by device and market.",
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4300,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "os": "Android 16 · One UI 8.5",
+    "ip_rating": "IP68"
+   }
+  },
+  "38970": {
+   "name": "Galaxy S26+",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s26-plus?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "QHD+",
+    "depth_mm": 7.3,
+    "width_mm": 158.4,
+    "height_mm": 775.8,
+    "weight_g": 190.0,
+    "soc": "Snapdragon 8 Elite Gen 5 for Galaxy, Exynos 2600 Type of AP may vary by device and market.",
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4900,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "os": "Android 16 · One UI 8.5",
+    "ip_rating": "IP68"
+   }
+  },
+  "38971": {
+   "name": "Galaxy S26 Ultra",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s26-ultra?tab=specs",
+   "specs": {
+    "display_size_in": 6.9,
+    "display_resolution": "QHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 214.0,
+    "camera_main_mp": 200,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "50 Мп сверхширокоугольная",
+     "200 Мп широкоугольная",
+     "50 Мп телефото",
+     "10 Мп телефото"
+    ],
+    "optical_zoom_x": 10.0,
+    "soc": "Snapdragon 8 Elite Gen 5 for Galaxy",
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "ram_gb": 16,
+    "battery_mah": 5000,
+    "os": "Android 16 · One UI 8.5",
+    "ip_rating": "IP68"
+   }
+  },
+  "38973": {
+   "name": "Galaxy Z Fold 8 Ultra",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold8-ultra?tab=specs",
+   "specs": {
+    "display_outer": "6.5″",
+    "weight_g": 215.0,
+    "camera_main_mp": 200,
+    "camera_lenses": [
+     "200 Мп широкоугольная"
+    ],
+    "soc": "Snapdragon 8 Elite Gen 5 Mobile Platform for Galaxy",
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "ram_gb": 16,
+    "battery_mah": 5000,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 17 · One UI 9",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 7",
+    "bluetooth": "6.0",
+    "colors": [
+     "Graphite",
+     "Cream",
+     "Violet Shadow"
+    ]
+   }
+  },
+  "38974": {
+   "name": "Galaxy Z Fold 8",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-fold8?tab=specs",
+   "specs": {
+    "display_outer": "5.5″",
+    "weight_g": 201.0,
+    "camera_main_mp": 50,
+    "camera_lenses": [
+     "50 Мп широкоугольная"
+    ],
+    "soc": "Snapdragon 8 Elite Gen 5 Mobile Platform for Galaxy",
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "ram_gb": 16,
+    "battery_mah": 4800,
+    "charging_wired_w": 45,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 17 · One UI 9",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 7",
+    "bluetooth": "6.0",
+    "colors": [
+     "Graphite",
+     "Cream",
+     "Lavender"
+    ]
+   }
+  },
+  "38979": {
+   "name": "Galaxy s26 fe",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-s26-fe?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "FHD+",
+    "display_type": "Dynamic AMOLED 2X",
+    "refresh_hz": 120,
+    "weight_g": 193.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 12,
+    "camera_lenses": [
+     "12 Мп сверхширокоугольная",
+     "50 Мп широкоугольная",
+     "8 Мп телефото"
+    ],
+    "optical_zoom_x": 3.0,
+    "soc": "Exynos 2500 (3nm AP)",
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "ram_gb": 8,
+    "battery_mah": 4900,
+    "os": "Android 17 · One UI 9",
+    "ip_rating": "IP68",
+    "colors": [
+     "Blueberry",
+     "Graphite",
+     "Pistachio*"
+    ]
+   }
+  },
+  "38980": {
+   "name": "Galaxy Z Flip 8",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-z-flip8?tab=specs",
+   "specs": {
+    "display_outer": "4.1″",
+    "weight_g": 180.0,
+    "camera_main_mp": 50,
+    "camera_lenses": [
+     "50 Мп широкоугольная"
+    ],
+    "soc": "Exynos2600",
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "ram_gb": 12,
+    "battery_mah": 4300,
+    "charging_wired_w": 25,
+    "wireless_charging": "есть",
+    "ip_rating": "IP48",
+    "os": "Android 17 · One UI 9",
+    "network_5g": "есть",
+    "wifi": "Wi-Fi 7",
+    "bluetooth": "5.4",
+    "colors": [
+     "Graphite",
+     "Cream",
+     "Pink"
+    ]
+   }
+  },
+  "38981": {
+   "name": "Galaxy A07 5G 2026",
+   "url": "https://www.samsungmobilepress.com/media-assets/galaxy-a07-5g?tab=specs",
+   "specs": {
+    "display_size_in": 6.7,
+    "display_resolution": "HD+",
+    "depth_mm": 8.2,
+    "width_mm": 77.4,
+    "height_mm": 167.4,
+    "weight_g": 199.0,
+    "camera_main_mp": 50,
+    "front_camera_mp": 8,
+    "camera_lenses": [
+     "50 Мп основная",
+     "2 Мп датчик глубины"
+    ],
+    "soc": "Dimensity 6300 (6nm)",
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "ram_gb": 8,
+    "battery_mah": 6000,
+    "colors": [
+     "Black"
+    ]
+   }
+  }
+ }
+}

@@ -121,6 +121,8 @@ def verizon(m, cols, out, res):
         if re.match(r"(pro|max|plus|mini|e)\b", rest) and not base.endswith(rest.split("-")[0]): continue   # чужая модель (17 → 17-pro)
         rest = re.sub(r"^\d+(gb|tb)-", "", rest); rest = re.sub(r"-(prepaid|cpo|certified.*)", "", rest)
         rest = re.sub(r"-[a-z0-9]{5,}ll-a.*$|-[a-z]$", "", rest)
+        rest = re.sub(r"-?sm-?[a-z]?\d{3}.*$|-?sms?\d{3}.*$|-?sm[a-z]\d{3}.*$", "", rest).strip("-")
+        if not rest or rest in ("eco", "prepaid", "cpo", "a", "b") or re.search(r"\d", rest): continue
         code = colour_code(rest.replace("-", " "), cols)
         if not code: print("  vz: цвет не узнан", m["name"], rest); continue
         js = get(S7 + s + "_IMAGESETS?req=set,json")
