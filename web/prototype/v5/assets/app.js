@@ -144,7 +144,21 @@ async function pressFirst(id){const p=PRESS[id];if(!p)return null;const first=(O
  const cv=document.createElement('canvas');cv.width=F;cv.height=F;cv.getContext('2d').drawImage(im,j*F,0,F,F,0,0,F,F);return new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.9))}
 const ROTN={};  /* сколько первых кадров галереи — ракурсы выбранного цвета (для «Поворота») */
 let HID={};try{HID=JSON.parse(localStorage.getItem('sg-hide')||'{}')}catch(e){}   /* кадры, удалённые владельцем в режиме редактора */
-const hidSave=()=>{try{localStorage.setItem('sg-hide',JSON.stringify(HID))}catch(e){}};
+/* Удаления хранятся в общей базе сайта (db, коллекция hidden): видны на всех устройствах и всем посетителям; браузер — только запасная копия. */
+let HDB=null;const HSIG={};
+const ahash=u=>new Promise(ok=>{const i=new Image();i.onload=()=>{try{const c=document.createElement('canvas');c.width=c.height=8;const g=c.getContext('2d');g.drawImage(i,0,0,8,8);const d=g.getImageData(0,0,8,8).data;let s=[],m=0;for(let k=0;k<64;k++){const v=(d[k*4]+d[k*4+1]+d[k*4+2])/3*(d[k*4+3]/255);s.push(v);m+=v}m/=64;ok(s.map(v=>v>m?1:0).join(''))}catch(e){ok('')}};i.onerror=()=>ok('');i.src=u});
+const hidPush=async id=>{try{localStorage.setItem('sg-hide',JSON.stringify(HID))}catch(e){}
+ if(!HDB)return;const fr=HID[id]||[];
+ try{if(!fr.length){await HDB.doc('hidden/'+id).delete();return}
+  const all=await pressAll(id).catch(()=>[]);const sig={};for(const f of fr){if(HSIG[id+':'+f]==null)HSIG[id+':'+f]=all[f]?await ahash(all[f]):'';sig[f]=HSIG[id+':'+f]}
+  await HDB.doc('hidden/'+id).set({frames:fr,sig,n:all.length,at:new Date().toISOString()})}catch(e){toast('Не удалось сохранить удаление на сервере — проверьте вход в Claude')}};
+let hidQ=new Set();const hidSave=id=>{if(id!=null){hidQ.add(id)}else Object.keys(HID).forEach(k=>hidQ.add(k));const q=[...hidQ];hidQ.clear();q.forEach(k=>hidPush(k))};
+(async()=>{try{if(!window.claude||!claude.use)return;const db=await claude.use('db');if(!db)return;HDB=db;
+ const local={...HID};
+ db.collection('hidden').onSnapshot(snap=>{if(snap.metadata&&snap.metadata.fromCache)return;const srv={};snap.docs.forEach(d=>{const v=d.data();if(v&&Array.isArray(v.frames))srv[d.id]=[...v.frames]});
+  /* перенос старых удалений из браузера на сервер (один раз) */
+  if(editorOn())Object.entries(local).forEach(([k,v])=>{if(v&&v.length){const u=[...new Set([...(srv[k]||[]),...v])];if(u.length!==(srv[k]||[]).length){srv[k]=u;HID[k]=u;hidPush(k)}}});
+  HID=srv;try{localStorage.setItem('sg-hide',JSON.stringify(HID))}catch(e){}})}catch(e){}})();
 const hidOk=(id,i)=>!(HID[id]&&HID[id].includes(i));
 async function pressImgs(id){const p=PRESS[id];if(!p)return[];const all=await pressAll(id).catch(()=>[]);const cs=Object.keys(p.c);const c=PCOL[id]&&p.c[PCOL[id]]?PCOL[id]:cs[0];
  const own=(c?p.c[c].i:[]).filter(i=>hidOk(id,i)),rest=cs.filter(x=>x!==c).flatMap(x=>p.c[x].i).filter(i=>hidOk(id,i)),g=(p.g||[]).filter(i=>hidOk(id,i));ROTN[id]=own.length;
@@ -760,7 +774,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
     const mvEl=el.querySelector('model-viewer[data-m3src]');if(mvEl){const u=mvEl.dataset.m3src;(M3B[u]||(M3B[u]=fetch(u).then(r=>r.text()).then(t=>{const b=atob(t.trim()),a=new Uint8Array(b.length);for(let i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return URL.createObjectURL(new Blob([a],{type:'model/gltf-binary'}))}))).then(x=>{mvEl.src=x}).catch(()=>{})}
     el.querySelectorAll('[data-m3]').forEach(b=>b.onclick=()=>{P.m3=+b.dataset.m3;draw(t0)});
     el.querySelectorAll('[data-hid]').forEach(b=>b.onclick=async e=>{e.stopPropagation();const f=PIDX[id][k-(OWN[id]||[]).length];if(f==null)return;
-     (HID[id]=HID[id]||[]).push(f);hidSave();toast('Фото скрыто. Вернуть можно в «✎ Фото модели»');imgs=await fullSrcs(id);k=Math.min(k,imgs.length-1);draw(hasP?1:0)});
+     (HID[id]=HID[id]||[]).push(f);hidSave(id);toast('Фото скрыто. Вернуть можно в «✎ Фото модели»');imgs=await fullSrcs(id);k=Math.min(k,imgs.length-1);draw(hasP?1:0)});
     el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(hasP?1:0)});
   };draw((!imgs.length&&VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:(hasP?1:0));  /* есть фото — открываем фото; иначе видео */
 }
@@ -1113,7 +1127,7 @@ async function edOpen(cat,id){let list=await ownGet(id);const box=document.creat
  const save=async()=>{await ownPut(id,list);FULL[id]=null;TILE[id]=null};
  const redo=async i=>{list[i].out=await compose(list[i],cat);render();await save()};
  box.addEventListener('click',async e=>{const t=e.target;if(t.dataset.x!==undefined||t===box){box.remove();route();return}
-  if(t.dataset.ph!==undefined){const f=+t.dataset.ph;const L=HID[id]=HID[id]||[];const j=L.indexOf(f);j>=0?L.splice(j,1):L.push(f);if(!L.length)delete HID[id];hidSave();renderPress(box,id);return}
+  if(t.dataset.ph!==undefined){const f=+t.dataset.ph;const L=HID[id]=HID[id]||[];const j=L.indexOf(f);j>=0?L.splice(j,1):L.push(f);if(!L.length)delete HID[id];hidSave(id);renderPress(box,id);return}
   if(t.dataset.exp!==undefined){const db=await idb();const all={};await new Promise(ok=>{const c=db.transaction('own').objectStore('own').openCursor();c.onsuccess=()=>{const x=c.result;if(x){all[x.key]=x.value.map(v=>({out:v.out,bg:v.bg,scale:v.scale,dx:v.dx,dy:v.dy,name:v.name}));x.continue()}else ok()}});
    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({smartgesta_edits:1,at:new Date().toISOString(),models:all,hidden:HID})],{type:'application/json'}));a.download='smartgesta-edits.json';a.click();return}
   const it=t.closest('[data-i]');if(!it)return;const i=+it.dataset.i,act=t.dataset.act;
