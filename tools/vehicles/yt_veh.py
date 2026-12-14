@@ -2,7 +2,7 @@
 Вход: сиды data/seed/vehicles/*.json; prev-папка (ветка videos-vehicles). Выход: out/videos.json, out/channels.json.
 Ключ модели = "<cat>|<brand>|<name>" (как в manifest ветки presskit-vehicles). Только официальные каналы брендов;
 ролик привязывается, если в заголовке есть название модели целиком (для коротких названий — ещё и марка)."""
-import glob, json, os, re, sys, time, urllib.parse, urllib.request, datetime
+import glob, json, urllib.error, os, re, sys, time, urllib.parse, urllib.request, datetime
 KEY = os.environ["YOUTUBE_API_KEY"]; API = "https://www.googleapis.com/youtube/v3/"
 # марка → кандидаты-хэндлы официальных каналов (если хэндл не найден — поиск канала по названию марки, берём самый крупный)
 H = {
@@ -29,7 +29,7 @@ H = {
  "proton": ["@ProtonCars"], "perodua": ["@PeroduaOfficial"], "togg": ["@togg"], "ineos": ["@INEOSGrenadier"], "koenigsegg": ["@koenigsegg"],
  "pagani": ["@PaganiAutomobili"], "rimac": ["@RimacAutomobili"], "lada": ["@LADA_official", "@ladaru"], "moskvich": ["@moskvich_auto"],
  "aurus": ["@AurusMotors"], "evolute": ["@evolute_auto"], "tenet": ["@tenet_auto"], "solaris": ["@solaris_auto"], "volga": ["@volga_auto"],
- "xcite": ["@xcite_auto"], "sollers": ["@SollersAuto"], "gaz": ["@GAZ_official", "@gazgroup"], "atom": ["@atom_auto"],
+ "xcite": ["@xcite_auto"], "sollers": ["@SollersAuto"], "gaz": ["@GAZ_official", "@gazgroup"], 
 }
 ALIAS = {"lada": ["лада"], "moskvich": ["москвич"], "gaz": ["газ"], "volga": ["волга"]}
 VAR = {"pro", "max", "plus", "ultra", "mini", "lite", "l", "s", "x", "xl", "sport", "e", "ev", "dm", "gt", "rs", "cross", "coupe", "touring", "long", "phev"}
@@ -37,7 +37,13 @@ norm = lambda s: re.sub(r"[^a-z0-9а-яё+]+", " ", (s or "").lower().replace("+
 
 def get(ep, **p):
     p["key"] = KEY
-    with urllib.request.urlopen(API + ep + "?" + urllib.parse.urlencode(p), timeout=30) as r: return json.load(r)
+    for i in range(5):
+        try:
+            with urllib.request.urlopen(API + ep + "?" + urllib.parse.urlencode(p), timeout=30) as r: return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and i < 4: time.sleep(20 * (i + 1)); continue
+            if e.code == 404: return {"items": []}
+            raise
 
 def match(mt, tt):
     n = len(mt)
@@ -48,6 +54,9 @@ def match(mt, tt):
 def main():
     prev = sys.argv[1] if len(sys.argv) > 1 else None
     out = json.load(open(f"{prev}/videos.json")) if prev and os.path.exists(f"{prev}/videos.json") else {}
+    BADCH = {"212 Oman Official", "ACE Official", "Adess bringka OFFICIAL", "Capricorn Sims", "พี่อะตอม&น้องออโต้"}
+    out = {k: [v for v in vs if v["channel"].strip() not in BADCH] for k, vs in out.items()}
+    out = {k: v for k, v in out.items() if v}
     models = []
     for p in sorted(glob.glob("data/seed/vehicles/*.json")):
         models += json.load(open(p)).get("models", [])
@@ -67,10 +76,13 @@ def main():
                 if not items:
                     if hs and (h != hs[-1] or chans.get(b + "*")): continue
                     sr = get("search", part="snippet", q=b + " official", type="channel", maxResults=10); used += 100
-                    ids = [x["snippet"]["channelId"] for x in sr.get("items", []) if norm(x["snippet"]["channelTitle"])[:len(norm(b))] == norm(b)]
+                    time.sleep(2)
+                    ids = [x["snippet"]["channelId"] for x in sr.get("items", []) if norm(x["snippet"]["channelTitle"])[:len(norm(b))] == norm(b)
+                           and not re.search(r"sims|fan|club|dealer|motors? ltd|review|tv\b|news", x["snippet"]["channelTitle"], re.I)]
                     if not ids: print("no channel", b, h); continue
                     r = get("channels", part="contentDetails,snippet,statistics", id=",".join(ids[:5])); used += 1
-                    items = sorted(r.get("items", []), key=lambda it: -int(it.get("statistics", {}).get("subscriberCount", 0) or 0))[:1]
+                    items = sorted([it for it in r.get("items", []) if int(it.get("statistics", {}).get("subscriberCount", 0) or 0) >= 50000],
+                                   key=lambda it: -int(it.get("statistics", {}).get("subscriberCount", 0) or 0))[:1]
                     if not items: continue
                     print("found by search", b, items[0]["snippet"]["title"])
                 it = items[0]; up = it["contentDetails"]["relatedPlaylists"]["uploads"]; chans[h or b] = {"id": it["id"], "title": it["snippet"]["title"]}; chans[b + "*"] = True
@@ -101,6 +113,7 @@ def main():
                 if not match(mt, tt): continue
                 if short and not any(match(bt, tt) for bt in btoks): continue
                 if v["published_at"][:4] < str(m["year"] - 1): continue
+                if re.search(r"first[- ]generation|years of|history|heritage|anniversary|legend|classic|race|racing|rally|motorsport|gaming|game", v["title"], re.I): continue
                 hits.append(v)
             if not hits: continue
             hits.sort(key=lambda v: (0 if re.search(r"introduc|official|launch|trailer|film|reveal|world premiere|премьер|представ", v["title"], re.I) else 1, v["published_at"]))
