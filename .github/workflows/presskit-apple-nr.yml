@@ -1,0 +1,14 @@
+name: presskit-apple-nr
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 200
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p out && python tools/media/apple_newsroom.py out
+          cd out && git init -q -b presskit-apple-nr && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "iphone $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-apple-nr
