@@ -1,0 +1,154 @@
+"""press_pack v2: ветки presskit-* → data/press.txt + data/press/<id>-<k>.webp (ленты кадров F×F).
+Отличия от v1:
+- фон убирается мягко и только связанный с краями кадра, с узким порогом (серебристые/белые корпуса не «съедаются»);
+- кадр, где несколько устройств (Apple: спереди+сзади, сзади+сбоку), режется на отдельные кадры — это ракурсы для «Поворота»;
+- обрезанные краем кадра (крупные планы) отбрасываются;
+- пресс-фото (цвет с press:true в манифесте) идут отдельной галереей "g" как есть (без вырезания), только целиком.
+Формат записи: {"b","p","f","per","s","c":{код:{"i":[...],"h":"#rrggbb","n":"название"}},"g":[...]}
+Запуск: python tools/media/press_pack2.py SITE ROOT1 [ROOT2 ...]  (первый корень с моделью побеждает; MERGED=json со слияниями id)"""
+import base64, glob, gzip, json, os, sys
+import cv2, numpy as np
+from PIL import Image
+site, roots = sys.argv[1], sys.argv[2:]
+F = int(os.environ.get("F", "800")); PER = 10; TH = float(os.environ.get("BG_TH", "9"))
+os.makedirs(f"{site}/data/press", exist_ok=True)
+
+def to_rgba(path):
+    return np.array(Image.open(path).convert("RGBA"))
+
+def cut(a):
+    """a: HxWx4 uint8. Возвращает RGBA с прозрачным фоном или None, если фон не однородный/это фото."""
+    if a[..., 3].min() < 250:
+        ys, xs = np.where(a[..., 3] > 250)
+        if not len(ys): return None
+        y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+        sub = a[y0:y1 + 1, x0:x1 + 1]
+        bd = np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]])
+        bd = bd[bd[:, 3] > 250][:, :3].astype(np.int16)
+        if len(bd) and np.mean(np.abs(bd - np.median(bd, axis=0)).max(axis=1) < 12) > 0.85:
+            # непрозрачная подложка (Apple: светлый прямоугольник на прозрачном холсте) — кладём на её цвет и режем как обычно
+            a = sub[..., :3]
+            a = np.dstack([a, np.full(a.shape[:2], 255, np.uint8)])
+        else:
+            return a                     # настоящий вырез с прозрачным фоном
+    H, W = a.shape[:2]
+    rgb = a[..., :3].astype(np.int16)
+    border = np.concatenate([rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]])
+    bg = np.median(border, axis=0)
+    if np.mean(np.abs(border - bg).max(axis=1) < 12) < 0.85:
+        return None                      # края не однородные — это фото со сценой
+    d = np.abs(rgb - bg).max(axis=2).astype(np.float32)
+    near = (d <= TH).astype(np.uint8)
+    n, lab = cv2.connectedComponents(near, connectivity=4)
+    edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    region = np.isin(lab, list(edge)) & (near > 0)
+    # мягкий край: в полосе 2px вокруг области фона альфа по расстоянию до цвета фона
+    alpha = np.full((H, W), 255, np.float32)
+    alpha[region] = 0
+    ring = cv2.dilate(region.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+    ring &= ~region
+    alpha[ring] = np.clip((d[ring] - 1) * 255 / (TH * 2.2), 0, 255)
+    out = a.copy(); out[..., 3] = alpha.astype(np.uint8)
+    return out
+
+def pieces(a):
+    """Разрезать на отдельные устройства. Возвращает список RGBA-кадров (каждый — целиком в кадре)."""
+    H, W = a.shape[:2]
+    m = (a[..., 3] > 40).astype(np.uint8)
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m, connectivity=8)
+    comps = [(st[i, cv2.CC_STAT_AREA], i) for i in range(1, n)]
+    if not comps: return []
+    big = max(c[0] for c in comps)
+    res = []
+    for area, i in sorted(comps, key=lambda c: st[c[1], cv2.CC_STAT_LEFT]):
+        if area < big * 0.22: continue
+        x, y, w, h = st[i, 0], st[i, 1], st[i, 2], st[i, 3]
+        if x <= 1 or y <= 1 or x + w >= W - 1 or y + h >= H - 1:   # упирается в край — крупный план
+            continue
+        cm = (lab[y:y + h, x:x + w] == i) & (a[y:y + h, x:x + w, 3] > 200)
+        if max(cm[0].mean(), cm[-1].mean(), cm[:, 0].mean(), cm[:, -1].mean()) > 0.95:   # срез ровной линией — кусок устройства
+            continue
+        sub = a[y:y + h, x:x + w].copy()
+        keep = (lab[y:y + h, x:x + w] == i)
+        keep = cv2.dilate(keep.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
+        sub[..., 3] = np.where(keep, sub[..., 3], 0)
+        res.append(sub)
+    return res
+
+def square(sub, pad=1.06):
+    h, w = sub.shape[:2]; s = int(max(h, w) * pad)
+    c = np.zeros((s, s, 4), np.uint8); y, x = (s - h) // 2, (s - w) // 2; c[y:y + h, x:x + w] = sub
+    return Image.fromarray(c).resize((F, F), Image.LANCZOS)
+
+def photo(path):
+    im = Image.open(path).convert("RGB"); w, h = im.size
+    s = max(w, h); c = Image.new("RGBA", (s, s), (0, 0, 0, 0)); c.paste(im, ((s - w) // 2, (s - h) // 2))
+    return c.resize((F, F), Image.LANCZOS)
+
+def sig(im):
+    return np.array(im.resize((24, 24))).astype(np.int16)
+
+def dup(s, sigs):
+    return any(np.abs(s - o).mean() < 3 for o in sigs)
+
+def hexof(fr):
+    a = np.array(fr.resize((120, 120)))
+    p = a[(a[..., 3] > 200)][:, :3]
+    p = p[~((p > 236).all(axis=1))] if len(p) else p
+    if not len(p): return "#cccccc"
+    p = p[np.argsort(p.sum(axis=1))]; mid = p[len(p) // 4: len(p) * 3 // 4]
+    if not len(mid): mid = p
+    return "#%02x%02x%02x" % tuple(int(x) for x in mid.mean(axis=0))
+
+MERGED = json.load(open(os.environ["MERGED"])) if os.environ.get("MERGED") else {}
+ONLY = set(os.environ.get("ONLY", "").split()) - {""}
+out = {}
+if os.path.exists(f"{site}/data/press.txt") and not os.environ.get("FRESH"):
+    out = json.loads(gzip.decompress(base64.b64decode(open(f"{site}/data/press.txt").read())))
+done = set()
+for root in roots:
+    man = json.load(open(f"{root}/manifest.json"))
+    for k0, v in man.items():
+        k = MERGED.get(k0, k0)
+        if k in done or (ONLY and k not in ONLY): continue
+        if not v.get("found") or not v.get("colors"): continue
+        frames, cs, g, sigs = [], {}, [], []
+        for c, x in v["colors"].items():
+            if x.get("press"): continue
+            idx, hexsrc, sigs = [], None, []
+            for i in x["imgs"]:
+                try:
+                    a = cut(to_rgba(f"{root}/{i['f']}"))
+                except Exception as e:
+                    print("err", i["f"], e); continue
+                if a is None: continue
+                ps = pieces(a)
+                if (i.get("angle") or "main") == "main" and len(ps) == 2: ps = ps[::-1]   # Apple: сперва экран, потом спинка
+                for sub in ps:
+                    fr = square(sub); s = sig(fr)
+                    if dup(s, sigs): continue
+                    sigs.append(s); frames.append(fr); idx.append(len(frames) - 1)
+                    if hexsrc is None and len(ps) >= 1 and sub is ps[-1]: hexsrc = fr
+            if idx:
+                cs[c] = {"i": idx, "h": hexof(hexsrc or frames[idx[-1]]), "n": x.get("name", c)}
+        for c, x in v["colors"].items():
+            if not x.get("press"): continue
+            for i in x["imgs"]:
+                try: fr = photo(f"{root}/{i['f']}")
+                except Exception: continue
+                s = sig(fr)
+                if dup(s, sigs): continue
+                sigs.append(s); frames.append(fr); g.append(len(frames) - 1)
+        if not frames: continue
+        ns = (len(frames) + PER - 1) // PER
+        for si in range(ns):
+            part = frames[si * PER:(si + 1) * PER]; st = Image.new("RGBA", (F * len(part), F), (0, 0, 0, 0))
+            for j, fr in enumerate(part): st.paste(fr, (j * F, 0))
+            st.save(f"{site}/data/press/{k}-{si}.webp", "WEBP", quality=82, method=4)
+        out[k] = {"b": v.get("brand", ""), "p": v.get("page", ""), "f": F, "per": PER, "s": ns, "c": cs, "g": g}
+        done.add(k)
+        print(k, v.get("name"), {c: len(x["i"]) for c, x in cs.items()}, "press:", len(g), flush=True)
+raw = json.dumps(out, separators=(",", ":")).encode()
+open(f"{site}/data/press.txt", "w").write(base64.b64encode(gzip.compress(raw, 9)).decode())
+print(len(out), "models", sum(len(c["i"]) for v in out.values() for c in v["c"].values()) + sum(len(v.get("g", [])) for v in out.values()), "frames")

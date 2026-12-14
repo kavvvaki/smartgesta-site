@@ -914,7 +914,8 @@ async function route(){await route2()}  /* без View Transitions: они за�
 async function route2(){
   const h=location.hash.slice(1)||'home';megaOpen(false);
   document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('cur',h===a.dataset.nav||(a.dataset.nav==='finder'&&h.startsWith('f-'))));
-  window.scrollTo(0,0);
+  const _st=history.state,_back=!!(_st&&_st.sg);if(!_back)try{history.replaceState({sg:Date.now().toString(36)+Math.random().toString(36).slice(2,6)},'')}catch(e){}
+  if(!_back)window.scrollTo(0,0);
   try{
     if(h==='home')home();else if(h==='compare')await compareView();else if(h==='saved')await savedView();else if(h==='new'||h==='news')await newsView();else if(h==='brands')await brandsView();
     else if(h==='tips')tipsView();else if(h==='forum')forumView();
@@ -927,7 +928,13 @@ async function route2(){
     else home();
   }catch(e){console.error(e);app.innerHTML=`<section class="hero"><div class="in"><div style="padding:60px 0"><h1>Не удалось загрузить</h1><p class="sub" style="color:#c9cff3">Проверь соединение и обнови страницу.</p></div></div></section>`}
   tray();
+  if(_back)restorePos(_st.sg);
 }
+/* Назад/вперёд: страница возвращается туда, где была (по всему сайту). Позиция хранится на каждую запись истории. */
+const POSK='sg-pos';function posMap(){try{return JSON.parse(sessionStorage.getItem(POSK)||'{}')}catch(e){return{}}}
+let _posT=0;addEventListener('scroll',()=>{clearTimeout(_posT);_posT=setTimeout(()=>{const s=history.state;if(!s||!s.sg)return;const m=posMap();m[s.sg]=Math.round(scrollY);const ks=Object.keys(m);if(ks.length>300)delete m[ks[0]];try{sessionStorage.setItem(POSK,JSON.stringify(m))}catch(e){}},120)},{passive:true});
+try{history.scrollRestoration='manual'}catch(e){}
+function restorePos(id){const y=posMap()[id];if(y==null){scrollTo(0,0);return}let n=0;const go=()=>{scrollTo(0,y);if(Math.abs(scrollY-y)>4&&n++<25)setTimeout(go,80)};go()}
 let I18={};
 const CYR=/[А-Яа-яЁё]/;
 function trStr(t){if(!t||!CYR.test(t))return t;const k=t.replace(/\s+/g,' ').trim();if(I18.ui[k]!==undefined)return I18.ui[k];
