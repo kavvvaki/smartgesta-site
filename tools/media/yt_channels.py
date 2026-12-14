@@ -5,8 +5,8 @@
 import json, os, re, sys, time, urllib.parse, urllib.request, datetime
 KEY = os.environ["YOUTUBE_API_KEY"]; API = "https://www.googleapis.com/youtube/v3/"
 HANDLES = {"apple": ["@Apple"], "samsung": ["@Samsung", "@SamsungUS"], "google": ["@madebygoogle"], "xiaomi": ["@Xiaomi"],
- "huawei": ["@HuaweiMobile"], "oneplus": ["@OnePlus"], "oppo": ["@OPPO"], "vivo": ["@vivoGlobal"], "honor": ["@HONOR"],
- "motorola": ["@motorola"], "nothing": ["@nothing"], "realme": ["@realmeglobal"], "sony": ["@SonyXperia", "@sonyalpha"],
+ "huawei": ["@HuaweiMobile"], "oneplus": ["@OnePlus"], "oppo": ["@oppo"], "vivo": ["@vivo"], "honor": ["@honorglobal"],
+ "motorola": ["@motorola"], "nothing": ["@NothingTechnology"], "realme": ["@realme"], "sony": ["@SonyXperia", "@sonyalpha"],
  "asus": ["@ASUS", "@ROGGlobal"], "lenovo": ["@Lenovo", "@LenovoLegion"], "dell": ["@Dell", "@Alienware"], "hp": ["@HP"],
  "microsoft": ["@MicrosoftSurface"], "nvidia": ["@NVIDIAGeForce"], "amd": ["@AMD"], "intel": ["@intel"], "msi": ["@MSIGaming"],
  "acer": ["@Acer"], "dji": ["@DJI"], "garmin": ["@Garmin"], "canon": ["@CanonUSA"], "nikon": ["@NikonUSA"], "fujifilm": ["@FUJIFILMXseries"],
@@ -37,7 +37,14 @@ for b, hs in HANDLES.items():
     for h in hs:
         try:
             r = get("channels", part="contentDetails,snippet", forHandle=h); used += 1
-            if not r.get("items"): print("no channel", h); continue
+            if not r.get("items"):
+                sr = get("search", part="snippet", q=b, type="channel", maxResults=10); used += 100
+                ids = [x["snippet"]["channelId"] for x in sr.get("items", []) if norm(x["snippet"]["channelTitle"])[:len(norm(b))] == norm(b)]
+                if not ids: print("no channel", h); continue
+                r = get("channels", part="contentDetails,snippet,statistics", id=",".join(ids[:5])); used += 1
+                r["items"] = sorted(r.get("items", []), key=lambda it: -int(it.get("statistics", {}).get("subscriberCount", 0) or 0))[:1]
+                if not r["items"]: print("no channel", h); continue
+                print("found by search", h, r["items"][0]["snippet"]["title"])
             it = r["items"][0]; up = it["contentDetails"]["relatedPlaylists"]["uploads"]; chans[h] = {"id": it["id"], "title": it["snippet"]["title"]}
             tok = None
             for _ in range(PAGES):
