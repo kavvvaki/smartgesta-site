@@ -1,0 +1,533 @@
+{
+ "specs": {
+  "phones": [
+   [
+    "camera_main_mp",
+    "number",
+    "MP",
+    "Main camera",
+    "Основная камера",
+    "camera"
+   ],
+   [
+    "video_playback_h",
+    "number",
+    "h",
+    "Video playback",
+    "Видео без подзарядки",
+    "battery"
+   ]
+  ]
+ },
+ "models": [
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Pro Max",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111828",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 221.0,
+    "width_mm": 76.7,
+    "height_mm": 159.9,
+    "display_size_in": 6.7,
+    "display_type": "OLED",
+    "display_resolution": "2796x1290",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 29,
+    "soc": "Apple A17 Pro",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Pro",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111829",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 187.0,
+    "width_mm": 70.6,
+    "height_mm": 146.6,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2556x1179",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 23,
+    "soc": "Apple A17 Pro",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Plus",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111830",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 201.0,
+    "width_mm": 77.8,
+    "height_mm": 160.9,
+    "display_size_in": 6.7,
+    "display_type": "OLED",
+    "display_resolution": "2796x1290",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 26,
+    "soc": "Apple A16 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111831",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 171.0,
+    "width_mm": 71.6,
+    "height_mm": 147.6,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2556x1179",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 20,
+    "soc": "Apple A16 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Pro Max",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111846",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 240.0,
+    "display_size_in": 6.7,
+    "display_type": "OLED",
+    "display_resolution": "2796x1290",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 29,
+    "soc": "Apple A16 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Pro",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111849",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 206.0,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2556x1179",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 23,
+    "charging_wired_w": 20,
+    "soc": "Apple A16 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111850",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 172.0,
+    "width_mm": 71.5,
+    "height_mm": 146.7,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2532x1170",
+    "display_ppi": 460,
+    "camera_main_mp": 12,
+    "video_playback_h": 20,
+    "soc": "Apple A15 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Plus",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111854",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 203.0,
+    "display_size_in": 6.7,
+    "display_type": "OLED",
+    "display_resolution": "2778x1284",
+    "display_ppi": 458,
+    "camera_main_mp": 12,
+    "video_playback_h": 26,
+    "soc": "Apple A15 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone SE (3rd generation)",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111866",
+   "specs": {
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "weight_g": 144.0,
+    "width_mm": 67.3,
+    "height_mm": 138.4,
+    "display_size_in": 4.7,
+    "display_type": "LCD",
+    "display_resolution": "1334x750",
+    "display_ppi": 326,
+    "camera_main_mp": 12,
+    "video_playback_h": 15,
+    "soc": "Apple A15 Bionic",
+    "ip_rating": "IP67",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 Pro Max",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111870",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 240.0,
+    "display_size_in": 6.7,
+    "display_type": "OLED",
+    "display_resolution": "2778x1284",
+    "display_ppi": 458,
+    "video_playback_h": 28,
+    "charging_wired_w": 20,
+    "soc": "Apple A15 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 Pro",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111871",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 204.0,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2532x1170",
+    "display_ppi": 460,
+    "video_playback_h": 22,
+    "charging_wired_w": 20,
+    "soc": "Apple A15 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111872",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 174.0,
+    "width_mm": 71.5,
+    "height_mm": 146.7,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2532x1170",
+    "display_ppi": 460,
+    "video_playback_h": 19,
+    "soc": "Apple A15 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 mini",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111873",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 141.0,
+    "display_size_in": 5.4,
+    "display_type": "OLED",
+    "display_resolution": "2340x1080",
+    "display_ppi": 476,
+    "video_playback_h": 17,
+    "soc": "Apple A15 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 Pro Max",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111874",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 228.0,
+    "display_size_in": 6.7,
+    "display_type": "OLED",
+    "display_resolution": "2778x1284",
+    "display_ppi": 458,
+    "video_playback_h": 20,
+    "charging_wired_w": 20,
+    "soc": "Apple A14 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111876",
+   "specs": {
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "weight_g": 164.0,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2532x1170",
+    "display_ppi": 460,
+    "video_playback_h": 17,
+    "charging_wired_w": 20,
+    "soc": "Apple A14 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 Mini",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111877",
+   "specs": {
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "weight_g": 135.0,
+    "display_size_in": 5.4,
+    "display_type": "OLED",
+    "display_resolution": "2340x1080",
+    "display_ppi": 476,
+    "video_playback_h": 15,
+    "charging_wired_w": 20,
+    "soc": "Apple A14 Bionic",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone SE (2nd generation)",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111882",
+   "specs": {
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "weight_g": 148.0,
+    "width_mm": 67.3,
+    "height_mm": 138.4,
+    "display_size_in": 4.7,
+    "display_type": "LCD",
+    "display_resolution": "1334x750",
+    "display_ppi": 326,
+    "camera_main_mp": 12,
+    "video_playback_h": 13,
+    "charging_wired_w": 18,
+    "soc": "Apple A13 Bionic",
+    "ip_rating": "IP67",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16",
+   "year": 2024,
+   "url": "https://support.apple.com/en-us/121029",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 170.0,
+    "width_mm": 71.6,
+    "height_mm": 147.6,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2556x1179",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 22,
+    "charging_wired_w": 30,
+    "soc": "Apple A18",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Plus",
+   "year": 2024,
+   "url": "https://support.apple.com/en-us/121030",
+   "specs": {
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "weight_g": 199.0,
+    "width_mm": 77.8,
+    "height_mm": 160.9,
+    "display_size_in": 6.7,
+    "display_type": "OLED",
+    "display_resolution": "2796x1290",
+    "display_ppi": 460,
+    "camera_main_mp": 48,
+    "video_playback_h": 27,
+    "charging_wired_w": 30,
+    "soc": "Apple A18",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Pro Max",
+   "year": 2024,
+   "url": "https://support.apple.com/en-us/121032",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 227.0,
+    "width_mm": 77.6,
+    "height_mm": 163.0,
+    "display_size_in": 6.9,
+    "display_type": "OLED",
+    "display_resolution": "2868x1320",
+    "display_ppi": 460,
+    "video_playback_h": 33,
+    "charging_wired_w": 30,
+    "soc": "Apple A18 Pro",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  }
+ ]
+}
