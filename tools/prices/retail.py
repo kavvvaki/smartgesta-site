@@ -2,7 +2,7 @@
 в названии которых модель указана точно (не «Pro» вместо «Pro Max», не чехлы и не стёкла). Цена — как на карточке, «от» = минимум.
   python tools/prices/retail.py MODELS_JSON OUT_DIR [store ...]
 MODELS_JSON: [{"id","brand","name","q"}]. Выход: OUT/retail.json {id: [offer]}, OUT/retail_log.json (что не получилось и почему)."""
-import asyncio, datetime, json, os, re, sys, urllib.parse
+import html, urllib.request, asyncio, datetime, json, os, re, sys, urllib.parse
 from playwright.async_api import async_playwright
 NOW = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 # магазин: (страна, валюта, шаблон поиска, состояние, город)
@@ -41,6 +41,7 @@ def exact_any(title, names): return any(exact(title, n) for n in names)
 
 def money(s):
     s = s.replace("\xa0", " ").replace(" ", " ")
+    s = re.sub(r"(?<=\d),(?=\d{2},\d{3}\b|\d{2},\d{2},\d{3}\b)", "", s)    # индийская запись 1,34,900 → 134,900
     m = re.search(r"(\d{1,3}(?:[ .,]\d{3})+|\d+)(?:[.,](\d{2}))?\s*" + CUR_RX, s) or re.search(CUR_RX + r"\s*(\d{1,3}(?:[ .,]\d{3})+|\d+)(?:[.,](\d{2}))?", s)
     if not m: return None
     whole = re.sub(r"[ .,]", "", m.group(1)); frac = m.group(2) or "0"
@@ -55,9 +56,29 @@ JS = r"""(name)=>{const n=name.toLowerCase();const out=[];const seen=new Set();
   const key=t+'|'+a.href;if(price&&!seen.has(key)){seen.add(key);out.push({t,href:a.href,price})}}
  return out.slice(0,60)}"""
 
+HTTP_STORES = {"Flipkart"}   # отдают обычную HTML-страницу без браузера (браузер они блокируют)
+def http_cards(url, names):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36",
+                                               "Accept-Language": "en-IN,en;q=0.9"})
+    h = urllib.request.urlopen(req, timeout=40).read().decode("utf-8", "replace")
+    out = []
+    for nm in names:
+        for mm in re.finditer(r">([^<>]{0,40}" + re.escape(nm) + r"[^<>]{0,120})<", h, re.I):
+            rest = h[mm.end():mm.end() + 6000]
+            pr = re.search(r">\s*(₹\s?[\d,]+)\s*<", rest)
+            hr = re.findall(r'href="(/[^"]+/p/[^"]+)"', h[max(0, mm.start() - 3000):mm.start()])
+            if not re.search(r"\d+\s*(GB|TB)", mm.group(1), re.I): continue      # название карточки, а не строка поиска
+            if pr: out.append({"t": mm.group(1).strip(), "href": html.unescape(urllib.parse.urljoin(url, hr[-1])) if hr else url, "price": pr.group(1)})
+    return out
+
 async def one(ctx, store, cfg, m):
     cc, cur, tpl, cond, city = cfg
     url = tpl.format(q=urllib.parse.quote(m["q"]))
+    if store in HTTP_STORES:
+        try: cards = await asyncio.to_thread(http_cards, url, m.get("names", [m["name"]]))
+        except Exception as e: return None, f"{store} {m['name']}: {type(e).__name__}"
+        title = ""
+        return pick(store, cfg, m, url, cards, title)
     pg = await ctx.new_page()
     try:
         await pg.goto(url, wait_until="domcontentloaded", timeout=45000)
@@ -71,6 +92,10 @@ async def one(ctx, store, cfg, m):
     except Exception as e:
         await pg.close(); return None, f"{store} {m['name']}: {type(e).__name__}"
     await pg.close()
+    return pick(store, cfg, m, url, cards, title)
+
+def pick(store, cfg, m, url, cards, title):
+    cc, cur, tpl, cond, city = cfg
     got = []
     for c in cards:
         if not exact_any(c["t"], m.get("names", [m["name"]])): continue

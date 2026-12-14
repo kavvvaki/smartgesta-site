@@ -21,7 +21,9 @@ for mid in set(A) | set(T):
         if re.search(r"Remove filter|Refined by|чехол|case\b|плёнк|стекло|Schutz|Displayschutz|Panzer|H[uü]lle|glass|protector", n, re.I): drop.append(("мусор", o["s"], n[:50])); continue
         if re.search(r"\((Verizon|AT&T|T-Mobile|Sprint|Boost|Visible|Cricket)\)", n): drop.append(("цена с контрактом оператора", o["s"], n[:50])); continue
         if re.search(r"refurbish|восстановлен|generalüberholt|reconditionn", n, re.I): o["cond"] = "refurb"
-        o["n"] = re.sub(r"^[\d\s%\-–]+(?=\S)", "", n).strip()
+        n = re.sub(r"^[\d\s%\-–]+(?=\S)", "", n)
+        n = re.split(r"\s\d+\s\(\d+\)|\sВ корзину|\s\d[\d\s]*₸|\sСамовывоз|\sДоставка", n)[0]
+        o["n"] = n.strip()[:90]
         ref = min(base_cc[o["cc"]]) if o["cc"] in base_cc else (base_usd * R["rates"].get(o["cur"], 0) if base_usd else None)
         if o["cond"] == "new" and ref and not (0.55 * ref <= o["p"] <= 1.8 * ref):
             drop.append(("цена вне 0.55–1.8 от Apple", o["s"], o["p"], round(ref))); continue
