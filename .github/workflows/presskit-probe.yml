@@ -1,0 +1,23 @@
+name: presskit-probe
+# Сохраняет HTML официальных пресс-сайтов, чтобы написать точный сборщик пресс-фото
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir out && cd out
+          UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36 SmartgestaPressBot"
+          get(){ curl -sL --max-time 40 -A "$UA" -o "$1" -w "%{http_code} $1 %{size_download}\n" "$2" >> codes.txt || echo "ERR $1" >> codes.txt; }
+          get sam_search.html "https://news.samsung.com/global/?s=Galaxy+S26+Ultra"
+          get sam_media.html "https://news.samsung.com/global/media-library"
+          get sam_s26.html "https://news.samsung.com/global/tag/galaxy-s26"
+          get apple_nr.html "https://www.apple.com/newsroom/"
+          get apple_iph.html "https://www.apple.com/newsroom/archive/iphone/"
+          get google_kw.html "https://blog.google/products/pixel/"
+          get xiaomi_mi.html "https://www.mi.com/global/discover/newsroom"
+          get gsma_dummy.html "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/"
+          cat codes.txt
+          git init -q -b presskit-probe && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm probe && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-probe
