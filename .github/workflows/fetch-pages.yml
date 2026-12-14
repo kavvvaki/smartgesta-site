@@ -1,0 +1,17 @@
+name: fetch-pages
+# Сохранить HTML официальных страниц (список URL в файле) в ветку pages-<name> — для разбора характеристик
+on:
+  workflow_dispatch:
+    inputs: { list: { required: true }, name: { required: true } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir out; UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36 SmartgestaBot"
+          while read -r u; do [ -z "$u" ] && continue; f=$(echo "$u" | sed 's#https\?://##; s#[^A-Za-z0-9]#_#g').html
+            curl -sL --max-time 40 -A "$UA" -o "out/$f" -w "%{http_code} $u\n" "$u" >> out/codes.txt || true; sleep 0.5; done < ${{ inputs.list }}
+          cd out && git init -q -b pages-${{ inputs.name }} && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm pages && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" pages-${{ inputs.name }}

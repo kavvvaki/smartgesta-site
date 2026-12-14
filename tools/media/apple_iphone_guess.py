@@ -19,7 +19,7 @@ M = [  # id, slug, ym, size, colors
  (18206, "16", "202409", "6-1inch", "black white pink teal ultramarine"), (18197, "16-plus", "202409", "6-7inch", "black white pink teal ultramarine"),
  (18205, "16-pro", "202409", "6-3inch", "blacktitanium whitetitanium naturaltitanium deserttitanium"), (18204, "16-pro-max", "202409", "6-9inch", "blacktitanium whitetitanium naturaltitanium deserttitanium"),
  (18227, "16e", "202502", "6-1inch", "black white"), (18228, "17-pro", "202509", "6-3inch", "silver cosmicorange deepblue"), (18229, "17-pro-max", "202509", "6-9inch", "silver cosmicorange deepblue"),
- (18235, "duo", "202609", "7-6inch", "black silver blue"),
+ (18235, "duo", "202609", "7-6inch", "night-sky star-white"),
 ]
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
 man = json.load(open(f"{out}/manifest.json")) if os.path.exists(f"{out}/manifest.json") else {}
@@ -37,8 +37,10 @@ def cands(slug, ym, size, c):
          f"iphone-{slug}-{c}-select-{y}", f"iphone-{slug}-{c}-select", f"iphone-{slug}-{c}-hero"]
     if slug == "se": L += [f"iphone-se-{c}-select-{y}", f"iphone-se-{c}-select-{ym}"]
     return L
+import re as _re
+def hy(c): return _re.sub(r"(?<=[a-z])(blue|green|purple|black|titanium|white|gold|orange|sky|red)$", r"-\1", c)
 def one(mid, slug, ym, size, color):
-    for n in cands(slug, ym, size, color):
+    for n in cands(slug, ym, size, color) + (cands(slug, ym, size, hy(color)) if hy(color) != color else []):
         im = fetch(n)
         if im: return n, im
     for mo in months:
