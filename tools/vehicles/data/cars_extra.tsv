@@ -1,0 +1,127 @@
+cat	brand	name	year	basis	url
+cars	Lada	Iskra	2025	sales	https://ru.wikipedia.org/wiki/Lada_Iskra
+cars	Lada	Azimut	2025	introduced	https://ru.wikipedia.org/wiki/Lada_Azimut
+cars	Lada	Aura	2023	introduced	https://en.wikipedia.org/wiki/Lada_Aura
+cars	Lada	Vesta (2023)	2023	sales	https://ru.wikipedia.org/wiki/Lada_Vesta
+cars	Lada	Niva Travel	2020	introduced	https://ru.wikipedia.org/wiki/Lada_Niva_Travel
+cars	Lada	e-Largus	2024	sales	https://ru.wikipedia.org/wiki/Lada_Largus
+cars	Lada	X-Cross 5	2023	sales	https://www.lada.ru/en/press-releases/121463
+cars	Moskvich	3	2022	sales	https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B8%D1%87_3
+cars	Moskvich	3e	2022	sales	https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B8%D1%87_3
+cars	Moskvich	6	2024	sales	https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B8%D1%87_6
+cars	Moskvich	8	2025	sales	https://www.autonews.ru/news/6894b4199a79473fb59cad42
+cars	Aurus	Komendant	2022	introduced	https://ru.wikipedia.org/wiki/Aurus_Komendant
+cars	Evolute	i-Pro	2022	sales	https://habr.com/ru/amp/publications/695616
+cars	Evolute	i-Joy	2022	sales	https://habr.com/ru/post/686334
+cars	Evolute	i-Jet	2023	sales	https://habr.com/ru/post/686334
+cars	Evolute	i-Space	2023	sales	https://ru.wikipedia.org/wiki/Dongfeng_580
+cars	Evolute	i-Sky	2023	sales	https://ru.wikipedia.org/wiki/Forthing_T5_EVO
+cars	XCite	X-Cross 7	2024	sales	https://www.zr.ru/content/news/956026-xcite-obyavlyaet-o-starte-proda/
+cars	XCite	X-Cross 8	2024	sales	https://www.zr.ru/content/news/961725-brend-xcite-predstavil-krossov/
+cars	Tenet	T7	2025	sales	https://www.autonews.ru/news/68a72c649a79478022c9fc55
+cars	Tenet	T4	2025	sales	https://iz.ru/1943173/2025-08-26/rossiiskii-brend-tenet-raskryl-tceny-krossovera-t4-i-zapustil-prodazhi
+cars	Tenet	T8	2025	sales	https://www.autonews.ru/news/68c3fa679a7947db501cca0f
+cars	Tenet	A8	2026	sales	https://mobile-review.com/all/news/tenet-nachala-prodazhi-sedana-a8/
+cars	Solaris	HS	2024	sales	https://www.autonews.ru/news/65eff1449a79479d7771389c
+cars	Solaris	HC	2024	sales	https://uk.finance.yahoo.com/news/russian-owner-hyundais-old-st-154001364.html
+cars	Solaris	KRS	2024	sales	https://www.autonews.ru/news/65faa57d9a79476d74f7f94c
+cars	Solaris	KRX	2024	sales	https://www.autonews.ru/news/65faa57d9a79476d74f7f94c
+cars	Volga	K50	2026	sales	https://rg.ru/2026/06/19/v-rossii-nachalis-prodazhi-novyh-volga-obiavleny-vse-ceny.html
+cars	Volga	K40	2026	sales	https://rg.ru/2026/06/19/v-rossii-nachalis-prodazhi-novyh-volga-obiavleny-vse-ceny.html
+cars	Volga	C50	2026	sales	https://rg.ru/2026/06/19/v-rossii-nachalis-prodazhi-novyh-volga-obiavleny-vse-ceny.html
+cars	Sollers	ST6	2023	sales	https://ru.wikipedia.org/wiki/Sollers_ST
+cars	Sollers	SP7	2024	sales	https://ru.wikipedia.org/wiki/Sollers_SP7
+vans	Sollers	Argo	2023	sales	https://ru.wikipedia.org/wiki/Sollers_Argo
+vans	Sollers	Atlant	2023	sales	https://ru.wikipedia.org/wiki/JAC_Sunray
+vans	GAZ	Gazelle NN	2021	introduced	https://ru.wikipedia.org/wiki/%D0%93%D0%90%D0%97%D0%B5%D0%BB%D1%8C_NEXT
+vans	GAZ	Sobol NN	2022	introduced	https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C_NEXT
+cars	Toyota	RAV4 (XA60)	2025	introduced	https://en.wikipedia.org/wiki/Toyota_RAV4
+cars	Toyota	Land Cruiser (J300)	2021	introduced	https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_(J300)
+cars	Toyota	Land Cruiser Prado (J250)	2023	introduced	https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado_(J250)
+cars	Toyota	Crown (S235)	2022	introduced	https://en.wikipedia.org/wiki/Toyota_Crown_(S235)
+cars	Toyota	Prius (XW60)	2022	introduced	https://en.wikipedia.org/wiki/Toyota_Prius_(XW60)
+cars	Toyota	Tundra (XK70)	2021	introduced	https://en.wikipedia.org/wiki/Toyota_Tundra
+cars	Toyota	Sequoia (XK80)	2022	introduced	https://en.wikipedia.org/wiki/Toyota_Sequoia
+cars	Toyota	4Runner (N500)	2024	introduced	https://en.wikipedia.org/wiki/Toyota_4Runner
+cars	Toyota	Alphard (AH40)	2023	introduced	https://en.wikipedia.org/wiki/Toyota_Alphard
+cars	Lexus	LX (J310)	2021	introduced	https://en.wikipedia.org/wiki/Lexus_LX
+cars	Lexus	NX (AZ20)	2021	introduced	https://en.wikipedia.org/wiki/Lexus_NX
+cars	Lexus	RX (AL30)	2022	introduced	https://en.wikipedia.org/wiki/Lexus_RX
+cars	Lexus	GX (J250)	2023	introduced	https://en.wikipedia.org/wiki/Lexus_GX
+cars	Kia	Sportage (NQ5)	2021	introduced	https://en.wikipedia.org/wiki/Kia_Sportage
+cars	Kia	Sorento (MQ4)	2020	introduced	https://en.wikipedia.org/wiki/Kia_Sorento
+cars	Kia	Carnival (KA4)	2020	introduced	https://en.wikipedia.org/wiki/Kia_Carnival
+cars	Kia	Niro (SG2)	2021	introduced	https://en.wikipedia.org/wiki/Kia_Niro
+cars	Kia	Carens (KY)	2021	introduced	https://en.wikipedia.org/wiki/Kia_Carens
+cars	Hyundai	Tucson (NX4)	2020	introduced	https://en.wikipedia.org/wiki/Hyundai_Tucson
+cars	Hyundai	Santa Fe (MX5)	2023	introduced	https://en.wikipedia.org/wiki/Hyundai_Santa_Fe
+cars	Hyundai	Kona (SX2)	2023	introduced	https://en.wikipedia.org/wiki/Hyundai_Kona
+cars	Hyundai	Elantra (CN7)	2020	introduced	https://en.wikipedia.org/wiki/Hyundai_Elantra
+cars	Hyundai	i20 (BC3)	2020	introduced	https://en.wikipedia.org/wiki/Hyundai_i20
+cars	Hyundai	Palisade (LX3)	2025	introduced	https://en.wikipedia.org/wiki/Hyundai_Palisade
+cars	Genesis	G80 (RG3)	2020	introduced	https://en.wikipedia.org/wiki/Genesis_G80
+cars	Genesis	G90 (RS4)	2021	introduced	https://en.wikipedia.org/wiki/Genesis_G90
+cars	Nissan	Qashqai (J12)	2021	introduced	https://en.wikipedia.org/wiki/Nissan_Qashqai
+cars	Nissan	X-Trail (T33)	2021	introduced	https://en.wikipedia.org/wiki/Nissan_X-Trail
+cars	Nissan	Patrol (Y63)	2024	introduced	https://en.wikipedia.org/wiki/Nissan_Patrol
+cars	Nissan	Kicks (P16)	2024	introduced	https://en.wikipedia.org/wiki/Nissan_Kicks
+cars	Nissan	Leaf (ZE2)	2025	introduced	https://en.wikipedia.org/wiki/Nissan_Leaf
+cars	Honda	Accord (eleventh generation)	2022	introduced	https://en.wikipedia.org/wiki/Honda_Accord
+cars	Honda	Pilot (fourth generation)	2022	introduced	https://en.wikipedia.org/wiki/Honda_Pilot
+cars	Honda	N-Box (third generation)	2023	introduced	https://en.wikipedia.org/wiki/Honda_N-Box
+cars	Honda	Fit (fourth generation)	2020	sales	https://en.wikipedia.org/wiki/Honda_Fit
+cars	Mitsubishi	Outlander (GN)	2021	introduced	https://en.wikipedia.org/wiki/Mitsubishi_Outlander
+cars	Mitsubishi	Triton (sixth generation)	2023	introduced	https://en.wikipedia.org/wiki/Mitsubishi_Triton
+cars	Subaru	Forester (SL)	2023	introduced	https://en.wikipedia.org/wiki/Subaru_Forester
+cars	Subaru	BRZ (ZD8)	2021	introduced	https://en.wikipedia.org/wiki/Subaru_BRZ
+cars	Subaru	WRX (VB)	2021	introduced	https://en.wikipedia.org/wiki/Subaru_WRX
+cars	Suzuki	Swift (fourth generation)	2023	introduced	https://en.wikipedia.org/wiki/Suzuki_Swift
+cars	Suzuki	Dzire (fourth generation)	2024	introduced	https://en.wikipedia.org/wiki/Suzuki_Dzire
+cars	Dacia	Sandero (third generation)	2020	introduced	https://en.wikipedia.org/wiki/Dacia_Sandero
+cars	Dacia	Logan (third generation)	2020	introduced	https://en.wikipedia.org/wiki/Dacia_Logan
+cars	Dacia	Duster (third generation)	2023	introduced	https://en.wikipedia.org/wiki/Dacia_Duster
+cars	Peugeot	308 (third generation)	2021	introduced	https://en.wikipedia.org/wiki/Peugeot_308
+cars	Peugeot	3008 (third generation)	2023	introduced	https://en.wikipedia.org/wiki/Peugeot_3008
+cars	Peugeot	5008 (third generation)	2024	introduced	https://en.wikipedia.org/wiki/Peugeot_5008
+cars	Citroën	C3 (fourth generation)	2023	introduced	https://en.wikipedia.org/wiki/Citro%C3%ABn_C3
+cars	Citroën	C3 Aircross (second generation)	2024	introduced	https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross
+cars	Opel	Astra (L)	2021	introduced	https://en.wikipedia.org/wiki/Opel_Astra
+cars	Opel	Grandland (second generation)	2024	introduced	https://en.wikipedia.org/wiki/Opel_Grandland
+cars	Chevrolet	Colorado (third generation)	2022	introduced	https://en.wikipedia.org/wiki/Chevrolet_Colorado
+cars	Chevrolet	Traverse (third generation)	2023	introduced	https://en.wikipedia.org/wiki/Chevrolet_Traverse
+cars	Chevrolet	Trax (second generation)	2022	introduced	https://en.wikipedia.org/wiki/Chevrolet_Trax
+cars	GMC	Canyon (third generation)	2022	introduced	https://en.wikipedia.org/wiki/GMC_Canyon
+cars	Cadillac	Escalade (fifth generation)	2020	introduced	https://en.wikipedia.org/wiki/Cadillac_Escalade
+cars	Ford	Ranger (P703)	2021	introduced	https://en.wikipedia.org/wiki/Ford_Ranger_(P703)
+cars	Ford	Everest (third generation)	2022	introduced	https://en.wikipedia.org/wiki/Ford_Everest
+cars	Ford	Bronco (sixth generation)	2020	introduced	https://en.wikipedia.org/wiki/Ford_Bronco
+cars	Ford	Mustang Mach-E	2020	sales	https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E
+cars	Ford	Expedition (fifth generation)	2024	introduced	https://en.wikipedia.org/wiki/Ford_Expedition
+cars	Jeep	Grand Cherokee (WL)	2021	introduced	https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)
+cars	Mercedes-Benz	GLC (X254)	2022	introduced	https://en.wikipedia.org/wiki/Mercedes-Benz_GLC
+cars	Mercedes-Benz	CLA (C178)	2025	introduced	https://en.wikipedia.org/wiki/Mercedes-Benz_CLA
+cars	BMW	2 Series Active Tourer (U06)	2021	introduced	https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer
+cars	BMW	2 Series Gran Coupé (F74)	2024	introduced	https://en.wikipedia.org/wiki/BMW_2_Series_Gran_Coup%C3%A9
+cars	BMW	X2 (U10)	2023	introduced	https://en.wikipedia.org/wiki/BMW_X2
+cars	BMW	M5 (G90)	2024	introduced	https://en.wikipedia.org/wiki/BMW_M5
+cars	Mini	Cooper (J01)	2023	introduced	https://en.wikipedia.org/wiki/Mini_Hatch
+cars	Mini	Countryman (U25)	2023	introduced	https://en.wikipedia.org/wiki/Mini_Countryman
+cars	Audi	A3 (8Y)	2020	introduced	https://en.wikipedia.org/wiki/Audi_A3
+cars	Audi	A5 (B10)	2024	introduced	https://en.wikipedia.org/wiki/Audi_A5
+cars	Audi	A6 (C9)	2025	introduced	https://en.wikipedia.org/wiki/Audi_A6
+cars	Audi	Q5 (FY2)	2024	introduced	https://en.wikipedia.org/wiki/Audi_Q5
+cars	Audi	Q3 (third generation)	2025	introduced	https://en.wikipedia.org/wiki/Audi_Q3
+cars	Porsche	Macan Electric	2024	introduced	https://en.wikipedia.org/wiki/Porsche_Macan
+cars	Porsche	Cayenne Electric	2025	introduced	https://en.wikipedia.org/wiki/Porsche_Cayenne
+cars	Land Rover	Range Rover Sport (L461)	2022	introduced	https://en.wikipedia.org/wiki/Range_Rover_Sport
+cars	Volkswagen	Tiguan (third generation)	2023	introduced	https://en.wikipedia.org/wiki/Volkswagen_Tiguan
+cars	Volkswagen	Amarok (second generation)	2022	introduced	https://en.wikipedia.org/wiki/Volkswagen_Amarok
+cars	Škoda	Kodiaq (second generation)	2023	introduced	https://en.wikipedia.org/wiki/%C5%A0koda_Kodiaq
+cars	Škoda	Superb (B9)	2023	introduced	https://en.wikipedia.org/wiki/%C5%A0koda_Superb
+cars	Škoda	Fabia (fourth generation)	2021	introduced	https://en.wikipedia.org/wiki/%C5%A0koda_Fabia
+cars	Cupra	Leon	2020	introduced	https://en.wikipedia.org/wiki/Cupra_Leon
+cars	Tesla	Model Y	2020	sales	https://en.wikipedia.org/wiki/Tesla_Model_Y
+cars	Tesla	Cybertruck	2023	sales	https://en.wikipedia.org/wiki/Tesla_Cybertruck
+cars	Rivian	R1T	2021	sales	https://en.wikipedia.org/wiki/Rivian_R1T
+cars	Rivian	R1S	2021	sales	https://en.wikipedia.org/wiki/Rivian_R1S
+cars	Haval	H6 (third generation)	2020	introduced	https://en.wikipedia.org/wiki/Haval_H6

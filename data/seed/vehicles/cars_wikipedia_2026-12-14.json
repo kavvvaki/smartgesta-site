@@ -1,0 +1,10267 @@
+{
+"note": "Легковые и малые фургоны 2020+: англ. Википедия «Cars introduced in YYYY» (год представления) + ручные дополнения с источниками (российские марки, новые поколения). Порядок: от новых к старым. basis: introduced = год премьеры, sales = год начала продаж/производства.",
+"categories": [],
+"specs": {},
+"models": [
+{
+"cat": "cars",
+"brand": "212",
+"name": "X03",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/212_X03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aion",
+"name": "N60",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Aion_N60",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aion",
+"name": "Ray 7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Aion_Ray_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aistaland",
+"name": "GT7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Aistaland_GT7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aistaland",
+"name": "GX7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Aistaland_GX7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AITO",
+"name": "M6",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/AITO_M6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Alfa Romeo",
+"name": "Cuorerosso",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Cuorerosso",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Alpha T7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Alpha_T7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Beta S3",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Beta_S3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Wendao V9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Wendao_V9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aston Martin",
+"name": "Valen",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_Valen",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "A2 e-tron",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Audi_A2_e-tron",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AUDI",
+"name": "E7X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/AUDI_E7X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "Q9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Audi_Q9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Avatr",
+"name": "T09",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Avatr_T09",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Beijing",
+"name": "Xingtan 5X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Beijing_Xingtan_5X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bentley",
+"name": "Torcal",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Bentley_Torcal",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "3 Series (G50)",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BMW_3_Series_%28G50%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "i3 (NA0)",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BMW_i3_%28NA0%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "iX4",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BMW_iX4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "X5 (G65)",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BMW_X5_%28G65%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bovensiepen",
+"name": "Spider",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Bovensiepen_Spider",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Electra E7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Buick_Electra_E7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Electra GS",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Buick_Electra_GS",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Dahan",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Dahan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Datang",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Datang",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Dolphin G",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Dolphin_G",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Mako",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Mako",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Qin Max",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Qin_Max",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seal 08",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Seal_08",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Sealion 08",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Sealion_08",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Song Ultra",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Song_Ultra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Whale",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/BYD_Whale",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Nevo Q06",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Changan_Nevo_Q06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Arrizo 9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Chery_Arrizo_9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Q",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Chery_Q",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Stockman",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Chery_Stockman",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Tiggo V",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Chery_Tiggo_V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Sonic (crossover)",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Sonic_%28crossover%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cupra",
+"name": "Raval",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Cupra_Raval",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Striker",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Dacia_Striker",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "Z",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Denza_Z",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "Z9S",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Denza_Z9S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Donkervoort",
+"name": "P24 RS",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Donkervoort_P24_RS",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "DS",
+"name": "No. 7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/DS_No._7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Epicland",
+"name": "X9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Epicland_X9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fangchengbao",
+"name": "Formula S",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Fangchengbao_Formula_S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fangchengbao",
+"name": "Ti9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Fangchengbao_Ti9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "Luce",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Ferrari_Luce",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fiat",
+"name": "Grizzly",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Fiat_Grizzly",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Fathom",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Ford_Fathom",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Ford",
+"name": "Transit City",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Ford_Transit_City",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Foxtron",
+"name": "Cavira",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Foxtron_Cavira",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Freelander",
+"name": "8",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Freelander_8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "GAC",
+"name": "Yue 7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/GAC_Yue_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Boyue REV",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Geely_Boyue_REV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy Cruiser 700",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_Cruiser_700",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy M7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_M7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy Starshine 7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_Starshine_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy TT",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_TT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Preface TCR",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Geely_Preface_TCR",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Genesis",
+"name": "GV90",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Genesis_GV90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Gordon Murray Automotive",
+"name": "S1",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Gordon_Murray_Automotive_S1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "H10",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Haval_H10",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hennessey",
+"name": "Blackbird",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Hennessey_Blackbird",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "Alpha",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Honda_Alpha",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "G919",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Hongqi_G919",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "Tiangong 07",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Hongqi_Tiangong_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Huajing",
+"name": "S",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Huajing_S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyptec",
+"name": "S600",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Hyptec_S600",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Ioniq 3",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Ioniq V",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "ICar",
+"name": "V25",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/ICar_V25",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IM Motors",
+"name": "LS8",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/IM_LS8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Infiniti",
+"name": "QX65",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Infiniti_QX65",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jaguar",
+"name": "Type 01",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Jaguar_Type_01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetour",
+"name": "TX",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Jetour_TX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetour",
+"name": "Zongheng F700",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Jetour_Zongheng_F700",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetta",
+"name": "M6",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Jetta_M6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "EV2",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Kia_EV2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Kia",
+"name": "PV7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Kia_PV7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lancia",
+"name": "Gamma (2026)",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Lancia_Gamma_%282026%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Land Rover",
+"name": "GT",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Range_Rover_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "A05",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_A05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "D99",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_D99",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lecar",
+"name": "459",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Lecar_459",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "TZ",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Lexus_TZ",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "i9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Li_i9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lincoln",
+"name": "Aviator EX8",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Lincoln_Aviator_EX8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Luxeed",
+"name": "RX",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Luxeed_RX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Luxeed",
+"name": "V9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Luxeed_V9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "M-Hero",
+"name": "X700",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/M-Hero_X700",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maextro",
+"name": "V680",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Maextro_V680",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maextro",
+"name": "V800",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Maextro_V800",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "XUV 7XO",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Mahindra_XUV_7XO",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "McLaren",
+"name": "McL 6GT",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/McLaren_McL_6GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-AMG",
+"name": "GT SUV",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Mercedes-AMG_GT_SUV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "C-Class Electric",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_Electric",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Mercedes-Benz",
+"name": "VLE",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_VLE",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "MG",
+"name": "07",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/MG_07_%28vehicle%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "MG",
+"name": "4X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/MG_4X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mitsubishi",
+"name": "Eclipse Sportback",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Mitsubishi_Eclipse_Sportback",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nio",
+"name": "ES9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Nio_ES9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Gravite",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Nissan_Gravite",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "NX7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Nissan_NX7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "NX8",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Nissan_NX8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Tekton",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Nissan_Tekton",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Terrano (2027)",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Nissan_Terrano_%282027%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Onvo",
+"name": "L80",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Onvo_L80",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Filante (crossover)",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Renault_Filante_%28crossover%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Niagara",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Renault_Niagara",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "Jiayue 07",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Roewe_Jiayue_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rolls-Royce",
+"name": "Project Nightingale",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Rolls-Royce_Project_Nightingale",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ruf",
+"name": "Ehra",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Ruf_Ehra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SAIC",
+"name": "Z7",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/SAIC_Z7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SAIC",
+"name": "Z9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/SAIC_Z9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Smart",
+"name": "2",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Smart_2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Smart",
+"name": "6",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Smart_6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Stelato",
+"name": "G9",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Stelato_G9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Stelato",
+"name": "V8",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Stelato_V8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Subaru",
+"name": "Getaway",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Subaru_Getaway",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "e Sky",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Suzuki_e_Sky",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tenet",
+"name": "A8",
+"year": 2026,
+"url": "https://mobile-review.com/all/news/tenet-nachala-prodazhi-sedana-a8/",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Corolla Deck",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Toyota_Corolla_Deck",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Trumpchi",
+"name": "Xiangwang E8",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Trumpchi_Xiangwang_E8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF Wild",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_Wild",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volga",
+"name": "C50",
+"year": 2026,
+"url": "https://rg.ru/2026/06/19/v-rossii-nachalis-prodazhi-novyh-volga-obiavleny-vse-ceny.html",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Volga",
+"name": "K40",
+"year": 2026,
+"url": "https://rg.ru/2026/06/19/v-rossii-nachalis-prodazhi-novyh-volga-obiavleny-vse-ceny.html",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Volga",
+"name": "K50",
+"year": 2026,
+"url": "https://rg.ru/2026/06/19/v-rossii-nachalis-prodazhi-novyh-volga-obiavleny-vse-ceny.html",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Aura L5",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Aura_L5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Aura T6",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Aura_T6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Cross",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Cross",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Era 5S",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Era_5S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Era 5X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Era_5X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Era 8X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Era_8X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Era 9X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Era_9X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Polo",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Polo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Tiguan",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Tiguan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Unyx 07",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Unyx_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Unyx 08",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Unyx_08",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Unyx 09",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Unyx_09",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Tempest",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Tempest",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Tukan",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Tukan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volvo",
+"name": "EX60",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Volvo_EX60",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Passion S",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Voyah_Passion_S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Taishan X8",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Voyah_Taishan_X8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wey",
+"name": "V8X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Wey_V8X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wey",
+"name": "V9X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Wey_V9X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Binguo Pro",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Wuling_Binguo_Pro",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Starlight L",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Wuling_Starlight_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Starlight M",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Wuling_Starlight_M",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Wuling",
+"name": "Yangguang L",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Wuling_Yangguang_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Wuling",
+"name": "Yangguang Pro",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Wuling_Yangguang_Pro",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Xiaomi",
+"name": "SkyNomad N70",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Xiaomi_SkyNomad_N70",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Xiaomi",
+"name": "SkyNomad N90",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Xiaomi_SkyNomad_N90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "G9L",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/XPeng_G9L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "GX",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/XPeng_GX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "L03",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/XPeng_L03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "L05",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/XPeng_L05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yangwang",
+"name": "Altior",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Yangwang_Altior",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "8X",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/Zeekr_8X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Epiq",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Epiq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Peaq",
+"year": 2026,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Peaq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "ADESS",
+"name": "AD25",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/ADESS_AD25",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aion",
+"name": "i60",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Aion_i60",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aishang",
+"name": "A100C",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Aishang_A100C",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AITO",
+"name": "M8",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/AITO_M8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Alpine",
+"name": "A390",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Alpine_A390",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Beta T1",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Beta_T1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Atom",
+"name": "Atom",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Kama_Atom",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "A6 (C9)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Audi_A6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AUDI",
+"name": "E5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/AUDI_E5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "Q3 (third generation)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Audi_Q3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Avatr",
+"name": "06",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Avatr_06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Baojun",
+"name": "Xiangjing",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Baojun_Xiangjing",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BAW",
+"name": "Ruisheng M8",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BAW_Ruisheng_M8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "Yueyi 07",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Bestune_Yueyi_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "Yueyi 08",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Bestune_Yueyi_08",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "iX3",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BMW_iX3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bovensiepen",
+"name": "Zagato",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Bovensiepen_Zagato",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Electra Encasa",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Buick_Electra_Encasa",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Electra L7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Buick_Electra_L7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "e7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_e7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Han L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Han_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Qin L EV",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Qin_L_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Racco",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Racco",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seal 05 DM-i",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Seal_05_DM-i",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Sealion 05 (2025)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Sealion_05_%282025%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Sealion 06",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Sealion_06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Sealion 07 DM",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Sealion_07_DM",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Tang L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Tang_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Ti 7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/BYD_Ti_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Capricorn",
+"name": "01 Zagato",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Capricorn_01_Zagato",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Nevo A06",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Changan_Nevo_A06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Nevo Q07",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Changan_Nevo_Q07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Fulwin A9",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Chery_Fulwin_A9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Fulwin T7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Chery_Fulwin_T7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Fulwin T9L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Chery_Fulwin_T9L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Tiggo 9L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Chery_Tiggo_9L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Hipster",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Dacia_Hipster",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deepal",
+"name": "L06",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Deepal_L06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deepal",
+"name": "S09",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Deepal_S09",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "N8L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Denza_N8L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dongfeng",
+"name": "Ruilida V-series",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Dongfeng_Ruilida_V-series",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dongfeng",
+"name": "Vigo",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Dongfeng_Vigo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dongfeng",
+"name": "Z9",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Dongfeng_Z9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Exeed",
+"name": "ET5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Exeed_ET5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fangchengbao",
+"name": "Tai 3",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Fangchengbao_Tai_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "849 Testarossa",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Ferrari_849_Testarossa",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "Amalfi",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Ferrari_Amalfi",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Bronco Basecamp",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Ford_Bronco_Basecamp",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Forthing",
+"name": "Xinghai X5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Forthing_Xinghai_X5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Foxtron",
+"name": "Bria",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Foxtron_Bria",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy A7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_A7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy M9",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_M9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy Starshine 6",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_Starshine_6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy Starshine 8",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_Starshine_8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy V900",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_V900",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "0 Saloon",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Honda_0_Saloon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "0 SUV",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Honda_0_SUV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "HS6",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Hongqi_HS6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "HS9",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Hongqi_HS9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "Tiangong 05",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Hongqi_Tiangong_05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "Tiangong 06",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Hongqi_Tiangong_06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyptec",
+"name": "A800",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Hyptec_A800",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Elexio",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Elexio",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Palisade (LX3)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Palisade",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "ICar",
+"name": "V27",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/ICar_V27",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IM Motors",
+"name": "LS9",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/IM_LS9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jaecoo",
+"name": "J5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Jaecoo_J5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jeep",
+"name": "Cherokee (KM)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Jeep_Cherokee_%28KM%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetour",
+"name": "X70L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Jetour_X70L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetour",
+"name": "Zongheng G700",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Jetour_Zongheng_G700",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetta",
+"name": "VS8",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Jetta_VS8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JMC",
+"name": "E-Fushun",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/JMC_E-Fushun",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kaicene",
+"name": "V919",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Kaicene_V919",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "KGM",
+"name": "Musso EV",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/KGM_Musso_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "EV4",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Kia_EV4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Kia",
+"name": "PV5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Kia_PV5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Kuayue",
+"name": "Xingguang",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Kuayue_Xingguang",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Kuayue",
+"name": "Xingta",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Kuayue_Xingta",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lada",
+"name": "Azimut",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Lada_Azimut",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lamborghini",
+"name": "Fenomeno",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Lamborghini_Fenomeno",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "B01",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_B01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "B03X",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_B03X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "B05",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_B05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "D19",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_D19",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lepas",
+"name": "L4",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Lepas_L4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "i6",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Li_i6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "i8",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Li_i8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Livan",
+"name": "Blue Balloon",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Livan_Blue_Balloon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "10",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_10",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "900",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_900",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "M-Hero",
+"name": "M817",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/M-Hero_M817",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "XEV 9S",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Mahindra_XEV_9S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazda",
+"name": "CX-6e",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Mazda_CX-6e",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "CLA (C178)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLA",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "GLC Electric",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC_Electric",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mitsubishi",
+"name": "Destinator",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Mitsubishi_Destinator",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Morgan",
+"name": "Supersport",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Morgan_Supersport",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Moskvich",
+"name": "8",
+"year": 2025,
+"url": "https://www.autonews.ru/news/6894b4199a79473fb59cad42",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Frontier Pro",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Nissan_Frontier_Pro",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Kait",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Nissan_Kait",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Leaf (ZE2)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Nissan_Leaf",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "N6",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Nissan_N6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Omoda",
+"name": "O4",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Omoda_O4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Onvo",
+"name": "L90",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Onvo_L90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ora",
+"name": "5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Ora_5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Perodua",
+"name": "QV-E",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Perodua_QV-E",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Polestar",
+"name": "5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Polestar_5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Porsche",
+"name": "Cayenne Electric",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Porsche_Cayenne",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Proton",
+"name": "Saga (fourth generation)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Proton_Saga_%28fourth_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rely",
+"name": "R08",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Rely_R08",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Boreal",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Renault_Boreal",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Twingo E-Tech",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Renault_Twingo_E-Tech",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "D6",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Roewe_D6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "M7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Roewe_M7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SAIC",
+"name": "H5",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/SAIC_H5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sinotruk",
+"name": "Pioneer L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Sinotruk_Pioneer_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sinotruk",
+"name": "Pioneer R",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Sinotruk_Pioneer_R",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Slate Auto",
+"name": "Slate",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Slate_%28vehicle%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Subaru",
+"name": "Trailseeker",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Subaru_Trailseeker",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Subaru",
+"name": "Uncharted",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Subaru_Uncharted",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "Victoris",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Suzuki_Victoris",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tata",
+"name": "Harrier EV",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Tata_Harrier_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tenet",
+"name": "T4",
+"year": 2025,
+"url": "https://iz.ru/1943173/2025-08-26/rossiiskii-brend-tenet-raskryl-tceny-krossovera-t4-i-zapustil-prodazhi",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Tenet",
+"name": "T7",
+"year": 2025,
+"url": "https://www.autonews.ru/news/68a72c649a79478022c9fc55",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Tenet",
+"name": "T8",
+"year": 2025,
+"url": "https://www.autonews.ru/news/68c3fa679a7947db501cca0f",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "bZ4X Touring",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Toyota_bZ4X_Touring",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "bZ7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Toyota_bZ7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "C-HR+",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Toyota_C-HR%2B",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "GR GT",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Toyota_GR_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Land Cruiser FJ",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_FJ",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "RAV4 (XA60)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Toyota_RAV4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Trumpchi",
+"name": "Xiangwang M8",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Trumpchi_Xiangwang_M8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Trumpchi",
+"name": "Xiangwang S9",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Trumpchi_Xiangwang_S9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Vanwall",
+"name": "Vandervell",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Vanwall_Vandervell",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "VinFast",
+"name": "EC Van",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/VinFast_EC_Van",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF 2",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF MPV 7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_MPV_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Tera",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Tera",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volvo",
+"name": "ES90",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Volvo_ES90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volvo",
+"name": "XC70 (2025)",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Volvo_XC70_%282025%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Passion L",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Voyah_Passion_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Taishan",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Voyah_Taishan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Waymo",
+"name": "Ojai",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Waymo_Ojai",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Binguo S",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Wuling_Binguo_S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Starlight 560",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Wuling_Starlight_560",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Starlight 730",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Wuling_Starlight_730",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "G7",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/XPeng_G7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "9X",
+"year": 2025,
+"url": "https://en.wikipedia.org/wiki/Zeekr_9X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "212",
+"name": "T01",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/212_T01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Acura",
+"name": "ADX",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Acura_ADX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aion",
+"name": "RT",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Aion_RT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aion",
+"name": "UT",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Aion_UT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Alfa Romeo",
+"name": "Junior (2024)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Junior_%282024%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Alpine",
+"name": "A290",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Alpine_A290",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Alpha S5",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Alpha_S5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "A5 (B10)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Audi_A5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "A6 e-tron",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Audi_A6_e-tron",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "Q5 (FY2)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Audi_Q5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Avatr",
+"name": "07",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Avatr_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Baojun",
+"name": "Yunhai",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Baojun_Yunhai",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bertone",
+"name": "GB110",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Bertone_GB110",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "Yueyi 03",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Bestune_Yueyi_03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "1 Series (F70)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BMW_1_Series_%28F70%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "2 Series Gran Coupé (F74)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BMW_2_Series_Gran_Coup%C3%A9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "M5 (G90)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BMW_M5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "Skytop",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BMW_Skytop",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "X3 (G45)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BMW_X3_%28G45%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bugatti",
+"name": "Bolide",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Bugatti_Bolide",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bugatti",
+"name": "Tourbillon",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Bugatti_Tourbillon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Atto 2",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Atto_2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "E-Vali",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_E-Vali",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Qin L DM-i",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Qin_L_DM-i",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seal 06",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Seal_06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seal 06 GT",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Seal_06_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seal 6 DM-i",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Seal_6_DM-i",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Sealion 05 DM-i",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Sealion_05_DM-i",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Shark 6",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Shark_6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Song L DM-i",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Song_L_DM-i",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Xia",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/BYD_Xia",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cadillac",
+"name": "Escalade IQ",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Cadillac_Escalade_IQ",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cadillac",
+"name": "Vistiq",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Cadillac_Vistiq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Nevo E07",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Changan_Nevo_E07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Fulwin T11",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Chery_Fulwin_T11",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Himla",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Chery_Himla",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Tiggo 9X",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Chery_Tiggo_9X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chrysler",
+"name": "Halcyon",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Chrysler_Halcyon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Citroën",
+"name": "Basalt",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Basalt",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Citroën",
+"name": "C3 Aircross (second generation)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "CMC",
+"name": "J Space",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/CMC_J_Space",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cupra",
+"name": "Terramar",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Cupra_Terramar",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Bigster",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Dacia_Bigster",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deepal",
+"name": "G318",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Deepal_G318",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deepal",
+"name": "L07",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Deepal_L07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deepal",
+"name": "S05",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Deepal_S05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "B8",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Denza_B8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "N9",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Denza_N9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "Z9",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Denza_Z9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dodge",
+"name": "Charger (2024)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Dodge_Charger_%282024%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dongfeng",
+"name": "eπ 008",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Dongfeng_e%CF%80_008",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "DS",
+"name": "No. 8",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/DS_No._8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Farizon",
+"name": "SV",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Farizon_SV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Farizon",
+"name": "Xingfuhao",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Farizon_Xingfuhao",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Farizon",
+"name": "Xingxiang V7E",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Farizon_Xingxiang_V7E",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "12Cilindri",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Ferrari_12Cilindri",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "F80",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Ferrari_F80",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fiat",
+"name": "Grande Panda",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Fiat_Grande_Panda",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Firefly",
+"name": "Firefly",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Firefly_%28vehicle%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Capri EV",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Ford_Capri_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Expedition (fifth generation)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Ford_Expedition",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Forthing",
+"name": "Xinghai S7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Forthing_Xinghai_S7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Foton",
+"name": "Toano Grand-V",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Foton_Toano_Grand-V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Foton",
+"name": "View i-series",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Foton_View_i-series",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "EX2",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Geely_EX2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "EX5",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Geely_EX5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy Starship 7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_Starship_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "P7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Honda_P7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "S7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Honda_S7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "EH7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Hongqi_EH7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "Guoya",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Hongqi_Guoya",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "Tiangong 08",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Hongqi_Tiangong_08",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyptec",
+"name": "HL",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Hyptec_HL",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Inster",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Inster",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Ioniq 9",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Hyundai",
+"name": "ST1",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Hyundai_ST1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "ICar",
+"name": "V23",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/ICar_V23",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IM Motors",
+"name": "L6",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/IM_L6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Iveco",
+"name": "eMoovy",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Iveco_eMoovy",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "JAC",
+"name": "Van Baolu",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/JAC_Van_Baolu",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jeep",
+"name": "Wagoneer S",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Jeep_Wagoneer_S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetour",
+"name": "T1",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Jetour_T1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JY",
+"name": "Air",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/JY_Air",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "KGM",
+"name": "Actyon",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/KGM_Actyon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "EV3",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Kia_EV3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "K4",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Kia_K4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Syros",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Kia_Syros",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Tasman",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Kia_Tasman",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lada",
+"name": "e-Largus",
+"year": 2024,
+"url": "https://ru.wikipedia.org/wiki/Lada_Largus",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Lada",
+"name": "Iskra",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Lada_Iskra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lamborghini",
+"name": "Temerario",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Lamborghini_Temerario",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "B10",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_B10",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "C16",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_C16",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "L6",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Li_L6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lingxi",
+"name": "L",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Lingxi_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Livan",
+"name": "8",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Livan_8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lotus",
+"name": "66",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Lotus_66",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "LS Auto",
+"name": "LEV 01",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/LS_Auto_LEV_01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Luxeed",
+"name": "R7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Luxeed_R7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "07",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "Z10",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_Z10",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "Z20",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_Z20",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maextro",
+"name": "S800",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Maextro_S800",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "BE 6",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mahindra_BE_6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "Thar Roxx",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mahindra_Thar_Roxx",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "XEV 9e",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mahindra_XEV_9e",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "XUV 3XO",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mahindra_XUV_3XO",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maxus",
+"name": "Terron 9",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Maxus_Terron_9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazda",
+"name": "6e",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mazda_6e",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazda",
+"name": "CX-70",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mazda_CX-70",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazda",
+"name": "CX-80",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mazda_CX-80",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "McLaren",
+"name": "W1",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/McLaren_W1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mini",
+"name": "Aceman",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Mini_Aceman",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Morgan",
+"name": "Midsummer",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Morgan_Midsummer",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Moskvich",
+"name": "6",
+"year": 2024,
+"url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B8%D1%87_6",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Neta",
+"name": "L",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Neta_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Kicks (P16)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Nissan_Kicks",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "N7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Nissan_N7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Patrol (Y63)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Nissan_Patrol",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Omoda",
+"name": "C7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Omoda_C7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Onvo",
+"name": "L60",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Onvo_L60",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Opel",
+"name": "Frontera (2024)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Opel_Frontera_%282024%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Opel",
+"name": "Grandland (second generation)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Opel_Grandland",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Peugeot",
+"name": "5008 (third generation)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Peugeot_5008",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Porsche",
+"name": "Macan Electric",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Porsche_Macan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Red Bull",
+"name": "RB17",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Red_Bull_RB17",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "4 E-Tech",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Renault_4_E-Tech",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "5 E-Tech",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Renault_5_E-Tech",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Grand Koleos",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Renault_Grand_Koleos",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Symbioz",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Renault_Symbioz",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rivian",
+"name": "R2",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Rivian_R2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rivian",
+"name": "R3",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Rivian_R3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ruichi",
+"name": "EC75",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Ruichi_EC75",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Scout",
+"name": "Terra",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Scout_Terra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Scout",
+"name": "Traveler",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Scout_Traveler",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sinotruk",
+"name": "Bolden",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Sinotruk_Bolden",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sinotruk",
+"name": "Pioneer V",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Sinotruk_Pioneer_V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Smart",
+"name": "5",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Smart_5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Solaris",
+"name": "HC",
+"year": 2024,
+"url": "https://uk.finance.yahoo.com/news/russian-owner-hyundais-old-st-154001364.html",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Solaris",
+"name": "HS",
+"year": 2024,
+"url": "https://www.autonews.ru/news/65eff1449a79479d7771389c",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Solaris",
+"name": "KRS",
+"year": 2024,
+"url": "https://www.autonews.ru/news/65faa57d9a79476d74f7f94c",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Solaris",
+"name": "KRX",
+"year": 2024,
+"url": "https://www.autonews.ru/news/65faa57d9a79476d74f7f94c",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Sollers",
+"name": "SP7",
+"year": 2024,
+"url": "https://ru.wikipedia.org/wiki/Sollers_SP7",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "SRM",
+"name": "Shineray E3",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/SRM_Shineray_E3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Stelato",
+"name": "S9",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Stelato_S9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "Dzire (fourth generation)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Suzuki_Dzire",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "e Vitara",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Suzuki_e_Vitara",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tata",
+"name": "Curvv",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Tata_Curvv",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tata",
+"name": "Curvv EV",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Tata_Curvv_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tesla",
+"name": "Cybercab",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Tesla_Cybercab",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Togg",
+"name": "T10F",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Togg_T10F",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "4Runner (N500)",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Toyota_4Runner",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "bZ3X",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Toyota_bZ3X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "bZ5",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Toyota_bZ5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Trumpchi",
+"name": "Xiangwang S7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Trumpchi_Xiangwang_S7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Courage",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Voyah_Courage",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Bingo Plus",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Wuling_Bingo_Plus",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Starlight S",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Wuling_Starlight_S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Wuling",
+"name": "Yangguang",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Wuling_Yangguang",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XCite",
+"name": "X-Cross 7",
+"year": 2024,
+"url": "https://www.zr.ru/content/news/956026-xcite-obyavlyaet-o-starte-proda/",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "XCite",
+"name": "X-Cross 8",
+"year": 2024,
+"url": "https://www.zr.ru/content/news/961725-brend-xcite-predstavil-krossov/",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Xiaomi",
+"name": "YU7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Xiaomi_YU7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "Mona M03",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/XPeng_Mona_M03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "P7+",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/XPeng_P7%2B",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yangwang",
+"name": "U7",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Yangwang_U7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yutong",
+"name": "Tianjun",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Yutong_Tianjun",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zagato",
+"name": "AGTZ Twin Tail",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Zagato_AGTZ_Twin_Tail",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "7X",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Zeekr_7X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "Mix",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Zeekr_Mix",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zhidou",
+"name": "Rainbow",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/Zhidou_Rainbow",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Elroq",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Elroq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Kylaq",
+"year": 2024,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Kylaq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AC",
+"name": "Cobra GT",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/AC_Cobra_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aeolus",
+"name": "Haohan",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Aeolus_Haohan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Afeela",
+"name": "1",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Afeela_1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AITO",
+"name": "M9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/AITO_M9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Alfa Romeo",
+"name": "33 Stradale (2023)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale_%282023%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Alpha T5",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Alpha_T5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Kaola",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Kaola",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aston Martin",
+"name": "DB12",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_DB12",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aston Martin",
+"name": "Valour",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_Valour",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "Q6 e-tron",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Audi_Q6_e-tron",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Avatr",
+"name": "12",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Avatr_12",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Baojun",
+"name": "Yep",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Baojun_Yep",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Baojun",
+"name": "Yunduo",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Baojun_Yunduo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "Pony",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Bestune_Pony",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "T90",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Bestune_T90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "5 Series (G60)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/BMW_5_Series_%28G60%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "X2 (U10)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/BMW_X2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Electra E4",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Buick_Electra_E4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Electra E5",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Buick_Electra_E5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seagull",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/BYD_Seagull",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seal 07",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/BYD_Seal_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Sealion 7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/BYD_Sealion_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Song L EV",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/BYD_Song_L_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cadillac",
+"name": "Optiq",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Cadillac_Optiq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Lamore",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Changan_Lamore",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Nevo A05",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Changan_Nevo_A05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Nevo A07",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Changan_Nevo_A07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Nevo Q05",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Changan_Nevo_Q05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "eQ7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Chery_eQ7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Fulwin A8",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Chery_Fulwin_A8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Fulwin A9L",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Chery_Fulwin_A9L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Tansuo 06",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Chery_Tansuo_06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Tiggo 9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Chery_Tiggo_9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Traverse (third generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Traverse",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Citroën",
+"name": "C3 (fourth generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cupra",
+"name": "Tavascan",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Cupra_Tavascan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Duster (third generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Dacia_Duster",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deepal",
+"name": "S07",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Deepal_S07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "B5",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Denza_B5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "N7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Denza_N7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Docan",
+"name": "V07",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Docan_V07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dongfeng",
+"name": "eπ 007",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Dongfeng_e%CF%80_007",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Evolute",
+"name": "i-Jet",
+"year": 2023,
+"url": "https://habr.com/ru/post/686334",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Evolute",
+"name": "i-Sky",
+"year": 2023,
+"url": "https://ru.wikipedia.org/wiki/Forthing_T5_EVO",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Evolute",
+"name": "i-Space",
+"year": 2023,
+"url": "https://ru.wikipedia.org/wiki/Dongfeng_580",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Exeed",
+"name": "Sterra ES",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Exeed_Sterra_ES",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Exeed",
+"name": "Sterra ET",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Exeed_Sterra_ET",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Faraday Future",
+"name": "FF 91",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Faraday_Future_FF_91",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fiat",
+"name": "600 (2023)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Fiat_600_%282023%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fiat",
+"name": "Titano",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Fiat_Titano",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Explorer EV",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Ford_Explorer_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Forthing",
+"name": "Xinghai V9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Forthing_Xinghai_V9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy E8",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_E8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy L6",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_L6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Galaxy L7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Geely_Galaxy_L7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Great Wall",
+"name": "Tank 400",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/GWM_Tank_400",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Raptor",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Haval_Raptor",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Xiaolong",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Haval_Xiaolong",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Xiaolong Max",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Haval_Xiaolong_Max",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "HiPhi",
+"name": "Y",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/HiPhi_Y",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "e:N2",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Honda_e%3AN2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "Elevate",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Honda_Elevate",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "N-Box (third generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Honda_N-Box",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "H6",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hongqi_H6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "HS3",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hongqi_HS3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hycan",
+"name": "V09",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hycan_V09",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyptec",
+"name": "HT",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hyptec_HT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Exter",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Exter",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Kona (SX2)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Kona",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Mufasa",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Mufasa",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Santa Fe (MX5)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Santa_Fe",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "ICar",
+"name": "03",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/ICar_03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IM Motors",
+"name": "LS6",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/IM_LS6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JAC",
+"name": "Refine RF8",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/JAC_Refine_RF8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JAC",
+"name": "Yiwei 3",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/JAC_Yiwei_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jaecoo",
+"name": "J7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Jaecoo_J7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jaecoo",
+"name": "J8",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Jaecoo_J8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetour",
+"name": "T2",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Jetour_T2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ji Yue",
+"name": "01",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Ji_Yue_01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ji Yue",
+"name": "07",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Ji_Yue_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kaiyi",
+"name": "Shiyue",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Kaiyi_Shiyue",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "EV5",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Kia_EV5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "EV9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Kia_EV9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "K3 (BL7)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Kia_K3_%28BL7%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lada",
+"name": "Aura",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lada_Aura",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lada",
+"name": "Vesta (2023)",
+"year": 2023,
+"url": "https://ru.wikipedia.org/wiki/Lada_Vesta",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Lada",
+"name": "X-Cross 5",
+"year": 2023,
+"url": "https://www.lada.ru/en/press-releases/121463",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Lamborghini",
+"name": "Revuelto",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lamborghini_Revuelto",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "C10",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_C10",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "LEVC",
+"name": "L380",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/LEVC_L380",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "GX (J250)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lexus_GX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "LBX",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lexus_LBX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "TX",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lexus_TX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "Mega",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Li_Mega",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lotus",
+"name": "Emeya",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lotus_Emeya",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lucid",
+"name": "Gravity",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lucid_Gravity",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Luxeed",
+"name": "S7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Luxeed_S7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "08",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_08",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "M-Hero",
+"name": "917",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/M-Hero_917",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Maxus",
+"name": "Dana V1",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Maxus_Dana_V1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maxus",
+"name": "G70",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Maxus_G70",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazda",
+"name": "CX-90",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mazda_CX-90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "McLaren",
+"name": "750S",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/McLaren_750S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "McLaren",
+"name": "GTS",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/McLaren_GTS",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "CLE",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_CLE",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "E-Class (W214)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class_%28W214%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "MG",
+"name": "Cyberster",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/MG_Cyberster",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mini",
+"name": "Cooper (J01)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mini_Hatch",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mini",
+"name": "Countryman (U25)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mini_Countryman",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mitsubishi",
+"name": "Delica Mini",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mitsubishi_Delica_Mini",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mitsubishi",
+"name": "Triton (sixth generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mitsubishi_Triton",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mitsubishi",
+"name": "Xforce",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Mitsubishi_Xforce",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nammi",
+"name": "01",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Nammi_01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Neta",
+"name": "GT",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Neta_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nio",
+"name": "ET9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Nio_ET9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Peugeot",
+"name": "3008 (third generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Peugeot_3008",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Pininfarina",
+"name": "B95",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Pininfarina_B95",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Polestar",
+"name": "4",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Polestar_4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Proton",
+"name": "S70",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Proton_S70",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Proton",
+"name": "X90",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Proton_X90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ram",
+"name": "Rampage",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Ram_Rampage",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Kardian",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Renault_Kardian",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Rafale",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Renault_Rafale",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Scenic E-Tech",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Renault_Scenic_E-Tech",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rising Auto",
+"name": "F7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/SAIC_Rising_F7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "D7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Roewe_D7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rolls-Royce",
+"name": "Droptail",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Rolls-Royce_Droptail",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rox",
+"name": "01",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Rox_01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Smart",
+"name": "3",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Smart_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Sollers",
+"name": "Argo",
+"year": 2023,
+"url": "https://ru.wikipedia.org/wiki/Sollers_Argo",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "vans",
+"brand": "Sollers",
+"name": "Atlant",
+"year": 2023,
+"url": "https://ru.wikipedia.org/wiki/JAC_Sunray",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Sollers",
+"name": "ST6",
+"year": 2023,
+"url": "https://ru.wikipedia.org/wiki/Sollers_ST",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Subaru",
+"name": "Forester (SL)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Subaru_Forester",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "Fronx",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Suzuki_Fronx",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "Swift (fourth generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Suzuki_Swift",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tank",
+"name": "700",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Tank_700",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Telo",
+"name": "MT1",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Telo_MT1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tesla",
+"name": "Cybertruck",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Tesla_Cybertruck",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Alphard (AH40)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Alphard",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Camry (XV80)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Camry_%28XV80%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Century (SUV)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Century_%28SUV%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Grand Highlander",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Grand_Highlander",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Hilux Champ",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Hilux_Champ",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Land Cruiser Prado (J250)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_Prado_(J250)",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Tacoma (fourth generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Tacoma_%28fourth_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Yaris Cross AC200",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Toyota_Yaris_Cross_AC200",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Trumpchi",
+"name": "E8",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Trumpchi_E8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Venucia",
+"name": "VX6",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Venucia_VX6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID.7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID.7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Passat (B9)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Passat_%28B9%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Tiguan (third generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Tiguan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volvo",
+"name": "EM90",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Volvo_EM90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volvo",
+"name": "EX30",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Volvo_EX30",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wey",
+"name": "Gaoshan",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Wey_Gaoshan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wey",
+"name": "Lanshan",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Wey_Lanshan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Binguo",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Wuling_Binguo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "E10 EV",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Wuling_E10_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Nebula",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Wuling_Nebula",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Starlight",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Wuling_Starlight",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Xiaomi",
+"name": "SU7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Xiaomi_SU7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "G6",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/XPeng_G6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "X9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/XPeng_X9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yangwang",
+"name": "U8",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Yangwang_U8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yangwang",
+"name": "U9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Yangwang_U9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yuanhang",
+"name": "H8",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Yuanhang_H8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yuanhang",
+"name": "H9",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Yuanhang_H9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yuanhang",
+"name": "Y6",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Yuanhang_Y6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yuanhang",
+"name": "Y7",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Yuanhang_Y7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Yudo",
+"name": "Yuntu",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Yudo_Yuntu",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "007",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Zeekr_007",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "X",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Zeekr_X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zenvo",
+"name": "Aurora",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/Zenvo_Aurora",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Kodiaq (second generation)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Kodiaq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Superb (B9)",
+"year": 2023,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Superb",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "ACE",
+"name": "Urban",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/ACE_Urban",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Acura",
+"name": "Integra (2023)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Acura_Integra_%282023%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aeolus",
+"name": "Haoji",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Aeolus_Haoji",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AITO",
+"name": "M7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/AITO_M7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Alfa Romeo",
+"name": "Tonale",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aston Martin",
+"name": "DBR22",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_DBR22",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "Q6",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Audi_Q6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aurus",
+"name": "Komendant",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Aurus_Komendant",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BAW",
+"name": "Ruisheng Wangpai M7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BAW_Ruisheng_Wangpai_M7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Beijing",
+"name": "BJ60",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Beijing_BJ60",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Beijing",
+"name": "Mofang",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Beijing_Mofang",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Beltoise",
+"name": "BT01",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Beltoise_BT01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bentley",
+"name": "Mulliner Batur",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Bentley_Mulliner_Batur",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "M9",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Bestune_M9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "7 Series (G70)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BMW_7_Series_%28G70%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "X1 (U11)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BMW_X1_%28U11%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "XM",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BMW_XM",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bugatti",
+"name": "Mistral",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Bugatti_Mistral",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Envista",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Buick_Envista",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Wildcat EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Buick_Wildcat_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Atto 3",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BYD_Atto_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Frigate 07",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BYD_Frigate_07",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Seal",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BYD_Seal",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Yuan Plus",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/BYD_Yuan_Plus",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cadillac",
+"name": "Celestiq",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Cadillac_Celestiq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "Lumin",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Changan_Lumin",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "UNI-Z",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Changan_UNI-Z",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Arrizo 8",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Chery_Arrizo_8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Wujie Pro",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Chery_Wujie_Pro",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Blazer EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Colorado (third generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Colorado",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Equinox EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Equinox_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Silverado EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Trax (second generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Trax",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "De Tomaso",
+"name": "P900",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/De_Tomaso_P900",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deepal",
+"name": "SL03",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Deepal_SL03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "DeLorean",
+"name": "Alpha5",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/DeLorean_Alpha5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Denza",
+"name": "D9",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Denza_D9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Deus",
+"name": "Vayanne",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Deus_Vayanne",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dodge",
+"name": "Hornet",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Dodge_Hornet",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Donkervoort",
+"name": "F22",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Donkervoort_F22",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Evolute",
+"name": "i-Joy",
+"year": 2022,
+"url": "https://habr.com/ru/post/686334",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Evolute",
+"name": "i-Pro",
+"year": 2022,
+"url": "https://habr.com/ru/amp/publications/695616",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Exeed",
+"name": "Yaoguang",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Exeed_Yaoguang",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Farizon",
+"name": "Fengrui",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Farizon_Fengrui",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Farizon",
+"name": "Xingxiang V",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Farizon_Xingxiang_V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fengon",
+"name": "380",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Fengon_380",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fengon",
+"name": "Mini EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Fengon_Mini_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "Purosangue",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Ferrari_Purosangue",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fiat",
+"name": "Fastback",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Fiat_Fastback",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Everest (third generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Ford_Everest",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Mondeo (fifth generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Ford_Mondeo_%28fifth_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Mustang (seventh generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Ford_Mustang_%28seventh_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Foton",
+"name": "Smurf E7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Foton_Smart_Smurf_E7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "GAC",
+"name": "Emkoo",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/GAC_Emkoo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "GAZ",
+"name": "Sobol NN",
+"year": 2022,
+"url": "https://ru.wikipedia.org/wiki/%D0%A1%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C_NEXT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Panda Mini EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Geely_Panda_Mini_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geometry",
+"name": "E",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Geometry_E",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "GMC",
+"name": "Canyon (third generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/GMC_Canyon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Gordon Murray Automotive",
+"name": "T.33",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Gordon_Murray_Automotive_T.33",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Great Wall",
+"name": "Cannon Alpha",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/GWM_Cannon_Alpha",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Cool Dog",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Haval_Cool_Dog",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Helmet",
+"name": "Helmet",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Helmet_%28supercar%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hengchi",
+"name": "5",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hengchi_5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "HiPhi",
+"name": "Z",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/HiPhi_Z",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "Accord (eleventh generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Honda_Accord",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "CR-V (sixth generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Honda_CR-V_%28sixth_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "Pilot (fourth generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Honda_Pilot",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "Prologue",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Honda_Prologue",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "ZR-V",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Honda_ZR-V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "HQ9",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hongqi_HQ9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "LS7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hongqi_LS7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hycan",
+"name": "A06",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hycan_A06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyptec",
+"name": "GT",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hyptec_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyptec",
+"name": "SSR",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hyptec_SSR",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Ioniq 6",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Stargazer",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Stargazer",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IKCO",
+"name": "Reera",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/IKCO_Reera",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Iveco",
+"name": "eDaily",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Iveco_eDaily",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jeep",
+"name": "Avenger",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Jeep_Avenger",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jeep",
+"name": "Recon",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Jeep_Recon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jenhoo",
+"name": "EV48",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Jenhoo_EV48",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jetour",
+"name": "Dashing",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Jetour_Dashing",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JMEV",
+"name": "Xiaoqilin",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/JMEV_Xiaoqilin",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kaiyi",
+"name": "Kunlun",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Kaiyi_Kunlun",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Karry",
+"name": "Porpoise",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Karry_Porpoise",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "KGM",
+"name": "Torres",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/KGM_Torres",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Koenigsegg",
+"name": "CC850",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Koenigsegg_CC850",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Land Rover",
+"name": "Range Rover Sport (L461)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Range_Rover_Sport",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "C01",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_C01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "RX (AL30)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Lexus_RX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "L7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Li_L7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "L8",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Li_L8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Li Auto",
+"name": "L9",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Li_L9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Livan",
+"name": "7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Livan_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lotus",
+"name": "Eletre",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Lotus_Eletre",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Luxgen",
+"name": "n7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Luxgen_n7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "The Next Day",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_The_Next_Day",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "Scorpio N",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Mahindra_Scorpio_N",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Marsien",
+"name": "Marsien",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Marsien",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maserati",
+"name": "Grecale",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Maserati_Grecale",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maxus",
+"name": "V70",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Maxus_V70",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazda",
+"name": "CX-60",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Mazda_CX-60",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "McLaren",
+"name": "Solus GT",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/McLaren_Solus_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "EQE SUV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQE_SUV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "EQS SUV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS_SUV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "GLC (X254)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_GLC",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "T-Class",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_T-Class",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "MG",
+"name": "EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/MG4_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Microlino",
+"name": "Microlino",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Microlino",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mobilize",
+"name": "Duo",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Mobilize_Duo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Morgan",
+"name": "Super 3",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Morgan_Super_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Moskvich",
+"name": "3",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Moskvitch_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Moskvich",
+"name": "3e",
+"year": 2022,
+"url": "https://ru.wikipedia.org/wiki/%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B8%D1%87_3",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Neta",
+"name": "S",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Neta_S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nio",
+"name": "EC7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Nio_EC7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nio",
+"name": "ES7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Nio_ES7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Sakura",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Nissan_Sakura",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Niutron",
+"name": "NV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Niutron_NV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Noble",
+"name": "M500",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Noble_M500",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "NUR",
+"name": "E 75",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/NUR_E_75",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Omoda",
+"name": "C5",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Omoda_C5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ora",
+"name": "Ballet Cat",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Ora_Ballet_Cat",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ora",
+"name": "Lightning Cat",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Ora_Lightning_Cat",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Pagani",
+"name": "Utopia",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Pagani_Utopia",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Pambuffetti",
+"name": "PJ-01",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Pambuffetti_PJ-01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Peugeot",
+"name": "408 (crossover)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Peugeot_408_%28crossover%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Polestar",
+"name": "3",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Polestar_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Praga",
+"name": "Bohema",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Praga_Bohema",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Qiantu",
+"name": "K20",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Qiantu_K20",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Radar",
+"name": "RD6",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Radar_RD6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Austral",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Renault_Austral",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rezvani",
+"name": "Vengeance",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Rezvani_Vengeance",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "Jing",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Roewe_Jing",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "RX9",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Roewe_RX9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rolls-Royce",
+"name": "Spectre",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Rolls-Royce_Spectre",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Saipa",
+"name": "Atlas",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Saipa_Atlas",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sehol",
+"name": "X6",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Sehol_X6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Silence",
+"name": "S04",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Silence_S04",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Small Sports Car",
+"name": "SC01",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Small_Sports_Car_SC01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Smart",
+"name": "1",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Smart_1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SRM",
+"name": "Jinhaishi M",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/SRM_Jinhaishi_M",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "Grand Vitara (2022)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Suzuki_Grand_Vitara_%282022%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SWM",
+"name": "Tiger",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/SWM_Tiger",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tata",
+"name": "Tiago EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Tata_Tiago_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "bZ3",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Toyota_bZ3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Crown (S235)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Toyota_Crown_(S235)",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "GR Corolla",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Toyota_GR_Corolla",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Prius (XW60)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Toyota_Prius_(XW60)",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Sequoia (XK80)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Toyota_Sequoia",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Vanwall",
+"name": "Vandervell 680",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Vanwall_Vandervell_680",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF 3",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF 5",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF 6",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF 7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Viritech",
+"name": "Apricale",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Viritech_Apricale",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Amarok (second generation)",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Amarok",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID. Buzz",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID._Buzz",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Tavendor",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Tavendor",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volvo",
+"name": "EX90",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Volvo_EX90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Passion",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Voyah_Passion",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Weltmeister",
+"name": "M7",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Weltmeister_M7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Air EV",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Wuling_Air_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Jiachen",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Wuling_Jiachen",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Xingchi",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Wuling_Xingchi",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "009",
+"year": 2022,
+"url": "https://en.wikipedia.org/wiki/Zeekr_009",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Abarth",
+"name": "1000 SP",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Abarth_Classiche_1000_SP",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aeolus",
+"name": "Yixuan Max",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Aeolus_Yixuan_Max",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "AITO",
+"name": "M5",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/AITO_M5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aiways",
+"name": "U6",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Aiways_U6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Apollo",
+"name": "Project EVO",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Apollo_Project_EVO",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Arrival",
+"name": "Van",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Arrival_Van",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "e-tron GT",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Audi_e-tron_GT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "Q4 e-tron",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Audi_Q4_e-tron",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "Q5 e-tron",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Audi_Q5_e-tron",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Avatr",
+"name": "11",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Avatr_11",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BAW",
+"name": "Yuanbao",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/BAW_Yuanbao",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "B70S",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Bestune_B70S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "NAT",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Bestune_NAT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "T55",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Bestune_T55",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "2 Series (G42)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/BMW_2_Series_%28G42%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "2 Series Active Tourer (U06)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "i4",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/BMW_i4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Boldmen",
+"name": "CR4",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Boldmen_CR4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Destroyer 05",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/BYD_Destroyer_05",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Dolphin",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/BYD_Dolphin",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cadillac",
+"name": "Lyriq",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Cadillac_Lyriq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "UNI-V",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Changan_UNI-V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "QQ Ice Cream",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Chery_QQ_Ice_Cream",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Bolt",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Bolt",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Citroën",
+"name": "C5 X",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C5_X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cupra",
+"name": "Born",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Cupra_Born",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Jogger",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Dacia_Jogger",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Spring",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Dacia_Spring",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dayun",
+"name": "Yuanzhi M1",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Dayun_Yuanzhi_M1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dayun",
+"name": "Yuehu ES3",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Dayun_Yuehu_ES3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Devalliet",
+"name": "Mugello",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Devalliet_Mugello",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "DS",
+"name": "No. 4",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/DS_No._4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fengon",
+"name": "580",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Fengon_580",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "296",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ferrari_296",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ferrari",
+"name": "Daytona SP3",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ferrari_Daytona_SP3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fiat",
+"name": "Pulse",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Fiat_Pulse",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fisker",
+"name": "Ocean",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Fisker_Ocean",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Equator",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ford_Equator",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "F-150 Lightning",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ford_F-150_Lightning",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Maverick (2022)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ford_Maverick_%282022%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Mondeo Sport",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ford_Mondeo_Sport",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Ranger (P703)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ford_Ranger_(P703)",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Forthing",
+"name": "Yacht",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Forthing_Yacht",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Foxtron",
+"name": "Model C",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Foxtron_Model_C",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Foxtron",
+"name": "Model E",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Foxtron_Model_E",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "GAZ",
+"name": "Gazelle NN",
+"year": 2021,
+"url": "https://ru.wikipedia.org/wiki/%D0%93%D0%90%D0%97%D0%B5%D0%BB%D1%8C_NEXT",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Xingyue L",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Geely_Xingyue_L",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Genesis",
+"name": "Electrified G80",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Genesis_Electrified_G80",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Genesis",
+"name": "G90 (RS4)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Genesis_G90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Genesis",
+"name": "GV60",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Genesis_GV60",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geometry",
+"name": "EX3",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Geometry_EX3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Great Wall",
+"name": "King Kong Cannon",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Great_Wall_King_Kong_Cannon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Great Wall",
+"name": "Tank 500",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/GWM_Tank_500",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Chitu",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Haval_Chitu",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Shenshou",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Haval_Shenshou",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "Civic (eleventh generation)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Honda_Civic_%28eleventh_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "HR-V (third generation)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Honda_HR-V_%28third_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "E-QM5",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hongqi_E-QM5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "S9",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hongqi_S9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hurtan",
+"name": "Grand Albaycín",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hurtan_Grand_Albayc%C3%ADn",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hycan",
+"name": "Z03",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hycan_Z03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Alcazar",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Alcazar",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Bayon",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Bayon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Casper",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Casper",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Custo",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Custo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Ioniq 5",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Santa Cruz",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Santa_Cruz",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Staria",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Staria",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IM Motors",
+"name": "L7",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/IM_L7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IM Motors",
+"name": "LS7",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/IM_LS7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IsoRivolta",
+"name": "GTZ",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/IsoRivolta_GTZ",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JAC",
+"name": "A5 Plus",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/JAC_A5_Plus",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JAC",
+"name": "QX",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/JAC_QX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jeep",
+"name": "Commander (2022)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Jeep_Commander_%282022%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jeep",
+"name": "Grand Cherokee (WL)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jeep",
+"name": "Grand Wagoneer (WS)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Jeep_Grand_Wagoneer_%28WS%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JMEV",
+"name": "Yi",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/JMEV_Yi",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kaiyi",
+"name": "Xuandu",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kaiyi_Xuandu",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kandi",
+"name": "K32",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kandi_K32",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Carens (KY)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kia_Carens",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "EV6",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kia_EV6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "K8",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kia_K8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Niro (SG2)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kia_Niro",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Sportage (NQ5)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kia_Sportage",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kimera",
+"name": "Evo 37",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kimera_Evo_37",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Kuayue",
+"name": "Kuayuexing",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Kuayue_Kuayuexing",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lamborghini",
+"name": "Countach LPI 800-4",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Lamborghini_Countach_LPI_800-4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Land Rover",
+"name": "(L460)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Range_Rover_%28L460%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "LEVC",
+"name": "e-Camper",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/LEVC_e-Camper",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "LX (J310)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Lexus_LX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "NX (AZ20)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Lexus_NX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lexus",
+"name": "RZ",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Lexus_RZ",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lotus",
+"name": "Emira",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Lotus_Emira",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "09",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_09",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mahindra",
+"name": "XUV700",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mahindra_XUV700",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maple",
+"name": "60S",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Maple_60S",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maxus",
+"name": "G90",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Maxus_G90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maxus",
+"name": "T90",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Maxus_T90",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazda",
+"name": "CX-50",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mazda_CX-50",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "McLaren",
+"name": "Artura",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/McLaren_Artura",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "McMurtry",
+"name": "Spéirling",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/McMurtry_Sp%C3%A9irling",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mecha",
+"name": "Dragon",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mecha_Dragon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-AMG",
+"name": "One",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mercedes-AMG_One",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "C-Class (W206)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_C-Class_%28W206%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "EQA",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQA",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "EQB",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQB",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "EQE",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQE",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "EQS",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_EQS",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "SL (R232)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL_%28R232%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "MG",
+"name": "One",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/MG_One",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mitsubishi",
+"name": "Airtrek (China)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mitsubishi_Airtrek_%28China%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mitsubishi",
+"name": "Outlander (GN)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Mitsubishi_Outlander",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Naran",
+"name": "Naran",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Naran_Naran",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nio",
+"name": "ET5",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Nio_ET5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nio",
+"name": "ET7",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Nio_ET7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Qashqai (J12)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Nissan_Qashqai",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Townstar",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Nissan_Townstar",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "X-Trail (T33)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Nissan_X-Trail",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Z (RZ34)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Nissan_Z_%28RZ34%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Opel",
+"name": "Astra (L)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Opel_Astra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Peugeot",
+"name": "308 (third generation)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Peugeot_308",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Radford",
+"name": "Type 62-2",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Lotus-Radford_Type_62-2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Kiger",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Renault_Kiger",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Megane E-Tech Electric",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Renault_Megane_E-Tech_Electric",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Taliant",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Renault_Taliant",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rimac",
+"name": "Nevera",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Rimac_Nevera",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rising Auto",
+"name": "R7",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/SAIC_Rising_R7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "Rivian",
+"name": "EDV",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Rivian_EDV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rivian",
+"name": "R1S",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Rivian_R1S",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Rivian",
+"name": "R1T",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Rivian_R1T",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "RML",
+"name": "Short Wheelbase",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/RML_Short_Wheelbase",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ruixiang",
+"name": "Hoen O2",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ruixiang_Hoen_O2",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ruixiang",
+"name": "X5",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ruixiang_X5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sehol",
+"name": "E10X",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Sehol_E10X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Skyworth",
+"name": "EV6",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Skyworth_EV6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SRM",
+"name": "Jinhaishi",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/SRM_Jinhaishi",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Subaru",
+"name": "BRZ (ZD8)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Subaru_BRZ",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Subaru",
+"name": "Solterra",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Subaru_Solterra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Subaru",
+"name": "WRX (VB)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Subaru_WRX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Suzuki",
+"name": "Wagon R Smile",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Suzuki_Wagon_R_Smile",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tata",
+"name": "Punch",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Tata_Punch",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Aygo X",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Toyota_Aygo_X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "bZ4X",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Toyota_bZ4X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "C+pod",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Toyota_C%2Bpod",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "GR86",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Toyota_GR86",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Land Cruiser (J300)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Toyota_Land_Cruiser_(J300)",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Mid Box",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Toyota_Mid_Box",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Tundra (XK70)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Toyota_Tundra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Trumpchi",
+"name": "Empow",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Trumpchi_Empow",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ultima",
+"name": "RS",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Ultima_RS",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Vanderhall",
+"name": "Brawley",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Vanderhall_Brawley",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Venucia",
+"name": "V-Online",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Venucia_V-Online",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF 8",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF 9",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "VF e34",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/VinFast_VF_e34",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID.6",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID.6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Multivan (T7)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Multivan_%28T7%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Taigun",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Taigun",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Talagon",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Talagon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Dream",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Voyah_Dream",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wells",
+"name": "Vertige",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Wells_Vertige",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Weltmeister",
+"name": "E5",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Weltmeister_E5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Weltmeister",
+"name": "W6",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Weltmeister_W6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wey",
+"name": "Latte",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Wey_Latte",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wey",
+"name": "Macchiato",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Wey_Macchiato",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wey",
+"name": "Mocha",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Wey_Mocha",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Asta",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Wuling_Asta",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Zhengtu",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Wuling_Zhengtu",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XEV",
+"name": "Yoyo",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/XEV_Yoyo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Xiaohu",
+"name": "FEV",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Xiaohu_FEV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "G9",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/XPeng_G9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "XPeng",
+"name": "P5",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/XPeng_P5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Zeekr",
+"name": "001",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/Zeekr_001",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Fabia (fourth generation)",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Fabia",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Kushaq",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Kushaq",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Slavia",
+"year": 2021,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Slavia",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aeolus",
+"name": "Yixuan GS",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aeolus_Yixuan_GS",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aion",
+"name": "V",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aion_V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aion",
+"name": "Y",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aion_Y",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aiways",
+"name": "U6 ion",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aiways_U6_ion",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Apex",
+"name": "AP-0",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Apex_AP-0",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Alpha-S6",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Alpha-S6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Arcfox",
+"name": "Alpha-T6",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Arcfox_Alpha-T6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aston Martin",
+"name": "DBX",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_DBX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aston Martin",
+"name": "V12 Speedster",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_V12_Speedster",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aston Martin",
+"name": "Victor",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aston_Martin_Victor",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Audi",
+"name": "A3 (8Y)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Audi_A3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Aznom",
+"name": "Palladium",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Aznom_Palladium",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Baojun",
+"name": "KiWi EV",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Baojun_KiWi_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Baojun",
+"name": "RC-5",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Baojun_RC-5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Baojun",
+"name": "RS-7",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Baojun_RS-7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Beijing",
+"name": "X7",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Beijing_X7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bentley",
+"name": "Mulliner Bacalar",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Bentley_Mulliner_Bacalar",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bestune",
+"name": "E01",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Bestune_E01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "4 Series (G22)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/BMW_4_Series_%28G22%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BMW",
+"name": "iX",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/BMW_iX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Bugatti",
+"name": "Centodieci",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Bugatti_Centodieci",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Buick",
+"name": "Velite 7",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Buick_Velite_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "D1",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/BYD_D1",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Han",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/BYD_Han",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Qin Plus",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/BYD_Qin_Plus",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "BYD",
+"name": "Song Plus",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/BYD_Song_Plus",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cadillac",
+"name": "Escalade (fifth generation)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Cadillac_Escalade",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "UNI-K",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Changan_UNI-K",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "UNI-T",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Changan_UNI-T",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Changan",
+"name": "X5",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Changan_X5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "eQ5",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Chery_eQ5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chery",
+"name": "Tiggo 8 Plus",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Chery_Tiggo_8_Plus",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Chevrolet",
+"name": "Groove",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Chevrolet_Groove",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Citroën",
+"name": "Ami",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_Ami_%28electric_vehicle%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Citroën",
+"name": "C4 (2020)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_%282020%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cupra",
+"name": "Formentor",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Cupra_Formentor",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Cupra",
+"name": "Leon",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Cupra_Leon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Czinger",
+"name": "21C",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Czinger_21C",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Logan (third generation)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Dacia_Logan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Dacia",
+"name": "Sandero (third generation)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Dacia_Sandero",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Daihatsu",
+"name": "Taft (LA900)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Daihatsu_Taft_%28LA900%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "DS",
+"name": "9",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/DS_9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Elation",
+"name": "Freedom Iconic Collection",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Elation_Freedom_Iconic_Collection",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Farizon",
+"name": "FX",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Farizon_FX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Fiat",
+"name": "500e",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Fiat_500e",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Bronco (sixth generation)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ford_Bronco",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Bronco Sport",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ford_Bronco_Sport",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "F-Series (fourteenth generation)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ford_F-Series_%28fourteenth_generation%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ford",
+"name": "Mustang Mach-E",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Forthing",
+"name": "T5 Evo",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Forthing_T5_Evo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Foton",
+"name": "Big General",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Foton_Big_General",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Foton",
+"name": "Grand General G9",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Foton_Grand_General_G9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Haoyue",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Geely_Haoyue",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Icon",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Geely_Icon",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Geely",
+"name": "Xingrui",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Geely_Xingrui",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Genesis",
+"name": "G80 (RG3)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Genesis_G80",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Genesis",
+"name": "GV70",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Genesis_GV70",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Genesis",
+"name": "GV80",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Genesis_GV80",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "GMC",
+"name": "Hummer EV",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/GMC_Hummer_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Gordon Murray Automotive",
+"name": "T.50",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Gordon_Murray_Automotive_T.50",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Great Wall",
+"name": "Tank 300",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/GWM_Tank_300",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haima",
+"name": "7X",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Haima_7X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Big Dog",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Haval_Big_Dog",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "H6 (third generation)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Haval_H6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Haval",
+"name": "Jolion",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Haval_Jolion",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hennessey",
+"name": "Venom F5",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Hennessey_Venom_F5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "HiPhi",
+"name": "X",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/HiPhi_X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Honda",
+"name": "Fit (fourth generation)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Honda_Fit",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "E-HS9",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Hongqi_E-HS9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hongqi",
+"name": "H9",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Hongqi_H9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Aura",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Aura",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Elantra (CN7)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Elantra",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "i20 (BC3)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Hyundai_i20",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Hyundai",
+"name": "Tucson (NX4)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Hyundai_Tucson",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "IKCO",
+"name": "Tara",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/IKCO_Tara",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ineos",
+"name": "Grenadier",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ineos_Grenadier",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Infiniti",
+"name": "QX55",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Infiniti_QX55",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JAC",
+"name": "T9 Ute",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/JAC_T9_Ute",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "JAC",
+"name": "X8",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/JAC_X8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Jinbei",
+"name": "Haishiwang",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Jinbei_Haishiwang",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Carnival (KA4)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Kia_Carnival",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Sonet",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Kia_Sonet",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Kia",
+"name": "Sorento (MQ4)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Kia_Sorento",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Koenigsegg",
+"name": "Gemera",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Koenigsegg_Gemera",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lada",
+"name": "Niva Travel",
+"year": 2020,
+"url": "https://ru.wikipedia.org/wiki/Lada_Niva_Travel",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Laffite",
+"name": "X-Road",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Laffite_X-Road",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lamborghini",
+"name": "Essenza SCV12",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Lamborghini_Essenza_SCV12",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "C11",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_C11",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Leapmotor",
+"name": "T03",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Leapmotor_T03",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Letin",
+"name": "Mengo",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Letin_Mengo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "vans",
+"brand": "LEVC",
+"name": "VN5",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/LEVC_VN5",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lordstown",
+"name": "Endurance",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Lordstown_Endurance",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lucid",
+"name": "Air",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Lucid_Air",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Lynk & Co",
+"name": "06",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Lynk_%26_Co_06",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maple",
+"name": "30X",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Maple_30X",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maple",
+"name": "80V",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Maple_80V",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Maserati",
+"name": "MC20",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Maserati_MC20",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Matrix",
+"name": "01",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Matrix_01",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mazibuko",
+"name": "M1B",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Mazibuko_M1B",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Mercedes-Benz",
+"name": "S-Class (W223)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_%28W223%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "MG",
+"name": "Pilot",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/MG_Pilot",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Modern",
+"name": "IN",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Modern_IN",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Morgan",
+"name": "Plus Four",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Morgan_Plus_Four",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Neta",
+"name": "Aya",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Neta_Aya",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nio",
+"name": "EC6",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Nio_EC6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Ariya",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Nissan_Ariya",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Nissan",
+"name": "Magnite",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Nissan_Magnite",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ora",
+"name": "Good Cat",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ora_Good_Cat",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ora",
+"name": "White Cat",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ora_White_Cat",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Peugeot",
+"name": "Landtrek",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Peugeot_Landtrek",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Proton",
+"name": "X50",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Proton_X50",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Qoros",
+"name": "7",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Qoros_7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Ram",
+"name": "1500 TRX",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Ram_1500_TRX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Renault",
+"name": "Express (2020)",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Renault_Express_%282020%29",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Rising Auto",
+"name": "ER6",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Rising_Auto_ER6",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "Clever",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Roewe_Clever",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Roewe",
+"name": "iMAX8",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Roewe_iMAX8",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Saipa",
+"name": "Aria",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Saipa_Aria",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SCG",
+"name": "004",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/SCG_004",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SCG",
+"name": "Boot",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/SCG_Boot",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sehol",
+"name": "X4",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Sehol_X4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Sehol",
+"name": "X7",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Sehol_X7",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Soueast",
+"name": "DX9",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Soueast_DX9",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "SSC",
+"name": "Tuatara",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/SSC_Tuatara",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Tesla",
+"name": "Model Y",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Tesla_Model_Y",
+"specs": {},
+"basis": "sales"
+},
+{
+"cat": "cars",
+"brand": "Touring Superleggera",
+"name": "Aero 3",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Touring_Superleggera_Aero_3",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Corolla Cross",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Toyota_Corolla_Cross",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "GR Yaris",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Toyota_GR_Yaris",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Toyota",
+"name": "Yaris Cross",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Toyota_Yaris_Cross",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Vega",
+"name": "EVX",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Vega_EVX",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "VinFast",
+"name": "President",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/VinFast_President",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "ID.4",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_ID.4",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Taigo",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Taigo",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Taos",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Taos",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volkswagen",
+"name": "Viloran",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Volkswagen_Viloran",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Volvo",
+"name": "P1800 Cyan",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Volvo_P1800_Cyan",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "Free",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Voyah_Free",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Voyah",
+"name": "i-Land",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Voyah_i-Land",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Hongguang Mini EV",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Wuling_Hongguang_Mini_EV",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Wuling",
+"name": "Victory",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/Wuling_Victory",
+"specs": {},
+"basis": "introduced"
+},
+{
+"cat": "cars",
+"brand": "Škoda",
+"name": "Enyaq",
+"year": 2020,
+"url": "https://en.wikipedia.org/wiki/%C5%A0koda_Enyaq",
+"specs": {},
+"basis": "introduced"
+}
+]
+}
