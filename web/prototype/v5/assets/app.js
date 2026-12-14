@@ -131,15 +131,20 @@ function keyChips(cat,row,C){
 let MD={ids:{},top:{},t:320,g:6};const ATL={},TILE={};
 let PRESS={},PCOL={};const PFR={};
 async function pressAll(id){if(PFR[id])return PFR[id];const p=PRESS[id];if(!p)return[];
- const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=`data/press/${id}.webp`});
- const F=p.f,n=Math.round(im.naturalWidth/F),cv=document.createElement('canvas');cv.width=F;cv.height=F;const g=cv.getContext('2d');const out=[];
- for(let k=0;k<n;k++){g.clearRect(0,0,F,F);g.drawImage(im,k*F,0,F,F,0,0,F,F);out.push(await new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.92)))}
+ const F=p.f,cv=document.createElement('canvas');cv.width=F;cv.height=F;const g=cv.getContext('2d');const out=[];
+ for(let k=0;k<(p.s||1);k++){const src=p.s?`data/press/${id}-${k}.webp`:`data/press/${id}.webp`;
+  const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});const n=Math.round(im.naturalWidth/F);
+  for(let j=0;j<n;j++){g.clearRect(0,0,F,F);g.drawImage(im,j*F,0,F,F,0,0,F,F);out.push(await new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.92)))}}
  return PFR[id]=out}
+async function pressFirst(id){const p=PRESS[id];if(!p)return null;if(PFR[id])return PFR[id][Object.values(p.c)[0].i[0]];
+ const F=p.f,first=Object.values(p.c)[0].i[0],k=Math.floor(first/(p.per||99)),j=first%(p.per||99);
+ const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=p.s?`data/press/${id}-${k}.webp`:`data/press/${id}.webp`});
+ const cv=document.createElement('canvas');cv.width=F;cv.height=F;cv.getContext('2d').drawImage(im,j*F,0,F,F,0,0,F,F);return new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.9))}
 async function pressImgs(id){const p=PRESS[id];if(!p)return[];const all=await pressAll(id).catch(()=>[]);const cs=Object.keys(p.c);const c=PCOL[id]&&p.c[PCOL[id]]?PCOL[id]:cs[0];return p.c[c].i.map(i=>all[i]).filter(Boolean)}
 const hasPh=id=>!!(OWN[id]&&OWN[id].length)||!!PRESS[id]||!!MD.ids[id];
 const goodPh=c=>{const t=MD.top[c]||[];return t.filter(id=>MD.ids[id][2]>=3).concat(t.filter(id=>MD.ids[id][2]<3))};
 const atlas=n=>ATL[n]||(ATL[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/img/a${n}.webp`}));
-async function cardSrc(id){if(OWN[id]&&OWN[id].length)return OWN[id][0];if(PRESS[id]){const a=await pressImgs(id);if(a.length)return a[0]}const m=MD.ids[id];if(!m)return null;if(TILE[id])return TILE[id];
+async function cardSrc(id){if(OWN[id]&&OWN[id].length)return OWN[id][0];if(PRESS[id]){const a=await pressFirst(id).catch(()=>null);if(a)return a}const m=MD.ids[id];if(!m)return null;if(TILE[id])return TILE[id];
   const im=await atlas(m[0]),t=MD.t,g=MD.g,cv=document.createElement('canvas');cv.width=cv.height=t;
   cv.getContext('2d').drawImage(im,(m[1]%g)*t,Math.floor(m[1]/g)*t,t,t,0,0,t,t);return TILE[id]=cv.toDataURL('image/webp',0.92)}
 const STR={},FULL={};
