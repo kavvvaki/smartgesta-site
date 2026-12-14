@@ -7,6 +7,7 @@ import base64, gzip, json, os, sys
 import numpy as np, cv2
 from PIL import Image, ImageDraw
 F, PER = 1000, 16
+GC, GPER = 8, 64
 def L(p): return json.loads(gzip.decompress(base64.b64decode(open(p).read())))
 def S(p, d): open(p, "w").write(base64.b64encode(gzip.compress(json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(), 9)).decode())
 
@@ -91,12 +92,14 @@ def write(site, P, mid, name, cols, brand, page):
         if r not in srcs: srcs.append(r)
         return srcs.index(r)
     fs = [si(r["src"]) for r in seq]
-    ns = (len(seq) + PER - 1) // PER
+    # одна картинка-сетка на модель (GC кадров в ряд, до GPER кадров): меньше файлов на сайте
+    ns = (len(seq) + GPER - 1) // GPER
     for k in range(ns):
-        part = seq[k * PER:(k + 1) * PER]; st = Image.new("RGBA", (F * len(part), F), (0, 0, 0, 0))
-        for j, r in enumerate(part): st.paste(r["fr"], (j * F, 0))
+        part = seq[k * GPER:(k + 1) * GPER]; cw = min(GC, len(part)); rows = (len(part) + GC - 1) // GC
+        st = Image.new("RGBA", (F * cw, F * rows), (0, 0, 0, 0))
+        for j, r in enumerate(part): st.paste(r["fr"], ((j % GC) * F, (j // GC) * F))
         st.save(f"{site}/data/press/{mid}-{k}.webp", "WEBP", quality=84, method=4)
-    P[mid] = dict(b=brand, p=page, f=F, per=PER, s=ns, c=cmap, g=[], src=srcs, fs=fs)
+    P[mid] = dict(b=brand, p=page, f=F, per=GPER, gc=GC, n=len(seq), s=ns, c=cmap, g=[], src=srcs, fs=fs)
 
 if __name__ == "__main__":
     a = sys.argv; site, items = a[1], json.load(open(a[2]))

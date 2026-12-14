@@ -1,3 +1,4 @@
+const pressSrc=(p,id,k)=>(p.u&&p.u[k]&&!/^(localhost|127\.)/.test(location.hostname))?p.u[k]:(p.s?`data/press/${id}-${k}.webp`:`data/press/${id}.webp`);
 {
 /* Smartgesta — прототип 2.0. Данные: data/meta.json, data/search.json, data/c/<cat>.json, data/d/<cat>-<n>.json */
 const $=s=>document.querySelector(s), app=$('#app');
@@ -134,14 +135,14 @@ let MD={ids:{},top:{},t:320,g:6};const ATL={},TILE={};
 let PRESS={},PCOL={};const PFR={};
 async function pressAll(id){if(PFR[id])return PFR[id];const p=PRESS[id];if(!p)return[];
  const F=p.f,cv=document.createElement('canvas');cv.width=F;cv.height=F;const g=cv.getContext('2d');const out=[];
- for(let k=0;k<(p.s||1);k++){const src=p.s?`data/press/${id}-${k}.webp`:`data/press/${id}.webp`;
-  const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});const n=Math.round(im.naturalWidth/F);
-  for(let j=0;j<n;j++){g.clearRect(0,0,F,F);g.drawImage(im,j*F,0,F,F,0,0,F,F);out.push(await new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.92)))}}
+ for(let k=0;k<(p.s||1);k++){const src=pressSrc(p,id,k);
+  const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});const cols=Math.round(im.naturalWidth/F),n=Math.min(cols*Math.round(im.naturalHeight/F),p.gc?(p.n||1e9)-k*(p.per||1e9):1e9);
+  for(let j=0;j<n;j++){g.clearRect(0,0,F,F);g.drawImage(im,(j%cols)*F,Math.floor(j/cols)*F,F,F,0,0,F,F);out.push(await new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.92)))}}
  return PFR[id]=out}
 async function pressFirst(id){const p=PRESS[id];if(!p)return null;const first=(Object.values(p.c)[0]||{i:p.g||[0]}).i[0]??0;if(PFR[id])return PFR[id][first];
  const F=p.f,k=Math.floor(first/(p.per||99)),j=first%(p.per||99);
- const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=p.s?`data/press/${id}-${k}.webp`:`data/press/${id}.webp`});
- const cv=document.createElement('canvas');cv.width=F;cv.height=F;cv.getContext('2d').drawImage(im,j*F,0,F,F,0,0,F,F);return new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.9))}
+ const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=pressSrc(p,id,k)});
+ const cv=document.createElement('canvas');cv.width=F;cv.height=F;cv.getContext('2d').drawImage(im,(j%(p.gc||1e9))*F,Math.floor(j/(p.gc||1e9))*F,F,F,0,0,F,F);return new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.9))}
 const ROTN={};  /* сколько первых кадров галереи — ракурсы выбранного цвета (для «Поворота») */
 let HID={};try{HID=JSON.parse(localStorage.getItem('sg-hide2')||'{}')}catch(e){}   /* кадры, удалённые владельцем в режиме редактора */
 /* Удаления хранятся в общей базе сайта (db, коллекция hidden): видны на всех устройствах и всем посетителям; браузер — только запасная копия. */
