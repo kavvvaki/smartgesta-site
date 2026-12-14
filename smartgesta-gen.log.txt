@@ -1,0 +1,36 @@
+[{"stream_name":"stderr","time":14.580917212,"data":"ERROR: Cannot install diffusers==0.44.0.dev0, transformers==4.51.0, transformers==4.51.1, transformers==4.51.2, transformers==4.51.3, transformers==4.52.1, transformers==4.52.2, transformers==4.52.3, transformers==4.52.4, transformers==4.53.0, transformers==4.53.1, transformers==4.53.2, transformers==4.53.3, transformers==4.54.0, transformers==4.54.1, transformers==4.55.0, transformers==4.55.1, transformers==4.55.2, transformers==4.55.3, transformers==4.55.4, transformers==4.56.0, transformers==4.56.1, transformers==4.56.2, transformers==4.57.1, transformers==4.57.2, transformers==4.57.3, transformers==4.57.4 and transformers==4.57.5 because these package versions have conflicting dependencies.\n"}
+,{"stream_name":"stderr","time":14.581546041,"data":"ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts\n"}
+,{"stream_name":"stdout","time":46.173538637,"data":"gpus: 2 ['Tesla T4', 'Tesla T4']\n"}
+,{"stream_name":"stderr","time":46.176050615,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":46.176331331,"data":"  File \"/usr/lib/python3.13/importlib/metadata/__init__.py\", line 407, in from_name\n"}
+,{"stream_name":"stderr","time":46.176340257,"data":"    return next(iter(cls.discover(name=name)))\n"}
+,{"stream_name":"stderr","time":46.176344392,"data":"StopIteration\n"}
+,{"stream_name":"stderr","time":46.17648071,"data":"\n"}
+,{"stream_name":"stderr","time":46.17648845,"data":"During handling of the above exception, another exception occurred:\n"}
+,{"stream_name":"stderr","time":46.176492843,"data":"\n"}
+,{"stream_name":"stderr","time":46.176496457,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":46.177336565,"data":"  File \"/kaggle/src/script.py\", line 40, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":46.177347025,"data":"    quantization_config=DBnb(load_in_4bit=True, bnb_4bit_quant_type=\"nf4\", bnb_4bit_compute_dtype=dt))\n"}
+,{"stream_name":"stderr","time":46.177350127,"data":"                        ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":46.177352682,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/quantizers/quantization_config.py\", line 287, in __init__\n"}
+,{"stream_name":"stderr","time":46.177355267,"data":"    self.post_init()\n"}
+,{"stream_name":"stderr","time":46.177357513,"data":"    ~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":46.177359797,"data":"  File \"/usr/local/lib/python3.13/dist-packages/diffusers/quantizers/quantization_config.py\", line 345, in post_init\n"}
+,{"stream_name":"stderr","time":46.177363469,"data":"    if self.load_in_4bit and not version.parse(importlib.metadata.version(\"bitsandbytes\")) \u003e= version.parse(\n"}
+,{"stream_name":"stderr","time":46.177367579,"data":"                                               ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":46.177371757,"data":"  File \"/usr/lib/python3.13/importlib/metadata/__init__.py\", line 987, in version\n"}
+,{"stream_name":"stderr","time":46.177374527,"data":"    return distribution(distribution_name).version\n"}
+,{"stream_name":"stderr","time":46.177377034,"data":"           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":46.177379365,"data":"  File \"/usr/lib/python3.13/importlib/metadata/__init__.py\", line 960, in distribution\n"}
+,{"stream_name":"stderr","time":46.177382023,"data":"    return Distribution.from_name(distribution_name)\n"}
+,{"stream_name":"stderr","time":46.177384475,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":46.177397171,"data":"  File \"/usr/lib/python3.13/importlib/metadata/__init__.py\", line 409, in from_name\n"}
+,{"stream_name":"stderr","time":46.177399776,"data":"    raise PackageNotFoundError(name)\n"}
+,{"stream_name":"stderr","time":46.177402115,"data":"importlib.metadata.PackageNotFoundError: No package metadata was found for bitsandbytes\n"}
+,{"stream_name":"stderr","time":51.172864416,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":51.172897071,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":51.356279158,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":51.356317711,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":52.1037569,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":53.050088739,"data":"[NbConvertApp] Writing 300935 bytes to __results__.html\n"}
+]
