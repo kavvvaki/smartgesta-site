@@ -653,7 +653,7 @@ async function modelView(cat,id){
   const riv=row[R.ok]?era.filter(r=>r[R.b]!==row[R.b]&&r[R.ok]&&r[R.id]!==id).map(r=>{let s=0,n=0;C.nums.forEach((k,j)=>{const a=row[R.N+j],b=r[R.N+j];if(typeof a==='number'&&typeof b==='number'&&rng[j]&&rng[j][1]>rng[j][0]){s+=Math.abs(a-b)/(rng[j][1]-rng[j][0]);n++}});return [n>=2?s/n-(hasPh(r[R.id])?.02:0):9,r]}).sort((a,b)=>a[0]-b[0]).slice(0,8).map(x=>x[1]):[];
   const inC=cmp.some(x=>x.id===id),inS=saved.some(x=>x.id===id);
   const vu=[...new Set(D.v||[])];
-  const srcN={apple:'Apple (официальные характеристики)',techapi:'TechAPI',vehiclesdb:'VehiclesDB','excel-gpt':'Подсказки (не публикуются)'};
+  const srcN={apple:'Apple (официальные характеристики)',samsung:'Samsung Mobile Press (официальные характеристики)',techapi:'TechAPI',vehiclesdb:'VehiclesDB','excel-gpt':'Подсказки (не публикуются)'};
   const imgs=await fullSrcs(id);
   app.innerHTML=`<section class="hero"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / <a href="#w-${catM(cat).parent}">${esc(cname(catM(cat).parent))}</a> / <a href="#c-${cat}">${esc(cname(cat))}</a> / <a href="#b-${row[R.b]}">${esc(brand)}</a></div>
   <div class="mhero"><div><div class="show3" id="show3"></div>${PRESS[id]&&Object.keys(PRESS[id].c).length>1?`<div class="sw8" aria-label="Цвета"><small>Цвета · ${Object.keys(PRESS[id].c).length}</small>${Object.entries(PRESS[id].c).map(([k,v])=>`<button data-col="${k}" class="${(PCOL[id]||Object.keys(PRESS[id].c)[0])===k?'on':''}" style="--sw:${v.h}" title="${esc(v.n||'')}" aria-label="Цвет ${esc(v.n||k)}"></button>`).join('')}</div>`:''}</div><div class="mtitle">
