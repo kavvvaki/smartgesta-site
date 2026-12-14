@@ -143,8 +143,11 @@ async function pressFirst(id){const p=PRESS[id];if(!p)return null;const first=(O
  const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=p.s?`data/press/${id}-${k}.webp`:`data/press/${id}.webp`});
  const cv=document.createElement('canvas');cv.width=F;cv.height=F;cv.getContext('2d').drawImage(im,j*F,0,F,F,0,0,F,F);return new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.9))}
 const ROTN={};  /* сколько первых кадров галереи — ракурсы выбранного цвета (для «Поворота») */
+let HID={};try{HID=JSON.parse(localStorage.getItem('sg-hide')||'{}')}catch(e){}   /* кадры, удалённые владельцем в режиме редактора */
+const hidSave=()=>{try{localStorage.setItem('sg-hide',JSON.stringify(HID))}catch(e){}};
+const hidOk=(id,i)=>!(HID[id]&&HID[id].includes(i));
 async function pressImgs(id){const p=PRESS[id];if(!p)return[];const all=await pressAll(id).catch(()=>[]);const cs=Object.keys(p.c);const c=PCOL[id]&&p.c[PCOL[id]]?PCOL[id]:cs[0];
- const own=c?p.c[c].i:[],rest=cs.filter(x=>x!==c).flatMap(x=>p.c[x].i),g=p.g||[];ROTN[id]=own.length;
+ const own=(c?p.c[c].i:[]).filter(i=>hidOk(id,i)),rest=cs.filter(x=>x!==c).flatMap(x=>p.c[x].i).filter(i=>hidOk(id,i)),g=(p.g||[]).filter(i=>hidOk(id,i));ROTN[id]=own.length;
  const ord=[...own,...rest,...g];PIDX[id]=ord.filter(i=>all[i]);return ord.map(i=>all[i]).filter(Boolean)}
 const PIDX={};  /* порядок показа → номер кадра (для подписи источника у каждого фото) */
 const phSrc=id=>{const p=PRESS[id];if(!p||!p.src||!p.src.length)return 'Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.';const fs=p.fs||[],cnt={};fs.forEach(i=>cnt[i]=(cnt[i]||0)+1);
@@ -735,7 +738,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
   const draw=t0=>{
     let body='';let t=hasP?t0-1:t0;if(t===2)t=3;
     if(t===-1)body=posterHTML(brand,name,cat,P);
-    else if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
+    else if(t===0)body=imgs.length?`<div class="sm" data-zoom="${id}|${k}"><img class="bg" src="${imgs[k]}" alt=""><img class="fg" src="${imgs[k]}" alt="${esc(brand+' '+name)}"><span class="zh">⤢ Увеличить</span>${editorOn()&&k>=(OWN[id]||[]).length&&PIDX[id]?`<button class="del9" data-hid="${k}" title="Скрыть это фото на сайте">🗑 Удалить фото</button>`:''}${imgs.length>1?`<button class="nv l" data-sk="-1" aria-label="Назад">‹</button><button class="nv r" data-sk="1" aria-label="Вперёд">›</button>`:''}</div><div class="sth">${imgs.map((s,i)=>`<button data-si="${i}" class="${i===k?'on':''}"><img src="${s}" alt=""></button>`).join('')}</div><div class="scr">${credit(id,k)}</div>`
       :`<div class="sm"><div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(name)}</b><em>Фото готовится — ставим только снимки со свободной лицензией</em></div></div>`;
     else if(t===3){const V=(VIDS&&VIDS[id])||[];body=V.length?`<div class="sm vid9" id="vid9"><button class="vp9" data-v="${esc(V[0].video_id)}" aria-label="Смотреть: ${esc(V[0].title)}"><img src="https://i.ytimg.com/vi/${esc(V[0].video_id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span>▶</span></button></div><div class="vl9">${V.map((v,i)=>`<button class="${i?'':'on'}" data-v="${esc(v.video_id)}"><b>${esc(v.title)}</b><small>${esc(v.channel)} · ${v.source_type==='review'?'обзор, англ.':'официальный канал'}${v.published_at?' · '+esc(v.published_at.slice(0,10)):''}</small></button>`).join('')}</div>`
       :`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Подтверждённого видео пока нет</h3><p>Показываем только официальные ролики производителя для этой модели. Как только найдём — появится здесь.</p><a class="btn ghost" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">Поискать самому на YouTube ↗</a></div></div></div>`}
@@ -749,6 +752,8 @@ function showroom(cat,id,brand,name,imgs,P={}){
      rot.addEventListener('pointermove',e=>{if(x0===null)return;set(i0+Math.round((e.clientX-x0)/Math.max(30,rot.clientWidth/imgs.length/1.2)))});
      rot.addEventListener('pointerup',()=>x0=null);rot.addEventListener('pointercancel',()=>x0=null);rg.oninput=()=>set(+rg.value)}
     el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(hasP?1:0)});
+    el.querySelectorAll('[data-hid]').forEach(b=>b.onclick=async e=>{e.stopPropagation();const f=PIDX[id][k-(OWN[id]||[]).length];if(f==null)return;
+     (HID[id]=HID[id]||[]).push(f);hidSave();toast('Фото скрыто. Вернуть можно в «✎ Фото модели»');imgs=await fullSrcs(id);k=Math.min(k,imgs.length-1);draw(hasP?1:0)});
     el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(hasP?1:0)});
   };draw((!imgs.length&&VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:(hasP?1:0));  /* есть фото — открываем фото; иначе видео */
 }
@@ -1082,10 +1087,15 @@ async function compose(it,cat){const bgKey=it.bg==='none'?null:(it.bg||SBG_ALIAS
  const x=(W-w)/2+(it.dx||0)/100*W,y=H*floor-h+(it.dy||0)/100*H;
  if(it.cut&&bg){g.save();g.globalAlpha=.45;g.filter='blur(18px)';g.fillStyle='#000';g.beginPath();g.ellipse(x+w/2,y+h,w*.42,h*.035+8,0,0,Math.PI*2);g.fill();g.restore()}
  g.drawImage(src,x,y,w,h);return c.toDataURL('image/webp',.9)}
+async function renderPress(box,id){const el=box.querySelector('[data-press]');const p=PRESS[id];if(!el||!p)return;const all=await pressAll(id).catch(()=>[]);
+ const col={};Object.entries(p.c).forEach(([c,x])=>x.i.forEach(i=>col[i]=x.n||c));(p.g||[]).forEach(i=>col[i]='пресс-фото');const h=HID[id]||[];
+ el.innerHTML=`<h3 style="margin:14px 0 6px">Официальные фото · ${all.length} (скрыто ${h.length})</h3><p class="mute" style="margin:0 0 8px">Нажмите на фото, чтобы скрыть его на сайте; ещё раз — вернуть. Список скрытых попадает в «Экспорт всех правок».</p>
+ <div class="ed8g">${all.map((u,i)=>`<button class="ed8f${h.includes(i)?' off':''}" data-ph="${i}" title="${esc(col[i]||'')}"><img src="${u}" alt="" data-ph="${i}"><small data-ph="${i}">${esc(col[i]||'')}</small>${h.includes(i)?'<b data-ph="'+i+'">скрыто</b>':''}</button>`).join('')}</div>`}
 async function edOpen(cat,id){let list=await ownGet(id);const box=document.createElement('div');box.className='ed8';box.innerHTML=`<div class="ed8w" role="dialog" aria-label="Фото модели">
  <div class="ed8h"><b>Фото модели · редактор</b><span class="mute">сохраняются в этом браузере</span><button class="x8" data-x>×</button></div>
  <div class="ed8t"><label class="btn p">+ Добавить фото<input type="file" accept="image/*" multiple hidden data-add></label><button class="btn ghost" data-exp>Экспорт всех правок</button><span class="mute">Первое фото — главное. Источник и права на фото — на вашей ответственности.</span></div>
- <div class="ed8l" data-list></div></div>`;document.body.appendChild(box);
+ <div class="ed8l" data-list></div><div class="ed8p" data-press></div></div>`;document.body.appendChild(box);
+ renderPress(box,id);
  const render=()=>{const L=box.querySelector('[data-list]');if(!list.length){L.innerHTML='<p class="mute" style="padding:20px">Фото пока нет. Нажмите «Добавить фото».</p>';return}
   L.innerHTML=list.map((it,i)=>`<div class="ed8i" data-i="${i}"><img src="${it.out}" alt=""><div class="ed8c">
    <div class="row"><button class="btn ghost" data-act="rmbg">${it.cut?'✓ Фон удалён':'Удалить фон'}</button><select data-act="bg"><option value="">Фон раздела</option><option value="none"${it.bg==='none'?' selected':''}>Без фона</option>${Object.keys(SBG).map(k=>`<option value="${k}"${it.bg===k?' selected':''}>${k}</option>`).join('')}</select></div>
@@ -1096,8 +1106,9 @@ async function edOpen(cat,id){let list=await ownGet(id);const box=document.creat
  const save=async()=>{await ownPut(id,list);FULL[id]=null;TILE[id]=null};
  const redo=async i=>{list[i].out=await compose(list[i],cat);render();await save()};
  box.addEventListener('click',async e=>{const t=e.target;if(t.dataset.x!==undefined||t===box){box.remove();route();return}
+  if(t.dataset.ph!==undefined){const f=+t.dataset.ph;const L=HID[id]=HID[id]||[];const j=L.indexOf(f);j>=0?L.splice(j,1):L.push(f);if(!L.length)delete HID[id];hidSave();renderPress(box,id);return}
   if(t.dataset.exp!==undefined){const db=await idb();const all={};await new Promise(ok=>{const c=db.transaction('own').objectStore('own').openCursor();c.onsuccess=()=>{const x=c.result;if(x){all[x.key]=x.value.map(v=>({out:v.out,bg:v.bg,scale:v.scale,dx:v.dx,dy:v.dy,name:v.name}));x.continue()}else ok()}});
-   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({smartgesta_edits:1,at:new Date().toISOString(),models:all})],{type:'application/json'}));a.download='smartgesta-edits.json';a.click();return}
+   const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({smartgesta_edits:1,at:new Date().toISOString(),models:all,hidden:HID})],{type:'application/json'}));a.download='smartgesta-edits.json';a.click();return}
   const it=t.closest('[data-i]');if(!it)return;const i=+it.dataset.i,act=t.dataset.act;
   if(act==='del'){list.splice(i,1);render();await save()}
   if(act==='first'){list.unshift(...list.splice(i,1));render();await save()}

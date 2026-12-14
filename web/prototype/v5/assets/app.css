@@ -1064,3 +1064,12 @@ i.nt,span.nt{color:var(--mute);font-style:normal}
 @media(max-width:600px){.r9{grid-template-columns:110px 1fr auto}}
 .wm9{padding:12px 14px;border-radius:12px;margin-bottom:12px;font-weight:600}.wm9.dn{background:#14532d66;border:1px solid #22c55e}.wm9.up{background:#7f1d1d66;border:1px solid #ef4444}
 #watch.on{border-color:#ffc83d;color:#ffc83d}
+
+/* редактор: удаление официальных фото */
+.del9{position:absolute;left:12px;bottom:12px;z-index:5;background:#c0392bcc;color:#fff;border:0;border-radius:999px;padding:8px 14px;font:600 14px/1 inherit;cursor:pointer}
+.ed8g{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:8px;max-height:52vh;overflow:auto}
+.ed8f{position:relative;background:#141824;border:1px solid #2a3142;border-radius:10px;padding:6px;cursor:pointer;color:inherit}
+.ed8f img{width:100%;aspect-ratio:1;object-fit:contain;display:block}
+.ed8f small{display:block;font-size:11px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ed8f.off img{opacity:.25;filter:grayscale(1)}
+.ed8f b{position:absolute;inset:40% 0 auto;text-align:center;color:#ff6b6b;font-size:13px}
