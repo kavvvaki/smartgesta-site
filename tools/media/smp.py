@@ -57,14 +57,17 @@ def items(slug):
     return out
 
 ANGW = {"front", "front2", "back", "l30", "r30", "l", "r", "side", "open", "openfront", "openback", "openfront115",
-        "openback115", "frontl30", "frontr30", "backl30", "backr30", "folded", "fold", "flex", "cover", "unfolded", "half"}
+        "openback115", "frontl30", "frontr30", "backl30", "backr30", "folded", "fold", "flex", "cover", "unfolded", "half",
+        "back115", "front115", "table", "top", "lside", "rside", "backfront", "frontback", "perspective"}
 BAD = {"lifestyle", "combo", "dynamic", "kv", "group", "lineup", "family", "case", "hand", "box", "spen", "pen", "accessories",
-       "accessory", "cover-screen", "ui", "screen", "keyvisual", "key", "visual", "colors", "colours", "all", "set", "with", "and"}
+       "accessory", "cover-screen", "ui", "screen", "hinge", "detail", "closeup", "camera", "logo", "keyvisual", "key", "visual", "colors", "colours", "all", "set", "with", "and"}
 def parse(fn, k, g4=False):
     """'012-galaxy-s24-onyxblack-back.jpg' / '003_galaxy_s23_back_cream.jpg' → (цвет, ракурс) для модели с ключом k, иначе None."""
     p = re.sub(r"(\.(jpe?g|png))+$", "", fn.lower())
     t = [x for x in re.split(r"[-_. ]+", p) if x]
     if t and t[0].isdigit(): t = t[1:]
+    t = [x for x in t if x not in ("product", "lte")]
+    if t and t[0].startswith("galaxy") and len(t[0]) > 6: t = ["galaxy", t[0][6:]] + t[1:]
     if not t or t[0] != "galaxy": return None
     acc, i = "", 1
     while i < len(t) and len(acc) < len(k):
@@ -74,8 +77,8 @@ def parse(fn, k, g4=False):
     rest = [x for x in t[i:] if x not in ("5g", "4g", "device")]
     if not rest or any(x in BAD for x in rest): return None
     ang = [x for x in rest if x in ANGW]; col = [x for x in rest if x not in ANGW]
-    if len(col) != 1 or not col[0].isalpha() or not ang and len(rest) > 1: return None
-    return col[0], "-".join(ang) or "front"
+    if not col or len(col) > 3 or not all(c.isalpha() for c in col): return None
+    return "".join(col), "-".join(ang) or "front"
 
 def urls(keys):
     r = get(API, data=json.dumps({"keys": keys}).encode())
