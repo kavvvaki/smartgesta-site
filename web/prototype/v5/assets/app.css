@@ -262,7 +262,7 @@ header.top>.in{display:flex;align-items:center;gap:12px;min-height:68px;flex-wra
 .c3{position:relative;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
 .c3:hover{transform:translateY(-4px);box-shadow:0 22px 50px #0b0e152e;border-color:color-mix(in srgb,var(--bl) 50%,var(--line))}
 .c3ph{position:relative;aspect-ratio:1/1;overflow:hidden;background:#0d1118;cursor:pointer}
-.c3ph img.bg,.spc img.bg,.sm img.bg{position:absolute;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);object-fit:cover;filter:blur(24px) saturate(1.3) brightness(.7);opacity:0;transition:opacity .3s}
+.c3ph img.bg,.spc img.bg,.sm img.bg{position:absolute;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);object-fit:cover;filter:blur(34px) saturate(1.3) brightness(.7);opacity:0;transition:opacity .3s;-webkit-mask-image:radial-gradient(closest-side,#000 25%,rgba(0,0,0,.55) 60%,transparent 100%);mask-image:radial-gradient(closest-side,#000 25%,rgba(0,0,0,.55) 60%,transparent 100%)}
 .c3ph img.fg,.spc img.fg,.sm img.fg{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .3s,transform .4s}
 .c3ph img.ok,.spc img.ok{opacity:1}
 .c3ph:hover img.fg{transform:scale(1.04)}

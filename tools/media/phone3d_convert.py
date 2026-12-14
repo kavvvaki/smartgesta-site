@@ -90,7 +90,7 @@ for mat in bpy.data.materials:                   # «стеклянный» ко
 for mat in bpy.data.materials: mat.use_backface_culling = False     # двусторонние (иначе части корпуса пропадают)
 for o in bpy.data.objects: o.hide_render = False
 # только сцена с телефоном: убираем камеры, свет, пол/фон
-BAD = ("plane", "floor", "ground", "background", "backdrop", "studio", "cyclorama", "light", "lamp", "camera", "shadow", "env")
+BAD = ("floor", "ground", "background", "backdrop", "studio", "cyclorama", "shadowcatcher", "shadow_plane", "shadow plane")   # не «camera»/«light»: так называются блок камер и вспышка
 for o in list(bpy.data.objects):
     if o.type in ("CAMERA", "LIGHT") or (o.type == "MESH" and any(b in o.name.lower() for b in BAD)):
         bpy.data.objects.remove(o, do_unlink=True)
@@ -168,7 +168,9 @@ def facing():
             if abs(n.y) > 0.95: ys.append((n.y, p.area))
     if not ys: return 0
     a = np.array(ys); return float((np.sign(a[:, 0]) * a[:, 1]).sum())
-bpy.ops.object.select_all(action="DESELECT")
+try: bpy.ops.object.select_all(action="DESELECT")
+except RuntimeError:
+    for _o in bpy.context.view_layer.objects: _o.select_set(False)
 
 bpy.ops.export_scene.gltf(filepath=out, export_format="GLB", export_apply=True, export_yup=True, export_cameras=False,
                           export_lights=False, use_visible=True)
