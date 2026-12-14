@@ -23,7 +23,9 @@ def get(u, tries=3):
 
 def norm(s): return re.sub(r"[^a-z0-9]", "", s.lower())
 
+SLUG = {"iPhone SE (3rd generation)": "apple-iphone-se-3rd-gen", "iPhone SE (2nd generation)": "apple-iphone-se"}
 def slug(n):
+    if n in SLUG: return SLUG[n]
     n = n.lower().replace("(2nd generation)", "2020").replace("(3rd generation)", "2022")
     return "apple-" + re.sub(r"-+", "-", n.replace(" ", "-")).strip("-")
 
@@ -146,7 +148,9 @@ def main():
         os.makedirs(f"{out}/{k}", exist_ok=True)
         a = tmobile(m, cols, out, res); b = verizon(m, cols, out, res)
         print(k, m["name"], "T-Mobile", a, "Verizon", b, {c: len(v) for c, v in res.get(k, {}).items()}, flush=True)
-    json.dump(res, open(f"{out}/carriers.json", "w"), ensure_ascii=False, indent=1)
+    old = json.load(open(f"{out}/carriers.json")) if os.path.exists(f"{out}/carriers.json") else {}
+    old.update(res)
+    json.dump(old, open(f"{out}/carriers.json", "w"), ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
     main()

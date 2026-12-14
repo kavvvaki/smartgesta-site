@@ -141,6 +141,8 @@ def pieces(a):
         keep = (lab[y:y + h, x:x + w] == i)
         keep = cv2.dilate(keep.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
         sub[..., 3] = np.where(keep, sub[..., 3], 0)
+        a3 = sub[..., 3]; vis = a3 > 20
+        if ((vis & (a3 < 230)).sum() / max(1, vis.sum())) > 0.05: continue     # растушёвка/полупрозрачный край — это кусок, а не аппарат целиком
         # «съеденные» места светлого корпуса: внутри выпуклой оболочки устройства всё, что отличается от фона, — корпус
         al2 = sub[..., 3]; solid = (al2 > 128).astype(np.uint8)
         cs_, _ = cv2.findContours(solid, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
@@ -225,7 +227,7 @@ for root in roots:
         FOLD = bool(re.search(r"Duo|Fold|Flip|Razr|Open|Mix Flip|Find N", v.get("name", ""), re.I)) or CAT != "phones"   # sigs общие на модель: один и тот же кадр не повторяется
         for c, x in v["colors"].items():
             if x.get("press"): continue
-            idx, hexsrc = [], None
+            idx, hexsrc, csig = [], None, []
             for i in x["imgs"]:
                 try:
                     a = cut(to_rgba(f"{root}/{i['f']}"))
@@ -236,7 +238,8 @@ for root in roots:
                 if (i.get("angle") or "main") == "main" and len(ps) == 2: ps = ps[::-1]   # Apple: сперва экран, потом спинка
                 for sub in ps:
                     fr = square(sub); s = sig(fr)
-                    if dup(s, sigs) or not device_ok(fr): continue
+                    if dup(s, sigs) or dup(s, csig, 7) or not device_ok(fr): continue
+                    csig.append(s)
                     sigs.append(s); frames.append(fr); idx.append(len(frames) - 1); fs.append(srcid(srcs, i))
                     if hexsrc is None and len(ps) >= 1 and sub is ps[-1]: hexsrc = fr
             if idx and USE_CLIP:
