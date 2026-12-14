@@ -1,0 +1,4366 @@
+{
+ "cars|Toyota|bZ4X Touring": {
+  "name": "bZ4X Touring",
+  "brand": "Toyota",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/bz4x-touring",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/bz4x-touring/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_TOURING_2025_TME_IMG_14B_NO_TALENT-1?qlt=80&wid=1200&fit=fit,1&ts=1768995759439&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1200,
+      "h": 800
+     },
+     {
+      "f": "toyota/bz4x-touring/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_TOURING_2025_TME_IMG_15-1?qlt=80&wid=1200&fit=fit,1&ts=1768995759496&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1200,
+      "h": 800
+     },
+     {
+      "f": "toyota/bz4x-touring/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT0013a_25_WEB_crop?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1280
+     },
+     {
+      "f": "toyota/bz4x-touring/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT0009a_25_WEB_crop_1?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1280
+     },
+     {
+      "f": "toyota/bz4x-touring/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT2001a_25_WEB_crop?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "toyota/bz4x-touring/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT0005a_25_WEB_crop?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1094
+     },
+     {
+      "f": "toyota/bz4x-touring/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT0001a_25_WEB_crop?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1281
+     },
+     {
+      "f": "toyota/bz4x-touring/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_TOURING_2025_TME_IMG_KV1_NO_TALENT_ARPP-1?qlt=80&wid=1600&fit=fit,1&ts=1772449044884&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1236
+     },
+     {
+      "f": "toyota/bz4x-touring/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_TOURING_2025_TME_IMG_01-1?qlt=80&wid=1600&fit=fit,1&ts=1768995757005&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1067
+     },
+     {
+      "f": "toyota/bz4x-touring/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT0003a_25_WEB:Large-Landscape?ts=1766498282282&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     }
+    ]
+   },
+   "services": {
+    "name": "Services",
+    "imgs": [
+     {
+      "f": "toyota/bz4x-touring/services-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_2025_TME_KV2_Home_Alt?wid=1280&fit=fit,1&ts=1769776622423&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 961
+     },
+     {
+      "f": "toyota/bz4x-touring/services-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT5102_25:Large-Landscape?ts=1767974915605&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/bz4x-touring/services-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZT5103_25:Large-Landscape?ts=1767975683398&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/bz4x-touring/services-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/crystal-black:Large-Landscape?ts=1780396310175&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/bz4x-touring/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Services",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|C-HR+": {
+  "name": "C-HR+",
+  "brand": "Toyota",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.toyota.co.uk/leasing/c-hr-plus",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/c-hr/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP0007a_26_WEB?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 960
+     },
+     {
+      "f": "toyota/c-hr/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/mineral-grey-bi-tone:Large-Landscape?ts=1774950668043&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/c-hr/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP0006a_26_WEB?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 960
+     },
+     {
+      "f": "toyota/c-hr/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP2007a_26?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1500
+     },
+     {
+      "f": "toyota/c-hr/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP2010a_26?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1463
+     },
+     {
+      "f": "toyota/c-hr/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP0009a_26_WEB:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/c-hr/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP5006_26_WEB?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 960
+     },
+     {
+      "f": "toyota/c-hr/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP3023_26_WEB?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1500
+     },
+     {
+      "f": "toyota/c-hr/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP0009a_26_WEB:Medium-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1400,
+      "h": 1050
+     },
+     {
+      "f": "toyota/c-hr/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/CHRP0008a_26_WEB?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1500
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/c-hr/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|GR GT": {
+  "name": "GR GT",
+  "brand": "Toyota",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/coming-soon/gr-gt",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/gr-gt/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/PRE_SALES_HEADER_02_1?wid=1920&fmt=webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "toyota/gr-gt/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/GRGT_Morphing?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/gr-gt/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/AKIO_TOYODA_RETRO_05?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/gr-gt/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/ALUMINIMUM_FRAME_03?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/gr-gt/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/1128_T008_crop?qlt=80&wid=1280&fit=fit,1&ts=20796",
+      "w": 1280,
+      "h": 763
+     },
+     {
+      "f": "toyota/gr-gt/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/1128_T008_crop:Large-Landscape?ts=1774925078737&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=webp",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr-gt/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr-gt-2026-presales-header-poster?scl=1",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "toyota/gr-gt/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/GRGT4001_26?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 854
+     },
+     {
+      "f": "toyota/gr-gt/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/GRGT3001_26_crop?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1067
+     },
+     {
+      "f": "toyota/gr-gt/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/GRGT3002_26?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1126
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/gr-gt/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|RAV4 (XA60)": {
+  "name": "RAV4 (XA60)",
+  "brand": "Toyota",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/rav4",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/rav4-xa60/default-0.webp",
+      "src": "https://www.toyota.co.uk/content/dam/toyota/tme/cars/rav4/mc-2025/sales/location/RAV4_010_HEV_26_WEB.jpg.thumb.1280.1280.png",
+      "w": 1280,
+      "h": 854
+     },
+     {
+      "f": "toyota/rav4-xa60/default-1.webp",
+      "src": "https://www.toyota.co.uk/content/dam/toyota/nmsc/united-kingdom/new-cars/rav4-plugin/ng-2026/rav4-ng26-launch-toolkit/imagery/stills/phev/jpg/RAV4_040_PHEV_26.jpg.thumb.1280.1280.png",
+      "w": 1280,
+      "h": 854
+     },
+     {
+      "f": "toyota/rav4-xa60/default-2.webp",
+      "src": "https://www.toyota.co.uk/content/dam/toyota/nmsc/united-kingdom/new-cars/rav4-plugin/ng-2026/rav4-ng26-launch-toolkit/imagery/stills/phev/jpg/RAV4_008_PHEV_26.jpg.thumb.1280.1280.png",
+      "w": 1280,
+      "h": 854
+     },
+     {
+      "f": "toyota/rav4-xa60/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/RAV4_016_26_WEB?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1067
+     },
+     {
+      "f": "toyota/rav4-xa60/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/RAV4_003a_PHEV_26?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1143
+     },
+     {
+      "f": "toyota/rav4-xa60/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/RAV4_022a_PHEV_26-1?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1067
+     },
+     {
+      "f": "toyota/rav4-xa60/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/RAV4_020_PHEV_26_WEB?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1067
+     },
+     {
+      "f": "toyota/rav4-xa60/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/RAV4_012_PHEV_26_WEB:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/rav4-xa60/default-8.webp",
+      "src": "https://www.toyota.co.uk/content/dam/toyota/tme/cars/rav4/mc-2025/sales/location/RAV4_032_PHEV_26_WEB.jpg.thumb.1280.1280.png",
+      "w": 1280,
+      "h": 854
+     },
+     {
+      "f": "toyota/rav4-xa60/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/RAV4_016_26_WEB:Medium-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1400,
+      "h": 1050
+     }
+    ]
+   },
+   "services": {
+    "name": "Services",
+    "imgs": [
+     {
+      "f": "toyota/rav4-xa60/services-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/avant-garde-bronze:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/rav4-xa60/services-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/avant-garde-bronze-1:Large-Landscape?ts=1778492575091&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Open Connected services",
+   "Services",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|4Runner (N500)": {
+  "name": "4Runner (N500)",
+  "brand": "Toyota",
+  "year": 2024,
+  "found": true,
+  "page": "https://www.toyota.com/vehicles/4runner/2027",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/4runner-n500/default-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f931ad0f-8746-4daf-a750-cebdebccae41/as/FRN_MY25_0044_V001.png?smartcrop=4-3&width=1920",
+      "w": 1920,
+      "h": 1440
+     },
+     {
+      "f": "toyota/4runner-n500/default-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:6651c3d3-98b2-41b5-bc3e-4014aa4cdb13/as/FRN_MY25_0017_V001.png?smartcrop=16-9&width=1920",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "toyota/4runner-n500/default-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:616d542b-ffbc-4422-b681-80437b703f3b/as/FRN_MY25_0028_V001.png?smartcrop=4-3&width=1920",
+      "w": 1920,
+      "h": 1440
+     },
+     {
+      "f": "toyota/4runner-n500/default-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3293187-97e5-49be-a5f2-95dc4b913be6/as/FRN_MY26_0003_V001.png?smartcrop=16-9&width=1919",
+      "w": 1919,
+      "h": 1079
+     },
+     {
+      "f": "toyota/4runner-n500/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f6fa97a2-599e-4428-b03f-a9e1732ca14a/as/FRN_MY27_NA-CAMP_On_Road_TCOM_New_ENG_10_4x3Video1200x900_TYTQ1784000H.png",
+      "w": 1200,
+      "h": 900
+     },
+     {
+      "f": "toyota/4runner-n500/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f060ed06-c124-482f-9ce6-784ea6bd98d7/as/FRN_MY25_0006_V004.png?smartcrop=16-9&width=1919",
+      "w": 1919,
+      "h": 1079
+     },
+     {
+      "f": "toyota/4runner-n500/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/4runner-n500/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:032edf8f-81ab-4cca-96d1-132672a54c82/as/MY27_RAV4-Hybrid_US_Limited-AWD_4534_01L6_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/4runner-n500/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/4runner-n500/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   },
+   "supersonic-red-extra-cos": {
+    "name": "Supersonic Red [extra_cost_color]",
+    "imgs": [
+     {
+      "f": "toyota/4runner-n500/supersonic-red-extra-cos-0.webp",
+      "src": "https://delivery.vcr.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7160801b-6210-4eb6-8dcb-923011f2853b/as/image.png?width=930&quality=90&crop=5p,15p,90p,75p",
+      "w": 930,
+      "h": 436
+     }
+    ]
+   },
+   "kelley-blue-book-trade-i": {
+    "name": "Kelley Blue Book Trade-In Value",
+    "imgs": [
+     {
+      "f": "toyota/4runner-n500/kelley-blue-book-trade-i-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/4runner-n500/kelley-blue-book-trade-i-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/4runner-n500/kelley-blue-book-trade-i-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:55da69ef-5414-4c4d-8082-9c7c399aa598/as/MY27_4Runner_US_Limited-4WD_8668_03U5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/4runner-n500/kelley-blue-book-trade-i-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:335e4431-76a3-4e4e-8c17-aa056e7dc4e9/as/MY27_Toyota-Crown-Signia_US_LIMITED-Hybrid-AWD_4041_02XZ_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Heritage Blue",
+   "Ice Cap",
+   "Wind Chill Pearl [extra_cost_color]",
+   "Supersonic Red [extra_cost_color]",
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value"
+  ]
+ },
+ "cars|Toyota|Camry (XV80)": {
+  "name": "Camry (XV80)",
+  "brand": "Toyota",
+  "year": 2023,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/camry",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/camry-xv80/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/Toyota-Camry-2019-NOT-UK-SPEC-9-scaled?&wid=2560&hei=4000&fit=constrain,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1501
+     },
+     {
+      "f": "toyota/camry-xv80/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/exterior-1_tcm-3060-1592401?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/camry-xv80/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/Toyota-Camry-2019-NOT-UK-SPEC-12-scaled:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "toyota/camry-xv80/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/Toyota-Camry-2019-NOT-UK-SPEC-11-scaled?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 961
+     },
+     {
+      "f": "toyota/camry-xv80/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/exterior2_tcm-3060-1592404?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/camry-xv80/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/exterior+3_tcm-3060-1592407?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/camry-xv80/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/exterior+4_tcm-3060-1592410?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/camry-xv80/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/exterior+6_tcm-3060-1592416?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/camry-xv80/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_DES_EL_2024_HUB_SOC_IMG_CAR_TALENT_Corolla_HB-4:Medium-Landscape?ts=1720001333264&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1400,
+      "h": 1050
+     },
+     {
+      "f": "toyota/camry-xv80/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/Toyota-Camry-2019-NOT-UK-SPEC-11-scaled:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/camry-xv80/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|Grand Highlander": {
+  "name": "Grand Highlander",
+  "brand": "Toyota",
+  "year": 2023,
+  "found": true,
+  "page": "https://www.toyota.com/grandhighlander/2026/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/grand-highlander/default-0.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/vehicles/2026/grandhighlander/mlp/welcome-mat/TYTW3170000H_thumb.png?fmt=png&fit=crop&wid=1280&hei=720",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/grand-highlander/default-1.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/vehicles/2026/grandhighlander/mlp/videos/TYTW2324000H_thumb_desktop.png?fmt=jpeg&qlt=90&dpr=on,3&wid=1400",
+      "w": 2000,
+      "h": 1500
+     },
+     {
+      "f": "toyota/grand-highlander/default-2.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grandhighlander/le/6700/1j9/1.png?fmt=webp-alpha&wid=930&qlt=90",
+      "w": 930,
+      "h": 374
+     },
+     {
+      "f": "toyota/grand-highlander/default-3.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/vehicles/2026/grandhighlander/mlp/welcome-mat/TYTW3169000H_desktop_thumb.png?fmt=jpeg&fit=crop&wid=1919",
+      "w": 1919,
+      "h": 795
+     },
+     {
+      "f": "toyota/grand-highlander/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/grand-highlander/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:032edf8f-81ab-4cca-96d1-132672a54c82/as/MY27_RAV4-Hybrid_US_Limited-AWD_4534_01L6_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/grand-highlander/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/grand-highlander/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/grand-highlander/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/grand-highlander/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   },
+   "ruby-flare-pearl-extra-c": {
+    "name": "Ruby Flare Pearl [extra_cost_color]",
+    "imgs": [
+     {
+      "f": "toyota/grand-highlander/ruby-flare-pearl-extra-c-0.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grandhighlander/platinum/6712/3t3/36/13.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     }
+    ]
+   },
+   "see-more-features-2026-p": {
+    "name": "See More Features 2026 Platinum",
+    "imgs": [
+     {
+      "f": "toyota/grand-highlander/see-more-features-2026-p-0.webp",
+      "src": "https://www.toyota.com/content/dam/toyota/jellies/max/2026/grandhighlander/xle/6708/3t3/1.png?bg=fff&fmt=webp&qlt=90&wid=1764",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "toyota/grand-highlander/see-more-features-2026-p-1.webp",
+      "src": "https://www.toyota.com/content/dam/toyota/jellies/max/2026/grandhighlander/limited/6710/1l5/1.png?bg=fff&fmt=webp&qlt=90&wid=1764",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "toyota/grand-highlander/see-more-features-2026-p-2.webp",
+      "src": "https://www.toyota.com/content/dam/toyota/jellies/max/2026/grandhighlander/platinum/6712/089/1.png?bg=fff&fmt=webp&qlt=90&wid=1764",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "toyota/grand-highlander/see-more-features-2026-p-3.webp",
+      "src": "https://www.toyota.com/content/dam/toyota/jellies/max/2026/grandhighlander/le/6706/1j9/1.png?bg=fff&fmt=webp&qlt=90&wid=1764",
+      "w": 2000,
+      "h": 804
+     }
+    ]
+   },
+   "see-more-features-2026-h": {
+    "name": "See More Features 2026 Hybrid MAX Platinum",
+    "imgs": [
+     {
+      "f": "toyota/grand-highlander/see-more-features-2026-h-0.webp",
+      "src": "https://www.toyota.com/content/dam/toyota/jellies/max/2026/grandhighlanderhybrid/hybridnightshade/6733/1h5/1.png?bg=fff&fmt=webp&qlt=90&wid=1764",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "toyota/grand-highlander/see-more-features-2026-h-1.webp",
+      "src": "https://www.toyota.com/content/dam/toyota/jellies/max/2026/grandhighlanderhybrid/hybridmaxplatinum/6732/1l6/1.png?bg=fff&fmt=webp&qlt=90&wid=1764",
+      "w": 2000,
+      "h": 804
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Celestial Silver Metallic",
+   "Wind Chill Pearl [extra_cost_color]",
+   "Ruby Flare Pearl [extra_cost_color]",
+   "Midnight Black Metallic",
+   "Blueprint",
+   "See More Features 2026 Platinum",
+   "Build 2026 Platinum",
+   "See More Features 2026 Hybrid MAX Platinum",
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value",
+   "Audio Multimedia & Connected Services",
+   "Toyota Financial Services",
+   "Safety Recalls & Service Campaigns",
+   "Service Centers",
+   "Service Specials",
+   "Schedule Service",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|Tacoma (fourth generation)": {
+  "name": "Tacoma (fourth generation)",
+  "brand": "Toyota",
+  "year": 2023,
+  "found": true,
+  "page": "https://www.toyota.com/deals-incentives/tacoma/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/tacoma-fourth-generation/default-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:032edf8f-81ab-4cca-96d1-132672a54c82/as/MY27_RAV4-Hybrid_US_Limited-AWD_4534_01L6_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:335e4431-76a3-4e4e-8c17-aa056e7dc4e9/as/MY27_Toyota-Crown-Signia_US_LIMITED-Hybrid-AWD_4041_02XZ_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:55da69ef-5414-4c4d-8082-9c7c399aa598/as/MY27_4Runner_US_Limited-4WD_8668_03U5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:83017a6d-a6af-41b7-b206-85328ea7b071/as/MY27_Land-Cruiser_US_Land-Cruiser-Hybrid-4x4_6167_02ZD_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tacoma-fourth-generation/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:3a2a46dd-6e7e-4427-9643-4939314a4bd6/as/MY27_Sequoia_US_SR5-Hybrid-4WD_7947_06X3_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value",
+   "Audio Multimedia & Connected Services",
+   "Toyota Financial Services",
+   "Safety Recalls & Service Campaigns",
+   "Service Centers",
+   "Service Specials",
+   "Schedule Service",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|Crown (S235)": {
+  "name": "Crown (S235)",
+  "brand": "Toyota",
+  "year": 2022,
+  "found": true,
+  "page": "https://www.toyota.com/deals-incentives/crown/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/crown-s235/default-0.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/dealsandincentives/series-jellies/2025/MY26_Crown.png?fmt=png-alpha&wid=1350&fit=constrain",
+      "w": 1201,
+      "h": 415
+     },
+     {
+      "f": "toyota/crown-s235/default-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:032edf8f-81ab-4cca-96d1-132672a54c82/as/MY27_RAV4-Hybrid_US_Limited-AWD_4534_01L6_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:335e4431-76a3-4e4e-8c17-aa056e7dc4e9/as/MY27_Toyota-Crown-Signia_US_LIMITED-Hybrid-AWD_4041_02XZ_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:ba9e2d97-8a59-4251-b39d-56aca356db05/as/base.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/crown-s235/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:83017a6d-a6af-41b7-b206-85328ea7b071/as/MY27_Land-Cruiser_US_Land-Cruiser-Hybrid-4x4_6167_02ZD_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value",
+   "Audio Multimedia & Connected Services",
+   "Toyota Financial Services",
+   "Safety Recalls & Service Campaigns",
+   "Service Centers",
+   "Service Specials",
+   "Schedule Service",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|GR Corolla": {
+  "name": "GR Corolla",
+  "brand": "Toyota",
+  "year": 2022,
+  "found": true,
+  "page": "https://www.toyota.com/grcorolla/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/gr-corolla/default-0.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/vehicles/2026/grcorolla/mlp/welcomemat/TYCK3062000H.png?fmt=png&fit=crop&wid=1280&hei=720",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/gr-corolla/default-1.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorolla/6281/3u5/1.png?fmt=webp-alpha&wid=930&qlt=90",
+      "w": 930,
+      "h": 360
+     },
+     {
+      "f": "toyota/gr-corolla/default-2.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/vehicles/2026/grcorolla/mlp/welcomemat/TYCK3067000H.png?fmt=jpeg&fit=crop&wid=1919",
+      "w": 1919,
+      "h": 795
+     },
+     {
+      "f": "toyota/gr-corolla/default-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:032edf8f-81ab-4cca-96d1-132672a54c82/as/MY27_RAV4-Hybrid_US_Limited-AWD_4534_01L6_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:55da69ef-5414-4c4d-8082-9c7c399aa598/as/MY27_4Runner_US_Limited-4WD_8668_03U5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   },
+   "supersonic-red-extra-cos": {
+    "name": "Supersonic Red [extra_cost_color]",
+    "imgs": [
+     {
+      "f": "toyota/gr-corolla/supersonic-red-extra-cos-0.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/3u5/18/5.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/supersonic-red-extra-cos-1.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/3u5/18/7.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/supersonic-red-extra-cos-2.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/3u5/18/8.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/supersonic-red-extra-cos-3.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/3u5/18/4.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     }
+    ]
+   },
+   "ice-cap": {
+    "name": "Ice Cap",
+    "imgs": [
+     {
+      "f": "toyota/gr-corolla/ice-cap-0.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/040/18/4.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/ice-cap-1.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/040/18/5.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/ice-cap-2.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/040/18/7.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/ice-cap-3.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorollapremiumplus/6287/040/18/15.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     }
+    ]
+   },
+   "black": {
+    "name": "Black",
+    "imgs": [
+     {
+      "f": "toyota/gr-corolla/black-0.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorolla/6281/202/18/7.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/black-1.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorolla/6281/202/18/13.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/black-2.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorolla/6281/202/18/5.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     },
+     {
+      "f": "toyota/gr-corolla/black-3.webp",
+      "src": "https://tmna.aemassets.toyota.com/is/image/toyota/toyota/jellies/max/2026/grcorolla/grcorolla/6281/202/18/15.png?fmt=webp-alpha&wid=930&hei=328&qlt=90",
+      "w": 930,
+      "h": 328
+     }
+    ]
+   },
+   "kelley-blue-book-trade-i": {
+    "name": "Kelley Blue Book Trade-In Value",
+    "imgs": [
+     {
+      "f": "toyota/gr-corolla/kelley-blue-book-trade-i-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:335e4431-76a3-4e4e-8c17-aa056e7dc4e9/as/MY27_Toyota-Crown-Signia_US_LIMITED-Hybrid-AWD_4041_02XZ_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/kelley-blue-book-trade-i-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:ba9e2d97-8a59-4251-b39d-56aca356db05/as/base.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/kelley-blue-book-trade-i-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:83017a6d-a6af-41b7-b206-85328ea7b071/as/MY27_Land-Cruiser_US_Land-Cruiser-Hybrid-4x4_6167_02ZD_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/gr-corolla/kelley-blue-book-trade-i-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:3a2a46dd-6e7e-4427-9643-4939314a4bd6/as/MY27_Sequoia_US_SR5-Hybrid-4WD_7947_06X3_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Supersonic Red [extra_cost_color]",
+   "Ice Cap",
+   "Black",
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value"
+  ]
+ },
+ "cars|Toyota|Prius (XW60)": {
+  "name": "Prius (XW60)",
+  "brand": "Toyota",
+  "year": 2022,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/prius-plus",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/prius-xw60/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-prius-plus-2018-exterior-tme-001-a-full_tcm-3060-1211115?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/prius-xw60/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/prp0009a_14-1?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 735
+     },
+     {
+      "f": "toyota/prius-xw60/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-prius-plus-2016-exterior-tme-002-a-full_tcm-3060-713271?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/prius-xw60/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-prius-plus-2018-exterior-tme-014-a-full_tcm-3060-1211129?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/prius-xw60/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/1600x900_PRP2505a_16_tcm-3060-718150?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/prius-xw60/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-prius-plus-2018-exterior-tme-009-a-full_tcm-3060-1211121?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/prius-xw60/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/1600x900_PRP2505a_16_tcm-3060-718150:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "toyota/prius-xw60/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/prp0005a_14-3:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "toyota/prius-xw60/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/prp0009a_14-1:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "toyota/prius-xw60/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/prius-plus-1600-1?&wid=2560&hei=4000&fit=constrain,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1126
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/prius-xw60/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|Sequoia (XK80)": {
+  "name": "Sequoia (XK80)",
+  "brand": "Toyota",
+  "year": 2022,
+  "found": true,
+  "page": "https://www.toyota.com/vehicles/sequoia/2027",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/sequoia-xk80/default-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:139b4407-8ccb-42d4-ac73-88bfb44708d7/as/SEQ_MY27_LCH_SEQUOIA_WELCOME_MAT_DeskTab1920x796fs5mb_TYTW4298000H0.png",
+      "w": 1920,
+      "h": 796
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:b2e3c5eb-db94-48d1-b7ed-b542f24cb544/as/SEQ_MY27_0026_V001.png?smartcrop=16-9&width=1920",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:0ba0d75b-1d52-4b70-be71-3fb40cb5beb8/as/SEQ_MY26_0005_V001.png?smartcrop=4-3&width=1920",
+      "w": 1920,
+      "h": 1440
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:a2d2b334-a883-45df-97b2-18653b2b82d4/as/SEQ_MY27_0034_V001.png?smartcrop=4-3&width=1920",
+      "w": 1920,
+      "h": 1440
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:032edf8f-81ab-4cca-96d1-132672a54c82/as/MY27_RAV4-Hybrid_US_Limited-AWD_4534_01L6_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   },
+   "kelley-blue-book-trade-i": {
+    "name": "Kelley Blue Book Trade-In Value",
+    "imgs": [
+     {
+      "f": "toyota/sequoia-xk80/kelley-blue-book-trade-i-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:55da69ef-5414-4c4d-8082-9c7c399aa598/as/MY27_4Runner_US_Limited-4WD_8668_03U5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/kelley-blue-book-trade-i-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:335e4431-76a3-4e4e-8c17-aa056e7dc4e9/as/MY27_Toyota-Crown-Signia_US_LIMITED-Hybrid-AWD_4041_02XZ_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/kelley-blue-book-trade-i-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:ba9e2d97-8a59-4251-b39d-56aca356db05/as/base.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/sequoia-xk80/kelley-blue-book-trade-i-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:83017a6d-a6af-41b7-b206-85328ea7b071/as/MY27_Land-Cruiser_US_Land-Cruiser-Hybrid-4x4_6167_02ZD_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Lunar Rock",
+   "Blueprint",
+   "Celestial Silver Metallic",
+   "Magnetic Gray Metallic",
+   "Midnight Black Metallic",
+   "Supersonic Red [extra_cost_color]",
+   "Wind Chill Pearl [extra_cost_color]",
+   "Ice Cap",
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value"
+  ]
+ },
+ "cars|Toyota|Aygo X": {
+  "name": "Aygo X",
+  "brand": "Toyota",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.toyota.co.uk/aygo-x-juicy-couture",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/aygo-x/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/aygo-x-juicy-couture-competition-26?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 854
+     },
+     {
+      "f": "toyota/aygo-x/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/aygo-x-juicy-couture-competition-23?&wid=2560&hei=4000&fit=constrain,1&ts=1790840489279&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1334
+     },
+     {
+      "f": "toyota/aygo-x/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/DXP-Toy-C-HR%2B-1920x1080-homepage?wid=1280&fit=fit,1&ts=1785932123712&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/aygo-x/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/UC0011b_25_WEB?wid=1280&fit=fit,1&ts=1755843909676&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 958
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/aygo-x/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|bZ4X": {
+  "name": "bZ4X",
+  "brand": "Toyota",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/bz4x",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/bz4x/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ3005_23_WEB?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1067
+     },
+     {
+      "f": "toyota/bz4x/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_2025_TME_Shot5_0001-2?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1069
+     },
+     {
+      "f": "toyota/bz4x/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-bz4x-charging-2-1?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "f": "toyota/bz4x/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ0012_25_WEB-crop?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "f": "toyota/bz4x/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ0005a_23_WEB?qlt=80&wid=1600&fit=fit,1&ts=1749218950130&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "f": "toyota/bz4x/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_TOURING_2025_TME_IMG_03A:Medium-Landscape?ts=1768995757241&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1400,
+      "h": 1050
+     },
+     {
+      "f": "toyota/bz4x/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ0001b_25:Large-Landscape?ts=1751283672108&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/bz4x/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ0013_25_WEB-1:Large-Landscape?ts=1749819504793&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/bz4x/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ0010_25_WEB_crop:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/bz4x/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ2007_25_WEB?qlt=80&wid=1600&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1143
+     }
+    ]
+   },
+   "open-connected-services": {
+    "name": "Open Connected Services§",
+    "imgs": [
+     {
+      "f": "toyota/bz4x/open-connected-services-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ3009_25_WEB:Large-Landscape?ts=1750693900899&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/bz4x/open-connected-services-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ3008_25_WEB1:Large-Landscape?ts=1750860891242&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/bz4x/open-connected-services-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_bZ4X_2025_TME_KV1_City-1?qlt=80&wid=1600&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "f": "toyota/bz4x/open-connected-services-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/BZ0010b_25?qlt=80&wid=1600&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1201
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Open Connected Services§",
+   "Services",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|GR86": {
+  "name": "GR86",
+  "brand": "Toyota",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/gr86",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/gr86/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_TGR21_HUB_GR86_ATT_IMG_KV_Dynamic?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 760
+     },
+     {
+      "f": "toyota/gr86/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr86-2022-gallery-11-full_tcm-10-2459732?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr86/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr86-2022-gallery-04-full_tcm-10-2459706?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr86/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr86-2022-gallery-07-full_tcm-10-2459710?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr86/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr86-2022-gallery-08-full_tcm-10-2459716?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     },
+     {
+      "f": "toyota/gr86/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr86-2022-gallery-10-full_tcm-10-2459721?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr86/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr86-2022-gallery-02-full_tcm-10-2459700?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr86/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr86-2022-gallery-05-full_tcm-10-2459709?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr86/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/relax_1600x600px-3Bnew_tcm-3116-2216691-1:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "toyota/gr86/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/Gallery_Image_5_1600x1200_tcm-10-2317605:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1600,
+      "h": 900
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/gr86/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|Land Cruiser (J300)": {
+  "name": "Land Cruiser (J300)",
+  "brand": "Toyota",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/land-cruiser",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/land-cruiser-j300/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/LCR3010_26_WEB_16x9?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/LCR0002a_26_WEB?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 893
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/LCR2003a_26_WEB?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1061
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/D0336078_YX_E_INSIDE-OUT_8144_0201_RGB-1?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1067
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/LCR0004a_26_WEB:Large-Landscape?ts=1796811079521&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/17032026_toyota_LC250_exterior_2_v3-1:Large-Landscape?ts=1796312331945&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/17032026_toyota_LC250_exterior_18-1:Large-Landscape?ts=1785409728050&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/17032026_toyota_LC250_exterior_5_v3_crop_1?qlt=80&wid=1600&fit=fit,1&ts=1796312839061&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 956
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/LCR2003a_26_no_talent_WEB_16x9?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/land-cruiser-j300/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/LCR2004a_26_WEB_16x9?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/land-cruiser-j300/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Services",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|Tundra (XK70)": {
+  "name": "Tundra (XK70)",
+  "brand": "Toyota",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.toyota.com/tundra/features/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/tundra-xk70/default-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:032edf8f-81ab-4cca-96d1-132672a54c82/as/MY27_RAV4-Hybrid_US_Limited-AWD_4534_01L6_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:55da69ef-5414-4c4d-8082-9c7c399aa598/as/MY27_4Runner_US_Limited-4WD_8668_03U5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:335e4431-76a3-4e4e-8c17-aa056e7dc4e9/as/MY27_Toyota-Crown-Signia_US_LIMITED-Hybrid-AWD_4041_02XZ_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:ba9e2d97-8a59-4251-b39d-56aca356db05/as/base.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:83017a6d-a6af-41b7-b206-85328ea7b071/as/MY27_Land-Cruiser_US_Land-Cruiser-Hybrid-4x4_6167_02ZD_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   },
+   "kelley-blue-book-trade-i": {
+    "name": "Kelley Blue Book Trade-In Value",
+    "imgs": [
+     {
+      "f": "toyota/tundra-xk70/kelley-blue-book-trade-i-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:3a2a46dd-6e7e-4427-9643-4939314a4bd6/as/MY27_Sequoia_US_SR5-Hybrid-4WD_7947_06X3_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/kelley-blue-book-trade-i-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:a4787977-6f87-4ba9-95e2-07b3ca5e2991/as/MY27_Corolla_US_XSE-Gas-2WD_1866_0MA5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/kelley-blue-book-trade-i-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:e0703724-abff-4b46-97a3-d42bd9edbf20/as/MY27_Corolla-Hatchback_US_XSE-2WD_6274_0MA2_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/tundra-xk70/kelley-blue-book-trade-i-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9981bb1f-7b7d-4c20-9696-86d896f0c3cc/as/MY27_Prius_US_Limited-AWD_1268_01L0_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "MPG/Other/Price",
+   "Connected Services",
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value"
+  ]
+ },
+ "cars|Toyota|Corolla Cross": {
+  "name": "Corolla Cross",
+  "brand": "Toyota",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.toyota.com/corollacross/features/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/corolla-cross/default-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:1c0dfb30-4ec6-4e2d-bbf1-a842defa0078/as/my27-bz-woodland-us-premium-awd-2861-0cd-03-6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:7e1fbc1b-714e-491f-8c12-8e07cb48b525/as/MY27_BZ_US_Limited-AWD_2882_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:639f6a5e-ff65-4397-91c7-06e8d4a773d2/as/MY27_RAV4-PHEV_US_Woodland-AWD_4537_06X7_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9f109e09-272d-4d82-9f41-fa8c46349334/as/MY27_Corolla-Cross_US_XLE-Gas-AWD_6306_0D25_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-4.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:f3ba55a8-c5d9-4e06-ad97-849a34297bc8/as/my27_chr_us_se-awd_2416_04z3_03_6k.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-5.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:80068f1b-20ec-4ea5-96c2-bff9a50365a4/as/MY27_Grand-Highlander_US_Platinum-AWD_6712_0089_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-6.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:ba9e2d97-8a59-4251-b39d-56aca356db05/as/base.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-7.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:83017a6d-a6af-41b7-b206-85328ea7b071/as/MY27_Land-Cruiser_US_Land-Cruiser-Hybrid-4x4_6167_02ZD_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-8.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:3a2a46dd-6e7e-4427-9643-4939314a4bd6/as/MY27_Sequoia_US_SR5-Hybrid-4WD_7947_06X3_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/default-9.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:55da69ef-5414-4c4d-8082-9c7c399aa598/as/MY27_4Runner_US_Limited-4WD_8668_03U5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   },
+   "kelley-blue-book-trade-i": {
+    "name": "Kelley Blue Book Trade-In Value",
+    "imgs": [
+     {
+      "f": "toyota/corolla-cross/kelley-blue-book-trade-i-0.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:335e4431-76a3-4e4e-8c17-aa056e7dc4e9/as/MY27_Toyota-Crown-Signia_US_LIMITED-Hybrid-AWD_4041_02XZ_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/kelley-blue-book-trade-i-1.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:a4787977-6f87-4ba9-95e2-07b3ca5e2991/as/MY27_Corolla_US_XSE-Gas-2WD_1866_0MA5_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/kelley-blue-book-trade-i-2.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:e0703724-abff-4b46-97a3-d42bd9edbf20/as/MY27_Corolla-Hatchback_US_XSE-2WD_6274_0MA2_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     },
+     {
+      "f": "toyota/corolla-cross/kelley-blue-book-trade-i-3.webp",
+      "src": "https://delivery.tcom.assetscs.toyota.com/adobe/assets/urn:aaid:aem:9981bb1f-7b7d-4c20-9696-86d896f0c3cc/as/MY27_Prius_US_Limited-AWD_1268_01L0_03_6K.png?format=webp&quality=90",
+      "w": 2000,
+      "h": 850
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "MPG/Other/Price",
+   "Connected Services",
+   "YOUR PRIVACY CHOICES",
+   "Kelley Blue Book Trade-In Value"
+  ]
+ },
+ "cars|Toyota|GR Yaris": {
+  "name": "GR Yaris",
+  "brand": "Toyota",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/gr-yaris",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/gr-yaris/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/Toyota_Yaris_GR_Front-3_4-1?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 961
+     },
+     {
+      "f": "toyota/gr-yaris/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/toyota-gr-yaris-2024-motorsport-heritage-video?wid=1280&fit=fit,1&ts=1790864918193&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 496
+     },
+     {
+      "f": "toyota/gr-yaris/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/GRY3008_26:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr-yaris/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/Toyota_Yaris_GR_Front-3_4-1:Large-Landscape?ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=webp",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/gr-yaris/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/023025_Toyota_Yaris_GR_STUDIO_Day246643-engine_Vers2?wid=2560&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 2000,
+      "h": 1538
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/gr-yaris/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Privacy Notice"
+  ]
+ },
+ "cars|Toyota|Yaris Cross": {
+  "name": "Yaris Cross",
+  "brand": "Toyota",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.toyota.co.uk/new-cars/yaris-cross",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "toyota/yaris-cross/default-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/YCR0008a_26_WEB_Apheleia_Shared_Features?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1280
+     },
+     {
+      "f": "toyota/yaris-cross/default-1.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/YCR2006a_26_WEB?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1068
+     },
+     {
+      "f": "toyota/yaris-cross/default-2.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/YCR0002a_26_WEB_Apheleia_Shared_Features?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1280
+     },
+     {
+      "f": "toyota/yaris-cross/default-3.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/YCR0006a_26_WEB_Apheleia_Shared_Features?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1281
+     },
+     {
+      "f": "toyota/yaris-cross/default-4.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/YCR2005a_26_WEB?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1068
+     },
+     {
+      "f": "toyota/yaris-cross/default-5.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/YCR0018a_26_WEB_Apheleia_Shared_Features?qlt=80&wid=1600&resMode=sharp2&fit=constrain",
+      "w": 1600,
+      "h": 1280
+     },
+     {
+      "f": "toyota/yaris-cross/default-6.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_YARIS_CROSS_2026_LAUNCH_HUB_RES_High_Grade_KV_05_full_res-1?qlt=80&wid=1600&fit=fit,1&ts=1786536899106&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1028
+     },
+     {
+      "f": "toyota/yaris-cross/default-7.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_YARIS_CROSS_2026_LAUNCH_HUB_RES_High_Grade_KV_04_Extended_Full_res:Large-Landscape?ts=1784280166391&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/yaris-cross/default-8.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/precious-bronze:Large-Landscape?ts=1787146864346&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "toyota/yaris-cross/default-9.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/YCR0004a_26_WEB?qlt=80&wid=1600&fit=fit,1&ts=1784546464970&resMode=sharp2&op_usm=1.75,0.3,2,0&fmt=png-alpha",
+      "w": 1600,
+      "h": 1200
+     }
+    ]
+   },
+   "services": {
+    "name": "Services",
+    "imgs": [
+     {
+      "f": "toyota/yaris-cross/services-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/TOY_MULTICAR_II_2024_TME_IMG_YARIS_0302?wid=1280&fit=fit,1&ts=0&resMode=sharp2&op_usm=1.75,0.3,2,0",
+      "w": 1280,
+      "h": 854
+     }
+    ]
+   },
+   "privacy-notice": {
+    "name": "Privacy Notice",
+    "imgs": [
+     {
+      "f": "toyota/yaris-cross/privacy-notice-0.webp",
+      "src": "https://scene7.toyota.eu/is/image/toyotaeurope/privacy_policy_desktop_tcm-3060-1400055?qlt=80&wid=1280&fit=fit,1&ts=20797",
+      "w": 1280,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Toyota image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Services",
+   "Privacy Notice"
+  ]
+ },
+ "cars|Hyundai|Ioniq 3": {
+  "name": "Ioniq 3",
+  "brand": "Hyundai",
+  "year": 2026,
+  "found": true,
+  "page": "https://www.hyundai.com/cz/ioniq3-soutez.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/ioniq-3/default-0.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-3-N-Line_UEFA-Champions-League-Ticket-Competition_Hero:21x9?wid=1725&hei=739&fit=wrap,1",
+      "w": 1726,
+      "h": 739
+     },
+     {
+      "f": "hyundai/ioniq-3/default-1.webp",
+      "src": "https://aw-download-file.hmg-corp.io/c5x8r1u7yf/01M27SR4NRD2Z67WCN5CTTZDFA",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/ioniq-3/default-2.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_UEFA-Center-Circle-Carrier-Experience_Matchday:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1024,
+      "h": 576
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Required"
+  ]
+ },
+ "cars|Hyundai|Elexio": {
+  "name": "Elexio",
+  "brand": "Hyundai",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.hyundai.com/au/en/cars/eco/elexio",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/elexio/default-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/elexio/pip-scaffold/kf/Hyundai-ELEXIO-35-YEARS-1137X810.jpg/_jcr_content/renditions/web-1024.jpeg",
+      "w": 1024,
+      "h": 729
+     },
+     {
+      "f": "hyundai/elexio/default-1.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/models/elexio/Hyundai-ELEXIO-Hero_Banner_950x415.webp",
+      "w": 950,
+      "h": 415
+     },
+     {
+      "f": "hyundai/elexio/default-2.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/elexio/pip-scaffold/kf/ELEXIO_KF_1137x810_01.jpg/_jcr_content/renditions/web-1024.jpeg",
+      "w": 1024,
+      "h": 729
+     },
+     {
+      "f": "hyundai/elexio/default-3.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/models/elexio/hotspot/ELEXIO_Exterior_Hotspot_1920x620_D.png/_jcr_content/renditions/web-1920.png",
+      "w": 1920,
+      "h": 620
+     }
+    ]
+   },
+   "learn-more-genuine-servi": {
+    "name": "Learn more — Genuine Service Plan",
+    "imgs": [
+     {
+      "f": "hyundai/elexio/learn-more-genuine-servi-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/owning/servicing/7-warranty-2025/Hyundai-genuine-servcing-hero-D-1920x720.jpg/_jcr_content/renditions/web-1920.jpeg",
+      "w": 1920,
+      "h": 720
+     },
+     {
+      "f": "hyundai/elexio/learn-more-genuine-servi-1.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/owning/icare/myhyundaicare/Myhyundaicare-1920x720.jpg/_jcr_content/renditions/web-1920.jpeg",
+      "w": 1920,
+      "h": 720
+     },
+     {
+      "f": "hyundai/elexio/learn-more-genuine-servi-2.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/owning-content-page-refresh/2025/genuine-service/Hyundai-instant-bookings-1380x940.jpg/_jcr_content/renditions/web-1024.jpeg",
+      "w": 1024,
+      "h": 698
+     },
+     {
+      "f": "hyundai/elexio/learn-more-genuine-servi-3.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/au/en/owning/servicing/7-warranty-2025/Hyundai-genuine-servcing-KF1-1380x940.jpg/_jcr_content/renditions/web-1024.jpeg",
+      "w": 1024,
+      "h": 698
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Quote & Book Service",
+   "Service",
+   "Learn more — Genuine Service Plan"
+  ]
+ },
+ "cars|Hyundai|Palisade (LX3)": {
+  "name": "Palisade (LX3)",
+  "brand": "Hyundai",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.hyundaiusa.com/us/en/vehicles/palisade",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/palisade-lx3/default-0.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-palisade-vlp-hero-v2-1440-1919x850?wid=1919&qlt=85,0&fmt=webp",
+      "w": 1919,
+      "h": 720
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-1.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-palisade-se-awd-black-static?wid=1920&qlt=85,0&fmt=webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-2.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-palisade-xrt-2up-tout-1440-desktop?wid=2172&hei=880&qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 810
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-3.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-palisade-hev-2up-tout-1440-desktop?wid=2172&hei=880&qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 810
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-4.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-elantra-0570-reveal-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-5.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-boulder-mountain-rq3-ret-ks-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-6.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-ioniq-6-n-0188b-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-7.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-tucson-0021-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-8.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-crater-concept-68814a-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/palisade-lx3/default-9.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-palisade-vlp-hero-v2-1440-1919?wid=1919&qlt=85,0&fmt=webp",
+      "w": 1919,
+      "h": 880
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Hyundai|Inster": {
+  "name": "Inster",
+  "brand": "Hyundai",
+  "year": 2024,
+  "found": true,
+  "page": "https://www.hyundai.com/jp/inster",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/inster/default-0.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/function_img_08_pc.webp?ts=20261211172158",
+      "w": 1240,
+      "h": 620
+     },
+     {
+      "f": "hyundai/inster/default-1.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/accessories_img_04_pc.webp?ts=20261211172158",
+      "w": 1088,
+      "h": 816
+     },
+     {
+      "f": "hyundai/inster/default-2.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/function_img_07_pc.webp?ts=20261211172158",
+      "w": 1240,
+      "h": 620
+     },
+     {
+      "f": "hyundai/inster/default-3.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/safety_img_01_mo.webp?ts=20261211172158",
+      "w": 960,
+      "h": 720
+     },
+     {
+      "f": "hyundai/inster/default-4.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/safety_img_04_mo.webp?ts=20261211172158",
+      "w": 960,
+      "h": 720
+     },
+     {
+      "f": "hyundai/inster/default-5.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/space_img_01_pc.webp?ts=20261211172158",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/inster/default-6.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/exterior_06_01_pc.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "hyundai/inster/default-7.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/exterior_04_01_pc.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "hyundai/inster/default-8.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/accessories_img_01_pc.webp?ts=20261211172158",
+      "w": 1088,
+      "h": 816
+     },
+     {
+      "f": "hyundai/inster/default-9.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/inster/exterior_car_side_pc.webp?ts=20261211172158",
+      "w": 1920,
+      "h": 1080
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Hyundai|Ioniq 9": {
+  "name": "Ioniq 9",
+  "brand": "Hyundai",
+  "year": 2024,
+  "found": true,
+  "page": "https://www.hyundai.com/cz/modely/ioniq9.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/ioniq-9/default-0.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Exterior_04_KV_IONIQ_9_34_Front:21x9?wid=1920&fit=wrap,1",
+      "w": 2000,
+      "h": 857
+     },
+     {
+      "f": "hyundai/ioniq-9/default-1.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ9_EVO-Video_30sec_Thumbnail:16x9?fit=constrain,1&wid=1600&hei=900",
+      "w": 1597,
+      "h": 900
+     },
+     {
+      "f": "hyundai/ioniq-9/default-2.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Digital-Side-Mirror_INSIDE-FDCG:16x9?wid=1441&fit=wrap,1",
+      "w": 1596,
+      "h": 900
+     },
+     {
+      "f": "hyundai/ioniq-9/default-3.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ9_Lightning-Pattern_Video_16x9_Thumbnail:16x9?wid=1280&fit=wrap,1",
+      "w": 1597,
+      "h": 900
+     },
+     {
+      "f": "hyundai/ioniq-9/default-4.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Safety_Multipicture-3:16x9?wid=1920&fit=wrap,1",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/ioniq-9/default-5.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Exterior-side_Driving_EU_27-2:4x3?wid=1920&fit=wrap,1",
+      "w": 1920,
+      "h": 1441
+     },
+     {
+      "f": "hyundai/ioniq-9/default-6.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Exterior_Charging_EU_17-2:4x3?wid=1920&fit=wrap,1",
+      "w": 1920,
+      "h": 1440
+     },
+     {
+      "f": "hyundai/ioniq-9/default-7.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Exterior-Rear_Charging-Cable_Closeup_Emotional:4x3?wid=1920&fit=wrap,1",
+      "w": 1920,
+      "h": 1446
+     },
+     {
+      "f": "hyundai/ioniq-9/default-8.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Digital-Centre_Mirror_ON-FDCG:16x9?wid=1441&fit=wrap,1",
+      "w": 1602,
+      "h": 900
+     },
+     {
+      "f": "hyundai/ioniq-9/default-9.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_IONIQ-9_Vehicle-to-Load_V2L-FDCG:16x9?wid=1920&fit=wrap,1",
+      "w": 1920,
+      "h": 1079
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Hyundai|Exter": {
+  "name": "Exter",
+  "brand": "Hyundai",
+  "year": 2023,
+  "found": true,
+  "page": "https://www.hyundai.com/in/en/click-to-buy/exter-request-a-test-drive",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/exter/default-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Exter/Highlights/externewinnerkv-pc.jpg",
+      "w": 1860,
+      "h": 540
+     }
+    ]
+   },
+   "bayon-price": {
+    "name": "bayon Price",
+    "imgs": [
+     {
+      "f": "hyundai/exter/bayon-price-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/in/en/data/home/bay-price-home-pc.jpg",
+      "w": 1860,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Prices",
+   "bayon Price"
+  ]
+ },
+ "cars|Hyundai|Kona (SX2)": {
+  "name": "Kona (SX2)",
+  "brand": "Hyundai",
+  "year": 2023,
+  "found": true,
+  "page": "https://www.hyundai.com/jp/kona",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/kona-sx2/default-0.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/n_line_bg_pc_01.png",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/kona-sx2/default-1.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/convenience_02.jpg",
+      "w": 2000,
+      "h": 929
+     },
+     {
+      "f": "hyundai/kona-sx2/default-2.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/convenience_04.jpg",
+      "w": 2000,
+      "h": 929
+     },
+     {
+      "f": "hyundai/kona-sx2/default-3.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/convenience_01.jpg",
+      "w": 2000,
+      "h": 929
+     },
+     {
+      "f": "hyundai/kona-sx2/default-4.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/convenience_05.jpg",
+      "w": 2000,
+      "h": 929
+     },
+     {
+      "f": "hyundai/kona-sx2/default-5.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/convenience_03.jpg",
+      "w": 2000,
+      "h": 929
+     },
+     {
+      "f": "hyundai/kona-sx2/default-6.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/kona_kv_pc.png",
+      "w": 1920,
+      "h": 980
+     },
+     {
+      "f": "hyundai/kona-sx2/default-7.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/kona_highlights_pc.png",
+      "w": 2000,
+      "h": 1535
+     },
+     {
+      "f": "hyundai/kona-sx2/default-8.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/kv_slider_img_02_pc.png",
+      "w": 1920,
+      "h": 980
+     },
+     {
+      "f": "hyundai/kona-sx2/default-9.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/planb/kona/n_line_exterior_img_pc_01.jpg",
+      "w": 1334,
+      "h": 890
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Hyundai|Santa Fe (MX5)": {
+  "name": "Santa Fe (MX5)",
+  "brand": "Hyundai",
+  "year": 2023,
+  "found": true,
+  "page": "https://www.hyundai.com/cz/modely/santa-fe.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/santa-fe-mx5/default-0.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_SantaFe_2024_SingleShot_Luggage_Space-1?scl=1",
+      "w": 1440,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/santa-fe-mx5/default-1.webp",
+      "src": "https://aw-download-file.hmg-corp.io/c5x8r1u7yf/01M27SR4NRD2Z67WCN5CTTZDFA",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/santa-fe-mx5/default-2.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_SantaFe_Exterior_2023_PHEV_KV_FRONT_CORNER_STILL:21x9?wid=1725&hei=739&fit=wrap,1",
+      "w": 1725,
+      "h": 740
+     },
+     {
+      "f": "hyundai/santa-fe-mx5/default-3.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/DSC_16181:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1024,
+      "h": 578
+     },
+     {
+      "f": "hyundai/santa-fe-mx5/default-4.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/HME_MX5_PHEV_EViz_EXT_RS2_CyberSagePearl_EWAAUW_SHOT_006:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1024,
+      "h": 576
+     },
+     {
+      "f": "hyundai/santa-fe-mx5/default-5.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/HME_MX5_PHEV_EViz_EXT_M2F_MagneticGrayMetallic_EWAAUW_SHOT_002:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1024,
+      "h": 576
+     },
+     {
+      "f": "hyundai/santa-fe-mx5/default-6.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_SantaFe_Exterior_2023_PHEV_KV_FRONT_CORNER_STILL_:16x9?wid=1728&hei=972&fit=wrap,1",
+      "w": 1735,
+      "h": 972
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Required"
+  ]
+ },
+ "cars|Hyundai|Ioniq 6": {
+  "name": "Ioniq 6",
+  "brand": "Hyundai",
+  "year": 2022,
+  "found": true,
+  "page": "https://www.hyundai.com/cz/testovaci-jizda-ioniq6.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/ioniq-6/default-0.webp",
+      "src": "https://aw-download-file.hmg-corp.io/c5x8r1u7yf/01M27SR4NRD2Z67WCN5CTTZDFA",
+      "w": 2000,
+      "h": 1125
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Required"
+  ]
+ },
+ "cars|Hyundai|Alcazar": {
+  "name": "Alcazar",
+  "brand": "Hyundai",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.hyundai.com/in/en/click-to-buy/alcazar-request-a-test-drive",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/alcazar/default-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Alcazar/Highlights/pc/alcazarboldkvpc2.jpg",
+      "w": 1860,
+      "h": 540
+     }
+    ]
+   },
+   "bayon-price": {
+    "name": "bayon Price",
+    "imgs": [
+     {
+      "f": "hyundai/alcazar/bayon-price-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/in/en/data/home/bay-price-home-pc.jpg",
+      "w": 1860,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Prices",
+   "bayon Price"
+  ]
+ },
+ "cars|Hyundai|Bayon": {
+  "name": "Bayon",
+  "brand": "Hyundai",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.hyundai.com/cz/modely/bayon.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/bayon/default-0.webp",
+      "src": "https://aw-download-file.hmg-corp.io/c5x8r1u7yf/01M27SR4NRD2Z67WCN5CTTZDFA",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/bayon/default-1.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/HME_BC3_CUV_EViz_EXT_5UC_VibrantBluePearl_52910Q0430_SHOT_C002-RZ-1ADN564:21x9?wid=1725&hei=739&fit=wrap,1",
+      "w": 1725,
+      "h": 742
+     },
+     {
+      "f": "hyundai/bayon/default-2.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_BAYON_2024_Exterior_Human_Ready_2801:16x9?wid=1600&hei=900&fit=wrap,1",
+      "w": 1602,
+      "h": 900
+     },
+     {
+      "f": "hyundai/bayon/default-3.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_BAYON_2024_Exterior_Human_Ready_0288:4x3?wid=1120&hei=840&fit=wrap,1",
+      "w": 1121,
+      "h": 840
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Required"
+  ]
+ },
+ "cars|Hyundai|Casper": {
+  "name": "Casper",
+  "brand": "Hyundai",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.hyundai.com/nl/nl/kennisbank/modellen/casper.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/casper/default-0.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai_casper_1:21x9?wid=1725&hei=739&fit=wrap,1",
+      "w": 1725,
+      "h": 740
+     },
+     {
+      "f": "hyundai/casper/default-1.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai_casper_motor:16x9?wid=1120&hei=630&fit=wrap,1",
+      "w": 1120,
+      "h": 631
+     },
+     {
+      "f": "hyundai/casper/default-2.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai_casper_3_van:16x9?wid=1120&hei=630&fit=wrap,1",
+      "w": 1122,
+      "h": 630
+     },
+     {
+      "f": "hyundai/casper/default-3.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai_casper_4_electric:16x9?wid=1120&hei=630&fit=wrap,1",
+      "w": 1121,
+      "h": 630
+     },
+     {
+      "f": "hyundai/casper/default-4.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/hyundai_casper_5:16x9?wid=1120&hei=630&fit=wrap,1",
+      "w": 1120,
+      "h": 631
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Hyundai|Ioniq 5": {
+  "name": "Ioniq 5",
+  "brand": "Hyundai",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.hyundai.com/jp/ioniq5",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/ioniq-5/default-0.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/design_img_02_06_pc.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "hyundai/ioniq-5/default-1.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/design_bg_pc.webp?ts=20261211172158",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/ioniq-5/default-2.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/space_img_01_pc.webp?ts=20261211172158",
+      "w": 1120,
+      "h": 450
+     },
+     {
+      "f": "hyundai/ioniq-5/default-3.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/design_img_01_01_off_pc.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "hyundai/ioniq-5/default-4.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/space_bg_pc.webp?ts=20261211172158",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/ioniq-5/default-5.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/space_img_04_pc.webp?ts=20261211172158",
+      "w": 1120,
+      "h": 450
+     },
+     {
+      "f": "hyundai/ioniq-5/default-6.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/lineup_lounge_awd_pc.webp?ts=20261211172158",
+      "w": 1060,
+      "h": 720
+     },
+     {
+      "f": "hyundai/ioniq-5/default-7.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/design_img_02_02_pc.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 804
+     },
+     {
+      "f": "hyundai/ioniq-5/default-8.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/lineup_lounge_pc.webp?ts=20261211172158",
+      "w": 1060,
+      "h": 720
+     },
+     {
+      "f": "hyundai/ioniq-5/default-9.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/planb/assets/images/planb/ioniq5_pe/performance_img_02_pc.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 1125
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Hyundai|Santa Cruz": {
+  "name": "Santa Cruz",
+  "brand": "Hyundai",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.hyundaiusa.com/us/en/vehicles/santa-cruz",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/santa-cruz/default-0.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-santa-cruz-vlp-hero-1440-1919x850?wid=1919&qlt=85,0&fmt=webp",
+      "w": 1919,
+      "h": 720
+     },
+     {
+      "f": "hyundai/santa-cruz/default-1.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-santa-cruz-vlp-tout-ota-desktop?wid=1408&hei=880&qlt=85,0&fmt=webp",
+      "w": 1408,
+      "h": 880
+     },
+     {
+      "f": "hyundai/santa-cruz/default-2.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-elantra-0570-reveal-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/santa-cruz/default-3.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-tucson-0021-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/santa-cruz/default-4.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-boulder-mountain-rq3-ret-ks-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/santa-cruz/default-5.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-santa-cruz-vlp-tout-shopper-assurance-desktop?wid=1408&hei=880&qlt=85,0&fmt=webp",
+      "w": 1408,
+      "h": 880
+     },
+     {
+      "f": "hyundai/santa-cruz/default-6.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-ioniq-6-n-0188b-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/santa-cruz/default-7.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-crater-concept-68814a-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/santa-cruz/default-8.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-winter-sales-event-offers-background-01:4-3?wid=1920&hei=1440&qlt=85,0&fmt=webp",
+      "w": 1920,
+      "h": 1440
+     },
+     {
+      "f": "hyundai/santa-cruz/default-9.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-santa-cruz-vlp-tout-shopper-assurance-desktop?wid=1408&hei=880&qlt=85,0&fmt=webp",
+      "w": 1408,
+      "h": 880
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Read Bluelink+ disclaimer"
+  ]
+ },
+ "cars|Hyundai|Staria": {
+  "name": "Staria",
+  "brand": "Hyundai",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.hyundai.com/jp/staria",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/staria/default-0.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/01_KV.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/staria/default-1.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/02_Keymessage_mo.webp?ts=20261211172158",
+      "w": 1600,
+      "h": 896
+     },
+     {
+      "f": "hyundai/staria/default-2.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/04_Highlight.webp?ts=20261208104946",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/staria/default-3.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/15_Gallery_01.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/staria/default-4.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/06_Exterior_01.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/staria/default-5.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/09_function_01.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/staria/default-6.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/10_Convenience_01.webp?ts=20261211172158",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/staria/default-7.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/13_Charging_02_on.webp?ts=20261211172158",
+      "w": 1240,
+      "h": 620
+     },
+     {
+      "f": "hyundai/staria/default-8.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/13_Charging_03_on.webp?ts=20261211172158",
+      "w": 1240,
+      "h": 620
+     },
+     {
+      "f": "hyundai/staria/default-9.webp",
+      "src": "https://static.hyundaijapan.com/hmj-fe/static/pip/assets/images/staria/13_Charging_04.webp?ts=20261211172158",
+      "w": 1240,
+      "h": 620
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Hyundai|Aura": {
+  "name": "Aura",
+  "brand": "Hyundai",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.hyundai.com/in/en/click-to-buy/aura-request-a-test-drive",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/aura/default-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/in/en/data/find-a-car/Aura/Highlights/pc/aurainner-pc.jpg",
+      "w": 1860,
+      "h": 540
+     }
+    ]
+   },
+   "bayon-price": {
+    "name": "bayon Price",
+    "imgs": [
+     {
+      "f": "hyundai/aura/bayon-price-0.webp",
+      "src": "https://www.hyundai.com/content/dam/hyundai/in/en/data/home/bay-price-home-pc.jpg",
+      "w": 1860,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Prices",
+   "bayon Price"
+  ]
+ },
+ "cars|Hyundai|Elantra (CN7)": {
+  "name": "Elantra (CN7)",
+  "brand": "Hyundai",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.hyundaiusa.com/us/en/vehicles/elantra",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/elantra-cn7/default-0.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-elantra-vlp-hero-1440-1919x850?wid=1919&qlt=85,0&fmt=webp",
+      "w": 1919,
+      "h": 720
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-1.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-elantra-sel-sport-fwd-black-static?wid=1920&qlt=85,0&fmt=webp",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-2.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-elantra-0570-reveal-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-3.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-boulder-mountain-rq3-ret-ks-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-4.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2027-tucson-0021-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-5.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-ioniq-6-n-0188b-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-6.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-crater-concept-68814a-future-vehicles:2560-2560x872?qlt=85,0&fmt=webp",
+      "w": 2000,
+      "h": 681
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-7.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-winter-sales-event-offers-background-01:4-3?wid=1920&hei=1440&qlt=85,0&fmt=webp",
+      "w": 1920,
+      "h": 1440
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-8.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2026-elantra-vlp-hero-1440-1919?wid=1919&qlt=85,0&fmt=webp",
+      "w": 1919,
+      "h": 880
+     },
+     {
+      "f": "hyundai/elantra-cn7/default-9.webp",
+      "src": "https://s7d1.scene7.com/is/image/hyundai/2025-elantra-0214-notalent-wifi-hotspot-vert-tabs-vlp:1440-1400x700?qlt=85,0&fmt=webp",
+      "w": 1400,
+      "h": 700
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Explore 2026 ELANTRA Blue"
+  ]
+ },
+ "cars|Hyundai|i20 (BC3)": {
+  "name": "i20 (BC3)",
+  "brand": "Hyundai",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.hyundai.com/cz/modely/i20.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/i20-bc3/default-0.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_i20_BAYON_20251217Film_Hyundai_i20_Bayon_16x9_Video?scl=1",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/i20-bc3/default-1.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_i20_Exterior-Side_Parking_07_i20_Parking_Side:21x9?wid=1725&hei=739&fit=wrap,1",
+      "w": 1725,
+      "h": 742
+     },
+     {
+      "f": "hyundai/i20-bc3/default-2.webp",
+      "src": "https://aw-download-file.hmg-corp.io/c5x8r1u7yf/01M27SR4NRD2Z67WCN5CTTZDFA",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/i20-bc3/default-3.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/HME_BC3_ICE_EViz_EXT_5N6_LucidLimeMetallic_52910Q0330_SHOT2:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1024,
+      "h": 576
+     },
+     {
+      "f": "hyundai/i20-bc3/default-4.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/HME_i20_Lifestyle_06:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1024,
+      "h": 576
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Required"
+  ]
+ },
+ "cars|Hyundai|Tucson (NX4)": {
+  "name": "Tucson (NX4)",
+  "brand": "Hyundai",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.hyundai.com/cz/modely/tucson.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "hyundai/tucson-nx4/default-0.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_TUCSON_PHEV_TucsonRange_15s_16x9?scl=1",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-1.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_TUCSON_2024_PHEV_NLINE_8s_FULLHD_16x9_CLEAN_1_komp?scl=1",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-2.webp",
+      "src": "https://aw-download-file.hmg-corp.io/c5x8r1u7yf/01M27SR4NRD2Z67WCN5CTTZDFA",
+      "w": 2000,
+      "h": 1125
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-3.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/NX_4_image09_home_v02_final_master_SPZ_1AF_S716:21x9?wid=1725&hei=739&fit=wrap,1",
+      "w": 1725,
+      "h": 740
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-4.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/DSC_1369:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1026,
+      "h": 576
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-5.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_TUCSON_PHEV_Video_Thumbnail_16x9_01:16x9?wid=1600&hei=900&fit=wrap,1",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-6.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_TUCSON_PHEV_2_City_HERO_3000x2099:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1025,
+      "h": 576
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-7.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_TUCSON_PHEV_Sunroof_HERO_3000x2099:16x9?wid=1024&hei=576&fit=wrap,1",
+      "w": 1025,
+      "h": 576
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-8.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_TUCSON_2024_NLINE_PHEV_Video_Thumbnail:16x9?wid=1600&hei=900&fit=wrap,1",
+      "w": 1600,
+      "h": 900
+     },
+     {
+      "f": "hyundai/tucson-nx4/default-9.webp",
+      "src": "https://dmassets.hyundai.com/is/image/hyundaiautoever/Hyundai_TUCSON_08_N-LINE_Exterior_Driving_4x3_v01:16x9?wid=1664&hei=936&fit=wrap,1",
+      "w": 1664,
+      "h": 937
+     }
+    ]
+   }
+  },
+  "rights": "Official Hyundai image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Required"
+  ]
+ },
+ "cars|Kia|EV2": {
+  "name": "EV2",
+  "brand": "Kia",
+  "year": 2026,
+  "found": true,
+  "page": "https://www.kia.com/tr/modeller/ev2.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/ev2/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/tr/tr/images/showroom/EV2/ozellikler/Portada_Home.png",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/ev2/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/tr/tr/images/showroom/EV2/ozellikler/Teknoloji-1.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/ev2/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/tr/tr/images/showroom/EV2/ozellikler/IMG_4538-.png",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/ev2/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/tr/tr/images/showroom/EV2/ozellikler/EV2-%C4%B0%C3%A7-Mekan-2.png",
+      "w": 960,
+      "h": 720
+     },
+     {
+      "f": "kia/ev2/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/tr/tr/images/showroom/EV2/cool-360/cassawhite/ev2-light-my27-wd-cassawhite-16_0000.png",
+      "w": 1920,
+      "h": 1080
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Jetlink"
+  ]
+ },
+ "vans|Kia|PV7": {
+  "name": "PV7",
+  "brand": "Kia",
+  "year": 2026,
+  "found": true,
+  "page": "https://www.kia.com/uk/pbv/pv7-keep-in-touch/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/pv7/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/kme/uk/en/assets/vehicles/concept-ev2/PV7_Teaser_1920x532.jpg",
+      "w": 2000,
+      "h": 554
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Kia|EV4": {
+  "name": "EV4",
+  "brand": "Kia",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.kia.com/sg/showroom/ev4.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/ev4/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/EV4-CT-26my/Features/overview/ev4-26my-overview-w.jpg",
+      "w": 1920,
+      "h": 900
+     },
+     {
+      "f": "kia/ev4/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/EV4-CT-26my/Features/space/ev4-26my-space-02.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/ev4/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/EV4-CT-26my/Features/space/ev4-26my-space-03.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/ev4/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/EV4-CT-26my/Features/performance/ev4-26my-performance-01.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/ev4/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/EV4-CT-26my/Features/technology/ev4-26my-technology-01-w.jpg",
+      "w": 960,
+      "h": 720
+     },
+     {
+      "f": "kia/ev4/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/EV4-CT-26my/Features/technology/ev4-26my-technology-03-w.jpg",
+      "w": 960,
+      "h": 720
+     },
+     {
+      "f": "kia/ev4/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/EV4-CT-26my/Features/technology/ev4-26my-technology-04-w.jpg",
+      "w": 960,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Snow White Pearl"
+  ]
+ },
+ "vans|Kia|PV5": {
+  "name": "PV5",
+  "brand": "Kia",
+  "year": 2025,
+  "found": true,
+  "page": "https://www.kia.com/hk/en/PBV/Kia-PV5",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/pv5/default-0.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K85AWMF2NBB69EGWX4X3SWCN",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/pv5/default-1.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K826MWRZ2P2SBM4D4JHPWH1T",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/pv5/default-2.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K826GJRY3QDYMDJJCX4B5B9T",
+      "w": 1920,
+      "h": 980
+     },
+     {
+      "f": "kia/pv5/default-3.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K826KZ738DR29J27RW428MJD",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/pv5/default-4.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K83BY6QBKV3ZWX8FPPVPWC1M",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/pv5/default-5.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K82Q8849HKVGP64WJ8KGV7V1",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/pv5/default-6.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K826PM15H7H5ME0J7X0VYCVV",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/pv5/default-7.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K826NKQC7DPPE7CVYRQ7DQBB",
+      "w": 1920,
+      "h": 1080
+     },
+     {
+      "f": "kia/pv5/default-8.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K82QSS5VGQN1HX641B9PBWNE",
+      "w": 1280,
+      "h": 600
+     },
+     {
+      "f": "kia/pv5/default-9.webp",
+      "src": "https://aw-download-file.hmg-corp.io/q4m3v9j2ls/01K85A37YYC5K25CYZRS4JVAV1",
+      "w": 1280,
+      "h": 680
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Kia|EV3": {
+  "name": "EV3",
+  "brand": "Kia",
+  "year": 2024,
+  "found": true,
+  "page": "https://www.kia.com/us/en/ev3",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/ev3/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext7.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext6.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext4.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext5.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-4.webp",
+      "src": "https://s7d9.scene7.com/is/image/kiamotors/my27-ev3-feature-showcase-horizontal-electric-performance-freedom-to-travel-far:XL?dpr=on%2C1",
+      "w": 1280,
+      "h": 540
+     },
+     {
+      "f": "kia/ev3/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext-v2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev3/2027/mep/gallery/exterior/my27-ev3-mep-gallery-ext2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev3/default-9.webp",
+      "src": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/ev3/2027/mep/hero/1440-hero.jpg",
+      "w": 1440,
+      "h": 596
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Interstellar Gray",
+   "Aurora Black Pearl",
+   "Snow White Pearl",
+   "Frost Blue",
+   "Frost Blue w/ Black Roof",
+   "Snow White Pearl w/ Black Roof"
+  ]
+ },
+ "cars|Kia|K4": {
+  "name": "K4",
+  "brand": "Kia",
+  "year": 2024,
+  "found": true,
+  "page": "https://www.kia.com/us/en/k4",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/k4/default-0.webp",
+      "src": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/k4/2027/mep/hero/1440-hero-v3.jpg",
+      "w": 2000,
+      "h": 828
+     },
+     {
+      "f": "kia/k4/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-int3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-int2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-int4.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-int7.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-int6.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-ext7.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-ext6.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-ext5.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/k4/default-9.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/k4/2027/mep/in-page-gallery/my26-k4-gallery-int5.jpg",
+      "w": 2000,
+      "h": 1115
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Interstellar Gray",
+   "Steel Gray",
+   "Snow White Pearl",
+   "Aurora Black Pearl",
+   "Currant Red",
+   "Deep Sea Blue",
+   "Wave Blue"
+  ]
+ },
+ "cars|Kia|Syros": {
+  "name": "Syros",
+  "brand": "Kia",
+  "year": 2024,
+  "found": true,
+  "page": "https://www.kia.com/in/our-vehicles/syros/specs.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/syros/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/clavis/tyw7k8g18tt192/exterior/mpb/07-d.png",
+      "w": 1600,
+      "h": 800
+     },
+     {
+      "f": "kia/syros/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/ebb/09-d.png",
+      "w": 1600,
+      "h": 800
+     },
+     {
+      "f": "kia/syros/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia2/in/en/images/360vr/syros/8ww5k2g1upp121/exterior/ebb/17-d.png",
+      "w": 1600,
+      "h": 800
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Kia|Tasman": {
+  "name": "Tasman",
+  "brand": "Kia",
+  "year": 2024,
+  "found": true,
+  "page": "https://www.kia.com/mu/showroom/Tasman.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/tasman/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/overview/tasmam-26my-overview-w.jpg",
+      "w": 1920,
+      "h": 900
+     },
+     {
+      "f": "kia/tasman/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/off-road/tasman-26my-offloead-01.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/performance/tasman-26my-performance-01.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/convenience/tasman-26my-convenience-03.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/convenience/tasman-26my-convenience-02.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/off-road/tasman-26my-offloead-03.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/convenience/tasman-26my-convenience-04.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/performance/tasman-26my-performance-04.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/performance/tasman-26my-performance-03.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/tasman/default-9.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/Tasman-TK-26my/Features/performance/tasman-26my-performance-02.jpg",
+      "w": 900,
+      "h": 600
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Clear white"
+  ]
+ },
+ "cars|Kia|EV5": {
+  "name": "EV5",
+  "brand": "Kia",
+  "found": false,
+  "page": "https://www.kia.com/ph/kia-ev5.html"
+ },
+ "cars|Kia|EV9": {
+  "name": "EV9",
+  "brand": "Kia",
+  "year": 2023,
+  "found": true,
+  "page": "https://www.kia.com/us/en/ev9",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/ev9/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-ev9-mep-gallery-int5.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-ev9-mep-gallery-int2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-EV9-mep-gallery-ext1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-EV9-mep-gallery-int9.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-EV9-mep-gallery-ext8.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-ev9-mep-gallery-int4.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-EV9-mep-gallery-ext3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-ev9-mep-gallery-int1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-ev9-mep-gallery-int3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev9/default-9.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev9/2027/mep/gallery/my27-EV9-mep-gallery-int8.jpg",
+      "w": 2000,
+      "h": 1115
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Panthera Metal Matte",
+   "Ivory Silver",
+   "Wolf Gray",
+   "Ebony Black",
+   "Glacial White Pearl",
+   "Ocean Blue",
+   "Road Rider Brown",
+   "Wolf Gray w/ Ebony Black Roof",
+   "Glacial White Pearl w/ Ebony Black Roof"
+  ]
+ },
+ "cars|Kia|K3 (BL7)": {
+  "name": "K3 (BL7)",
+  "brand": "Kia",
+  "year": 2023,
+  "found": false,
+  "page": "https://www.kia.com/kr/vehicles/k3",
+  "colors": {},
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Kia|Carens (KY)": {
+  "name": "Carens (KY)",
+  "brand": "Kia",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.kia.com/mu/showroom/carens.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/carens-ky/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mu/en/images/Showroom/carens-ky-pe-26my/features/overview/K_CARENS_2025_KV-01_1920x900px.jpg",
+      "w": 1920,
+      "h": 900
+     },
+     {
+      "f": "kia/carens-ky/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mu/en/images/Showroom/carens-ky-pe-26my/features/Performance/Carens-Carens-Performance3.png",
+      "w": 900,
+      "h": 600
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Kia|EV6": {
+  "name": "EV6",
+  "brand": "Kia",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.kia.com/us/en/ev6",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/ev6/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-ext1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-ext7.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-int2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-int1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-4.webp",
+      "src": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/ev6/2027/mep/global-hero/hero-Image-1440-2880x1192.jpg",
+      "w": 2000,
+      "h": 828
+     },
+     {
+      "f": "kia/ev6/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-int3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2026/mep/in-page-gallery/my26-ev6-gallery-carousel-13.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-int5.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-int7.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/ev6/default-9.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ev6/2027/mep/in-page-gallery/my27-ev6-mep-gallery-ext5.jpg",
+      "w": 2000,
+      "h": 1115
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Wolf Gray",
+   "Ebony Black",
+   "Panthera Metal Matte",
+   "Glacial White Pearl",
+   "Midnight Lake Blue",
+   "Nebular Blue",
+   "Glacial White Pearl w/ Ebony Black Roof",
+   "Wolf Gray w/ Ebony Black Roof"
+  ]
+ },
+ "cars|Kia|K8": {
+  "name": "K8",
+  "brand": "Kia",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.kia.com/mn/showroom/k8.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/k8/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/overview/hero-desktop-w.jpg",
+      "w": 1920,
+      "h": 900
+     },
+     {
+      "f": "kia/k8/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/convenience/convenience-01.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/k8/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/convenience/convenience-03.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/k8/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/safety/safety-01.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/k8/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/convenience/convenience-06.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/k8/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/showroom/K8-GL3-22My/Features/safety/safety-Safe-Exit-Assist.jpg",
+      "w": 900,
+      "h": 600
+     },
+     {
+      "f": "kia/k8/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/technologies/technologies-03-w.jpg",
+      "w": 960,
+      "h": 720
+     },
+     {
+      "f": "kia/k8/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/technologies/technologies-05-w.jpg",
+      "w": 960,
+      "h": 720
+     },
+     {
+      "f": "kia/k8/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/mn/mn/images/showroom/k8-25my/features/technologies/technologies-04-w.jpg",
+      "w": 960,
+      "h": 720
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Kia|Niro (SG2)": {
+  "name": "Niro (SG2)",
+  "brand": "Kia",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.kia.com/us/en/niro",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/niro-sg2/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-ext6.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-1.webp",
+      "src": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/niro/2027/mep/hero/1440-hero.jpg",
+      "w": 1440,
+      "h": 596
+     },
+     {
+      "f": "kia/niro-sg2/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-ext1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-int9.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-ext3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-int8.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-ext4.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-int3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-int4.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/niro-sg2/default-9.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/niro/2027/mep/gallery/my27-niro-hev-mep-gallery-ext5.jpg",
+      "w": 2000,
+      "h": 1115
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Interstellar Gray",
+   "Ivory Silver",
+   "Aurora Black Pearl",
+   "Snow White Pearl",
+   "Sunset Beige",
+   "Cityscape Green",
+   "Mineral Blue"
+  ]
+ },
+ "cars|Kia|Sportage (NQ5)": {
+  "name": "Sportage (NQ5)",
+  "brand": "Kia",
+  "year": 2021,
+  "found": true,
+  "page": "https://www.kia.com/us/en/sportage",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/sportage-nq5/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-ext3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-ext2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-2.webp",
+      "src": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sportage/2027/mep/global-hero/1440-hero.jpg",
+      "w": 1440,
+      "h": 596
+     },
+     {
+      "f": "kia/sportage-nq5/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-int7.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-int2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-ext1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-int8.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-7.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-int1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-int3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sportage-nq5/default-9.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sportage/2027/mep/in-page-gallery/my27-sportage-ice-mep-gallery-ext4.jpg",
+      "w": 2000,
+      "h": 1115
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Ebony Black",
+   "Fusion Black",
+   "Gravity Gray",
+   "Panthera Metal Matte",
+   "Glacial White Pearl",
+   "Snow White Pearl",
+   "Wolf Gray",
+   "Nebular Blue",
+   "Runway Red",
+   "Glacial White Pearl w/ Ebony Black Roof",
+   "Wolf Gray w/ Ebony Black Roof",
+   "Road Rider Brown w/ Ebony Black Roof"
+  ]
+ },
+ "cars|Kia|Carnival (KA4)": {
+  "name": "Carnival (KA4)",
+  "brand": "Kia",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.kia.com/us/en/carnival-mpv",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/carnival-ka4/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ka4/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-ext2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/carnival-ka4/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ka4/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-ext5.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/carnival-ka4/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/carnival-hev/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-int7-.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/carnival-ka4/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/scene7/vehicles/ka4/2027/mep/tab-asset/my27-carnival-ice-mep-feature-showcase-technology-dual-12.3-in-panoramic-displays-thumbnail.jpg",
+      "w": 2000,
+      "h": 898
+     },
+     {
+      "f": "kia/carnival-ka4/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ka4/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-int2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/carnival-ka4/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ka4/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-int8.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/carnival-ka4/default-6.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ka4/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-int1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/carnival-ka4/default-7.webp",
+      "src": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/ka4/2027/mep/hero/1440-hero-carnival-ice.jpg",
+      "w": 1440,
+      "h": 596
+     },
+     {
+      "f": "kia/carnival-ka4/default-8.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ka4/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-ext3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/carnival-ka4/default-9.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/ka4/2027/mep/in-page-gallery/my27-carnival-ice-mep-gallery-ext4.jpg",
+      "w": 2000,
+      "h": 1115
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Ivory Silver",
+   "Ceramic Silver",
+   "Snow White Pearl",
+   "Aurora Black Pearl",
+   "Deep Chroma Blue",
+   "Astra Blue",
+   "Iceberg Green"
+  ]
+ },
+ "cars|Kia|Sonet": {
+  "name": "Sonet",
+  "brand": "Kia",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.kia.com/mu/showroom/Sonet.html",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/sonet/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kwcms/gt/en/images/new/main/main-hero-still-air-w.jpg",
+      "w": 1920,
+      "h": 1080
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": []
+ },
+ "cars|Kia|Sorento (MQ4)": {
+  "name": "Sorento (MQ4)",
+  "brand": "Kia",
+  "year": 2020,
+  "found": true,
+  "page": "https://www.kia.com/us/en/sorento",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "kia/sorento-mq4/default-0.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sorento/2027/mep/gallery/exterior/my27-sorento-ice-gallery-ext5.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sorento-mq4/default-1.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sorento/2027/mep/gallery/exterior/my27-sorento-ice-gallery-ext2.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sorento-mq4/default-2.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sorento/2027/mep/gallery/exterior/my27-sorento-ice-gallery-ext1.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sorento-mq4/default-3.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sorento/2027/mep/gallery/exterior/my27-sorento-ice-gallery-ext3.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sorento-mq4/default-4.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sorento/2027/mep/gallery/exterior/my27-sorento-ice-gallery-ext6.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sorento-mq4/default-5.webp",
+      "src": "https://www.kia.com/content/dam/kia/us/en/vehicles/sorento/2027/mep/gallery/exterior/my27-sorento-ice-gallery-ext4.jpg",
+      "w": 2000,
+      "h": 1115
+     },
+     {
+      "f": "kia/sorento-mq4/default-6.webp",
+      "src": "https://www.kia.com/us/content/dam/kia/us/en/vehicles/sorento/2027/mep/hero/1440-hero.jpg",
+      "w": 2000,
+      "h": 828
+     },
+     {
+      "f": "kia/sorento-mq4/default-7.webp",
+      "src": "https://s7d9.scene7.com/is/image/kiamotors/my27-sorento-ice-performance-turbocharge-the-journey:XL?dpr=on%2C1",
+      "w": 1280,
+      "h": 540
+     },
+     {
+      "f": "kia/sorento-mq4/default-8.webp",
+      "src": "https://s7d9.scene7.com/is/image/kiamotors/my27-sorento-feature-showcase-tech-dual-panoramic-display:XL?dpr=on%2C1",
+      "w": 1280,
+      "h": 540
+     }
+    ]
+   }
+  },
+  "rights": "Official Kia image",
+  "source_type": "manufacturer_site",
+  "color_names": [
+   "Wolf Gray",
+   "Ivory Silver",
+   "Glacial White Pearl",
+   "Ebony Black",
+   "Midnight Lake Blue",
+   "Black Jade Green",
+   "Road Rider Brown"
+  ]
+ }
+}
