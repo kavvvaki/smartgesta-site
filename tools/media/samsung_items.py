@@ -26,6 +26,7 @@ for d in smp:
         it = items.setdefault(mid, {"name": names.get(mid, m["name"]), "brand": "Samsung", "page": m.get("page", ""), "colors": {}})
         for col, c in m["colors"].items():
             code = ccode(col)
+            if code in ("eco", "box", "package", "packaging"): continue
             for im in c["imgs"]:
                 fn = os.path.basename(im["f"])[:-4]
                 f = cuts.get((mid, fn))
@@ -38,11 +39,16 @@ if car and os.path.exists(f"{car}/carriers.json"):
         it = items.setdefault(mid, {"name": names.get(mid, mid), "brand": "Samsung", "page": "", "colors": {}})
         for col, lst in cols.items():
             code = ccode(col)
+            nm = it["name"].lower()
+            if (code.startswith("ult") and "ultra" not in nm) or (code.startswith("plus") and "+" not in nm): continue
+            code = next((c for c in it["colors"] if c != code and (c.endswith(code) or code.endswith(c))), code)
             dst = it["colors"].setdefault(code, {"name": pretty(code), "imgs": []})["imgs"]
             for x in lst:
+                u = (x.get("src", "") + " " + x.get("page", "")).lower()
+                if any(w in u and w not in it["name"].lower() for w in ("ultra", "plus", "-fe", "edge", "flip", "fold")): continue
                 f = x["f"] if os.path.isabs(x["f"]) else os.path.join(os.path.dirname(car.rstrip("/")), x["f"])
                 if not os.path.exists(f): f = x["f"]
-                dst.append({"f": f, "who": x.get("who", ""), "src": x.get("page") or x.get("src", ""), "lic": "© Samsung (рендер для продавцов)"})
+                dst.append({"f": f, "who": re.sub(r"\s*\(.*\)", "", x.get("who", "")), "src": x.get("page") or x.get("src", ""), "lic": "© Samsung (рендер для продавцов)"})
 items = {k: v for k, v in items.items() if any(c["imgs"] for c in v["colors"].values())}
 json.dump(items, open(out, "w"), ensure_ascii=False, indent=0)
 print("моделей", len(items), "кадров", sum(len(c["imgs"]) for v in items.values() for c in v["colors"].values()))
