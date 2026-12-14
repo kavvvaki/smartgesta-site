@@ -12,13 +12,32 @@ def hexof(im):
     if not p: return "#888888"
     p.sort(key=lambda q: sum(q[:3])); mid = p[len(p)//4: len(p)*3//4] or p
     return "#%02x%02x%02x" % tuple(sum(q[i] for q in mid)//len(mid) for i in range(3))
+from PIL import ImageDraw
 def frame(path):
-    im = Image.open(path).convert("RGBA")
-    if im.getchannel("A").getextrema()[0] == 255:   # без прозрачности: убираем белый фон
-        g = im.convert("L").point(lambda v: 0 if v > 246 else 255); im.putalpha(g)
-    bb = im.getchannel("A").getbbox() or (0, 0, *im.size); im = im.crop(bb)
-    s = int(max(im.size) * 1.04); c = Image.new("RGBA", (s, s), (0, 0, 0, 0)); c.paste(im, ((s-im.size[0])//2, (s-im.size[1])//2))
-    return c.resize((F, F), Image.LANCZOS)
+    """Только «в полный рост»: товар целиком, не обрезан краями кадра; фон прозрачный.
+    Белый/светлый фон убирается заливкой от краёв (белый корпус не страдает). Иначе — None (кадр отбрасывается)."""
+    im = Image.open(path).convert("RGBA"); W0, H0 = im.size
+    bb0 = im.getchannel("A").getbbox()
+    if not bb0: return None
+    if sum([bb0[0] <= 2, bb0[1] <= 2, bb0[2] >= W0 - 2, bb0[3] >= H0 - 2]) >= 2 and im.getchannel("A").crop(bb0).getextrema()[0] < 250: return None
+    im = im.crop(bb0); W, H = im.size
+    A0 = im.getchannel("A")
+    def full(box):
+        r = A0.crop(box); d = list(r.get_flattened_data()) if hasattr(r, "get_flattened_data") else list(r.getdata()); return sum(v > 200 for v in d) / max(1, len(d))
+    if A0.getextrema()[0] < 250 and max(full((0, H-2, W, H)), full((0, 0, W, 2)), full((0, 0, 2, H)), full((W-2, 0, W, H))) > 0.93: return None   # срез ровной линией
+    solid = im.getchannel("A").getextrema()[0] >= 250
+    if solid:   # сплошной прямоугольник: фото с фоном
+        rgb = im.convert("RGB"); m = Image.new("L", (W + 2, H + 2), 0)
+        big = Image.new("RGB", (W + 2, H + 2), rgb.getpixel((0, 0))); big.paste(rgb, (1, 1))
+        ImageDraw.floodfill(big, (0, 0), (255, 0, 255), thresh=18)
+        bg = [1 if p == (255, 0, 255) else 0 for p in (big.get_flattened_data() if hasattr(big, "get_flattened_data") else big.getdata())]
+        a = Image.new("L", (W + 2, H + 2)); a.putdata([0 if v else 255 for v in bg]); im.putalpha(a.crop((1, 1, W + 1, H + 1)))
+        if sum(bg) < (W + 2) * (H + 2) * 0.12: return None          # фона почти нет — это крупный план/фото в интерьере
+    A = im.getchannel("A"); bb = A.getbbox()
+    if not bb: return None
+    if solid and sum([bb[0] <= 2, bb[1] <= 2, bb[2] >= W - 2, bb[3] >= H - 2]) >= 1: return None   # товар упирается в край фото                                          # обрезан краями кадра — «кусочек», не берём
+    im = im.crop(bb); s = int(max(im.size) * 1.04); c = Image.new("RGBA", (s, s), (0, 0, 0, 0))
+    c.paste(im, ((s - im.size[0]) // 2, (s - im.size[1]) // 2)); return c.resize((F, F), Image.LANCZOS)
 out = {}
 for root in roots:
     man = json.load(open(f"{root}/manifest.json"))
@@ -29,7 +48,9 @@ for root in roots:
         for c, x in cols:
             idx = []
             for i in x["imgs"]:
-                try: frames.append(frame(f"{root}/{i['f']}")); idx.append(len(frames) - 1)
+                try:
+                    fr = frame(f"{root}/{i['f']}")
+                    if fr is not None: frames.append(fr); idx.append(len(frames) - 1)
                 except Exception: pass
             if idx:
                 fs = x["imgs"]; back = Image.open(f"{root}/{fs[min(2, len(fs)-1)]['f']}").convert("RGBA")
