@@ -109,7 +109,7 @@ def sig(im):
     return np.array(im.resize((24, 24))).astype(np.int16)
 
 def dup(s, sigs):
-    return any(np.abs(s - o).mean() < 3 for o in sigs)
+    return any(np.abs(s - o).mean() < 2.5 for o in sigs)
 
 def hexof(fr):
     a = np.array(fr.resize((120, 120)))
@@ -132,10 +132,10 @@ for root in roots:
         k = MERGED.get(k0, k0)
         if k in done or (ONLY and k not in ONLY): continue
         if not v.get("found") or not v.get("colors"): continue
-        frames, cs, g, sigs = [], {}, [], []
+        frames, cs, g, sigs = [], {}, [], []   # sigs общие на модель: один и тот же кадр не повторяется
         for c, x in v["colors"].items():
             if x.get("press"): continue
-            idx, hexsrc, sigs = [], None, []
+            idx, hexsrc = [], None
             for i in x["imgs"]:
                 try:
                     a = cut(to_rgba(f"{root}/{i['f']}"))
@@ -153,12 +153,15 @@ for root in roots:
                 cs[c] = {"i": idx, "h": hexof(hexsrc or frames[idx[-1]]), "n": x.get("name", c)}
         for c, x in v["colors"].items():
             if not x.get("press"): continue
-            for i in x["imgs"]:
-                try: fr = photo(f"{root}/{i['f']}")
+            for i in x["imgs"]:          # пресс-фото: тоже только вырезанное устройство целиком, сцены и фоны отбрасываются
+                try: a = cut(to_rgba(f"{root}/{i['f']}"))
                 except Exception: continue
-                s = sig(fr)
-                if dup(s, sigs): continue
-                sigs.append(s); frames.append(fr); g.append(len(frames) - 1)
+                if a is None: continue
+                for sub in pieces(a):
+                    if sub.shape[0] * sub.shape[1] < 160 * 160: continue
+                    fr = square(sub); s_ = sig(fr)
+                    if dup(s_, sigs): continue
+                    sigs.append(s_); frames.append(fr); g.append(len(frames) - 1)
         if not frames: continue
         ns = (len(frames) + PER - 1) // PER
         for si in range(ns):

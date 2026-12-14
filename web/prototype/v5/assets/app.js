@@ -962,10 +962,14 @@ async function route2(){
   if(_back)restorePos(_st.sg);
 }
 /* Назад/вперёд: страница возвращается туда, где была (по всему сайту). Позиция хранится на каждую запись истории. */
-const POSK='sg-pos';function posMap(){try{return JSON.parse(sessionStorage.getItem(POSK)||'{}')}catch(e){return{}}}
-let _posT=0;addEventListener('scroll',()=>{clearTimeout(_posT);_posT=setTimeout(()=>{const s=history.state;if(!s||!s.sg)return;const m=posMap();m[s.sg]=Math.round(scrollY);const ks=Object.keys(m);if(ks.length>300)delete m[ks[0]];try{sessionStorage.setItem(POSK,JSON.stringify(m))}catch(e){}},120)},{passive:true});
+const POSK='sg-pos',POSM={};function posMap(){try{return Object.assign({},JSON.parse(sessionStorage.getItem(POSK)||'{}'),POSM)}catch(e){return POSM}}
+function savePos(){const s=history.state;if(!s||!s.sg)return;POSM[s.sg]=Math.round(scrollY||document.documentElement.scrollTop||0);try{const m=JSON.parse(sessionStorage.getItem(POSK)||'{}');m[s.sg]=POSM[s.sg];const ks=Object.keys(m);if(ks.length>300)delete m[ks[0]];sessionStorage.setItem(POSK,JSON.stringify(m))}catch(e){}}
+let _posT=0;addEventListener('scroll',()=>{clearTimeout(_posT);_posT=setTimeout(savePos,80)},{passive:true});
+/* перед переходом по ссылке запоминаем место немедленно (на телефоне прокрутка с инерцией может не успеть сохраниться) */
+document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"],[data-cat],.c3'))savePos()},true);
+addEventListener('pagehide',savePos);
 try{history.scrollRestoration='manual'}catch(e){}
-function restorePos(id){const y=posMap()[id];if(y==null){scrollTo(0,0);return}let n=0;const go=()=>{scrollTo(0,y);if(Math.abs(scrollY-y)>4&&n++<25)setTimeout(go,80)};go()}
+function restorePos(id){const y=posMap()[id];if(y==null){scrollTo(0,0);return}let n=0;const go=()=>{scrollTo(0,y);if(Math.abs((scrollY||0)-y)>4&&n++<50)setTimeout(go,100)};go()}
 let I18={};
 const CYR=/[А-Яа-яЁё]/;
 function trStr(t){if(!t||!CYR.test(t))return t;const k=t.replace(/\s+/g,' ').trim();if(I18.ui[k]!==undefined)return I18.ui[k];
