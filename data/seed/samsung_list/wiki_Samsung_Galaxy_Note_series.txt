@@ -1,0 +1,4 @@
+#REDIRECT [[Samsung Galaxy Note]]
+{{Rcat shell|
+{{R from move}}
+}}

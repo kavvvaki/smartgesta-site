@@ -1,0 +1,3377 @@
+{{Short description|Mid-range series of smartphones by Samsung Electronics}}
+{{Use dmy dates|date=September 2022}}
+{{infobox information appliance
+| logo = [[File:Galaxy A (2022).svg|frameless|class=skin-invert]]
+| logo_caption = Galaxy A logo in 2019, without the [[Samsung]] logo
+| image = Samsung Galaxy A57 5G.jpg
+|caption = The high-end mid-range model, [[Samsung Galaxy A57 5G]]
+| developer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| type = [[Smartphone]]s<br>[[Tablet computer]]s
+| system_on_chip = [[Samsung Exynos]] (2015–present)<br>[[Qualcomm Snapdragon]] (2014–2016, 2018–present)<br>[[MediaTek Dimensity]] (2019–present)<br>[[UNISOC]] (2022)
+|release_date = {{start date and age|2014|12|15}}
+| predecessor = [[Samsung Galaxy Alpha]]<br>[[Samsung Galaxy S5 Mini]]<br>[[Samsung Galaxy J series]] (2015–2019)
+|related = [[Samsung Galaxy S series]]<br>[[Samsung Galaxy Note]]<br>[[Samsung Galaxy Z series]]<br>[[Samsung Galaxy Tab]]<br>[[Samsung Galaxy Tab S series]]<br>[[Samsung Galaxy M series]]<br>[[Samsung Galaxy F series]]
+}}
+[[File:Samsung Galaxy A Series Logo.svg|thumb|250px|Galaxy A logo since 2015]]
+The '''Samsung Galaxy A series''' is a line of entry-level and mid-range [[Android (operating system)|Android]]-based [[smartphone]]s and [[Tablet computer|tablets]] (and formerly premium mid-range devices before 2023) manufactured and developed by [[Samsung Electronics]] as part of their [[Samsung Galaxy|Galaxy]] line, succeeding both the [[Samsung Galaxy J series|Galaxy J series]] and the Galaxy S "mini" line and slotted below the flagship [[Samsung Galaxy S series|Galaxy S series]]. The first models in the series were the first-generation [[Samsung Galaxy A3 (2015)|Galaxy A3]] and [[Samsung Galaxy A5 (2015)|Galaxy A5]], announced on 31 October 2014, and released in December 2014.
+
+Following the announcement of the 2017 series, Samsung announced that they hoped to sell up to 20 million Galaxy A series smartphones, targeting consumers in Europe, Africa, Asia, the Middle East, and Latin America.<ref>{{cite web|title=Shipment goals for new Samsung Galaxy A and J series revealed|date=9 January 2017|url=http://www.phonearena.com/news/Shipment-goals-for-new-Samsung-Galaxy-A-and-J-series-revealed_id89787|publisher=PhoneArena|access-date=2 July 2017|archive-date=10 January 2017|archive-url=https://web.archive.org/web/20170110145133/http://www.phonearena.com/news/Shipment-goals-for-new-Samsung-Galaxy-A-and-J-series-revealed_id89787|url-status=live}}</ref>
+
+As of 2026, most of the Galaxy A series models are available in most countries. Galaxy Tab A is also part of the A series and is available in most countries as well.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a8_10_5_(2021)-11265.php|title=Samsung Galaxy Tab A8 10.5 (2021) - Full tablet specifications|work=GSMArena|access-date=23 June 2022|archive-date=21 October 2022|archive-url=https://web.archive.org/web/20221021013840/https://www.gsmarena.com/samsung_galaxy_tab_a8_10_5_(2021)-11265.php|url-status=live}}</ref>
+
+In the Galaxy A series, only the [[Samsung Galaxy A90 5G|Galaxy A90 5G]] supports [[Samsung DeX]].<ref>{{cite web|last=Iyer|first=Karthik|date=December 2, 2024|title=What Samsung Galaxy devices support DeX?|url=https://www.xda-developers.com/samsung-galaxy-devices-support-dex/|access-date=January 7, 2025|website=XDA Developers|archive-date=5 June 2025|archive-url=https://web.archive.org/web/20250605153236/https://www.xda-developers.com/samsung-galaxy-devices-support-dex/|url-status=live}}</ref> The [[Samsung Galaxy A80|Galaxy A80]] is the only Samsung phone with no hole punch, notch, side cutout, or island that is featured on the [[Samsung Galaxy S10|Galaxy S10+]], [[Huawei P40 Pro]], and the [[iPhone 15]], as the Galaxy A80 uses a motorized camera system which utilizes the rear cameras as a selfie camera.
+==Phones==
+
+{|class="wikitable"
+|-
+!Legend:
+|{{Legend inline|#f8f9fa|{{abbr|Unsupported|The OS on this device is no longer receiving updates.}}|border=1px solid #aaa}}
+|{{Legend inline|#f8eaba|{{abbr|Security only|The OS on this device is only receiving security updates.}}|border=1px solid #aaa}}
+|{{Legend inline|#d4f4b4|{{abbr|Supported|The OS on this device will receive at least 1 major OS update in the future and receives security updates.}}|border=1px solid #aaa}}
+|{{Legend inline|#c1e6f5|{{abbr|Upcoming|Announced device that has not been released yet.}}|border=1px solid #aaa}}
+|}
+
+===Galaxy A (2015)===
+Samsung introduced the first generation Galaxy A series in October 2014, with the initial models launching two months later in December. Designed as Samsung's slimmest smartphones at the time, these devices brought premium features to the mid-range market, including an all-metal unibody construction, vibrant [[AMOLED|Super AMOLED]] displays, [[LTE (telecommunication)|4G LTE]] connectivity, [[Dual SIM]], and expandable storage via a hybrid microSD slot. They also featured a 5MP selfie-optimized front camera equipped with social media-focused software like [[GIF|Animated GIF]] and Wide Selfie modes. This initial lineup was followed by two additional devices in 2015, notably the Galaxy A7 and Galaxy A8, which were released in February and July 2015, respectively.
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{|class="wikitable" style="text-align:center; font-size:90%;"
+!colspan="2"|Model
+!style="min-width: 8em"|[[Samsung Galaxy A3 (2015)|A3]]<ref>{{Cite web|title=Samsung Galaxy A3 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a3-6762.php|access-date=26 May 2021|website=www.gsmarena.com|archive-date=20 July 2022|archive-url=https://web.archive.org/web/20220720131637/https://www.gsmarena.com/samsung_galaxy_a3-6762.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A5 (2015)|A5]]<ref>{{Cite web|title=Samsung Galaxy A5 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a5-6761.php|access-date=26 May 2021|website=www.gsmarena.com|archive-date=7 August 2020|archive-url=https://web.archive.org/web/20200807001438/https://www.gsmarena.com/samsung_galaxy_a5-6761.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A7 (2015)|A7]]<ref>{{Cite web|title=Samsung Galaxy A7 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a7-6763.php|access-date=26 May 2021|website=www.gsmarena.com|archive-date=26 July 2017|archive-url=https://web.archive.org/web/20170726133655/http://www.gsmarena.com/samsung_galaxy_a7-6763.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A8 (2015)|A8]]<ref>{{Cite web|title=Samsung Galaxy A8 Duos - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a8_duos-7506.php|access-date=26 May 2021|website=www.gsmarena.com|archive-date=22 April 2022|archive-url=https://web.archive.org/web/20220422110644/https://www.gsmarena.com/samsung_galaxy_a8_duos-7506.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="4" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| colspan="2" | 31 October 2014
+| January 2015
+| rowspan="2" | August 2015
+|-
+! Released
+| colspan="2" | December 2014
+| February 2015
+|-
+!rowspan="2"|OS
+!Initial
+|colspan="3"|[[TouchWiz|TouchWiz Nature UX 3.5]]<br>{{small|[[Android KitKat|Android 4.4.4]]}}
+|TouchWiz Essence UX 2.0<br>{{small|[[Android Lollipop|Android 5.1.1]]}}
+|-
+!Latest
+|colspan="3"|TouchWiz Nature UX 4.5<br>{{small|[[Android Marshmallow|Android 6.0.1]]}}
+|TouchWiz Hero UX<br>{{small|[[Android 6.0.1]]}}
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|130.0|mm|in|abbr=values}}
+| {{convert|139.3|mm|in|abbr=values}}
+| {{convert|151|mm|in|abbr=values}}
+| {{convert|158|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|65.5|mm|in|abbr=values}}
+| {{convert|69.7|mm|in|abbr=values}}
+| {{convert|76.2|mm|in|abbr=values}}
+| {{convert|76.8|mm|in|abbr=values}}
+|-
+!Depth
+|{{convert|6.9|mm|in|abbr=values}}
+|colspan="2"|{{convert|6.7|mm|in|abbr=values}}
+|{{convert|5.9|mm|in|abbr=values}}
+|-
+!colspan="2"|Weight<br>{{small|g (lb)}}
+|{{convert|110.3|g|lb|abbr=values}}
+|colspan="2"|{{convert|123|g|lb|abbr=values}}
+|{{convert|151|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#bbb9bc|border=silver}} {{Color box|#eba8b3|border=silver}} {{Color box|#bfdff4|border=silver}} {{Color box|#c3bdad|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#c3bdad|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="4" | Display
+! Size
+| {{convert|4.5|in|mm|abbr=on}}
+| {{convert|5.0|in|mm|abbr=on}}
+| {{convert|5.5|in|mm|abbr=on}}
+| {{convert|5.7|in|mm|abbr=on}}
+|-
+! Resolution
+| 540 x 960
+| 720 x 1280
+| colspan="2" | 1080 x 1920
+|-
+! Refresh Rate
+| colspan="4" | 60&nbsp;Hz
+|-
+! Type
+| colspan="4" | Super AMOLED
+|-
+! colspan="2" | Front camera
+| colspan="4" | 5 MP
+|-
+! colspan="2" | Rear camera
+| 8 MP
+| colspan="2" | 13 MP
+| 16 MP
+|-
+!colspan="2"|RAM
+|1 GB<br>1.5 GB
+|colspan="3"|2 GB
+|-
+! colspan="2" | Storage
+| colspan="3" | 16 GB
+| 32 GB
+|-
+!colspan="2"|Processor
+|colspan="2"|{{small|Qualcomm}}<br>Snapdragon 410
+|colspan="2"|{{small|Qualcomm}}<br>Snapdragon 615<br>{{small|Samsung}}<br>Exynos 5430 Octa
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 1900
+| 2300
+| 2600
+| 3050
+|-
+! Replaceable
+| colspan="4" {{no}}
+|-
+! Fast Charging
+| colspan="4" {{no}}
+|-
+! colspan="2" | NFC
+| colspan="4" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="4" {{no}}
+|}
+</div>
+
+===Galaxy A (2016)===
+Samsung introduced the second generation Galaxy A series in December 2015, followed by the Galaxy A9 Pro and Galaxy A8 in March and September 2016, respectively. New features introduced in this generation include a metal and glass body, [[Near-field communication|NFC]] and [[Magnetic secure transmission|MST]] with [[Samsung Pay]] support, Samsung's Adaptive Fast Charging feature (up to 18W), and increased battery life. The Galaxy A series is similar to the flagship [[Samsung Galaxy S6|Galaxy S6]] series and [[Samsung Galaxy Note 5|Galaxy Note 5]], which were released in April 2015 and August 2015, respectively.
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{|class="wikitable" style="text-align:center; font-size:90%;"
+!colspan="2" | Model
+!style="min-width: 8em"|[[Samsung Galaxy A3 (2016)|A3]]<ref>{{Cite web|title=Samsung Galaxy A3 (2016) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a3_(2016)-7791.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=22 October 2022|archive-url=https://web.archive.org/web/20221022204530/https://www.gsmarena.com/samsung_galaxy_a3_(2016)-7791.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A5 (2016)|A5]]<ref>{{Cite web|title=Samsung Galaxy A5 (2016) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a5_(2016)-7789.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=2 August 2022|archive-url=https://web.archive.org/web/20220802161452/https://www.gsmarena.com/samsung_galaxy_a5_(2016)-7789.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A7 (2016)|A7]]<ref>{{Cite web|title=Samsung Galaxy A7 (2016) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a7_(2016)-7759.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=20 November 2015|archive-url=https://web.archive.org/web/20151120145734/https://www.gsmarena.com/samsung_galaxy_a7_(2016)-7759.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A8 (2016)|A8]]<ref>{{Cite web|title=Samsung Galaxy A8 (2016) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a8_(2016)-7801.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=13 May 2022|archive-url=https://web.archive.org/web/20220513143514/https://www.gsmarena.com/samsung_galaxy_a8_(2016)-7801.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A9 (2016)|A9]]<ref>{{Cite web|title=Samsung Galaxy A9 (2016) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a9_(2016)-7641.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=20 April 2019|archive-url=https://web.archive.org/web/20190420162237/https://www.gsmarena.com/samsung_galaxy_a9_(2016)-7641.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A9 Pro (2016)|A9 Pro]]<ref>{{Cite web|title=Samsung Galaxy A9 Pro (2016) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a9_pro_(2016)-7903.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=20 April 2019|archive-url=https://web.archive.org/web/20190420162252/https://www.gsmarena.com/samsung_galaxy_a9_pro_(2016)-7903.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="6" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| colspan="3" rowspan="2" | December 2015
+| September 2016
+| December 2015
+| March 2016
+|-
+! Released
+| October 2016
+| January 2016
+| May 2016
+|-
+!rowspan="2"|OS
+!Initial
+|colspan="3"|[[TouchWiz|TouchWiz Essence UX 2.0]]<br>{{small|[[Android Lollipop|Android 5.1.1]]}}
+|TouchWiz Grace UX<br>{{small|[[Android Marshmallow|Android 6.0.1]]}}
+|TouchWiz Essence UX 2.0<br>{{small|[[Android Lollipop|Android 5.1.1]]}}
+|TouchWiz Hero UX<br>{{small|[[Android Marshmallow|Android 6.0.1]]}}
+|-
+!Latest
+|colspan="3"|[[Samsung Experience|Experience]] 8.0<br>{{small|[[Android Nougat|Android 7.0]]}}
+|Experience 9.0<br>{{small|[[Android Oreo|Android 8.0]]}}
+|TouchWiz Hero UX<br>{{small|[[Android Marshmallow|Android 6.0.1]]}}
+|Experience 9.0<br>{{small|[[Android Oreo|Android 8.0]]}}
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+!Height
+|{{convert|134.5|mm|in|abbr=values}}
+|{{convert|144.8|mm|in|abbr=values}}
+|{{convert|151.5|mm|in|abbr=values}}
+|{{convert|156.6|mm|in|abbr=values}}
+|colspan="2"|{{convert|161.7|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|65.2|mm|in|abbr=values}}
+| {{convert|71|mm|in|abbr=values}}
+| {{convert|74.1|mm|in|abbr=values}}
+| {{convert|76.8|mm|in|abbr=values}}
+| colspan="2" | {{convert|80.9|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="3" | {{convert|7.3|mm|in|abbr=values}}
+| {{convert|7.2|mm|in|abbr=values}}
+| {{convert|7.4|mm|in|abbr=values}}
+| {{convert|7.9|mm|in|abbr=values}}
+|-
+!colspan="2"|Weight<br>{{small|g (lb)}}
+| {{convert|132|g|lb|abbr=values}}
+| {{convert|155|g|lb|abbr=values}}
+| {{convert|172|g|lb|abbr=values}}
+| {{convert|200|g|lb|abbr=values}}
+| {{convert|210|g|lb|abbr=values}}
+| {{convert|182|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| colspan="3" | {{Color box|#edeeec|border=silver}} {{Color box|#eba8b3|border=silver}} {{Color box|#c3bdad|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#eba8b3|border=silver}} {{Color box|#b0c1d3|border=silver}} {{Color box|#c3bdad|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#eba8b3|border=silver}} {{Color box|#c3bdad|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#c3bdad|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="4" | Display
+! Size
+| {{convert|4.7|in|mm|abbr=on}}
+| {{convert|5.2|in|mm|abbr=on}}
+| {{convert|5.5|in|mm|abbr=on}}
+| {{convert|5.7|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.0|in|mm|abbr=on}}
+|-
+! Resolution
+| 720 x 1280
+| colspan="5" | 1080 x 1920
+|-
+! Refresh Rate
+| colspan="6" | 60&nbsp;Hz
+|-
+! Type
+| colspan="6" | Super AMOLED
+|-
+! colspan="2" | Front camera
+| colspan="3" | 5 MP
+| colspan="3" | 8 MP
+|-
+! colspan="2" | Rear cameras
+| colspan="3" | 13 MP
+| 16 MP
+| 13 MP
+| 16 MP
+|-
+! colspan="2" | RAM
+| 1.5 GB
+| 2 GB
+| colpspan="2" | 3 GB
+| 4 GB
+| 3 GB
+| 4 GB
+|-
+! colspan="2" | Storage
+| colspan="3" | 16 GB
+| colspan="3" | 32 GB
+|-
+!colspan="2"|Processor
+|{{small|Samsung}}<br>Exynos 7578
+|colspan="2"|{{small|Qualcomm}}<br>Snapdragon 615<br>{{small|Samsung}}<br>Exynos 7580
+|{{small|Samsung}}<br>Exynos 5420 Octa
+|colspan="2"|{{small|Qualcomm}}<br>Snapdragon 652
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 2300
+| 2900
+| colspan="2" | 3300
+| 4000
+| 5000
+|-
+! Replaceable
+| colspan="6" {{no}}
+|-
+! Fast Charging
+| {{no}}
+| colspan="2" | 18W
+| colspan="2" {{no}}
+| 18W
+|-
+! colspan="2" | NFC
+| colspan="6" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="6" {{no}}
+|}
+</div>
+
+===Galaxy A (2017)===
+{{main|2017 edition of the Samsung Galaxy A series}}
+In January 2017, [[Samsung]] unveiled the third generation of the Galaxy A series. Newly improved features include 16-megapixel front and back cameras, an [[Exynos|Exynos 7 Octa]] 7880 SoC, a 3D glass display (similar to[[Samsung Galaxy S6| Galaxy S6 Edge+]], [[Galaxy Note 5]] and [[Samsung Galaxy S7|Galaxy S7]]), [[barometer]] and [[gyroscope]] sensors and [[IP68]] [[IP Code|certification]] for water and dust resistance as well as support for the [[Samsung Gear 360|Gear 360 (2017)]] camera. The new design of the series are similar to the [[Galaxy S7]] and the [[Galaxy S7 Edge|S7 Edge]], released in March 2016.<ref>{{cite web|url=http://www.gadgets360.com/mobiles/news/samsung-galaxy-a-2017-series-launch-set-for-january-5-fresh-renders-spotted-1642987|title=Samsung Galaxy A 2017 Series Set to Launch on January 5|work=Gadgets 360 |date=29 December 2016 }}</ref><ref>{{cite web|url=https://news.samsung.com/global/samsung-introduces-stylish-powerful-and-practical-galaxy-a-2017-with-enhanced-camera|title=Samsung Introduces Stylish, Powerful and Practical Galaxy A (2017) with Enhanced Camera|website=news.samsung.com|access-date=3 January 2017|archive-date=29 July 2017|archive-url=https://web.archive.org/web/20170729004902/https://news.samsung.com/global/samsung-introduces-stylish-powerful-and-practical-galaxy-a-2017-with-enhanced-camera|url-status=live}}</ref> The series comprises three models. This was the last Galaxy A series to use the [[TouchWiz]] user interface, before being superseded by [[Samsung Experience]] and [[One UI]] in later models. This is the oldest series to officially receive an update to [[One UI]] after a variant of this series' Galaxy A7 made for [[SK Telecom]] was updated in September 2019.<ref>{{Cite web |date=2019-09-27 |title=[ROM] [9] [OneUI] Korea's rom for A5{{!}}7 2017 |url=https://xdaforums.com/t/rom-9-oneui-koreas-rom-for-a5-7-2017.3973889/ |access-date=2026-04-10 |website=XDA Forums |language=en-US}}</ref><ref>{{Cite web |title=Notify Update |url=https://doc.samsungmobile.com/SM-A720S/SKC/doc.html |access-date=2026-04-10 |website=doc.samsungmobile.com}}</ref>
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A3 (2017)|A3]]<ref>{{Cite web|title=Samsung Galaxy A3 (2017) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a3_(2017)-8336.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=11 September 2016|archive-url=https://web.archive.org/web/20160911225338/https://www.gsmarena.com/samsung_galaxy_a3_(2017)-8336.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A5 (2017)|A5]]<ref>{{Cite web|title=Samsung Galaxy A5 (2017) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a5_(2017)-8494.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=26 October 2022|archive-url=https://web.archive.org/web/20221026171541/https://www.gsmarena.com/samsung_galaxy_a5_(2017)-8494.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A7 (2017)|A7]]<ref>{{Cite web|title=Samsung Galaxy A7 (2017) - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a7_(2017)-8335.php|access-date=27 May 2021|website=www.gsmarena.com|archive-date=28 October 2022|archive-url=https://web.archive.org/web/20221028050330/https://www.gsmarena.com/samsung_galaxy_a7_(2017)-8335.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="3" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| colspan="3" rowspan="2" | January 2017
+|-
+! Released
+|-
+! rowspan="2" | OS
+! Initial
+| colspan="3" | [[TouchWiz]] Grace UX<br>{{small|[[Android Marshmallow|Android 6.0.1]]}}
+|-
+! Latest
+| colspan="3" | [[Samsung Experience|Experience]] 9.0<br>{{small|[[Android Oreo|Android 8.0]]}}<ref>The global variant of the Galaxy A7 (2017) [SM-A720F] officially concluded its software lifecycle with Android 8.0 (Oreo). It did not receive the official Android 9 (Pie) or One UI update.</ref>
+|-
+! rowspan="3" | Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|135.4|mm|in|abbr=values}}
+| {{convert|146.1|mm|in|abbr=values}}
+| {{convert|156.8|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|66.2|mm|in|abbr=values}}
+| {{convert|71.4|mm|in|abbr=values}}
+| {{convert|77.6|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="3" | {{convert|7.9|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+| {{convert|138|g|lb|abbr=values}}
+| {{convert|157|g|lb|abbr=values}}
+| {{convert|186|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| colspan="3" | {{Color box|#eba8b3|border=silver}} {{Color box|#b0c1d3|border=silver}} {{Color box|#c3bdad|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="4" | Display
+! Size
+| {{convert|4.7|in|mm|abbr=on}}
+| {{convert|5.2|in|mm|abbr=on}}
+| {{convert|5.7|in|mm|abbr=on}}
+|-
+! Resolution
+| 720 x 1280
+| colspan="2" | 1080 x 1920
+|-
+! Refresh Rate
+| colspan="3" | 60&nbsp;Hz
+|-
+! Type
+| colspan="3" | Super AMOLED
+|-
+! colspan="2" | Front camera
+| 8 MP
+| colspan="2" rowspan="2" | 16 MP
+|-
+! colspan="2" | Rear cameras
+| 13 MP
+|-
+! colspan="2" | RAM
+| 2 GB
+| colspan="2" | 3 GB
+|-
+! colspan="2" | Storage
+| 16 GB
+| colspan="2" | 32 GB<br>64 GB
+|-
+! colspan="2" | Processor
+| {{small|Samsung}}<br>Exynos 7870 Octa
+| colspan="2" | {{small|Samsung}}<br>Exynos 7880 Octa
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 2350
+| 3000
+| 3600
+|-
+! Replaceable
+| colspan="3" {{no}}
+|-
+! Fast Charging
+| {{no}}
+| colspan="2" | 18W
+|-
+! colspan="2" | NFC
+| colspan="3" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="3" | IP68
+|}
+</div>
+
+===Galaxy A (2018)===
+Samsung introduced the 4th generation Galaxy A series in December 2017 with the A8 and A8+, followed by other variants throughout 2018, including the A6, A6+, A7, and A9. This marked a major expansion for the lineup and introduces many high-end features for the first time in the Galaxy A series, including multi-lens camera, Infinity Display, Adaptive Fast Charging (up to 18W), IP68 certification, and revamped design. The Galaxy A9 was the world's first smartphone equipped with a quad-camera setup. It was the first generation of Galaxy A devices that launched with the [[Samsung Experience|Samsung Experience UI]] derived from the [[Samsung Galaxy S9|Galaxy S9 series]] and [[Samsung Galaxy Note 9|Galaxy Note 9]].
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A6 / A6+ (2018)|A6]]
+! style="min-width: 8em" | [[Samsung Galaxy A6 / A6+ (2018)|A6+]]
+! style="min-width: 8em" | [[Samsung Galaxy A6s|A6s]]
+! style="min-width: 8em" | [[Samsung Galaxy A7 (2018)|A7]]
+! style="min-width: 8em" | [[Samsung Galaxy A8 (2018)|A8]]
+! style="min-width: 8em" | [[Samsung Galaxy A8 (2018)|A8+]]
+! style="min-width: 8em" | [[Samsung Galaxy A8 Star|A8 Star]]
+! style="min-width: 8em" | [[Samsung Galaxy A8s|A8s]]
+! style="min-width: 8em" | [[Samsung Galaxy A9 (2018)|A9]]
+|-
+! colspan="2" | Support status
+| colspan="9" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| colspan="2" | May 2018
+| October 2018
+| September 2018
+| colspan="2" | December 2017
+| rowspan="2" | June 2018
+| rowspan="2" | December 2018
+| October 2018
+|-
+! Released
+| September 2018
+| colspan="2" | May 2018
+| October 2018
+| colspan="2" | January 2018
+| November 2018
+|-
+!rowspan="2"|OS
+!Initial
+|colspan="4"|[[Samsung Experience|Experience]] 9.0<br>{{small|[[Android Oreo|Android 8.0]]}}
+|colspan="2"|Experience 8.5<br>{{small|[[Android Nougat|Android 7.1.1]]}}
+|Experience 9.0<br>{{small|Android 8.0}}
+|Experience 9.5<br>{{small|Android 8.1}}
+|Experience 9.0<br>{{small|Android 8.0}}
+|-
+!Latest
+|colspan="2"|[[One UI]] 2.0<br>{{small|[[Android 10]]}}
+|Experience 9.0<br>{{small|Android 8}}
+|One UI 2.0<br>{{small|Android 10}}
+|colspan="2"|One UI 1.0<br>{{small|Android 9}}
+|colspan="3"|One UI 2.0<br>{{small|Android 10}}
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|149.9|mm|in|abbr=values}}
+| {{convert|160.2|mm|in|abbr=values}}
+| {{convert|156.3|mm|in|abbr=values}}
+| {{convert|159.8|mm|in|abbr=values}}
+| {{convert|149.2|mm|in|abbr=values}}
+| {{convert|159.9|mm|in|abbr=values}}
+| {{convert|162.4|mm|in|abbr=values}}
+| {{convert|158.4|mm|in|abbr=values}}
+| {{convert|162.5|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|70.8|mm|in|abbr=values}}
+| {{convert|75.7|mm|in|abbr=values}}
+| {{convert|76.5|mm|in|abbr=values}}
+| {{convert|76.8|mm|in|abbr=values}}
+| {{convert|70.6|mm|in|abbr=values}}
+| {{convert|75.7|mm|in|abbr=values}}
+| {{convert|77.0|mm|in|abbr=values}}
+| {{convert|74.9|mm|in|abbr=values}}
+| {{convert|77.0|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|7.7|mm|in|abbr=values}}
+| {{convert|7.9|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|7.5|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|8.3|mm|in|abbr=values}}
+| {{convert|7.6|mm|in|abbr=values}}
+| {{convert|7.4|mm|in|abbr=values}}
+| {{convert|7.8|mm|in|abbr=values}}
+|-
+!colspan="2"|Weight<br>{{small|g (lb)}}
+| {{convert|162|g|lb|abbr=values}}
+| {{convert|186|g|lb|abbr=values}}
+| {{convert|183|g|lb|abbr=values}}
+| {{convert|168|g|lb|abbr=values}}
+| {{convert|172|g|lb|abbr=values}}
+|colspan="2"|{{convert|191|g|lb|abbr=values}}
+| {{convert|173|g|lb|abbr=values}}
+| {{convert|183|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| colspan="2" | {{Color box|#254576|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#ad8f73|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#b86ead|border=silver}} {{Color box|#46c3df|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#b86ead|border=silver}} {{Color box|#46c3df|border=silver}} {{Color box|#ad8f73|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#474749|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#ad8f73|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#b86ead|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#eba8b3|border=silver}} {{Color box|#46c3df|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#474749|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#ee788c|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| {{convert|5.6|in|mm|abbr=on}}
+| colspan="3" | {{convert|6.0|in|mm|abbr=on}}
+| {{convert|5.6|in|mm|abbr=on}}
+| {{convert|6.0|in|mm|abbr=on}}
+| {{convert|6.3|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.3|in|mm|abbr=on}}
+|-
+! Resolution
+| 720 x 1480
+| 1080 x 2220
+| 1080 x 2160
+| colspan="4" | 1080 x 2220
+| 1080 x 2340
+| 1080 x 2220
+|-
+! Refresh Rate
+| colspan="9" | 60&nbsp;Hz
+|-
+! Type
+| colspan="7" | Super AMOLED
+| PLS LCD
+| Super AMOLED
+|-
+! Camera cutout
+| colspan="7" {{n/a}}
+| Infinity-O
+| {{n/a}}
+|-
+! colspan="2" | Front camera
+| 16 MP
+| 24 MP
+| rowspan="2" | 12 MP
+| rowspan="2" | 24 MP
+| colspan="2" | 16 MP + 8 MP
+| colspan="3" | 24 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| colspan="2" | 16 MP
+| colspan="2" | 16 MP
+| 24 MP + 16 MP
+| colspan="2" | 24 MP
+|-
+! Ultrawide
+| colspan="3" {{n/a}}
+| 8 MP
+| colspan="4" {{n/a}}
+| 8 MP
+|-
+! Depth
+| {{n/a}}
+| colspan="3" | 5 MP
+| colspan="3" {{n/a}}
+| colspan="2" | 5 MP
+|-
+! Telephoto
+| colspan="7" {{n/a}}
+| colspan="2" | 10 MP
+|-
+!colspan="2"|RAM
+|colspan="2"|3 GB<br>4 GB
+|6 GB
+|4 GB<br>6 GB
+|4 GB
+|colspan="2"|4 GB<br>6 GB
+|colspan="2"|6 GB<br>8 GB
+|-
+!colspan="2"|Storage
+|colspan="2"|32 GB<br>64 GB
+|colspan="2"|64 GB<br>128 GB
+|colsapn="2"|32 GB<br>64 GB
+|colspan="2"|64 GB
+|128 GB
+|64 GB<br>128 GB
+|-
+! colspan="2" | Processor
+| {{small|Samsung}}<br />Exynos 7870 Octa
+| {{small|Qualcomm}}<br />Snapdragon 450
+| {{small|Qualcomm}}<br />Snapdragon 660
+|colspan="3"|{{small|Samsung}}<br>Exynos 7885 Octa
+| {{small|Qualcomm}}<br />Snapdragon 660
+| {{small|Qualcomm}}<br />Snapdragon 710
+| {{small|Qualcomm}}<br />Snapdragon 660
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 3000
+| 3500
+| colspan="2" | 3300
+| 3000
+| 3500
+| 3700
+| 3400
+| 3800
+|-
+! Replaceable
+| colspan="9" {{no}}
+|-
+! Fast Charging
+| colspan="4" {{no}}
+| colspan="2" | 18W
+| 15W
+| colspan="2" | 18W
+|-
+! colspan="2" | Wi-Fi
+| colspan="2" | [[802.11]] [[802.11a|a]]/[[802.11b|b]]/[[802.11g|g]]/[[802.11n|n]]
+| colspan="7" | [[802.11]] [[802.11a|a]]/[[802.11b|b]]/[[802.11g|g]]/[[802.11n|n]]/[[802.11ac|ac]]
+|-
+! colspan="2" | NFC
+| colspan="2" {{yes}}
+| {{no}}
+| colspan="6" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="4" {{no}}
+| colspan="2" | IP68
+| colspan="3" {{no}}
+|}
+</div>
+
+===Galaxy Ax0===
+Samsung introduced the 5th generation Galaxy A series in February 2019, alongside the online-exclusive [[Samsung Galaxy M series|Galaxy M series]]. This marked the complete refresh of the Galaxy A series, as the Galaxy J series was merged into the former.<ref>{{Cite web |last=Nistor |first=Codrut |date=2019-04-08 |title=Samsung confirms: Galaxy J is now Galaxy A |url=https://www.notebookcheck.net/Samsung-confirms-Galaxy-J-is-now-Galaxy-A.415991.0.html |access-date=2026-05-27 |website=Notebookcheck |language=en}}</ref> The series comprises the most numerous models of the Galaxy A series, with nineteen models. Key highlights in this generation include:
+* Device names now uses the new two-digit nomenclature first introduced in the [[Samsung Galaxy M series|Galaxy M10, M20, M30]] and [[Samsung Galaxy S10|S10]]
+* waterdrop (Infinity-U or Infinity-V) notch display (also debuted in the Galaxy M series)
+* higher battery capacities (above 4000mAh) with charging speeds of up to 25W
+* newer SoCs and higher memory capacity
+* return of the video stabilization feature (after it was removed from the Galaxy A 2017 series)<ref>{{Cite web|url=https://www.phonearena.com/reviews/Samsung-Galaxy-A50-and-Galaxy-A30-Review_id4633#Camera|title=Samsung Galaxy A30 and Galaxy A50 review|website=phonearena.com|date=5 June 2020|access-date=12 May 2019|archive-date=10 March 2023|archive-url=https://web.archive.org/web/20230310053104/https://www.phonearena.com/reviews/Samsung-Galaxy-A50-and-Galaxy-A30-Review_id4633#Camera|url-status=live}}</ref>
+* the A90 being the only phone in the A series to feature DeX, and the first phone in the A series to have extended software support (3 OS upgrades and 4 years of security updates)<ref name="os-upgrade-extending">{{Cite web|title=Samsung Raises the Bar for Mobile Experience Innovation Committing to Three Generations of Android OS Upgrades|url=https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|date=31 December 2020|access-date=10 May 2021|website=news.samsung.com|language=en|archive-date=1 May 2022|archive-url=https://web.archive.org/web/20220501221909/https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|url-status=live}}</ref>
+* the A80 being the only phone by Samsung to feature a completely bezel-less infinity display
+
+Only the [[Samsung Galaxy A2 Core|Galaxy A2 Core]] is equipped with a [[microUSB]] connector. All others replaced this port with [[USB-C]].
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A2 Core|A2 Core]]<ref>{{Cite web|url=https://www.samsung.com/in/smartphones/galaxy-a2-core-a260g-1gb/SM-A260GZBGINS/|title=Galaxy A2 Core – Price, Reviews & Specs|website=Samsung India|language=en|access-date=26 March 2020|archive-date=25 April 2020|archive-url=https://web.archive.org/web/20200425094027/https://www.samsung.com/in/smartphones/galaxy-a2-core-a260g-1gb/SM-A260GZBGINS/|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A10e|A10e]]
+! style="min-width: 8em" | [[Samsung Galaxy A10|A10]]<ref name="a">{{Cite web|url=https://www.techradar.com/news/samsung-galaxy-a10-galaxy-a30-and-galaxy-a50-launched-in-india-starting-at-rs-8490|title=Samsung Galaxy A10, Galaxy A30 and Galaxy A50 launched in India starting at Rs 8,490|last=Chauhan|first=Siddarth|date=28 February 2019|work=[[TechRadar]]|access-date=19 March 2019|archive-date=24 October 2019|archive-url=https://web.archive.org/web/20191024202136/https://www.techradar.com/news/samsung-galaxy-a10-galaxy-a30-and-galaxy-a50-launched-in-india-starting-at-rs-8490|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A10s|A10s]]
+! style="min-width: 8em" | [[Samsung Galaxy A20e|A20e]]<ref>{{Cite web|url=https://www.sammobile.com/2019/04/10/galaxy-a20e-launched-5-8-inch-super-amoled-display/|title=Galaxy A20e launched with a 5.8-inch TFT display|last=Adhikari|first=Sumit|date=10 April 2019|website=SamMobile|access-date=10 April 2019|archive-date=10 March 2023|archive-url=https://web.archive.org/web/20230310053104/https://www.sammobile.com/2019/04/10/galaxy-a20e-launched-5-8-inch-super-amoled-display/|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A20|A20]]<ref>{{Cite web|url=https://www.xda-developers.com/samsung-galaxy-a20-infinity-v-exynos-7884-launch-russia/|title=Samsung Galaxy A20 with 6.4" Infinity-V display and Exynos 7884 launched in Russia|last=Siddiqui|first=Aamir|date=19 March 2019|website=xdadevelopers|access-date=19 March 2019|archive-date=10 March 2023|archive-url=https://web.archive.org/web/20230310053108/https://www.xda-developers.com/samsung-galaxy-a20-infinity-v-exynos-7884-launch-russia/|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A20|A20]]<ref>{{Cite web|url=https://www.galaxymobile.jp/galaxy-a20/|title=Galaxy A20|website=Galaxy Mobile Japan|access-date=13 October 2019|archive-date=16 February 2023|archive-url=https://web.archive.org/web/20230216142857/https://www.galaxymobile.jp/galaxy-a20/|url-status=live}}</ref><br />{{small|Japan}}
+! style="min-width: 8em" | [[Samsung Galaxy A20s|A20s]]
+! style="min-width: 8em" | [[Samsung Galaxy A30|A30]]<ref name="a" />
+! style="min-width: 8em" | [[Samsung Galaxy A30|A30]]<br />{{small|Japan}}
+! style="min-width: 8em" | [[Samsung Galaxy A30s|A30s]]
+! style="min-width: 8em" | [[Samsung Galaxy A40|A40]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a40_arrives_in_europe_with_25_mp_selfie_camera-news-36099.php|title=Samsung Galaxy A40 arrives in Europe with 25 MP selfie camera|date=19 March 2019|website=gsmArena|access-date=19 March 2019|archive-date=20 March 2019|archive-url=https://web.archive.org/web/20190320085516/https://www.gsmarena.com/samsung_galaxy_a40_arrives_in_europe_with_25_mp_selfie_camera-news-36099.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A50|A50]]<ref name="a" />
+! style="min-width: 8em" | [[Samsung Galaxy A50s|A50s]]
+! style="min-width: 8em" | [[Samsung Galaxy M40|A60]]<ref name="b">{{Cite web|date=17 April 2019|title=Samsung announces Galaxy A60 with punch hole display and Galaxy A40s|url=https://www.gsmarena.com/samsung_announces_galaxy_a60_a40s_in_china-news-36610.php|access-date=17 April 2019|website=gsmArena|archive-date=17 April 2019|archive-url=https://web.archive.org/web/20190417134405/https://www.gsmarena.com/samsung_announces_galaxy_a60_a40s_in_china-news-36610.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A70|A70]]<ref>{{Cite web|url=https://www.engadget.com/2019/03/26/samsung-galaxy-s70-infinity-u/|title=Samsung's Galaxy A70 has a huge display and 32-megapixel selfie camera|last=Dent|first=Steve|date=26 March 2019|work=[[Engadget]]|access-date=26 March 2019}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A70s|A70s]]
+! style="min-width: 8em" | [[Samsung Galaxy A80|A80]]
+! style="min-width: 8em" | [[Samsung Galaxy A90 5G|A90 5G]]<ref>{{Cite web|url=https://www.theverge.com/2019/9/2/20845445/samsung-galaxy-a90-5g-announced-specs|title=Samsung's Galaxy A90 5G is a mid-range phone with next-gen speeds|last=Byford|first=Sam|date=2 September 2019|work=[[The Verge]]|access-date=3 September 2019|archive-date=3 September 2019|archive-url=https://web.archive.org/web/20190903063019/https://www.theverge.com/2019/9/2/20845445/samsung-galaxy-a90-5g-announced-specs|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="19" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| rowspan="2" | April 2019
+| July 2019
+| 28 February 2019
+| 12 August 2019
+| 10 April 2019
+| 19 March 2019
+| {{unknown}}
+| 24 September 2019
+| 25 February 2019
+| {{unknown}}
+| 22 August 2019
+| 19 March 2019
+| 25 February 2019
+| 22 August 2019
+| April 2019
+| 26 March 2019
+| rowspan="2" | September 2019
+| 10 April 2019
+| rowspan="2" | September 2019
+|-
+! Released
+| August 2019
+| 19 March 2019
+| 27 August 2019
+| May 2019
+| 5 April 2019
+| {{unknown}}
+| 5 October 2019
+| March 2019
+| {{unknown}}
+| 11 September 2019
+| April 2019
+| 18 March 2019
+| September 2019
+| June 2019
+| 1 May 2019
+| May 2019
+|-
+! rowspan="3" | OS
+! Initial
+| [[Samsung Experience|Experience 9.0]]<br>{{small|[[Android 8]] [[Android Go|Go]]}}
+| colspan="2" | [[One UI|One UI 1.1]]<br>{{small|[[Android 9]]}}
+| One UI Core 1.1<br>{{small|Android 9}}
+| colspan="3" | One UI 1.1<br>{{small|Android 9}}
+| One UI Core 1.1<br>{{small|Android 9}}
+| colspan="2" | One UI 1.1<br>{{small|Android 9}}
+| One UI 1.5<br>{{small|Android 9}}
+| colspan="2" | One UI 1.1<br>{{small|Android 9}}
+| One UI 1.5<br>{{small|Android 9}}
+| colspan="4" | One UI 1.1<br>{{small|Android 9}}
+| One UI 1.5<br>{{small|Android 9}}
+|-
+! Latest
+| Experience 9.5<br>{{small|Android 8.1 Go}}
+| colspan="2" | One UI 3.1<br>{{small|[[Android 11]]}}
+| One UI Core 3.1<br>{{small|Android 11}}
+| colspan="3" | One UI 3.1<br>{{small|Android 11}}
+| One UI Core 3.1<br>{{small|Android 11}}
+| colspan="10" | One UI 3.1<br>{{small|Android 11}}
+| One UI 4.1<br>{{small|[[Android 12]]}}
+|-
+! Support
+| colspan="1" {{n/a}}
+| colspan="17" | 2 major Android updates
+| 3 major Android updates
+|-
+! rowspan="3" | Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|141.6|mm|in|abbr=values}}
+| {{convert|147.3|mm|in|abbr=values}}
+| {{convert|155.6|mm|in|abbr=values}}
+| {{convert|156.9|mm|in|abbr=values}}
+| {{convert|147.4|mm|in|abbr=values}}
+| {{convert|158.4|mm|in|abbr=values}}
+| {{convert|150.0|mm|in|abbr=values}}
+| {{convert|163.3|mm|in|abbr=values}}
+| {{convert|158.5|mm|in|abbr=values}}
+| {{convert|160.0|mm|in|abbr=values}}
+| {{convert|158.5|mm|in|abbr=values}}
+| {{convert|144.4|mm|in|abbr=values}}
+| colspan="2" | {{convert|158.5|mm|in|abbr=values}}
+| {{convert|155.3|mm|in|abbr=values}}
+| colspan="2" | {{convert|164.3|mm|in|abbr=values}}
+| {{convert|165.2|mm|in|abbr=values}}
+| {{convert|164.8|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|71.0|mm|in|abbr=values}}
+| {{convert|69.6|mm|in|abbr=values}}
+| {{convert|75.6|mm|in|abbr=values}}
+| {{convert|75.8|mm|in|abbr=values}}
+| {{convert|69.7|mm|in|abbr=values}}
+| {{convert|74.7|mm|in|abbr=values}}
+| {{convert|71.0|mm|in|abbr=values}}
+| {{convert|77.5|mm|in|abbr=values}}
+| {{convert|74.7|mm|in|abbr=values}}
+| {{convert|75.0|mm|in|abbr=values}}
+| {{convert|74.7|mm|in|abbr=values}}
+| {{convert|69.2|mm|in|abbr=values}}
+| {{convert|74.7|mm|in|abbr=values}}
+| {{convert|74.5|mm|in|abbr=values}}
+| {{convert|73.9|mm|in|abbr=values}}
+|colspan="2"|{{convert|76.7|mm|in|abbr=values}}
+| {{convert|76.5|mm|in|abbr=values}}
+| {{convert|76.4|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|9.1|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|7.9|mm|in|abbr=values}}
+| {{convert|7.8|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|7.8|mm|in|abbr=values}}
+| {{convert|8.1|mm|in|abbr=values}}
+| {{convert|8.0|mm|in|abbr=values}}
+| {{convert|7.7|mm|in|abbr=values}}
+| {{convert|8.0|mm|in|abbr=values}}
+| {{convert|7.8|mm|in|abbr=values}}
+| {{convert|7.9|mm|in|abbr=values}}
+|colspan="2"|{{convert|7.7|mm|in|abbr=values}}
+|colspan="3"|{{convert|7.9|mm|in|abbr=values}}
+| {{convert|9.3|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+| {{convert|142|g|lb|abbr=values}}
+| {{convert|141|g|lb|abbr=values}}
+| colspan="2" | {{convert|168|g|lb|abbr=values}}
+| {{convert|141|g|lb|abbr=values}}
+| {{convert|169|g|lb|abbr=values}}
+| {{convert|151|g|lb|abbr=values}}
+| {{convert|183|g|lb|abbr=values}}
+| {{convert|165|g|lb|abbr=values}}
+| {{convert|176|g|lb|abbr=values}}
+| {{convert|166|g|lb|abbr=values}}
+| {{convert|140|g|lb|abbr=values}}
+| {{convert|166|g|lb|abbr=values}}
+| {{convert|169|g|lb|abbr=values}}
+| {{convert|168|g|lb|abbr=values}}
+| {{convert|183|g|lb|abbr=values}}
+| {{convert|187|g|lb|abbr=values}}
+| {{convert|220|g|lb|abbr=values}}
+| {{convert|206|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#ad8f73|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#161824|border=silver}}
+| {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#ad8f73|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#3b585a|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#e86a51|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#b81a29|border=silver}} {{Color box|#e86a51|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#ad8f73|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#3b585a|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#1f7cc1|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#bbb9bc|border=silver}} {{Color box|#241264|border=silver}} {{Color box|#1f717e|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#bbb9bc|border=silver}} {{Color box|#e86a51|border=silver}} {{Color box|#469adf|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#bbb9bc|border=silver}} {{Color box|#e86a51|border=silver}} {{Color box|#1f7cc1|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#bbb9bc|border=silver}} {{Color box|#241264|border=silver}} {{Color box|#1f717e|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#febe90|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#469adf|border=silver}} {{Color box|#e86a51|border=silver}}  {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#e86a51|border=silver}} {{Color box|#469adf|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#bbb9bc|border=silver}} {{Color box|#ad8f73|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| {{convert|5.0|in|mm|abbr=on}}
+| {{convert|5.8|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.2|in|mm|abbr=on}}
+| {{convert|5.8|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|5.8|in|mm|abbr=on}}
+| {{convert|6.5|in|mm|abbr=on}}
+| colspan="3" | {{convert|6.4|in|mm|abbr=on}}
+| {{convert|5.9|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.3|in|mm|abbr=on}}
+| colspan="4" | {{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+| 540 x 960
+| 720 x 1560
+| colspan="2" | 720 x 1520
+| colspan="4" | 720 x 1560
+| colspan="2" | 1080 x 2340
+| 720 x 1560
+| 1080 x 2280
+| colspan="3" | 1080 x 2340
+| colspan="4" | 1080 x 2400
+|-
+! Refresh Rate
+| colspan="19" | 60&nbsp;Hz
+|-
+! Type
+| colspan="4" | IPS LCD
+| PLS TFT
+| Super AMOLED
+| colspan="2" | IPS LCD
+| colspan="6" | Super AMOLED
+| PLS TFT LCD
+| colspan="4" | Super AMOLED
+|-
+! Camera cutout
+| {{n/a}}
+| colspan="7" | Infinity-V
+| colspan="2" | Infinity-U
+| Infinity-V
+| colspan="3" | Infinity-U
+| Infinity-O
+| colspan="2" | Infinity-U
+| New Infinity
+| Infinity-U
+|-
+! colspan="2" | Front camera
+| rowspan="2" | 5 MP
+| 5 MP or 2 MP
+| 5 MP
+| colspan="3" | 8 MP
+| 5 MP or 2 MP
+| 8 MP
+| rowspan="2" | 16 MP
+| 8 MP
+| 16 MP
+| colspan="2" | 25 MP
+| colspan="4" | 32 MP
+| Back Camera
+| 32 MP
+|-
+! rowspan="3" | Rear cameras
+! Wide
+| 8 MP or 5 MP
+| colspan="3" | 13 MP
+| 13 MP or 5 MP
+| 8 MP
+| 13 MP
+| 13 MP
+| 25 MP
+| 16 MP
+| 25 MP
+| 48 MP
+| colspan="2" | 32 MP
+| 64 MP
+| colspan="2" | 48 MP
+|-
+! Ultrawide
+| colspan="4" {{n/a}}
+| colspan="3" | 5 MP
+| 8 MP
+| colspan="2" | 5 MP
+| 8 MP
+| 5 MP
+| colspan="7" | 8 MP
+|-
+! Depth
+| colspan="3" {{n/a}}
+| 2 MP
+| colspan="3" {{n/a}}
+| 5 MP
+| colspan="2" {{n/a}}
+| 5 MP
+| {{n/a}}
+| colspan="5" | 5 MP
+| {{n/a}}
+| 5 MP
+|-
+! colspan="2" | RAM
+| 1 GB
+| colspan="2" | 2 GB
+| 2 GB<br>3 GB
+| colspan="3" | 3 GB
+| colspan="4" | 3 GB<br>4 GB
+| 4 GB
+| colspan="2" | 4 GB<br>6 GB
+| 6 GB
+| colspan="2" | 6 GB<br>8 GB
+| 8 GB
+| 6 GB<br>8 GB
+|-
+! colspan="2" | Storage
+| 8 GB<br>16 GB
+| colspan="6" | 32 GB
+| colspan="3" | 32 GB<br>64 GB
+| 32 GB<br>64 GB<br>128 GB
+| 64 GB
+| colspan="3" | 64 GB<br>128 GB
+| colspan="4" | 128 GB
+|-
+! colspan="2" | Processor
+| {{small|Samsung}}<br>Exynos 7870 Octa
+| colspan="2" | {{small|Samsung}}<br>Exynos 7884 Octa
+| {{small|Mediatek}}<br>MT6762 Helio P22
+| {{small|Samsung}}<br>Exynos 7884 Octa
+| {{small|Samsung}}<br>Exynos 7884 Octa<br>{{small|Samsung}}<br>Exynos 7904 Octa<ref>{{Cite web|url=https://www.tomsguide.com/reviews/samsung-galaxy-a20|title=Samsung Galaxy A20 Review|website=Tom's Guide|date=9 April 2021|access-date=18 November 2019|archive-date=21 August 2025|archive-url=https://web.archive.org/web/20250821140025/https://www.tomsguide.com/reviews/samsung-galaxy-a20|url-status=live}}</ref>
+| {{small|Samsung}}<br>Exynos 7884 Octa
+| {{small|Qualcomm}}<br>Snapdragon 450
+| colspan="4" | {{small|Samsung}}<br>Exynos 7904 Octa
+| {{small|Samsung}}<br>Exynos 9610 Octa
+| {{small|Samsung}}<br>Exynos 9611 Octa
+| colspan="3" | {{small|Qualcomm}}<br>Snapdragon 675
+| {{small|Qualcomm}}<br>Snapdragon 730
+| {{small|Qualcomm}}<br>Snapdragon 855
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 2600
+| 3000
+| 3400
+| 4000
+| 3000
+| 4000
+| 3000
+| colspan="2" | 4000
+| 3900
+| 4000
+| 3100
+| colspan="2" | 4000
+| 3500
+| colspan="2" | 4500
+| 3700
+| 4500
+|-
+! Replaceable
+| colspan="1" {{yes}}
+| colspan="18" {{no}}
+|-
+! Fast Charging
+| colspan="4" {{no}}
+| colspan="2" | 15 W
+| {{no}}
+| colspan="8" | 15 W
+| colspan="4" | 25 W
+|-
+! colspan="2" | NFC
+| colspan="4" {{no}}
+| colspan="3" {{yes}}
+| {{no}}
+| colspan="6" {{yes}}
+| {{no}}
+| colspan="4" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="6" {{no}}
+| IP68
+| colspan="2" {{no}}
+| IP68
+| colspan="9" {{no}}
+|}
+</div>
+
+===Galaxy Ax1===
+Samsung introduced the 6th generation Galaxy A series a few months after the release of mid-generation refresh of the 4th generation series (those with the "s" suffix), consisting of fourteen models. Key highlights in this generation include:
+* Extended software support for A5x and A7x series (3 OS upgrades and 4 years of security updates)<ref name="os-upgrade-extending" />
+* 5G models for the A5x and A7x series<ref>{{Cite web |date=2020-04-08 |title=Samsung Galaxy A51 5G and Galaxy A71 5G with FHD+ AMOLED Infinity-O Display, Exynos 980, quad rear cameras, 32MP front camera announced |url=https://www.fonearena.com/blog/309460/samsung-galaxy-a51-5g-galaxy-a71-5g-price-specifications.html |access-date=2026-05-27 |website=FoneArena}}</ref>
+* punch-hole (Infinity-O) display for the A5x and A7x series<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2019-12-12 |title=Galaxy A51 official with macro camera, Infinity-O display, Android 10 |url=https://www.sammobile.com/news/samsung-galaxy-a51-official-with-macro-camera-infinity-o-display-android-10/ |access-date=2026-05-27 |website=SamMobile |language=en-US}}</ref>
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A01 Core|A01 Core]]<ref>{{Cite web|title=Samsung Galaxy A01 Core quietly unveiled|url=https://www.gsmarena.com/samsung_galaxy_a01_core_quietly_unveiled_in_indonesia-news-44370.php|access-date=21 July 2020|website=GSMArena.com|language=en-US|archive-date=20 November 2020|archive-url=https://web.archive.org/web/20201120002718/https://www.gsmarena.com/samsung_galaxy_a01_core_quietly_unveiled_in_indonesia-news-44370.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A01|A01]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a01_quietly_unveiled_with_57_hd_screen_plenty_of_memory-news-40617.php|title=Samsung Galaxy A01 quietly unveiled with 5.7" HD screen|website=GSMArena|date=17 December 2019|access-date=17 December 2019|archive-date=17 December 2019|archive-url=https://web.archive.org/web/20191217170126/https://www.gsmarena.com/samsung_galaxy_a01_quietly_unveiled_with_57_hd_screen_plenty_of_memory-news-40617.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A11|A11]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a11_quietly_gets_official_with_entrylevel_specs_punchhole_display-news-42002.php|title=Samsung Galaxy A11 quietly announced with entry-level specs, punch-hole display|date=14 March 2020|website=GSMArena|access-date=14 March 2020|archive-date=18 March 2020|archive-url=https://web.archive.org/web/20200318060633/https://www.gsmarena.com/samsung_galaxy_a11_quietly_gets_official_with_entrylevel_specs_punchhole_display-news-42002.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A21|A21]]<ref>{{Cite web|title=Galaxy A21|url=https://www.galaxymobile.jp/galaxy-a21/|access-date=31 October 2020|website=Galaxy Mobile Japan|language=ja|archive-date=26 December 2022|archive-url=https://web.archive.org/web/20221226152133/https://www.galaxymobile.jp/galaxy-a21/|url-status=live}}</ref><br>{{small|Japan}}
+! style="min-width: 8em" | [[Samsung Galaxy A21|A21]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_unveils_galaxy_a71_5g_and_a21_as_the_2020_aseries_heads_to_the_us-news-42532.php|title=Samsung unveils Galaxy A71 5G and A21 as the 2020 A-series heads to the US|date=8 April 2020|website=GSMArena|access-date=11 April 2020|archive-date=10 April 2020|archive-url=https://web.archive.org/web/20200410181456/https://www.gsmarena.com/samsung_unveils_galaxy_a71_5g_and_a21_as_the_2020_aseries_heads_to_the_us-news-42532.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A21s|A21s]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a21s_now_official-news-43222.php|title=Samsung Galaxy A21s now official|date=15 May 2020|website=GSMArena|access-date=15 May 2020|archive-date=17 May 2020|archive-url=https://web.archive.org/web/20200517010816/https://www.gsmarena.com/samsung_galaxy_a21s_now_official-news-43222.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A31|A31]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a31_goes_official_with_48mp_quad_camera_5000mah_battery-news-42204.php|title=Samsung Galaxy A31 goes official with 48MP quad camera, 5,000mAh battery|date=24 March 2020|website=GSMArena|access-date=24 March 2020|archive-date=24 March 2020|archive-url=https://web.archive.org/web/20200324123936/https://www.gsmarena.com/samsung_galaxy_a31_goes_official_with_48mp_quad_camera_5000mah_battery-news-42204.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A41|A41]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a41_coming_in_june_gets_partially_revealed_in_japan-news-42101.php|title=Samsung Galaxy A41 announced with 6.1" OLED, vastly improved triple camera|date=19 March 2020|website=GSMArena|access-date=19 March 2020|archive-date=24 March 2020|archive-url=https://web.archive.org/web/20200324124004/https://www.gsmarena.com/samsung_galaxy_a41_coming_in_june_gets_partially_revealed_in_japan-news-42101.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A51|A51]]<ref name="DT">{{Cite web|url=https://www.digitaltrends.com/mobile/samsung-galaxy-a51-a71-news/|title=See Samsung's unusual new camera lens module outed on the Galaxy A51 and A71|last=Boxall|first=Andy|date=12 December 2019|work=[[Digital Trends]]|access-date=12 December 2019|archive-date=12 December 2019|archive-url=https://web.archive.org/web/20191212130131/https://www.digitaltrends.com/mobile/samsung-galaxy-a51-a71-news/|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A51|A51 5G]]<ref name="DT 2">{{Cite web|url=https://www.digitaltrends.com/mobile/samsung-galaxy-a-series-2020-us-availability/|title=Samsung's Galaxy A71 and A51 pack 5G, starting at just $500|last=de Looper|first=Christian|date=8 April 2020|work=[[Digital Trends]]|access-date=8 April 2020|archive-date=11 April 2020|archive-url=https://web.archive.org/web/20200411224001/https://www.digitaltrends.com/mobile/samsung-galaxy-a-series-2020-us-availability/|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A51|A51 5G UW]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a51_5g_uw_available_now_on_verizon_for_550-news-44737.php|title=Samsung Galaxy A51 5G UW available now on Verizon for $550|date=13 August 2020|website=GSMArena|access-date=13 August 2020|archive-date=1 October 2020|archive-url=https://web.archive.org/web/20201001135957/https://www.gsmarena.com/samsung_galaxy_a51_5g_uw_available_now_on_verizon_for_550-news-44737.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A71|A71]]<ref name="DT"/>
+! style="min-width: 8em" | [[Samsung Galaxy A71|A71 5G]]<ref name="DT 2"/>
+! style="min-width: 8em" | [[Samsung Galaxy A71|A71 5G UW]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a71_5g_uw_unveiled_for_verizon_with_mmwave_support-news-44148.php|title=Samsung Galaxy A71 5G UW unveiled for Verizon with mmWave support|website=GSMArena|date=7 July 2020|access-date=10 July 2020|archive-date=11 July 2020|archive-url=https://web.archive.org/web/20200711064626/https://www.gsmarena.com/samsung_galaxy_a71_5g_uw_unveiled_for_verizon_with_mmwave_support-news-44148.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="14" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| 21 July 2020
+| 17 December 2019
+| 13 March 2020
+| {{unknown}}
+| 8 April 2020
+| 15 May 2020
+| 24 March 2020
+| 18 March 2020
+| 12 December 2019
+| 8 April 2020
+|rowspan="2"|14 August 2020
+| 12 December 2019
+| 8 April 2020
+| 7 July 2020
+|-
+! Released
+| 6 August 2020
+| January 2020
+| 1 May 2020
+| {{unknown}}
+| 26 June 2020
+| 2 June 2020
+| 27 April 2020
+| 22 May 2020
+| 16 December 2019
+| 29 April 2020
+| 17 January 2020
+| 15 June 2020
+| 16 July 2020
+|-
+! rowspan="3" | OS
+! Initial
+| rowspan="2" | [[Android 10]] [[Android Go|Go]]
+| colspan="2" | [[One UI|One UI Core 2.0]]<br>{{small|Android 10}}
+| colspan="3" | One UI Core 2.1<br>{{small|Android 10}}
+| colspan="2" | One UI 2.1<br>{{small|Android 10}}
+| One UI 2.0<br>{{small|Android 10}}
+| colspan="2" | One UI 2.1<br>{{small|Android 10}}
+| One UI 2.0<br>{{small|Android 10}}
+| colspan="2" | One UI 2.1<br>{{small|Android 10}}
+|-
+! Latest
+| colspan="5" | One UI Core 4.1<br>{{small|[[Android 12]]}}
+| colspan="2" | One UI 4.1<br>{{small|Android 12}}
+| colspan="6" | One UI 5.1<br>{{small|[[Android 13]]}}
+|-
+! Support
+| colspan="1" {{n/a}}
+| colspan="7" | 2 major Android updates
+| colspan="6" | 3 major Android updates
+|-
+! rowspan="3" | Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|141.7|mm|in|abbr=values}}
+| {{convert|146.3|mm|in|abbr=values}}
+| {{convert|161.4|mm|in|abbr=values}}
+| {{convert|149.7|mm|in|abbr=values}}
+| {{convert|167.8|mm|in|abbr=values}}
+| {{convert|163.6|mm|in|abbr=values}}
+| {{convert|159.3|mm|in|abbr=values}}
+| {{convert|149.9|mm|in|abbr=values}}
+| {{convert|158.5|mm|in|abbr=values}}
+| {{convert|158.9|mm|in|abbr=values}}
+| {{convert|158.8|mm|in|abbr=values}}
+| {{convert|163.6|mm|in|abbr=values}}
+| {{convert|162.5|mm|in|abbr=values}}
+| {{convert|162.8|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|67.5|mm|in|abbr=values}}
+| {{convert|70.1|mm|in|abbr=values}}
+| {{convert|76.3|mm|in|abbr=values}}
+| {{convert|70.7|mm|in|abbr=values}}
+| {{convert|76.7|mm|in|abbr=values}}
+| {{convert|75.3|mm|in|abbr=values}}
+| {{convert|73.1|mm|in|abbr=values}}
+| {{convert|69.8|mm|in|abbr=values}}
+| colspan="2" | {{convert|73.6|mm|in|abbr=values}}
+| {{convert|73.4|mm|in|abbr=values}}
+| {{convert|76.0|mm|in|abbr=values}}
+| {{convert|75.5|mm|in|abbr=values}}
+| {{convert|75.7|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|8.6|mm|in|abbr=values}}
+| {{convert|8.3|mm|in|abbr=values}}
+| {{convert|8.0|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|8.1|mm|in|abbr=values}}
+| {{convert|8.9|mm|in|abbr=values}}
+| {{convert|8.6|mm|in|abbr=values}}
+| colspan="2" | {{convert|7.9|mm|in|abbr=values}}
+| {{convert|8.7|mm|in|abbr=values}}
+| {{convert|8.6|mm|in|abbr=values}}
+| {{convert|7.7|mm|in|abbr=values}}
+| {{convert|8.1|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+| {{convert|150|g|lb|abbr=values}}
+| {{convert|149|g|lb|abbr=values}}
+| {{convert|177|g|lb|abbr=values}}
+| {{convert|159|g|lb|abbr=values}}
+| {{convert|193|g|lb|abbr=values}}
+| {{convert|192|g|lb|abbr=values}}
+| {{convert|185|g|lb|abbr=values}}
+| {{convert|152|g|lb|abbr=values}}
+| {{convert|172|g|lb|abbr=values}}
+| {{convert|187|g|lb|abbr=values}}
+| {{convert|189|g|lb|abbr=values}}
+| {{convert|179|g|lb|abbr=values}}
+| {{convert|185|g|lb|abbr=values}}
+| {{convert|188|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| colspan="2" | {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#9aa9c7|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#161824|border=silver}}
+| colspan="3" | {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#e27386|border=silver}} {{Color box|#46c3df|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#e27386|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#254576|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#e27386|border=silver}} {{Color box|#46c3df|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#bbb9bc|border=silver}} {{Color box|#9aa9c7|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#161824|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| {{convert|5.3|in|mm|abbr=on}}
+| {{convert|5.7|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|5.8|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.5|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.1|in|mm|abbr=on}}
+| colspan="3" | {{convert|6.5|in|mm|abbr=on}}
+| colspan="3" | {{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+| 720 x 1480
+| colspan="3" | 720 x 1560
+| colspan="2" | 720 x 1600
+| colspan="8" | 1080 x 2400
+|-
+! Refresh Rate
+| colspan="14" | 60&nbsp;Hz
+|-
+! Type
+| colspan="4" | PLS TFT
+| IPS LCD
+| PLS TFT
+| colspan="8" | Super AMOLED
+|-
+! Camera cutout
+| Infinity
+| Infinity-V
+| Infinity-O
+| Infinity-V
+| colspan="2" | Infinity-O
+| colspan="2" | Infinity-U
+| colspan="6" | Infinity-O
+|-
+! colspan="2" | Front camera
+| colspan="2" | 5 MP
+| 8 MP
+| 5 MP
+| colspan="2" | 13 MP
+| 20 MP
+| 25 MP
+| colspan="6" | 32 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| 8 MP
+| colspan="3" | 13 MP
+| 16 MP
+| colspan="6" | 48 MP
+| colspan="3" | 64 MP
+|-
+! Ultrawide
+| colspan="2" {{n/a}}
+| 5 MP
+| {{n/a}}
+| colspan="4" | 8 MP
+| colspan="6" | 12 MP
+|-
+! Macro
+| colspan="4" {{n/a}}
+| colspan="2" | 2 MP
+| 5 MP
+| {{n/a}}
+| colspan="6" | 5 MP
+|-
+! Depth
+| {{n/a}}
+| colspan="2" | 2 MP
+| {{n/a}}
+| colspan="2" | 2 MP
+| colspan="8" | 5 MP
+|-
+! colspan="2" | RAM
+| 1 GB<br>2 GB
+| 2 GB
+| 2 GB<br>3 GB
+| colspan="2" | 3 GB
+| 3 GB<br>4 GB<br>6 GB
+| 4 GB<br>6 GB
+| 4 GB
+| 4 GB<br>6 GB<br>8 GB
+| 6 GB<br>8 GB
+| 6 GB
+| colspan="2" | 6 GB<br>8 GB
+| 6 GB
+|-
+! colspan="2" | Storage
+| colspan="2" | 16 GB<br>32 GB
+| 32 GB
+| 64 GB
+| 32 GB
+| 32 GB<br>64 GB<br>128 GB
+| 64 GB<br>128 GB
+| 64 GB
+| 64 GB<br>128 GB
+| colspan="5" | 128 GB
+|-
+! colspan="2" | Processor
+| {{small|MediaTek}}<br>MT6739WW
+| {{small|Qualcomm}}<br>Snapdragon 439
+| {{small|Qualcomm}}<br>Snapdragon 450
+| {{small|Samsung}}<br>Exynos 7884 Octa
+| {{small|MediaTek}}<br>Helio P35
+| {{small|Samsung}}<br>Exynos 850
+| colspan="2" | {{small|MediaTek}}<br>Helio P65
+| {{small|Samsung}}<br>Exynos 9611
+| {{small|Samsung}}<br>Exynos 980
+| {{small|Qualcomm}}<br>Snapdragon 765G
+| {{small|Qualcomm}}<br>Snapdragon 730
+| {{small|Samsung}}<br>Exynos 980
+| {{small|Qualcomm}}<br>Snapdragon 765G
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| colspan="2" | 3000
+| 4000
+| 3600
+| 4000
+| colspan="2" | 5000
+| 3500
+| 4000
+| colspan="5" | 4500
+|-
+! Replaceable
+| colspan="14" {{no}}
+|-
+! Fast Charging
+| colspan="2" {{no}}
+| colspan="3" | 15 W
+| colspan="7" | 15 W
+| colspan="2" | 25 W
+|-
+! colspan="2" | NFC
+| colspan="3" {{no}}
+| {{yes}}
+| colspan="2" {{no}}
+| colspan="8" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="3" {{no}}
+| IP68
+| colspan="3" {{no}}
+| IP68
+| {{no}}
+| IP68
+| colspan="4" {{no}}
+|}
+</div>
+
+===Galaxy Ax2===
+Samsung introduced the 7th generation Galaxy A series in September 2020 and consists of thirteen models. Key highlights in this generation include:
+* introduction of the 256 GB internal storage option for the A5x series<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2021-03-17 |title=Galaxy A52, A52 5G, and A72 now official with some fantastic features |url=https://www.sammobile.com/news/galaxy-a52-a52-5g-and-a72-official-with-some-fantastic-features/ |access-date=2026-05-27 |website=SamMobile |language=en-US}}</ref>
+* [[optical image stabilization|OIS]] on the A5x and A7x<ref>{{Cite web |last=Farooqui |first=Adnan |date=2021-09-03 |title=Entire 2022 Galaxy A series to get 'awesome camera' with OIS |url=https://www.sammobile.com/news/entire-2022-galaxy-a-series-awesome-camera-ois/ |access-date=2026-05-27 |website=SamMobile |language=en-US |quote=Some premium models from the 2021 series, like the Galaxy A52 and Galaxy A72, did feature OIS.}}</ref>
+* re-introduction of the IP rating for the A5x and A7x series<ref>{{Cite web |last=Matei |first=Mihai |date=2021-03-18 |title=Are the Galaxy A52 and Galaxy A72 water resistant? |url=https://www.sammobile.com/news/are-the-galaxy-a52-and-galaxy-a72-water-resistant/ |access-date=2026-05-27 |website=SamMobile |language=en-US}}</ref>
+* 120&nbsp;Hz display for the A5x, A7x and A8x series<ref>{{Cite web |last=Johnson |first=Allison |date=2021-03-17 |title=Samsung A52, A52 5G, and A72 get fast refresh rate screens and stabilized 64-megapixel cameras |url=https://www.theverge.com/2021/3/17/22334392/samsung-galaxy-a52-5g-a72-specs-price-camera |access-date=2026-05-27 |website=The Verge |language=en-US}}</ref>
+* A32 being the last model in the Galaxy A3x series to not receive extended software support (only 2 OS upgrades and 4 years of security updates)<ref>{{Cite web |last=Matei |first=Mihai |date=2022-12-05 |title=Galaxy S20 FE 5G and Galaxy A32 LTE are now getting One UI 5.0 |url=https://www.sammobile.com/news/galaxy-s20-fe-5g-a32-lte-now-getting-one-ui-5-0/ |access-date=2026-01-23 |website=SamMobile |language=en-US |quote=One UI 5.0 (Android 13) is the last major software update for the Galaxy A32.}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-07 |title=New update brings Android 13 and One UI 5.0 to Galaxy A32 5G |url=https://www.sammobile.com/news/galaxy-a32-5g-android-13-update/ |quote=One UI 5.0 (Android 13) is the last major software update for the Galaxy A32 5G.|access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref>
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A02|A02]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a02_goes_official_with_slim_price_tag_and_5000_mah_battery_-news-47419.php|title=Samsung Galaxy A02 goes official with slim price tag and 5,000 mAh battery|date=27 January 2021|website=GSMArena|access-date=27 January 2021|archive-date=7 March 2021|archive-url=https://web.archive.org/web/20210307124649/https://www.gsmarena.com/samsung_galaxy_a02_goes_official_with_slim_price_tag_and_5000_mah_battery_-news-47419.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A02s|A02s]]<ref name="GSMA :1">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a12_galaxy_a02s_specs_price-news-46419.php|title=Samsung Galaxy A12 and Galaxy A02s announced: 6.5" screens and 5,000 mAh batteries|date=24 November 2020|website=GSMArena|access-date=25 November 2020|archive-date=20 January 2021|archive-url=https://web.archive.org/web/20210120014808/https://www.gsmarena.com/samsung_galaxy_a12_galaxy_a02s_specs_price-news-46419.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A12|A12]]<ref name="GSMA :1" />
+! style="min-width: 8em" | [[Samsung Galaxy A22|A22]]<ref name="GSMA :3">{{Cite web|url=https://www.gsmarena.com/galaxy_a22_5g_goes_official_with_230_price_tag_lteonly_galaxy_a22_also_unveiled-news-49450.php|title=Galaxy A22 5G goes official with €230 price tag, LTE-only version in tow|date=3 June 2021|website=GSMArena|access-date=3 June 2021|archive-date=3 June 2021|archive-url=https://web.archive.org/web/20210603151045/https://www.gsmarena.com/galaxy_a22_5g_goes_official_with_230_price_tag_lteonly_galaxy_a22_also_unveiled-news-49450.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A22 5G|A22 5G]]<ref name="GSMA :3" />
+! style="min-width: 8em" | [[Samsung Galaxy A32|A32]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a32_4g_is_official_with_helio_g80_5000_mah_battery-news-47956.php|title=Samsung Galaxy A32 4G is official with Helio G80 and 64MP camera|date=26 February 2021|website=GSMArena|access-date=26 February 2021|archive-date=10 March 2023|archive-url=https://web.archive.org/web/20230310053109/https://www.gsmarena.com/samsung_galaxy_a32_4g_is_official_with_helio_g80_5000_mah_battery-news-47956.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A32 5G|A32 5G]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a32_5g_unveiled_its_cheapest_5g_phone_yet_starts_at_280-news-47198.php|title=Samsung Galaxy A32 5G unveiled: the company's cheapest 5G phone yet at €280|date=13 January 2021|website=GSMArena|access-date=13 January 2021|archive-date=3 June 2021|archive-url=https://web.archive.org/web/20210603153932/https://www.gsmarena.com/samsung_galaxy_a32_5g_unveiled_its_cheapest_5g_phone_yet_starts_at_280-news-47198.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A42 5G|A42 5G]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_finally_outs_full_specs_of_the_galaxy_a42_5g-news-45702.php|title=Samsung finally outs full specs of the Galaxy A42 5G|date=8 October 2020|website=GSMArena|access-date=25 November 2020|archive-date=24 January 2025|archive-url=https://web.archive.org/web/20250124031043/https://www.gsmarena.com/samsung_finally_outs_full_specs_of_the_galaxy_a42_5g-news-45702.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A52|A52]]<ref name="GSMA :2">{{Cite web|url=https://www.gsmarena.com/samsung_announces_galaxy_a52_galaxy_a52_5g_and_galaxy_a72-news-48251.php|title=Samsung announces Galaxy A52, Galaxy A52 5G and Galaxy A72|date=17 March 2021|website=GSMArena|access-date=17 March 2021|archive-date=17 March 2021|archive-url=https://web.archive.org/web/20210317140423/https://www.gsmarena.com/samsung_announces_galaxy_a52_galaxy_a52_5g_and_galaxy_a72-news-48251.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A52 5G|A52 5G]]<ref name="GSMA :2" />
+! style="min-width: 8em" | [[Samsung Galaxy A52|A52s 5G]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a52s_5g_unveiled_with_snapdragon_778g_chipset_25w_charger-news-50555.php|title=Samsung Galaxy A52s 5G unveiled with Snapdragon 778G chipset, 25W charger|date=17 August 2021|website=GSMArena|access-date=17 August 2021|archive-date=5 January 2022|archive-url=https://web.archive.org/web/20220105172503/https://www.gsmarena.com/samsung_galaxy_a52s_5g_unveiled_with_snapdragon_778g_chipset_25w_charger-news-50555.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A72|A72]]<ref name="GSMA :2" />
+! style="min-width: 8em" | [[Samsung Galaxy A82 5G|A82 5G]]<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_quantum_2-10850.php|title=Samsung Galaxy Quantum 2|date=13 April 2021|website=GSMArena|access-date=9 October 2024|archive-date=28 June 2021|archive-url=https://web.archive.org/web/20210628113559/https://www.gsmarena.com/samsung_galaxy_quantum_2-10850.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="13" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| rowspan="2" | 27 January 2021
+| colspan="2" | 24 November 2020
+| 3 June 2021
+| 3 June 2021
+| rowspan="2" | 25 February 2021
+| 13 January 2021
+| 2 September 2020
+| colspan="2" | 17 March 2021
+| 17 August 2021
+| 17 March 2021
+| 13 April 2021
+|-
+! Released
+| 4 January 2021
+| 21 December 2020
+| 1 July 2021
+| 24 June 2021
+| 22 January 2021
+| 11 November 2020
+| 26 March 2021
+| 19 March 2021
+| 1 September 2021
+| 26 March 2021
+| 23 April 2021
+|-
+! rowspan="3" | OS
+! Initial
+| colspan="3" | [[One UI|One UI Core 2.5]]<br>{{small|[[Android 10]]}}
+| colspan="2" | One UI Core 3.1<br>{{small|[[Android 11]]}}
+| colspan="2" | One UI 3.1<br>{{small|Android 11}}
+| One UI 2.5<br>{{small|Android 10}}
+| colspan="2" | One UI 3<br>{{small|Android 11}}
+| colspan="3" | One UI 3.1<br>{{small|Android 11}}
+|-
+! Latest
+| One UI Core 3.1<br>{{small|Android 11}}
+| colspan="2" | One UI Core 4.1<br>{{small|[[Android 12]]}}
+| colspan="2" | One UI Core 5.1<br>{{small|[[Android 13]]}}
+| colspan="3" | One UI 5.1<br>{{small|Android 13}}
+| colspan="5" | One UI 6.1<br>{{small|[[Android 14]]}}
+|-
+! Support
+| colspan="1" | 1 major Android update
+| colspan="7" | 2 major Android updates
+| colspan="5" | 3 major Android updates
+|-
+! rowspan="3" | Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|164|mm|in|abbr=values}}
+| {{convert|164.2|mm|in|abbr=values}}
+| {{convert|164|mm|in|abbr=values}}
+| {{convert|159.3|mm|in|abbr=values}}
+| {{convert|167.2|mm|in|abbr=values}}
+| {{convert|158.9|mm|in|abbr=values}}
+| {{convert|164.2|mm|in|abbr=values}}
+| {{convert|164.4|mm|in|abbr=values}}
+| colspan="3" | {{convert|159.9|mm|in|abbr=values}}
+| {{convert|165|mm|in|abbr=values}}
+| {{convert|161.9|mm|in|abbr=values}}
+|-
+! Width
+| colspan="2" | {{convert|75.9|mm|in|abbr=values}}
+| {{convert|75.8|mm|in|abbr=values}}
+| {{convert|73.6|mm|in|abbr=values}}
+| {{convert|76.4|mm|in|abbr=values}}
+| {{convert|73.6|mm|in|abbr=values}}
+| {{convert|76.1|mm|in|abbr=values}}
+| {{convert|75.9|mm|in|abbr=values}}
+| colspan="3" | {{convert|75.1|mm|in|abbr=values}}
+| {{convert|77.4|mm|in|abbr=values}}
+| {{convert|73.8|mm|in|abbr=values}}
+|-
+! Depth
+|colspan="2"|{{convert|9.1|mm|in|abbr=values}}
+| {{convert|8.9|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|9.0|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|9.1|mm|in|abbr=values}}
+| {{convert|8.6|mm|in|abbr=values}}
+|colspan="4"|{{convert|8.4|mm|in|abbr=values}}
+| {{convert|8.1|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+| {{convert|206|g|lb|abbr=values}}
+| {{convert|196|g|lb|abbr=values}}
+| {{convert|205|g|lb|abbr=values}}
+| {{convert|186|g|lb|abbr=values}}
+| {{convert|203|g|lb|abbr=values}}
+| {{convert|184|g|lb|abbr=values}}
+| {{convert|205|g|lb|abbr=values}}
+| {{convert|190|g|lb|abbr=values}}
+| colspan="3" | {{convert|189|g|lb|abbr=values}}
+| {{convert|203|g|lb|abbr=values}}
+| {{convert|176|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#c2d5cf|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#c2d5cf|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#474749|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#c1ddec|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#bbb9bc|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#c1ddec|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#c2d5cf|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#c1ddec|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| colspan="3" | {{convert|6.5|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.6|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.5|in|mm|abbr=on}}
+| {{convert|6.6|in|mm|abbr=on}}
+| colspan="3" | {{convert|6.5|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+| colspan="4" | 720 x 1600
+| colspan="2" | 1080 x 2400
+| colspan="2" | 720 x 1600
+| colspan="4" | 1080 x 2400
+| 1440 x 3200
+|-
+! Refresh Rate
+| colspan="3" | 60&nbsp;Hz
+| 90&nbsp;Hz
+| colspan="2" | 90&nbsp;Hz
+| colspan="2" | 60&nbsp;Hz
+| 90&nbsp;Hz
+| colspan="2" | 120&nbsp;Hz
+| 90&nbsp;Hz
+| 120&nbsp;Hz
+|-
+! Type
+| colspan="3" | PLS
+| Super AMOLED
+| TFT
+| Super AMOLED
+| TFT
+| colspan="6" | Super AMOLED
+|-
+! Camera cutout
+| colspan="3" | Infinity-V
+| Infinity-U
+|Infinity-V
+| Infinity-U
+| Infinity-V
+| Infinity-U
+| colspan="5" | Infinity-O
+|-
+! colspan="2" | Front camera
+| colspan="2" | 5 MP
+| 8 MP
+| 13 MP
+| 8 MP
+| 20 MP
+| 13 MP
+| 20 MP
+| colspan="4" | 32 MP
+| 10 MP
+|-
+! rowspan="5" | Rear cameras
+! Wide
+| colspan="2" | 13 MP
+| colspan="2" | 48 MP
+| 48 MP
+| 64 MP
+| colspan="2" | 48 MP
+| colspan="5" | 64 MP
+|-
+! Ultrawide
+| colspan="2" {{n/a}}
+| 5 MP
+| 8 MP
+| 5 MP
+| colspan="3" | 8 MP
+| colspan="5" | 12 MP
+|-
+! Macro
+| colspan="4" | 2 MP
+|
+| colspan="8" | 5 MP
+|-
+! Depth
+| {{n/a}}
+| colspan="3" | 2 MP
+| 2 MP
+| 5 MP
+| 2 MP
+| colspan="4" | 5 MP
+| colspan="2" {{n/a}}
+|-
+! Telephoto
+| colspan="12" {{n/a}}
+| 8 MP
+| {{n/a}}
+|-
+! colspan="2" | RAM
+| 2 GB<br>3 GB<br>4 GB
+| 1 GB<br>2 GB<br>3 GB<br>4 GB
+| 2 GB<br>3 GB<br>4 GB<br>6 GB
+| 4 GB<br>6 GB
+| colspan="5" | 4 GB<br>6 GB<br>8 GB
+| colspan="3" | 6 GB<br>8 GB
+| 6 GB
+|-
+! colspan="2" | Storage
+| 32 GB
+| 32 GB<br>64 GB
+| 32 GB<br>64 GB<br>128 GB
+| 64 GB<br>128 GB
+| colspan="3" | 64 GB<br>128 GB
+| 128 GB
+| colspan="4" | 128 GB<br>256 GB
+| 128 GB
+|-
+! colspan="2" | Processor
+| {{small|MediaTek}}<br>MT6739W
+| {{small|Qualcomm}}<br>Snapdragon 450
+| {{small|MediaTek}}<br>Helio P35<br>{{small|Samsung}}<br>Exynos 850
+| {{small|MediaTek}}<br>Helio G80
+|{{small|MediaTek}}<br>Dimensity 700
+| {{small|MediaTek}}<br>Helio G80
+| {{small|MediaTek}}<br>Dimensity 720
+| {{small|Qualcomm}}<br>Snapdragon 750G
+| {{small|Qualcomm}}<br>Snapdragon 720G
+| {{small|Qualcomm}}<br>Snapdragon 750G
+| {{small|Qualcomm}}<br>Snapdragon 778G
+| {{small|Qualcomm}}<br>Snapdragon 720G
+| {{small|Qualcomm}}<br>Snapdragon 855+
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| colspan="4" | 5000
+| colspan="4" | 5000
+| colspan="3" | 4500
+| 5000
+| 4500
+|-
+! Replaceable
+| colspan="14" {{no}}
+|-
+! Fast Charging
+| {{no}}
+| colspan="3" | 15 W
+| colspan="4" | 15 W
+| colspan="5" | 25 W
+|-
+! colspan="2" | NFC
+| colspan="4" {{no}}
+| {{no}}
+| colspan="8" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="4" {{no}}
+| colspan="4" {{no}}
+| colspan="4" | IP67
+| {{no}}
+|}
+</div>
+===Galaxy Ax3===
+Samsung introduced the 8th generation Galaxy A series in August 2021, and consists of ten models. Key highlights in this generation include:
+* upgraded larger screens (on both LTE and 5G versions compared to the previous generation which was only reserved for 5G versions)
+* the return of Exynos chipsets (for A33 and A53)<ref>{{Cite web |last=Sudhanshu |date=2022-03-17 |title=Samsung Galaxy A53 5G, Galaxy A33 5G with Exynos 1280, FHD+ AMOLED display & IP67 rating launched |url=https://www.gizmochina.com/2022/03/17/samsung-galaxy-a53-5g-galaxy-a33-5g-launched/ |access-date=2026-05-26 |website=Gizmochina |language=en-US}}</ref>
+* return of the 5G A7x model
+* support for 25W Fast Charging for the A2x<ref>{{Cite web |last=published |first=Babu Mohan |date=2022-03-04 |title=Samsung Galaxy A23 is a 'super-accessible' phone with a 50MP camera, 25W charging |url=https://www.androidcentral.com/phones/samsung-galaxy-a23-is-a-super-accessible-phone-with-a-50mp-camera-25w-charging |access-date=2026-05-27 |website=Android Central |language=en}}</ref> and A3x<ref>{{Cite web |date=2022-05-18 |title=Samsung Galaxy A33 5G review |url=https://www.gsmarena.com/samsung_galaxy_a33_5g-review-2424p3.php |access-date=2026-05-27 |website=GSMArena.com |language=en-US |quote=The Galaxy A33 5G supports up to 25W fast charging, an upgrade over the 15W charging support on the Galaxy A32.}}</ref> series
+* extended software support for the A3x, A5x, and A7x series (4 OS upgrades and 5 years of security updates)<ref>{{Cite web |last=Matei |first=Mihai |date=2022-03-17 |title=Samsung to give the Galaxy A33, A53 and A73 four Android OS upgrades |url=https://www.sammobile.com/news/samsung-give-galaxy-a33-a53-and-a73-four-android-os-upgrades/ |access-date=2026-05-27 |website=SamMobile |language=en-US}}</ref>
+* removal of the headset jack for the A3x, A5x, and A7x series<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-03-17 |title=Your Galaxy A33, A53 and A73 box won't have a charger or earphones |url=https://www.sammobile.com/news/galaxy-a33-a53-a73-box-wont-have-charger-earphones/ |access-date=2026-05-27 |website=SamMobile |language=en-US}}</ref>
+* IP rating for the A3x series<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-03-17 |title=Samsung Galaxy A33 brings IP67 water resistance to the masses |url=https://www.sammobile.com/news/samsung-galaxy-a33-ip67-water-resistance/ |access-date=2026-05-27 |website=SamMobile |language=en-US}}</ref>
+* Galaxy A23 being the last model in the Galaxy A2x series to not receive extended software support (only 2 OS upgrades and 4 years of security updates)<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-12-22 |title=Galaxy A23 5G is latest recipient of One UI 6 (Android 14) update |url=https://www.sammobile.com/news/galaxy-a23-5g-one-ui-6-android-14-update/ |access-date=2026-01-11 |website=SamMobile |language=en-US |quote=One UI 6 (Android 14) is the last major software update for the Galaxy A23 5G.}}</ref>
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A03 Core|A03 Core]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a03_core_appears_online-news-51836.php|title=Samsung Galaxy A03 Core debuts with Unisoc chipset, big battery|date=15 November 2021|website=GSMArena|access-date=26 November 2021|archive-date=8 August 2022|archive-url=https://web.archive.org/web/20220808032531/https://www.gsmarena.com/samsung_galaxy_a03_core_appears_online-news-51836.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A03|A03]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a03_specs_price_sale_date-news-52018.php|title=Samsung Galaxy A03 announced with a 48MP camera and 5,000 mAh battery|date=26 November 2021|website=GSMArena|access-date=26 November 2021|archive-date=24 August 2022|archive-url=https://web.archive.org/web/20220824070918/https://www.gsmarena.com/samsung_galaxy_a03_specs_price_sale_date-news-52018.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A03s|A03s]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a03s_unveiled_with_65_hd_screen_and_5000_mah_battery-news-50571.php|title=Samsung Galaxy A03s unveiled with 6.5" HD+ screen and 5,000 mAh battery|date=18 August 2021|website=GSMArena|access-date=26 November 2021|archive-date=28 October 2021|archive-url=https://web.archive.org/web/20211028174948/https://www.gsmarena.com/samsung_galaxy_a03s_unveiled_with_65_hd_screen_and_5000_mah_battery-news-50571.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A13|A13]]<ref>{{Cite web |title=[Infographic] Galaxy A13 Delivers All the Essential Galaxy Features to Help Users Stay Connected |url=https://www.samsungmobilepress.com/feature-stories/infographic-galaxy-a13-delivers-all-the-essential-galaxy-features-to-help-users-stay-connected/ |access-date=4 March 2022 |website=Samsung Mobile Press |language=en |archive-date=13 April 2022 |archive-url=https://web.archive.org/web/20220413204657/https://www.samsungmobilepress.com/feature-stories/infographic-galaxy-a13-delivers-all-the-essential-galaxy-features-to-help-users-stay-connected/ |url-status=live }}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A13 5G|A13 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a13_5g_goes_official_in_the_us_the_a03s_joins_it_stateside_in_january-news-52099.php|title=Samsung Galaxy A13 5G goes official in the US, the A03s joins it stateside in January|date=1 December 2021|access-date=1 December 2021|archive-date=8 October 2022|archive-url=https://web.archive.org/web/20221008211049/https://www.gsmarena.com/samsung_galaxy_a13_5g_goes_official_in_the_us_the_a03s_joins_it_stateside_in_january-news-52099.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A23|A23]]<ref>{{Cite web |title=[Infographic] Galaxy A23 Brings Users All the Galaxy Innovations They Need in a Mobile-First World |url=https://www.samsungmobilepress.com/feature-stories/infographic-galaxy-a23-brings-users-all-the-galaxy-innovations-they-need-in-a-mobile-first-world/ |access-date=4 March 2022 |website=Samsung Mobile Press |language=en |archive-date=25 May 2022 |archive-url=https://web.archive.org/web/20220525154824/https://www.samsungmobilepress.com/feature-stories/infographic-galaxy-a23-brings-users-all-the-galaxy-innovations-they-need-in-a-mobile-first-world/ |url-status=live }}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A23 5G|A23 5G]]<ref>{{Cite web|title=Samsung Galaxy A23 5G unveiled with 6.6" LCD, 5,000mAh battery|url=https://www.gsmarena.com/samsung_galaxy_a23_5g_quietly_unveiled_with_66_lcd_5000mah_battery-news-55309.php|access-date=5 August 2022|website=GSMArena|language=en|archive-date=2 September 2022|archive-url=https://web.archive.org/web/20220902095345/https://www.gsmarena.com/samsung_galaxy_a23_5g_quietly_unveiled_with_66_lcd_5000mah_battery-news-55309.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A33 5G|A33 5G]]<ref name="A33A53A73">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a73_a53_and_a33_announced-news-53608.php|title=Samsung Galaxy A73, A53 and A33 announced|date=17 March 2022|website=GSMArena|access-date=17 March 2022|archive-date=17 March 2022|archive-url=https://web.archive.org/web/20220317153601/https://www.gsmarena.com/samsung_galaxy_a73_a53_and_a33_announced-news-53608.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A53 5G|A53 5G]]<ref name="A33A53A73"/>
+! style="min-width: 8em" | [[Samsung Galaxy A73 5G|A73 5G]]<ref name="A33A53A73"/>
+|-
+! colspan="2" | Support status
+| colspan="7" | Unsupported
+| colspan="3" style="background:#f8eaba" | Security only
+|-
+! rowspan="2" | Dates
+! Announced
+| 15 November 2021
+| 26 November 2021
+| rowspan="2" | 18 August 2021
+| 4 March 2022
+| 2 December 2021
+| 4 March 2022
+| 5 August 2022
+| colspan="3" |17 March 2022
+|-
+! Released
+| 6 December 2021
+| 21 January 2022
+| 23 March 2022
+| 3 December 2021
+| 25 March 2022
+| 2 September 2022
+| 20 April 2022
+| 24 March 2022
+| 22 April 2022
+|-
+! rowspan="3" | OS
+! Initial
+| rowspan="1" | [[Android 11]] Go
+| colspan="2" | One UI Core 3.1<br>{{small|Android 11}}
+| One UI Core 4.1<br>{{small|[[Android 12]]}}
+| One UI Core 3.1<br>{{small|Android 11}}
+| colspan="5" | One UI 4.1<br>{{small|Android 12}}
+|-
+! Latest
+| rowspan="1" | [[Android 13]] Go
+| colspan="2" | One UI Core 5.1<br>{{small|Android 13}}
+| colspan="4" | One UI 6.1<br>{{small|[[Android 14]]}}
+| colspan="3" | One UI 8.0<br>{{small|[[Android 16]]}}
+|-
+! Support
+| colspan="7" | 2 major Android updates
+| colspan="3" | 4 major Android updates
+|-
+! rowspan="3" | Dimensions<br>{{small|mm (in)}}
+! Height
+| colspan="3" | {{convert|164.2|mm|in|abbr=values}}
+| {{convert|165.1|mm|in|abbr=values}}
+| {{convert|164.5|mm|in|abbr=values}}
+| {{convert|165.4|mm|in|abbr=values}}
+| {{convert|165.4|mm|in|abbr=values}}
+| {{convert|159.7|mm|in|abbr=values}}
+| {{convert|159.6|mm|in|abbr=values}}
+| {{convert|163.7|mm|in|abbr=values}}
+|-
+! Width
+| colspan="3" | {{convert|75.9|mm|in|abbr=values}}
+| {{convert|76.4|mm|in|abbr=values}}
+| {{convert|76.5|mm|in|abbr=values}}
+| {{convert|76.9|mm|in|abbr=values}}
+| {{convert|76.9|mm|in|abbr=values}}
+| {{convert|74.0|mm|in|abbr=values}}
+| {{convert|74.8|mm|in|abbr=values}}
+| {{convert|76.1|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="3" | {{convert|9.1|mm|in|abbr=values}}
+| colspan="2" | {{convert|8.8|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| {{convert|8.4|mm|in|abbr=values}}
+| colspan="2" | {{convert|8.1|mm|in|abbr=values}}
+| {{convert|7.6|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+| {{convert|211|g|lb|abbr=values}}
+| colspan="2" |{{convert|196|g|lb|abbr=values}}
+| colspan="3" | {{convert|195|g|lb|abbr=values}}
+| {{convert|197|g|lb|abbr=values}}
+| {{convert|186|g|lb|abbr=values}}
+| {{convert|189|g|lb|abbr=values}}
+| {{convert|181|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#b81a29|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}} {{Color box|#b81a29|border=silver}}
+| colspan="3" | {{Color box|#edeeec|border=silver}} {{Color box|#c1ddec|border=silver}} {{Color box|#febe90|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="3" | {{Color box|#edeeec|border=silver}} {{Color box|#c1ddec|border=silver}} {{Color box|#febe90|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#c2d5cf|border=silver}} {{Color box|#474749|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| colspan="3" | {{convert|6.5|in|mm|abbr=on}}
+| {{convert|6.6|in|mm|abbr=on}}
+| {{convert|6.5|in|mm|abbr=on}}
+| {{convert|6.6|in|mm|abbr=on}}
+| {{convert|6.6|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.5|in|mm|abbr=on}}
+| {{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+| colspan="3" | 720 x 1600
+| 1080 x 2408
+| 720 x 1600
+| 1080 x 2408
+| colspan="4" | 1080 x 2400
+|-
+! Refresh Rate
+| colspan="4" | 60&nbsp;Hz
+| colspan="2" | 90&nbsp;Hz
+|120&nbsp;Hz
+|90&nbsp;Hz
+| colspan="2" | 120&nbsp;Hz
+|-
+! Type
+| colspan="3" | PLS IPS
+| TFT LCD
+| PLS IPS
+| TFT LCD
+|PLS IPS
+| colspan="3" | Super AMOLED
+|-
+! Camera cutout
+| colspan="7" | Infinity-V
+| Infinity-U
+| colspan="2" | Infinity-O
+|-
+! colspan="2" | Front camera
+| colspan="3" | 5 MP
+| 8 MP
+| 5 MP
+| 8 MP
+| 8 MP
+| 13 MP
+| colspan="2" | 32 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| 8 MP
+| 48 MP
+| 13 MP
+| colspan="4" | 50 MP
+| 48 MP
+| 64 MP
+| 108 MP
+|-
+! Ultrawide
+| colspan="3" {{n/a}}
+| 5 MP
+| {{n/a}}
+| 5 MP
+| 5 MP
+| 8 MP
+| colspan="2" | 12 MP
+|-
+! Macro
+| colspan="2" {{n/a}}
+| colspan="4" | 2 MP
+| 2 MP
+| colspan="3" | 5 MP
+|-
+! Depth
+| {{n/a}}
+| colspan="5" | 2 MP
+| colspan="2" | 2 MP
+| colspan="2" | 5 MP
+|-
+! colspan="2" | RAM
+| 2 GB
+| 3 GB<br>4 GB
+| 2 GB<br>3 GB<br>4 GB
+| 3 GB<br>4 GB<br>6 GB
+| 4 GB<br>6 GB
+| 4 GB<br>6 GB<br>8 GB
+| 4 GB<br>6 GB<br>8 GB
+| colspan="3" |6 GB<br>8 GB
+|-
+! colspan="2" | Storage
+| 32 GB
+| 32 GB<br>64 GB<br>128 GB
+| 32 GB<br>64 GB
+| 32 GB<br>64 GB<br>128 GB
+| colspan="2" | 64 GB<br>128 GB
+| 64 GB<br>128 GB
+| colspan="3" | 128 GB<br>256 GB
+|-
+! colspan="2" | Processor
+| {{small|Unisoc}}<br>SC9863A
+| {{small|Unisoc}}<br>T606
+| {{small|MediaTek}}<br>Helio P35
+| {{small|Samsung}}<br>Exynos 850<br>{{small|MediaTek}}<br>Helio G80
+| {{small|MediaTek}}<br>Dimensity 700
+| {{small|Qualcomm}}<br>Snapdragon 680
+| {{small|Qualcomm}}<br>Snapdragon 695
+| colspan="2" | {{small|Samsung}}<br>Exynos 1280
+| {{small|Qualcomm}}<br>Snapdragon 778G
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| colspan="6" | 5000
+| colspan="4" | 5000
+|-
+! Replaceable
+| colspan="11" {{no}}
+|-
+! Fast Charging
+| colspan="2" {{no}}
+| colspan="3" | 15 W
+| 25 W
+| colspan="4" | 25 W
+|-
+! colspan="2" | 3.5&nbsp;mm headphone jack
+| colspan="8" {{yes}}
+| colspan="3" {{no}}
+|-
+! colspan="2" | NFC
+| colspan="2" {{no}}
+| colspan="9" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="6" {{no}}
+| colspan="1" {{no}}
+| colspan="3" | IP67
+|}
+</div>
+
+===Galaxy Ax4===
+Samsung introduced the 9th generation Galaxy A series in August 2022, and consists of eight models. Key highlights in this generation include:
+* reintroduction of Super AMOLED display for the A2x series,<ref name=":3">{{Cite web |last=Rathore |first=Yash |date=2023-04-24 |title=Samsung launches Galaxy A24 with sAMOLED screen, 50MP camera and MediaTek chip |url=https://www.sammyfans.com/2023/04/24/samsung-launches-galaxy-a24-with-samoled-screen-50mp-camera-and-mediatek-chip/ |access-date=2026-05-26 |website=Sammy Fans |language=en-US}}</ref> 120&nbsp;Hz refresh rate for the A3x series,<ref>{{Cite web |last=Matei |first=Mihai |date=2023-03-15 |title=Galaxy A34 vs Galaxy A33: More than a yearly rehash in a new shell |url=https://www.sammobile.com/news/galaxy-a34-a33-more-than-a-yearly-rehash-in-new-shell/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref> 1080p display for the A1x Series
+* reintroduction of back glass panel for the A5x series last seen on the final iteration of the Galaxy A8 series and A9 series<ref>{{Cite web |last=Smith |first=Steve |date=2023-05-18 |title=Samsung Galaxy A54 5G: The Biggest Improvements Over The A53 |url=https://www.slashgear.com/1289808/samsung-galaxy-a54-5g-biggest-improvements-a53/ |access-date=2026-05-26 |website=SlashGear |language=en-US}}</ref>
+* extended software support for the A2x series (4 OS upgrades and 5 years of security updates)<ref name=":3" />
+* A14 being the last Galaxy A1x model to not receive extended software support (only 2 OS upgrades and 4 years of security updates)<ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-07-22 |title=Galaxy A14 (LTE) finally gets Android 15 and One UI 7 more widely |url=https://www.sammobile.com/news/galaxy-a14-lte-android-15-one-ui-7-update-more-widely/ |access-date=2026-01-02 |website=SamMobile |language=en-US |quote=One UI 7 (Android 15) is the last major software update for the Galaxy A14 (LTE).}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-06-20 |title=Galaxy A14 5G gets Android 15 (One UI 7) update in India |url=https://www.sammobile.com/news/galaxy-a14-5g-android-15-one-ui-7-update-india/ |access-date=2026-01-02 |website=SamMobile |language=en-US |quote=One UI 7 (Android 15) is the last major software update for the Galaxy A14 5G.}}</ref>
+
+These generation of the Galaxy A series also marked the last devices to support 32-bit ARMv7 applications,<ref>{{Cite web |date=2024-02-09 |title=Sunsetting 32-bit app support on Samsung devices |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=2026-07-16 |website=Samsung Knox Documentation}}</ref> and the Galaxy A24 being the last device under the A2x series to be only released with LTE connectivity only.
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A04e|A04e]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a04e-11945.php|title=Samsung Galaxy A04e|date=21 October 2022|website=GSMArena|access-date=11 December 2022|archive-date=21 October 2022|archive-url=https://web.archive.org/web/20221021091929/https://www.gsmarena.com/samsung_galaxy_a04e-11945.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A04|A04]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a04_specs_price_sale_date-news-55511.php|title=Samsung Galaxy A04 goes official with a 6.5" screen and 50MP camera|date=24 August 2022|website=GSMArena|access-date=24 August 2022|archive-date=24 August 2022|archive-url=https://web.archive.org/web/20220824054724/https://www.gsmarena.com/samsung_galaxy_a04_specs_price_sale_date-news-55511.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A04s|A04s]]<ref>{{cite web|url=https://www.gsmarena.com/galaxy_a04s_arrives_with_90hz_hd_display_50mp_main_camera-news-55593.php|title=Samsung Galaxy A04s arrives with 90Hz HD+ display, 50MP camera|date=31 August 2022|website=GSMArena|access-date=31 August 2022|archive-date=2 October 2022|archive-url=https://web.archive.org/web/20221002144613/https://www.gsmarena.com/galaxy_a04s_arrives_with_90hz_hd_display_50mp_main_camera-news-55593.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A14|A14]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a14-12151.php|title=Samsung Galaxy A14|date=27 February 2023|website=GSMArena|access-date=28 February 2023|archive-date=28 February 2023|archive-url=https://web.archive.org/web/20230228203916/https://www.gsmarena.com/samsung_galaxy_a14-12151.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A14 5G|A14 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a14_5g_brings_an_fhd_screen_and_13mp_selfie_camera-news-57078.php|title=Samsung Galaxy A14 5G brings an FHD+ screen and 13MP selfie camera|date=4 January 2023|website=GSMArena|access-date=4 January 2023|archive-date=28 February 2023|archive-url=https://web.archive.org/web/20230228115526/https://www.gsmarena.com/samsung_galaxy_a14_5g_brings_an_fhd_screen_and_13mp_selfie_camera-news-57078.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A24|A24]]<ref>{{cite web|url= https://www.gsmarena.com/samsung_galaxy_a24-12176.php|title= Samsung Galaxy A24 4G|date=25 April 2023|website=GSMArena|access-date=25 April 2023}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A34 5G|A34 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a34-12074.php|title=Samsung Galaxy A34 5G|date=15 March 2023|website=GSMArena|access-date=15 March 2023|archive-date=15 June 2023|archive-url=https://web.archive.org/web/20230615235437/https://www.gsmarena.com/samsung_galaxy_a34-12074.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A54 5G|A54 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a54-12070.php|title=Samsung Galaxy A54 5G|date=15 March 2023|website=GSMArena|access-date=15 March 2023|archive-date=9 June 2023|archive-url=https://web.archive.org/web/20230609105300/https://www.gsmarena.com/samsung_galaxy_a54-12070.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="3" | Unsupported
+| style="background:#f8eaba" colspan="2" | Security only
+| style="background:#d4f4b4" colspan="3" | Supported
+|-
+! rowspan="2" | Dates
+! Announced
+| 21 October 2022
+| 24 August 2022
+| 31 August 2022
+| 27 February 2023
+| 4 January 2023
+| 19 April 2023
+| colspan="2" | 15 March 2023
+|-
+! Released
+| 7 November 2022
+| 10 October 2022
+| 22 September 2022
+| 15 March 2023
+| 12 January 2023
+| 5 May 2023
+| colspan="2" | 24 March 2023
+|-
+! rowspan="3" | OS
+! Initial
+| colspan="3" | [[One UI|One UI Core 4.1]]<br />{{small|[[Android 12]]}}
+| colspan="2" | One UI Core 5.0<br />{{small|[[Android 13]]}}
+| colspan="3" | One UI 5.1<br />{{small|Android 13}}
+|-
+! Latest
+| colspan="3" | One UI 6.1<br />{{small|[[Android 14]]}}
+| colspan="2" | One UI 7<br />{{small|[[Android 15]]}}
+| colspan="3" | One UI 9.0<br /><small>[[Android 17]]</small>
+|-
+! Support
+| colspan="5" | 2 major Android updates
+| colspan="3" | 4 major Android updates
+|-
+! rowspan="3" | Dimensions<br />{{small|mm (in)}}
+! Height
+| {{convert|164.2|mm|in|abbr=values}}
+| {{convert|164.4|mm|in|abbr=values}}
+| {{convert|164.7|mm|in|abbr=values}}
+| colspan="2" | {{convert|167.7|mm|in|abbr=values}}
+| {{convert|162.1|mm|in|abbr=values}}
+| {{convert|161.3|mm|in|abbr=values}}
+| {{convert|158.2|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|75.9|mm|in|abbr=values}}
+| {{convert|76.3|mm|in|abbr=values}}
+| {{convert|76.7|mm|in|abbr=values}}
+| colspan="2" | {{convert|78|mm|in|abbr=values}}
+| {{convert|77.6|mm|in|abbr=values}}
+| {{convert|78.1|mm|in|abbr=values}}
+| {{convert|76.7|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="5" | {{convert|9.1|mm|in|abbr=values}}
+| {{convert|8.3|mm|in|abbr=values}}
+| colspan="2" | {{convert|8.2|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br />{{small|g (lb)}}
+| {{convert|188|g|lb|abbr=values}}
+| {{convert|192|g|lb|abbr=values}}
+| {{convert|195|g|lb|abbr=values}}
+| {{convert|201|g|lb|abbr=values}}
+| {{convert|202|g|lb|abbr=values}}
+| {{convert|195|g|lb|abbr=values}}
+| {{convert|199|g|lb|abbr=values}}
+| {{convert|202|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#9aa9c7|border=silver}} {{Color box|#9a5754|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#9a5754|border=silver}} {{Color box|#3b585a|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#bbb9bc|border=silver}} {{Color box|#874f60|border=silver}} {{Color box|#cddea8|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#9aa9c7|border=silver}} {{Color box|#874f60|border=silver}} {{Color box|#cddea8|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#bbb9bc|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#cddea8|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#999bd4|border=silver}} {{Color box|#cddea8|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="6" | Display
+! Size
+| colspan="3" | {{convert|6.5|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.6|in|mm|abbr=on}}
+| {{convert|6.5|in|mm|abbr=on}}
+| {{convert|6.6|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+|-
+! Resolution
+| colspan="3" | 720 x 1600
+| colspan="2" | 1080 x 2408
+| colspan="3" | 1080 x 2340
+|-
+! Refresh Rate
+| colspan="2" | 60&nbsp;Hz
+| 90&nbsp;Hz
+| 60&nbsp;Hz
+| colspan="2" | 90&nbsp;Hz
+| colspan="2" | 120&nbsp;Hz
+|-
+! Type
+| PLS LCD
+| PLS IPS
+| colspan="3" | PLS LCD
+| colspan="3" | Super AMOLED
+|-
+! Camera cutout
+| colspan="5" | Infinity-V
+| colspan="2" | Infinity-U
+| Infinity-O
+|-
+! Glass
+| colspan="6" {{n/a}}
+| colspan="2" | Gorilla Glass 5
+|-
+! colspan="2" | Front camera
+| colspan="3" | 5 MP
+| colspan="4" | 13 MP
+| 32 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| 13 MP
+| colspan="5" | 50 MP
+| 48 MP
+| 50 MP
+|-
+! Ultrawide
+| colspan="3" {{n/a}}
+| 5 MP
+| {{n/a}}
+| 5 MP
+| 8 MP
+| 12 MP
+|-
+! Macro
+| colspan="2" {{n/a}}
+| colspan="4" | 2 MP
+| colspan="2" | 5 MP
+|-
+! Depth
+| colspan="3" | 2 MP
+| {{n/a}}
+| 2 MP
+| {{n/a}}
+| colspan="2" {{n/a}}
+|-
+! colspan="2" | RAM
+| 3 GB<br />4 GB
+| 4 GB<br />6 GB<br />8 GB
+| 3 GB<br />4 GB
+| colspan="2" | 4 GB<br />6 GB
+| 4 GB<br />6 GB<br />8 GB
+| colspan="2" | 6 GB<br />8 GB
+|-
+! colspan="2" | Storage
+| colspan="3" | 32 GB<br />64 GB<br />128 GB
+| 128 GB
+| 64 GB<br />128 GB
+| 128 GB
+| colspan="2" | 128 GB<br />256 GB
+|-
+! colspan="2" | Processor
+| colspan="2" | {{small|MediaTek}}<br />Helio P35
+| {{small|Samsung}}<br />Exynos 850
+| {{small|MediaTek}}<br />Helio G80<br />{{small|Samsung}}<br />Exynos 850
+| {{small|MediaTek}}<br />Dimensity 700<br />{{small|Samsung}}<br />Exynos 1330
+| {{small|MediaTek}}<br />Helio G99
+| {{small|MediaTek}}<br />Dimensity 1080
+| {{small|Samsung}}<br />Exynos 1380
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| colspan="8" | 5000
+|-
+! Replaceable
+| colspan="8" {{no}}
+|-
+! Fast Charging
+| {{no}}
+| colspan="4" | 15 W
+| colspan="3" | 25 W
+|-
+! colspan="2" | 3.5&nbsp;mm headphone jack
+| colspan="6" {{yes}}
+| colspan="2" {{no}}
+|-
+! colspan="2" | NFC
+| colspan="2" {{no}}
+| colspan="6" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="6" {{no}}
+| colspan="2" | IP67
+|}
+</div>
+
+===Galaxy Ax5===
+Samsung introduced the 10th generation Galaxy A series in September 2023, and consists of seven models. Key highlights in this generation include:
+* Super AMOLED display for the first time on the A1x series,<ref name=":1">{{Cite web |last=published |first=Jay Bonggolto |date=2023-11-27 |title=The Galaxy A15 is Samsung's first entry-level phone with OLED screen |url=https://www.androidcentral.com/phones/samsung-galaxy-a15-5g-listed-on-walmart |access-date=2026-05-24 |website=Android Central |language=en}}</ref> 120Hz refresh rate for the A2x series,<ref>{{Cite web |title=Samsung Galaxy A25 5G with 6.6″ FHD+ 120Hz AMOLED display, Galaxy A15 5G and A15 4G announced |url=https://www.fonearena.com/blog/412141/samsung-galaxy-a25-5g-price-specifications-galaxy-a15-5g-galaxy-a15.html |access-date=2026-05-24 |website=FoneArena}}</ref> punch-hole display and glass back (for the A3x series)<ref>{{Cite web |last=Ravichandran |first=Sudarshan |date=2024-03-11 |title=Samsung Galaxy A35 is official with 120Hz AMOLED display, Exynos 1380 chip, IP67 rating, and more |url=https://www.gizmochina.com/2024/03/11/samsung-galaxy-a35-launch/ |access-date=2026-05-26 |website=Gizmochina |language=en-US}}</ref>
+* Super Fast Charging (25&nbsp;W) on the lower-end models (A0x<ref>{{Cite web |title=Samsung Galaxy A05 and Galaxy A05s with 6.7″ display, 50MP camera, 5000mAh battery announced |url=https://www.fonearena.com/blog/406228/samsung-galaxy-a05-price-specifications-galaxy-a05s.html |access-date=2026-05-24 |website=FoneArena}}</ref>, A1x<ref name=":1" />)
+* "Key Island" design (except for the A0x line),<ref>{{Cite web |last=Romero |first=Andrew |date=2023-12-13 |title=Samsung reveals the first two Galaxy A phones with funky 'Key Island' design |url=https://9to5google.com/2023/12/13/samsung-key-island-galaxy-a25-a15/ |access-date=2026-05-26 |website=9to5Google}}</ref> reintroduction of the metal device frame (for the A5x series),<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-03-11 |title=Galaxy A55 launches with powerful processor and metal design! |url=https://www.sammobile.com/news/galaxy-a55-launched-exynos-1480-metal-design/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref>
+* Wider [[eSIM]] availability (for A3x and A5x series)<ref>{{Cite web |title=Which Galaxy Phones Support an eSIM? |url=https://www.samsung.com/au/support/mobile-devices/esim-compatibility/ |archive-url=https://web.archive.org/web/20260309070331/https://www.samsung.com/au/support/mobile-devices/esim-compatibility/ |archive-date=2026-03-09 |access-date=2026-05-26 |website=Samsung Australia |language=en-AU}}</ref>
+* 256 GB internal storage option for the A1x and A2x series, 12 GB RAM option for the A5x series<ref>{{Cite web |last=Smith |first=Chris |date=2024-03-11 |title=Samsung Galaxy A55 Is Official With A Surprise: More RAM Than The Galaxy S24 |url=https://www.bgr.com/tech/samsung-galaxy-a55-is-official-with-a-surprise-more-ram-than-the-galaxy-s24/ |access-date=2026-05-26 |website=BGR |language=en-US}}</ref>
+* extended software support for the A1x series, starting with the A15 (4 OS upgrades and 5 years of security updates)<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-12-27 |title=Galaxy A15 is cheapest Samsung phone eligible for four major OS upgrades! |url=https://www.sammobile.com/news/galaxy-a15-eligible-for-four-major-os-upgrades/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref>
+
+While it introduced upgrades, this generation also marked several lasts, such as the A15 and A25 being the last devices (under the A1x and A2x series, respectively) to have the headphone jack, and the A35 and A55 being the last devices (under the A3x and A5x series, respectively) to have support for microSD cards. For the first time in this generation, A5x devices (specifically the A55) were not sold in the US.<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-03-12 |title=Galaxy A55 isn't launching in the USA, at least for now |url=https://www.sammobile.com/news/galaxy-a55-isnt-launching-usa/ |access-date=2025-02-26 |website=SamMobile |language=en-US |archive-date=5 May 2025 |archive-url=https://web.archive.org/web/20250505054147/https://www.sammobile.com/news/galaxy-a55-isnt-launching-usa/ |url-status=live }}</ref>
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A05|A05]]<ref name="gsmarena.com">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a05_and_a05s_go_official_in_malaysia_-news-60012.php|title=Samsung Galaxy A05 and A05s go official in Malaysia|date=25 September 2023|website=GSMArena|access-date=25 September 2023|archive-date=13 August 2025|archive-url=https://web.archive.org/web/20250813055725/https://www.gsmarena.com/samsung_galaxy_a05_and_a05s_go_official_in_malaysia_-news-60012.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A05s|A05s]]<ref name="gsmarena.com"/>
+! style="min-width: 8em" | [[Samsung Galaxy A15|A15]]<ref>{{cite web|url= https://www.gsmarena.com/samsung_galaxy_a15-12637.php|title=Samsung Galaxy A15 |date=11 December 2023|website=GSMArena|access-date=12 December 2023}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A15 5G|A15 5G]]<ref>{{cite web|url= https://www.gsmarena.com/samsung_galaxy_a15_5g-12638.php|title=Samsung Galaxy A15 5G |date=11 December 2023|website=GSMArena|access-date=12 December 2023}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A25 5G|A25 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a25-12555.php|title=Samsung Galaxy A25|date=11 December 2023|website=GSMArena|access-date=12 December 2023|archive-date=11 August 2025|archive-url=https://web.archive.org/web/20250811154439/https://www.gsmarena.com/samsung_galaxy_a25-12555.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A35 5G|A35 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a35-12705.php|title=Samsung Galaxy A35|date=11 March 2024|website=GSMArena|access-date=11 March 2024|archive-date=3 September 2025|archive-url=https://web.archive.org/web/20250903035420/https://www.gsmarena.com/samsung_galaxy_a35-12705.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A55 5G|A55 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a55-12824.php|title=Samsung Galaxy A55|date=11 March 2024|website=GSMArena|access-date=11 March 2024|archive-date=17 August 2025|archive-url=https://web.archive.org/web/20250817115301/https://www.gsmarena.com/samsung_galaxy_a55-12824.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| style="background:#f8eaba" colspan="2" | Security only
+| style="background:#d4f4b4" colspan="5" | Supported
+|-
+! rowspan="2" | Dates
+! Announced
+| colspan="2" | 25 September 2023
+| colspan="3" | 11 December 2023
+| colspan="2" | 11 March 2024
+|-
+! Released
+| 15 October 2023
+| 18 October 2023
+| colspan="3" | 16 December 2023
+| colspan="2" | 15 March 2024
+|-
+! rowspan="3" | OS
+! Initial
+| colspan="2" | [[One UI|One UI Core 5.1]]<br />{{small|[[Android 13]]}}
+| colspan="3" | One UI 6<br />{{small|[[Android 14]]}}
+| colspan="2" | One UI 6.1<br />{{small|Android 14}}
+|-
+! Latest
+| colspan="2" | One UI 7<br />{{small|[[Android 15]]}}
+| colspan="5" | One UI 9.0<br />{{small|[[Android 17]]}}
+|-
+! Support
+| colspan="2" | 2 major Android updates
+| colspan="5" | 4 major Android updates
+|-
+! rowspan="3" | Dimensions<br />{{small|mm (in)}}
+! Height
+| {{convert|168.8|mm|in|abbr=values}}
+| {{convert|168|mm|in|abbr=values}}
+| colspan="2" | {{convert|160.1|mm|in|abbr=values}}
+| {{convert|161|mm|in|abbr=values}}
+| {{convert|161.7|mm|in|abbr=values}}
+| {{convert|161.1|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|78.2|mm|in|abbr=values}}
+| {{convert|77.8|mm|in|abbr=values}}
+| colspan="2" | {{convert|76.8|mm|in|abbr=values}}
+| {{convert|76.5|mm|in|abbr=values}}
+| {{convert|78|mm|in|abbr=values}}
+| {{convert|77.4|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="2" | {{convert|8.8|mm|in|abbr=values}}
+| colspan="2" | {{convert|8.4|mm|in|abbr=values}}
+| {{convert|8.3|mm|in|abbr=values}}
+| colspan="2" | {{convert|8.2|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br />{{small|g (lb)}}
+| {{convert|195|g|lb|abbr=values}}
+| {{convert|194|g|lb|abbr=values}}
+| colspan="2" | {{convert|200|g|lb|abbr=values}}
+| {{convert|197|g|lb|abbr=values}}
+| {{convert|209|g|lb|abbr=values}}
+| {{convert|213|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#edeeec|border=silver}} {{Color box|#cddea8|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#b4b5df|border=silver}} {{Color box|#cddea8|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="3" | {{Color box|#edeeec|border=silver}} {{Color box|#9aa9c7|border=silver}} {{Color box|#f4f5b3|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|bddeec|border=silver}} {{Color box|#e7d1e7|border=silver}} {{Color box|#f4f5b3|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="6" | Display
+! Size
+| colspan="2" | {{convert|6.7|in|mm|abbr=on}}
+| colspan="3" | {{convert|6.5|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.6|in|mm|abbr=on}}
+|-
+! Resolution
+| 720 x 1600
+| 1080 x 2400
+| colspan="5" | 1080 x 2340
+|-
+! Refresh Rate
+| 60&nbsp;Hz
+| colspan="3" | 90&nbsp;Hz
+| colspan="3" | 120&nbsp;Hz
+|-
+! Type
+| colspan="2" | PLS LCD
+| colspan="5" |Super AMOLED
+|-
+! Camera cutout
+| colspan="5" | Infinity-U
+| colspan="2" | Infinity-O
+|-
+! Glass
+| colspan="4" {{n/a}}
+| colspan=“1” | Corning Gorilla Glass 5
+| colspan="2" | Corning Gorilla Glass Victus+
+|-
+! colspan="2" | Front camera
+| 8 MP
+| colspan="5" | 13 MP
+| 32 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| colspan="7" | 50 MP
+|-
+! Ultrawide
+| colspan="2" {{n/a}}
+| colspan="2" | 5 MP
+| colspan="2" | 8 MP
+| 12 MP
+|-
+! Macro
+| {{n/a}}
+| colspan="4" | 2 MP
+| colspan="2" | 5 MP
+|-
+! Depth
+| colspan="2" | 2 MP
+| colspan="5" {{n/a}}
+|-
+! colspan="2" | RAM
+| colspan="2" | 4 GB<br>6 GB
+| colspan="2" | 4 GB<br>6 GB<br>8 GB
+| colspan="2" | 6 GB<br>8 GB
+| 8 GB<br>12 GB
+|-
+! colspan="2" | Storage
+| colspan="2" | 64 GB<br>128 GB
+| colspan="5" | 128 GB<br>256 GB
+|-
+! colspan="2" | Processor
+| {{small|MediaTek}}<br />Helio G85
+| {{small|Qualcomm}}<br />Snapdragon 680
+| {{small|MediaTek}}<br />Helio G99
+| {{small|MediaTek}}<br />Dimensity 6100+
+| {{small|Samsung}}<br />Exynos 1280
+| {{small|Samsung}}<br />Exynos 1380
+| {{small|Samsung}}<br />Exynos 1480
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| colspan="7" | 5000
+|-
+! Replaceable
+| colspan="7" {{no}}
+|-
+! Fast Charging
+| colspan="7" | 25 W
+|-
+! colspan="2" | 3.5&nbsp;mm headphone jack
+| colspan="5" {{yes}}
+| colspan="2" {{no}}
+|-
+! colspan="2" | NFC
+| colspan="2" {{no}}
+| colspan="5" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="5" {{no}}
+| colspan="2" | IP67
+|}
+</div>
+
+===Galaxy Ax6===
+Samsung introduced the 11th generation Galaxy A series in August 2024, and consists of eight models. Key highlights in this generation include:
+* Standardized hardware features (which includes the availability of the fingerprint scanner in all of its models and 6.7" display)
+* 45W Super Fast Charging on the A3x and A5x series<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-03-01 |title=Galaxy A56 and A36 support same charging speed as Samsung's best flagship |url=https://www.sammobile.com/news/samsung-galaxy-a56-a36-45w-charging/ |access-date=2026-05-24 |website=SamMobile |language=en-US}}</ref>
+* Extended software support for A0x series (starting with A06 5G; 4 OS upgrades and 4 years of security updates),<ref>{{Cite web |last=Onawole |first=Habeeb |date=2025-02-19 |title=Samsung Galaxy A06 5G launches with 90Hz display, Dimensity 6300, and a promise of 4 OS upgrades |url=https://www.notebookcheck.net/Samsung-Galaxy-A06-5G-launches-with-90Hz-display-Dimensity-6300-and-a-promise-of-4-OS-upgrades.964126.0.html |access-date=2025-03-02 |website=Notebookcheck |language=en |archive-date=25 August 2025 |archive-url=https://web.archive.org/web/20250825042901/https://www.notebookcheck.net/Samsung-Galaxy-A06-5G-launches-with-90Hz-display-Dimensity-6300-and-a-promise-of-4-OS-upgrades.964126.0.html |url-status=live }}</ref> and A16 and higher devices (6 OS upgrades and 6 years of security updates)<ref>{{Cite web |last1=SamMobile |last2=Shaik |first2=Asif Iqbal |date=2024-10-18 |title=Galaxy A16 goes official as cheapest phone to get six Android OS updates |url=https://www.sammobile.com/news/galaxy-a16-4g-launched-six-android-os-updates-france/ |access-date=2025-03-02 |website=SamMobile |language=en-US |archive-date=2 August 2025 |archive-url=https://web.archive.org/web/20250802123259/https://www.sammobile.com/news/galaxy-a16-4g-launched-six-android-os-updates-france/ |url-status=live }}</ref><ref>{{Cite web |last=Jain |first=Anshuman |date=2025-03-02 |title=Samsung Unveils 2025 Galaxy A Series with new AI Goodies, 6-Year Update Promise |url=https://beebom.com/samsung-2025-galaxy-a-series-a56-a36-a26-announced/ |access-date=2025-03-02 |website=Beebom |language=en-US |archive-date=24 August 2025 |archive-url=https://web.archive.org/web/20250824182316/https://beebom.com/samsung-2025-galaxy-a-series-a56-a36-a26-announced/ |url-status=live }}</ref>
+
+This series marks the last time that a device released under this generation would have a short software support (2 OS upgrades and 4 years of security updates)<ref name=":0">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-10-31 |title=Samsung updates Galaxy A06 with One UI 8 |url=https://www.sammobile.com/news/galaxy-a06-one-ui-8-android-16-update-released/ |access-date=2025-11-03 |website=SamMobile |language=en-US |quote=One UI 8.0 [Android 16] is the last major software update for the Galaxy A06.}}</ref> and have an eMMC storage as its storage type.<ref name=":4" /> However, this generation was the first time to remove the microSD slot starting with the A36 and A56<ref>{{Cite web |last=Matei |first=Mihai |date=2025-03-01 |title=Galaxy A56 and Galaxy A36 got a premium phone downgrade |url=https://www.sammobile.com/news/galaxy-a56-and-galaxy-a36-got-a-premium-phone-downgrade/ |access-date=2026-06-10 |website=SamMobile |language=en-US}}</ref> and the headphone jack starting with the A16 and A26.<ref>{{Cite web |last=Matei |first=Mihai |date=2025-01-13 |title=PSA: Galaxy A16 is the first without a 3.5mm headphone port |url=https://www.sammobile.com/news/galaxy-a16-first-without-3-5mm-headphone-port/ |access-date=2026-06-22 |website=SamMobile |language=en-US |quote=Although the lack of a 3.5mm audio port is a new development for the Galaxy A1x series, Samsung has been moving away from this standard with other Galaxy phone models for over half a decade now.}}</ref><ref>{{Cite web |last=Matei |first=Mihai |date=2025-03-11 |title=How the Galaxy A26 keeps boredom out of the equation |url=https://www.sammobile.com/news/how-galaxy-a26-keeps-boredom-out-of-the-equation/ |access-date=2026-06-22 |website=SamMobile |language=en-US |quote=Indeed, the Galaxy A26 is the first in the A2x series to ditch the 3.5mm headphone port.}}</ref><div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy A06|A06]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a06-13265.php|title=Samsung Galaxy A06 |date=16 August 2024|website=GSMArena|access-date=16 August 2024}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A06 5G|A06 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a06_5g-13662.php|title=Samsung Galaxy A06 5G|date=19 February 2025|website=GSMArena|access-date=27 February 2025|archive-date=22 August 2025|archive-url=https://web.archive.org/web/20250822075823/https://www.gsmarena.com/samsung_galaxy_a06_5g-13662.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A16|A16]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a16_5g-13383.php|title=Samsung Galaxy A16 |date=17 October 2024|website=GSMArena|access-date=17 October 2024}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A16 5G|A16 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a16_5g-13346.php|title=Samsung Galaxy A16 5G |date=7 October 2024|website=GSMArena|access-date=7 October 2024}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A26 5G|A26 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a26-13679.php|title=Samsung Galaxy A26 5G|date=1 March 2025|website=GSMArena|access-date=2 March 2024|archive-date=28 September 2025|archive-url=https://web.archive.org/web/20250928162209/https://www.gsmarena.com/samsung_galaxy_a26-13679.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A36 5G|A36 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a36-13497.php|title=Samsung Galaxy A36 5G|date=1 March 2025|website=GSMArena|access-date=2 March 2024|archive-date=4 September 2025|archive-url=https://web.archive.org/web/20250904111523/https://www.gsmarena.com/samsung_galaxy_a36-13497.php|url-status=live}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy A56 5G|A56 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a56-13603.php|title=Samsung Galaxy A56 5G|date=1 March 2025|website=GSMArena|access-date=2 March 2024|archive-date=4 September 2025|archive-url=https://web.archive.org/web/20250904101902/https://www.gsmarena.com/samsung_galaxy_a56-13603.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| style="background:#f8eaba" | Security only
+| style="background:#d4f4b4" colspan="6" |Supported
+|-
+! rowspan="2" | Dates
+! Announced
+| 16 August 2024
+| rowspan="2" | 19 February 2025
+| 15 October 2024
+| 7 October 2024
+| colspan="3" | 2 March 2025
+|-
+! Released
+| 22 August 2024
+| 20 November 2024
+| 25 October 2024
+| 19 March 2025
+| colspan="2" | 10 March 2025
+|-
+! rowspan="3" | OS
+! Initial
+| [[One UI|One UI 6.1]]<br />{{small|[[Android 14]]}}
+| [[One UI|One UI 7]]<br />{{small|[[Android 15]]}}
+| colspan="2" | One UI 6.1<br />{{small|Android 14}}
+| colspan="3" | [[One UI|One UI 7]]<br />{{small|[[Android 15]]}}
+|-
+! Latest
+| One UI 8<br />{{small|[[Android 16]]}}
+| colspan="6" |One UI 9.0<br />{{small|[[Android 17]]}}
+|-
+! Support
+| 2 major Android updates<ref name=":0" />
+|4 major Android updates
+| colspan="5" | 6 major Android updates
+|-
+! rowspan="3" | Dimensions<br />{{small|mm (in)}}
+! Height
+| colspan="2" | {{convert|167.3|mm|in|abbr=values}}
+| colspan="2" | {{convert|164.4|mm|in|abbr=values}}
+| {{convert|164|mm|in|abbr=values}}
+| {{convert|162.9|mm|in|abbr=values}}
+| {{convert|162.2|mm|in|abbr=values}}
+|-
+! Width
+| colspan="2" | {{convert|77.3|mm|in|abbr=values}}
+| colspan="2" | {{convert|77.9|mm|in|abbr=values}}
+| {{convert|77.5|mm|in|abbr=values}}
+| {{convert|78.2|mm|in|abbr=values}}
+| {{convert|77.5|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="2" | {{convert|8|mm|in|abbr=values}}
+| colspan="2" | {{convert|7.9|mm|in|abbr=values}}
+| {{convert|7.7|mm|in|abbr=values}}
+| colspan="2" | {{convert|7.4|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br />{{small|g (lb)}}
+| {{convert|189|g|lb|abbr=values}}
+| {{convert|191|g|lb|abbr=values}}
+| colspan="3" | {{convert|200|g|lb|abbr=values}}
+| {{convert|195|g|lb|abbr=values}}
+| {{convert|198|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#edeeec|border=silver}} {{Color box|#dfcd9b|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#c2d5cf|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#e9e4c5|border=silver}} {{Color box|#edeeec|border=silver}} {{Color box|#aadcd9|border=silver}} {{Color box|#444e5a|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#161824|border=silver}} {{Color box|#b6dbd1|border=silver}} {{Color box|#fbb6a5|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#161824|border=silver}} {{Color box|#dcebd4|border=silver}} {{Color box|#c5c6e2|border=silver}}
+| {{Color box|#cbcdcc|border=silver}} {{Color box|#4d4e50|border=silver}} {{Color box|#aab4ac|border=silver}} {{Color box|#efdee6|border=silver}}
+|-
+! rowspan="6" | Display
+! Size
+| colspan="7" | {{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+| colspan="2" | 720 x 1600
+| colspan="5" | 1080 x 2340
+|-
+! Refresh Rate
+| colspan="1" | 60&nbsp;Hz
+| colspan="3" | 90&nbsp;Hz
+| colspan="3" | 120&nbsp;Hz
+|-
+! Type
+| colspan="2" | PLS LCD
+| colspan="5" | Super AMOLED
+|-
+! Camera cutout
+| colspan="5" | Infinity-U
+| colspan="2" | Infinity-O
+|-
+! Glass
+| colspan="4" {{n/a}}
+| colspan="3" | Corning Gorilla Glass Victus+
+|-
+! colspan="2" | Front camera
+| colspan="2" | 8 MP
+| colspan="3" | 13 MP
+| colspan="2" | 12 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| colspan="7" | 50 MP
+|-
+! Ultrawide
+| colspan="2" {{n/a}}
+| colspan="2" | 5 MP
+| colspan="2" | 8 MP
+| 12 MP
+|-
+! Macro
+| colspan="2" {{n/a}}
+| colspan="3" | 2 MP
+| colspan="2" | 5 MP
+|-
+! Depth
+| colspan="2" | 2 MP
+| colspan="5" {{n/a}}
+|-
+! colspan="2" | RAM
+| colspan="2" | 4 GB<br>6 GB
+| colspan="2" | 4 GB<br>6 GB<br>8 GB
+| 6 GB<br>8 GB
+| 6 GB<br>8 GB<br>12 GB
+| 8 GB<br>12 GB
+|-
+! colspan="2" | Storage
+| colspan="2" | 64 GB<br>128 GB
+| colspan="5" | 128 GB<br>256 GB
+|-
+! colspan="2" | Processor
+| {{small|MediaTek}}<br />Helio G85
+| {{small|MediaTek}}<br />Dimensity 6300
+| {{small|MediaTek}}<br />Helio G99
+| {{small|Samsung}}<br />Exynos 1330<br />{{small|MediaTek}}<br />Dimensity 6300
+| {{small|Samsung}}<br />Exynos 1280<br />{{small|Samsung}}<br />Exynos 1380
+| {{small|Qualcomm}}<br />Snapdragon 6 Gen 3
+| {{small|Samsung}}<br />Exynos 1580
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| colspan="7" | 5000
+|-
+! Replaceable
+| colspan="7" {{no}}
+|-
+! Fast Charging
+| colspan="5" | 25 W
+| colspan="2" | 45 W
+|-
+! colspan="2" | 3.5&nbsp;mm headphone jack
+| colspan="2" {{yes}}
+| colspan="5" {{no}}
+|-
+! colspan="2" | NFC
+| colspan="2" {{no}}
+| colspan="5" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="1" {{no}}
+| colspan="3" | IP54
+| colspan="3" | IP67
+|}
+</div>
+
+===Galaxy Ax7===
+Samsung introduced the 12th generation Galaxy A series in August 2025, and consists of seven models. Key highlights in this generation include:
+* the introduction of OIS camera for the A1x series, punch-hole (Infinity O) display for the A2x series
+* extended software support for the A0x series (6 OS upgrades and 6 years of security updates)<ref name=":2">{{Cite web |title=Waktunya Punya Samsung Galaxy A07, HP Sejutaan yang Makin Tangguh dan Awet |trans-title=It's Time to Get the Galaxy A07, a phone that's even more powerful and durable |url=https://news.samsung.com/id/waktunya-punya-samsung-galaxy-a07-hp-sejutaan-yang-makin-tangguh-dan-awet |access-date=2025-08-23 |website=Samsung Newsroom (Indonesia) |language=id |publication-date=2025-08-22}}</ref>
+* introduction of the 256 GB (for the A0x series)<ref name=":2" /> and 512 GB (for the A5x series)<ref>{{Cite web |last=Matei |first=Mihai |date=2026-03-25 |title=The Galaxy A57 is the first A series phone with 512GB of storage |url=https://www.sammobile.com/news/galaxy-a57-first-a-series-phone-with-512gb-of-storage/ |access-date=2026-03-25 |website=SamMobile |language=en-US}}</ref> internal storage options
+* reintroduction of the IP68 rating last seen on Galaxy A8 and A8+ (for the A3x and A5x series)<ref>{{Cite web |last=Farooqui |first=Adnan |date=2026-03-25 |title=Galaxy A57 and A37 bring back IP68 to Samsung's mid-rangers |url=https://www.sammobile.com/news/galaxy-a57-and-a37-bring-back-ip68-to-samsungs-mid-rangers/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref>
+This series marks the first time that all devices in the lineup now feature [[Universal Flash Storage|UFS]] storage, with the Galaxy A07 becoming the first in the A0x series to include this faster storage type.<ref>{{Cite web |date=2025-09-19|title=Samsung Galaxy A07 4G review (Software and performance)|url=https://www.gsmarena.com/samsung_galaxy_a07_4g-review-2883.php|access-date=2025-12-24|website=GSMArena.com|language=en-US|quote=The Galaxy A07 4G brings a welcome upgrade to UFS 2.2 storage, compared to the eMMC 5.1 on its predecessor.}}</ref> This is a shift from previous generations, where at least one Galaxy A series device still relied on the older [[MultiMediaCard|eMMC]] storage.<ref name=":4">{{Cite web |date=2024-09-11 |title=Samsung Galaxy A06 review |url=https://www.gsmarena.com/samsung_galaxy_a06-review-2743p4.php |access-date=2026-06-04 |website=GSMArena |language=en-US |quote=The Galaxy A06 is starved for storage in its base version, with only 64GB... Unfortunately, the storage is eMMC 5.1 and thus quite slow for today's standards.}}</ref><div class="overflowbugx" style="overflow:auto; width:100%;">
+{|class="wikitable" style="text-align:center; font-size:90%;"
+!colspan="2"|Model
+!style="min-width: 8em"|[[Samsung Galaxy A07|A07]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a07-14066.php|title=Samsung Galaxy A07|date=23 August 2025|website=GSMArena|access-date=23 August 2025|archive-date=30 August 2025|archive-url=https://web.archive.org/web/20250830024232/https://www.gsmarena.com/samsung_galaxy_a07-14066.php|url-status=live}}</ref>
+![[Samsung Galaxy A07|A07s]]<ref>{{Cite web |title=Samsung Galaxy A07s - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_a07s-14930.php |access-date=2026-11-06 |website=GSMArena}}</ref>
+! style="min-width: 8em" |[[Samsung Galaxy A07 5G|A07 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a07_5g-14409.php|title=Samsung Galaxy A07 5G|date=13 January 2026|website=GSMArena|access-date=13 January 2026|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A17|A17]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a17-14157.php|title=Samsung Galaxy A17|date=18 September 2025|website=GSMArena|access-date=18 August 2025|archive-date=17 September 2025|archive-url=https://web.archive.org/web/20250917163925/https://www.gsmarena.com/samsung_galaxy_a17-14157.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A17 5G|A17 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a17_5g-14041.php|title=Samsung Galaxy A17 5G|date=7 August 2025|website=GSMArena|access-date=7 August 2025|archive-date=6 September 2025|archive-url=https://web.archive.org/web/20250906095756/https://www.gsmarena.com/samsung_galaxy_a17_5g-14041.php|url-status=live}}</ref>
+![[Samsung Galaxy A27 5G|A27 5G]]<ref>{{Cite web |title=Samsung Galaxy A27 |url=https://www.gsmarena.com/samsung_galaxy_a27_5g-14606.php |access-date=2026-06-25 |website=GSMArena}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A37 5G|A37 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a37_5g-14378.php|title=Samsung Galaxy A37 5G|date=25 March 2026|website=GSMArena|access-date=7 August 2025|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A57 5G|A57 5G]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a57_5g-14379.php|title=Samsung Galaxy A57 5G|date=25 March 2026|website=GSMArena|access-date=7 August 2025|url-status=live}}</ref>
+|-
+!colspan="2"|Support status
+| colspan="8" style="background:#d4f4b4" |Supported
+|-
+!rowspan="2"|Dates
+!Announced
+|rowspan="2"|23 August 2025
+| rowspan="2" |7 September 2026
+| rowspan="2" |12 January 2026
+|rowspan="2"|18 September 2025
+|6 August 2025
+|25 June 2026
+|colspan="2"|25 March 2026
+|-
+!Released
+|18 August 2025
+|3 July 2026
+|colspan="2"|10 April 2026
+|-
+!rowspan="3"|OS
+!Initial
+|colspan="1"|[[One UI|One UI 7]]<br>{{small|[[Android 15]]}}
+| colspan="1" |One UI 8.5<br>{{small|[[Android 16]]}}
+| colspan="1" |One UI 8<br>{{small|Android 16}}
+| colspan="2" |One UI 7<br>{{small|Android 15}}
+|colspan="3"|One UI 8.5<br>{{small|Android 16}}
+|-
+!Latest
+| colspan="8" |One UI 9.0<br>{{small|[[Android 17]]}}
+|-
+!Support
+| colspan="8" |6 major Android updates
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+!Height
+| colspan="3" |{{convert|167.4|mm|in|abbr=values}}
+|colspan="2"|{{convert|164.4|mm|in|abbr=values}}
+|{{convert|162.4|mm|in|abbr=values}}
+|{{convert|162.9|mm|in|abbr=values}}
+|{{convert|161.5|mm|in|abbr=values}}
+|-
+!Width
+| colspan="3" |{{convert|77.4|mm|in|abbr=values}}
+|colspan="2"|{{convert|77.9|mm|in|abbr=values}}
+|{{convert|78.2|mm|in|abbr=values}}
+|{{convert|78.2|mm|in|abbr=values}}
+|{{convert|76.8|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="2" | {{convert|7.6|mm|in|abbr=values}}
+| {{convert|8.2|mm|in|abbr=values}}
+| colspan="2" | {{convert|7.5|mm|in|abbr=values}}
+|{{convert|7.8|mm|in|abbr=values}}
+| {{convert|7.4|mm|in|abbr=values}}
+| {{convert|6.9|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+| colspan="2" | {{convert|184|g|lb|abbr=values}}
+| {{convert|199|g|lb|abbr=values}}
+| {{convert|190|g|lb|abbr=values}}
+| {{convert|192|g|lb|abbr=values}}
+|{{convert|200|g|lb|abbr=values}}
+| {{convert|196|g|lb|abbr=values}}
+| {{convert|179|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| colspan="2" | {{Color box|#B8BCE6|border=silver}} {{Color box|#2F4F4F|border=silver}} {{Color box|#1F262A|border=silver}}
+| {{Color box|#B8BCE6|border=silver}} {{Color box|#72b0bd|border=silver}} {{Color box|#1F262A|border=silver}}
+| {{Color box|#afc7d3|border=silver}} {{Color box|#707071|border=silver}} {{Color box|#212721|border=silver}}
+| {{Color box|#707071|border=silver}} {{Color box|#304561|border=silver}} {{Color box|#212721|border=silver}}
+|{{Color box|#f6f6f6|border=silver}} {{Color box|#3c5b8a|border=silver}} {{Color box|#c5e9ea|border=silver}} {{Color box|#ffb6c1|border=silver}}
+| {{Color box|#f6f6f6|border=silver}} {{Color box|#c0b6ce|border=silver}} {{Color box|#525257|border=silver}} {{Color box|#304561|border=silver}}
+| {{Color box|#afc7d3|border=silver}} {{Color box|#B8BCE6|border=silver}} {{Color box|#59565d|border=silver}} {{Color box|#304561|border=silver}}
+|-
+! rowspan="6" | Display
+! Size
+| colspan="8" | {{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+| colspan="3" | 720 x 1600
+| colspan="5" | 1080 x 2340
+|-
+! Refresh Rate
+| colspan="2" | 90&nbsp;Hz
+| colspan="1" | 120&nbsp;Hz
+| colspan="2" | 90&nbsp;Hz
+| colspan="3" |120&nbsp;Hz
+|-
+! Type
+| colspan="3" | PLS LCD
+| colspan="4" | Super AMOLED
+| Super AMOLED+
+|-
+! Camera cutout
+| colspan="5" | Infinity-U
+|colspan="3"|Infinity-O
+|-
+! Glass
+| colspan="3" {{n/a}}
+| colspan="2" | Corning Gorilla Glass Victus
+| colspan="3" | Corning Gorilla Glass Victus+
+|-
+! colspan="2" | Front camera
+| colspan="3" | 8 MP
+| colspan="2" | 13 MP
+|colspan="3"|12MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| colspan="8" | 50 MP
+|-
+! Ultrawide
+| colspan="3" {{n/a}}
+| colspan="3" | 5 MP
+| 8 MP
+| 12 MP
+|-
+! Macro
+| colspan="3" {{n/a}}
+| colspan="3" | 2 MP
+| colspan="2" | 5 MP
+|-
+! Depth
+| colspan="3" | 2 MP
+| colspan="5" {{n/a}}
+|-
+! colspan="2" | RAM
+| colspan="3" | 4 GB<br>6 GB<br>8 GB
+| colspan="2" | 4 GB<br>6 GB<br>8 GB
+|6 GB<br>8 GB
+| 6 GB<br>8 GB<br>12 GB
+| 8 GB<br>12 GB
+|-
+! colspan="2" | Storage
+| colspan="3" | 64 GB<br>128 GB<br>256 GB
+| colspan="4" | 128 GB<br>256 GB
+| 128 GB<br>256 GB<br />512 GB
+|-
+! colspan="2" | Processor
+|colspan="1"|{{small|MediaTek}}<br>Helio G99
+| colspan="1" |{{small|MediaTek}}<br>Helio G99+
+| colspan="1" |{{small|MediaTek}}<br>Dimensity 6300
+|colspan="1"|{{small|MediaTek}}<br>Helio G99
+| {{small|Samsung}}<br />Exynos 1330
+|{{small|Qualcomm}}<br />Snapdragon 6 Gen 3
+| {{small|Samsung}}<br />Exynos 1480
+| {{small|Samsung}}<br />Exynos 1680
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| colspan="2" | 5000
+| colspan="1" | 6000
+| colspan="5" | 5000
+|-
+! Replaceable
+| colspan="8" {{no}}
+|-
+! Fast Charging
+| colspan="6" | 25 W
+| colspan="2" | 45 W
+|-
+! colspan="2" | 3.5&nbsp;mm headphone jack
+| colspan="3" {{yes}}
+| colspan="5" {{no}}
+|-
+! colspan="2" | NFC
+| colspan="3" {{no}}
+| colspan="5" {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="5" | IP54
+|IP64
+| colspan="2" | IP68
+|}
+</div>
+
+===Galaxy Ax8===
+Samsung introduced the 13th generation Galaxy A series in September 2026. 
+
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{|class="wikitable" style="text-align:center; font-size:90%;"
+!colspan="2" | Model
+!style="min-width: 8em" |[[Samsung Galaxy A08|A08]]<ref>{{Cite web |title=Samsung Galaxy A08 4G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_a08-14938.php |access-date=2026-09-16 |website=GSMArena}}</ref>
+!style="min-width: 8em" |[[Samsung Galaxy A18|A18]]<ref name=":5">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a18-14941.php|title=Samsung Galaxy A18|date=15 September 2026|website=GSMArena|access-date=15 September 2026|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="2" style="background:#d4f4b4" | Supported
+|-
+! rowspan="2" | Dates
+! Announced
+| rowspan="2" colspan="2" | 15 September 2026
+|-
+! Released
+|-
+! rowspan="3" | OS
+! Initial
+| colspan="2" |[[One UI|One UI 9]]<br>{{small|[[Android 17]]}}
+|-
+! Latest
+| colspan="2" |[[One UI|One UI 9]]<br>{{small|[[Android 17]]}}
+|-
+! Support
+| colspan="2" |6 major Android updates
+|-
+! rowspan="3" | Dimensions<br>{{small|mm (in)}}
+! Height
+| colspan="1" |{{convert|167.4|mm|in|abbr=values}}
+| colspan="1" | {{convert|164.4|mm|in|abbr=values}}
+|-
+! Width
+| colspan="1" |{{convert|77.4|mm|in|abbr=values}}
+| colspan="1" | {{convert|77.9|mm|in|abbr=values}}
+|-
+! Depth
+| colspan="1" |{{convert|8.0|mm|in|abbr=values}}
+| colspan="1" | {{convert|7.7|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+|{{convert|197|g|lb|abbr=values}}
+| {{convert|196|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+|{{Color box|#CBD3EA|border=silver}} {{Color box|#477A7B|border=silver}} {{Color box|#041E42|border=silver}}
+| {{Color box|#c2c7ca|border=silver}} {{Color box|#a4c8e1|border=silver}} {{Color box|#40424b|border=silver}}
+|-
+! rowspan="6" | Display
+! Size
+| colspan="2" |{{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+|720 x 1600
+| colspan="1" | 1080 x 2340
+|-
+! Refresh Rate
+| colspan="2" |90&nbsp;Hz
+|-
+!Type
+|PLS LCD
+|Super AMOLED
+|-
+!Camera cutout
+|colspan="2"|Infinity-U
+|-
+! Glass
+|{{n/a}}
+| colspan="1" | Corning Gorilla Glass 3
+|-
+! colspan="2" | Front camera
+|8 MP
+| colspan="1" | 13 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+|colspan="2"|50 MP
+|-
+! Ultrawide
+|{{n/a}}
+| colspan="1" | 5 MP
+|-
+! Macro
+|{{n/a}}
+| colspan="1" | 2 MP
+|-
+! Depth
+|2 MP
+| colspan="1" {{n/a}}
+|-
+! colspan="2" | RAM
+| colspan="2" |4 GB<br>6 GB<br>8 GB
+|-
+! colspan="2" | Storage
+|colspan="2"|64 GB<br>128 GB<br>256 GB
+|-
+! colspan="2" | Processor
+|colspan="1"|{{small|MediaTek}}<br>Helio G99
+|{{small|Samsung}}<br>Exynos 1610
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+|6000
+| colspan="1" | 5000
+|-
+! Replaceable
+| colspan="2" {{no}}
+|-
+! Fast Charging
+| colspan="2" |25 W
+|-
+! colspan="2" | 3.5&nbsp;mm headphone jack
+| {{Yes}}
+| {{no}}
+|-
+! colspan="2" | NFC
+| {{No}}
+| {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="2" |IP64
+|}
+</div>
+
+==Tablets==
+[[File:Samsung Galaxy Tab A logo.png|thumb|280px|Galaxy Tab A logo in 2015]]
+In March 2015, Samsung introduced the [[Galaxy Tab A]] series with [[Samsung Galaxy Tab A 8.0|8.0 inch]] and [[Samsung Galaxy Tab A 9.7|9.7 inch]] displays, a [[S Pen]] stylus, as well as preloaded [[Samsung]] applications. The [[S Pen]] feature on the Galaxy Tab A series, makes the first Samsung Galaxy device to be equipped with the Samsung stylus outside of the Note series. Succeeding Tab A models didn't have the [[S Pen]] feature to reposition its series to the budget line-up. A kids edition was also made available in select countries, starting with the Galaxy Tab A9 series, which included a stylus.<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-12-09 |title=Samsung launches Galaxy Tab A9, Tab A9+ Kids Edition |url=https://www.sammobile.com/news/samsung-galaxy-tab-a9-plus-kids-edition-launched/ |access-date=2025-04-14 |website=SamMobile |language=en-US}}</ref> Since the release of the Galaxy Tab A11/A11+ in September 2025, software support for those tablets now match with those of the Galaxy Tab S lineup, supporting up to 7 years of operating system and security updates.<ref>{{Cite web |last=Brecher |first=Hannes |date=2025-09-30 |title=Samsung launches Galaxy Tab A11 Plus with DeX and 7 years of updates |url=https://www.notebookcheck.net/Samsung-launches-Galaxy-Tab-A11-Plus-with-DeX-and-7-years-of-updates.1128130.0.html |access-date=2025-10-03 |website=Notebookcheck |language=en |archive-date=1 October 2025 |archive-url=https://web.archive.org/web/20251001083344/https://www.notebookcheck.net/Samsung-launches-Galaxy-Tab-A11-Plus-with-DeX-and-7-years-of-updates.1128130.0.html |url-status=live }}</ref>
+===Galaxy Tab A 8" series===
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{|class="wikitable" style="text-align:center; font-size:90%;"
+!colspan="2" | Model
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 8.0|A 8.0 (2015)]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_8_0_(2015)-7121.php|title=Samsung Galaxy Tab A 8.0 (2015)|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=12 March 2023|archive-url=https://web.archive.org/web/20230312172605/https://www.gsmarena.com/samsung_galaxy_tab_a_8_0_(2015)-7121.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 8.0|A 8.0 (2017)]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_8_0_(2017)-8725.php|title=Samsung Galaxy Tab A 8.0 (2017)|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=8 August 2025|archive-url=https://web.archive.org/web/20250808075439/https://www.gsmarena.com/samsung_galaxy_tab_a_8_0_(2017)-8725.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 8.0|A 8.0 (2018)]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_8_0_(2018)-9665.php|title=Samsung Galaxy Tab A 8.0 (2018)|date=17 October 2023|website=GSMArena|access-date=17 October 2023}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 8.0|A 8.0 (2019)]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_8_0_(2019)-9760.php|title=Samsung Galaxy Tab A 8.0 (2019)|date=17 October 2023|website=GSMArena|access-date=17 October 2023}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A7|A 8.4 (2020)]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_8_4_(2020)-10483.php|title=Samsung Galaxy Tab A 8.4 (2020)|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=8 August 2025|archive-url=https://web.archive.org/web/20250808075542/https://www.gsmarena.com/samsung_galaxy_tab_a_8_4_(2020)-10483.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A7 Lite|A7 Lite]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a7_lite-10933.php|title=Samsung Galaxy Tab A7 Lite|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=14 March 2023|archive-url=https://web.archive.org/web/20230314185355/https://www.gsmarena.com/samsung_galaxy_tab_a7_lite-10933.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A9|A9]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a9-12616.php|title=Samsung Galaxy Tab A9|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=2 August 2025|archive-url=https://web.archive.org/web/20250802133716/https://www.gsmarena.com/samsung_galaxy_tab_a9-12616.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A11|A11]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a11-14141.php|title=Samsung Galaxy Tab A11|date=15 September 2025|website=GSMArena|access-date=15 September 2025|archive-date=14 September 2025|archive-url=https://web.archive.org/web/20250914160433/https://www.gsmarena.com/samsung_galaxy_tab_a11-14141.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="6" | Unsupported
+| style="background:#f8eaba" | Security only
+| style="background:#d4f4b4" | Supported
+|-
+! rowspan="2" | Dates
+! Announced
+| March 2015
+| rowspan="2" | September 2017
+| rowspan="2" | September 2018
+| 5 July 2019
+| rowspan="2" | 25 March 2020
+| 27 May 2021
+| rowspan="2" | 5 October 2023
+| rowspan="2" | 15 September 2025
+|-
+! Released
+| May 2015
+| July 2019
+| 18 June 2021
+|-
+!rowspan="3"|OS
+!Initial
+|[[TouchWiz]] Zero UX<br>{{small|[[Android 5]].0}}
+|[[Samsung Experience|Experience]] 8.5<br>{{small|[[Android 7]].1}}
+|Experience 9.5<br>{{small|[[Android 8]].1}}
+|[[One UI]] 1.1<br>{{small|[[Android 9]]}}
+|One UI 2.0<br>{{small|[[Android 10]]}}
+|One UI 3.1<br>{{small|[[Android 11]]}}
+|One UI 5.1.1<br>{{small|[[Android 13]]}}
+|One UI 7.0<br>{{small|[[Android 15]]}}
+|-
+! Latest
+| Experience 8.5<br />{{small|Android 7.1.1}}
+| One UI 1.5<br />{{small|Android 9}}
+| One UI 2.5<br />{{small|Android 10}}
+| One UI 3.1.1<br />{{small|Android 11}}
+| One UI 4.1.1<br />{{small|[[Android 12]]}}
+| One UI 6.1<br />{{small|[[Android 14]]}}
+| One UI 8.0<br />{{small|Android 16}}
+|One UI 8.5<br />{{small|Android 16}}
+|-
+! Support
+| colspan="5" | 2 major Android updates
+| colspan="2" | 3 major Android updates
+| colspan="1" | 7 major Android updates
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|208.3|mm|in|abbr=values}}
+| {{convert|212.1|mm|in|abbr=values}}
+| {{convert|206.6|mm|in|abbr=values}}
+| {{convert|210|mm|in|abbr=values}}
+| {{convert|202|mm|in|abbr=values}}
+| {{convert|212.5|mm|in|abbr=values}}
+| colspan="2" | {{convert|211|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|137.9|mm|in|abbr=values}}
+| {{convert|124.1|mm|in|abbr=values}}
+| {{convert|126.7|mm|in|abbr=values}}
+| {{convert|124.4|mm|in|abbr=values}}
+| {{convert|125.2|mm|in|abbr=values}}
+| colspan="3" | {{convert|124.7|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|7.4|mm|in|abbr=values}}
+| colspan="2" | {{convert|8.9|mm|in|abbr=values}}
+| {{convert|8|mm|in|abbr=values}}
+| {{convert|7.1|mm|in|abbr=values}}
+| colspan="3" | {{convert|8|mm|in|abbr=values}}
+|-
+!colspan="2"|Weight<br>{{small|g (lb)}}
+| {{convert|313|g|lb|abbr=values}}
+| {{convert|364|g|lb|abbr=values}}
+| {{convert|359|g|lb|abbr=values}}
+| {{convert|345|g|lb|abbr=values}}
+| {{convert|309|g|lb|abbr=values}}
+| {{convert|366|g|lb|abbr=values}}
+| {{convert|332|g|lb|abbr=values}}
+| {{convert|335|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#edeeec|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#8d847d|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#161824|border=silver}}
+| {{Color box|#c7c7c7|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#161824|border=silver}}
+| {{Color box|#c7c7c7|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=2a3244}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#161824|border=2a3244}}
+|-
+! rowspan="5" | Display
+! Size
+| colspan="4" | {{convert|8.0|in|mm|abbr=on}}
+| {{convert|8.4|in|mm|abbr=on}}
+| colspan="3" | {{convert|8.7|in|mm|abbr=on}}
+|-
+! Resolution
+| 768 x 1024
+| colspan="3" | 800 x 1280
+| 1200 x 1920
+| colspan="3" | 800 x 1340
+|-
+! Aspect Ratio
+| 4:3
+| colspan="4" | 16:10
+| colspan="3" | 5:3
+|-
+! Refresh Rate
+| colspan="7" | 60&nbsp;Hz
+| colspan="1" | 90&nbsp;Hz
+|-
+! Type
+| TFT
+| colspan="2" | IPS LCD
+| colspan="5" | TFT
+|-
+! rowspan="8" | Connectivity
+! Wi-Fi
+| colspan="3" | [[IEEE 802.11n-2009|W-Fi 4]]
+| colspan="5" | [[IEEE 802.11ac-2013|Wi-Fi 5]]
+|-
+! Cellular
+| {{optional|3G/LTE}}
+| {{optional|4G/LTE}}
+| colspan="2" {{optional|LTE}}
+| {{yes|LTE}}
+| colspan="3" {{optional|LTE}}
+|-
+! Bluetooth
+| 4.0
+| colspan="2" | 4.2
+| colspan="3" | 5.0
+| colspan="2" | 5.3
+|-
+! Positioning
+| GPS, GLONASS
+| <small>''Adds''</small><br>BDS
+| <small>''Drops''</small><br>BDS
+| <small>''Adds''</small><br>GALILEO, BDS
+| <small>''Drops''</small><br>GALILEO, BDS
+| <small>''Adds''</small><br>GALILEO, BDS
+|colspan="2"|<small>''Adds''</small><br>QZSS
+|-
+! MicroSD
+| colspan="8" {{yes}}
+|-
+! 3.5&nbsp;mm headphone jack
+| colspan="8" {{yes}}
+|-
+! USB
+| Micro-USB 2.0
+| USB-C 2.0
+| Micro-USB 2.0
+| colspan="5" | USB-C 2.0
+|-
+! NFC
+| colspan="8" {{no}}
+|-
+! colspan="2" | Front camera
+| 2 MP
+| 5 MP
+| 2 MP
+| colspan="2" | 5 MP
+| colspan="2" | 2 MP
+| 5 MP
+|-
+! colspan="2" | Rear cameras
+| 5 MP
+| 8 MP
+| 5 MP
+| colspan="5" | 8 MP
+|-
+! colspan="2" | RAM
+| 1.5 GB<br>2 GB
+| colspan="2" | 2 GB
+| colspan="2" | 3 GB
+| 2 GB<br>3 GB<br>4 GB
+| colspan="2" | 4 GB<br>8 GB
+|-
+! colspan="2" | Storage
+| colspan="2" | 16 GB<br>32 GB
+| colspan="3" | 32 GB
+| 32 GB<br>64 GB
+| colspan="2" | 64 GB<br>128 GB
+|-
+! colspan="2" | Processor
+|<small>Samsung</small><br>Exynos 5433
+| colspan="2" | <small>Qualcomm</small><br>Snapdragon 425
+|<small>Qualcomm</small><br>Snapdragon 429
+|<small>Samsung</small><br>Exynos 7904
+|<small>MediaTek</small><br>Helio P22T
+| colspan="2" | <small>MediaTek</small><br>Helio G99
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 4200
+| colspan="2" | 5000
+| 4200
+| 5000
+| colspan="3" | 5100
+|-
+! Replaceable
+| colspan="8" {{no}}
+|-
+! Fast Charging
+| colspan="5" {{no}}
+| colspan="3" {{yes|15 W}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="8" {{no}}
+|}
+</div>
+
+===Galaxy Tab A 9"/10"/11" series===
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{|class="wikitable" style="text-align:center; font-size:90%;"
+!colspan="2"|Model
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 9.7|A 9.7]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_9_7-7122.php|title=Samsung Galaxy Tab A 9.7|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=13 March 2023|archive-url=https://web.archive.org/web/20230313154210/https://www.gsmarena.com/samsung_galaxy_tab_a_9_7-7122.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 10.1|A 10.1]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_10_1_(2016)-8090.php|title=Samsung Galaxy Tab A 10.1|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=13 March 2023|archive-url=https://web.archive.org/web/20230313154213/https://www.gsmarena.com/samsung_galaxy_tab_a_10_1_(2016)-8090.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 10.5|A 10.5]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_10_5-9263.php|title=Samsung Galaxy Tab A 10.5|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=8 August 2025|archive-url=https://web.archive.org/web/20250808075545/https://www.gsmarena.com/samsung_galaxy_tab_a_10_5-9263.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A 10.1|A 10.1 (2019)]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_10_1_(2019)-9582.php|title=Samsung Galaxy Tab A 10.1|date=17 October 2023|website=GSMArena|access-date=17 October 2023}}</ref>
+!style="min-width: 16em" colspan="2"|[[Samsung Galaxy Tab A7|A7]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a7_10_4_(2020)-10411.php|title=Samsung Galaxy Tab A7|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=7 October 2021|archive-url=https://web.archive.org/web/20211007132440/https://www.gsmarena.com/samsung_galaxy_tab_a7_10_4_(2020)-10411.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A8|A8]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a8_10_5_(2021)-11265.php|title=Samsung Galaxy Tab A8|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=21 October 2022|archive-url=https://web.archive.org/web/20221021013840/https://www.gsmarena.com/samsung_galaxy_tab_a8_10_5_(2021)-11265.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A9+|A9+]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a9+-12617.php|title=Samsung Galaxy Tab A9+|date=17 October 2023|website=GSMArena|access-date=17 October 2023|archive-date=9 August 2025|archive-url=https://web.archive.org/web/20250809123957/https://www.gsmarena.com/samsung_galaxy_tab_a9+-12617.php|url-status=live}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy Tab A11+|A11+]]<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a11+-14192.php|title=Samsung Galaxy Tab A11+|date=30 September 2025|website=GSMArena|access-date=30 September 2025|archive-date=30 September 2025|archive-url=https://web.archive.org/web/20250930100638/https://www.gsmarena.com/samsung_galaxy_tab_a11+-14192.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="7" | Unsupported
+| style="background:#f8eaba" | Security only
+| style="background:#d4f4b4" | Supported
+|-
+! rowspan="2" | Dates
+! Announced
+| March 2015
+| rowspan="2" | May 2016
+| rowspan="2" | August 2018
+| 15 February 2019
+| 2 September 2020
+| 18 November 2022
+| 15 December 2021
+| 5 October 2023
+| 29 September 2025
+|-
+! Released
+| May 2015
+| April 2019
+| 11 September 2020
+| 21 November 2022
+| 17 January 2022
+| 17 October 2023
+| 2 November 2025
+|-
+!rowspan="3"|OS
+!Initial
+|[[TouchWiz]] Zero UX<br>{{small|[[Android 5]]}}
+|TouchWiz Hero UX<br>{{small|[[Android 6]]}}
+|[[Samsung Experience|Experience]] 9.5<br>{{small|[[Android 8]].1}}
+|[[One UI]] 1.1<br>{{small|[[Android 9]]}}
+|One UI 2.5<br>{{small|[[Android 10]]}}
+|One UI 4.1<br>{{small|[[Android 12]]}}
+|One UI 3.1.1<br>{{small|[[Android 11]]}}
+|One UI 5.1.1<br>{{small|[[Android 13]]}}
+|One UI 8.0<br>{{small|[[Android 16]]}}
+|-
+!Latest
+|Experience 9.0<br>{{small|Android 8}}
+|Experience 9.5<br>{{small|Android 8.1}}
+|One UI 2.5<br>{{small|Android 10}}
+|One UI 3.1.1<br>{{small|Android 11}}
+|colspan="2"|One UI 4.1<br>{{small|Android 12}}
+|One UI 6.1.1<br>{{small|[[Android 14]]}}
+|One UI 8.0<br>{{small|Android 16}}
+|One UI 8.5<br>{{small|Android 16}}
+|-
+! Support
+| colspan="5" | 2 major Android updates
+| {{n/a}}
+| colspan="2" | 3 major Android updates
+| colspan="1" | 7 major Android updates
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|242.5|mm|in|abbr=values}}
+| {{convert|254.2|mm|in|abbr=values}}
+| {{convert|260|mm|in|abbr=values}}
+| {{convert|245.2|mm|in|abbr=values}}
+|colspan="2"|{{convert|247.6|mm|in|abbr=values}}
+| {{convert|246.8|mm|in|abbr=values}}
+|colspan="2"|{{convert|257.1|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|166.8|mm|in|abbr=values}}
+| {{convert|155.3|mm|in|abbr=values}}
+| {{convert|161.1|mm|in|abbr=values}}
+| {{convert|149.4|mm|in|abbr=values}}
+|colspan="2"|{{convert|157.4|mm|in|abbr=values}}
+| {{convert|161.9|mm|in|abbr=values}}
+|colspan="2"|{{convert|168.7|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|7.5|mm|in|abbr=values}}
+| {{convert|8.2|mm|in|abbr=values}}
+| {{convert|8|mm|in|abbr=values}}
+| {{convert|7.5|mm|in|abbr=values}}
+|colspan="2"|{{convert|7|mm|in|abbr=values}}
+|colspan="3"|{{convert|6.9|mm|in|abbr=values}}
+|-
+!colspan="2"|Weight<br>{{small|g (lb)}}
+|{{convert|450|g|lb|abbr=values}}
+|{{convert|525|g|lb|abbr=values}}
+|{{convert|529|g|lb|abbr=values}}
+|{{convert|469|g|lb|abbr=values}}
+|{{convert|476|g|lb|abbr=values}}
+|{{convert|477|g|lb|abbr=values}}
+|{{convert|508|g|lb|abbr=values}}
+|{{convert|480|g|lb|abbr=values}}
+|{{convert|477|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#edeeec|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#a0a5ab|border=silver}} {{Color box|#cba99d|border=silver}} {{Color box|#161824|border=silver}}
+| colspan="2" | {{Color box|#edeeec|border=silver}} {{Color box|#cba99d|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#e1c6c1|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#254576|border=silver}} {{Color box|#161824|border=silver}}
+| {{Color box|#edeeec|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| {{convert|9.7|in|mm|abbr=on}}
+| {{convert|10.1|in|mm|abbr=on}}
+| {{convert|10.5|in|mm|abbr=on}}
+| {{convert|10.1|in|mm|abbr=on}}
+|colspan="2"|{{convert|10.1|in|mm|abbr=on}}
+| {{convert|10.5|in|mm|abbr=on}}
+|colspan="2"|{{convert|11|in|mm|abbr=on}}
+|-
+! Resolution
+| 768 x 1024
+| colspan="3" | 1200 x 1920
+| colspan="2" | 1200 x 2000
+| colspan="3" | 1200 x 1920
+|-
+! Aspect Ratio
+| 4:3
+| colspan="3" | 16:10
+| colspan="2" | 5:3
+| colspan="3" | 16:10
+|-
+! Refresh Rate
+| colspan="7" | 60&nbsp;Hz
+| colspan="2" | 90&nbsp;Hz
+|-
+! Type
+| TFT
+| PLS LCD
+| IPS LCD
+| colspan="6" | TFT LCD
+|-
+! rowspan="8" | Connectivity
+! Wi-Fi
+| [[IEEE 802.11n-2009|W-Fi 4]]
+| colspan="8" | [[IEEE 802.11ac-2013|Wi-Fi 5]]
+|-
+! Cellular
+| colspan="5" {{optional|LTE}}
+| {{yes|LTE}}
+| {{optional|LTE}}
+| colspan="2" {{optional|LTE/5G}}
+|-
+!Bluetooth
+|4.1
+|colspan="2"|4.2
+|colspan="4"|5.0
+|5.1
+|5.3
+|-
+! Positioning
+| GPS, GLONASS
+| <small>''Adds''</small><br>Beidou
+| <small>''Adds''</small><br>BDS
+| colspan="3" | <small>''Adds''</small><br>GALILEO
+| colspan="3" | <small>''Adds''</small><br>QZSS
+|-
+! MicroSD
+| colspan="9" {{yes}}
+|-
+! 3.5&nbsp;mm headphone jack
+| colspan="9" {{yes}}
+|-
+! USB
+| colspan="2" | Micro-USB 2.0
+| colspan="7" | USB-C 2.0
+|-
+! NFC
+| colspan="9" {{no}}
+|-
+! colspan="2" | Front camera
+| colspan="2" | 2 MP
+| colspan="7" | 5 MP
+|-
+! colspan="2" | Rear cameras
+| 5 MP
+| colspan="8" | 8 MP
+|-
+!colspan="2"|RAM
+|1.5 GB<br>2 GB
+|2 GB<br>3 GB
+|3 GB
+|2 GB<br>3 GB
+|colspan="2"|3 GB<br>4 GB
+|2 GB<br>3 GB<br>4 GB
+|4 GB<br>8 GB
+|6 GB<br>8 GB
+|-
+! colspan="2" | Storage
+| colspan="2" | 16 GB<br>32 GB
+| 32 GB
+| 16 GB<br>32 GB<br>64 GB<br>128 GB
+| colspan="2" | 32 GB<br>64 GB
+| 32 GB<br>64 GB<br>128 GB
+| 64 GB<br>128 GB
+|128 GB<br>256 GB
+|-
+! colspan="2" | Processor
+| Snapdragon 810
+| <small>Samsung</small><br>Exynos 7870
+| <small>Qualcomm</small><br>Snapdragon 450
+| <small>Samsung</small><br>Exynos 7904
+| <small>Qualcomm</small><br>Snapdragon 662
+| <small>Unisoc</small><br>T618
+| <small>Unisoc</small><br>Tiger T618
+| <small>Qualcomm</small><br>Snapdragon 695
+| <small>MediaTek</small><br>Dimensity 7300
+|-
+! colspan="2" | DeX
+| colspan="7" {{no}}
+| colspan="2" {{yes}}
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 6000
+| colspan="2" | 7300
+| 6150
+| colspan="5" | 7040
+|-
+! Replaceable
+| colspan="9" {{no}}
+|-
+! Fast Charging
+| colspan="2" {{no}}
+| {{yes|10 W}}
+| {{no}}
+| colspan="4" {{yes|15 W}}
+| {{yes|25 W}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="8" {{no}}
+|{{yes|IP 52}}
+|}
+</div>
+
+===Other tablets===
+====Galaxy Tab A 7.0 (2016)====
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{|class="wikitable" style="text-align:center; font-size:90%;"
+!colspan="2"|Model
+!style="min-width: 8em"|A 7.0 (2016)<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_tab_a_7_0_(2016)-7880.php|title=Samsung Galaxy Tab A 7.0 (2016)|date=12 September 2019|website=GSMArena|access-date=12 September 2019|archive-date=9 August 2025|archive-url=https://web.archive.org/web/20250809154630/https://www.gsmarena.com/samsung_galaxy_tab_a_7_0_(2016)-7880.php|url-status=live}}</ref>
+|-
+! colspan="2" | Support status
+| Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| March 2016
+|-
+! Released
+| March 2016
+|-
+!rowspan="2"|OS
+!Initial
+|rowspan="2"|[[TouchWiz]] Noble UX<br>{{small|[[Android 5]]}}
+|-
+!Latest
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|186.9|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|108.8|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|8.7|mm|in|abbr=values}}
+|-
+!colspan="2"|Weight<br>{{small|g (lb)}}
+| {{convert|283|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#edeeec|border=silver}} {{Color box|#161824|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| {{convert|7.0|in|mm|abbr=on}}
+|-
+! Resolution
+| 800 x 1280
+|-
+! Aspect ratio
+| 16:10
+|-
+! Refresh rate
+| 60&nbsp;Hz
+|-
+! Type
+| IPS LCD
+|-
+! rowspan="8" | Connectivity
+! Wi-Fi
+| [[Wi-Fi 4]]
+|-
+! Cellular
+| {{optional|LTE}}
+|-
+! Bluetooth
+| 4.0, A2DP
+|-
+! Positioning
+| GLONASS, GPS
+|-
+! MicroSD
+| {{yes}}
+|-
+! 3.5&nbsp;mm headphone jack
+| {{yes}}
+|-
+! USB
+| Micro-USB 2.0
+|-
+! NFC
+| {{no}}
+|-
+! colspan="2" | Front camera
+| 2 MP
+|-
+! colspan="2" | Rear camera
+| 5 MP
+|-
+! colspan="2" | RAM
+| 1.5 GB
+|-
+! colspan="2" | Storage
+| 8 GB
+|-
+! colspan="2" | Processor
+| <small>Qualcomm</small><br>Snapdragon 410
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 4000
+|-
+! Replaceable
+| {{no}}
+|-
+! Fast Charging
+| {{no}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| {{no}}
+|}
+</div>
+
+==References==
+{{Reflist}}
+{{Samsung smartphone}}
+{{Samsung phones}}
+{{Samsung Galaxy A}}
+{{Authority control}}
+[[Category:Samsung smartphones|Galaxy A series]]
+[[Category:Samsung Galaxy|A series]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung mobile series]]
+[[Category:Samsung Galaxy A series| ]]

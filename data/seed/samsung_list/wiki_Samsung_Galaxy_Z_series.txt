@@ -1,0 +1,535 @@
+{{Short description|Foldable phones from Samsung Electronics}}
+{{Distinguish|text=the [[Samsung Z1|Samsung Z]] series, a series of Tizen smartphones}}
+{{infobox information appliance
+| aka = 
+| logo = Samsung Galaxy Z Logo.svg{{!}}class=skin-invert
+| image = Samsung Galaxy Z Fold8 and Fold8 Ultra.jpg
+| caption = The [[Samsung Galaxy Z Fold 8]] (right) and Z Fold 8 Ultra (left) in unfolded form
+| developer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| os = [[Android (operating system)|Android]]
+| type = [[Foldable smartphone]]s
+| system_on_chip = [[Qualcomm Snapdragon]] (2019–)<br />[[Samsung Exynos]] (2025–)
+| release_date = {{start date and age|2019|09|06}}
+| related = [[Samsung Galaxy S series]]<br />[[Samsung Galaxy Tab]]<br />[[Samsung Galaxy Note]]<br />[[Samsung Galaxy Tab S series]]<br />[[Samsung Galaxy Watch series]]
+| input = [[Touchscreen]]
+}}
+
+The '''Samsung Galaxy Z series''' (named as '''Samsung Galaxy Foldables''' in certain territories since 2022) is a line of [[foldable smartphone]]s manufactured by [[Samsung Electronics]] since 2019, part of the wider range of [[Samsung Galaxy]] products. The Z series consists of smartphones running [[Android (operating system)|Android]] with [[flexible displays]], namely the '''Z Fold''' line of [[book]]-style foldables<ref>{{Cite web|title=This is everything we know about the Galaxy Z Fold 7 so far|url=https://www.techadvisor.com/article/2502512/samsung-galaxy-z-fold-7-release-date-price-specs.html|access-date=2025-05-20|website=Tech Advisor|language=en}}</ref> and the '''Z Flip''' line of [[Clamshell design|clamshell]]-style ("flip phone") foldables.<ref>{{Cite web|title=Samsung's New Flip Phone Highlights the Clamshell's Comeback|url=https://www.cnet.com/tech/mobile/samsungs-new-flip-phone-highlights-the-clamshells-comeback/|access-date=2025-05-20|website=CNET|language=en}}</ref>
+{{Samsung Galaxy Z release timeline}}
+
+==History==
+In 2018, [[Samsung]] announced the Galaxy X prototype before manufacture and release of the [[Foldable smartphone|foldable]] under the new name '''Galaxy Fold''' in 2019.<ref>{{Cite web|last=McGregor|first=Janhoi|title=The Samsung Galaxy X Might Not Arrive In 2018|url=https://www.forbes.com/sites/jaymcgregor/2018/03/22/qualcomm-has-bad-news-about-the-samsung-galaxy-x/|access-date=2023-01-15|website=Forbes|language=en}}</ref> This marks the first phone since the [[Samsung Galaxy S6|Galaxy S6]] and [[Samsung Galaxy Note 5|Galaxy Note5]] series to remove the [[microSD]] card slot.<ref>{{cite web |url=https://www.samsung.com/in/support/mobile-devices/galaxy-fold-does-it-support-external-sd-card/ |title=Galaxy Fold: Does it support external SD card? |publisher=[[Samsung]] |date=September 17, 2020 |access-date=January 29, 2021}}</ref> With the 2020 announcement of the [[Samsung Galaxy Z Flip|Galaxy Z Flip]], Samsung's future foldable smartphones are part of the Galaxy Z series.<ref name=":0">{{Cite web|date=12 February 2020 |title=Samsung's foldable devices will fall under the Galaxy Z umbrella|url=https://www.sammobile.com/news/samsung-foldable-device-portfolio-new-naming-convention/|access-date=September 11, 2020|website=SamMobile|language=en-US}}</ref> <!-- {{Citation needed|date=2018|reason=Samsung Galaxy X Prototype}} -->Unlike the Galaxy Fold, the Z Flip folds vertically and uses a hybrid glass coating branded as "Infinity Flex Display”.<ref>{{Cite web|last=Bohn|first=Dieter|date=2020-02-11|title=Hands on with Samsung's Galaxy Z Flip foldable phone|url=https://www.theverge.com/2020/2/11/21132345/samsung-galaxy-z-flip-foldable-phone-photos-videos-specs-price-hands-on|access-date=2020-11-10|website=The Verge|language=en}}</ref><ref>{{Cite web|last=Amadeo|first=Ron|date=2020-02-11|title=Samsung's Galaxy Z Flip is the first foldable with a flexible glass cover|url=https://arstechnica.com/gadgets/2020/02/the-galaxy-z-flip-launches-as-samsungs-answer-to-the-moto-razr/|access-date=2020-11-10|website=Ars Technica|language=en-us}}</ref><ref>{{Cite web|last=Dolcourt|first=Jessica|title=Samsung Galaxy Z Flip's foldable glass screen: Already more impressive than the Razr|url=https://www.cnet.com/news/samsung-galaxy-z-flips-foldable-glass-screen-already-more-impressive-than-razr/|access-date=2020-11-10|website=CNET|language=en}}</ref> The [[Samsung Galaxy Z Fold 2|Galaxy Z Fold 2 5G]] is the second generation of Samsung's inward fold design introduced with the original Fold. It features a significantly larger front screen than its predecessor, a high [[refresh rate]] 120 Hz folding screen, minimal bezels and improved cameras.<ref>{{Cite web|last=Gartenberg|first=Chaim|date=2020-08-05|title=Samsung announces the Galaxy Z Fold 2 with bigger screens and better cameras|url=https://www.theverge.com/2020/8/5/21349537/samsung-galaxy-z-fold-2-specs-camera-screen-design|access-date=2020-11-10|website=The Verge|language=en}}</ref> 
+
+In March 2022, Samsung began to rebrand the Galaxy Fold and Flip devices in Ukraine, Moldova and the [[Baltic states|Baltic States]] (Estonia, Latvia, and Lithuania) to remove the “Z” branding from their names. This is due to the [[Russian invasion of Ukraine]],<ref>{{Cite web |date=2022-03-29 |title=Samsung drops the 'Z' branding from foldables, since Russia ruined it |url=https://www.androidpolice.com/samsung-drops-z-branding-russia/ |access-date=2022-03-29 |website=Android Police |language=en-US}}</ref><ref>{{Cite web |last=SamMobile |date=29 March 2022 |title=Galaxy Z Fold 3 and Galaxy Z Flip 3 rebranded in some Baltic countries |url=https://www.sammobile.com/news/galaxy-z-fold-3-galaxy-z-flip-3-rebranded-in-some-baltic-countries/ |access-date=2022-03-29 |website=SamMobile |language=en-US}}</ref> as the letter “Z” has been used as a [[Z (military symbol)|symbol]] by the Russian military and as a pro-war symbol by the Russian government.<ref>{{cite web|last1=Stieb|first1=Matt|last2=Danner|first2=Chas|date=8 March 2022|title=How the Letter Z Became a Pro-War Symbol in Russia|url=https://nymag.com/intelligencer/2022/03/how-the-letter-z-became-a-pro-war-symbol-in-russia.html|url-status=live|archive-url=https://web.archive.org/web/20220308165533/http://nymag.com/intelligencer/2022/03/how-the-letter-z-became-a-pro-war-symbol-in-russia.html|archive-date=8 March 2022|access-date=8 March 2022|website=[[New York (magazine)|New York]]|language=en-us}}</ref><ref>{{cite web|last1=Mac Dougall|first1=David|last2=Davlashyan|first2=Naira|date=8 March 2022|title=What do we know about the Russian pro-war Z symbol?|url=https://www.euronews.com/2022/03/08/what-do-we-know-about-the-russian-pro-war-z-symbol|url-status=live|archive-url=https://web.archive.org/web/20220316115429/https://www.euronews.com/2022/03/08/what-do-we-know-about-the-russian-pro-war-z-symbol|archive-date=16 March 2022|access-date=8 March 2022|website=[[Euronews]]|language=en}}</ref>
+
+In January 2022, at the [[Consumer Electronics Show|CES]] 2022 event, Samsung displayed two tri-folding concept phones, the Samsung Flex S, and Flex G as both S-shape and G-shape style foldables as a preview of a possible tri-folding phone.<ref>{{Cite web | title=Samsung Flex S and Flex G concepts - Samsung Members | url=https://r1.community.samsung.com/t5/others/samsung-flex-s-and-flex-g-concepts/td-p/14720775 | archive-url=https://web.archive.org/web/20260724235311/https://r1.community.samsung.com/t5/others/samsung-flex-s-and-flex-g-concepts/td-p/14720775 | access-date=2026-09-05 | archive-date=2026-07-24}}</ref> They made their recent appearances at CES 2023, CES 2024, and CES 2025, and in [[MWC Barcelona|MWC]] 2023, MWC 2024, and MWC 2025.
+
+At the January 2025 [[Galaxy Unpacked]] event, Samsung teased a tri-folding phone during their product roadmap presentation, confirming the development and release date planned for the year.<ref>{{Cite web | title=Samsung's tri-folding phone may disappoint in this one key area - SamMobile | url=https://www.sammobile.com/news/samsungs-tri-folding-phone-may-disappoint-in-this-one-key-area/ | access-date=2026-09-05 | website=www.sammobile.com}}</ref>
+
+In December 2025, after months of rumors and speculation, Samsung officially announced the [[Samsung Galaxy Z TriFold|Galaxy Z TriFold]] in a press release with 16 GB of RAM, 512 GB to 1 TB, two Dynamic AMOLED 2X 120Hz displays, a 10-inch screen with a resolution of 1584x2160, and a 5600 mAh battery.
+
+In July 2026, Samsung officially announced two models of the [[Samsung Galaxy Z Fold 8|Galaxy Z Fold 8]]: The Galaxy Z Fold 8 and the Galaxy Z Fold 8 Ultra, with improvements to the battery, a new processor, upgraded display and introducing a new model to the lineup—with the former having a wide screen similar to a [[passport]], and the latter being the official successor to the [[Samsung Galaxy Z Fold 7|Galaxy Z Fold 7]].<ref name=":25">{{Cite web |last=Schoon |first=Ben |date=2026-07-22 |title=Galaxy Z Fold 8 goes official with redesigned wide form factor from $1,899 |url=https://9to5google.com/2026/07/22/samsung-galaxy-z-fold-7-official-specs-price/ |access-date=2026-07-22 |website=9to5Google |language=en-US}}</ref><ref name=":26">{{Cite web |last=Romero |first=Andrew |date=2026-07-22 |title=Galaxy Z Fold 8 Ultra launches as Samsung's 'most advanced' foldable, starts at $2,099 |url=https://9to5google.com/2026/07/22/galaxy-z-fold-8-ultra-goes-official/ |access-date=2026-07-22 |website=9to5Google |language=en-US}}</ref> Samsung called the Z Fold 8 Ultra its "most advanced foldable design" and slimmest foldable it has developed.<ref name=":262">{{Cite web |last=Romero |first=Andrew |date=2026-07-22 |title=Galaxy Z Fold 8 Ultra launches as Samsung's 'most advanced' foldable, starts at $2,099 |url=https://9to5google.com/2026/07/22/galaxy-z-fold-8-ultra-goes-official/ |access-date=2026-07-22 |website=9to5Google |language=en-US}}</ref>
+{{Clear}}
+
+== Model comparison ==
+===Z Fold===
+{|class="wikitable" style="text-align: center"
+!Model
+![[Samsung Galaxy Z Fold 8|Z Fold 8 Ultra]]
+![[Samsung Galaxy Z Fold 8|Z Fold 8]]
+![[Samsung Galaxy Z TriFold|Z TriFold]]
+![[Samsung Galaxy Z Fold 7|Z Fold 7]]
+![[Samsung Galaxy Z Fold 6|Z Fold SE]]
+![[Samsung Galaxy Z Fold 6|Z Fold 6]]
+![[Samsung Galaxy Z Fold 5|Z Fold 5]]
+![[Samsung Galaxy Z Fold 4|Z Fold 4]]
+![[Samsung Galaxy Z Fold 3|Z Fold 3]]
+![[Samsung Galaxy Z Fold 2|Z Fold 2]]
+![[Samsung Galaxy Fold|Fold]]
+|-
+!colspan="12"|Display
+|-
+!Size
+|8" (internal) / 6.5" (external)
+|7.6" (internal) / 5.5" (external)
+|10" (internal) / 6.5" (external)
+|colspan="2"|8" (internal) / 6.5" (external)
+|7.6" (internal) / 6.3" (external)
+|colspan="4"|7.6" (internal) / 6.2" (external)
+|7.3" (internal) / 4.6" (external)
+|-
+!Resolution
+|2504×2256 / 2520×1080
+|2448×1828 / 1972×1248
+|2160×1584 / 2520×1080
+|colspan="2"|2184×1968 / 2520×1080
+|2160×1856 / 2376×968
+|colspan="2"|2176×1812 / 2316×904
+|colspan="2"|2208×1768 / 2260×816
+|2152×1536 / 1680×720
+|-
+!Density
+|422 ppi
+|403 ppi
+|269 ppi / 422 ppi
+|colspan="2"|368 ppi
+|374 ppi
+|colspan="2"|373 ppi
+|colspan="2"|374 ppi
+|362 ppi
+|-
+! Refresh rate
+| colspan="10" |120 Hz
+| 60 Hz
+|-
+! Type
+| colspan="10" |Dynamic LTPO AMOLED 2X
+|Dynamic AMOLED
+|-
+! colspan="12" | CPU, GPU, RAM and storage
+|-
+! Processor
+| colspan="2" |Snapdragon 8 Elite Gen 5
+| colspan="2" |Snapdragon 8 Elite
+| colspan="2" |Snapdragon 8 Gen 3 for Galaxy
+| Snapdragon 8 Gen 2 for Galaxy
+| Snapdragon 8+ Gen 1
+| Snapdragon 888
+| Snapdragon 865+
+| Snapdragon 855
+|-
+! Cores
+| colspan="11" |8
+|-
+! Frequency
+| colspan="2" |Up to 4.74 GHz
+| colspan="2" |Up to 4.47 GHz
+| colspan="2" |Up to 3.39 GHz
+| Up to 3.36 GHz
+| 3.19 GHz
+| 2.84 GHz
+| 3.09 GHz
+| 2.84 GHz
+|-
+! GPU
+| colspan="2" |Adreno 840
+| colspan="2" |Adreno 830
+| colspan="2" |Adreno 750
+| Adreno 740
+| Adreno 730
+| Adreno 660
+| Adreno 650
+| Adreno 640
+|-
+! Memory
+| colspan="2" |12 / 16 GB
+|16 GB
+|12 / 16 GB
+|16 GB
+| colspan="6" |12 GB
+|-
+! Internal storage
+| colspan="2" |256 / 512 GB / 1 TB
+| 512 GB / 1 TB
+| 256 / 512 GB / 1 TB
+| 512 GB
+| colspan="3" |256 / 512 GB / 1 TB
+| 256 / 512 GB
+| colspan="2" | 512 GB
+|-
+! Expandable storage
+| colspan="10" {{No}}
+| {{Yes|microSD}}
+|-
+! colspan="12" | Battery and charging
+|-
+! Capacity
+| 5000 mAh
+| 4800 mAh
+| 5600 mAh
+| colspan="6" |4400 mAh
+| 4500 mAh
+| 4380 mAh
+|-
+! Charging
+| colspan="2" |45W wired, 20W wireless
+| 45W wired, 15W wireless
+| colspan="6" |25W wired, 15W wireless
+| 25W wired
+| 15W wired
+|-
+! Wireless
+| colspan="10" {{Yes}}
+| {{No}}
+|-
+! colspan="12" | Connectivity
+|-
+! NFC
+| colspan="11" {{Yes}}
+|-
+! Wi-Fi
+| colspan="5" | a, b, g, n, ac, ax, be
+| colspan="5" | a, b, g, n, ac, ax
+| a, b, g, n, ac
+|-
+! Bluetooth
+| colspan="2" | 6.0
+| colspan="2" | 5.4
+| colspan="3" | 5.3
+| colspan="2" | 5.2
+| 5.1
+| 5.0
+|-
+! Cellular
+| colspan="10" |5G
+| 4G LTE
+|-
+! colspan="12" | Camera
+|-
+! Sensors
+| 3
+| 2
+| colspan="9" |3
+|-
+! Resolution
+| 200 + 50 + 10 MP
+| 50 + 50 MP
+| colspan="3" | 200 + 12 + 10 MP
+| colspan="3" | 50 + 12 + 10 MP
+| colspan="2" | 12 + 12 + 12 MP
+| 12 + 12 + 16 MP
+|-
+! Aperture
+| f/1.7, f/1.9, f/2.4
+| f/1.8, f/1.9
+| colspan="3" | f/1.7, f/2.2, f/2.4
+| colspan="5" | f/1.8, f/2.2, f/2.4
+| f/1.5–f/2.4, f/2.2, f/2.4
+|-
+! Front cameras
+| colspan="11" |2
+|-
+! Front camera resolution
+| colspan="4" |10 + 10 MP
+| colspan="5" |10 + 4 MP
+| 10 + 10 MP
+| 10 + 8 MP
+|-
+! Front camera aperture
+| colspan="4" |f/2.2
+| colspan="5" |f/2.2, f/1.8
+| f/2.2
+| f/2.2, f/1.9
+|-
+! Video
+| colspan="3" |8K@30fps, 4K@60fps, 1080p@60/120/240fps (gyro-EIS), 10-bit HDR, HDR10+
+| colspan="2" |8K@30fps, 4K@60fps, 1080p@60/120/240fps (gyro-EIS), 720p@960fps (gyro-EIS), 10-bit HDR, HDR10+
+| colspan="3" |8K@24fps, 4K@60fps, 1080p@60/240fps (gyro-EIS), HDR10+
+| 4K@60fps, 1080p@30/60/240fps (gyro-EIS), HDR10+
+| colspan="2" |4K@60fps, 1080p@60/240fps (gyro-EIS), 720p@960fps (gyro-EIS), HDR10
+|-
+! colspan="12" | Other
+|-
+! Operating system
+| colspan="2" |[[Android 17]] (One UI 9.0)
+| colspan="2" |[[Android 16]] (One UI 8.0)
+| colspan="2" |[[Android 14]] (One UI 6.1.1)
+| [[Android 13]] (One UI 5.1.1)
+| [[Android 12]] (One UI 4.1.1)
+| [[Android 11]] (One UI 3.1.1)
+| [[Android 10]] (One UI 2.5)
+| [[Android 9]] (One UI 1.1)
+|-
+! [[Ingress protection]]
+| colspan="6" {{Yes|IP48}}
+| colspan="3" {{Partial|IPX8}}
+| colspan="2" {{No|None}}
+|-
+! Height
+| 158.4 mm
+| 123.9 mm
+| 159.2 mm
+| colspan="2" |158.4 mm
+| 153.5 mm
+| 154.9 mm
+| 155.1 mm
+| 158.2 mm
+| 159.2 mm
+| 160.9 mm
+|-
+! Length
+| 143.2 mm
+| 161.4 mm
+| 214.1 mm
+| colspan="2" |143.2 mm
+| 132.6 mm
+| 129.9 mm
+| 130.1 mm
+| 128.1 mm
+| 128.2 mm
+| 117.9 mm
+|-
+! Depth
+| 4.1 mm
+| 4.5 mm
+| 3.9 mm
+| colspan="2" |4.2 mm
+| 5.6 mm
+| 6.1 mm
+| 6.3 mm
+| 6.4 mm
+| colspan="2" | 6.9 mm
+|-
+! Weight
+| 215 g
+| 201 g
+| 309 g
+| colspan="2" |215 g
+| 239 g
+| 253 g
+| 263 g
+| 271 g
+| 279 g
+| 263 g
+|-
+! Release
+| colspan="2" |July 2026
+| December 1, 2025
+| July 2025<ref>{{cite web |title=Samsung Galaxy Z Fold7|website=Full phone specifications|date=2025-11-26|url=https://www.gsmarena.com/samsung_galaxy_z_fold7-13826.php|access-date=2025-12-02}}</ref>
+|October 2024
+| July 2024<ref>{{Cite web |title=Samsung Galaxy Z Fold6 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_z_fold6-13147.php |website=GSMArena |access-date=2025-06-25}}</ref>
+| July 2023<ref>{{Cite web |title=Samsung Galaxy Z Fold5 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_z_fold5-12418.php |website=GSMArena |access-date=2025-06-25}}</ref>
+| August 2022<ref>{{cite web |author=Peter |date=10 August 2022 |title=Samsung Galaxy Z Fold4 unveiled with better cameras, refined design |url=https://www.gsmarena.com/samsung_galaxy_z_fold4_unveiled_with_refined_displays_and_better_cameras-news-55365.php |access-date= |website=GSMArena |publisher= |quote=}}</ref>
+| August 2021<ref>{{Cite web |date=2021-08-11 |title=Galaxy Z Fold 3, Z Flip 3 edge foldables closer to mainstream |url=https://www.cnet.com/tech/mobile/galaxy-z-fold-3-z-flip-3-edge-foldables-closer-to-mainstream/ |access-date=2021-08-11 |website=CNET}}</ref>
+| September 2020<ref name=":0" />
+| September 2019<ref>{{Cite magazine |last=Williams |first=Andrew |date=2019-04-15 |title=Samsung Galaxy Fold hands-on: an odd glimpse of our phone future |url=https://www.wired.co.uk/article/samsung-galaxy-fold |access-date=2020-11-10 |magazine=Wired UK |language=en-GB |issn=1357-0978}}</ref>
+|}
+
+=== Z Flip ===
+{| class="wikitable" style="text-align: center"
+! Model
+! [[Samsung Galaxy Z Flip 8|Z Flip 8]]
+! [[Samsung Galaxy Z Flip 7|Z Flip 7]]
+! [[Samsung Galaxy Z Flip 7 FE|Z Flip 7 FE]]
+! [[Samsung Galaxy Z Flip 6|Z Flip 6]]
+! [[Samsung Galaxy Z Flip 5|Z Flip 5]]
+! [[Samsung Galaxy Z Flip 4|Z Flip 4]]
+! [[Samsung Galaxy Z Flip 3|Z Flip 3]]
+! [[Samsung Galaxy Z Flip|Z Flip 5G]]
+! [[Samsung Galaxy Z Flip|Z Flip LTE]]
+|-
+! colspan="10" |Display
+|-
+! Size
+| colspan="2" | 6.9" (internal) / 4.1" (external)
+| colspan="3" | 6.7" (internal) / 3.4" (external)
+| colspan="2" | 6.7" (internal) / 1.9" (external)
+| colspan="2" | 6.7" (internal) / 1.1" (external)
+|-
+! Resolution
+| colspan="2" | 2520 x 1080 / 1048 x 948
+| colspan="3" | 2640 × 1080 / 720 × 748
+| colspan="2" | 2640 × 1080 / 260 × 512
+| colspan="2" | 2636 × 1080 / 112 × 300
+|-
+! Density
+| colspan="2" |397 ppi
+| colspan="7" |425 ppi
+|-
+! Refresh rate
+| colspan="7" | 120 Hz
+| colspan="2" | 60 Hz
+|-
+! Type
+| colspan="5" | Dynamic LTPO AMOLED 2X
+| colspan="4" | Dynamic AMOLED 2X
+|-
+! colspan="10" |CPU, GPU, RAM and storage
+|-
+! Processor
+| Snapdragon 8 Elite Gen 5 / Exynos 2600
+| Exynos 2500
+| Exynos 2400
+| Snapdragon 8 Gen 3 for Galaxy
+| Snapdragon 8 Gen 2 for Galaxy
+| Snapdragon 8+ Gen 1
+| Snapdragon 888
+| Snapdragon 865+
+| Snapdragon 855+
+|-
+! Cores
+| 8 / 10
+| colspan="2" | 10
+| colspan="6" | 8
+|-
+! Frequency
+| 4.74 GHz / 3.8 GHz
+| 3.3 GHz
+| 3.2 GHz
+| 3.39 GHz
+| 3.36 GHz
+| 3.19 GHz
+| 2.84 GHz
+| 3.09 GHz
+| 2.96 GHz
+|-
+! GPU
+| Adreno 840 / Xclipse 960
+| Xclipse 950
+| Xclipse 940
+| Adreno 750
+| Adreno 740
+| Adreno 730
+| Adreno 660
+| Adreno 650
+| Adreno 640
+|-
+! Memory
+| colspan="2" | 12 GB
+| 8 GB
+| 12 GB
+| colspan="5" | 8 GB
+|-
+! Internal storage
+| colspan="2" | 256 / 512 GB
+| 128 / 256 GB
+| colspan="2" | 256 / 512 GB
+| 128 / 256 / 512 GB
+| 128 / 256 GB
+| colspan="2" | 256 GB
+|-
+! Expandable?
+| colspan="9" {{No}}
+|-
+! Capacity
+| colspan="2" | 4300 mAh
+| colspan="2" | 4000 mAh
+| colspan="2" | 3700 mAh
+| colspan="3" | 3300 mAh
+|-
+! Technology
+| colspan="9" |Lithium-Polymer
+|-
+|-
+! Wireless charging
+| colspan="9" {{Yes}}
+|-
+|-
+! colspan="10" |Connectivity
+|-
+! NFC
+| colspan="9" {{Yes}}
+|-
+! Wi-Fi
+| colspan="2" | a, b, g, n, ac, ax, be
+| colspan="5" | a, b, g, n, ac, ax
+| colspan="2" | a, b, g, n, ac
+|-
+! Bluetooth
+| colspan="3" | 5.4
+| colspan="2" | 5.3
+| 5.2
+| 5.1
+| colspan="2" | 5.0
+|-
+! Cellular
+| colspan="8" |5G
+| 4G LTE
+|-
+|-
+|-
+! colspan="10" |Camera
+|-
+! Sensors
+| colspan="9" |2
+|-
+! Resolution
+| colspan="4" | 50 + 12 MP
+| colspan="5" | 12 + 12 MP
+|-
+! Aperture
+| colspan="9" |f/1.8, f/2.2
+|-
+! Front camera resolution
+| colspan="9" |10 MP
+|-
+! Front camera aperture
+| colspan="5" |f/2.2
+| colspan="4" |f/2.4
+|-
+!Video
+| colspan="3" |4K@30/60fps, 1080p@60/120/240fps, HDR10+
+| colspan="4" |4K@30/60fps, 1080p@60/240fps, HDR10+
+| colspan="2" |4K@30/60fps, 1080p@60/240fps, 720p@960fps, HDR10+
+|-
+! colspan="10" |Others
+|-
+! Operating system
+| [[Android 17]] (One UI 9.0)
+| colspan="2" |[[Android 16]] (One UI 8.0)
+| [[Android 14]] (One UI 6.1.1)
+| [[Android 13]] (One UI 5.1.1)
+| [[Android 12]] (One UI 4.1.1)
+| [[Android 11]] (One UI 3.1.1)
+| colspan="2" | [[Android 10]] (One UI 2.1)
+|-
+! [[Ingress protection]]
+| colspan="4" {{Yes|IP48}}
+| colspan="3" {{Partial|IPX8}}
+| colspan="2" {{No}}
+|-
+! Height
+| 166.9 mm
+| 166.7 mm
+| colspan="2" |166.1 mm
+| colspan="2" | 165.1 mm
+| 166 mm
+| colspan="2" |167.3 mm
+|-
+! Length
+| 75.4 mm
+| 75.2 mm
+| colspan="2" |73.7 mm
+| colspan="2" | 73.6 mm
+| 72.2 mm
+| colspan="2" |73.6 mm
+|-
+! Depth
+| 6.1 mm
+| 6.5 mm
+| colspan="3" | 7.2 mm
+| colspan="4" | 6.9 mm
+|-
+! Weight
+| 180 g
+| 188 g
+| colspan="2" | 189 g
+| 187 g
+| colspan="4" | 183 g
+|-
+!Release
+|July 2026
+| colspan="2" |July 2025
+|July 2024<ref>{{Cite web |title=Samsung Galaxy Z Flip6 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_z_flip6-13192.php |website=GSMArena |access-date=2025-06-26}}</ref>
+|August 2023<ref>{{Cite web |title=Samsung Galaxy Z Flip5 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_z_flip5-12252.php |website=GSMArena |access-date=2025-06-26}}</ref>
+|August 2022<ref>{{cite web |author=Dominic Preston |date=19 May 2022 |title=Samsung Galaxy Z Flip 4: Everything you need to know |url=https://www.techadvisor.com/news/mobile-phone/samsung-galaxy-z-flip-4-3811925/ |access-date= |website=TechAdvisor |publisher= |quote=}}</ref><ref>{{cite web |author=Tom Bedford |date=23 August 2022 |title=Samsung Galaxy Z Flip 4: what we want to see |url=https://www.techradar.com/news/samsung-galaxy-z-flip-4 |access-date= |website=TechRadar |publisher= |quote=}}</ref>
+|August 2021
+|August 2020
+|February 2020
+|}
+
+==References==
+{{Reflist}}
+
+{{Samsung smartphone}}
+{{Samsung phones}}
+{{Samsung Galaxy Z}}
+{{Authority control}}
+
+[[Category:Samsung smartphones|Galaxy Z Series]]
+[[Category:Samsung Galaxy|Z Series]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung mobile series]]
+[[Category:Foldable smartphones]]
+[[Category:Samsung Galaxy Z series]]

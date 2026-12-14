@@ -1,0 +1,1167 @@
+{{Short description|Flagship and high-end series of smartphones}}
+{{redirect|Samsung Galaxy S|the original product in the line|Samsung Galaxy S (1st generation)}}
+{{Use dmy dates|date=April 2026}}
+{{Infobox computing device
+| logo = [[File:Samsung Galaxy S 2020.png|285px|class=skin-invert]]
+| logo_caption = Galaxy S logo since 2015, without the [[Samsung]] word
+| image = Galaxy S26 Ultra lavender.jpg
+| caption = [[Samsung Galaxy S26 Ultra]], the most recent [[flagship model]]
+| developer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| type = [[Smartphone]]s
+| os = [[Android (operating system)|Android]]
+| input = [[Touchscreen]]<br>[[Stylus (computing)|Stylus]] ("Ultra" models only since [[Galaxy S22]])
+| system_on_chip = Global: [[Samsung Exynos]] (2010&minus;present)<br>North America and East Asia: [[Qualcomm Snapdragon]] (2011&minus;present)
+| release_date = {{start date and age|2010|06|04}}
+| chipsets = 
+| predecessor = [[Samsung Ultra Edition]] (2006–2009)<br>[[Samsung Galaxy Note]] (2011–2020)
+| related = [[Samsung Galaxy Tab]]<br>[[Samsung Galaxy Note]]<br>[[Samsung Galaxy Tab S series]]<br>[[Samsung Galaxy A series]]<br>[[Samsung Galaxy Z series]]<br>[[Samsung Galaxy Watch series]]
+}}
+The '''Samsung Galaxy S series''' is a flagship line of [[Android (operating system)|Android]]-based [[smartphone]]s manufactured, developed, produced and marketed by [[Samsung Electronics]]. It serves as Samsung's high-end line of its wider [[Samsung Galaxy|Galaxy]] family of Android devices, and, in conjunction with the [[Samsung Galaxy Z series|Galaxy Z series]], it also serves as its [[Core product|flagship]] smartphone and [[Tablet computer|tablet]] lineup (for the [[Samsung Galaxy Tab S series|Galaxy Tab S series]]), positioned and slotted above the entry-level & mid-range [[Samsung Galaxy A series|Galaxy A series]] since 2019, and below the historical [[Samsung Galaxy Note|Galaxy Note series]] until 2020.
+
+Initially only a base model at its launch in 2010, Samsung began introducing the [[S Pen]] and its dedicated slot only for its "Ultra" models in the Galaxy S line of series in 2022 (since the [[Samsung Galaxy S22|Galaxy S22]]).<ref>{{Cite web|last=Conway|first=Adam|date=2022-02-09|title=Is the Galaxy S22 Ultra a worthy successor to the Galaxy Note series?|url=https://www.xda-developers.com/samsung-galaxy-s22-ultra-worthy-note-successor/|access-date=2026-05-14|website=XDA|language=en}}</ref> Since the release of the [[Samsung Galaxy S24|Galaxy S24]] series in early 2024, software support for all Galaxy S series phones now matches those of the [[Google Pixel]] lineup.<ref name="Samsung's current flagship lifecycle"/><ref>{{Cite web|date=2025-03-21|title=Here's how Pixel's software update policy changed over the years|url=https://www.androidauthority.com/google-pixel-software-update-policy-3482984/|access-date=2025-06-21|website=Android Authority|language=en|quote=Google launched its seven-year software support pledge alongside the Pixel 8 series in 2023|archive-date=2025-06-03|archive-url=https://web.archive.org/web/20250603055248/https://www.androidauthority.com/google-pixel-software-update-policy-3482984/|url-status=live}}</ref>
+{{Samsung Galaxy S series release timeline}}
+
+==Timeline==
+[[File:Samsung Galaxy S new logo.svg|class=skin-invert-image|thumb|280px|Galaxy S logo in 2019]]
+{{Main|Comparison of Samsung Galaxy S smartphones}}
+
+{|class="wikitable"
+|-
+!Legend:
+|{{Legend|#f8f9fa|{{abbr|Unsupported|Support has been discontinued.}}}}
+|{{Legend|#f8eaba|{{abbr|Supported|No longer sold, but still receiving updates.}}}}
+|{{Legend|#d4f4b4|{{abbr|Current and supported|Device that is currently being sold.}}}}
+|{{Legend|#c1e6f5|{{abbr|Upcoming|Announced device that has not been released yet.}}}}
+|}
+{{mw-datatable}}
+{|class="wikitable mw-datatable"
+!rowspan="2"|Model
+!rowspan="2"|Announced
+!colspan="2"|Released
+!rowspan="2"|Discontinued
+!colspan="2"|Supported
+!rowspan="2"|Lifespan
+|-
+!Date
+!With OS
+!Ended
+!Final OS
+|-
+!style="text-align: left;"|[[Samsung Galaxy S (1st generation)|Galaxy S]]
+|23 March 2010
+|4 June 2010
+|[[Android Eclair|2.1 Eclair]]
+|6 March 2012
+|10 January 2012
+|[[Android Gingerbread|2.3.6 Gingerbread]]
+|{{age in years and months |2010|06|04|2012|01|10}}
+|-
+!style="text-align: left;"|[[Samsung Galaxy S II|Galaxy S II]]
+|13 February 2011
+|2 May 2011
+|2.3.4 Gingerbread
+|
+|9 April 2013
+|[[Android Jelly Bean|4.1.2 Jelly Bean]]
+|{{age in years and months|2011|05|02|2013|04|09}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S III|Galaxy S III]]
+| 3 May 2012 <br>4 September 2012 (LTE)
+| 29 May 2012 <br>3 October 2012 (LTE)
+| [[Android Ice Cream Sandwich|4.0.4 Ice Cream Sandwich]] <br>4.1.1 Jelly Bean (LTE) <br>4.3 Jelly Bean (Neo)
+|
+| 15 March 2014 <br>9 December 2014 (LTE)
+| 4.3 Jelly Bean <br>[[Android KitKat|4.4.4 KitKat]] (LTE & Neo)
+| {{age in years and months|2012|05|29|2014|04|08}} <br>{{age in years and months|2012|10|03|2014|12|09}} (LTE)
+|-
+! style="text-align: left;" | [[Samsung Galaxy S4|Galaxy S4]]
+| 14 March 2013
+| 27 April 2013
+| 4.2.2 Jelly Bean
+|
+| 11 April 2017
+| [[Android Lollipop|5.0.1 Lollipop]]
+| {{age in years and months|2013|04|27|2017|04|11}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S5|Galaxy S5]]
+| 24 February 2014
+| 11 April 2014
+| 4.4.2 KitKat <br>5.1.1 Lollipop (S5 Neo)
+|
+| 9 April 2019
+| [[Android Marshmallow|6.0.1 Marshmallow]] <br>[[Android Nougat|7.0 Nougat]] (S5 Neo)
+| {{age in years and months|2014|04|11|2019|04|09}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S6|Galaxy S6]]
+| 1 March 2015
+| 10 April 2015
+|5.0.2 Lollipop<br>5.1.1 Lollipop (S6 Edge+)
+| 11 February 2016
+| 12 February 2019
+| 7.0 Nougat
+| {{age in years and months|2015|04|10|2019|02|12}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S7|Galaxy S7]]
+| 11 February 2016
+| 11 March 2016
+| 6.0.1 Marshmallow
+| 21 April 2017
+| 14 April 2020
+| [[Android Oreo|8.0 Oreo]]
+| {{age in years and months |2016|03|11|2020|04|14}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S8|Galaxy S8]]
+| 29 March 2017
+| 21 April 2017
+| 7.0 Nougat
+| 11 March 2018
+| 11 May 2021
+| [[Android Pie|9.0 Pie]]
+| {{age in years and months |2017|04|21|2021|05|11}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S9|Galaxy S9]]
+| 25 February 2018
+| 11 March 2018
+| 8.0 Oreo
+| 20 February 2019
+| 12 April 2022
+| [[Android 10|10]]
+| {{age in years and months |2018|03|11|2022|04|22}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S10|Galaxy S10]]
+| 20 February 2019
+| 4 March 2019
+| 9.0 Pie <br>10 (Lite)
+| 6 March 2020
+| 12 March 2024
+| [[Android 12|12]] <br>[[Android 13|13]] (Lite)
+| rowspan="2" | {{age in years and months |2019|03|04|2024|03|12}}
+|-
+! style="text-align: left;" | [[Samsung Galaxy S20|Galaxy S20]]
+| 11 February 2020
+| 6 March 2020
+| 10 <br>12 (FE 2022)
+| 29 January 2021
+| 8 April 2025 <ref>{{Cite web |last=Vlad |title=It's the end of the road for Samsung's Galaxy S20 family |url=https://www.gsmarena.com/its_the_end_of_the_road_for_samsungs_galaxy_s20_family-news-67303.php |access-date=2025-10-22 |website=GSMArena.com |language=en-US}}</ref><br>11 November 2025 <small>(FE)</small>
+| 13
+|-
+! style="text-align: left; background:#f8eaba;" | [[Samsung Galaxy S21|Galaxy S21]]
+| 14 January 2021
+| 29 January 2021
+| [[Android 11|11]] <br>12 (FE)
+| 25 February 2022
+| 4 February 2026<ref>{{Cite web |date=2026-02-04 |title=It's the end of the line for most of the Samsung Galaxy S21 series, so you might want to upgrade |url=https://www.techradar.com/phones/samsung-galaxy-phones/samsung-just-quietly-ended-support-for-the-galaxy-s21-series-apart-from-one-lucky-model-heres-what-that-means |access-date=2026-05-14 |website=TechRadar |language=en}}</ref> <br>''Expected Q1 2027'' <small>(FE)</small>
+| [[Android 15|15]]<br>[[Android 16|16]] (FE)
+| rowspan="3" | ''Expected 5 years''
+|-
+! style="text-align: left; background:#f8eaba;" | [[Samsung Galaxy S22|Galaxy S22]]
+| 9 February 2022
+| 25 February 2022
+| 12
+| 17 February 2023
+|''Expected Q2 2027''
+| 16
+|-
+! style="text-align: left; background:#f8eaba;" | [[Samsung Galaxy S23|Galaxy S23]]
+| 1 February 2023
+| 17 February 2023
+| 13
+| 31 January 2024
+| ''Expected Q4 2028''
+| 17
+|-
+! style="text-align: left; background:#f8eaba;" | [[Samsung Galaxy S24|Galaxy S24]]
+| 17 January 2024
+| 31 January 2024
+| [[Android 14|14]]
+| 7 February 2025
+| ''Expected Q4 2031''
+| {{tba}}
+| rowspan="3" | ''Expected 7 years''
+|-
+! style="text-align: left; background:#f8eaba;" | [[Samsung Galaxy S25|Galaxy S25]]
+| 22 January 2025
+| 7 February 2025
+| 15<br>16 (FE)
+| 11 March 2026
+| ''Expected Q4 2032''
+| {{tba}}
+|-
+! style="text-align: left; background:#d4f4b4;" | [[Samsung Galaxy S26|Galaxy S26]]
+| 25 February 2026
+| 11 March 2026
+| 16<br>17 (FE)
+| {{tba}}
+| ''Expected Q4 2033''
+| {{tba}}
+|}
+
+== Lineup ==
+
+=== Samsung Galaxy S ===
+{{Main|Samsung Galaxy S (1st generation)}}
+
+[[File:Samsung Galaxy S logo.svg|class=skin-invert-image|thumb|275px|Original Galaxy S logo]]
+[[File:Samsung Galaxy S.svg|thumb|The Samsung Galaxy S from 2010]]
+The original [[Samsung Galaxy S (1st generation)|Galaxy S]] smartphone was announced in March 2010 and released on 4 June 2010.
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S
+|-
+| colspan="2" |'''Display'''
+|4.0" [[Super AMOLED]] (480x800px)
+|-
+| colspan="2" |'''Processor'''
+|[[Exynos|Samsung Exynos 3110]] (S5PC110)
+|-
+| colspan="2" |'''Storage'''
+|8–16&nbsp;GB (expandable up to 32 GB using microSD card)
+|-
+| colspan="2" |'''RAM'''
+|512&nbsp;MB
+|-
+| colspan="2" |'''Battery'''
+|1500 mAh (user-replaceable)
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+|5 megapixels, 720p (HD) video
+|-
+|Front
+|0.3 megapixels
+|-
+| colspan="2" |'''Others'''
+|Touch sensors for navigation keys; no dedicated camera shutter button
+|-
+| colspan="2" |{{Reference column heading}}
+|<ref>{{Cite web |title=Samsung I9000 Galaxy S - Full phone specifications |url=https://www.gsmarena.com/samsung_i9000_galaxy_s-3115.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+===Samsung Galaxy S II===
+{{Main|Samsung Galaxy S II}}
+
+[[File:Samsung Galaxy S II.png|thumb|The Samsung Galaxy S2 from 2011]]
+The company announced the [[Samsung Galaxy S II]] on 13 February 2011. In 2013, [[Samsung Galaxy S II#Galaxy S II Plus – Model GT-I9105/P|a "Plus" variant]] was released with only 8&nbsp;GB of internal storage and slightly different chipset. It also features the [[TouchWiz#TouchWiz Nature UX|TouchWiz "Nature UX"]] user interface, and the brushed dark blue colour variant ("Pebble Blue"), both known from the Galaxy S III.
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S II
+|-
+| colspan="2" |'''Display'''
+|4.3" or 4.5" [[Super AMOLED]] (480x800px)
+|-
+| colspan="2" |'''Processor'''
+|[[Exynos|Samsung Exynos 4 Dual]]<br>Texas Instruments [[OMAP]]4430<br>[[Qualcomm Snapdragon S2|Qualcomm Snapdragon S3 APQ8060]]
+|-
+| colspan="2" |'''Storage'''
+|16/32&nbsp;GB (expandable up to 32 GB using microSD card)
+|-
+| colspan="2" |'''RAM'''
+|1&nbsp;GB
+|-
+| colspan="2" |'''Battery'''
+|1650 or 1800 mAh (user-replaceable)
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+|8 Megapixels, 1080p (Full HD) video
+|-
+|Front
+|2 megapixels
+|-
+| colspan="2" |'''Others'''
+|[[USB On-The-Go]] (OTG), [[Mobile High-definition Link]] (MHL) to [[HDMI]]
+|-
+| colspan="2" |{{Reference column heading}}
+|<ref>{{Cite web |title=Samsung I9100 Galaxy S II - Full phone specifications |url=https://www.gsmarena.com/samsung_i9100_galaxy_s_ii-3621.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+===Samsung Galaxy S III===
+{{Main|Samsung Galaxy S III}}
+
+[[File:Samsung Galaxy S III.png|thumb|The Samsung Galaxy S III from 2012]]
+The Samsung Galaxy S III was announced on 3 May 2012, and also became one of the most sold S series phone.<ref name="computerworld">{{Cite news |last=Hamblen |first=Matt |date=2015-04-20 |title=Samsung expects 70M Galaxy S6 and Edge phones to be sold |url=http://www.computerworld.com/article/2912156/samsung-expects-70m-galaxy-s6-and-edge-phones-to-be-sold.html |url-status=live |archive-url=https://web.archive.org/web/20170511074816/http://www.computerworld.com/article/2912156/samsung-expects-70m-galaxy-s6-and-edge-phones-to-be-sold.html |archive-date=11 May 2017 |access-date=2025-09-05 |newspaper=[[Computerworld]] |quote=The 70 million in sales for (Galaxy S6 and S6 Edge) would compare to reported sales of 70 million for each of the Galaxy S3 and Galaxy S4 phones.}}</ref> Key features introduced on the device include split-screen multitasking,<ref>{{Cite web |date=7 August 2013 |title=How to use Multi Window with your Samsung Galaxy S III – TechRepublic |url=http://www.techrepublic.com/blog/smartphones/how-to-use-multi-window-with-your-samsung-galaxy-s-iii/ |url-status=live |archive-url=https://web.archive.org/web/20170409200655/http://www.techrepublic.com/blog/smartphones/how-to-use-multi-window-with-your-samsung-galaxy-s-iii/ |archive-date=9 April 2017 |access-date=28 December 2016 |website=TechRepublic}}</ref> video player with pop-up window,<ref>{{cite web |date=2012-05-20 |title=Samsung I9300 Galaxy S III review: S to the third – 8. Video player, FM radio, audio quality Android 4.0, up to 4 |url=https://www.gsmarena.com/samsung_i9300_galaxy_s_iii-review-761p8.php |access-date=7 November 2021 |website=GSMArena.com |page=8}}</ref> "Ambient Light" setting that adjusts screen brightness, and a "Smart Stay" feature that keeps the screen on when looking at the phone.<ref>{{Cite news |date=18 July 2012 |title=How to use Smart Stay on the Galaxy S3 |url=http://www.androidcentral.com/how-use-smart-stay-galaxy-s3 |url-status=live |archive-url=https://web.archive.org/web/20170529075917/http://www.androidcentral.com/how-use-smart-stay-galaxy-s3 |archive-date=29 May 2017 |access-date=28 December 2016 |newspaper=Android Central}}</ref> It was also the first Samsung phone with [[wireless charging]] support that can be enabled using a special back cover that connects to dedicated pins under the rear cover.<ref>{{Cite web|last=Moritz|date=9 May 2012|title=Samsung Galaxy S3: Wireless Charging Kit erscheint wahrscheinlich erst im September|url=https://www.appdated.de/2012/05/samsung-galaxy-s3-wireless-charging-kit-erscheint-wahrscheinlich-erst-im-september/|access-date=17 July 2020|website=Testberichte, News, Tablets & Smartphones|language=de-DE|archive-url=https://web.archive.org/web/20200717215936/https://www.appdated.de/2012/05/samsung-galaxy-s3-wireless-charging-kit-erscheint-wahrscheinlich-erst-im-september/|archive-date=17 July 2020|url-status=live}}</ref>
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S III
+|-
+| colspan="2" |'''Display'''
+|4.8" [[AMOLED|Super AMOLED]] (720x1280px)
+|-
+| colspan="2" |'''Processor'''
+|[[Exynos|Samsung Exynos 4 Quad]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon S4 MSM8960]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 400 MSM8228]]
+|-
+| colspan="2" |'''Storage'''
+|16/32/64&nbsp;GB (expandable using microSD card)
+|-
+| colspan="2" |'''RAM'''
+|1&nbsp;GB (S3 GT-I9300)<br>1.5&nbsp;GB (S3 Neo GT-I9301)<br>2&nbsp;GB (S3 LTE GT-I9305)
+|-
+| colspan="2" |'''Battery'''
+|2100 mAh (user-replaceable)
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+|8 megapixels, 1080p (Full HD) video at 30 [[Frame rate|fps]]
+|-
+|Front
+|1.9 megapixels 720p (HD) video at 30 fps
+|-
+| colspan="2" |'''Others'''
+|[[FM radio]] receiver (GT-I9300 only)
+|}
+
+=== Samsung Galaxy S4 ===
+{{Main|Samsung Galaxy S4}}
+
+[[File:Samsung Galaxy S4.svg|thumb|The Samsung Galaxy S4 from 2013]]
+The Samsung Galaxy S4 was announced by Samsung on 14 March 2013. More than 80 million units of the Galaxy S4 were sold, making it one of the best selling S series phones.<ref name="telegraph_20">{{cite web |url=https://www.telegraph.co.uk/technology/2016/01/26/the-20-bestselling-mobile-phones-of-all-time/ |title=The 20 bestselling mobile phones of all time |work=[[The Daily Telegraph|The Telegraph]] |date=6 August 2017 |access-date=12 August 2017 |url-status=live |archive-url=https://web.archive.org/web/20170715185735/http://www.telegraph.co.uk/technology/2016/01/26/the-20-bestselling-mobile-phones-of-all-time/ |archive-date=15 July 2017 }}</ref> Some of the highlighted features mostly include the Air Gestures (using the device's proximity and light sensors)<ref>{{Cite web |title=Samsung Galaxy S4 – Enable the Smart Pause |url=http://ccm.net/faq/31031-samsung-galaxy-s4-enable-the-smart-pause |url-status=live |archive-url=https://web.archive.org/web/20161229034024/http://ccm.net/faq/31031-samsung-galaxy-s4-enable-the-smart-pause |archive-date=29 December 2016 |access-date=28 December 2016 |website=CCM}}</ref><ref>{{Cite web |last=Rehan |title=Inside Galaxy: Samsung Galaxy S4: How to Enable and Use Smart Rotation in Android 4.4 Kitkat |url=http://inside-galaxy.blogspot.com/2014/06/samsung-galaxy-s4-how-to-enable-and-use_10.html |url-status=live |archive-url=https://web.archive.org/web/20161221015103/http://inside-galaxy.blogspot.com/2014/06/samsung-galaxy-s4-how-to-enable-and-use_10.html |archive-date=21 December 2016 |access-date=28 December 2016 |website=Inside Galaxy}}</ref><ref>{{Cite news |title=Galaxy S4 to offer eye-tracking Smart Scroll, screenshots suggest |url=https://www.cnet.com/news/galaxy-s4-to-offer-eye-tracking-smart-scroll-screenshots-suggest/ |url-status=live |archive-url=https://web.archive.org/web/20161229032813/https://www.cnet.com/news/galaxy-s4-to-offer-eye-tracking-smart-scroll-screenshots-suggest/ |archive-date=29 December 2016 |access-date=28 December 2016 |newspaper=CNET}}</ref><ref>{{Cite news |date=12 April 2013 |title=How to Enable Air View on the Samsung Galaxy S4 |url=http://www.tomsguide.com/us/samsung-galaxy-s4-guide,review-2798-17.html |url-status=live |archive-url=https://web.archive.org/web/20171011021607/https://www.tomsguide.com/us/samsung-galaxy-s4-guide,review-2798-17.html |archive-date=11 October 2017 |access-date=28 December 2016 |newspaper=Tom's Guide}}</ref><ref>{{Cite web |last=Rehan |title=Inside Galaxy: Samsung Galaxy S4: How to Enable and Use Air Gesture |url=http://inside-galaxy.blogspot.com/2014/01/samsung-galaxy-s4-how-to-enable-and-use.html |url-status=live |archive-url=https://web.archive.org/web/20161229033842/http://inside-galaxy.blogspot.com/2014/01/samsung-galaxy-s4-how-to-enable-and-use.html |archive-date=29 December 2016 |access-date=28 December 2016 |website=Inside Galaxy}}</ref><ref>[https://www.samsung.com/in/support/mobile-devices/what-is-quick-glance-feature-in-samsung-galaxy-s4/ What is Quick Glance feature in Samsung Galaxy S4 – Samsung.com]</ref> and an IR blaster.<ref>{{Cite web |last=Hollister |first=Sean |date=14 March 2013 |title=Samsung Galaxy S4 doubles as a smart TV remote, with built-in IR blaster and 'WatchOn' software |url=https://www.theverge.com/2013/3/14/4105676/samsung-galaxy-s4-control-tv-ir-blaster |url-status=live |archive-url=https://web.archive.org/web/20190407014715/https://www.theverge.com/2013/3/14/4105676/samsung-galaxy-s4-control-tv-ir-blaster |archive-date=7 April 2019 |access-date=7 April 2019 |website=The Verge}}</ref><ref>{{Cite web |last=Seifert |first=Dan |date=24 April 2013 |title=Back from the dead: why do 2013's best smartphones have IR blasters? |url=https://www.theverge.com/2013/4/24/4262074/is-this-the-year-of-the-ir-blaster |url-status=live |archive-url=https://web.archive.org/web/20190407014714/https://www.theverge.com/2013/4/24/4262074/is-this-the-year-of-the-ir-blaster |archive-date=7 April 2019 |access-date=7 April 2019 |website=The Verge}}</ref> The Galaxy S4 is one of only two Samsung mobile phones to be equipped with [[thermometer]] and [[hygrometer]] sensors (the other being the [[Galaxy Note 3]]). Some praised the innovation inherent in all of the Galaxy S4's new features,<ref>{{Cite web|url=https://news.samsung.com/global/what-you-may-not-know-about-galaxy-s4-innovative-techonology|title=What You May Not Know About GALAXY S4 Innovative Technology|website=news.samsung.com|access-date=28 December 2016|archive-url=https://web.archive.org/web/20160503002810/https://news.samsung.com/global/what-you-may-not-know-about-galaxy-s4-innovative-techonology|archive-date=3 May 2016|url-status=live}}</ref> while others criticized it as [[feature creep]].<ref>{{Citation|title=Feature creep plagues Samsung's new Galaxy S4|url=http://www.nbcnews.com/video/nbcnews.com/51634787#51634787|access-date=28 December 2016|archive-url=https://web.archive.org/web/20161207005309/http://www.nbcnews.com/video/nbcnews.com/51634787/#51634787|archive-date=7 December 2016|url-status=live}}</ref>
+
+Other variants of the device are the rugged and water-resistant [[Samsung Galaxy S4 Active|'''S4 Active''']], the lower-priced mid-class [[Samsung Galaxy S4 Mini|'''S4 Mini''']], as well as the hybrid [[Samsung Galaxy S4 Zoom|'''S4 Zoom''']], which is equipped with an [[optical zoom]] lens with 10× magnification, more powerful [[Xenon flash]], [[tripod]] mount, and rotary knob lens ring, combining a mobile phone with a dedicated [[digital camera]].
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S4
+|-
+| colspan="2" |'''Display'''
+|5" [[AMOLED|Super AMOLED]] (1920x1080px)
+|-
+| colspan="2" |'''Processor'''
+|[[Exynos|Samsung Exynos 5 Octa 5410]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 600]]
+|-
+| colspan="2" |'''Storage'''
+|16/32/64&nbsp;GB (expandable using microSD card)
+|-
+| colspan="2" |'''RAM'''
+|2&nbsp;GB
+|-
+| colspan="2" |'''Battery'''
+|2100 mAh (user-replaceable)
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+|13 megapixels, 3840x2160p (4K UHD) video at 30 [[Frame rate|fps]]
+|-
+|Front
+|2.1 megapixels, 1080p (Full HD) video at 30 fps
+|}
+
+===Samsung Galaxy S5===
+{{Main|Samsung Galaxy S5}}
+
+[[File:Samsung Galaxy S5.png|thumb|The Samsung Galaxy S5 from 2014]]
+The [[Samsung Galaxy S5]] was announced on 24 February 2014, offering improvements over its predecessor including a [[heart rate]] monitor,<ref>{{Cite news|url=https://www.cnet.com/news/see-the-samsung-galaxy-s5s-heart-rate-monitor-in-action/|title=See the Samsung Galaxy S5's heart rate monitor in action|newspaper=CNET|access-date=28 December 2016|archive-url=https://web.archive.org/web/20180312024212/https://www.cnet.com/news/see-the-samsung-galaxy-s5s-heart-rate-monitor-in-action/|archive-date=12 March 2018|url-status=live}}</ref> IP67 water resistance,<ref>{{Cite news|url=http://wccftech.com/galaxy-s5-water-resistance-test/|title=Galaxy S5 Water Resistance: Can It Beat the Pool and Washing Machine?|date=9 April 2014|newspaper=Wccftech|language=en-US|access-date=28 December 2016|archive-url=https://web.archive.org/web/20171013225239/http://wccftech.com/galaxy-s5-water-resistance-test/|archive-date=13 October 2017|url-status=live}}</ref> a fingerprint scanner,<ref>{{Cite news|url=https://www.cnet.com/pictures/samsung-galaxy-s5s-fingerprint-scanner-in-action-pictures/|title=Samsung Galaxy S5's fingerprint scanner in action (pictures)|newspaper=CNET|access-date=28 December 2016|archive-url=https://web.archive.org/web/20180729081531/https://www.cnet.com/pictures/samsung-galaxy-s5s-fingerprint-scanner-in-action-pictures/|archive-date=29 July 2018|url-status=live}}</ref> 4K video recording,<ref>{{Cite news|url=http://www.geek.com/android/shooting-4k-with-the-galaxy-s5-1590697/|title=Shooting 4K with the Galaxy S5 – Geek.com|date=9 April 2014|newspaper=Geek.com|language=en-US|access-date=28 December 2016|archive-url=https://web.archive.org/web/20180729141410/https://www.geek.com/android/shooting-4k-with-the-galaxy-s5-1590697/|archive-date=29 July 2018|url-status=live}}</ref> [[phase-detection autofocus]] plus enhanced low-light photography,<ref>{{Cite news|url=http://www.knowyourmobile.com/mobile-phones/samsung-galaxy-s5/22363/samsung-galaxy-s5-camera-how-use-it-pro|title=Samsung Galaxy S5 Camera: How To Use It Like A Pro|newspaper=Know Your Mobile|access-date=28 December 2016|archive-url=https://web.archive.org/web/20161229033309/http://www.knowyourmobile.com/mobile-phones/samsung-galaxy-s5/22363/samsung-galaxy-s5-camera-how-use-it-pro|archive-date=29 December 2016|url-status=live}}</ref> a "Download Booster" feature,<ref>{{Cite news|url=http://www.knowyourmobile.com/devices/samsung-galaxy-s5/22088/samsung-galaxy-s5-how-use-download-booster|title=Samsung Galaxy S5: How To Use Download Booster|newspaper=Know Your Mobile|access-date=28 December 2016|archive-url=https://web.archive.org/web/20171227192931/http://www.knowyourmobile.com/devices/samsung-galaxy-s5/22088/samsung-galaxy-s5-how-use-download-booster|archive-date=27 December 2017|url-status=live}}</ref> and [[USB 3.0]].<ref>{{Cite news|url=https://www.xataka.com/analisis/samsung-galaxy-s5-analisis|title=Samsung Galaxy S5, análisis|last=Penalva|first=Javier|date=23 April 2014|access-date=28 December 2016|archive-url=https://web.archive.org/web/20180710045352/https://www.xataka.com/analisis/samsung-galaxy-s5-analisis|archive-date=10 July 2018|url-status=live}}</ref> It lacks the [[thermometer]] (temperature) sensor, [[hygrometer]] (humidity) sensor, and "Story Album" features from the preceding Galaxy S4, but largely inherited ''Air View'' and gesture-related functionality. "Quick glance" was replaced with "Air wake-up", which allows waking up the smartphone from stand-by mode by hovering over the [[proximity sensor]].
+
+The Galaxy S5 is the first Samsung mobile phone where the touch key on the left side of the home button is a task key instead of an option key. It also the last mobile phone in the Galaxy S series with a [[micro-SIM]] card (later phones use a [[nano-SIM]] card<ref name="4g_sim">{{Cite web |title=SIM card sizes: Standard, Micro, Nano and eSIMs explained |url=https://www.4g.co.uk/news/sim-card-sizes-standard-micro-and-nano-explained/ |access-date=2026-02-26 |website=www.4g.co.uk}}</ref><ref name="lo_sim">{{Cite web |date=2021-04-26 |title=Your Smartphone's SIM Card Size: Standard, Micro or Nano? |url=https://kenstechtips.com/index.php/smartphone-type-standard-sim-micro-sim-or-nano-sim |access-date=2026-02-26 |website=Ken's Tech Tips |language=en-US}}</ref>) and a user-replaceable battery.
+
+Since the Galaxy S5, the model number (e.g. ''<code>SM-G900F</code>'') is no longer displayed on the boot screen.<ref name="speed-S3-S7">{{Cite AV media |url=https://www.youtube.com/watch?v=rE-IM0mNr7Y |title=Samsung Galaxy S7 vs S6 vs S5 vs S4 vs S3 - Speed Test (4K) |date=2016-03-11 |last=XEETECHCARE |access-date=2026-02-26 |via=YouTube}}</ref>
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S5
+|-
+| colspan="2" |'''Display'''
+|5.1" [[AMOLED|Super AMOLED]] (1920x1080px)
+|-
+| colspan="2" |'''Processor'''
+|[[Exynos|Samsung Exynos 5 Octa 5422]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 801]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 805]]
+|-
+| colspan="2" |'''Storage'''
+|16/32&nbsp;GB (expandable using microSD card)
+|-
+| colspan="2" |'''RAM'''
+|2 / 3&nbsp;GB
+|-
+| colspan="2" |'''Battery'''
+|2800 mAh (user-replaceable)
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+|16 megapixels, 3840x2160p (4K UHD) video at 30 [[Frame rate|fps]]
+|-
+|Front
+|2 megapixels, 1080p (Full HD) at 30 fps
+|}
+
+=== Samsung Galaxy S6 ===
+{{Main|Samsung Galaxy S6}}
+
+[[File:Samsung Galaxy S6 S6 Edge and S6 Edge Plus.png|thumb|The Samsung Galaxy S6 series from 2015]]
+The [[Samsung Galaxy S6]] series was first announced on 1 March 2015 with the release of the Galaxy S6 and S6 edge. It marks a counter-utilitarian and fashion-oriented course in the Galaxy S series as it debuted with a new metal and glass build.<ref>{{Cite web |last=Kelly |first=Gordon |title=Samsung Galaxy S6 Review Long Term: A Brilliant Phone, A Bad Sequel |url=https://www.forbes.com/sites/gordonkelly/2015/05/07/samsung-galaxy-s6-review-long-term/ |access-date=2025-09-05 |website=Forbes |language=en |publication-date=2015-05-07 |quote=For starters the early reviews were right: the Galaxy S6 is a massive step forward in premium design.}}</ref> The Galaxy S6 series improves upon its predecessors by adding the ability to quickly charge the phone with up to 15W using Qualcomm's [[Quick Charge]] 2.0,<ref>{{Cite web |last=Kellex |date=31 March 2015 |title=So, We Fast Charged the Samsung Galaxy S6 and This is What Happened |url=http://www.droid-life.com/2015/03/31/so-we-fast-charged-the-samsung-galaxy-s6-and-this-is-what-happened/ |url-status=live |archive-url=https://web.archive.org/web/20161120172820/http://www.droid-life.com/2015/03/31/so-we-fast-charged-the-samsung-galaxy-s6-and-this-is-what-happened/ |archive-date=20 November 2016 |access-date=28 December 2016 |website=Droid Life}}</ref> virtual reality (compatible with the Galaxy Gear VR), a "Smart Manager" feature,<ref>{{Cite news |title=Galaxy S6 owners: here's a feature you should never use – AndroidPIT |url=https://www.androidpit.com/why-you-shouldnt-use-samsung-smart-manager-clean-all |url-status=live |archive-url=https://web.archive.org/web/20171013224900/https://www.androidpit.com/why-you-shouldnt-use-samsung-smart-manager-clean-all |archive-date=13 October 2017 |access-date=28 December 2016 |newspaper=AndroidPIT}}</ref> and the ability to customize the interface with themes.<ref>{{Cite news |title=20 Official Samsung Galaxy Themes That Don't Totally Suck |url=http://gs6.wonderhowto.com/news/20-official-samsung-galaxy-themes-dont-totally-suck-0164984/ |url-status=live |archive-url=https://web.archive.org/web/20161229034913/http://gs6.wonderhowto.com/news/20-official-samsung-galaxy-themes-dont-totally-suck-0164984/ |archive-date=29 December 2016 |access-date=28 December 2016 |newspaper=WonderHowTo}}</ref> There were also other variants that were released under the S6 series, which includes the '''Galaxy S6 Active''' (first released on 12 June 2015), and the '''Galaxy S6 edge+''' (first released on 13 August 2015, along with the [[Galaxy Note5]]).
+
+The phone marked its several firsts within the series. It introduced features such as [[Image stabilization|OIS]], quick launch to open Camera, and a Slow Motion Video Mode. But it is also the first device to remove the [[microSD]] card slot, [[Mobile High-Definition Link]] (MHL) support, [[IP Code#Second digit: Liquid ingress protection|water protection]], Air Gestures, and [[USB 3.0]] support. In addition, the batteries in the Galaxy S6 and Galaxy S6 edge are smaller than the battery in the Galaxy S5, and are not replaceable by end users.
+
+Justin Denison, then vice president of product strategy at Samsung, stated on stage at the ''Unpacked 2015 Episode 1'' keynote event that they had opted for a built-in battery now that "consumers could feel confident in charging their phones".<ref>{{Cite web|last=Wolpin|first=Stewart|date=2015-03-01|title=Samsung Introduces the Samsung Galaxy S6 & S6 Edge|url=https://www.techlicious.com/blog/samsung-galaxy-s6-and-s6-edge-introduction/|access-date=|website=www.techlicious.com|language=en}}</ref><ref>{{Citation|title=Samsung Galaxy Unpacked 2015 – Livestream (Replay) [43:39] [Timestamp: 27m29s]|date=2015-03-01|url=https://www.youtube.com/watch?v=U8mfEud8n4c&t=27m29s|type=Video|language=en|access-date=}}</ref> The previous year, a Samsung commercial for the [[Galaxy S5]] had mocked the [[iPhone]]s' [[Planned obsolescence#Batteries|non-replaceable batteries]], referring to iPhone users as "wall huggers", citing their incessant dependence on [[wall charger|wall charging]].<ref>{{Cite web|last=SamMobile|date=2014-07-06|title=Latest Samsung Galaxy S5 ad brands iPhone users as 'wall huggers'|url=https://www.sammobile.com/2014/07/06/latest-samsung-galaxy-s5-ad-brands-iphone-users-as-wall-huggers/|access-date=2021-04-11|website=SamMobile|language=en-US}}</ref>
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S6
+!Galaxy S6 edge
+!Galaxy S6 edge+
+|-
+| colspan="2" |'''Display'''
+| colspan="2" |5.1" [[AMOLED|Super AMOLED]] (1440x2560px)
+|5.7" [[AMOLED|Super AMOLED]] (1440x2560px)
+|-
+| colspan="2" |'''Processor'''
+| colspan="3" |[[Exynos|Samsung Exynos 7 Octa 7420]]
+|-
+| colspan="2" |'''Storage'''
+| colspan="2" |32/64/128&nbsp;GB (non-expandable)
+|32/64&nbsp;GB (non-expandable)
+|-
+| colspan="2" |'''RAM'''
+| colspan="2" |3&nbsp;GB
+|4&nbsp;GB
+|-
+| colspan="2" |'''Battery'''
+|2550 mAh
+|2600 mAh
+|3500 mAh
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+| colspan="3" |16 megapixels, 3840x2160p (4K UHD) video at 30 [[Frame rate|fps]]
+|-
+|Front
+| colspan="3" |5 megapixels, 1440p (QHD) at 30 fps
+|-
+| colspan="2" |'''Others'''
+| colspan="3" |[[nano-SIM]] card slot
+|}
+
+=== Samsung Galaxy S7 ===
+{{Main|Samsung Galaxy S7}}
+
+[[File:Samsung Galaxy S7 and S7 Edge.png|thumb|The Samsung Galaxy S7 and S7 Edge from 2016]]
+The [[Samsung Galaxy S7]] series was first announced on 21 February 2016, with the release of the '''Galaxy S7''' and '''Galaxy S7 edge'''. It introduced new features such as adding an always-on display feature,<ref>{{Cite news|url=http://www.techtimes.com/articles/182391/20161016/samsung-galaxy-s7-s7-edge-get-improved-always-on-display-thanks-to-latest-update.htm|title=Samsung Galaxy S7, S7 Edge Get Improved Always On Display Thanks To Latest Update|date=16 October 2016|newspaper=Tech Times|access-date=28 December 2016|archive-url=https://web.archive.org/web/20171013225329/http://www.techtimes.com/articles/182391/20161016/samsung-galaxy-s7-s7-edge-get-improved-always-on-display-thanks-to-latest-update.htm|archive-date=13 October 2017|url-status=live}}</ref> "Dual Pixel" camera feature for faster autofocus,<ref>{{Cite news|url=http://www.digitaltrends.com/mobile/samsung-dual-pixel-camera-galaxy-s7-sensor/|title=This is the super dual pixel camera sensor inside your flashy new Galaxy S7|date=9 March 2016|newspaper=Digital Trends|language=en-US|access-date=28 December 2016|archive-url=https://web.archive.org/web/20171014035119/https://www.digitaltrends.com/mobile/samsung-dual-pixel-camera-galaxy-s7-sensor/|archive-date=14 October 2017|url-status=live}}</ref> and improved low-light photography.<ref>{{Cite web|url=http://newatlas.com/galaxy-s7-review-galaxy-s7-edge-review/42536/|title=Samsung Galaxy S7 and S7 edge review: Next-level low-light photography and so much more|website=newatlas.com|date=30 March 2016|access-date=28 December 2016|archive-url=https://web.archive.org/web/20161229033810/http://newatlas.com/galaxy-s7-review-galaxy-s7-edge-review/42536/|archive-date=29 December 2016|url-status=live}}</ref> Water resistance (IP68) and a microSD card reader were returned,<ref>{{Cite news|url=http://www.mirror.co.uk/tech/how-waterproof-galaxy-s7-put-7539315|title=How waterproof is the Galaxy S7? We put Samsung's new smartphone to the test|last=Curtis|first=Sophie|date=11 March 2016|newspaper=mirror|access-date=28 December 2016|archive-url=https://web.archive.org/web/20171223020932/http://www.mirror.co.uk/tech/how-waterproof-galaxy-s7-put-7539315|archive-date=23 December 2017|url-status=live}}</ref><ref>{{Cite news|url=http://www.androidcentral.com/things-know-about-samsung-galaxy-s7s-sd-card-slot|title=8 things to know about the Samsung Galaxy S7's SD card slot|date=6 April 2016|newspaper=Android Central|access-date=28 December 2016|archive-url=https://web.archive.org/web/20180112172139/https://www.androidcentral.com/things-know-about-samsung-galaxy-s7s-sd-card-slot|archive-date=12 January 2018|url-status=live}}</ref> both of which had been present on the Galaxy S5, but neither present on the Galaxy S6. However, the IR blaster was removed from the Galaxy S7.<ref>{{Cite news|url=http://www.androidbeat.com/2016/02/samsung-galaxy-s7-ir-blaster/|title=Does Samsung Galaxy S7 and S7 edge come with an IR blaster?|date=23 February 2016|newspaper=Android Beat {{!}} Android News, Hacks, Apps, Tips & Reviews Blog|language=en-US|access-date=28 December 2016|archive-url=https://web.archive.org/web/20171014034036/http://www.androidbeat.com/2016/02/samsung-galaxy-s7-ir-blaster/|archive-date=14 October 2017|url-status=live}}</ref> Another variant under this lineup, the '''Galaxy S7 active''', was released on 6 June 2016.
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S7
+!Galaxy S7 edge
+|-
+| colspan="2" |'''Display'''
+|5.1" [[AMOLED|Super AMOLED]] (1440x2560px)
+|5.5" [[AMOLED|Super AMOLED]] (1440x2560px)
+|-
+| colspan="2" |'''Processor'''
+| colspan="2" |[[Exynos|Samsung Exynos 8890]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 820]]
+|-
+| colspan="2" |'''Storage'''
+| colspan="2" |32'''<ref>{{cite web |date=2016-02-22 |title=Only 32&nbsp;GB Galaxy S7/S7 edge will be available in US and some European markets |url=https://www.gsmarena.com/only_32gb_galaxy_s7_and_galaxy_s7_edge_will_be_available_in_us_and_some_european_markets_at_launch-news-16806.php |website=GSMArena.com}}</ref>'''/64/128&nbsp;GB (expandable)
+|-
+| colspan="2" |'''RAM'''
+| colspan="2" |4&nbsp;GB
+|-
+| colspan="2" |'''Battery'''
+|3000 mAh
+|3600 mAh
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+| colspan="2" |12 megapixels, 3840x2160p (4K UHD) video at 30 [[Frame rate|fps]]<br>1080p (Full HD) at 30/60 fps<br>Slow-motion 720p (HD) at 240 fps
+|-
+|Front
+| colspan="2" |5 megapixels, 1440p (QHD) at 30 fps
+|-
+| colspan="2" |{{Reference column heading}}
+| colspan="2" |<ref>{{Cite web |title=Samsung Galaxy S7 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s7-7821.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S7 edge - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s7_edge-7945.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S8 ===
+{{Main|Samsung Galaxy S8}}
+
+[[File:Samsung Galaxy S8 and S8 Plus.png|thumb|The Samsung Galaxy S8 and S8+ from 2017]]
+Samsung announced the [[Samsung Galaxy S8]] series smartphones on 27 March 2017. They feature an iris scanner, which would be the first of the two S series devices to feature this. S Voice has also been replaced by [[Bixby (virtual assistant)|Bixby]]. In addition, the [[microUSB]] port has been replaced by a [[USB-C]] 3.0 port, and the physical home button and capacitive buttons have been replaced by on-screen keys. All previous Galaxy S series smartphones featured a 16:9 aspect ratio which was replaced on the Galaxy S8 (18.5:9) for the first time. A new feature called [[Samsung DeX]] was added, allowing the phone to get a desktop user interface when plugged in a monitor. Another variant under this line-up, the '''Galaxy S8 active''', was released on 7 November 2017.
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S8
+!Galaxy S8+
+|-
+| colspan="2" |'''Display'''
+|5.8" [[AMOLED|Super AMOLED]] (1440x2960px)
+|6.2" [[AMOLED|Super AMOLED]] (1440x2960px)
+|-
+| colspan="2" |'''Processor'''
+| colspan="2" |[[Exynos|Samsung Exynos 8895]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 835]]
+|-
+| colspan="2" |'''Storage'''
+|64&nbsp;GB (expandable)
+|64/128&nbsp;GB (expandable)
+|-
+| colspan="2" |'''RAM'''
+|4&nbsp;GB
+|4/6&nbsp;GB
+|-
+| colspan="2" |'''Battery'''
+|3000 mAh
+|3500 mAh
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+| colspan="2" |12 megapixels, 3840x2160p (4K UHD) video at 30 [[Frame rate|fps]]<br>1080p (Full HD) at 30/60 fps<br>Slow-motion 720p (HD) at 240 fps
+|-
+|Front
+| colspan="2" |8 megapixels, 1440p (QHD) at 30 fps
+|-
+| colspan="2" |{{Reference column heading}}
+| colspan="2" |<ref>{{Cite web |title=Samsung Galaxy S8 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s8-8161.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S8+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s8+-8523.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S9 ===
+{{Main|Samsung Galaxy S9}}
+
+[[File:Samsung Galaxy S9 and S9 Plus.png|thumb|The Samsung Galaxy S9 and S9+ from 2018]]
+The [[Samsung Galaxy S9]] series were unveiled on 25 February 2018 at the [[Mobile World Congress]], with an improved camera, redesigned back panel and improved internals. The fingerprint scanner on the back is relocated to below the rear-facing camera, and the earpiece becomes an additional speaker for stereo sound. It is the first flagship phone by Samsung to support recording 2160p (4K) at 60 frames per second (twice as much as the preceding Galaxy S5 to S8), 1080p@240 frames per second (four times as much as the S5 to S8) and ''super slow motion'' at 960 frames per second for a limited duration.<ref name="GSMArena-S9-Video">{{Cite web |url=https://www.gsmarena.com/samsung_galaxy_s9-review-1734p8.php |title=Samsung Galaxy S9 video recording review — GSM Arena |access-date=9 July 2020 |archive-url=https://web.archive.org/web/20200709114320/https://www.gsmarena.com/samsung_galaxy_s9-review-1734p8.php |archive-date=9 July 2020 |url-status=live }}</ref><ref name="S9-S8-Note8">{{Cite web |url=https://www.gsmarena.com/compare.php3?idPhone1=8966&idPhone2=8161&idPhone3=8505 |title=Specification sheet comparison between the Galaxy S9, S8 and Note 8 on GSM Arena |access-date=9 July 2020 |archive-url=https://web.archive.org/web/20200709114625/https://www.gsmarena.com/compare.php3?idPhone1=8966&idPhone2=8161&idPhone3=8505 |archive-date=9 July 2020 |url-status=live }}</ref> The first two frame rates are the first increase in the series since the 2014 Samsung Galaxy S5.
+
+Its camera has a variable [[aperture]] which can switch between [[F-number|{{f/}}]]1.5 and {{f/}}2.4, making it the first mobile phone since the 2009 [[Nokia N86]] with a [[Camera phone#Aperture|variable aperture camera]] (excluding hybrid camera phones such as the [[Samsung Galaxy S4 Zoom]] and [[Samsung Galaxy K Zoom|K Zoom]]).<ref>{{Cite web|url=https://www.theverge.com/2018/2/27/17057322/samsung-galaxy-s9-dual-aperture-camera-mwc-2018|title=The Galaxy S9's dual-aperture camera is great marketing|website=theverge|date=27 February 2018}}</ref><ref>{{Cite web|url=https://www.theverge.com/circuitbreaker/2018/3/13/17115280/samsung-galaxy-s9-camera-variable-aperture-gif-video|title=This is the best look at the Galaxy S9's variable aperture you'll ever get|website=theverge|date=13 March 2018}}</ref> A subsequent [[software update]] retrofitted the feature of warning the user about flaws in photographs such as blinking eyes and blur, which was first implemented on the [[Galaxy Note 9]].<ref>{{Cite web|url=https://www.tizenhelp.com/samsung-galaxy-s9-will-receive-ai-camera-features/|title=Samsung Galaxy S9 Will Receive AI Camera Features – TizenHelp|access-date=17 September 2021|archive-date=17 September 2021|archive-url=https://web.archive.org/web/20210917231738/https://www.tizenhelp.com/samsung-galaxy-s9-will-receive-ai-camera-features/|url-status=dead}}</ref>
+{| class="wikitable" style="text-align: center"
+! colspan="2" |
+!Galaxy S9
+!Galaxy S9+
+|-
+| colspan="2" |'''Display'''
+|5.8" [[AMOLED|Super AMOLED]] (1440x2960px)
+|6.2" [[AMOLED|Super AMOLED]] (1440x2960px)
+|-
+| colspan="2" |'''Processor'''
+| colspan="2" |[[Exynos|Samsung Exynos 9810]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 845]]
+|-
+| colspan="2" |'''Storage'''
+|64/128/256&nbsp;GB (expandable)
+|64/128/256&nbsp;GB (expandable)
+|-
+| colspan="2" |'''RAM'''
+|4&nbsp;GB
+|6&nbsp;GB
+|-
+| colspan="2" |'''Battery'''
+|3000 mAh
+|3500 mAh
+|-
+| rowspan="2" |'''Camera'''
+|Rear
+|12 megapixels, 3840×2160p (4K UHD) video at 30/60 [[Frame rate|fps]]<br>1080p (FHD) at 30/60 fps<br>Slow-motion: 1080p@204 fps or 720p@240 fps
+|'''Main''': 12 megapixels<br>'''Telephoto''': 12 megapixels<br><br>'''Video''': 3840×2160p (4K UHD) video at 30 [[Frame rate|fps]]<br>1080p (Full HD) at 30/60 fps<br>Slow-motion 720p (HD) at 240 fps
+|-
+|Front
+|8 megapixels, 1440p (QHD) at 30 fps
+|8 megapixels, 1440p (QHD) at 30 fps
+|-
+| colspan="2" |{{Reference column heading}}
+| colspan="2" |<ref>{{Cite web |title=Samsung Galaxy S9 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s9-8966.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S9+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s9+-8967.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S10 ===
+{{Main|Samsung Galaxy S10}}
+
+[[File:Samsung S10 Phone.png|thumb|The Samsung Galaxy S10 and S10+ from 2019]]
+Samsung announced the [[Galaxy S10]] series on 20 February 2019 to commemorate the 10th Anniversary of the S Series line-up. It introduced many new features such as an ultrasonic in-display fingerprint scanner, ultra wide lens, reverse wireless charging, 5G and Samsung's first hole-punch front camera design. The main rear camera features a dual aperture lens.<ref>{{cite web |url=https://www.gsmarena.com/samsung_galaxy_s10-review-1903p6.php |title=Samsung Galaxy S10 review: Camera architecture, app interface, features |website=GSM Arena |date=2019-03-05 |access-date=2026-09-29 }}</ref> Samsung added HDR video recording in the [[HDR10 Plus]] format.<ref>{{cite web |url=https://www.samsung.com/sg/support/mobile-devices/hdr10-video-recording-on-s10-series/ |website=Samsung Singapore |title=HDR10+ Video Recording with Samsung S10 Series |access-date=2026-09-25 }}</ref>
+
+The Galaxy S10 series debuted the [[One UI]] software for the first time with [[Android 9 Pie]].  The aspect ratio was changed again on the Galaxy S10 series from the Galaxy S8 series, which now features a 19:9 display. For the first time since the Galaxy S5, the series reverts back to using plastic for the back panel which would also later be seen on the A series and the base Galaxy Note that same year. The only exceptions are the Plus models and the S10 5G which still have a glass back panel. The charging rates above 15W supported by the S10 5G and S10 Lite are the first increase on Samsung flagship smartphones since the 2014 [[Samsung Galaxy Note 4]].<ref>{{cite web |last1=Johnson |first1=Dave |date=2019-11-18 |title=How to charge your Samsung Galaxy S10 faster in 2 simple ways |url=https://www.businessinsider.com/how-to-charge-samsung-galaxy-s10-faster |website=Business Insider}}</ref>
+
+In January 2020, the '''Galaxy S10 Lite''' was released, a mid-range variant of the S10 containing the same cameras and performance but with lower features, taller display and a redesigned rear camera setup which ditches the center positioning used since the Galaxy S II in 2011.
+{| class="wikitable" style="text-align: center"
+! colspan="3" |
+!Galaxy S10e
+!Galaxy S10
+!Galaxy S10+
+!Galaxy S10 5G
+!Galaxy S10 Lite 5G
+|-
+| colspan="3" |'''Display'''
+|5.8" [[AMOLED|Dynamic AMOLED]] (2280x1080px)
+|6.1" [[AMOLED|Dynamic AMOLED]] (3040x1440px)
+|6.4" [[AMOLED|Dynamic AMOLED]] (3040x1440px)
+|6.7" [[AMOLED|Dynamic AMOLED]] (3040x1440px)
+|6.7" [[AMOLED|Super AMOLED]] (2400x1080px)
+|-
+| colspan="3" |'''Processor'''
+| colspan="4" |[[Exynos|Samsung Exynos 9820]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855]]
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855]]
+|-
+| colspan="3" |'''Storage'''
+|128/256&nbsp;GB (expandable)
+|128/512&nbsp;GB (expandable)
+|128 / 512&nbsp;GB / 1&nbsp;TB (expandable)
+|256 / 512&nbsp;GB (non-expandable)
+|128&nbsp;GB (expandable)
+|-
+| colspan="3" |'''RAM'''
+|6/8&nbsp;GB
+|8&nbsp;GB
+|8/12&nbsp;GB
+|8&nbsp;GB
+|6/8&nbsp;GB
+|-
+| colspan="3" |'''Battery'''
+|3100 mAh
+|3400 mAh
+|4100 mAh
+|4500 mAh
+|4500 mAh
+|-
+| rowspan="6" |'''Camera'''
+| rowspan="5" |Rear
+|Main
+| colspan="4" |12 megapixels
+|48 megapixels
+|-
+|Ultrawide
+| colspan="4" |16 megapixels
+|12 megapixels
+|-
+|Telephoto
+|{{N/a}}
+| colspan="3" |12 megapixels
+|{{N/a}}
+|-
+|Macro
+|colspan="4" {{n/a}}
+|5 megapixels
+|-
+|Video
+| colspan="4" |3840x2160p (4K UHD) video at 30/60 [[Frame rate|fps]]<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|3840x2160p (4K UHD) video at 30/60 [[Frame rate|fps]], 1080p (Full HD) at 30/60 fps or slow-motion 1080p@240 fps
+|-
+| colspan="2" |Front
+| colspan="2" |10 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|10 megapixels, 8 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|10 megapixels, 8 megapixels, ToF (time-of-flight)<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|32 megapixels<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3" |'''Others'''
+|Side-mounted Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>WiFi 6
+| colspan="2" |Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>WiFi 6
+|ToF sensor<br>Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>WiFi 6
+|Optical (In-Display) Fingerprint Sensor<br>WiFi 6
+|-
+| colspan="3" |{{Reference column heading}}
+| colspan="5" |<ref>{{Cite web |title=Samsung Galaxy S10e - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s10e-9537.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S10 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s10-9536.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S10+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s10+-9535.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S10 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s10_5g-9588.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S10 Lite - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s10_lite-9917.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S20 ===
+{{Main|Samsung Galaxy S20}}
+
+[[File:Galaxy S20.png|thumb|The Samsung Galaxy S20 series from 2020]]
+Samsung announced the [[Galaxy S20]] series on 11 February 2020. On 23 September 2020, the '''[[Galaxy S20 FE]]''' was released, a mid-range variant of the S20 containing similar cameras and performance but with less functionality. Another variant is the '''[[Samsung Galaxy S20#Samsung Galaxy S20 Tactical Edition|Galaxy S20 Tactical Edition]]''', intended for military use. The Galaxy S20 series featured 120&nbsp;Hz refresh rate displays with 20:9 aspect ratio.
+
+The S20 series are the first Samsung mobile phones with [[8K video]] recording (7680×4320p), excluding the S20 FE.  Samsung abandoned the variable aperture lens on the rear camera after two generations.<ref>{{cite web |url=https://www.gsmarena.com/samsung_galaxy_s20-review-2083p5.php |title=Samsung Galaxy S20 review: Camera hardware and UI |date=2020-03-14 |access-date=2026-09-29 |website=GSM Arena }}</ref><ref>{{cite web |url=https://www.tomsguide.com/news/the-galaxy-s20-is-losing-samsungs-most-unique-camera-technology-report |title=The Galaxy S20 is losing Samsung's most unique camera technology (report) |website=Tom's Guide |author=Richard Priday |date=2020-01-22 |access-date=2026-09-29 }}</ref> For the first time on the series, all models are not equipped with a [[Phone connector (audio)#3.5mm|3.5mm audio connector]] (colloquially "headphone jack").<ref>{{Cite web|last=Peckham|first=James|date=2021-05-04 |title=Samsung Galaxy S20 review |url=https://www.techradar.com/reviews/samsung-galaxy-s20-full-review|access-date=2025-09-06|website=TechRadar|language=en}}</ref> Its predecessor, the Galaxy S10 series, removed the headphone jack on the 5G and Lite variants, but kept it on the S10e, base S10 and S10+. On an earlier keynote, Samsung mocked the lack thereof of the Apple iPhone 7 on stage.<ref name=":0">{{cite web|author=Karisa Langlo|date=2021-01-29|title=Galaxy S21: Samsung didn't bring back the headphone jack and here's why|url=https://www.cnet.com/tech/mobile/samsung-didnt-bring-back-the-headphone-jack-in-galaxy-s21-and-heres-why/|access-date=2023-02-13|website=CNET}}</ref> This is also the first S series to use plastic on all models, unlike its predecessor which kept the glass back panel for the Plus and 5G models.
+{|class="wikitable" style="text-align: center"
+!colspan="3"|
+!Galaxy S20
+!Galaxy S20+
+!Galaxy S20 Ultra
+!Galaxy S20 FE
+|-
+|colspan="3"|'''Display'''
+|6.2" [[AMOLED|Dynamic AMOLED 2X]] 120&nbsp;Hz (3200x1440px)
+|6.7" [[AMOLED|Dynamic AMOLED 2X]] 120&nbsp;Hz (3200x1440px)
+|6.9" [[AMOLED|Dynamic AMOLED 2X]] 120&nbsp;Hz (3200x1440px)
+|6.5" [[AMOLED|Super AMOLED]] 120&nbsp;Hz (2400x1080px)
+|-
+| colspan="3"|'''Processor'''
+| colspan="4"|[[Exynos|Samsung Exynos 990]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 865]]
+|-
+| colspan="3"|'''Storage'''
+|128&nbsp;GB (expandable)
+| colspan="2"|128/256/512&nbsp;GB (expandable)
+|128/256&nbsp;GB (expandable)
+|-
+| colspan="3"|'''RAM'''
+| colspan="2"|8/12&nbsp;GB
+|12/16&nbsp;GB
+|6/8&nbsp;GB
+|-
+| colspan="3"|'''Battery'''
+|4000 mAh
+|4500 mAh
+|5000 mAh
+|4500 mAh
+|-
+| rowspan="5"|'''Camera'''
+| rowspan="4"|Rear
+|Main
+| colspan="2"|12 megapixels
+|108 megapixels
+|12 megapixels
+|-
+|Ultrawide
+| colspan="4"|12 megapixels
+|-
+|Telephoto
+| colspan="2"|'''3X Lossless zoom''': 64 megapixels
+|'''Periscope 10X Lossless zoom''': 48 megapixels
+|'''3X zoom''': 8 megapixels
+|-
+|Video
+| colspan="3"|7680x4320 (8K) at 24 [[Frame rate|fps]]<br>3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|-
+| colspan="2"|Front
+| colspan="2"|10 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|40 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|32 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3"|'''Others'''
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|ToF sensor<br>Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|ToF sensor<br>Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging
+|Optical (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|-
+| colspan="3" |{{Reference column heading}}
+| colspan="4" |<ref>{{Cite web |title=Samsung Galaxy S20 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s20-10081.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S20+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s20+-10080.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S20 Ultra - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s20_ultra-10084.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S20 FE - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s20_fe-10428.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S21 ===
+{{Main|Samsung Galaxy S21}}
+
+[[File:GalaxyS21.png|thumb|The Samsung Galaxy S21 series from 2021]]
+Samsung announced the [[Galaxy S21]] series on 14 January 2021. They are the first S series lineup to feature 5G models only during launch. On 4 January 2022, the '''Galaxy S21 FE''' was released, a mid-range variant of the S21 containing similar cameras and performance but with lower features.
+
+These smartphones lack the [[microSD]] expandable storage previously included on nearly every Galaxy S series except the Galaxy S6 series, the Galaxy S10 5G, and the Galaxy S20 5G UW. As with their predecessor, the Galaxy S21 series also lacks a headphone jack.<ref name=":0" />
+
+This was the first S-series phone to get support for the "S-Pen" [[Stylus (computing)|stylus]] on the S21 Ultra, which was an exclusive feature for the [[Samsung Galaxy Note series|Note series]], though the S21 Ultra lacks the Note's compartment to house the stylus inside the unit. The series also feature an adaptive refresh rate that could go from 10–120&nbsp;Hz. The S21 series also drops [[Magnetic secure transmission|MST]] technology previously used for [[Samsung Pay]] which gave Galaxy phones the ability to pay without needing [[Near-field communication|NFC]].
+{| class="wikitable" style="text-align: center"
+! colspan="3" |
+!Galaxy S21
+!Galaxy S21+
+!Galaxy S21 Ultra
+!Galaxy S21 FE
+|-
+| colspan="3" |'''Display'''
+|6.2" [[AMOLED|Dynamic AMOLED 2X]] 48-120hz (adaptive) (2400x1080px)
+|6.7" [[AMOLED|Dynamic AMOLED 2X]] 48-120hz (adaptive) (2400x1080px)
+|6.8" [[AMOLED|Dynamic AMOLED 2X]] 10-120hz (adaptive) (3200x1440px)
+|6.4" [[AMOLED|Dynamic AMOLED 2X]] 60/120&nbsp;Hz (2340x1080px)
+|-
+| colspan="3" |'''Processor'''
+| colspan="4" |[[Exynos|Samsung Exynos 2100]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|-
+| colspan="3" |'''Storage'''
+| colspan="2" |128/256&nbsp;GB (non-expandable)
+|128/256/512&nbsp;GB (non-expandable)
+|128/256&nbsp;GB (non-expandable)
+|-
+| colspan="3" |'''RAM'''
+| colspan="2" |8&nbsp;GB
+|12/16&nbsp;GB
+|6/8&nbsp;GB
+|-
+| colspan="3" |'''Battery'''
+|4000 mAh
+|4800 mAh
+|5000 mAh
+|4500 mAh
+|-
+| rowspan="5" |'''Camera'''
+| rowspan="4" |Rear
+|Main
+| colspan="2" |12 megapixels
+|108 megapixels
+|12 megapixels
+|-
+|Ultrawide
+| colspan="4" |12 megapixels
+|-
+|Telephoto
+| colspan="2" |64 megapixels
+|'''3x''': 10 megapixels<br>'''10x''': 10 megapixels
+|8 megapixels
+|-
+|Video
+| colspan="3" |7680x4320 (8K) at 24 [[Frame rate|fps]]<br>3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|-
+| colspan="2" |Front
+| colspan="2" |10 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|40 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|32 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3" |'''Others'''
+| colspan="2" |Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|Laser AutoFocus<br>Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|Optical (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|-
+| colspan="3" |{{Reference column heading}}
+| colspan="4" |<ref>{{Cite web |title=Samsung Galaxy S21 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s21_5g-10626.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S21+ 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s21+_5g-10625.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S21 Ultra 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S21 FE 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s21_fe_5g-10954.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S22 ===
+{{Main|Samsung Galaxy S22}}
+
+[[File:SamsungGalaxyS22Series.png|thumb|The Samsung Galaxy S22 series from 2022]]
+Samsung announced the [[Galaxy S22]] series on 9 February 2022. This is the only Galaxy S series lineup (from S20 onwards) to not have a FE version, while its successors have an FE variant (albeit released later than the main devices).
+
+The Galaxy S22 series changed the aspect ratio once again to 19.5:9. The series added glass backs which was lacking on the S10-S21 series, the frames were also flattened similar to the [[iPhone]] 12 series. The Galaxy S22 Ultra had a huge design change which gave it a more similar look to the [[Samsung Galaxy Note 20|Galaxy Note20 Ultra]] rather than the Galaxy S21 Ultra and it saw the introduction of the built in S Pen which was not present on the Galaxy S21 Ultra. The S22 Ultra also upgraded the adaptiveness of the refresh rate from 10–120&nbsp;Hz to 1–120&nbsp;Hz.
+
+Both the S22+ and S22 Ultra got upgrades in the charging speed from 25W to 45W. The S22+ and S22 Ultra also got improvements on the display brightness to 1750 nits. Armor Aluminum and [[Gorilla Glass]] Victus+ also saw an introduction to the S22 series.
+{| class="wikitable" style="text-align: center"
+! colspan="3" |
+!Galaxy S22
+!Galaxy S22+
+!Galaxy S22 Ultra
+|-
+| colspan="3" |'''Display'''
+|6.1" [[AMOLED|Dynamic AMOLED 2X]] 48-120hz (adaptive) (2340×1080px)
+|6.6" [[AMOLED|Dynamic AMOLED 2X]] 48-120hz (adaptive) (2340×1080px)
+|6.8" [[AMOLED|Dynamic AMOLED 2X]] 1-120hz (adaptive) (3088×1440px)
+|-
+| colspan="3" |'''Processor'''
+| colspan="3" |[[Exynos|Samsung Exynos 2200]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 1]]
+|-
+| colspan="3" |'''Storage'''
+| colspan="2" |128/256&nbsp;GB (non-expandable)
+|128/256/512&nbsp;GB/1&nbsp;TB (non-expandable)
+|-
+| colspan="3" |'''RAM'''
+| colspan="2" |8&nbsp;GB
+|8/12&nbsp;GB
+|-
+| colspan="3" |'''Battery'''
+|3700 mAh
+|4500 mAh
+|5000 mAh
+|-
+| rowspan="5" |'''Camera'''
+| rowspan="4" |Rear
+|Main
+| colspan="2" |50 megapixels
+|108 megapixels
+|-
+|Ultrawide
+| colspan="3" |12 megapixels
+|-
+|Telephoto
+| colspan="2" |10 megapixels
+|'''3x''': 10 megapixels<br>'''10x''': 10 megapixels
+|-
+|Video
+| colspan="3" |7680x4320 (8K) at 24 [[Frame rate|fps]]<br>3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|-
+| colspan="2" |Front
+| colspan="2" |10 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|40 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3" |'''Others'''
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging
+|Laser AutoFocus<br>Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging
+|-
+| colspan="3" |{{Reference column heading}}
+| colspan="3" |<ref>{{Cite web |title=Samsung Galaxy S22 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s22_5g-11253.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S22+ 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s22+_5g-11252.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S22 Ultra 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s22_ultra_5g-11251.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S23 ===
+{{Main|Samsung Galaxy S23}}
+
+[[File:Galaxy S23.png|thumb|The Samsung Galaxy S23 series from 2023]]
+Samsung announced the [[Galaxy S23]] series on 1 February 2023. In 4 October 2023, the '''Galaxy S23 FE''' was released, a mid-range variant of the S23 containing similar cameras and performance but with less functionality. The first three devices would only be equipped with a Qualcomm Snapdragon chipset (on all variants sold globally), a first for the series (all of its predecessors would either have a Samsung Exynos chipset or a Qualcomm Snapdragon chipset, which varies by country).
+
+Like its predecessor, the Galaxy S23 series share the same lineup and screen sizes. The new Galaxy S23 models are equipped with a [[AMOLED|Dynamic AMOLED 2X]] display featuring HDR10+ support, dynamic tone mapping technology, and a peak brightness of 1750 nits. The S23 supports USB-C wired charging at up to 25W using USB Power Delivery, while the S23+ and S23 Ultra offer faster 45W charging. All three models feature [[Qi (standard)|Qi inductive charging]] up to 15W and Wireless PowerShare, which enables the phones to charge other Qi-compatible devices from their own batteries at up to 4.5W. The phones are launched with [[Android 13]] and Samsung's [[One UI|One UI 5.1]] software.
+{| class="wikitable" style="text-align: center"
+! colspan="3" |
+!Galaxy S23
+!Galaxy S23+
+!Galaxy S23 Ultra
+!Galaxy S23 FE
+|-
+| colspan="3" |'''Display'''
+|6.1" [[AMOLED|Dynamic AMOLED 2X]] 48-120hz (adaptive) (2340x1080px)
+|6.6" [[AMOLED|Dynamic AMOLED 2X]] 48-120hz (adaptive) (2340x1080px)
+|6.8" [[AMOLED|Dynamic AMOLED 2X]] 1-120hz (adaptive) (3088×1440px)
+|6.4" [[AMOLED|Dynamic AMOLED 2X]] 60-120hz (adaptive) (3088×1440px)
+|-
+| colspan="3" |'''Processor'''
+| colspan="3" |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2]]
+|[[Exynos|Samsung Exynos 2200]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 1]]
+|-
+| colspan="3" |'''Storage'''
+| colspan="2" |128/256/512&nbsp;GB (non-expandable)
+|256/512&nbsp;GB/1&nbsp;TB (non-expandable)
+|128/256&nbsp;GB (non-expandable)
+|-
+| colspan="3" |'''RAM'''
+| colspan="2" |8&nbsp;GB
+|8/12&nbsp;GB
+|8&nbsp;GB
+|-
+| colspan="3" |'''Battery'''
+|3900 mAh
+|4700 mAh
+|5000 mAh
+|4500 mAh
+|-
+| rowspan="5" |'''Camera'''
+| rowspan="4" |Rear
+|Main
+| colspan="2" |50 megapixels
+|200 megapixels
+|50 megapixels
+|-
+|Ultrawide
+| colspan="4" |12 megapixels
+|-
+|Telephoto
+| colspan="2" |10 megapixels
+|'''3x''': 10 megapixels<br>'''10x Periscope''': 10 megapixels
+|8 megapixels
+|-
+|Video
+| colspan="4" |7680x4320 (8K) at 24 [[Frame rate|fps]]<br>3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|-
+| colspan="2" |Front
+| colspan="3" |12 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|10 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3" |'''Others'''
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+| colspan="2" |Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging
+|Optical (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|-
+| colspan="3" |{{Reference column heading}}
+| colspan="4" |<ref>{{Cite web |title=Samsung Galaxy S23 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s23-12082.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S23+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s23+-12083.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S23 Ultra - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s23_ultra-12024.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S23 FE - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s23_fe-12520.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S24 ===
+{{Main|Samsung Galaxy S24}}
+
+Samsung announced the [[Galaxy S24]] series on 17 January 2024. The '''Samsung Galaxy S24 FE''' was announced on 26 September 2024.<ref>{{Cite web |title=Galaxy S24 Series Expands With S24 FE: A Premium Experience That Makes Full Galaxy AI Capabilities Attainable for More Users |url=https://news.samsung.com/global/galaxy-s24-series-expands-with-s24-fe-a-premium-experience-that-makes-full-galaxy-ai-capabilities-attainable-for-more-users |access-date=2024-09-28 |website=news.samsung.com |language=en}}</ref><ref>{{Cite web |last=Peter |title=Samsung Galaxy S24 FE announced with Exynos 2400e and a 6.7" display |url=https://www.gsmarena.com/samsung_galaxy_s24_fe_debuts_with_exynos_2400e_and_a_larger_67_display-news-64693.php |access-date=2024-09-28 |website=GSMArena.com |language=en-US}}</ref>
+
+The Galaxy S24 series are the first Samsung devices alongside the [[Samsung Galaxy Z series#Z Fold 6 and Z Flip 6|Galaxy Z6 series]], [[Samsung Galaxy Tab S10|Galaxy Tab S10]] and [[Samsung Galaxy Tab A11|Galaxy Tab A11]] series in which it will get up to 7 years of OS and security updates. This would mean software updates would end within 2031.<ref name="Samsung's current flagship lifecycle">{{Cite web |last=Ivan |title=We asked Samsung why it gave its flagships 7 years of support |url=https://www.gsmarena.com/we_asked_samsung_why_it_decided_give_its_phones_7_years_of_support-news-62229.php |access-date=2026-04-11 |website=GSMArena.com |language=en-US}}</ref>
+
+Starting with the Galaxy S24 series, 32-bit ARMv7 applications are no longer supported due to restrictions in the processor. This applies to both Exynos and Snapdragon versions.<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices  {{!}} Knox SDK  {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |archive-date=2025-02-07 |access-date=2026-04-11 |website=docs.samsungknox.com |language=en}}</ref>
+{| class="wikitable" style="text-align: center"
+! colspan="3" |
+!Galaxy S24
+!Galaxy S24+
+!Galaxy S24 Ultra
+!Galaxy S24 FE
+|-
+| colspan="3" |'''Display'''
+|6.2" [[AMOLED|Dynamic AMOLED 2X]] 1–120&nbsp;Hz (adaptive) (2340×1080px)
+|6.7" [[AMOLED|Dynamic AMOLED 2X]] 1-120hz (adaptive) (3120×1440px)
+|6.8" [[AMOLED|Dynamic AMOLED 2X]] 1-120hz (adaptive) (3120×1440px)
+|6.7" [[AMOLED|Dynamic AMOLED 2X]] 60-120hz (adaptive) (2340×1080px)
+|-
+| colspan="3" |'''Processor'''
+| colspan="2" |[[Exynos|Samsung Exynos 2400]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 3]]
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 3]]
+|[[Exynos|Samsung Exynos 2400e]]
+|-
+| colspan="3" |'''Storage'''
+|128/256/512&nbsp;GB (non-expandable)
+|256/512&nbsp;GB (non-expandable)
+|256/512&nbsp;GB/1&nbsp;TB (non-expandable)
+|128/256/512&nbsp;GB (non-expandable)
+|-
+| colspan="3" |'''RAM'''
+|8/12&nbsp;GB
+| colspan="2" |12&nbsp;GB
+|8&nbsp;GB
+|-
+| colspan="3" |'''Battery'''
+|4000 mAh
+|4900 mAh
+|5000 mAh
+|4700 mAh
+|-
+| rowspan="5" |'''Camera'''
+| rowspan="4" |Rear
+|Main
+| colspan="2" |50 megapixels
+|200 megapixels
+|50 megapixels
+|-
+|Ultrawide
+| colspan="4" |12 megapixels
+|-
+|Telephoto
+| colspan="2" |10 megapixels
+|'''3x''': 10 megapixels<br>'''10x Periscope''': 50 megapixels<br>'''10x''': 10 megapixels
+|8 megapixels
+|-
+|Video
+| colspan="4" |7680x4320 (8K) at 24/30 [[Frame rate|fps]]<br>3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|-
+| colspan="2" |Front
+| colspan="3" |12 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|10 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3" |'''Others'''
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+| colspan="2" |Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging
+|Optical (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|-
+| colspan="3" |{{Reference column heading}}
+| colspan="4" |<ref>{{Cite web |title=Samsung Galaxy S24 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s24-12773.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S24+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s24+-12772.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S24 Ultra - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s24_ultra-12771.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S24 FE - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s24_fe-13262.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S25 ===
+{{Main|Samsung Galaxy S25}}
+
+Samsung announced the [[Galaxy S25]] series on 22 January 2025. Other variants of the device include the '''Galaxy S25 Edge''' (announced on 13 May 2025), and the '''Galaxy S25 FE''' (announced on 4 September 2025).
+{| class="wikitable" style="text-align: center"
+! colspan="3" |
+!Galaxy S25
+!Galaxy S25+
+!Galaxy S25 Ultra
+!Galaxy S25 Edge
+!Galaxy S25 FE
+|-
+| colspan="3" |'''Display'''
+|6.2" [[AMOLED|Dynamic LTPO AMOLED 2X]] 1–120&nbsp;Hz (adaptive) (2340×1080px)
+|6.7" [[AMOLED|Dynamic LTPO AMOLED 2X]] 1–120&nbsp;Hz (adaptive) (3120×1440px)
+|6.9" [[AMOLED|Dynamic LTPO AMOLED 2X]] 1–120&nbsp;Hz (adaptive) (3120×1440px)
+|6.7" [[AMOLED|Dynamic LTPO AMOLED 2X]] 1–120&nbsp;Hz (adaptive) (3120×1440px)
+|6.7" [[AMOLED|Dynamic AMOLED 2X]] 60–120&nbsp;Hz (adaptive) (2340×1080px)
+|-
+| colspan="3" |'''Processor'''
+| colspan="4" |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite]]
+|[[Exynos|Samsung Exynos 2400]]
+|-
+| colspan="3" |'''Storage'''
+|128/256/512&nbsp;GB (non-expandable)
+|256/512&nbsp;GB (non-expandable)
+|256/512&nbsp;GB/1&nbsp;TB (non-expandable)
+|256/512&nbsp;GB (non-expandable)
+|128/256/512&nbsp;GB (non-expandable)
+|-
+| colspan="3" |'''RAM'''
+| colspan="2" |12&nbsp;GB
+|12/16&nbsp;GB
+|12&nbsp;GB
+|8&nbsp;GB
+|-
+| colspan="3" |'''Battery'''
+|4000 mAh
+|4900 mAh
+|5000 mAh
+|3900 mAh
+|4900 mAh
+|-
+| rowspan="5" |'''Camera'''
+| rowspan="4" |Rear
+|Main
+| colspan="2" |50 megapixels
+| colspan="2" |200 megapixels
+|50 megapixels
+|-
+|Ultrawide
+| colspan="5" |12 megapixels
+|-
+|Telephoto
+| colspan="2" |10 megapixels
+|'''3x''': 10 megapixels<br>'''10x Periscope''': 50 megapixels
+|
+|8 megapixels
+|-
+|Video
+| colspan="5" |7680x4320 (8K) at 24/30 [[Frame rate|fps]]<br>3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|-
+| colspan="2" |Front
+| colspan="5" |12 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3" |'''Others'''
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+| colspan="2" |Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging
+|-
+| colspan="3" |{{Reference column heading}}
+| colspan="5" |<ref>{{Cite web |title=Samsung Galaxy S25 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s25-13610.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S25+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s25+-13609.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S25 Ultra - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S25 Edge - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s25_edge-13506.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S25 FE - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s25_fe_5g-14042.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Samsung Galaxy S26 ===
+{{Main|Samsung Galaxy S26}}
+
+Samsung announced the [[Samsung Galaxy S26|Galaxy S26]] series on 25 February 2026. Other variants of the device include the '''Galaxy S26 FE''' (announced on 27 August 2026).
+{| class="wikitable" style="text-align: center"
+! colspan="3" |
+!Galaxy S26
+!Galaxy S26+
+!Galaxy S26 Ultra
+!Galaxy S26 FE
+|-
+| colspan="3" |'''Display'''
+|6.3" [[AMOLED|Dynamic AMOLED 2X]] 1–120&nbsp;Hz (adaptive) (2340×1080px)
+|6.7" [[AMOLED|Dynamic AMOLED 2X]] 1-120hz (adaptive) (3120×1440px)
+|6.9" [[AMOLED|Dynamic AMOLED 2X]] 1-120hz (adaptive) (3120×1440px)
+|6.7" [[AMOLED|Dynamic AMOLED 2X]] 60-120hz (adaptive) (2340×1080px)
+|-
+| colspan="3" |'''Processor'''
+| colspan="3" |[[Exynos|Samsung Exynos 2600]]<br>[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 5]]
+|[[Exynos|Samsung Exynos 2500]]
+|-
+| colspan="3" |'''Storage'''
+| colspan="2" |256/512&nbsp;GB (non-expandable)
+|256/512&nbsp;GB/1&nbsp;TB (non-expandable)
+|128/256/512&nbsp;GB (non-expandable)
+|-
+| colspan="3" |'''RAM'''
+| colspan="2" |12&nbsp;GB
+|12/16&nbsp;GB
+|8/12&nbsp;GB
+|-
+| colspan="3" |'''Battery'''
+|4300 mAh
+|4900 mAh
+|5000 mAh
+|4900 mAh
+|-
+| rowspan="5" |'''Camera'''
+| rowspan="4" |Rear
+|Main
+| colspan="2" |50 megapixels
+|200 megapixels
+|50 megapixels
+|-
+|Ultrawide
+| colspan="2" |12 megapixels
+|50 megapixels
+|12 megapixels
+|-
+|Telephoto
+| colspan="2" |10 megapixels
+|'''3x''': 10 megapixels<br>'''5x with 100x Space Zoom''': 50 megapixels
+|12 megapixels
+|-
+|Video
+| colspan="4" |7680x4320 (8K) at 24/30 [[Frame rate|fps]]<br>3840x2160p (4K UHD) video at 30/60 fps<br>1080p (Full HD) at 30/60 fps<br>Slow-motion at 1080p@240fps or 720p@960 fps
+|-
+| colspan="2" |Front
+| colspan="4" |12 megapixels<br>3840x2160p (4K UHD) at 30/60 fps<br>1080p (Full HD) at 30 fps
+|-
+| colspan="3" |'''Others'''
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>25W Super Fast Charging
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>45W Super Fast Charging 2.0
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 3.2<br>60W Super Fast Charging 3.0 (reaches roughly 75% in about 30 minutes)
+|Ultrasonic (In-Display) Fingerprint Sensor<br>Reverse Wireless Charging (Qi-certified)<br>USB 2.0<br>45W Super Fast Charging 2.0
+|-
+! scope="row" |{{Reference column heading}}
+| colspan="6" |<ref>{{Cite web |title=Samsung Galaxy S26 Ultra - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s26_ultra_5g-14320.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S26 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s26_5g-14456.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S26+ - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s26+_5g-14457.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Samsung Galaxy S26 FE - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s26_fe_5g-14870.php |access-date=2026-11-27 |website=www.gsmarena.com}}</ref>
+|}
+
+
+==See also==
+*[[Samsung Electronics]]
+*[[Samsung Galaxy]]
+*[[Comparison of Samsung Galaxy S smartphones]]
+*[[Samsung Ativ S]]
+*[[Samsung Galaxy Note]]
+*[[Samsung Galaxy A series]]
+*[[Samsung Galaxy Tab]]
+*[[Samsung Galaxy Tab S series]]
+*[[Samsung Galaxy Z series]]
+*[[Samsung Galaxy Book]]
+
+== References ==
+{{Reflist|3}}
+
+==External links==
+{{Commons}}
+{{Galaxy S}}
+{{Authority control}}
+
+[[Category:Samsung smartphones|Galaxy S Series]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung mobile series]]
+[[Category:Lines of flagship smartphones]]
+[[Category:Samsung Galaxy S series| ]]

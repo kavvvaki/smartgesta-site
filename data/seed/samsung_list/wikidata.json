@@ -1,0 +1,8 @@
+{
+  "head" : {
+    "vars" : [ "item", "itemLabel", "date", "prop" ]
+  },
+  "results" : {
+    "bindings" : [ ]
+  }
+}
