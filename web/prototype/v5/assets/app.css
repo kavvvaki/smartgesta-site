@@ -1053,3 +1053,7 @@ i.nt,span.nt{color:var(--mute);font-style:normal}
 .rows .c3 .cst .st span{order:3;font-size:11px!important}.rows .c3 .cst .st b{font-size:13px!important}
 @media(max-width:640px){.rows .c3{flex-direction:row!important}.rows .c3ph{width:104px!important;min-width:104px}}
 .top .tn8 [data-nav="about"]{display:none!important}
+.rot8{cursor:grab;touch-action:pan-y;user-select:none}.rot8:active{cursor:grabbing}
+.rot8 .rh8{position:absolute;left:50%;top:14px;transform:translateX(-50%);padding:6px 12px;border-radius:999px;background:rgba(10,12,30,.7);font-size:12.5px;color:#dfe3ff;white-space:nowrap}
+.rot8 input[type=range]{position:absolute;left:8%;right:8%;bottom:16px;width:84%;accent-color:#7b8cff}
+.rot8 .r3d8{position:absolute;right:14px;bottom:44px;padding:7px 12px;border-radius:999px;background:rgba(10,12,30,.75);color:#cfe0ff;font-size:12.5px;text-decoration:none}

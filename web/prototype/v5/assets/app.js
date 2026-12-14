@@ -685,7 +685,7 @@ function posterHTML(brand,name,cat,P){const W=P.w;return `<div class="poster5" s
 <ul class="p5s">${P.specs.map(([l,v,g])=>`<li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">${PIC[g]||PIC.general}</svg></i><span><b>${esc(v)}</b><small>${esc(l)}</small></span></li>`).join('')}</ul>
 <div class="p5st"><div class="pod"></div><img src="assets/cut/${P.cut}.webp" alt="${esc(brand+' '+name)}"></div><span class="p5n">Снимок: Wikimedia Commons · фон и оформление Smartgesta</span></div>`}
 function showroom(cat,id,brand,name,imgs,P={}){
-  const el=$('#show3');const hasP=!!P.cut;const tabs=[...(hasP?['Постер']:[]),'Фото','Поворот · Pro','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
+  const el=$('#show3');const hasP=!!P.cut;const tabs=[...(hasP?['Постер']:[]),'Фото','Поворот','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
   const draw=t0=>{
     let body='';let t=hasP?t0-1:t0;if(t===2)t=3;
     if(t===-1)body=posterHTML(brand,name,cat,P);
@@ -693,9 +693,15 @@ function showroom(cat,id,brand,name,imgs,P={}){
       :`<div class="sm"><div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(name)}</b><em>Фото готовится — ставим только снимки со свободной лицензией</em></div></div>`;
     else if(t===3){const V=(VIDS&&VIDS[id])||[];body=V.length?`<div class="sm vid9" id="vid9"><button class="vp9" data-v="${esc(V[0].video_id)}" aria-label="Смотреть: ${esc(V[0].title)}"><img src="https://i.ytimg.com/vi/${esc(V[0].video_id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span>▶</span></button></div><div class="vl9">${V.map((v,i)=>`<button class="${i?'':'on'}" data-v="${esc(v.video_id)}"><b>${esc(v.title)}</b><small>${esc(v.channel)} · официальный канал · ${esc(v.published_at.slice(0,10))}</small></button>`).join('')}</div>`
       :`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Подтверждённого видео пока нет</h3><p>Показываем только официальные ролики производителя для этой модели. Как только найдём — появится здесь.</p><a class="btn ghost" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">Поискать самому на YouTube ↗</a></div></div></div>`}
+    else if(t===1&&imgs.length>=3)body=`<div class="sm rot8" id="rot8"><img class="bg" src="${imgs[0]}" alt=""><img class="fg" id="rot8i" src="${imgs[0]}" alt="${esc(brand+' '+name)}" draggable="false"><span class="rh8">⟷ Тяните, чтобы повернуть · ${imgs.length} официальных ракурсов</span><input type="range" min="0" max="${imgs.length-1}" value="0" id="rot8r" aria-label="Ракурс">${PRESS[id]&&PRESS[id].p?`<a class="r3d8" href="${esc(PRESS[id].p)}" target="_blank" rel="noopener">Анимация на сайте ${esc(PRESS[id].b)} ↗</a>`:''}</div>`;
     else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели — в разработке':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок. Пока функция не готова, и мы её не продаём.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p></div></div></div>`;
     el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t0?'on':''}">${n}</button>`).join('')}</div>${body}`;
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
+    const rot=el.querySelector('#rot8');if(rot){let i=0,x0=null,i0=0;const im=rot.querySelector('#rot8i'),rg=rot.querySelector('#rot8r');const set=n=>{i=((n%imgs.length)+imgs.length)%imgs.length;im.src=imgs[i];rg.value=i};
+     imgs.forEach(u=>{const p=new Image();p.src=u});
+     rot.addEventListener('pointerdown',e=>{if(e.target===rg)return;x0=e.clientX;i0=i;rot.setPointerCapture(e.pointerId)});
+     rot.addEventListener('pointermove',e=>{if(x0===null)return;set(i0+Math.round((e.clientX-x0)/Math.max(30,rot.clientWidth/imgs.length/1.2)))});
+     rot.addEventListener('pointerup',()=>x0=null);rot.addEventListener('pointercancel',()=>x0=null);rg.oninput=()=>set(+rg.value)}
     el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(hasP?1:0)});
     el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(hasP?1:0)});
   };draw((!P.photos&&VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:0);  /* есть официальное видео — открываем его первым */
