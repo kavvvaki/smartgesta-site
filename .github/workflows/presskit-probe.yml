@@ -10,14 +10,10 @@ jobs:
           mkdir out && cd out
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36 SmartgestaPressBot"
           get(){ curl -sL --max-time 40 -A "$UA" -o "$1" -w "%{http_code} $1 %{size_download}\n" "$2" >> codes.txt || echo "ERR $1" >> codes.txt; }
-          get apple_art.html "https://www.apple.com/newsroom/2026/10/open-up-to-new-possibilities-with-iphone-duo/"
-          get apple_art2.html "https://www.apple.com/newsroom/2026/09/celebrating-what-holds-us-on-iphone-18-pro/"
-          get apple_arch2.html "https://www.apple.com/newsroom/archive/iphone/?page=2"
-          get sam_buy.html "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/"
-          get sam_glob.html "https://www.samsung.com/global/galaxy/galaxy-s26-ultra/"
-          get sam_uk.html "https://www.samsung.com/uk/smartphones/galaxy-s26-ultra/buy/"
-          get pixel_store.html "https://store.google.com/us/product/pixel_10_pro"
-          get sam_nr_kr.html "https://news.samsung.com/us/"
+          get smp_s.html "https://www.samsungmobilepress.com/products/galaxy-s?page=2"
+          get smp_s1.html "https://www.samsungmobilepress.com/products/galaxy-s"
+          get smp_root.html "https://www.samsungmobilepress.com/"
+          get smp_a.html "https://www.samsungmobilepress.com/products/galaxy-a"
           cat codes.txt
           git init -q -b presskit-probe && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm probe && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-probe

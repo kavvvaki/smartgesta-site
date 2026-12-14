@@ -31,7 +31,7 @@ for w in want:
     if str(w["id"]) in man: continue
     page = None
     for s in slugs(w["slug"]):
-        for reg in ("us", "uk"):
+        for reg in ("us", "uk", "in", "ae", "de"):
             u = f"https://www.samsung.com/{reg}/{w['cat']}/{s}/buy/"
             try:
                 st, b = get(u)
