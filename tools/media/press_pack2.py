@@ -6,7 +6,7 @@
 - пресс-фото (цвет с press:true в манифесте) идут отдельной галереей "g" как есть (без вырезания), только целиком.
 Формат записи: {"b","p","f","per","s","c":{код:{"i":[...],"h":"#rrggbb","n":"название"}},"g":[...]}
 Запуск: python tools/media/press_pack2.py SITE ROOT1 [ROOT2 ...]  (первый корень с моделью побеждает; MERGED=json со слияниями id)"""
-import base64, glob, gzip, json, os, sys
+import re, base64, glob, gzip, json, os, sys
 import cv2, numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 CAT = os.environ.get("CAT", "phones"); USE_CLIP = os.environ.get("CLIP", "1") == "1"
@@ -77,10 +77,28 @@ def ai_alpha(a):
     edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     holes = (bgm > 0) & ~np.isin(lab, list(edge))
     al[holes] = 255
+    # ровный фон: нейросеть иногда «съедает» светлый корпус на светлом фоне; добираем по отличию цвета от фона,
+    # но только в рамке того, что нашла нейросеть (тени и полосы под устройством не попадают)
+    rgb = a[..., :3].astype(np.int16)
+    bdr = np.concatenate([rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]]); bgc = np.median(bdr, axis=0)
+    if np.mean(np.abs(bdr - bgc).max(axis=1) < 6) > 0.97:
+        d = np.abs(rgb - bgc).max(axis=2)
+        cm = cv2.morphologyEx((d > 9).astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
+        ys, xs = np.where(al > 128)
+        if len(ys):
+            box = np.zeros_like(cm); box[max(0, ys.min() - 3):ys.max() + 4, max(0, xs.min() - 3):xs.max() + 4] = 1
+            ramp = np.clip((d - 4) * 40, 0, 255).astype(np.uint8)          # мягкий край по цвету
+            add = (cv2.dilate(cm, np.ones((3, 3), np.uint8)) > 0) & (box > 0)
+            al = np.where(add, np.maximum(al, ramp), al)
+            bgm = (al < 128).astype(np.uint8)
+            n, lab = cv2.connectedComponents(bgm, connectivity=4)
+            edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+            al[(bgm > 0) & ~np.isin(lab, list(edge))] = 255
     if (al > 128).mean() < 0.01: return None
     out = a.copy(); out[..., 3] = al
     return out
 
+FOLD = False
 def pieces(a):
     """Разрезать на отдельные устройства. Возвращает список RGBA-кадров (каждый — целиком в кадре)."""
     H, W = a.shape[:2]
@@ -109,6 +127,13 @@ def pieces(a):
         corners = [al[:k, :k], al[:k, -k:], al[-k:, :k], al[-k:, -k:]]
         if sum(c.mean() < 60 for c in corners) < 4:      # у целого устройства углы скруглены и прозрачны; иначе это фон или срез
             continue
+        cnts, _ = cv2.findContours(cm0.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        if cnts:
+            c_ = max(cnts, key=cv2.contourArea); ha = cv2.contourArea(cv2.convexHull(c_))
+            sol = cm0.sum() / max(1.0, ha)
+            if os.environ.get("DBG"): print("  solidity", round(sol, 3), (h, w))
+            if sol < 0.86 or sol > 1.05: continue      # рваный силуэт (осколки, «съеденный» корпус) — не устройство целиком
+        if 0.88 < w / h < 1.14 and not FOLD: continue     # квадратный кусок у обычного телефона — это крупный план камеры
         sub = a[y:y + h, x:x + w].copy()
         keep = (lab[y:y + h, x:x + w] == i)
         keep = cv2.dilate(keep.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
@@ -133,7 +158,7 @@ def pieces(a):
             if os.environ.get("DBG"): print("  semi", round(sr, 4), sub.shape[:2])
             hole = (hull & (sub[..., 3] <= 20)).sum() / max(1, solid.sum())
             if os.environ.get("DBG"): print("  hole", round(hole, 4))
-            if sr > 0.012 or hole > float(os.environ.get("HOLE", "0.03")): continue          # полупрозрачные пятна внутри устройства = недорезанный фон или «съеденный» корпус
+            if sr > 0.006 or hole > float(os.environ.get("HOLE", "0.015")): continue          # полупрозрачные пятна внутри устройства = недорезанный фон или «съеденный» корпус
         res.append(sub)
     return res
 
@@ -182,7 +207,8 @@ for root in roots:
         k = MERGED.get(k0, k0)
         if k in done or (ONLY and k not in ONLY): continue
         if not v.get("found") or not v.get("colors"): continue
-        frames, cs, g, sigs, srcs, fs = [], {}, [], [], [], []   # sigs общие на модель: один и тот же кадр не повторяется
+        frames, cs, g, sigs, srcs, fs = [], {}, [], [], [], []
+        FOLD = bool(re.search(r"Duo|Fold|Flip|Razr|Open|Mix Flip|Find N", v.get("name", ""), re.I)) or CAT != "phones"   # sigs общие на модель: один и тот же кадр не повторяется
         for c, x in v["colors"].items():
             if x.get("press"): continue
             idx, hexsrc = [], None
