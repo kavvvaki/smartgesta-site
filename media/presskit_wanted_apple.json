@@ -1,0 +1,487 @@
+[
+{
+"id": 53473,
+"name": "Studio Display XDR",
+"cat": "monitors"
+},
+{
+"id": 48031,
+"name": "MacBook Pro 16-inch",
+"cat": "laptops"
+},
+{
+"id": 53472,
+"name": "Studio Display",
+"cat": "monitors"
+},
+{
+"id": 48030,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 48029,
+"name": "MacBook Pro 14-inch",
+"cat": "laptops"
+},
+{
+"id": 48028,
+"name": "MacBook Neo",
+"cat": "laptops"
+},
+{
+"id": 48027,
+"name": "MacBook Air 15-inch",
+"cat": "laptops"
+},
+{
+"id": 63275,
+"name": "M6",
+"cat": "mobile-chips"
+},
+{
+"id": 63274,
+"name": "M5 Ultra",
+"cat": "mobile-chips"
+},
+{
+"id": 48026,
+"name": "MacBook Air 13-inch",
+"cat": "laptops"
+},
+{
+"id": 63273,
+"name": "M5 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 63272,
+"name": "M5 Max",
+"cat": "mobile-chips"
+},
+{
+"id": 18232,
+"name": "iPhone 17e",
+"cat": "phones"
+},
+{
+"id": 18234,
+"name": "iPhone 18 Pro",
+"cat": "phones"
+},
+{
+"id": 18233,
+"name": "iPhone 18 Pro Max",
+"cat": "phones"
+},
+{
+"id": 63271,
+"name": "A20 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 18235,
+"name": "iPhone Duo",
+"cat": "phones"
+},
+{
+"id": 48032,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 45533,
+"name": "iPad Pro 13-inch",
+"cat": "tablets"
+},
+{
+"id": 18227,
+"name": "iPhone 16e",
+"cat": "phones"
+},
+{
+"id": 18230,
+"name": "iPhone 17",
+"cat": "phones"
+},
+{
+"id": 18228,
+"name": "iPhone 17 Pro",
+"cat": "phones"
+},
+{
+"id": 18229,
+"name": "iPhone 17 Pro Max",
+"cat": "phones"
+},
+{
+"id": 18231,
+"name": "iPhone Air",
+"cat": "phones"
+},
+{
+"id": 45529,
+"name": "iPad Air 11 (2025)",
+"cat": "tablets"
+},
+{
+"id": 45531,
+"name": "iPad Air 13 (2025)",
+"cat": "tablets"
+},
+{
+"id": 46894,
+"name": "Watch SE 3 40mm",
+"cat": "smartwatches"
+},
+{
+"id": 46895,
+"name": "Watch SE 3 44mm",
+"cat": "smartwatches"
+},
+{
+"id": 46896,
+"name": "Watch Series 11 42mm",
+"cat": "smartwatches"
+},
+{
+"id": 46897,
+"name": "Watch Series 11 46mm",
+"cat": "smartwatches"
+},
+{
+"id": 46898,
+"name": "Watch Ultra 3",
+"cat": "smartwatches"
+},
+{
+"id": 48017,
+"name": "MacBook Air",
+"cat": "laptops"
+},
+{
+"id": 48018,
+"name": "MacBook Air 15 2025",
+"cat": "laptops"
+},
+{
+"id": 48019,
+"name": "MacBook Air",
+"cat": "laptops"
+},
+{
+"id": 48020,
+"name": "MacBook Air 2025 15",
+"cat": "laptops"
+},
+{
+"id": 48021,
+"name": "MacBook Air 2025",
+"cat": "laptops"
+},
+{
+"id": 48022,
+"name": "MacBook Air M4 2025 15",
+"cat": "laptops"
+},
+{
+"id": 48023,
+"name": "MacBook Pro 14 2025",
+"cat": "laptops"
+},
+{
+"id": 48025,
+"name": "MacBook Pro 14",
+"cat": "laptops"
+},
+{
+"id": 48024,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 63268,
+"name": "A19",
+"cat": "mobile-chips"
+},
+{
+"id": 63267,
+"name": "A19 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 63269,
+"name": "M3 Ultra",
+"cat": "mobile-chips"
+},
+{
+"id": 63270,
+"name": "M5",
+"cat": "mobile-chips"
+},
+{
+"id": 48010,
+"name": "MacBook Air",
+"cat": "laptops"
+},
+{
+"id": 63264,
+"name": "M4 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 45532,
+"name": "iPad Pro 13 (2024)",
+"cat": "tablets"
+},
+{
+"id": 48011,
+"name": "MacBook Pro 14 2024",
+"cat": "laptops"
+},
+{
+"id": 48014,
+"name": "MacBook Pro 14",
+"cat": "laptops"
+},
+{
+"id": 48012,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 48013,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 18206,
+"name": "iPhone 16",
+"cat": "phones"
+},
+{
+"id": 45515,
+"name": "iPad Pro 11 (2024)",
+"cat": "tablets"
+},
+{
+"id": 45524,
+"name": "iPad mini (2024)",
+"cat": "tablets"
+},
+{
+"id": 48015,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 48016,
+"name": "MacBook Pro 16",
+"cat": "laptops"
+},
+{
+"id": 45530,
+"name": "iPad Air 13 (2024)",
+"cat": "tablets"
+},
+{
+"id": 45528,
+"name": "iPad Air 11 (2024)",
+"cat": "tablets"
+},
+{
+"id": 18204,
+"name": "iPhone 16 Pro Max",
+"cat": "phones"
+},
+{
+"id": 18205,
+"name": "iPhone 16 Pro",
+"cat": "phones"
+},
+{
+"id": 63262,
+"name": "A18",
+"cat": "mobile-chips"
+},
+{
+"id": 63261,
+"name": "A18 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 18197,
+"name": "iPhone 16 Plus",
+"cat": "phones"
+},
+{
+"id": 46892,
+"name": "Watch Series 10 Aluminum",
+"cat": "smartwatches"
+},
+{
+"id": 48006,
+"name": "2024 MacBook Air 15",
+"cat": "laptops"
+},
+{
+"id": 48007,
+"name": "MacBook Air 13 2024",
+"cat": "laptops"
+},
+{
+"id": 48008,
+"name": "MacBook Air",
+"cat": "laptops"
+},
+{
+"id": 46893,
+"name": "Watch Series 10",
+"cat": "smartwatches"
+},
+{
+"id": 48009,
+"name": "MacBook Air 15 2024",
+"cat": "laptops"
+},
+{
+"id": 63266,
+"name": "S10",
+"cat": "mobile-chips"
+},
+{
+"id": 63265,
+"name": "M4",
+"cat": "mobile-chips"
+},
+{
+"id": 63263,
+"name": "M4 Max",
+"cat": "mobile-chips"
+},
+{
+"id": 18190,
+"name": "iPhone 15",
+"cat": "phones"
+},
+{
+"id": 46890,
+"name": "Watch Series 9",
+"cat": "smartwatches"
+},
+{
+"id": 48005,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 46889,
+"name": "Watch Series 9 Aluminum",
+"cat": "smartwatches"
+},
+{
+"id": 46891,
+"name": "Watch Ultra 2",
+"cat": "smartwatches"
+},
+{
+"id": 47997,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 63253,
+"name": "A17 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 63260,
+"name": "S9",
+"cat": "mobile-chips"
+},
+{
+"id": 47998,
+"name": "MacBook Pro 14-inch",
+"cat": "laptops"
+},
+{
+"id": 47999,
+"name": "MacBook Pro 14-inch",
+"cat": "laptops"
+},
+{
+"id": 48000,
+"name": "MacBook Pro 14-inch",
+"cat": "laptops"
+},
+{
+"id": 48001,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 63259,
+"name": "M3",
+"cat": "mobile-chips"
+},
+{
+"id": 63257,
+"name": "M3 Max",
+"cat": "mobile-chips"
+},
+{
+"id": 18188,
+"name": "iPhone 15 Pro",
+"cat": "phones"
+},
+{
+"id": 18189,
+"name": "iPhone 15 Plus",
+"cat": "phones"
+},
+{
+"id": 18187,
+"name": "iPhone 15 Pro Max",
+"cat": "phones"
+},
+{
+"id": 63258,
+"name": "M3 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 63254,
+"name": "M2 Max",
+"cat": "mobile-chips"
+},
+{
+"id": 48002,
+"name": "MacBook Pro",
+"cat": "laptops"
+},
+{
+"id": 47996,
+"name": "MacBook Air 15-inch",
+"cat": "laptops"
+},
+{
+"id": 48003,
+"name": "MacBook Pro 16-inch",
+"cat": "laptops"
+},
+{
+"id": 48004,
+"name": "MacBook Pro 16-inch",
+"cat": "laptops"
+},
+{
+"id": 63255,
+"name": "M2 Pro",
+"cat": "mobile-chips"
+},
+{
+"id": 63256,
+"name": "M2 Ultra",
+"cat": "mobile-chips"
+}
+]
