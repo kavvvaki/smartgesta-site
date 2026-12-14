@@ -1,0 +1,12 @@
+name: samsung-list
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/site/samsung_list_fetch.py
+      - run: |
+          git config user.name "Claude B"; git config user.email "claude-b@smartgesta.local"
+          git add data/seed/samsung_list && git commit -m "samsung list raw sources" && git pull --rebase && git push || true
