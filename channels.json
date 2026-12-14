@@ -1,0 +1,438 @@
+{
+ "212": {
+  "id": "UCoGjUjR5NXuncNV_O-g8qyw",
+  "title": "212 Oman Official"
+ },
+ "@Abarth": {
+  "id": "UC4EqmFhQgB8T-amTwrlI3HA",
+  "title": "Abarth"
+ },
+ "ace": {
+  "id": "UComJDzyNKVXVi6n9GAE_rsA",
+  "title": "ACE Official "
+ },
+ "adess": {
+  "id": "UC7XWNBoNkBXC2v5-jn0_qwQ",
+  "title": "Adess bringka OFFICIAL"
+ },
+ "@AITOAuto": {
+  "id": "UCvP3gTwRUjfz-J3hiEiNrZA",
+  "title": "AITO"
+ },
+ "@AlfaRomeo": {
+  "id": "UCZ0KUEiciMan-aG7e1mr4uA",
+  "title": "Alfa Romeo"
+ },
+ "@AlpineCars": {
+  "id": "UCzH4Iwlm8kI09wXbgHvFfIg",
+  "title": "Alpine"
+ },
+ "@AstonMartin": {
+  "id": "UCYi_2iWdjuktf9GzwCMIjtw",
+  "title": "Aston Martin"
+ },
+ "@atom_auto": {
+  "id": "UC8cDKgWJicU8ku4Db8Rujxg",
+  "title": "พี่อะตอม&น้องออโต้"
+ },
+ "@Audi": {
+  "id": "UCO5ujNeWRIwP4DbCZqZWcLw",
+  "title": "Audi"
+ },
+ "@AudiUSA": {
+  "id": "UCuBV7qZtBMbnuB_0bXDoLaQ",
+  "title": "Audi USA"
+ },
+ "@AurusMotors": {
+  "id": "UCecNyZM_OLdf-PTCq6h4l-A",
+  "title": "Aurus Motors"
+ },
+ "@AVATRGlobal": {
+  "id": "UCj14D4migY5sxixSHtslrfQ",
+  "title": "avatr_global "
+ },
+ "@BentleyMotors": {
+  "id": "UC0KPOSoAX5aOjtIGGoA0UFg",
+  "title": "Bentley Motors"
+ },
+ "@BMW": {
+  "id": "UCYwrS5QvBY_JbSdbINLey6Q",
+  "title": "BMW"
+ },
+ "@Bugatti": {
+  "id": "UC2qmmoQdJXLmre794U6zjXw",
+  "title": "Bugatti"
+ },
+ "@Buick": {
+  "id": "UCZmCWjcFeojrg_s3bN2Ek4w",
+  "title": "Buick"
+ },
+ "@BYD": {
+  "id": "UCcvvsrWWFGvNYRbgyUzpvIg",
+  "title": "zarombiste nokie czopku"
+ },
+ "@Cadillac": {
+  "id": "UCMMTsbfETvrSwwcvB7VE-iw",
+  "title": "Cadillac"
+ },
+ "capricorn": {
+  "id": "UCGvqSqNJ-u-AUQjTdriYK-w",
+  "title": "Capricorn Sims"
+ },
+ "@chevrolet": {
+  "id": "UCSVpCNZzOeMekuMiFze3fnQ",
+  "title": "Chevrolet"
+ },
+ "@Chrysler": {
+  "id": "UCTrYqPWfAOku2Wkdxer4DRQ",
+  "title": "Chrysler"
+ },
+ "@Citroen": {
+  "id": "UC8YKpC9NJy3BKPoWYYWc6EA",
+  "title": "Citroën do Brasil"
+ },
+ "@CUPRAofficial": {
+  "id": "UCfsWpI_CXDSs39uVPo5c92Q",
+  "title": "CUPRA Official"
+ },
+ "@DeepalGlobal": {
+  "id": "UCOMz1OUiEbtDhTzPk2zSg9w",
+  "title": "Deepal"
+ },
+ "@Dodge": {
+  "id": "UC6NMqrESrKioKr9axv_YM7w",
+  "title": "Dodge"
+ },
+ "@DSAutomobiles": {
+  "id": "UCzLTxfYGKyaPtUvs3hcXzQQ",
+  "title": "dsautomobiles"
+ },
+ "@Ferrari": {
+  "id": "UCd8iY-kEHtaB8qt8MH--zGw",
+  "title": "Ferrari"
+ },
+ "@Fiat": {
+  "id": "UC_nBvBIV0K6P5C3tA27Hwrg",
+  "title": "Fiat"
+ },
+ "@Ford": {
+  "id": "UCKA96UxTdgFBwGZMGZ-135w",
+  "title": "Ford Motor Company"
+ },
+ "@FordEurope": {
+  "id": "UC-uGdDHxmwi_eH5t_ph9uuw",
+  "title": "Ford Europe"
+ },
+ "@GAZ_official": {
+  "id": "UCjZUWOqLpvFPbCEBR5GnF9g",
+  "title": "Gaz_official"
+ },
+ "@GeelyGlobal": {
+  "id": "UC86W3wr3b8JlsRZlgWBizRg",
+  "title": "Geely International"
+ },
+ "@GenesisMotor": {
+  "id": "UCXscyvG-HthE9SICtHsZA3Q",
+  "title": "genesismotor"
+ },
+ "@GenesisWorldwide": {
+  "id": "UC8UA4pJ_gT8Ig8LGuXvZXIw",
+  "title": "Genesis_worldwide"
+ },
+ "@GMC": {
+  "id": "UCVcZB2_5HBDVtw8B9c4tIHw",
+  "title": "GMC"
+ },
+ "@GWMGlobal": {
+  "id": "UCraAZbyISilQ1ocA6U-v7hw",
+  "title": "gwmglobal"
+ },
+ "@HAVALGlobal": {
+  "id": "UCFkMJ5neAuGmaFUmmV-cppw",
+  "title": "Global"
+ },
+ "@Honda": {
+  "id": "UC22zQ9nBEk6KOjUWqR5XXZg",
+  "title": "Honda"
+ },
+ "@HondaGlobal": {
+  "id": "UCJfarRvwdP-2oAyr1zH1LIA",
+  "title": "Honda Global"
+ },
+ "@Hyundai": {
+  "id": "UCx_eAZKDceT1yaY4bRo636A",
+  "title": "HyundaiUSA"
+ },
+ "@HyundaiWorldwide": {
+  "id": "UC5f97D60yHa7UE9rFfbej8g",
+  "title": "HyundaiWorldwide"
+ },
+ "@INEOSGrenadier": {
+  "id": "UCkUPNBqPbOYuanFuh1RDfLw",
+  "title": "INEOS Grenadier"
+ },
+ "@Jaguar": {
+  "id": "UCU3MVTYYP82UKA9I_WDpRGw",
+  "title": "Jaguar"
+ },
+ "@Jeep": {
+  "id": "UCMWLdSdAyDcCy_OVzONKm0w",
+  "title": "Jeep"
+ },
+ "@JETOURGlobal": {
+  "id": "UCvzC86rb1Se3IHPIrjS6EuQ",
+  "title": "Jetour Global"
+ },
+ "@KGMobility": {
+  "id": "UCuNusuQdSPetXhiiIwc4-Cg",
+  "title": "kgmobility"
+ },
+ "@Kia": {
+  "id": "UCbp3o7U6oSa6s-LQBZvOnGg",
+  "title": "Kia America"
+ },
+ "@koenigsegg": {
+  "id": "UCZJHWJZmE2B_fPwt5HMjVjQ",
+  "title": "Koenigsegg"
+ },
+ "@LADA_official": {
+  "id": "UCFp-whYLrv_ogQtUvf5JLGA",
+  "title": "Крок Влу"
+ },
+ "@Lamborghini": {
+  "id": "UC9DXZC8BCDOW6pYAQKgozqw",
+  "title": "Lamborghini"
+ },
+ "@Lancia": {
+  "id": "UCliErx9UUryiCq1rr45gyQg",
+  "title": "Lancia"
+ },
+ "@LandRover": {
+  "id": "UCPrwlTjUjxzLyj6SfWYm1-A",
+  "title": "Land Rover"
+ },
+ "@RangeRover": {
+  "id": "UCZANLEnWKjMbuIkCtDUOqlA",
+  "title": "Range Rover"
+ },
+ "@LeapmotorGlobal": {
+  "id": "UC3TLHSmKQvgGr7UMaX89gbg",
+  "title": "Leapmotor"
+ },
+ "@Lexus": {
+  "id": "UCEDHfFp2GZonrhuAaz7VjPw",
+  "title": "Lexus"
+ },
+ "@LexusUSA": {
+  "id": "UCqpGIrGCdY-BtFrhzcV27Kw",
+  "title": "vamanan2388"
+ },
+ "@LiAuto": {
+  "id": "UCRx7MxVTBNtobbIXX4s-Lng",
+  "title": "Rosli Daud"
+ },
+ "@LotusCars": {
+  "id": "UCiR3yXu0STyVDE6VM_HudJw",
+  "title": "lotuscars"
+ },
+ "@LucidMotors": {
+  "id": "UCxBheRQeJNTBYAsPAHhaBhA",
+  "title": "Lucid Motors"
+ },
+ "@LynkCo": {
+  "id": "UCcEHCW6HwUz86oXcx3vuj2g",
+  "title": "Lynk & Co"
+ },
+ "@MahindraAuto": {
+  "id": "UCsjzL3EGzNaN4UCxDHW-SyA",
+  "title": "MahindraAuto"
+ },
+ "@MahindraRise": {
+  "id": "UCbNNiJzzLQWW1umv3soLhAg",
+  "title": "Mahindra Group"
+ },
+ "@Maserati": {
+  "id": "UCrragB5FbqfGKWyXoD-UAEg",
+  "title": "Maserati"
+ },
+ "@MazdaUSA": {
+  "id": "UC0Ihuy4gj2w-AYEQXRnUdUA",
+  "title": "Mazda USA"
+ },
+ "@MazdaEurope": {
+  "id": "UCh-5FiX3d5jFo6n0Jpb-k8A",
+  "title": "MazdaEurope"
+ },
+ "@MercedesAMG": {
+  "id": "UC0_leQfrqnaqUUlNw7IHH3w",
+  "title": "Mahmut Külah"
+ },
+ "@MercedesBenz": {
+  "id": "UClj0L8WZrVydk5xKOscI6-A",
+  "title": "Mercedes-Benz"
+ },
+ "@MGMotorUK": {
+  "id": "UCGZxEIXGA9UZ26QIAKYdEiQ",
+  "title": "MGMotorUK"
+ },
+ "@MGMotorIndia": {
+  "id": "UCiGk78dvOUUegStMPZ8y6Ag",
+  "title": "Morris Garages India"
+ },
+ "@MINI": {
+  "id": "UCuCQXqQLAQuTObCGlTYDE3w",
+  "title": "MINI"
+ },
+ "@MitsubishiMotors": {
+  "id": "UCEmi0v44ZknNFkzc2_a2Uhw",
+  "title": "Mitsubishi Motors BR"
+ },
+ "@MorganMotorCompany": {
+  "id": "UCQ3miVWSbZpbrbKrV1JSjGg",
+  "title": "Morgan Motor Company"
+ },
+ "@NIOGlobal": {
+  "id": "UCVTvx4_Q15FPazEq4_hNo3A",
+  "title": "Luana Grace"
+ },
+ "@NissanUSA": {
+  "id": "UCMZh9kMjQ6Yc_JuCNIp1UDw",
+  "title": "Nissan USA"
+ },
+ "@NissanEurope": {
+  "id": "UC63veG8VxQZCCnX2gRe37kg",
+  "title": "Nissan Europe"
+ },
+ "@NISSANofficial": {
+  "id": "UCKrPs44ITIe1yjKKdzuj96A",
+  "title": "Nissan Middle East"
+ },
+ "@Opel": {
+  "id": "UCSr5PuKiJ5Zi00zfsiT-7jA",
+  "title": "Opel"
+ },
+ "@ORAGlobal": {
+  "id": "UCj4O1HSGeXd_T1MOYjM0tXw",
+  "title": "OraGlobal"
+ },
+ "@PaganiAutomobili": {
+  "id": "UCO75zkg9l4U9cPdHVbj5DDw",
+  "title": "Pagani Automobili"
+ },
+ "@PeroduaOfficial": {
+  "id": "UCVjZvz4UicI7KvkwlXlLHXA",
+  "title": "Syauqi SA Perodua"
+ },
+ "@Peugeot": {
+  "id": "UC1VOZroPEnEaDDEqnMtdgiw",
+  "title": "Peugeot"
+ },
+ "@Porsche": {
+  "id": "UC_BaxRhNREI_V0DVXjXDALA",
+  "title": "Porsche"
+ },
+ "@RamTrucks": {
+  "id": "UCNfZNOb3jq-iWdL0d9OMf9Q",
+  "title": "Ram Trucks"
+ },
+ "@Renault": {
+  "id": "UC_5f-QXvYZ6_btITN7IpatQ",
+  "title": "Renault"
+ },
+ "@RenaultGroup": {
+  "id": "UCjpe-FourUgOLzzPu9qV4qg",
+  "title": "Renault Group"
+ },
+ "@Rivian": {
+  "id": "UCPMdVVKDEUrbp3nH46sTZmg",
+  "title": "Rivian"
+ },
+ "@ScoutMotors": {
+  "id": "UC2GSE3Fo_DYCd8HCGUjDf1w",
+  "title": "Scout Motors"
+ },
+ "@SkodaAuto": {
+  "id": "UC6ZxeL12m000pSIqR7SjC6g",
+  "title": "skodaauto"
+ },
+ "@subaruofamerica": {
+  "id": "UCnFwNsevpuFe-DPqiD8ilcw",
+  "title": "sketchyj jb"
+ },
+ "@MarutiSuzukiOfficial": {
+  "id": "UC1pmzJBUkBvNPV8nNKp5rzw",
+  "title": "Maruti Suzuki official"
+ },
+ "@TANKGlobal": {
+  "id": "UCnSy3fqpeLdBfVre2-GaEfw",
+  "title": "TankGlobal"
+ },
+ "@TataMotorsCars": {
+  "id": "UCZ21wkqrFu3Dh3E8sn--mEQ",
+  "title": "advertisement channel"
+ },
+ "@TataMotors": {
+  "id": "UCGk_EOyEtbl-XdbVHRPwnfQ",
+  "title": "Tata Motors"
+ },
+ "@Tesla": {
+  "id": "UC5WjFrtBdufl6CZojX3D8dQ",
+  "title": "Tesla"
+ },
+ "@togg": {
+  "id": "UCyJmxE4HojtWsqccwmXgVdw",
+  "title": "Togg"
+ },
+ "@Toyota": {
+  "id": "UC9XZPfTheB2xRE0rgYCB__Q",
+  "title": "Toyota Deutschland"
+ },
+ "@ToyotaUSA": {
+  "id": "UC1pOTJteEef10zJM0cHs4iQ",
+  "title": "Toyota USA"
+ },
+ "@ToyotaEurope": {
+  "id": "UCVVFxfkX3wRzfNT-wmpS78Q",
+  "title": "Toyota Europe"
+ },
+ "@ToyotaGlobal": {
+  "id": "UCu2Nnh9SBz5ax3NQFEnInyg",
+  "title": "Toyota Global"
+ },
+ "@VinFastAuto": {
+  "id": "UC5MXjQvmuFMOHCArJxMnWKg",
+  "title": "Vinfast Auto"
+ },
+ "@Volkswagen": {
+  "id": "UC0US_GEXVmwMH04OMcNuhpQ",
+  "title": "Volkswagen"
+ },
+ "@VW": {
+  "id": "UCPugxS0aV9g3Q0QjiRUwOlQ",
+  "title": "dada"
+ },
+ "@VolvoCars": {
+  "id": "UCaY-4ndPCRKp60qXF7zBJ0w",
+  "title": "Volvo Cars"
+ },
+ "@VOYAHGlobal": {
+  "id": "UCSF2HIBVm3f7IY528vstiYw",
+  "title": "VOYAH Global"
+ },
+ "@Xiaomi": {
+  "id": "UCCspJ6mFfCwOV4qFjZWi2wg",
+  "title": "Xiaomi"
+ },
+ "@XPENGMotors": {
+  "id": "UCf6c5LUEXDX7fDxZ8xQiwGA",
+  "title": "Chobani"
+ },
+ "@YANGWANG": {
+  "id": "UCOHwAjMMAoeKVRiNYDOaU1w",
+  "title": "Yang Wang"
+ },
+ "@ZEEKRGlobal": {
+  "id": "UC1clGQRvLZ_uj9khEWC-Lng",
+  "title": "Zeekr"
+ }
+}
