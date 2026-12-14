@@ -15,5 +15,11 @@ for k, v in N.items():
     for f in glob.glob(f"{site}/data/press/{k}-*.webp"): os.remove(f)
     for f in glob.glob(f"{src}/data/press/{k}-*.webp"): shutil.copy(f, f"{site}/data/press/")
     S[k] = v; n += 1
+if "--alias" in sys.argv:          # дубли каталога («A56» и «A56 5G 2025») получают те же кадры
+    for a, b in json.load(open(sys.argv[sys.argv.index("--alias") + 1])).items():
+        if b in N and a not in keep:
+            for f in glob.glob(f"{site}/data/press/{a}-*.webp"): os.remove(f)
+            for f in glob.glob(f"{site}/data/press/{b}-*.webp"): shutil.copy(f, f"{site}/data/press/{a}-" + f.rsplit("-", 1)[1])
+            S[a] = S[b]; n += 1
 open(f"{site}/data/press.txt", "w").write(base64.b64encode(gzip.compress(json.dumps(S, separators=(",", ":")).encode(), 9)).decode())
 print("merged", n, "models; site now", len(S))
