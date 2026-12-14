@@ -23,7 +23,8 @@ def toks(s): return re.findall(r"[a-z0-9]+", s.lower().replace("+", " plus "))
 
 def model_toks(name):
     t = toks(re.sub(r"\s+20\d\d$", "", name))
-    return [x for x in t if x not in ("5g", "4g", "lte")]
+    t = [x for x in t if x not in ("5g", "4g", "lte")]
+    return t if t[:1] == ["galaxy"] else ["galaxy"] + t
 
 def title_match(mt, title):
     tt = [x for x in toks(title)]
@@ -39,7 +40,7 @@ def tags(name):
     mt = model_toks(name)
     core = "-".join(mt)                                   # galaxy-m31
     short = "-".join(mt[1:]) if mt and mt[0] == "galaxy" else core
-    return list(dict.fromkeys([core, short, core.replace("galaxy-", "galaxy"), short.replace("-", "")]))
+    return list(dict.fromkeys([core, short, core + "-5g", short + "-5g", core.replace("galaxy-", "galaxy"), short.replace("-", "")]))
 
 def full(u):
     return re.sub(r"-\d{2,4}x\d{2,4}(\.\w+)$", r"\1", u)
