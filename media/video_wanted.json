@@ -7,13 +7,6 @@
 "date": "2026-10-23"
 },
 {
-"id": 46621,
-"cat": "tablets",
-"brand": "Samsung",
-"name": "Galaxy Tab S12+",
-"date": "2026-10-07"
-},
-{
 "id": 18233,
 "cat": "phones",
 "brand": "Apple",
@@ -28,6 +21,145 @@
 "date": "2026-09-18"
 },
 {
+"id": 18232,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 17e",
+"date": "2026-03-11"
+},
+{
+"id": 18231,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone Air"
+},
+{
+"id": 18230,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 17"
+},
+{
+"id": 18229,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 17 Pro Max"
+},
+{
+"id": 18228,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 17 Pro"
+},
+{
+"id": 18227,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 16e"
+},
+{
+"id": 18206,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 16"
+},
+{
+"id": 18205,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 16 Pro"
+},
+{
+"id": 18204,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 16 Pro Max"
+},
+{
+"id": 18197,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 16 Plus"
+},
+{
+"id": 18190,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 15"
+},
+{
+"id": 18189,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 15 Plus"
+},
+{
+"id": 18188,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 15 Pro"
+},
+{
+"id": 18187,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 15 Pro Max"
+},
+{
+"id": 18172,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone SE 5G 2022 3rd gen A2785"
+},
+{
+"id": 18171,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone SE 5G 2022 3rd gen A2784"
+},
+{
+"id": 18170,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone SE (3rd generation)"
+},
+{
+"id": 18169,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone SE 5G 2022 3rd gen A2782"
+},
+{
+"id": 18168,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone SE 5G 2022 3rd gen A2595"
+},
+{
+"id": 18167,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 14"
+},
+{
+"id": 18166,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 14 Pro"
+},
+{
+"id": 18165,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 14 Pro Max"
+},
+{
+"id": 18156,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 14 Plus"
+},
+{
 "id": 38979,
 "cat": "phones",
 "brand": "Samsung",
@@ -40,6 +172,1727 @@
 "brand": "Samsung",
 "name": "Galaxy A18",
 "date": "2026-09-01"
+},
+{
+"id": 38980,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 8",
+"date": "2026-08-07"
+},
+{
+"id": 38964,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A57 5G",
+"date": "2026-04-10"
+},
+{
+"id": 38962,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A37 5G",
+"date": "2026-03-25"
+},
+{
+"id": 38963,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A57",
+"date": "2026-03-25"
+},
+{
+"id": 38967,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M17e 5G",
+"date": "2026-03-17"
+},
+{
+"id": 38986,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F70e 5G 2026",
+"date": "2026-02-16"
+},
+{
+"id": 38966,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F70e 5G",
+"date": "2026-02-09"
+},
+{
+"id": 38978,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F70e",
+"date": "2026-02-09"
+},
+{
+"id": 38972,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 7 Olympic Edition",
+"date": "2026-01-26"
+},
+{
+"id": 38961,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A07 5G",
+"date": "2026-01-13"
+},
+{
+"id": 38991,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M70e 5G 2026"
+},
+{
+"id": 38981,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A07 5G 2026"
+},
+{
+"id": 38976,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A08"
+},
+{
+"id": 38975,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold Wide"
+},
+{
+"id": 38974,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold 8"
+},
+{
+"id": 38973,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold 8 Ultra"
+},
+{
+"id": 38971,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S26 Ultra"
+},
+{
+"id": 38970,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S26+"
+},
+{
+"id": 38969,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S26"
+},
+{
+"id": 38968,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M44 5G"
+},
+{
+"id": 38965,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A83 5G"
+},
+{
+"id": 38917,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M56 5G 2025"
+},
+{
+"id": 38916,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M36 5G 2025"
+},
+{
+"id": 38915,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M17 5G 2025"
+},
+{
+"id": 38914,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M16 5G 2025"
+},
+{
+"id": 38913,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M07 4G 2025"
+},
+{
+"id": 38912,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M06 5G 2025"
+},
+{
+"id": 38907,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy XCover7 Pro 5G 2025"
+},
+{
+"id": 38887,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip7"
+},
+{
+"id": 38882,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip7 FE"
+},
+{
+"id": 38881,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F56 5G 2025"
+},
+{
+"id": 38880,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F36 5G 2025"
+},
+{
+"id": 38879,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F17 5G 2025"
+},
+{
+"id": 38878,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F16 5G 2025"
+},
+{
+"id": 38877,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F07 4G 2025"
+},
+{
+"id": 38876,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F06 5G 2025"
+},
+{
+"id": 38870,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A56 5G 2025"
+},
+{
+"id": 38858,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A36 5G 2025"
+},
+{
+"id": 38853,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A26 5G 2025"
+},
+{
+"id": 38848,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A25 5G 2025"
+},
+{
+"id": 38844,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A17 5G 2025"
+},
+{
+"id": 38840,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A17 4G 2025"
+},
+{
+"id": 38833,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A07 4G 2025"
+},
+{
+"id": 38828,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A06 5G 2025"
+},
+{
+"id": 38827,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M07"
+},
+{
+"id": 38826,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A36 5G"
+},
+{
+"id": 38825,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A17"
+},
+{
+"id": 38824,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A07"
+},
+{
+"id": 38823,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z TriFold"
+},
+{
+"id": 38822,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold7"
+},
+{
+"id": 38821,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold 7"
+},
+{
+"id": 38820,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 7"
+},
+{
+"id": 38819,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 7 FE"
+},
+{
+"id": 38818,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 7 FE 5G"
+},
+{
+"id": 38817,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 7 5G"
+},
+{
+"id": 38816,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy XCover7 Pro"
+},
+{
+"id": 38815,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Xcover 7 Pro"
+},
+{
+"id": 38814,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S25"
+},
+{
+"id": 38813,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S25 Ultra"
+},
+{
+"id": 38812,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S25+"
+},
+{
+"id": 38811,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S25 FE"
+},
+{
+"id": 38810,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S25 Edge"
+},
+{
+"id": 38809,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M56"
+},
+{
+"id": 38808,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M56 5G"
+},
+{
+"id": 38807,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M36"
+},
+{
+"id": 38806,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M36 5G"
+},
+{
+"id": 38805,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M17 5G"
+},
+{
+"id": 38804,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M16"
+},
+{
+"id": 38803,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M16 5G"
+},
+{
+"id": 38802,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M07 4G"
+},
+{
+"id": 38801,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M06 5G"
+},
+{
+"id": 38800,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M06"
+},
+{
+"id": 38799,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F64 5G"
+},
+{
+"id": 38798,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F63"
+},
+{
+"id": 38797,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F56"
+},
+{
+"id": 38796,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F56 5G"
+},
+{
+"id": 38795,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F36"
+},
+{
+"id": 38794,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F36 5G"
+},
+{
+"id": 38793,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F24 5G"
+},
+{
+"id": 38792,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F17 5G"
+},
+{
+"id": 38791,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F16"
+},
+{
+"id": 38790,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F16 5G"
+},
+{
+"id": 38789,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F07"
+},
+{
+"id": 38788,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F06 5G"
+},
+{
+"id": 38787,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A75 5G"
+},
+{
+"id": 38786,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A56"
+},
+{
+"id": 38785,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A56 5G"
+},
+{
+"id": 38784,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A53s 5G"
+},
+{
+"id": 38783,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A36"
+},
+{
+"id": 38782,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A26"
+},
+{
+"id": 38781,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A26 5G"
+},
+{
+"id": 38780,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A17 5G"
+},
+{
+"id": 38779,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A17 4G"
+},
+{
+"id": 38778,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A07 4G"
+},
+{
+"id": 38777,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A06 5G"
+},
+{
+"id": 38776,
+"cat": "phones",
+"brand": "Samsung",
+"name": "W25"
+},
+{
+"id": 38775,
+"cat": "phones",
+"brand": "Samsung",
+"name": "W25 Flip"
+},
+{
+"id": 38735,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M55s 5G 2024"
+},
+{
+"id": 38733,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M55 5G 2024"
+},
+{
+"id": 38732,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M35 5G 2024"
+},
+{
+"id": 38731,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M15 5G 2024"
+},
+{
+"id": 38730,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M15 Prime 5G 2024"
+},
+{
+"id": 38729,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M14 4G 2024"
+},
+{
+"id": 38728,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M05 2024"
+},
+{
+"id": 38727,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy XCover7 5G 2024"
+},
+{
+"id": 38726,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold 6 Special Edition"
+},
+{
+"id": 38707,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F55 5G 2024"
+},
+{
+"id": 38706,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F15 5G 2024"
+},
+{
+"id": 38705,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F05 2024"
+},
+{
+"id": 38704,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy C55 5G 2024"
+},
+{
+"id": 38698,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A55 5G 2024"
+},
+{
+"id": 38690,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A35 5G 2024"
+},
+{
+"id": 38678,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A16 5G 2024"
+},
+{
+"id": 38673,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A16 4G 2024"
+},
+{
+"id": 38659,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A06 4G 2024"
+},
+{
+"id": 38658,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Ring"
+},
+{
+"id": 38657,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M55s 5G"
+},
+{
+"id": 38656,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F05 5G"
+},
+{
+"id": 38655,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy C55 5G"
+},
+{
+"id": 38654,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold Special"
+},
+{
+"id": 38653,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold Special Edition"
+},
+{
+"id": 38652,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold6"
+},
+{
+"id": 38651,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold 6"
+},
+{
+"id": 38650,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip6"
+},
+{
+"id": 38649,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy XCover7"
+},
+{
+"id": 38648,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Xcover 7"
+},
+{
+"id": 38647,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S24 Ultra"
+},
+{
+"id": 38646,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S24+"
+},
+{
+"id": 38645,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S24 FE"
+},
+{
+"id": 38644,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S24"
+},
+{
+"id": 38643,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S24 5G"
+},
+{
+"id": 38642,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M55s"
+},
+{
+"id": 38641,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M55"
+},
+{
+"id": 38640,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M35"
+},
+{
+"id": 38639,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M35 5G"
+},
+{
+"id": 38638,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M15"
+},
+{
+"id": 38637,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M15 5G Prime Edition"
+},
+{
+"id": 38636,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M15 5G"
+},
+{
+"id": 38635,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M14 4G"
+},
+{
+"id": 38634,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M05"
+},
+{
+"id": 38633,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F55"
+},
+{
+"id": 38632,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F55 5G"
+},
+{
+"id": 38631,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F15"
+},
+{
+"id": 38630,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F15 5G"
+},
+{
+"id": 38629,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F14 4G"
+},
+{
+"id": 38628,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F05"
+},
+{
+"id": 38627,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy C55"
+},
+{
+"id": 38626,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A55"
+},
+{
+"id": 38625,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A55 5G"
+},
+{
+"id": 38624,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A35"
+},
+{
+"id": 38623,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A35 5G"
+},
+{
+"id": 38622,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A16"
+},
+{
+"id": 38621,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A16 5G"
+},
+{
+"id": 38620,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A16 4G"
+},
+{
+"id": 38619,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A06"
+},
+{
+"id": 38618,
+"cat": "phones",
+"brand": "Samsung",
+"name": "W24"
+},
+{
+"id": 38617,
+"cat": "phones",
+"brand": "Samsung",
+"name": "W24 Flip"
+},
+{
+"id": 38609,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S23 FE 5G CN HK TW"
+},
+{
+"id": 38606,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M34 5G 2023"
+},
+{
+"id": 38596,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold5 5G Thom Browne Edition"
+},
+{
+"id": 38588,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 5 5G Maison Margiela Limited Edition"
+},
+{
+"id": 38585,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 5 5G Retro Limited Edition"
+},
+{
+"id": 38582,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 5 5G Maison Margiela Edition"
+},
+{
+"id": 38581,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F34 5G 2023"
+},
+{
+"id": 38578,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A25 5G 2024"
+},
+{
+"id": 38573,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A24 4G 2023"
+},
+{
+"id": 38570,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A15 5G 2024"
+},
+{
+"id": 38569,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A15 4G 2024"
+},
+{
+"id": 38563,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A05s 2023"
+},
+{
+"id": 38560,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A05 2023"
+},
+{
+"id": 38559,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold5"
+},
+{
+"id": 38558,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold 5"
+},
+{
+"id": 38557,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip5"
+},
+{
+"id": 38556,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 5"
+},
+{
+"id": 38529,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S23 Ultra 5G"
+},
+{
+"id": 38528,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S23 Ultra"
+},
+{
+"id": 38527,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S23+"
+},
+{
+"id": 38526,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S23 FE"
+},
+{
+"id": 38525,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S23"
+},
+{
+"id": 38524,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S23 5G"
+},
+{
+"id": 38523,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M54 5G 2023"
+},
+{
+"id": 38522,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M54"
+},
+{
+"id": 38521,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M54 5G"
+},
+{
+"id": 38520,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M34"
+},
+{
+"id": 38519,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M34 5G"
+},
+{
+"id": 38516,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M14 5G 2023"
+},
+{
+"id": 38515,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M14"
+},
+{
+"id": 38514,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M14 5G"
+},
+{
+"id": 38513,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F54"
+},
+{
+"id": 38512,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F34"
+},
+{
+"id": 38511,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F34 5G"
+},
+{
+"id": 38510,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F14 5G 2023"
+},
+{
+"id": 38509,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F14"
+},
+{
+"id": 38508,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F14 5G"
+},
+{
+"id": 38507,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F04"
+},
+{
+"id": 38506,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F04 2022"
+},
+{
+"id": 38497,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A54 5G 2023"
+},
+{
+"id": 38496,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A54"
+},
+{
+"id": 38495,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A54 5G"
+},
+{
+"id": 38488,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A34 5G 2023"
+},
+{
+"id": 38487,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A34"
+},
+{
+"id": 38486,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A34 5G"
+},
+{
+"id": 38485,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A25"
+},
+{
+"id": 38484,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A25 5G"
+},
+{
+"id": 38483,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A24"
+},
+{
+"id": 38482,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A24 4G"
+},
+{
+"id": 38481,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A15"
+},
+{
+"id": 38480,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A15 5G"
+},
+{
+"id": 38479,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A15 4G"
+},
+{
+"id": 38471,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A14 5G 2023"
+},
+{
+"id": 38466,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A14 4G 2023"
+},
+{
+"id": 38465,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A14"
+},
+{
+"id": 38464,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A14 5G"
+},
+{
+"id": 38463,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A14 4G"
+},
+{
+"id": 38462,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A05s"
+},
+{
+"id": 38461,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A05"
+},
+{
+"id": 38460,
+"cat": "phones",
+"brand": "Samsung",
+"name": "W23"
+},
+{
+"id": 38459,
+"cat": "phones",
+"brand": "Samsung",
+"name": "W23 Flip"
+},
+{
+"id": 38432,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M33 5G 2022"
+},
+{
+"id": 38421,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 3 5G Thom Browne Limited Edition"
+},
+{
+"id": 38420,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 3 5G Olympic Games Edition"
+},
+{
+"id": 38390,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold 4"
+},
+{
+"id": 38389,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Fold4"
+},
+{
+"id": 38383,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 4 5G Maison Margiela"
+},
+{
+"id": 38374,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 4 5G Maison Margiela Edition"
+},
+{
+"id": 38373,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 4 5G Bespoke Edition"
+},
+{
+"id": 38372,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip 4"
+},
+{
+"id": 38371,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Z Flip4"
+},
+{
+"id": 38366,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy XCover6 Pro 5G 2022"
+},
+{
+"id": 38365,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy XCover6 Pro"
+},
+{
+"id": 38364,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Xcover 6 Pro"
+},
+{
+"id": 38363,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Wide6 5G 2022"
+},
+{
+"id": 38360,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S22"
+},
+{
+"id": 38357,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S22 Ultra"
+},
+{
+"id": 38356,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S22 Ultra 5G"
+},
+{
+"id": 38355,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S22+"
+},
+{
+"id": 38354,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S22+ 5G"
+},
+{
+"id": 38353,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S22 5G"
+},
+{
+"id": 38352,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S21 FE"
+},
+{
+"id": 38351,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S21 FE 5G"
+},
+{
+"id": 38350,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy S20 FE 2022"
+},
+{
+"id": 38349,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Quantum 3 5G 2022"
+},
+{
+"id": 38346,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M53 5G 2022"
+},
+{
+"id": 38345,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M53"
+},
+{
+"id": 38344,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M53 5G"
+},
+{
+"id": 38343,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M33"
+},
+{
+"id": 38342,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M33 5G"
+},
+{
+"id": 38340,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M23 5G 2022"
+},
+{
+"id": 38339,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M23"
+},
+{
+"id": 38338,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M23 5G"
+},
+{
+"id": 38337,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M13 5G 2022"
+},
+{
+"id": 38336,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M13"
+},
+{
+"id": 38335,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M13 5G"
+},
+{
+"id": 38331,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M13 2022"
+},
+{
+"id": 38330,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M04"
+},
+{
+"id": 38329,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy M04 2022"
+},
+{
+"id": 38328,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Jump 2 5G 2022"
+},
+{
+"id": 38327,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F23 5G 2022"
+},
+{
+"id": 38326,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F23"
+},
+{
+"id": 38325,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F23 5G"
+},
+{
+"id": 38324,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F13"
+},
+{
+"id": 38322,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy F13 2022"
+},
+{
+"id": 38321,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Buddy 2 5G 2022"
+},
+{
+"id": 38320,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy Buddy 2"
+},
+{
+"id": 38318,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A73 5G 2022"
+},
+{
+"id": 38317,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A73"
+},
+{
+"id": 38316,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A73 5G"
+},
+{
+"id": 38315,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A53 5G 2022"
+},
+{
+"id": 38314,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A53"
+},
+{
+"id": 38313,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A53 5G"
+},
+{
+"id": 38312,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A33 5G 2022"
+},
+{
+"id": 38311,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A33 5G"
+},
+{
+"id": 38296,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A23 4G 2022"
+},
+{
+"id": 38293,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A23 5G 2022"
+},
+{
+"id": 38292,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A23"
+},
+{
+"id": 38291,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A23 5G"
+},
+{
+"id": 38280,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A13 2022"
+},
+{
+"id": 38279,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A04s"
+},
+{
+"id": 38274,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A04s 2022"
+},
+{
+"id": 38273,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A04e"
+},
+{
+"id": 38270,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A04e 2022"
+},
+{
+"id": 38269,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A04"
+},
+{
+"id": 38266,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A04 2022"
+},
+{
+"id": 38260,
+"cat": "phones",
+"brand": "Samsung",
+"name": "Galaxy A03 2021"
+},
+{
+"id": 46621,
+"cat": "tablets",
+"brand": "Samsung",
+"name": "Galaxy Tab S12+",
+"date": "2026-10-07"
 },
 {
 "id": 40820,
@@ -61,13 +1914,6 @@
 "brand": "Google",
 "name": "Pixel 11 Pro",
 "date": "2026-08-20"
-},
-{
-"id": 38980,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 8",
-"date": "2026-08-07"
 },
 {
 "id": 47173,
@@ -294,13 +2140,6 @@
 "date": "2026-04-14"
 },
 {
-"id": 38964,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A57 5G",
-"date": "2026-04-10"
-},
-{
 "id": 23421,
 "cat": "phones",
 "brand": "Huawei",
@@ -343,20 +2182,6 @@
 "date": "2026-03-26"
 },
 {
-"id": 38962,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A37 5G",
-"date": "2026-03-25"
-},
-{
-"id": 38963,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A57",
-"date": "2026-03-25"
-},
-{
 "id": 23423,
 "cat": "phones",
 "brand": "Huawei",
@@ -392,13 +2217,6 @@
 "date": "2026-03-17"
 },
 {
-"id": 38967,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M17e 5G",
-"date": "2026-03-17"
-},
-{
 "id": 43127,
 "cat": "phones",
 "brand": "vivo",
@@ -418,13 +2236,6 @@
 "brand": "iQOO",
 "name": "Z11x 5G",
 "date": "2026-03-12"
-},
-{
-"id": 18232,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 17e",
-"date": "2026-03-11"
 },
 {
 "id": 48026,
@@ -518,32 +2329,11 @@
 "date": "2026-02-20"
 },
 {
-"id": 38986,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F70e 5G 2026",
-"date": "2026-02-16"
-},
-{
 "id": 32904,
 "cat": "phones",
 "brand": "OPPO",
 "name": "K14x 5G",
 "date": "2026-02-10"
-},
-{
-"id": 38966,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F70e 5G",
-"date": "2026-02-09"
-},
-{
-"id": 38978,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F70e",
-"date": "2026-02-09"
 },
 {
 "id": 30217,
@@ -572,13 +2362,6 @@
 "brand": "vivo",
 "name": "X200T",
 "date": "2026-01-27"
-},
-{
-"id": 38972,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 7 Olympic Edition",
-"date": "2026-01-26"
 },
 {
 "id": 32913,
@@ -613,13 +2396,6 @@
 "cat": "phones",
 "brand": "OPPO",
 "name": "A6t 5G",
-"date": "2026-01-13"
-},
-{
-"id": 38961,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A07 5G",
 "date": "2026-01-13"
 },
 {
@@ -1281,72 +3057,6 @@
 "cat": "phones",
 "brand": "vivo",
 "name": "V70 5G"
-},
-{
-"id": 38991,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M70e 5G 2026"
-},
-{
-"id": 38981,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A07 5G 2026"
-},
-{
-"id": 38976,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A08"
-},
-{
-"id": 38975,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold Wide"
-},
-{
-"id": 38974,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold 8"
-},
-{
-"id": 38973,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold 8 Ultra"
-},
-{
-"id": 38971,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S26 Ultra"
-},
-{
-"id": 38970,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S26+"
-},
-{
-"id": 38969,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S26"
-},
-{
-"id": 38968,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M44 5G"
-},
-{
-"id": 38965,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A83 5G"
 },
 {
 "id": 32912,
@@ -2975,450 +4685,6 @@
 "name": "Xperia 1 VII"
 },
 {
-"id": 38917,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M56 5G 2025"
-},
-{
-"id": 38916,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M36 5G 2025"
-},
-{
-"id": 38915,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M17 5G 2025"
-},
-{
-"id": 38914,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M16 5G 2025"
-},
-{
-"id": 38913,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M07 4G 2025"
-},
-{
-"id": 38912,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M06 5G 2025"
-},
-{
-"id": 38907,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy XCover7 Pro 5G 2025"
-},
-{
-"id": 38887,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip7"
-},
-{
-"id": 38882,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip7 FE"
-},
-{
-"id": 38881,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F56 5G 2025"
-},
-{
-"id": 38880,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F36 5G 2025"
-},
-{
-"id": 38879,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F17 5G 2025"
-},
-{
-"id": 38878,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F16 5G 2025"
-},
-{
-"id": 38877,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F07 4G 2025"
-},
-{
-"id": 38876,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F06 5G 2025"
-},
-{
-"id": 38870,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A56 5G 2025"
-},
-{
-"id": 38858,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A36 5G 2025"
-},
-{
-"id": 38853,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A26 5G 2025"
-},
-{
-"id": 38848,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A25 5G 2025"
-},
-{
-"id": 38844,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A17 5G 2025"
-},
-{
-"id": 38840,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A17 4G 2025"
-},
-{
-"id": 38833,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A07 4G 2025"
-},
-{
-"id": 38828,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A06 5G 2025"
-},
-{
-"id": 38827,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M07"
-},
-{
-"id": 38826,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A36 5G"
-},
-{
-"id": 38825,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A17"
-},
-{
-"id": 38824,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A07"
-},
-{
-"id": 38823,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z TriFold"
-},
-{
-"id": 38822,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold7"
-},
-{
-"id": 38821,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold 7"
-},
-{
-"id": 38820,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 7"
-},
-{
-"id": 38819,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 7 FE"
-},
-{
-"id": 38818,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 7 FE 5G"
-},
-{
-"id": 38817,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 7 5G"
-},
-{
-"id": 38816,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy XCover7 Pro"
-},
-{
-"id": 38815,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Xcover 7 Pro"
-},
-{
-"id": 38814,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S25"
-},
-{
-"id": 38813,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S25 Ultra"
-},
-{
-"id": 38812,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S25+"
-},
-{
-"id": 38811,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S25 FE"
-},
-{
-"id": 38810,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S25 Edge"
-},
-{
-"id": 38809,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M56"
-},
-{
-"id": 38808,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M56 5G"
-},
-{
-"id": 38807,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M36"
-},
-{
-"id": 38806,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M36 5G"
-},
-{
-"id": 38805,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M17 5G"
-},
-{
-"id": 38804,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M16"
-},
-{
-"id": 38803,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M16 5G"
-},
-{
-"id": 38802,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M07 4G"
-},
-{
-"id": 38801,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M06 5G"
-},
-{
-"id": 38800,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M06"
-},
-{
-"id": 38799,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F64 5G"
-},
-{
-"id": 38798,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F63"
-},
-{
-"id": 38797,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F56"
-},
-{
-"id": 38796,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F56 5G"
-},
-{
-"id": 38795,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F36"
-},
-{
-"id": 38794,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F36 5G"
-},
-{
-"id": 38793,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F24 5G"
-},
-{
-"id": 38792,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F17 5G"
-},
-{
-"id": 38791,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F16"
-},
-{
-"id": 38790,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F16 5G"
-},
-{
-"id": 38789,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F07"
-},
-{
-"id": 38788,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F06 5G"
-},
-{
-"id": 38787,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A75 5G"
-},
-{
-"id": 38786,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A56"
-},
-{
-"id": 38785,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A56 5G"
-},
-{
-"id": 38784,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A53s 5G"
-},
-{
-"id": 38783,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A36"
-},
-{
-"id": 38782,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A26"
-},
-{
-"id": 38781,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A26 5G"
-},
-{
-"id": 38780,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A17 5G"
-},
-{
-"id": 38779,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A17 4G"
-},
-{
-"id": 38778,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A07 4G"
-},
-{
-"id": 38777,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A06 5G"
-},
-{
 "id": 32894,
 "cat": "phones",
 "brand": "OPPO",
@@ -4365,36 +5631,6 @@
 "cat": "phones",
 "brand": "ASUS",
 "name": "ROG Phone 9 FE 5G"
-},
-{
-"id": 18231,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone Air"
-},
-{
-"id": 18230,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 17"
-},
-{
-"id": 18229,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 17 Pro Max"
-},
-{
-"id": 18228,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 17 Pro"
-},
-{
-"id": 18227,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 16e"
 },
 {
 "id": 12324,
@@ -7487,366 +8723,6 @@
 "name": "Xperia 1 VI 5G"
 },
 {
-"id": 38776,
-"cat": "phones",
-"brand": "Samsung",
-"name": "W25"
-},
-{
-"id": 38775,
-"cat": "phones",
-"brand": "Samsung",
-"name": "W25 Flip"
-},
-{
-"id": 38735,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M55s 5G 2024"
-},
-{
-"id": 38733,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M55 5G 2024"
-},
-{
-"id": 38732,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M35 5G 2024"
-},
-{
-"id": 38731,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M15 5G 2024"
-},
-{
-"id": 38730,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M15 Prime 5G 2024"
-},
-{
-"id": 38729,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M14 4G 2024"
-},
-{
-"id": 38728,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M05 2024"
-},
-{
-"id": 38727,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy XCover7 5G 2024"
-},
-{
-"id": 38726,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold 6 Special Edition"
-},
-{
-"id": 38707,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F55 5G 2024"
-},
-{
-"id": 38706,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F15 5G 2024"
-},
-{
-"id": 38705,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F05 2024"
-},
-{
-"id": 38704,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy C55 5G 2024"
-},
-{
-"id": 38698,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A55 5G 2024"
-},
-{
-"id": 38690,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A35 5G 2024"
-},
-{
-"id": 38678,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A16 5G 2024"
-},
-{
-"id": 38673,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A16 4G 2024"
-},
-{
-"id": 38659,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A06 4G 2024"
-},
-{
-"id": 38658,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Ring"
-},
-{
-"id": 38657,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M55s 5G"
-},
-{
-"id": 38656,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F05 5G"
-},
-{
-"id": 38655,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy C55 5G"
-},
-{
-"id": 38654,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold Special"
-},
-{
-"id": 38653,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold Special Edition"
-},
-{
-"id": 38652,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold6"
-},
-{
-"id": 38651,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold 6"
-},
-{
-"id": 38650,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip6"
-},
-{
-"id": 38649,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy XCover7"
-},
-{
-"id": 38648,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Xcover 7"
-},
-{
-"id": 38647,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S24 Ultra"
-},
-{
-"id": 38646,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S24+"
-},
-{
-"id": 38645,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S24 FE"
-},
-{
-"id": 38644,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S24"
-},
-{
-"id": 38643,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S24 5G"
-},
-{
-"id": 38642,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M55s"
-},
-{
-"id": 38641,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M55"
-},
-{
-"id": 38640,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M35"
-},
-{
-"id": 38639,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M35 5G"
-},
-{
-"id": 38638,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M15"
-},
-{
-"id": 38637,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M15 5G Prime Edition"
-},
-{
-"id": 38636,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M15 5G"
-},
-{
-"id": 38635,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M14 4G"
-},
-{
-"id": 38634,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M05"
-},
-{
-"id": 38633,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F55"
-},
-{
-"id": 38632,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F55 5G"
-},
-{
-"id": 38631,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F15"
-},
-{
-"id": 38630,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F15 5G"
-},
-{
-"id": 38629,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F14 4G"
-},
-{
-"id": 38628,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F05"
-},
-{
-"id": 38627,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy C55"
-},
-{
-"id": 38626,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A55"
-},
-{
-"id": 38625,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A55 5G"
-},
-{
-"id": 38624,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A35"
-},
-{
-"id": 38623,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A35 5G"
-},
-{
-"id": 38622,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A16"
-},
-{
-"id": 38621,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A16 5G"
-},
-{
-"id": 38620,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A16 4G"
-},
-{
-"id": 38619,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A06"
-},
-{
 "id": 32850,
 "cat": "phones",
 "brand": "OPPO",
@@ -9297,30 +10173,6 @@
 "cat": "phones",
 "brand": "ASUS",
 "name": "ROG Phone 8 5G"
-},
-{
-"id": 18206,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 16"
-},
-{
-"id": 18205,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 16 Pro"
-},
-{
-"id": 18204,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 16 Pro Max"
-},
-{
-"id": 18197,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 16 Plus"
 },
 {
 "id": 9367,
@@ -13985,372 +14837,6 @@
 "name": "Xperia 1 V 5G"
 },
 {
-"id": 38618,
-"cat": "phones",
-"brand": "Samsung",
-"name": "W24"
-},
-{
-"id": 38617,
-"cat": "phones",
-"brand": "Samsung",
-"name": "W24 Flip"
-},
-{
-"id": 38609,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S23 FE 5G CN HK TW"
-},
-{
-"id": 38606,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M34 5G 2023"
-},
-{
-"id": 38596,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold5 5G Thom Browne Edition"
-},
-{
-"id": 38588,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 5 5G Maison Margiela Limited Edition"
-},
-{
-"id": 38585,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 5 5G Retro Limited Edition"
-},
-{
-"id": 38582,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 5 5G Maison Margiela Edition"
-},
-{
-"id": 38581,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F34 5G 2023"
-},
-{
-"id": 38578,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A25 5G 2024"
-},
-{
-"id": 38573,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A24 4G 2023"
-},
-{
-"id": 38570,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A15 5G 2024"
-},
-{
-"id": 38569,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A15 4G 2024"
-},
-{
-"id": 38563,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A05s 2023"
-},
-{
-"id": 38560,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A05 2023"
-},
-{
-"id": 38559,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold5"
-},
-{
-"id": 38558,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold 5"
-},
-{
-"id": 38557,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip5"
-},
-{
-"id": 38556,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 5"
-},
-{
-"id": 38529,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S23 Ultra 5G"
-},
-{
-"id": 38528,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S23 Ultra"
-},
-{
-"id": 38527,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S23+"
-},
-{
-"id": 38526,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S23 FE"
-},
-{
-"id": 38525,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S23"
-},
-{
-"id": 38524,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S23 5G"
-},
-{
-"id": 38523,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M54 5G 2023"
-},
-{
-"id": 38522,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M54"
-},
-{
-"id": 38521,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M54 5G"
-},
-{
-"id": 38520,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M34"
-},
-{
-"id": 38519,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M34 5G"
-},
-{
-"id": 38516,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M14 5G 2023"
-},
-{
-"id": 38515,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M14"
-},
-{
-"id": 38514,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M14 5G"
-},
-{
-"id": 38513,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F54"
-},
-{
-"id": 38512,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F34"
-},
-{
-"id": 38511,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F34 5G"
-},
-{
-"id": 38510,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F14 5G 2023"
-},
-{
-"id": 38509,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F14"
-},
-{
-"id": 38508,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F14 5G"
-},
-{
-"id": 38507,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F04"
-},
-{
-"id": 38506,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F04 2022"
-},
-{
-"id": 38497,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A54 5G 2023"
-},
-{
-"id": 38496,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A54"
-},
-{
-"id": 38495,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A54 5G"
-},
-{
-"id": 38488,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A34 5G 2023"
-},
-{
-"id": 38487,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A34"
-},
-{
-"id": 38486,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A34 5G"
-},
-{
-"id": 38485,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A25"
-},
-{
-"id": 38484,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A25 5G"
-},
-{
-"id": 38483,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A24"
-},
-{
-"id": 38482,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A24 4G"
-},
-{
-"id": 38481,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A15"
-},
-{
-"id": 38480,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A15 5G"
-},
-{
-"id": 38479,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A15 4G"
-},
-{
-"id": 38471,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A14 5G 2023"
-},
-{
-"id": 38466,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A14 4G 2023"
-},
-{
-"id": 38465,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A14"
-},
-{
-"id": 38464,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A14 5G"
-},
-{
-"id": 38463,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A14 4G"
-},
-{
-"id": 38462,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A05s"
-},
-{
-"id": 38461,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A05"
-},
-{
 "id": 32791,
 "cat": "phones",
 "brand": "OPPO",
@@ -16143,30 +16629,6 @@
 "cat": "phones",
 "brand": "ASUS",
 "name": "ROG Phone 7 5G"
-},
-{
-"id": 18190,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 15"
-},
-{
-"id": 18189,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 15 Plus"
-},
-{
-"id": 18188,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 15 Pro"
-},
-{
-"id": 18187,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 15 Pro Max"
 },
 {
 "id": 12263,
@@ -19967,414 +20429,6 @@
 "name": "Xperia 1 IV 5G"
 },
 {
-"id": 38460,
-"cat": "phones",
-"brand": "Samsung",
-"name": "W23"
-},
-{
-"id": 38459,
-"cat": "phones",
-"brand": "Samsung",
-"name": "W23 Flip"
-},
-{
-"id": 38432,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M33 5G 2022"
-},
-{
-"id": 38421,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 3 5G Thom Browne Limited Edition"
-},
-{
-"id": 38420,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 3 5G Olympic Games Edition"
-},
-{
-"id": 38390,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold 4"
-},
-{
-"id": 38389,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Fold4"
-},
-{
-"id": 38383,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 4 5G Maison Margiela"
-},
-{
-"id": 38374,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 4 5G Maison Margiela Edition"
-},
-{
-"id": 38373,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 4 5G Bespoke Edition"
-},
-{
-"id": 38372,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip 4"
-},
-{
-"id": 38371,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Z Flip4"
-},
-{
-"id": 38366,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy XCover6 Pro 5G 2022"
-},
-{
-"id": 38365,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy XCover6 Pro"
-},
-{
-"id": 38364,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Xcover 6 Pro"
-},
-{
-"id": 38363,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Wide6 5G 2022"
-},
-{
-"id": 38360,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S22"
-},
-{
-"id": 38357,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S22 Ultra"
-},
-{
-"id": 38356,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S22 Ultra 5G"
-},
-{
-"id": 38355,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S22+"
-},
-{
-"id": 38354,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S22+ 5G"
-},
-{
-"id": 38353,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S22 5G"
-},
-{
-"id": 38352,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S21 FE"
-},
-{
-"id": 38351,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S21 FE 5G"
-},
-{
-"id": 38350,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy S20 FE 2022"
-},
-{
-"id": 38349,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Quantum 3 5G 2022"
-},
-{
-"id": 38346,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M53 5G 2022"
-},
-{
-"id": 38345,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M53"
-},
-{
-"id": 38344,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M53 5G"
-},
-{
-"id": 38343,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M33"
-},
-{
-"id": 38342,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M33 5G"
-},
-{
-"id": 38340,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M23 5G 2022"
-},
-{
-"id": 38339,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M23"
-},
-{
-"id": 38338,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M23 5G"
-},
-{
-"id": 38337,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M13 5G 2022"
-},
-{
-"id": 38336,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M13"
-},
-{
-"id": 38335,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M13 5G"
-},
-{
-"id": 38331,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M13 2022"
-},
-{
-"id": 38330,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M04"
-},
-{
-"id": 38329,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy M04 2022"
-},
-{
-"id": 38328,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Jump 2 5G 2022"
-},
-{
-"id": 38327,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F23 5G 2022"
-},
-{
-"id": 38326,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F23"
-},
-{
-"id": 38325,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F23 5G"
-},
-{
-"id": 38324,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F13"
-},
-{
-"id": 38322,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy F13 2022"
-},
-{
-"id": 38321,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Buddy 2 5G 2022"
-},
-{
-"id": 38320,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy Buddy 2"
-},
-{
-"id": 38318,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A73 5G 2022"
-},
-{
-"id": 38317,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A73"
-},
-{
-"id": 38316,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A73 5G"
-},
-{
-"id": 38315,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A53 5G 2022"
-},
-{
-"id": 38314,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A53"
-},
-{
-"id": 38313,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A53 5G"
-},
-{
-"id": 38312,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A33 5G 2022"
-},
-{
-"id": 38311,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A33 5G"
-},
-{
-"id": 38296,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A23 4G 2022"
-},
-{
-"id": 38293,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A23 5G 2022"
-},
-{
-"id": 38292,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A23"
-},
-{
-"id": 38291,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A23 5G"
-},
-{
-"id": 38280,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A13 2022"
-},
-{
-"id": 38279,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A04s"
-},
-{
-"id": 38274,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A04s 2022"
-},
-{
-"id": 38273,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A04e"
-},
-{
-"id": 38270,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A04e 2022"
-},
-{
-"id": 38269,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A04"
-},
-{
-"id": 38266,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A04 2022"
-},
-{
-"id": 38260,
-"cat": "phones",
-"brand": "Samsung",
-"name": "Galaxy A03 2021"
-},
-{
 "id": 32710,
 "cat": "phones",
 "brand": "OPPO",
@@ -22647,60 +22701,6 @@
 "cat": "phones",
 "brand": "ASUS",
 "name": "ROG Phone 6 5G Base Edition"
-},
-{
-"id": 18172,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2785"
-},
-{
-"id": 18171,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2784"
-},
-{
-"id": 18170,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2783"
-},
-{
-"id": 18169,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2782"
-},
-{
-"id": 18168,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2595"
-},
-{
-"id": 18167,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 14"
-},
-{
-"id": 18166,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 14 Pro"
-},
-{
-"id": 18165,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 14 Pro Max"
-},
-{
-"id": 18156,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone 14 Plus"
 },
 {
 "id": 12322,
