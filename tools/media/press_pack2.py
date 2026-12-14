@@ -18,7 +18,7 @@ def device_ok(fr):
     return ok and not best.startswith(("several", "four")) and not many(fr)     # групповые снимки (ряд из 3+ аппаратов) не берём: нужен один аппарат целиком
 from PIL import Image
 site, roots = sys.argv[1], sys.argv[2:]
-F = int(os.environ.get("F", "800")); PER = 10; TH = float(os.environ.get("BG_TH", "9"))
+F = int(os.environ.get("F", "800")); PER = 16; TH = float(os.environ.get("BG_TH", "9"))
 os.makedirs(f"{site}/data/press", exist_ok=True)
 
 def to_rgba(path):
