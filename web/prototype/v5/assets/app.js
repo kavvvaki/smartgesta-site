@@ -129,19 +129,26 @@ function keyChips(cat,row,C){
 /* ---------- фото (Wikimedia Commons) ---------- */
 // data/media.json: {ids:{id:[atlas, tile, nFull, [[author,license,page],...]]}, top:{cat:[ids]}, t:tileSize, g:gridSize}
 let MD={ids:{},top:{},t:320,g:6};const ATL={},TILE={};
-const hasPh=id=>!!(OWN[id]&&OWN[id].length)||!!MD.ids[id];
+let PRESS={},PCOL={};const PFR={};
+async function pressAll(id){if(PFR[id])return PFR[id];const p=PRESS[id];if(!p)return[];
+ const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=`data/press/${id}.webp`});
+ const F=p.f,n=Math.round(im.naturalWidth/F),cv=document.createElement('canvas');cv.width=F;cv.height=F;const g=cv.getContext('2d');const out=[];
+ for(let k=0;k<n;k++){g.clearRect(0,0,F,F);g.drawImage(im,k*F,0,F,F,0,0,F,F);out.push(await new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.92)))}
+ return PFR[id]=out}
+async function pressImgs(id){const p=PRESS[id];if(!p)return[];const all=await pressAll(id).catch(()=>[]);const cs=Object.keys(p.c);const c=PCOL[id]&&p.c[PCOL[id]]?PCOL[id]:cs[0];return p.c[c].i.map(i=>all[i]).filter(Boolean)}
+const hasPh=id=>!!(OWN[id]&&OWN[id].length)||!!PRESS[id]||!!MD.ids[id];
 const goodPh=c=>{const t=MD.top[c]||[];return t.filter(id=>MD.ids[id][2]>=3).concat(t.filter(id=>MD.ids[id][2]<3))};
 const atlas=n=>ATL[n]||(ATL[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/img/a${n}.webp`}));
-async function cardSrc(id){if(OWN[id]&&OWN[id].length)return OWN[id][0];const m=MD.ids[id];if(!m)return null;if(TILE[id])return TILE[id];
+async function cardSrc(id){if(OWN[id]&&OWN[id].length)return OWN[id][0];if(PRESS[id]){const a=await pressImgs(id);if(a.length)return a[0]}const m=MD.ids[id];if(!m)return null;if(TILE[id])return TILE[id];
   const im=await atlas(m[0]),t=MD.t,g=MD.g,cv=document.createElement('canvas');cv.width=cv.height=t;
   cv.getContext('2d').drawImage(im,(m[1]%g)*t,Math.floor(m[1]/g)*t,t,t,0,0,t,t);return TILE[id]=cv.toDataURL('image/webp',0.92)}
 const STR={},FULL={};
 const strip=n=>STR[n]||(STR[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/full/s${n}.webp`}));
-async function fullSrcs(id){const own=OWN[id]||[];const m=MD.ids[id];if(!m)return own;if(own.length)return [...own,...(await fullSrcs0(id))];return fullSrcs0(id)}
+async function fullSrcs(id){const own=[...(OWN[id]||[]),...(await pressImgs(id))];const m=MD.ids[id];if(!m||PRESS[id])return own;if(own.length)return [...own,...(await fullSrcs0(id))];return fullSrcs0(id)}
 async function fullSrcs0(id){const m=MD.ids[id];if(!m)return[];if(FULL[id])return FULL[id];
   if(m[2]>0&&m[4]>=0){const im=await strip(m[4]),W=MD.fw,H=MD.fh;return FULL[id]=Array.from({length:m[2]},(_,i)=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,(m[5]+i)*H,W,H,0,0,W,H);return cv.toDataURL('image/webp',0.9)})}
   const c=await cardSrc(id);return c?[c]:[]}
-const credit=(id,i=0)=>{if(OWN[id]&&OWN[id].length&&i<OWN[id].length)return'<span class="cr">Фото владельца сайта</span>';const m=MD.ids[id];if(!m)return'';i-=(OWN[id]||[]).length;const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
+const credit=(id,i=0)=>{if(PRESS[id]&&!(OWN[id]&&OWN[id].length))return`<a class="cr" href="${esc(PRESS[id].p)}" target="_blank" rel="noopener">Официальное фото · ${esc(PRESS[id].b)}</a>`;if(OWN[id]&&OWN[id].length&&i<OWN[id].length)return'<span class="cr">Фото владельца сайта</span>';const m=MD.ids[id];if(!m)return'';i-=(OWN[id]||[]).length;const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
 const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok');if(MD.ids[+el.dataset.ci]?.[7])el.classList.add('cutimg')}})}),{rootMargin:'400px'});
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;(n.matches?.('[data-ci]')?[n]:[]).concat([...n.querySelectorAll('[data-ci]')]).forEach(el=>{if(!el.src)lazy.observe(el)})}))).observe(document.body,{childList:true,subtree:true});
 // маленькая картинка для поиска, подбора, сравнения
@@ -637,9 +644,10 @@ async function modelView(cat,id){
   <div class="mhero"><div><div class="show3" id="show3"></div></div><div class="mtitle">
    <a href="#b-${row[R.b]}" style="color:var(--cy);text-decoration:none;font-weight:600">${esc(brand)}</a>
    <h1>${esc(row[R.n])}</h1><div class="sub">${esc(cname(cat))}${y?' · '+y:''}${D.nv>1?` · ${D.nv} модификаций`:''}</div>
-   <div class="badges">${have.length?`<span class="badge">${have.length} характеристик</span>`:''}${hasPh(id)?`<span class="badge">${((OWN[id]||[]).length+((MD.ids[id]||[])[2]||0))||1} фото</span>`:''}${D.nv>1?`<span class="badge">${D.nv} модификаций</span>`:''}</div>
+   <div class="badges">${have.length?`<span class="badge">${have.length} характеристик</span>`:''}${hasPh(id)?`<span class="badge">${((OWN[id]||[]).length+(PRESS[id]?Object.values(PRESS[id].c).reduce((a,c)=>a+c.i.length,0):((MD.ids[id]||[])[2]||0)))||1} фото</span>`:''}${D.nv>1?`<span class="badge">${D.nv} модификаций</span>`:''}</div>
    ${line.length>1?`<div class="gennav">${prev?`<a href="${href(cat,prev[R.id])}">‹ ${esc(prev[R.n])}</a>`:'<span></span>'}<span>${li+1} из ${line.length} в линейке</span>${next?`<a href="${href(cat,next[R.id])}">${esc(next[R.n])} ›</a>`:'<span></span>'}</div>`:''}
    ${big.length?`<div class="big4">${big.map(x=>`<div><small>${esc(sname(x.d))}</small><b>${esc(fmtVal(x.d,x.v))}</b><small>${esc(word(x,true))} ${gen(cat)} ${eraL}</small><div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(3,x.p)}%"></i></div></div>`).join('')}</div>`:''}
+   ${PRESS[id]&&Object.keys(PRESS[id].c).length>1?`<div class="sw8" aria-label="Цвета"><small>Цвета · ${Object.keys(PRESS[id].c).length}</small>${Object.entries(PRESS[id].c).map(([k,v])=>`<button data-col="${k}" class="${(PCOL[id]||Object.keys(PRESS[id].c)[0])===k?'on':''}" style="--sw:${v.h}" title="${esc(v.n||'')}" aria-label="Цвет ${esc(v.n||k)}"></button>`).join('')}</div>`:''}
    ${vu.length>1?`<div class="vchips">${vu.slice(0,6).map(v=>`<span>${esc(v)}</span>`).join('')}${D.nv>6?`<span>ещё ${D.nv-6}</span>`:''}</div>`:''}
    <div class="chips">${row[R.ok]?`<button class="btn c" data-cmp="${cat}|${id}">${inC?'✓ В сравнении':'+ Сравнить'}</button>`:''}${prev&&row[R.ok]&&prev[R.ok]?`<button class="btn ghost" id="vsprev">Сравнить с ${esc(prev[R.n])}</button>`:''}<button class="btn ghost${inS?' on':''}" data-save="${cat}|${id}">♥ В мой список</button><button class="btn p" id="price8">◈ Цены</button><button class="btn ghost" id="watch">Следить за ценой · Pro</button></div>
   </div></div></div></section>
@@ -658,6 +666,7 @@ async function modelView(cat,id){
   <section class="sec" id="src"><h2>Источники и лицензии</h2><div class="pc"><p style="margin:0">Характеристики: ${esc((D.src||[]).map(x=>srcN[x]||x).join(', ')||'—')} (${esc((D.lic||[]).join(', ')||'—')}). Каждое значение хранит ссылку, дату получения и уровень доверия от A (производитель) до E (подсказка). ${hasPh(id)?`Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.`:'Фото этой модели пока нет: мы ставим только снимки со свободной лицензией или из пресс-китов.'}</p></div></section>
   </div>`;
   const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)&&!['manufacturer','country','brand'].includes(d.key)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
+  document.querySelectorAll('[data-col]').forEach(b=>b.addEventListener('click',async()=>{PCOL[id]=b.dataset.col;document.querySelectorAll('[data-col]').forEach(x=>x.classList.toggle('on',x===b));const im=await fullSrcs(id);showroom(cat,id,brand,row[R.n],im,{specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile})}));
   document.getElementById('price8')?.addEventListener('click',()=>priceSheet(cat,id,brand+' '+row[R.n],vu,imgs[0]));setTimeout(()=>geoHint(),2500);
   showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
@@ -1010,7 +1019,7 @@ async function edOpen(cat,id){let list=await ownGet(id);const box=document.creat
  render()}
 
 (async()=>{
-  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));getJSON('data/videos.json').then(v=>VIDS=v).catch(()=>{})}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
+  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));getJSON('data/videos.json').then(v=>VIDS=v).catch(()=>{});try{PRESS=await getJSON('data/press.json')}catch(e){PRESS={}}}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
   initLang();initMode();upd();try{OWN=await ownLoad()}catch(e){}route();window.addEventListener('hashchange',route);
   setTimeout(()=>getSearch(),2500);
 })();
