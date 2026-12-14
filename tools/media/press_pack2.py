@@ -112,6 +112,18 @@ def flat_cut(al):
         res.append(round(e / max(1, i), 3) if i > 0.3 * L else 0)
     return max(res) > 0.95, res
 
+def defringe(sub):
+    """Убрать светлую/тёмную «кайму» фона по краю: цвет краевых пикселей берём из соседнего корпуса, край альфы поджимаем на 1 пиксель."""
+    al = sub[..., 3]; op = (al >= 250).astype(np.float32)
+    if op.sum() < 100: return sub
+    rgb = sub[..., :3].astype(np.float32)
+    num = cv2.blur(rgb * op[..., None], (7, 7)); den = cv2.blur(op, (7, 7))[..., None]
+    fill = np.where(den > 0.05, num / np.maximum(den, 1e-3), rgb)
+    edge = (al < 250)[..., None]
+    out = sub.copy(); out[..., :3] = np.where(edge, fill, rgb).clip(0, 255).astype(np.uint8)
+    out[..., 3] = np.minimum(al, cv2.erode(al, np.ones((3, 3), np.uint8)))
+    return out
+
 FOLD = False
 def pieces(a):
     """Разрезать на отдельные устройства. Возвращает список RGBA-кадров (каждый — целиком в кадре)."""
@@ -193,7 +205,7 @@ def pieces(a):
             hole = (np.isin(hl, list(touch), invert=True) & (hm > 0)).sum() / max(1, solid.sum())
             if os.environ.get("DBG"): print("  hole", round(hole, 4))
             if sr > 0.006 or hole > (0.05 if FOLD else float(os.environ.get("HOLE", "0.015"))): continue          # полупрозрачные пятна внутри устройства = недорезанный фон или «съеденный» корпус
-        res.append(sub)
+        res.append(defringe(sub))
     return res
 
 def square(sub, pad=1.06):
