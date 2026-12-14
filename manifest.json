@@ -1,0 +1,195 @@
+{
+ "38967": {
+  "name": "Galaxy M17e 5G",
+  "brand": "Samsung",
+  "found": true,
+  "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17e-5g-blitz-blue-128gb-sm-m076blbains/buy/",
+  "colors": {
+   "blitz-blue": {
+    "name": "blitz blue",
+    "imgs": [
+     {
+      "f": "samsung/38967/blitz-blue-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m076blbains/gallery/in-galaxy-m17e-5g-sm-m076-sm-m076blbains-551456726"
+     },
+     {
+      "f": "samsung/38967/blitz-blue-1.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m076blbains/gallery/in-galaxy-m17e-5g-sm-m076-sm-m076blbains-thumb-551457007"
+     }
+    ]
+   },
+   "vibe-violet": {
+    "name": "vibe violet",
+    "imgs": [
+     {
+      "f": "samsung/38967/vibe-violet-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m076blvains/gallery/in-galaxy-m17e-5g-sm-m076-sm-m076blvains-551460969"
+     },
+     {
+      "f": "samsung/38967/vibe-violet-1.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m076blvains/gallery/in-galaxy-m17e-5g-sm-m076-sm-m076blvains-thumb-551460975"
+     }
+    ]
+   }
+  },
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38978": {
+  "name": "Galaxy F70e",
+  "brand": "Samsung",
+  "found": true,
+  "page": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70e-5g-limelight-green-128gb-sm-e076blgains/buy/",
+  "colors": {
+   "limelight-green": {
+    "name": "limelight green",
+    "imgs": [
+     {
+      "f": "samsung/38978/limelight-green-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-e076blgains/gallery/in-galaxy-f70e-5g-sm-e076-sm-e076blgains-551046077"
+     }
+    ]
+   }
+  },
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38981": {
+  "name": "Galaxy A07 5G 2026",
+  "brand": "Samsung",
+  "found": true,
+  "page": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a07-5g-black-128gb-sm-a076bzkbins/buy/",
+  "colors": {
+   "black": {
+    "name": "black",
+    "imgs": [
+     {
+      "f": "samsung/38981/black-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-a076bzkbins/gallery/in-galaxy-a07-5g-sm-a076-sm-a076bzkbins-550684748"
+     },
+     {
+      "f": "samsung/38981/black-1.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-a076bzkbins/gallery/in-galaxy-a07-5g-sm-a076-sm-a076bzkbins-thumb-550684749"
+     }
+    ]
+   },
+   "light-violet": {
+    "name": "light violet",
+    "imgs": [
+     {
+      "f": "samsung/38981/light-violet-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-a076blvcins/gallery/in-galaxy-a07-5g-sm-a076-575947-sm-a076blvcins-550684831"
+     },
+     {
+      "f": "samsung/38981/light-violet-1.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-a076blvcins/gallery/in-galaxy-a07-5g-sm-a076-575947-sm-a076blvcins-thumb-550684832"
+     }
+    ]
+   }
+  },
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38963": {
+  "name": "Galaxy A57",
+  "brand": "Samsung",
+  "found": false,
+  "page": null,
+  "colors": {},
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38976": {
+  "name": "Galaxy A08",
+  "brand": "Samsung",
+  "found": true,
+  "page": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdins/buy/",
+  "colors": {
+   "dark-blue": {
+    "name": "dark blue",
+    "imgs": [
+     {
+      "f": "samsung/38976/dark-blue-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-a085fdbdins/gallery/in-galaxy-a08-sm-a085-sm-a085fdbdins-554957267"
+     },
+     {
+      "f": "samsung/38976/dark-blue-1.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-a085fdbdins/gallery/in-galaxy-a08-sm-a085-sm-a085fdbdins-thumb-554957268"
+     }
+    ]
+   }
+  },
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38962": {
+  "name": "Galaxy A37 5G",
+  "brand": "Samsung",
+  "found": false,
+  "page": null,
+  "colors": {},
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38979": {
+  "name": "Galaxy s26 fe",
+  "brand": "Samsung",
+  "found": false,
+  "page": null,
+  "colors": {},
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38844": {
+  "name": "Galaxy A17 5G 2025",
+  "brand": "Samsung",
+  "found": false,
+  "page": null,
+  "colors": {},
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38858": {
+  "name": "Galaxy A36 5G 2025",
+  "brand": "Samsung",
+  "found": false,
+  "page": null,
+  "colors": {},
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38805": {
+  "name": "Galaxy M17 5G",
+  "brand": "Samsung",
+  "found": true,
+  "page": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17-5g-black-128gb-sm-m176bzkains/buy/",
+  "colors": {
+   "black": {
+    "name": "black",
+    "imgs": [
+     {
+      "f": "samsung/38805/black-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m176bzkains/gallery/in-galaxy-m17-5g-sm-m176-sm-m176bzkains-549649556"
+     },
+     {
+      "f": "samsung/38805/black-1.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m176bzkains/gallery/in-galaxy-m17-5g-sm-m176-sm-m176bzkains-thumb-549649557"
+     }
+    ]
+   },
+   "moonlight-silver": {
+    "name": "moonlight silver",
+    "imgs": [
+     {
+      "f": "samsung/38805/moonlight-silver-0.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m176bzsbins/gallery/in-galaxy-m-sm-m176bzsbins-galaxy-m----g----gb-memory--moonlight-silver-549650024"
+     },
+     {
+      "f": "samsung/38805/moonlight-silver-1.webp",
+      "src": "https://images.samsung.com/is/image/samsung/p6pim/in/sm-m176bzsbins/gallery/in-galaxy-m-sm-m176bzsbins-galaxy-m----g----gb-memory--moonlight-silver-thumb-549650025"
+     }
+    ]
+   }
+  },
+  "rights": "Official Samsung product image, samsung.com/in"
+ },
+ "38814": {
+  "name": "Galaxy S25",
+  "brand": "Samsung",
+  "found": false,
+  "page": null,
+  "colors": {},
+  "rights": "Official Samsung product image, samsung.com/in"
+ }
+}
