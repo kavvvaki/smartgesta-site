@@ -672,14 +672,13 @@ async function modelView(cat,id){
   ${have.length?`<section class="sec" id="sp"></section>`:''}
   ${line.length>=3?`<section class="sec" id="ln"><h2>Линейка ${esc(brand)} ${esc(C.stems[row[R.st]].replace('#','…'))}</h2><p class="lead">Все поколения подряд. Зелёным — что стало лучше, оранжевым — что ухудшилось. Нажми на модель, чтобы перейти.</p><div class="pc">${lineHTML(cat,C,line,id)}</div></section>`:''}
   ${riv.length?`<section class="sec" id="rv"><h2>Соперники</h2><p class="lead">Модели других брендов тех же лет с самыми похожими характеристиками.</p><div class="rail cards">${riv.map(r=>mcard(cat,r,C)).join('')}</div></section>`:''}
-  <section class="sec" id="buy"><h2>Где купить</h2><div class="buy"><div class="tb"><select aria-label="Страна"><option>Казахстан</option><option>США</option><option>Германия</option><option>Россия</option><option>Япония</option></select><span class="mute">Цены всех стран в одной валюте</span></div>
-  <p style="margin:0">Здесь появятся предложения проверенных магазинов: цена, наличие, дата проверки и история цены. Магазины подключаются на этапе 4 — придумывать цены мы не будем.</p></div></section>
+  <section class="sec" id="buy"><h2>Где купить</h2><div class="buy" id="buy9"><p class="mute" style="margin:0">Загружаем цены…</p></div></section>
   <section class="sec" id="src"><h2>Источники и лицензии</h2><div class="pc"><p style="margin:0">Характеристики: ${esc((D.src||[]).map(x=>srcN[x]||x).join(', ')||'—')} (${esc((D.lic||[]).join(', ')||'—')}). Каждое значение хранит ссылку, дату получения и уровень доверия от A (производитель) до E (подсказка). ${hasPh(id)?`Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.`:'Фото этой модели пока нет: мы ставим только снимки со свободной лицензией или из пресс-китов.'}</p></div></section>
   </div>`;
   const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)&&!['manufacturer','country','brand'].includes(d.key)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
   document.querySelectorAll('[data-col]').forEach(b=>b.addEventListener('click',async()=>{PCOL[id]=b.dataset.col;document.querySelectorAll('[data-col]').forEach(x=>x.classList.toggle('on',x===b));const im=await fullSrcs(id);showroom(cat,id,brand,row[R.n],im,{specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile,photos:1})}));
   document.getElementById('price8')?.addEventListener('click',()=>priceSheet(cat,id,brand+' '+row[R.n],vu,imgs[0]));setTimeout(()=>geoHint(),2500);
-  showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});if(have.length)specsUI(cat,C,row,D,groups,eraL);
+  showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});buyUI(id,brand,row[R.n]);if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
   $('#watch')&&($('#watch').disabled=true,$('#watch').title='Скоро: уведомления появятся вместе с магазинами');
   const vp=$('#vsprev');if(vp)vp.onclick=()=>{cmp=[{cat,id:prev[R.id],name:prev[R.n],brand},{cat,id,name:row[R.n],brand}];upd();location.hash='#compare'};
@@ -689,6 +688,35 @@ const PIC={display:'<rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="
 function posterHTML(brand,name,cat,P){const W=P.w;return `<div class="poster5" style="--a:${W.c};--b:${W.c2}"><div class="p5t"><small>${esc(brand)}</small><h3>${esc(name)}</h3><span>${esc(cname(cat))}${P.y?' · '+P.y:''}</span></div>
 <ul class="p5s">${P.specs.map(([l,v,g])=>`<li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">${PIC[g]||PIC.general}</svg></i><span><b>${esc(v)}</b><small>${esc(l)}</small></span></li>`).join('')}</ul>
 <div class="p5st"><div class="pod"></div><img src="assets/cut/${P.cut}.webp" alt="${esc(brand+' '+name)}"></div><span class="p5n">Снимок: Wikimedia Commons · фон и оформление Smartgesta</span></div>`}
+
+/* ---------- Где купить: только проверенные цены (магазин, страна, ссылка, дата проверки). Старше 3 суток — не показываем. ---------- */
+let PRICES=null,RATES=null;
+const CTRY={KZ:'Казахстан',RU:'Россия',US:'США',GB:'Великобритания',DE:'Германия',FR:'Франция',IT:'Италия',ES:'Испания',NL:'Нидерланды',BE:'Бельгия',AT:'Австрия',CH:'Швейцария',SE:'Швеция',PL:'Польша',IE:'Ирландия',PT:'Португалия',DK:'Дания',NO:'Норвегия',FI:'Финляндия',CZ:'Чехия',TR:'Турция',AE:'ОАЭ',SA:'Саудовская Аравия',IN:'Индия',JP:'Япония',KR:'Южная Корея',SG:'Сингапур',AU:'Австралия',NZ:'Новая Зеландия',HK:'Гонконг',TW:'Тайвань',MY:'Малайзия',TH:'Таиланд',MX:'Мексика',BR:'Бразилия',CL:'Чили',CA:'Канада',CN:'Китай'};
+const TZC={'Asia/Almaty':'KZ','Asia/Qostanay':'KZ','Asia/Aqtobe':'KZ','Asia/Aqtau':'KZ','Asia/Oral':'KZ','Asia/Atyrau':'KZ','Asia/Qyzylorda':'KZ','Europe/Moscow':'RU','Asia/Yekaterinburg':'RU','Asia/Novosibirsk':'RU','Asia/Vladivostok':'RU','Europe/London':'GB','Europe/Berlin':'DE','Europe/Paris':'FR','Asia/Kolkata':'IN','Asia/Tokyo':'JP','Asia/Seoul':'KR','Asia/Dubai':'AE','Asia/Singapore':'SG','Australia/Sydney':'AU','Europe/Istanbul':'TR','Europe/Warsaw':'PL','Europe/Madrid':'ES','Europe/Rome':'IT','Europe/Amsterdam':'NL'};
+function myCountry(){try{const v=localStorage.getItem('sg-cc');if(v)return v}catch(e){}const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';if(TZC[tz])return TZC[tz];if(tz.startsWith('America/'))return'US';const l=(navigator.language||'').split('-')[1];return l&&CTRY[l]?l:'US'}
+const CURC={KZ:'KZT',RU:'RUB',US:'USD',GB:'GBP',IN:'INR',JP:'JPY',KR:'KRW',AE:'AED',SA:'SAR',SG:'SGD',AU:'AUD',NZ:'NZD',HK:'HKD',TW:'TWD',MY:'MYR',TH:'THB',MX:'MXN',BR:'BRL',CL:'CLP',CA:'CAD',CN:'CNY',CH:'CHF',SE:'SEK',PL:'PLN',DK:'DKK',NO:'NOK',CZ:'CZK',TR:'TRY'};
+const myCur=cc=>CURC[cc]||'EUR';
+const fmtP=(v,c)=>{try{return new Intl.NumberFormat('ru-RU',{style:'currency',currency:c,maximumFractionDigits:c==='JPY'||c==='KRW'||c==='KZT'||c==='CLP'?0:2}).format(v)}catch(e){return Math.round(v)+' '+c}};
+const conv=(v,from,to)=>{if(!RATES||!RATES.r||from===to)return from===to?v:null;const a=RATES.r[from],b=RATES.r[to];return a&&b?v/a*b:null};
+const ageH=t=>(Date.now()-Date.parse(t))/36e5;
+const CONDN={new:'Новые',refurb:'Восстановленные',used:'Б/у'};
+async function buyUI(id,brand,name){const el=$('#buy9');if(!el)return;
+ if(!PRICES){[PRICES,RATES]=await Promise.all([getJSON('data/prices.json').catch(()=>({})),getJSON('data/rates.json').catch(()=>null)])}
+ const all=(PRICES[id]||[]).filter(o=>ageH(o.t)<72);let cc=myCountry(),cond='new';
+ const draw=()=>{const ccs=[...new Set(all.map(o=>o.cc))].sort((a,b)=>(CTRY[a]||a).localeCompare(CTRY[b]||b,'ru'));if(!ccs.includes(cc)&&ccs.length&&!all.some(o=>o.cc===cc))0;
+  const conds=[...new Set(all.map(o=>o.cond))];if(!conds.includes(cond)&&conds.length)cond=conds[0];
+  const here=all.filter(o=>o.cc===cc&&o.cond===cond).sort((a,b)=>a.p-b.p);const cur=myCur(cc);
+  const byC={};all.filter(o=>o.cond===cond).forEach(o=>{const v=conv(o.p,o.cur,cur);if(v==null)return;if(!byC[o.cc]||v<byC[o.cc].v)byC[o.cc]={v,o}});
+  const rows=Object.entries(byC).sort((a,b)=>a[1].v-b[1].v);const mx=rows.length?rows[rows.length-1][1].v:1;
+  el.innerHTML=`<div class="tb"><select id="buycc" aria-label="Страна">${[...new Set([cc,...Object.keys(CTRY)])].map(c=>`<option value="${c}" ${c===cc?'selected':''}>${CTRY[c]||c}${ccs.includes(c)?' ●':''}</option>`).join('')}</select>
+   <div class="seg9">${['new','refurb','used'].map(c=>`<button data-cond="${c}" class="${c===cond?'on':''}" ${conds.includes(c)?'':'disabled'}>${CONDN[c]}</button>`).join('')}</div></div>
+   ${here.length?`<div class="offers9">${here.map(o=>`<a class="off9" href="${esc(o.u)}" target="_blank" rel="noopener sponsored"><b>${esc(o.s)}</b><span>${esc(o.city||CTRY[o.cc]||o.cc)}</span><em>${o.hi>o.p?'от ':''}${fmtP(o.p,o.cur)}${o.hi>o.p?' до '+fmtP(o.hi,o.cur):''}</em><small>${esc(o.n||'')}</small><small>проверено ${new Date(o.t).toLocaleString('ru-RU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</small></a>`).join('')}</div>`
+    :`<p class="mute">В стране «${esc(CTRY[cc]||cc)}» проверенных предложений (${CONDN[cond].toLowerCase()}) пока нет.${ccs.length?' Есть цены в: '+ccs.map(c=>CTRY[c]||c).join(', ')+'.':''}</p>`}
+   ${rows.length>1?`<h3 style="margin:18px 0 8px">Сравнение по странам · ${CONDN[cond].toLowerCase()}, минимальная цена в ${cur}</h3><div class="cmp9">${rows.map(([c,x])=>`<div class="r9 ${c===cc?'me':''}"><span>${esc(CTRY[c]||c)}</span><i style="width:${Math.max(4,x.v/mx*100)}%"></i><b>${fmtP(x.v,cur)}</b><small>${esc(x.o.s)} · ${fmtP(x.o.p,x.o.cur)}</small></div>`).join('')}</div><p class="mute" style="font-size:13px">Пересчёт по курсу ${RATES&&RATES.d?esc(RATES.d):''} (${RATES&&RATES.src?esc(RATES.src):'—'}), без доставки и пошлин. В магазине цена в местной валюте.</p>`:''}
+   <p class="mute" style="font-size:13px;margin-top:10px">Цены собираются автоматически каждый день прямо с сайтов магазинов; показываем только проверенные за последние 3 суток. Если цена изменилась — магазин прав.</p>`;
+  el.querySelector('#buycc').onchange=e=>{cc=e.target.value;try{localStorage.setItem('sg-cc',cc)}catch(x){}draw()};
+  el.querySelectorAll('[data-cond]').forEach(b=>b.onclick=()=>{cond=b.dataset.cond;draw()})};
+ draw()}
 function showroom(cat,id,brand,name,imgs,P={}){
   const el=$('#show3');const hasP=!!P.cut;const RI=(ROTN[id]>=2?imgs.slice(0,ROTN[id]):imgs);const tabs=[...(hasP?['Постер']:[]),'Фото','Поворот','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
   const draw=t0=>{

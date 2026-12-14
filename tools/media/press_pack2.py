@@ -83,6 +83,11 @@ def pieces(a):
         cm = (lab[y:y + h, x:x + w] == i) & (a[y:y + h, x:x + w, 3] > 200)
         if max(cm[0].mean(), cm[-1].mean(), cm[:, 0].mean(), cm[:, -1].mean()) > 0.95:   # срез ровной линией — кусок устройства
             continue
+        al = a[y:y + h, x:x + w, 3]
+        k = max(2, int(min(w, h) * 0.025))
+        corners = [al[:k, :k], al[:k, -k:], al[-k:, :k], al[-k:, -k:]]
+        if sum(c.mean() < 60 for c in corners) < 3:      # у целого устройства углы скруглены и прозрачны; иначе это фон или срез
+            continue
         sub = a[y:y + h, x:x + w].copy()
         keep = (lab[y:y + h, x:x + w] == i)
         keep = cv2.dilate(keep.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0

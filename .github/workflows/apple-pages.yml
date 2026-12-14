@@ -1,0 +1,17 @@
+name: apple-pages
+# Официальные кадры iPhone со страниц продукта (в т.ч. архив web.archive.org) и Apple Newsroom — только устройство целиком на ровном фоне → ветка presskit-apple-pages
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow numpy opencv-python-headless
+      - run: |
+          mkdir -p out
+          python -c "exec(open('tools/media/iphone_page_sources.py').read()); [print(k,' '.join(v)) for k,v in S.items()]" > jobs.txt
+          cat jobs.txt | xargs -P 4 -L 1 sh -c 'python tools/media/apple_pages.py out "$0" "$*" > out/log_$0.txt 2>&1' || true
+          cd out && git init -q -b presskit-apple-pages && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "apple pages $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-apple-pages
