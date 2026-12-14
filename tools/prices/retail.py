@@ -23,7 +23,7 @@ STORES = {
  "Back Market": ("US", "USD", "https://www.backmarket.com/en-us/search?q={q}", "refurb", None),
 }
 CUR_RX = r"(?:₸|тг|₽|руб|\$|US\$|€|£|₹|Rs\.?)"
-JUNK = re.compile(r"чехол|case|стекло|glass|плёнка|пленка|film|protector|кабель|cable|адаптер|adapter|charger|зарядн|strap|ремеш|"
+JUNK = re.compile(r"Schutz|Displayschutz|Panzer|Hülle|Verizon|AT&T|T-Mobile|чехол|case|стекло|glass|плёнка|пленка|film|protector|кабель|cable|адаптер|adapter|charger|зарядн|strap|ремеш|"
                   r"holder|держател|skin|cover|накладк|mount|lens|линз|dummy|макет|for iphone|для iphone|compatible|совместим", re.I)
 
 def nrm(s): return re.sub(r"\s+", " ", (s or "").replace("\xa0", " ")).strip().lower()

@@ -10,8 +10,8 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -q pillow numpy opencv-python-headless
       - run: |
-          mkdir -p out
+          mkdir -p out && (git fetch -q --depth 1 origin presskit-apple-pages && git --work-tree=out checkout FETCH_HEAD -- . && git reset -q) || true
           python -c "exec(open('tools/media/iphone_page_sources.py').read()); [print(k,' '.join(v)) for k,v in S.items()]" > jobs.txt
-          cat jobs.txt | xargs -P 1 -L 1 sh -c 'python tools/media/apple_pages.py out "$0" "$*" > out/log_$0.txt 2>&1' || true
+          cat jobs.txt | xargs -P 1 -L 1 sh -c 'RAW=1 python tools/media/apple_pages.py out "$0" "$*" > out/log_$0.txt 2>&1' || true
           cd out && git init -q -b presskit-apple-pages && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm "apple pages $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-apple-pages

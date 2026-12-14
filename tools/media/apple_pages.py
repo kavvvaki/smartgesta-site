@@ -17,13 +17,13 @@ SKIP = re.compile(r"icon|logo|qr_code|chip|a\d\dpro|battery|environment|incentiv
                   r"photograph|SOiP|shot-on|sample|screen|app-|-app|ios|siri|intelligence|genmoji|messages|maps|wallet|game|"
                   r"camera_control_ui|low_light|low-light|photonic|cinematic|time_?lapse|zoom|smart_focus|photo_editing|styles", re.I)
 
-def get(u, t=60):
-    for i in range(3):
+def get(u, t=120):
+    for i in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=t) as r: return r.read()
         except Exception as e:
-            if i == 2: raise
-            time.sleep(8 * (i + 1))
+            if i == 3: raise
+            time.sleep(15 * (i + 1))
 
 def cands(page):
     """Ссылки на изображения из HTML и CSS страницы."""
@@ -64,11 +64,17 @@ def main():
                 im = Image.open(io.BytesIO(b)).convert("RGBA")
             except Exception: continue
             if min(im.size) < 500: continue
-            a = cut(np.array(im))
-            if a is None: continue
-            ps = pieces(a)
-            ps = [p for p in ps if p.shape[0] * p.shape[1] > a.shape[0] * a.shape[1] * 0.04]
-            if not ps: continue
+            if os.environ.get("RAW"):        # в Actions только скачиваем кадры с ровной рамкой; вырезание — потом, локально (ISNet + CLIP)
+                ar = np.array(im.convert("RGB").resize((200, int(200 * im.size[1] / im.size[0]))) ).astype(int)
+                bd = np.concatenate([ar[0], ar[-1], ar[:, 0], ar[:, -1]])
+                if (np.abs(bd - np.median(bd, axis=0)).max(axis=1) < 14).mean() < 0.85 and im.getchannel("A").getextrema()[0] > 0: continue
+                ps = [1]
+            else:
+                a = cut(np.array(im))
+                if a is None: continue
+                ps = pieces(a)
+                ps = [p for p in ps if p.shape[0] * p.shape[1] > a.shape[0] * a.shape[1] * 0.04]
+                if not ps: continue
             n = len(meta); f = f"p-{n}.webp"; im.convert("RGB").save(f"{d}/{f}", "WEBP", quality=90)
             meta.append({"f": f, "src": u, "pieces": len(ps)}); print("  +", fn, len(ps), flush=True)
             json.dump(meta, open(f"{d}/src.json", "w"), indent=0)

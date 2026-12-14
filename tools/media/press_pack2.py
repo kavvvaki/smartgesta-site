@@ -13,7 +13,8 @@ CAT = os.environ.get("CAT", "phones"); USE_CLIP = os.environ.get("CLIP", "1") ==
 def device_ok(fr):
     if not USE_CLIP: return True
     from clipcheck import is_device
-    return is_device(fr, CAT, thr=float(os.environ.get("CLIP_THR", "0.7")))[0]
+    ok, sc, best = is_device(fr, CAT, thr=float(os.environ.get("CLIP_THR", "0.7")))
+    return ok and not best.startswith("several")     # групповые снимки (ряд из 3+ аппаратов) не берём: нужен один аппарат целиком
 from PIL import Image
 site, roots = sys.argv[1], sys.argv[2:]
 F = int(os.environ.get("F", "800")); PER = 10; TH = float(os.environ.get("BG_TH", "9"))
@@ -70,6 +71,12 @@ def ai_alpha(a):
     m = m.resize((W0, H0), Image.LANCZOS)
     al = np.array(m)
     al = np.where(al < 12, 0, al).astype(np.uint8)
+    # дырки внутри устройства (тёмный экран, блики) не трогаем: прозрачным остаётся только фон, связанный с краем кадра
+    bgm = (al < 128).astype(np.uint8)
+    n, lab = cv2.connectedComponents(bgm, connectivity=4)
+    edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    holes = (bgm > 0) & ~np.isin(lab, list(edge))
+    al[holes] = 255
     if (al > 128).mean() < 0.01: return None
     out = a.copy(); out[..., 3] = al
     return out
@@ -87,21 +94,46 @@ def pieces(a):
     for area, i in sorted(comps, key=lambda c: st[c[1], cv2.CC_STAT_LEFT]):
         if area < big * 0.22: continue
         x, y, w, h = st[i, 0], st[i, 1], st[i, 2], st[i, 3]
-        mx, my = max(3, W * 0.015), max(3, H * 0.015)
-        if x <= mx or y <= my or x + w >= W - mx or y + h >= H - my:   # упирается в край (или почти) — крупный план/кусок
-            continue
+        cm0 = (lab[y:y + h, x:x + w] == i) & (a[y:y + h, x:x + w, 3] > 128)
+        cut_edge = False      # касается края кадра и срезан по нему ровной линией — это кусок, а не устройство целиком
+        if y <= 1 and cm0[0].mean() > 0.3: cut_edge = True
+        if y + h >= H - 1 and cm0[-1].mean() > 0.3: cut_edge = True
+        if x <= 1 and cm0[:, 0].mean() > 0.3: cut_edge = True
+        if x + w >= W - 1 and cm0[:, -1].mean() > 0.3: cut_edge = True
+        # край кадра сам по себе не беда (снимок впритык), решает проверка углов ниже
         cm = (lab[y:y + h, x:x + w] == i) & (a[y:y + h, x:x + w, 3] > 200)
         if max(cm[0].mean(), cm[-1].mean(), cm[:, 0].mean(), cm[:, -1].mean()) > 0.95:   # срез ровной линией — кусок устройства
             continue
         al = a[y:y + h, x:x + w, 3]
         k = max(2, int(min(w, h) * 0.025))
         corners = [al[:k, :k], al[:k, -k:], al[-k:, :k], al[-k:, -k:]]
-        if sum(c.mean() < 60 for c in corners) < 3:      # у целого устройства углы скруглены и прозрачны; иначе это фон или срез
+        if sum(c.mean() < 60 for c in corners) < 4:      # у целого устройства углы скруглены и прозрачны; иначе это фон или срез
             continue
         sub = a[y:y + h, x:x + w].copy()
         keep = (lab[y:y + h, x:x + w] == i)
         keep = cv2.dilate(keep.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
         sub[..., 3] = np.where(keep, sub[..., 3], 0)
+        # «съеденные» места светлого корпуса: внутри выпуклой оболочки устройства всё, что отличается от фона, — корпус
+        al2 = sub[..., 3]; solid = (al2 > 128).astype(np.uint8)
+        cs_, _ = cv2.findContours(solid, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+        if cs_:
+            hull = np.zeros_like(solid)
+            for c_ in cs_:
+                if cv2.contourArea(c_) > solid.sum() * 0.05: cv2.fillConvexPoly(hull, cv2.convexHull(c_), 1)
+            hull = cv2.erode(hull, np.ones((5, 5), np.uint8)) > 0
+            bgpx = a[..., :3][a[..., 3] == 0]
+            bgc = np.median(bgpx.reshape(-1, 3), axis=0) if len(bgpx) else np.array([255, 255, 255])
+            diff = np.abs(sub[..., :3].astype(np.int16) - bgc.astype(np.int16)).max(axis=2)
+            fill = hull & (al2 < 230) & (diff > 6)
+            fr_ = fill.sum() / max(1, solid.sum())
+            if os.environ.get("DBG"): print("  fill", round(fr_, 3), sub.shape[:2])
+            sub[..., 3] = np.where(fill, 255, al2)
+            semi = hull & (sub[..., 3] > 20) & (sub[..., 3] < 215)
+            sr = semi.sum() / max(1, solid.sum())
+            if os.environ.get("DBG"): print("  semi", round(sr, 4), sub.shape[:2])
+            hole = (hull & (sub[..., 3] <= 20)).sum() / max(1, solid.sum())
+            if os.environ.get("DBG"): print("  hole", round(hole, 4))
+            if sr > 0.012 or hole > float(os.environ.get("HOLE", "0.03")): continue          # полупрозрачные пятна внутри устройства = недорезанный фон или «съеденный» корпус
         res.append(sub)
     return res
 
@@ -118,8 +150,8 @@ def photo(path):
 def sig(im):
     return np.array(im.resize((24, 24))).astype(np.int16)
 
-def dup(s, sigs):
-    return any(np.abs(s - o).mean() < 2.5 for o in sigs)
+def dup(s, sigs, thr=None):
+    return any(np.abs(s - o).mean() < (thr or 2.5) for o in sigs)
 
 def hexof(fr):
     a = np.array(fr.resize((120, 120)))
@@ -130,6 +162,14 @@ def hexof(fr):
     if not len(mid): mid = p
     return "#%02x%02x%02x" % tuple(int(x) for x in mid.mean(axis=0))
 
+def srcid(srcs, i):
+    """Короткая запись об источнике кадра: [кто, ссылка, автор, лицензия]; повторы схлопываются."""
+    u = i.get("src", "")
+    who = ("Wikimedia Commons" if "wikimedia" in u else "Apple Newsroom" if "/newsroom/" in u else
+           "Apple Store" if "storeimages" in u else "Apple" if "apple.com" in u else (i.get("who") or u.split("/")[2] if "//" in u else u))
+    rec = [who, u, i.get("author", ""), i.get("lic", "© производитель, пресс-материалы" if "Apple" in who else "")]
+    if rec not in srcs: srcs.append(rec)
+    return srcs.index(rec)
 MERGED = json.load(open(os.environ["MERGED"])) if os.environ.get("MERGED") else {}
 ONLY = set(os.environ.get("ONLY", "").split()) - {""}
 out = {}
@@ -142,7 +182,7 @@ for root in roots:
         k = MERGED.get(k0, k0)
         if k in done or (ONLY and k not in ONLY): continue
         if not v.get("found") or not v.get("colors"): continue
-        frames, cs, g, sigs = [], {}, [], []   # sigs общие на модель: один и тот же кадр не повторяется
+        frames, cs, g, sigs, srcs, fs = [], {}, [], [], [], []   # sigs общие на модель: один и тот же кадр не повторяется
         for c, x in v["colors"].items():
             if x.get("press"): continue
             idx, hexsrc = [], None
@@ -157,12 +197,13 @@ for root in roots:
                 for sub in ps:
                     fr = square(sub); s = sig(fr)
                     if dup(s, sigs) or not device_ok(fr): continue
-                    sigs.append(s); frames.append(fr); idx.append(len(frames) - 1)
+                    sigs.append(s); frames.append(fr); idx.append(len(frames) - 1); fs.append(srcid(srcs, i))
                     if hexsrc is None and len(ps) >= 1 and sub is ps[-1]: hexsrc = fr
             if idx:
                 cs[c] = {"i": idx, "h": hexof(hexsrc or frames[idx[-1]]), "n": x.get("name", c)}
         for c, x in v["colors"].items():
             if not x.get("press"): continue
+            nc = 0
             for i in x["imgs"]:          # пресс-фото: тоже только вырезанное устройство целиком, сцены и фоны отбрасываются
                 try: a = cut(to_rgba(f"{root}/{i['f']}"))
                 except Exception: continue
@@ -170,15 +211,17 @@ for root in roots:
                 for sub in pieces(a):
                     if sub.shape[0] * sub.shape[1] < 160 * 160: continue
                     fr = square(sub); s_ = sig(fr)
-                    if dup(s_, sigs) or not device_ok(fr): continue
-                    sigs.append(s_); frames.append(fr); g.append(len(frames) - 1)
+                    com = "wikimedia" in i.get("src", "")
+                    if com and nc >= 4: continue
+                    if dup(s_, sigs, 6 if com else None) or not device_ok(fr): continue
+                    sigs.append(s_); frames.append(fr); g.append(len(frames) - 1); fs.append(srcid(srcs, i)); nc += com
         if not frames: continue
         ns = (len(frames) + PER - 1) // PER
         for si in range(ns):
             part = frames[si * PER:(si + 1) * PER]; st = Image.new("RGBA", (F * len(part), F), (0, 0, 0, 0))
             for j, fr in enumerate(part): st.paste(fr, (j * F, 0))
             st.save(f"{site}/data/press/{k}-{si}.webp", "WEBP", quality=82, method=4)
-        out[k] = {"b": v.get("brand", ""), "p": v.get("page", ""), "f": F, "per": PER, "s": ns, "c": cs, "g": g}
+        out[k] = {"b": v.get("brand", ""), "p": v.get("page", ""), "f": F, "per": PER, "s": ns, "c": cs, "g": g, "src": srcs, "fs": fs}
         done.add(k)
         print(k, v.get("name"), {c: len(x["i"]) for c, x in cs.items()}, "press:", len(g), flush=True)
 raw = json.dumps(out, separators=(",", ":")).encode()
