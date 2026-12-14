@@ -9,3 +9,5 @@ out/
 *.dump
 web/prototype/v2/data/
 web/prototype/v3/data/
+web/prototype/v5/data.old/
+web/prototype/v5/data.new/
