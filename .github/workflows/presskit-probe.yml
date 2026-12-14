@@ -10,14 +10,11 @@ jobs:
           mkdir out && cd out
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36 SmartgestaPressBot"
           get(){ curl -sL --max-time 40 -A "$UA" -o "$1" -w "%{http_code} $1 %{size_download}\n" "$2" >> codes.txt || echo "ERR $1" >> codes.txt; }
-          get ap_refurb.html "https://www.apple.com/shop/refurbished/iphone"
-          get ap_compare.html "https://www.apple.com/iphone/compare/"
-          get ap_16.html "https://www.apple.com/shop/buy-iphone/iphone-16"
-          get ap_16pro.html "https://www.apple.com/shop/buy-iphone/iphone-16-pro"
-          get ap_15.html "https://www.apple.com/shop/buy-iphone/iphone-15"
-          get ap_nr15.html "https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/"
-          get ap_nr13.html "https://www.apple.com/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before/"
-          get ap_sup.html "https://support.apple.com/en-us/111831"
+          get sp_18pro.html "https://www.apple.com/iphone-18-pro/specs/"
+          get sp_duo.html "https://www.apple.com/iphone-duo/specs/"
+          get sp_17.html "https://www.apple.com/iphone-17/specs/"
+          get sp_air.html "https://www.apple.com/iphone-air/specs/"
+          get sp_17e.html "https://www.apple.com/iphone-17e/specs/"
           cat codes.txt
           git init -q -b presskit-probe && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm probe && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-probe
