@@ -8,6 +8,12 @@
 Запуск: python tools/media/press_pack2.py SITE ROOT1 [ROOT2 ...]  (первый корень с моделью побеждает; MERGED=json со слияниями id)"""
 import base64, glob, gzip, json, os, sys
 import cv2, numpy as np
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+CAT = os.environ.get("CAT", "phones"); USE_CLIP = os.environ.get("CLIP", "1") == "1"
+def device_ok(fr):
+    if not USE_CLIP: return True
+    from clipcheck import is_device
+    return is_device(fr, CAT, thr=float(os.environ.get("CLIP_THR", "0.7")))[0]
 from PIL import Image
 site, roots = sys.argv[1], sys.argv[2:]
 F = int(os.environ.get("F", "800")); PER = 10; TH = float(os.environ.get("BG_TH", "9"))
@@ -48,20 +54,24 @@ def cut(a):
     rgb = a[..., :3].astype(np.int16)
     border = np.concatenate([rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]])
     bg = np.median(border, axis=0)
-    if np.mean(np.abs(border - bg).max(axis=1) < 12) < 0.85:
-        return None                      # края не однородные — это фото со сценой
-    d = np.abs(rgb - bg).max(axis=2).astype(np.float32)
-    near = (d <= TH).astype(np.uint8)
-    n, lab = cv2.connectedComponents(near, connectivity=4)
-    edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
-    region = np.isin(lab, list(edge)) & (near > 0)
-    # мягкий край: в полосе 2px вокруг области фона альфа по расстоянию до цвета фона
-    alpha = np.full((H, W), 255, np.float32)
-    alpha[region] = 0
-    ring = cv2.dilate(region.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
-    ring &= ~region
-    alpha[ring] = np.clip((d[ring] - 1) * 255 / (TH * 2.2), 0, 255)
-    out = a.copy(); out[..., 3] = alpha.astype(np.uint8)
+    if np.mean(np.abs(border - bg).max(axis=1) < 14) < 0.85:
+        return None                      # края не однородные — это сцена/фото с окружением, такие кадры не берём
+    return ai_alpha(a)
+
+_SESS = None
+def ai_alpha(a):
+    """Фон убирает нейросеть ISNet (rembg, локально, бесплатно): аккуратные края у белых/серебристых корпусов, без полос и «съеденных» кусков."""
+    global _SESS
+    from rembg import new_session, remove
+    if _SESS is None: _SESS = new_session(os.environ.get("REMBG_MODEL", "isnet-general-use"))
+    im = Image.fromarray(a[..., :3]); W0, H0 = im.size
+    sc = min(1.0, 1600 / max(W0, H0)); small = im.resize((int(W0 * sc), int(H0 * sc)), Image.LANCZOS) if sc < 1 else im
+    m = remove(small, session=_SESS, only_mask=True, post_process_mask=False)
+    m = m.resize((W0, H0), Image.LANCZOS)
+    al = np.array(m)
+    al = np.where(al < 12, 0, al).astype(np.uint8)
+    if (al > 128).mean() < 0.01: return None
+    out = a.copy(); out[..., 3] = al
     return out
 
 def pieces(a):
@@ -146,7 +156,7 @@ for root in roots:
                 if (i.get("angle") or "main") == "main" and len(ps) == 2: ps = ps[::-1]   # Apple: сперва экран, потом спинка
                 for sub in ps:
                     fr = square(sub); s = sig(fr)
-                    if dup(s, sigs): continue
+                    if dup(s, sigs) or not device_ok(fr): continue
                     sigs.append(s); frames.append(fr); idx.append(len(frames) - 1)
                     if hexsrc is None and len(ps) >= 1 and sub is ps[-1]: hexsrc = fr
             if idx:
@@ -160,7 +170,7 @@ for root in roots:
                 for sub in pieces(a):
                     if sub.shape[0] * sub.shape[1] < 160 * 160: continue
                     fr = square(sub); s_ = sig(fr)
-                    if dup(s_, sigs): continue
+                    if dup(s_, sigs) or not device_ok(fr): continue
                     sigs.append(s_); frames.append(fr); g.append(len(frames) - 1)
         if not frames: continue
         ns = (len(frames) + PER - 1) // PER

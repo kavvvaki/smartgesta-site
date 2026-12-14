@@ -23,7 +23,7 @@ def get(u, t=60):
             with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=t) as r: return r.read()
         except Exception as e:
             if i == 2: raise
-            time.sleep(3)
+            time.sleep(8 * (i + 1))
 
 def cands(page):
     """Ссылки на изображения из HTML и CSS страницы."""
