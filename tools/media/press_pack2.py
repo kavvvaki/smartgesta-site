@@ -127,6 +127,7 @@ def pieces(a):
         corners = [al[:k, :k], al[:k, -k:], al[-k:, :k], al[-k:, -k:]]
         if sum(c.mean() < 60 for c in corners) < 4:      # у целого устройства углы скруглены и прозрачны; иначе это фон или срез
             continue
+        sol = 0.0
         cnts, _ = cv2.findContours(cm0.astype(np.uint8), cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
         if cnts:
             c_ = max(cnts, key=cv2.contourArea); ha = cv2.contourArea(cv2.convexHull(c_))
@@ -153,6 +154,13 @@ def pieces(a):
             fr_ = fill.sum() / max(1, solid.sum())
             if os.environ.get("DBG"): print("  fill", round(fr_, 3), sub.shape[:2])
             sub[..., 3] = np.where(fill, 255, al2)
+            # телефон выпуклый: если силуэт цельный (один аппарат), всё внутри оболочки — корпус/экран, ничего не «съедаем»
+            if sol > 0.93 and not FOLD:
+                kk = max(5, int(min(sub.shape[:2]) * 0.012)) | 1
+                core = cv2.erode(hull.astype(np.uint8), np.ones((kk, kk), np.uint8)) > 0
+                sub[..., 3] = np.where(core, 255, sub[..., 3])
+                outer = cv2.dilate(hull.astype(np.uint8), np.ones((7, 7), np.uint8)) > 0
+                sub[..., 3] = np.where(outer, sub[..., 3], 0)          # тени и «призраки» вне силуэта убираем
             semi = hull & (sub[..., 3] > 20) & (sub[..., 3] < 215)
             sr = semi.sum() / max(1, solid.sum())
             if os.environ.get("DBG"): print("  semi", round(sr, 4), sub.shape[:2])
