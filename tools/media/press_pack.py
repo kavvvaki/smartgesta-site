@@ -54,8 +54,8 @@ for root in roots:
                 try:
                     fr = frame(f"{root}/{i['f']}")
                     if fr is not None:
-                        sig = list(fr.convert("L").resize((24, 24)).getdata()) if not hasattr(fr, "get_flattened_data") else list(fr.convert("L").resize((24, 24)).get_flattened_data())
-                        if any(sum(abs(a - b) for a, b in zip(sig, o)) / 576 < 6 for o in sigs): continue   # тот же кадр в другом размере
+                        sig = list(fr.convert("RGB").resize((16, 16)).getdata()) if not hasattr(fr, "get_flattened_data") else list(fr.convert("RGB").resize((16, 16)).get_flattened_data())
+                        if any(sum(abs(x - y) for a, b in zip(sig, o) for x, y in zip(a, b)) / 768 < 5 for o in sigs): continue   # тот же кадр в другом размере
                         sigs.append(sig); frames.append(fr); idx.append(len(frames) - 1)
                 except Exception: pass
             if idx:

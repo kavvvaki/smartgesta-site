@@ -8,7 +8,9 @@ const detectLang=()=>{try{for(const l of (navigator.languages||[navigator.langua
 let M=null, S=null, lang=store.get('sg-lang',detectLang());
 let cmp=store.get('sg-cmp2',[]), saved=store.get('sg-saved',[]);
 const CAT={}, DET={};
-let VIDS={},OWN={};  /* OWN — фото, загруженные владельцем в режиме редактора (этот браузер) */
+let VIDS={},OWN={},REL={};
+const TIER=n=>{n=' '+String(n).toLowerCase()+' ';return /ultra|pro max|duo|fold/.test(n)?6:/ pro\+? /.test(n)?5:/ plus | air |\+ /.test(n)?4:/ fe | lite | mini |e /.test(n)?2:3};
+const relk=r=>(REL[r[0]]||((r[3]||r[4]||0)*100+6));  /* OWN — фото, загруженные владельцем в режиме редактора (этот браузер) */
 const YEAR=new Date().getFullYear();  /* «Новинка» — по текущему году, а не по зашитой константе */
 
 /* ---------- загрузка с прогрессом ---------- */
@@ -328,7 +330,7 @@ function intentLabel(I){
 }
 let F=null;
 function presetFromIntent(I){
-  F={cat:I.cat,brands:new Set(),rng:{},year:[I.year||null,null],facet:null,ok:true,sort:'photo',q:'',lim:48,view:'grid'};
+  F={cat:I.cat,brands:new Set(),rng:{},year:[I.year||null,null],facet:null,ok:true,sort:'new',q:'',lim:48,view:'grid'};
   for(const c of I.cons){F.rng[c.k]=F.rng[c.k]||[null,null];F.rng[c.k][c.op==='min'?0:1]=c.v}
   if(I.rest){const bi=M.brands.findIndex(b=>norm(b)===I.rest);if(bi>=0)F.brands.add(bi);else F.q=I.rest}
   if(F.rng.battery_mah||F.rng.weight_g)F.sort='spec:'+Object.keys(F.rng)[0];
@@ -541,7 +543,7 @@ async function catView(cat){
   const cm=catM(cat);if(!cm||!cm.models){return emptyCat(cat)}
   app.innerHTML=`<section class="load"><div class="in">Загружаем все ${fmtN(cm.models)} моделей категории…</div></section>`;
   const C=await getCat(cat);
-  if(!F||F.cat!==cat)F={cat,brands:new Set(),rng:{},year:[null,null],facet:null,ok:cm.ready>cm.models*0.5,sort:'photo',q:'',lim:48,view:'grid'};
+  if(!F||F.cat!==cat)F={cat,brands:new Set(),rng:{},year:[null,null],facet:null,ok:cm.ready>cm.models*0.5,sort:'new',q:'',lim:48,view:'grid'};
   const defs=M.specs[cat]||[],ndefs=C.nums.map(k=>defs.find(d=>d.key===k));
   const bc=new Map();C.rows.forEach(r=>bc.set(r[R.b],(bc.get(r[R.b])||0)+1));const brands=[...bc].sort((a,b)=>b[1]-a[1]);
   const fc=new Map();C.rows.forEach(r=>r[R.f]&&fc.set(r[R.f],(fc.get(r[R.f])||0)+1));
@@ -564,7 +566,7 @@ async function catView(cat){
    ${rngInfo.map(r=>`<div class="fb"><h4>${esc(sname(r.d))}${r.d.unit?`, ${esc(fmtVal(r.d,1).replace(/^1\s?/,''))}`:''}</h4><div class="mm"><input type="number" step="any" data-rk="${r.d.key}" data-i="0" placeholder="от ${esc(+r.lo.toFixed(2))}" value="${F.rng[r.d.key]?.[0]??''}" aria-label="${esc(sname(r.d))} от"><input type="number" step="any" data-rk="${r.d.key}" data-i="1" placeholder="до ${esc(+r.hi.toFixed(2))}" value="${F.rng[r.d.key]?.[1]??''}" aria-label="${esc(sname(r.d))} до"></div></div>`).join('')}
    <button class="btn" id="freset">Сбросить фильтры</button>
   </aside><div>
-   <div class="tb"><select id="fsort" aria-label="Сортировка"><option value="photo">Сначала с фото</option><option value="new">Сначала новые</option><option value="old">Сначала старые</option><option value="name">По названию</option>${rngInfo.map(r=>`<option value="spec:${r.d.key}">${esc(sname(r.d))}: ${LOWER.has(r.d.key)?'меньше':'больше'}</option>`).join('')}</select>
+   <div class="tb"><select id="fsort" aria-label="Сортировка"><option value="new">Сначала новые</option><option value="photo">Сначала с фото</option><option value="old">Сначала старые</option><option value="name">По названию</option>${rngInfo.map(r=>`<option value="spec:${r.d.key}">${esc(sname(r.d))}: ${LOWER.has(r.d.key)?'меньше':'больше'}</option>`).join('')}</select>
    <div class="seg"><button id="vg" class="${F.view==='grid'?'on':''}">Плитки</button><button id="vl" class="${F.view==='list'?'on':''}">Список</button></div><b id="fcnt"></b></div>
    <div class="bch8" id="bch8" aria-label="Бренды"></div>
    <div class="chips" id="factive" style="margin-bottom:14px"></div>
@@ -578,7 +580,7 @@ async function catView(cat){
     if(s.startsWith('spec:')){const k=s.slice(5),j=C.nums.indexOf(k),lo=LOWER.has(k);list.sort((a,b)=>{const x=a[R.N+j],y=b[R.N+j];if(x==null)return 1;if(y==null)return -1;return lo?x-y:y-x})}
     else if(s==='name')list.sort((a,b)=>(bname(a[R.b])+a[R.n]).localeCompare(bname(b[R.b])+b[R.n]));
     else if(s==='photo')list.sort((a,b)=>hasPh(b[R.id])-hasPh(a[R.id])||(b[R.y]||0)-(a[R.y]||0)||b[R.ok]-a[R.ok]||b[R.id]-a[R.id]);
-    else list.sort((a,b)=>s==='old'?(a[R.y]||9999)-(b[R.y]||9999):(b[R.y]||0)-(a[R.y]||0)||hasPh(b[R.id])-hasPh(a[R.id])||b[R.ok]-a[R.ok]||b[R.id]-a[R.id]);
+    else{const rk=r=>REL[r[R.id]]||((r[R.y]||0)*100+6);list.sort((a,b)=>s==='old'?rk(a)-rk(b):rk(b)-rk(a)||TIER(b[R.n])-TIER(a[R.n])||b[R.ok]-a[R.ok]||b[R.id]-a[R.id])}
     $('#fcnt').textContent=`${fmtN(list.length)} ${list.length===1?'модель':'моделей'}`;
     $('#fres').className=F.view==='list'?'rows':'mgrid';
     $('#fres').innerHTML=list.slice(0,F.lim).map(r=>mcard(cat,r,C)).join('')||`<div class="note">Ничего не подходит. Ослабь фильтры${F.ok?' или выключи «Только проверенные»':''}.</div>`;
@@ -766,14 +768,14 @@ async function brandView(bi){
   const rows=S.rows.filter(r=>r[2]===bi);
   const byCat=new Map();rows.forEach(r=>byCat.set(r[1],(byCat.get(r[1])||0)+1));
   const yrs=new Map();rows.forEach(r=>r[4]&&r[4]>=1990&&yrs.set(r[4],(yrs.get(r[4])||0)+1));const ys=[...yrs].sort((a,b)=>a[0]-b[0]);const ym=Math.max(1,...ys.map(x=>x[1]));
-  const newest=[...rows].filter(r=>r[5]).sort((a,b)=>(b[4]||0)-(a[4]||0)||b[0]-a[0]).slice(0,12);
+  const rkb=r=>REL[r[0]]||((r[4]||0)*100+6);const newest=[...rows].sort((a,b)=>rkb(b)-rkb(a)||TIER(b[3])-TIER(a[3])||b[0]-a[0]).slice(0,24);
   app.innerHTML=`<section class="hero" style="background:radial-gradient(120% 120% at 90% 0,hsl(${hue(b)} 60% 35% / .6),var(--navy) 60%,#05071c)"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / Бренды / ${esc(b)}</div>
   <div class="chead"><div><h1>${esc(b)}</h1><p style="color:#dfe3ff;margin:0">${fmtN(rows.length)} моделей в ${byCat.size} ${byCat.size===1?'категории':'категориях'}${ys.length?` · ${ys[0][0]}–${ys[ys.length-1][0]}`:''}</p></div>
   ${ys.length>2?`<div><div style="font-size:13px;color:#aeb5e6;margin-bottom:6px">Выпуск моделей по годам</div><div class="yh">${ys.map(([y,n])=>`<button style="height:${Math.max(2,n/ym*100)}%" title="${y}: ${n}" aria-label="${y}: ${n}"></button>`).join('')}</div><div class="yhl"><span>${ys[0][0]}</span><span>${ys[ys.length-1][0]}</span></div></div>`:''}</div></div></section>
   <div class="in"><section class="sec"><h2>Экосистема ${esc(b)}</h2><p class="lead">Все виды техники бренда в одном месте.</p>
   <div class="brandh">${[...byCat].sort((a,b)=>b[1]-a[1]).map(([ci,n])=>{const c=S.cats[ci];return `<a class="task" href="#c-${c}" data-bf="${c}"><b>${esc(cname(c))}</b><span>${fmtN(n)} моделей</span></a>`}).join('')}</div></section>
   ${newest.length?`<section class="sec"><h2>Новые модели</h2><div class="mgrid" id="bnew"></div></section>`:''}</div>`;
-  app.querySelectorAll('[data-bf]').forEach(a=>a.onclick=()=>{F={cat:a.dataset.bf,brands:new Set([bi]),rng:{},year:[null,null],facet:null,ok:false,sort:'photo',q:'',lim:48,view:'grid'}});
+  app.querySelectorAll('[data-bf]').forEach(a=>a.onclick=()=>{F={cat:a.dataset.bf,brands:new Set([bi]),rng:{},year:[null,null],facet:null,ok:false,sort:'new',q:'',lim:48,view:'grid'}});
   if(newest.length){const cats=[...new Set(newest.map(r=>S.cats[r[1]]))];await Promise.all(cats.map(getCat));
     $('#bnew').innerHTML=newest.map(r=>{const c=S.cats[r[1]],C=CAT[c],row=C.rows.find(x=>x[R.id]===r[0]);return row?mcard(c,row,C):''}).join('')}
 }
@@ -1051,7 +1053,7 @@ async function edOpen(cat,id){let list=await ownGet(id);const box=document.creat
  render()}
 
 (async()=>{
-  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));[VIDS,PRESS]=await Promise.all([getJSON('data/videos.json').catch(()=>({})),getJSON('data/press.json').catch(()=>({}))]);}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
+  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));[VIDS,PRESS,REL]=await Promise.all([getJSON('data/videos.json').catch(()=>({})),getJSON('data/press.json').catch(()=>({})),getJSON('data/rel.json').catch(()=>({}))]);}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
   initLang();initMode();upd();try{OWN=await ownLoad()}catch(e){}route();window.addEventListener('hashchange',route);
   setTimeout(()=>getSearch(),2500);
 })();
