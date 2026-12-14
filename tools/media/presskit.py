@@ -22,13 +22,15 @@ def save(url, path):
         except Exception: continue
     return None
 def slugs(s):
-    v = [s, re.sub(r"-(\d)", r"\1", s), re.sub(r"(fold|flip|watch)-(\d)", r"\1\2", s)]
+    b = re.sub(r"-(20\d\d)$", "", s)
+    v = [b, re.sub(r"-(\d)", r"\1", b), re.sub(r"(fold|flip|watch)-(\d)", r"\1\2", b), b + "-5g", re.sub(r"-(\d+)mm$", "", b),
+         b.replace("-plus", "-plus-5g"), re.sub(r"-4g$", "", b)]
     return list(dict.fromkeys(v))
 man = json.load(open(f"{out}/manifest.json")) if os.path.exists(f"{out}/manifest.json") else {}
 done = 0
 for w in want:
     if done >= LIM: break
-    if str(w["id"]) in man: continue
+    if man.get(str(w["id"]), {}).get("found"): continue
     page = None
     for s in slugs(w["slug"]):
         for reg in ("us", "uk", "in", "ae", "de"):
