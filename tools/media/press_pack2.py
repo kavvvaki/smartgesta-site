@@ -98,6 +98,18 @@ def ai_alpha(a):
     out = a.copy(); out[..., 3] = al
     return out
 
+def flat_cut(al):
+    """True, если какая-то сторона силуэта срезана прямой линией (кусок, а не аппарат целиком)."""
+    ys, xs = np.where(al > 20)
+    if not len(ys): return True
+    al = al[ys.min():ys.max() + 1, xs.min():xs.max() + 1]; H, W = al.shape
+    res = []
+    for side in (al, al[::-1], al.T, al.T[::-1]):
+        L = side.shape[1]; d = max(2, int(side.shape[0] * 0.03))
+        e = (side[0] >= 200).sum(); i = (side[d] >= 200).sum()
+        res.append(round(e / max(1, i), 3) if i > 0.3 * L else 0)
+    return max(res) > 0.95, res
+
 FOLD = False
 def pieces(a):
     """Разрезать на отдельные устройства. Возвращает список RGBA-кадров (каждый — целиком в кадре)."""
@@ -119,8 +131,10 @@ def pieces(a):
         if x <= 1 and cm0[:, 0].mean() > 0.3: cut_edge = True
         if x + w >= W - 1 and cm0[:, -1].mean() > 0.3: cut_edge = True
         # край кадра сам по себе не беда (снимок впритык), решает проверка углов ниже
+        slim = min(w, h) / max(w, h) < 0.3                 # вид сбоку/сверху: у плоских граней углы почти прямые
+        inside = x > 1 and y > 1 and x + w < W - 1 and y + h < H - 1
         cm = (lab[y:y + h, x:x + w] == i) & (a[y:y + h, x:x + w, 3] > 200)
-        if max(cm[0].mean(), cm[-1].mean(), cm[:, 0].mean(), cm[:, -1].mean()) > 0.95:   # срез ровной линией — кусок устройства
+        if not (slim and inside) and max(cm[0].mean(), cm[-1].mean(), cm[:, 0].mean(), cm[:, -1].mean()) > 0.95:   # срез ровной линией — кусок устройства
             continue
         al = a[y:y + h, x:x + w, 3]
         k = max(2, int(min(w, h) * 0.025))
@@ -141,6 +155,8 @@ def pieces(a):
         keep = (lab[y:y + h, x:x + w] == i)
         keep = cv2.dilate(keep.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
         sub[..., 3] = np.where(keep, sub[..., 3], 0)
+        if not slim and flat_cut(sub[..., 3])[0]: continue                 # срезан прямой линией (кадр магазина обрезан) — не целиком
+        if not FOLD and w > h * 1.15: continue                              # телефон «лёжа» — почти всегда обрезанный баннер
         a3 = sub[..., 3]; vis = a3 > 20
         if ((vis & (a3 < 230)).sum() / max(1, vis.sum())) > 0.05: continue     # растушёвка/полупрозрачный край — это кусок, а не аппарат целиком
         # «съеденные» места светлого корпуса: внутри выпуклой оболочки устройства всё, что отличается от фона, — корпус
