@@ -14,7 +14,8 @@ POS = {
 }
 NEG = ["a phone case", "a leather wallet", "a speech bubble with text", "a screenshot of an app interface", "a credit card", "a wireless charger",
        "a lanyard or strap", "a close-up of a camera lens", "a word written in text", "a red circle icon", "a photo of a person", "an empty rounded rectangle",
-       "a calendar", "a landscape photo", "a keyboard", "a game screenshot", "a cable"]
+       "a calendar", "a landscape photo", "a keyboard", "a game screenshot", "a cable",
+       "a smartphone attached to a round magsafe charger with a cable", "four smartphones standing in a row"]
 
 def _load():
     global _M
@@ -58,3 +59,17 @@ def view_rank(img):
         v = m.encode_image(pre(bg.convert("RGB")).unsqueeze(0)); v /= v.norm(dim=-1, keepdim=True)
         p = (100 * v @ cache["_views"].T).softmax(dim=-1)[0].numpy()
     return int(p.argmax())
+
+COUNT = ["one smartphone", "two smartphones, front and back", "three or more smartphones in a row in different colors"]
+def many(img):
+    """True, если на кадре ряд из 3+ аппаратов (линейка цветов) — такой кадр не относится к одному цвету."""
+    m, pre, tok, torch, cache = _load()
+    if "_cnt" not in cache:
+        with torch.no_grad():
+            t = m.encode_text(tok(COUNT)); t /= t.norm(dim=-1, keepdim=True)
+        cache["_cnt"] = t
+    im = img.convert("RGBA"); bg = Image.new("RGBA", im.size, (235, 235, 238, 255)); bg.alpha_composite(im)
+    with torch.no_grad():
+        v = m.encode_image(pre(bg.convert("RGB")).unsqueeze(0)); v /= v.norm(dim=-1, keepdim=True)
+        p = (100 * v @ cache["_cnt"].T).softmax(dim=-1)[0].numpy()
+    return int(p.argmax()) == 2

@@ -14,7 +14,8 @@ def device_ok(fr):
     if not USE_CLIP: return True
     from clipcheck import is_device
     ok, sc, best = is_device(fr, CAT, thr=float(os.environ.get("CLIP_THR", "0.7")))
-    return ok and not best.startswith("several")     # групповые снимки (ряд из 3+ аппаратов) не берём: нужен один аппарат целиком
+    from clipcheck import many
+    return ok and not best.startswith(("several", "four")) and not many(fr)     # групповые снимки (ряд из 3+ аппаратов) не берём: нужен один аппарат целиком
 from PIL import Image
 site, roots = sys.argv[1], sys.argv[2:]
 F = int(os.environ.get("F", "800")); PER = 10; TH = float(os.environ.get("BG_TH", "9"))
@@ -32,7 +33,8 @@ def cut(a):
         sub = a[y0:y1 + 1, x0:x1 + 1]
         bd = np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]])
         bd = bd[bd[:, 3] > 250][:, :3].astype(np.int16)
-        if len(bd) and np.mean(np.abs(bd - np.median(bd, axis=0)).max(axis=1) < 12) > 0.85:
+        plate = min(sub[0, 0, 3], sub[0, -1, 3], sub[-1, 0, 3], sub[-1, -1, 3]) > 250     # у подложки углы прямые и непрозрачные, у телефона — скруглены
+        if plate and len(bd) and np.mean(np.abs(bd - np.median(bd, axis=0)).max(axis=1) < 12) > 0.85:
             # непрозрачная подложка (Apple: светлый прямоугольник на прозрачном холсте) — кладём на её цвет и режем как обычно
             a = sub[..., :3]
             a = np.dstack([a, np.full(a.shape[:2], 255, np.uint8)])
