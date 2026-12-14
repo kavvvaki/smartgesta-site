@@ -660,7 +660,7 @@ async function modelView(cat,id){
    ${line.length>1?`<div class="gennav">${prev?`<a href="${href(cat,prev[R.id])}">‹ ${esc(prev[R.n])}</a>`:'<span></span>'}<span>${li+1} из ${line.length} в линейке</span>${next?`<a href="${href(cat,next[R.id])}">${esc(next[R.n])} ›</a>`:'<span></span>'}</div>`:''}
    ${big.length?`<div class="big4">${big.map(x=>`<div><small>${esc(sname(x.d))}</small><b>${esc(fmtVal(x.d,x.v))}</b><small>${esc(word(x,true))} ${gen(cat)} ${eraL}</small><div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(3,x.p)}%"></i></div></div>`).join('')}</div>`:''}
    ${vu.length>1?`<div class="vchips">${vu.slice(0,6).map(v=>`<span>${esc(v)}</span>`).join('')}${D.nv>6?`<span>ещё ${D.nv-6}</span>`:''}</div>`:''}
-   <div class="chips">${row[R.ok]?`<button class="btn c" data-cmp="${cat}|${id}">${inC?'✓ В сравнении':'+ Сравнить'}</button>`:''}${prev&&row[R.ok]&&prev[R.ok]?`<button class="btn ghost" id="vsprev">Сравнить с ${esc(prev[R.n])}</button>`:''}<button class="btn ghost${inS?' on':''}" data-save="${cat}|${id}">♥ В мой список</button><button class="btn p" id="price8">◈ Цены</button><button class="btn ghost" id="watch">Следить за ценой · Pro</button></div>
+   <div class="chips">${row[R.ok]?`<button class="btn c" data-cmp="${cat}|${id}">${inC?'✓ В сравнении':'+ Сравнить'}</button>`:''}${prev&&row[R.ok]&&prev[R.ok]?`<button class="btn ghost" id="vsprev">Сравнить с ${esc(prev[R.n])}</button>`:''}<button class="btn ghost${inS?' on':''}" data-save="${cat}|${id}">♥ В мой список</button><button class="btn p" id="price8">◈ Цены</button><button class="btn ghost" id="watch">🔔 Следить за ценой</button></div>
   </div></div></div></section>
   <nav class="subnav" aria-label="Разделы паспорта"><div class="in"><a href="#" data-go="ov">Обзор</a>${prev&&row[R.ok]&&prev[R.ok]?'<a href="#" data-go="nw">Что нового</a>':''}<a href="#" data-go="sp">Характеристики</a>${line.length>=3?'<a href="#" data-go="ln">Линейка</a>':''}${riv.length?'<a href="#" data-go="rv">Соперники</a>':''}<a href="#" data-go="buy">Где купить</a><a href="#" data-go="src">Источники</a></div></nav>
   <div class="in">
@@ -677,10 +677,10 @@ async function modelView(cat,id){
   </div>`;
   const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)&&!['manufacturer','country','brand'].includes(d.key)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
   document.querySelectorAll('[data-col]').forEach(b=>b.addEventListener('click',async()=>{PCOL[id]=b.dataset.col;document.querySelectorAll('[data-col]').forEach(x=>x.classList.toggle('on',x===b));const im=await fullSrcs(id);showroom(cat,id,brand,row[R.n],im,{specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile,photos:1})}));
-  document.getElementById('price8')?.addEventListener('click',()=>priceSheet(cat,id,brand+' '+row[R.n],vu,imgs[0]));setTimeout(()=>geoHint(),2500);
+  document.getElementById('price8')?.addEventListener('click',()=>document.getElementById('buy')?.scrollIntoView({behavior:'smooth'}));setTimeout(()=>geoHint(),2500);
   showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});buyUI(id,brand,row[R.n]);if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
-  $('#watch')&&($('#watch').disabled=true,$('#watch').title='Скоро: уведомления появятся вместе с магазинами');
+  watchBtn(id,brand+' '+row[R.n]);
   const vp=$('#vsprev');if(vp)vp.onclick=()=>{cmp=[{cat,id:prev[R.id],name:prev[R.n],brand},{cat,id,name:row[R.n],brand}];upd();location.hash='#compare'};
 }
 const CUTM={63044:'rtx50',18228:'iphone17pro',64613:'tourbillon',3051:'temerario',5358:'cybertruck',1628:'sf90',38969:'s26',18214:'iphone',63013:'rtx',46898:'watchultra3',48032:'mbp',48017:'mba',5360:'tesla',4604:'polestar',5470:'lc',6566:'s1000rr',6506:'gs'};
@@ -693,28 +693,35 @@ function posterHTML(brand,name,cat,P){const W=P.w;return `<div class="poster5" s
 let PRICES=null,RATES=null;
 const CTRY={KZ:'Казахстан',RU:'Россия',US:'США',GB:'Великобритания',DE:'Германия',FR:'Франция',IT:'Италия',ES:'Испания',NL:'Нидерланды',BE:'Бельгия',AT:'Австрия',CH:'Швейцария',SE:'Швеция',PL:'Польша',IE:'Ирландия',PT:'Португалия',DK:'Дания',NO:'Норвегия',FI:'Финляндия',CZ:'Чехия',TR:'Турция',AE:'ОАЭ',SA:'Саудовская Аравия',IN:'Индия',JP:'Япония',KR:'Южная Корея',SG:'Сингапур',AU:'Австралия',NZ:'Новая Зеландия',HK:'Гонконг',TW:'Тайвань',MY:'Малайзия',TH:'Таиланд',MX:'Мексика',BR:'Бразилия',CL:'Чили',CA:'Канада',CN:'Китай'};
 const TZC={'Asia/Almaty':'KZ','Asia/Qostanay':'KZ','Asia/Aqtobe':'KZ','Asia/Aqtau':'KZ','Asia/Oral':'KZ','Asia/Atyrau':'KZ','Asia/Qyzylorda':'KZ','Europe/Moscow':'RU','Asia/Yekaterinburg':'RU','Asia/Novosibirsk':'RU','Asia/Vladivostok':'RU','Europe/London':'GB','Europe/Berlin':'DE','Europe/Paris':'FR','Asia/Kolkata':'IN','Asia/Tokyo':'JP','Asia/Seoul':'KR','Asia/Dubai':'AE','Asia/Singapore':'SG','Australia/Sydney':'AU','Europe/Istanbul':'TR','Europe/Warsaw':'PL','Europe/Madrid':'ES','Europe/Rome':'IT','Europe/Amsterdam':'NL'};
-function myCountry(){try{const v=localStorage.getItem('sg-cc');if(v)return v}catch(e){}const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';if(TZC[tz])return TZC[tz];if(tz.startsWith('America/'))return'US';const l=(navigator.language||'').split('-')[1];return l&&CTRY[l]?l:'US'}
+function myCountry(){if(typeof geo!=='undefined'&&geo.c)return geo.c;try{const v=localStorage.getItem('sg-cc');if(v)return v}catch(e){}const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';if(TZC[tz])return TZC[tz];if(tz.startsWith('America/'))return'US';const l=(navigator.language||'').split('-')[1];return l&&CTRY[l]?l:'US'}
 const CURC={KZ:'KZT',RU:'RUB',US:'USD',GB:'GBP',IN:'INR',JP:'JPY',KR:'KRW',AE:'AED',SA:'SAR',SG:'SGD',AU:'AUD',NZ:'NZD',HK:'HKD',TW:'TWD',MY:'MYR',TH:'THB',MX:'MXN',BR:'BRL',CL:'CLP',CA:'CAD',CN:'CNY',CH:'CHF',SE:'SEK',PL:'PLN',DK:'DKK',NO:'NOK',CZ:'CZK',TR:'TRY'};
 const myCur=cc=>CURC[cc]||'EUR';
 const fmtP=(v,c)=>{try{return new Intl.NumberFormat('ru-RU',{style:'currency',currency:c,maximumFractionDigits:c==='JPY'||c==='KRW'||c==='KZT'||c==='CLP'?0:2}).format(v)}catch(e){return Math.round(v)+' '+c}};
 const conv=(v,from,to)=>{if(!RATES||!RATES.r||from===to)return from===to?v:null;const a=RATES.r[from],b=RATES.r[to];return a&&b?v/a*b:null};
 const ageH=t=>(Date.now()-Date.parse(t))/36e5;
 const CONDN={new:'Новые',refurb:'Восстановленные',used:'Б/у'};
+
+/* Следить за ценой: список хранится в браузере; при следующем заходе показываем, как изменилась минимальная цена в вашей стране */
+function watchBtn(id,title){const b=$('#watch');if(!b)return;const W=store.get('sg-watch',{});const on=!!W[id];b.classList.toggle('on',on);b.textContent=on?'✓ Слежу за ценой':'🔔 Следить за ценой';
+ b.onclick=async()=>{const W=store.get('sg-watch',{});if(W[id]){delete W[id];store.set('sg-watch',W);toast('Больше не следим за ценой');}else{const m=await minPrice(id);W[id]={t:title,cc:myCountry(),p:m?m.p:null,cur:m?m.cur:null,at:Date.now()};store.set('sg-watch',W);toast(m?`Следим за ценой. Сейчас от ${fmtP(m.p,m.cur)} — покажем, если изменится`:'Следим за ценой. Как только появится проверенная цена в вашей стране — покажем здесь и в «Моём списке»')}watchBtn(id,title)}}
+async function minPrice(id){if(!PRICES){[PRICES,RATES]=await Promise.all([getJSON('data/prices.json').catch(()=>({})),getJSON('data/rates.json').catch(()=>null)])}
+ const cc=myCountry();const L=(PRICES[id]||[]).filter(o=>o.cc===cc&&o.cond==='new'&&ageH(o.t)<72).sort((a,b)=>a.p-b.p);return L[0]||null}
 async function buyUI(id,brand,name){const el=$('#buy9');if(!el)return;
  if(!PRICES){[PRICES,RATES]=await Promise.all([getJSON('data/prices.json').catch(()=>({})),getJSON('data/rates.json').catch(()=>null)])}
  const all=(PRICES[id]||[]).filter(o=>ageH(o.t)<72);let cc=myCountry(),cond='new';
+ const Wt=store.get('sg-watch',{})[id];let wmsg='';if(Wt){const m=all.filter(o=>o.cc===Wt.cc&&o.cond==='new').sort((a,b)=>a.p-b.p)[0];if(m&&Wt.p&&m.cur===Wt.cur&&Math.abs(m.p-Wt.p)>=1)wmsg=`<div class="wm9 ${m.p<Wt.p?'dn':'up'}">🔔 Цена ${m.p<Wt.p?'снизилась':'выросла'}: было ${fmtP(Wt.p,Wt.cur)}, сейчас ${fmtP(m.p,m.cur)} (${esc(m.s)})</div>`;else if(m&&!Wt.p){Wt.p=m.p;Wt.cur=m.cur;const W=store.get('sg-watch',{});W[id]=Wt;store.set('sg-watch',W)}}
  const draw=()=>{const ccs=[...new Set(all.map(o=>o.cc))].sort((a,b)=>(CTRY[a]||a).localeCompare(CTRY[b]||b,'ru'));if(!ccs.includes(cc)&&ccs.length&&!all.some(o=>o.cc===cc))0;
   const conds=[...new Set(all.map(o=>o.cond))];if(!conds.includes(cond)&&conds.length)cond=conds[0];
   const here=all.filter(o=>o.cc===cc&&o.cond===cond).sort((a,b)=>a.p-b.p);const cur=myCur(cc);
   const byC={};all.filter(o=>o.cond===cond).forEach(o=>{const v=conv(o.p,o.cur,cur);if(v==null)return;if(!byC[o.cc]||v<byC[o.cc].v)byC[o.cc]={v,o}});
   const rows=Object.entries(byC).sort((a,b)=>a[1].v-b[1].v);const mx=rows.length?rows[rows.length-1][1].v:1;
-  el.innerHTML=`<div class="tb"><select id="buycc" aria-label="Страна">${[...new Set([cc,...Object.keys(CTRY)])].map(c=>`<option value="${c}" ${c===cc?'selected':''}>${CTRY[c]||c}${ccs.includes(c)?' ●':''}</option>`).join('')}</select>
+  el.innerHTML=wmsg+`<div class="tb"><select id="buycc" aria-label="Страна">${[...new Set([cc,...Object.keys(CTRY)])].map(c=>`<option value="${c}" ${c===cc?'selected':''}>${CTRY[c]||c}${ccs.includes(c)?' ●':''}</option>`).join('')}</select>
    <div class="seg9">${['new','refurb','used'].map(c=>`<button data-cond="${c}" class="${c===cond?'on':''}" ${conds.includes(c)?'':'disabled'}>${CONDN[c]}</button>`).join('')}</div></div>
    ${here.length?`<div class="offers9">${here.map(o=>`<a class="off9" href="${esc(o.u)}" target="_blank" rel="noopener sponsored"><b>${esc(o.s)}</b><span>${esc(o.city||CTRY[o.cc]||o.cc)}</span><em>${o.hi>o.p?'от ':''}${fmtP(o.p,o.cur)}${o.hi>o.p?' до '+fmtP(o.hi,o.cur):''}</em><small>${esc(o.n||'')}</small><small>проверено ${new Date(o.t).toLocaleString('ru-RU',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}</small></a>`).join('')}</div>`
     :`<p class="mute">В стране «${esc(CTRY[cc]||cc)}» проверенных предложений (${CONDN[cond].toLowerCase()}) пока нет.${ccs.length?' Есть цены в: '+ccs.map(c=>CTRY[c]||c).join(', ')+'.':''}</p>`}
    ${rows.length>1?`<h3 style="margin:18px 0 8px">Сравнение по странам · ${CONDN[cond].toLowerCase()}, минимальная цена в ${cur}</h3><div class="cmp9">${rows.map(([c,x])=>`<div class="r9 ${c===cc?'me':''}"><span>${esc(CTRY[c]||c)}</span><i style="width:${Math.max(4,x.v/mx*100)}%"></i><b>${fmtP(x.v,cur)}</b><small>${esc(x.o.s)} · ${fmtP(x.o.p,x.o.cur)}</small></div>`).join('')}</div><p class="mute" style="font-size:13px">Пересчёт по курсу ${RATES&&RATES.d?esc(RATES.d):''} (${RATES&&RATES.src?esc(RATES.src):'—'}), без доставки и пошлин. В магазине цена в местной валюте.</p>`:''}
    <p class="mute" style="font-size:13px;margin-top:10px">Цены собираются автоматически каждый день прямо с сайтов магазинов; показываем только проверенные за последние 3 суток. Если цена изменилась — магазин прав.</p>`;
-  el.querySelector('#buycc').onchange=e=>{cc=e.target.value;try{localStorage.setItem('sg-cc',cc)}catch(x){}draw()};
+  el.querySelector('#buycc').onchange=e=>{cc=e.target.value;try{geo.c=cc;geo.auto=0;store.set('sg-geo',geo)}catch(x){}draw()};
   el.querySelectorAll('[data-cond]').forEach(b=>b.onclick=()=>{cond=b.dataset.cond;draw()})};
  draw()}
 function showroom(cat,id,brand,name,imgs,P={}){
