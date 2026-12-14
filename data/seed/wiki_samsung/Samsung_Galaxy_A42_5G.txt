@@ -1,0 +1,138 @@
+{{short description|Mid-range Android smartphone from Samsung}}
+{{Use dmy dates|date=October 2021}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A42 5G
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = 20210830 삼성 갤럭시 A42.jpg
+| image_size = 200px
+| alt = 
+| caption = 
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = SM-A426B(Global)<br/>SM-A426U(Verizon)<br/>SM-A426N(KR)<br/>SM-A4260(HK)<br/>SM-S426DL(TracFone)
+| networks = [[2G]]<br />[[3G]]<br />[[4G]] [[LTE (telecommunication)|LTE]]<br>[[5G]]
+| released = {{Start date and age|df=yes|2020|11|11}}
+| available = <!-- Country {{Start date|df=yes|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|df=yes|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A41]]
+| successor = 
+| related = [[Samsung Galaxy A12]]<br/>[[Samsung Galaxy A32]]<br/>[[Samsung Galaxy A51 5G]]<br/>[[Samsung Galaxy A52]]
+| type = [[Phablet]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|164.4|mm|in|abbr=on}} H <br /> {{convert|75.9|mm|in|abbr=on}} W <br /> {{convert|8.6|mm|in|abbr=on}} D
+| weight = {{convert|193|g|oz|abbr=on}}
+| os = '''Original:'''<br>'''Global:''' [[Android 10]] with [[One UI]] 2.5<br>'''South Korea and North America:''' [[Android 11]] with [[One UI]] 3.1<br>'''Current:'''<br>'''Global:''' [[Android 12]] with [[One UI]] 4.1<br>'''South Korea and North America:''' [[Android 13]] with [[One UI]] 5.1
+| soc = [[Qualcomm]] [[List of Qualcomm Snapdragon processors|Snapdragon 750G]]
+| cpu = Octa-core (2x2.2 GHz & 6x1.7 GHz [[Kryo]] 570)
+| gpu = [[Adreno]] 619
+| modem = 
+| memory = 4, 6 or {{val|8|ul=Gigabyte{{!}}GB}} RAM
+| storage = 128{{nbsp}}GB
+| memory_card = [[microSDXC]], expandable up to 512{{nbsp}}GB
+| battery = 5000 [[Ampere hour|mAh]] [[Lithium polymer battery|lithium-polymer]]
+| charging = 15W Adaptive Fast Charging
+| input = '''Sensors:'''<br />
+{{plainlist|
+* [[Accelerometer]]
+* [[Proximity sensor]]
+* [[Fingerprint scanner]] (optical)
+* [[Gyroscope]]
+* [[Compass]]
+* [[Hall sensor]]
+}}
+| display = {{convert|6.6|in|mm|abbr=on}} [[720p]] 720 x 1600 [[Pixels|px]] (266 [[Pixels per inch|ppi]]) [[Super AMOLED]]<br /> 20:9 [[aspect ratio]]
+| external_display = 
+| rear_camera = {{ubl
+| '''Primary:''' [[Samsung]] [[ISOCELL]] S5KGM2; 48 MP, [[f-number|f/]]1.8, 24mm, 1/2.0", 0.8[[Micrometre|µm]], [[Phase detection autofocus|PDAF]]
+| '''Ultrawide:''' [[Samsung]] [[ISOCELL]] S5K4HA; 8 MP, [[f-number|f/]]2.2, 13mm, 123°, 1/4.0", 1.12[[Micrometre|µm]]
+| '''Macro:''' GalaxyCore GC5035; 5 MP, [[f-number|f/]]2.4
+| '''Depth:''' GalaxyCore GC5035; 5 MP, [[f-number|f/]]2.4
+| LED flash, panorama, HDR
+|[[4K resolution|4K]]@30fps, [[1080p]]@30fps, [[720p]]@480fps
+}}
+| front_camera = {{ubl
+| SK Hynix Hi-2021; 20 MP, [[f-number|f/]]2.2, 25mm (wide), 1/2.78", 1.0[[Micrometre|µm]]
+| HDR
+|[[1080p]]@30fps
+}}
+| sound = Loudspeaker, 3.5{{nbsp}}mm [[headphone jack]]
+| connectivity = '''[[Wi-Fi]]:''' [[IEEE 802.11|802.11]] [[IEEE 802.11a-1999|a]]/[[IEEE 802.11b-1999|b]]/[[IEEE 802.11g-2003|g]]/[[IEEE 802.11n-2009|n]]/[[IEEE 802.11ac|ac]]<br>[[Wi-Fi Direct]]<br/>[[Wi-Fi hotspot]]<br/>
+'''[[Bluetooth]]:''' 5.0<br/> '''[[USB]]:''' 2.0, [[USB-C|Type-C]] 1.0 reversible connector
+| other = 
+| sar = '''Head:''' 1.15 W/kg<br /> '''Body:''' 1.33 W/kg
+| hac = 
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-a42-5g/}}
+| references = <ref>{{Cite web|title=Samsung Galaxy A42 5G - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a42_5g-10412.php|access-date=2020-09-02|website=www.gsmarena.com}}</ref>
+| water_resistance = None
+}}
+
+The '''Samsung Galaxy A42 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed by [[Samsung Electronics]] as part of its [[Samsung Galaxy A series|A series]] line. The phone was announced on 2 September 2020 during Samsung's virtual “Life Unstoppable” event, and first released on 11 November 2020 as a successor to the [[Samsung Galaxy A41|Galaxy A41]].<ref name="samnews">{{Cite web|title=[Video] Samsung Marks a New Era of Innovation With Virtual Experience 'Life Unstoppable'|url=https://news.samsung.com/global/samsung-marks-a-new-era-of-innovation-with-virtual-experience-life-unstoppable|access-date=2020-09-02|website=news.samsung.com|language=en}}</ref><ref>{{Cite web|title=Samsung Galaxy A42 5G With 6.6-Inch Super AMOLED Display Launched|url=https://gadgets.ndtv.com/mobiles/news/samsung-galaxy-a42-5g-price-launch-specifications-quad-rear-cameras-2289305|access-date=2020-09-02|website=NDTV Gadgets 360|date=2 September 2020 |language=en}}</ref><ref name="verge"></ref><ref>{{Cite web |last=Reichert |first=Corinne |title=Samsung unveils Galaxy A42 5G phone, Tab A7 and Trio wireless charging station |url=https://www.cnet.com/news/samsung-life-unstoppable-announced-galaxy-a42-tab-a7-trio-wireless-charging-station-virtual-event/ |access-date=2020-09-02 |website=CNET |language=en}}</ref> The phone comes pre-installed with [[Android 10]] and Samsung's custom [[One UI|One UI 2.5]] software overlay. It was rebranded as the '''Galaxy M42 5G''' in India as part of the M series line-up on 1 May 2021.<ref>{{Cite web |title=Samsung Galaxy M42 5G Is Rebranded Galaxy A42 5G: Report |url=https://www.gadgets360.com/mobiles/news/samsung-galaxy-m42-5g-price-in-india-20000-25000-rebranded-a42-google-play-console-listing-specifications-features-report-2422888 |access-date=2023-01-31 |website=Gadgets 360 |date=27 April 2021 |language=en}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The device have a plastic back and frame, and a glass front.
+{| class="wikitable"
+!Galaxy A42 5G
+|-
+|{{ubl|{{Color icon|#bbb9bc|}} Prism Dot Gray|{{Color icon|#edece5|}} Prism Dot White|{{Color icon|#444e56|}} Prism Dot Black|}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The phone has a 6.6-inch [[720p|HD+]] [[AMOLED|Super AMOLED]] display, with a screen-to-body ratio of 84.3% and an aspect ratio of 20:9. Like its predecessor, there is an in-display optical [[fingerprint scanner]].<ref name=":0">{{Cite web |last=Vlad |date=2020-10-08 |title=Samsung finally outs full specs of the Galaxy A42 5G |url=https://www.gsmarena.com/samsung_finally_outs_full_specs_of_the_galaxy_a42_5g-news-45702.php |access-date=2026-01-22 |website=GSMArena.com |language=en-US}}</ref>
+
+==== Cameras ====
+The Galaxy A42 5G has a quad-camera setup utilizing a 48 MP wide sensor, an 8 MP ultrawide sensor, a 5 MP macro sensor and a 5 MP depth sensor. The front-facing camera uses a 20 MP sensor, and is located in a U-shaped screen cutout.<ref name=":0" /> The rear camera is capable of recording 4K video at 30 fps, while the front camera is limited to 1080p.
+
+==== Battery ====
+The battery capacity is 5000 mAh, and fast charging is supported at up to 15W.<ref name=":0" />
+
+==== Processor and memory ====
+The Galaxy A42 5G is equipped with a [[Qualcomm Snapdragon]] 750G chipset.<ref name="verge">{{Cite web|last=Porter|first=Jon|date=2020-09-02|title=Samsung announces its cheapest 5G phone and new Trio wireless charger|url=https://www.theverge.com/2020/9/2/21418056/samsung-life-unstoppable-galaxy-a42-5g-smartphone-tab-a7-tablet-trio-wireless-charger|access-date=2020-09-02|website=The Verge|language=en}}</ref> It has 128 GB of storage (which uses UFS 2.1<ref name=":1">{{Cite web|title=Samsung Galaxy A42 5G smartphone review – Fast Samsung phone with modern network connection|url=https://www.notebookcheck.net/Samsung-Galaxy-A42-5G-smartphone-review-Fast-Samsung-phone-with-modern-network-connection.510006.0.html|website=Notebookcheck|date=2020-12-18|access-date=2026-01-22|language=en|first=Florian|last=Schmitt}}</ref>) and 4, 6 or 8 GB of RAM, as well as a hybrid slot for dual [[Nano SIM]] and [[microSDXC]] cards.<ref name=":0" />
+
+=== Software ===
+The Galaxy A42 5G was launched with [[Android 10]] and [[One UI]] 2.5 for models sold internationally,<ref name=":1" /> while US, Canada, and South Korea models have [[Android 11]] and One UI 3.1.<ref>{{Cite web|title=Samsung Galaxy A42 5G review: stuck in the middle|url=https://www.theverge.com/22618794/samsung-galaxy-a42-5g-review-screen-battery-price-specs|website=The Verge|date=2021-08-13|access-date=2026-01-23|language=en-US|first=Allison|last=Johnson|quote=The US version of the A42 5G ships with Android 11. Beyond that, Samsung has guaranteed two additional OS upgrades and four years of security support.}}</ref><ref>{{Cite web|title=Samsung Galaxy A42 5G Review|url=https://www.pcmag.com/reviews/samsung-galaxy-a42-5g?test_uuid=04IpBmWGZleS0I0J3epvMrC&test_variant=B|website=PCMag|date=2021-10-13|access-date=2026-01-23|language=en|first=Steven|last=Winkelman|quote=The US version of the Galaxy A42 ships with Android 11, along with Samsung’s One UI 3.1. ...The [US version of the] Galaxy A42 5G will get two years of OS upgrades and four years of security patches, which means it'll see Android 12 and 13 upgrades.}}</ref> It was eligible for 2 OS upgrades and 4 years of security updates.<ref name=":2">{{Cite web|title=Galaxy A42 5G support ends, will not get any new software updates|url=https://www.sammobile.com/news/galaxy-a42-5g-software-update-support-ends/|website=SamMobile|date=2024-12-04|access-date=2026-01-22|language=en-US|first=Abhijeet|last=Mishra}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A42 5G'''<br><small>'''''Global''' models''</small>
+|[[Android 10]]<br><small>(One UI 2.5)</small>
+|Android 11<br><small>(One UI 3.1)</small><br><small>''March 2021''</small><ref>{{Cite web |last=Bosnjak |first=Dominik |date=2021-03-12 |title=Galaxy A42 5G is Samsung's latest device moving to Android 11 |url=https://www.sammobile.com/news/galaxy-a42-5g-is-already-moving-to-android-11/ |access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref>
+|[[Android 12]]<br><small>(One UI 4.0)</small><br><small>''January 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-01-14 |title=Galaxy A42 users start getting the Android 12 gift |url=https://www.sammobile.com/news/galaxy-a42-android-12-update-released/ |access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 4.1)</small><br><small>''March 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-03-24 |title=Galaxy A42 5G gets One UI 4.1 update without Smart Widgets |url=https://www.sammobile.com/news/galaxy-a42-5g-one-ui-4-1-update-released-no-smart-widgets/ |access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |December 2024<ref name=":2" />
+|-
+|'''A42 5G'''<br><small>'''''US''', '''Canada''', and '''South Korea''' models''</small>
+|[[Android 11]]<br><small>(One UI 3.1)</small>
+|Android 12<br><small>(One UI 4.0)</small><br><small>''May 2022''</small><ref>{{Cite web |last=Vasile |first=Cosmin |date=2022-05-05 |title=Samsung Galaxy A42 5G and A71 5G getting Android 12 updates in the US |url=https://www.phonearena.com/news/Samsung-Galaxy-A42-A71-5G-Android-12-updates_id140021 |access-date=2026-01-23 |website=PhoneArena |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Jeet |date=2022-12-07 |title=Samsung Galaxy A42 5G Smartphone Gets One UI 5.0 Update With Android 13 |url=https://www.gizmochina.com/2022/12/07/samsung-galaxy-a42-5g-android-13-one-ui-update/ |access-date=2026-01-23 |website=Gizmochina |language=en-US}}</ref>
+|}
+== References ==
+{{reflist}}
+
+== External links ==
+
+{{Samsung smartphone}}
+{{Samsung phones}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Authority control}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|A42]]
+[[Category:Samsung Galaxy A series|A42]]

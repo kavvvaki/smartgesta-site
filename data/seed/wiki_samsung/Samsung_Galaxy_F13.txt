@@ -1,0 +1,74 @@
+{{Short description|2022 Android smartphone by Samsung}}
+{{Distinguish|Samsung Galaxy A13|Samsung Galaxy M13}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy F13
+| codename         = 
+| logo             = <!-- file name only, i.e. example.png -->
+| logo_size        = <!-- include "px" - Uses users default image size if omitted -->
+| image            = <!-- file name only, i.e. example.png -->
+| image_size       = <!-- include "px" - Uses users default image size if omitted -->
+| alt              = 
+| caption          = 
+| brand            = [[Samsung Galaxy]]
+| manufacturer     = [[Samsung Electronics]]
+| slogan           = <!-- Phone-specific slogan; must cite source -->
+| colors           = Deep Green, Orange Copper, Light Blue
+| series           = [[Samsung Galaxy F series]]
+| model_number     = SM-E135F, SM-E135F/DS
+| networks         = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]]
+| released         = {{Start date and age|2022|06|22}}
+| available        = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued     = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = [[Samsung Galaxy F12]]
+| successor        = [[Samsung Galaxy A05|Samsung Galaxy F14]] <br /> [[Samsung Galaxy F14 5G]]
+| related          = [[Samsung Galaxy M13]] <br /> [[Samsung Galaxy F23 5G]]
+| type             = [[Smartphone]]
+| form_factor      = [[Slate phone|Slate]]
+| dimensions       = {{convert|165.4|mm|in|abbr=on}} H <br /> {{convert|76.9|mm|in|abbr=on}} W <br /> {{convert|9.3|mm|in|abbr=on}} D
+| weight           = {{convert|207|g|oz|abbr=on}}
+| os               = '''Original''': [[Android 12]] with [[One UI Core|One UI Core 4.1]]<br />'''Last''': [[Android 14]] with [[One UI Core| One UI Core 6.1]]
+| soc              = Exynos 850 (8nm)
+| cpu              = Octa-core (4x2.0 GHz Cortex-A55 & 4x2.0 GHz Cortex-A55)
+| gpu              = Mali-G52
+| modem            = 
+| memory           = 4{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage          = 64{{Nbsp}}GB, 128{{Nbsp}}GB eMMC 5.1
+| memory_card      = 
+| sim              = Dual SIM (Nano-SIM, dual stand-by)
+| battery          = 6000 mAh
+| charging         = Fast charging 15W
+| input            = {{plainlist|
+* [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+}}
+| display          = {{convert|6.6|in|mm|abbr=on}}, Infinity-V Display<br />720 x 1600 pixels, 20:9 ratio (~266 ppi density)<br />PLS LCD
+| external_display = 
+| rear_camera      = 50 MP, f/1.8, (wide), PDAF<br />5 MP, f/2.2, 123˚ (ultrawide)<br />2 MP, f/2.4, (depth)<br />LED flash, panorama, HDR<br />1080p@30fps
+| front_camera     = 8 MP, f/2.2, (wide)<br />1080p@30fps
+| sound            = Loudspeaker<br />3.5mm jack
+| connectivity     = Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot<br />Bluetooth	5.0, A2DP, LE
+| water_resistance = 
+| other            = 
+| sar              = 
+| hac              = 
+| website          = <!-- {{URL|www.example.com}} -->
+| references       = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_f13-11624.php|title= Samsung Galaxy F13|author=<!--Not stated--> |date= 22 June 2022|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://phoneaqua.com/samsung-galaxy-f13-4710.php|title= Samsung Galaxy F13|author=<!--Not stated--> |date= 22 June 2022|website= PhoneAqua|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-F13|title= Samsung Galaxy F13 Price & Specs|author=<!--Not stated--> |date= 22 June 2022|website= GadgetsNow|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.91mobiles.com/samsung-galaxy-f13-price-in-india|title= Samsung Galaxy F13 Specs|author= |date= 22 June 2022|website= 91Mobiles|publisher= |access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy F13''' is a mid-range smartphone manufactured by [[Samsung Electronics]]. It is part of [[Samsung Galaxy F series]]. This phone was announced on 22 June 2022.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f13_is_official_with_a_big_6000_mah_battery-news-54762.php|title=Samsung Galaxy F13 is official with a big 6,000 mAh battery|website=gsmArena|date=22 June 2022}}</ref>
+
+On 22 June 2022, Samsung launched Galaxy F13 in India with an Auto Data Switching feature.<ref>{{Cite web |title=Samsung Launches Galaxy F13 in India; Offers Immersive Viewing with FHD+ Display and Segment-First Auto Data Switching |url=https://news.samsung.com/in/samsung-launches-galaxy-f13-in-india-offers-immersive-viewing-with-fhd-display-and-segment-first-auto-data-switching |access-date=2022-07-05 |website=news.samsung.com |language=en-IN}}</ref>
+
+The F13 marks the last time the Galaxy F1x series only has [[4G]] LTE network support, as [[Samsung Galaxy F14 5G|its successor]] also had a [[5G]] version.
+
+== References ==
+{{Reflist}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|F13]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]
+
+
+{{Samsung-mobile-stub}}

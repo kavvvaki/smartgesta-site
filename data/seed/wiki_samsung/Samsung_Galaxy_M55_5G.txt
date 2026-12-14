@@ -1,0 +1,87 @@
+{{Short description|2024 mid-range Android smartphone by Samsung Electronics}}
+{{infobox mobile phone
+| name = Samsung Galaxy M55 5G<br>Samsung Galaxy M55s 5G<br>Samsung Galaxy F55 5G<br><small>(Samsung Galaxy C55 5G in China)</small>
+| logo = 
+| logo_size = 
+| image = 
+| brand = [[Samsung]]
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| series = [[Samsung Galaxy M series|Galaxy M]]/[[Samsung Galaxy F series|Galaxy F]]/Galaxy C
+| model_number = '''M55 5G:''' SM-M556B, SM-M556B/DS<br/>'''M55s 5G:''' SM-M558B, SM-M558B/DS<br>'''F55 5G:''' SM-E556B, SM-E556B/DS<br>'''C55 5G:''' SM-C5560
+| networks = [[2G]], [[3G]], [[4G]], [[5G]]
+| released = '''M55 5G:''' {{start date and age|2024|03|28}}<br>'''С55 5G:''' {{start date and age|2024|04|22}}<br>'''F55 5G:''' {{start date and age|2024|05|17}}<br>'''M55s 5G:''' {{start date and age|2024|09|24}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| price = 
+| predecessor = [[Samsung Galaxy M54 5G]]
+| successor = [[Samsung Galaxy M56 5G]]
+| related = [[Samsung Galaxy M05]]<br>[[Samsung Galaxy M15 5G]]<br>[[Samsung Galaxy M35 5G]]
+| type = [[Phablet]]
+| form_factor = [[Slate smartphone|Slate]]
+| dimensions = 163.9 × 76.5 × 7.8&nbsp;mm
+| weight = 180&nbsp;g
+| os = '''Original:''' [[Android 14]] with [[One UI]] 6.1<br>'''Current:''' [[Android 16]] with One UI 8.5
+| soc = [[Qualcomm]] [[Qualcomm Snapdragon|SM7450-AB Snapdragon 7 Gen 1]] (4&nbsp;nm)
+| cpu = 8 cores (1×2.4&nbsp;GHz Cortex-A710 & 3×2.36&nbsp;GHz Cortex-A710 & 4×1.8&nbsp;GHz Cortex-A510)
+| gpu = [[Adreno]] 644
+| memory = '''M55 5G/F55 5G/C55 5G:''' 8/12&nbsp;GB<br>LPDDR4X
+| storage = '''M55 5G/M55s 5G/F55 5G:''' 128/256&nbsp;GB<br>'''C55 5G:''' 256&nbsp;GB
+| memory_card = [[Secure Digital|microSDXC]] up to 1&nbsp;TB
+| sim = Hybrid Dual SIM ([[Nano-SIM]])
+| battery = Non-removable, [[Li-Ion battery|Li-Ion]] 5000&nbsp;[[mAh]]
+| charging = 45&nbsp;W fast charging
+| display = [[Super Active Matrix Organic Light-Emitting Diode|Super AMOLED+]], 120&nbsp;Hz, 6.7", 2400 × 1080 ([[1080p|FHD+]]), 20:9, 393&nbsp;ppi
+| sound = Stereo sound
+| rear_camera = 50&nbsp;MP, {{F/|1.8}} ([[Wide-angle lens|wide-angle]]), 1/1.56", 1&nbsp;μm, PDAF, [[Image_stabilization#Optical_image_stabilization|OIS]] + 8&nbsp;MP, {{F/|2.2}}, 123° (ultrawide) + 2&nbsp;MP, {{F/|2.4}} (macro)<br>LED flash, panorama, HDR<br>'''Video:''' [[4K resolution|4K]]@30fps,  [[1080p]]@30/60fps, gyro-EIS, OIS
+| front_camera = 50&nbsp;MP, {{F/|2.4}} ([[Wide-angle lens|wide-angle]])<br>HDR<br>'''Video:''' [[4K resolution|4K]]@30fps, [[1080p]]@30/60fps
+| input = [[USB-C]] 2.0, [[Bluetooth]] 5.2 ([[A2DP]], [[Bluetooth Low Energy|LE]]), [[Near-field communication|NFC]], [[Wi-Fi]] 802.11 a/b/g/n/[[IEEE 802.11ac|ac]]/[[IEEE 802.11ax|6]] ([[dual-band]], [[Wi-Fi Direct]]), [[GPS]], [[A-GPS]], [[GLONASS]], [[Galileo (satellite navigation)|Galileo]], [[Beidou]], QZSS
+| other = [[Fingerprint scanner]] (under display, optical)<br>[[Accelerometer]]<br>[[Gyroscope]]<br>[[Proximity sensor]]<br>[[compass]]
+| sar = '''M55 5G/M55s 5G:''' Head 0.96&nbsp;W/kg<br>Body 0.98&nbsp;W/kg<br>'''F55 5G:''' Body 0.93&nbsp;W/kg
+| website = {{Official|https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m55-5g-light-green-128gb-sm-m556blgains/|name=Galaxy M55 5G}}<br>{{Official|https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f55-raisin-black-128gb-sm-e556bzkains/|name=Galaxy F55 5G}}<br>{{Official|https://www.samsung.com.cn/smartphones/galaxy-c/galaxy-c55-5g-orange-256gb-sm-c5560zoachc/|name=Galaxy C55 5G}}
+| references = <ref>{{Cite web|title=Samsung Galaxy M55 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m55-12896.php|website=www.gsmarena.com|accessdate=2024-08-25}}</ref><ref>{{Cite web|title=Samsung Galaxy M55s - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m55s-13354.php|website=www.gsmarena.com|accessdate=2024-11-09}}</ref><ref>{{Cite web|title=Samsung Galaxy F55 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_f55-12885.php|website=www.gsmarena.com|accessdate=2024-08-25}}</ref><ref>{{Cite web|title=Samsung Galaxy C55 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_c55-12945.php|website=www.gsmarena.com|accessdate=2024-08-25}}</ref>
+}}
+The '''Samsung Galaxy M55 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured and developed by [[Samsung Electronics]], as part of its [[Samsung Galaxy M series|Galaxy M series]]. It was announced on March 28, 2024.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m55_announced_with_120hz_amoled_sd_7_gen_1_and_45w_charging_-news-62202.php|title=Samsung Galaxy M55 official: 120 Hz AMOLED display, SD 7 Gen 1 and 45W charging|last=Michail|website=GSMArena.com|language=en-US|access-date=2024-08-25}}</ref>
+
+On April 22, 2024, the '''Samsung Galaxy C55 5G''' was announced in [[People's Republic of China|China]], which is fundamentally different from the Galaxy M55  5G with the material of the back panel and colors.<ref>{{Cite web|url=https://www.androidauthority.com/samsung-galaxy-c55-5g-3436124/|title=This Samsung Galaxy phone with a leather back is not for you unfortunately|date=2024-04-22|website=Android Authority|language=en|access-date=2024-08-25}}</ref> On May 17 of the same year, the Samsung Galaxy C55 5G was introduced in [[India|India]] as the '''Samsung Galaxy F55 5G'''.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f55-news-63015.php|title=Samsung introduces Galaxy F55 with new colors|last=Yordan|website=GSMArena.com|language=en-US|access-date=2024-08-25}}</ref><ref>{{Cite  web|url=https://www.gsmarena.com/samsung_galaxy_c55_launching_in_india_as_the_galaxy_f55-news-62646.php|title=Samsung Galaxy C55 launching in India as the Galaxy F55|last=Prasad|website=GSMArena.com|language=en-US|access-date=2024-08-25}}</ref><ref>{{Cite  web|url=https://www.sammobile.com/news/samsung-galaxy-c55-with-leather-back-launching-in-india-as-galaxy-f55/|title=Galaxy C55 with its leather back launching in India as Galaxy  F55|last=SamMobile|last2=Mishra|first2=Abhijeet|date=2024-04-29|website=SamMobile|language=en-US|access-date=2024-08-25}}</ref> On September 24, 2024, the '''Samsung Galaxy M55s 5G''' was introduced featuring different rear panel design compared to the Galaxy M55 5G.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m55s_is_official_and_confusing-news-64661.php|title=Samsung Galaxy M55s is official and confusing|last=Vlad|website=GSMArena.com|language=en-US|access-date=2024-11-09}}</ref><ref>{{Cite web|url=https://www.sammobile.com/news/galaxy-m55s-launched-india-price/|title=Galaxy M55s with 50MP selfie camera goes official in India|last=Shaik|first=Asif  Iqbal|date=2024-09-24|website=SamMobile|language=en-US|access-date=2024-11-09}}</ref>
+
+==Design==
+The front panel is made of glass, and the frame&nbsp;— of plastic. The back panel of the Galaxy M55 5G and Galaxy M55s 5G is made of plastic, and the Galaxy F55 5G and Galaxy C55 5G&nbsp;— of artificial leather.
+
+At the bottom are the [[USB-C]] connector, speaker and microphone. A second microphone is located on the top. On the left side is a hybrid slot for 2 [[SIM-card|SIM-cards]] or 1 SIM-card and a [[Secure Digital|microSD]] memory card up to 1&nbsp;TB. On the right side are the volume control buttons and the lock button.
+
+Smartphones are available in the following colors:
+{|class="wikitable"
+!colspan="2"|Galaxy M55 5G
+!colspan="2"|Galaxy M55s 5G
+!colspan="2"|Galaxy F55 5G
+!colspan="2"|Galaxy C55 5G
+|-
+!Color
+!Name
+!Color
+!Name
+!Color
+!Name
+!Color
+!Name
+|-
+|bgcolor="14192f" | ||Denim black
+|bgcolor="303233" | ||Black
+|bgcolor="Black" | ||Raisin black
+|bgcolor="Black" | ||Fashion black
+|-
+|bgcolor="94b7bb" | ||Light-green
+|bgcolor="46c8b9" | ||Green
+|bgcolor="e87345" | ||Apricot juice
+|bgcolor="e87345" | ||Color [[Orange color|orange]]
+|}
+==References==
+{{Reflist}}
+{{Samsung phones}}
+{{Samsung Galaxy M}}
+[[Category:Android (operating system) devices]]
+[[Category:Samsung smartphones|Galaxy M55]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Samsung Galaxy M series|M55]]
+[[Category:Mobile phones with multiple rear cameras]]
+{{Telecomm-stub}}

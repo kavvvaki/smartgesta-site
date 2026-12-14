@@ -1,0 +1,138 @@
+{{short description|Budget Android smartphone from Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A02<br>Samsung Galaxy A02s<br>Samsung Galaxy M02<br>Samsung Galaxy M02s<br>Samsung Galaxy F02s
+| alt = 
+| caption = 
+| codename = 
+| logo = 
+| logo_size = 
+| image = {{multiple image
+|perrow = 2/1
+|border = infobox
+|total_width = 275
+|caption_align = center
+|image1 = SamsungGalaxyA02.jpg
+|alt1 =
+|caption1 = Samsung Galaxy A02 in Lock screen
+|image2 = Galaxy A02s.png
+|alt2 = 
+|caption2 = The Galaxy A02s in its locked state
+}}
+| image_size = 200px
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| series = [[Samsung Galaxy A series|A series]]
+| model_number = SM-A022x (Galaxy A02)<br>SM-A025x (Galaxy A02s)<br>SM-M022x (Galaxy M02)<br>SM-M025x (Galaxy M02s)<br>SM-F025x (Galaxy F02s)<br>(last letter varies by carrier and international models)
+| networks = GSM / HSPA / 3G / LTE
+| released = '''Galaxy A02s:'''<br>{{Start date and age|2020|11|24}}<br>'''Galaxy M02s:'''<br>{{Start date and age|2021|01|07}}<br>'''Galaxy A02:'''<br>{{Start date and age|2021|01|27}}<br>'''Galaxy M02:'''<br>{{Start date and age|2021|02|02}}<br>'''Galaxy F02s:'''<br>{{Start date and age|2021|04|05}}
+| available = 
+| discontinued = August 18, 2021
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A01]]<br>[[Samsung Galaxy A01 Core]]
+| successor = [[Samsung Galaxy A03]]
+| related = 
+| type = 
+| form_factor = 
+| dimensions = '''A02/M02''': {{Unbulleted list|{{convert|164|mm|in|abbr=on}} H|{{convert|75.9|mm|in|abbr=on}} W|{{convert|9.1|mm|in|abbr=on}} D}}<br>'''A02s/M02s/F02s''': {{Unbulleted list|{{convert|164.2|mm|in|abbr=on}} H|{{convert|75.9|mm|in|abbr=on}} W|{{convert|9.1|mm|in|abbr=on}} D}}
+| weight = '''A02/M02:'''<br>{{convert|206|g|oz|abbr=on}}<br>'''A02s/M02s/F02s:'''<br>{{convert|196|g|oz|abbr=on}}
+| os = '''Original''': [[One UI|One UI Core 2.5]] over [[Android 10]] (32-bit)<br> '''Current''': [[One UI|One UI Core 3.1]] over [[Android 11]] (32-bit)
+| soc = [[MediaTek]] MT6739W (28 nm) '''(A02/M02)'''<br>[[Qualcomm Snapdragon]] 450 (14 nm) '''(A02s/M02s/F02s)'''
+| cpu = Quad-core 1.5 GHz [[Cortex-A53]] (64-bit)<br>Octa-core 1.8 GHz [[Cortex-A53]] (64-bit)
+| gpu = [[PowerVR]] GE8100<br>Adreno 506
+| modem = '''A02/M02:'''<br>MT6177M<br>'''A02s/M02s/F02s:'''<br>Snapdragon X9 LTE
+| memory = 2/3/4&nbsp;GB [[Random access memory|RAM]]
+| storage = 32/64&nbsp;GB internal storage
+| memory_card = Up to 512&nbsp;GB; microSD
+| battery = 5000&nbsp;[[Ampere hour|mAh]] [[Lithium polymer battery|lithium polymer]]
+| charging = '''A02/M02:'''<br>7.75W Standard Charging<br>'''A02s/M02s/F02s:'''<br>15W Adaptive Fast Charging
+| input = [[USB hardware|Micro USB]] (A02/M02)<br>[[USB-C]] (A02s/M02s/F02s)
+| display = 6.5 in HD+ PLS TFT LCD, (720x1600 resolution)
+| external_display = 
+| rear_camera = {{ubl
+| '''Dual-Camera Setup'''
+| '''A02/M02:'''
+| '''Primary:''' Hynix Hi-1336; 13 [[Megapixel|MP]], {{F/|1.9}}, 28mm, 1/3.06", 1.12[[Micrometre|µm]], AF
+| '''Macro:''' OmniVision OV02B1; 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75[[Micrometre|µm]], FF
+| '''Triple-Camera Setup'''
+| '''A02s/M02s/F02s:'''
+| '''Primary:''' Hynix Hi-1336; 13 MP, {{F/|2.2}}, 26mm, 1/3.06", 1.12[[Micrometre|µm]], AF
+| '''Macro:''' OmniVision OV02B1; 2 MP, {{F/|2.4}}, 1/5.0", 1.75[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC02M1B; 2 MP, {{F/|2.4}}, 1/5.0", 1.75[[Micrometre|µm]], FF
+| '''Features:'''
+| '''All:''' LED flash
+| '''Video:'''
+| '''All:''' [[1080p]]@30[[Frame rate|fps]]
+}}
+| front_camera = {{ubl
+| '''A02/M02:'''
+| Hynix Hi-556; 5 MP, {{F/|2.0}}, 28mm (wide), 1/5.0", 1.12[[Micrometre|µm]], FF
+| '''A02s/M02s/F02s:'''
+| GalaxyCore GC5035; 5 MP, {{F/|2.2}}, 28mm (wide), 1/5.0", 1.12[[Micrometre|µm]], FF
+| '''Video:'''
+| '''A02/M02:'''
+| 720p@30[[Frame rate|fps]]
+| '''A02s/M02s/F02s:'''
+| [[1080p]]@30[[Frame rate|fps]]
+}}
+| sound = 
+| connectivity = 
+| other = Accelerometer
+| sar = *0.66 W/kg (head)
+*1.71 W/kg (body)
+| hac = 
+| website = 
+| references = <ref name=":0">{{Cite web|author1=Michail |title=Samsung Galaxy A02 goes official with slim price tag and 5,000 mAh battery|url=https://www.gsmarena.com/samsung_galaxy_a02_goes_official_with_slim_price_tag_and_5000_mah_battery_-news-47419.php|access-date=2022-02-03|website=GSMArena.com|language=en-US|archive-date=2021-03-07|archive-url=https://web.archive.org/web/20210307124649/https://www.gsmarena.com/samsung_galaxy_a02_goes_official_with_slim_price_tag_and_5000_mah_battery_-news-47419.php|url-status=live}}</ref>
+}}
+
+The '''Samsung Galaxy A02''' and the '''Galaxy A02s''' are budget [[Android (operating system)|Android]]-based [[smartphone|smartphones]] manufactured by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|A series]]. The former was announced on January 27, 2021,<ref name=":0"/> while the latter was first announced on November 24, 2020.<ref name=":1">{{Cite web|title=Samsung Galaxy A12 and Galaxy A02s announced: 6.5" screens and 5,000 mAh batteries|url=https://www.gsmarena.com/samsung_galaxy_a12_galaxy_a02s_specs_price-news-46419.php|website=GSMArena.com|access-date=2026-01-26|language=en-US|last=Sagar|date=2020-11-24}}</ref> The Galaxy A02 managed to sell over 18.3 million units after its launch.<ref name="Sam">{{Cite web|title= This Samsung smartphone was the world's bestseller in 2021|url= https://www.sammobile.com/news/world%27s-best-selling-samsung-smartphone-2021/|access-date= 2021-01-27|website= www.sammobile.com|archive-date= 2024-08-03|archive-url= https://web.archive.org/web/20240803062207/https://www.sammobile.com/news/world%27s-best-selling-samsung-smartphone-2021/|url-status= live}}</ref>
+
+There were several rebranded version of this device: the '''Galaxy M02''' (which was announced on February 2, 2021),<ref name=":2">{{Cite web |last=Sagar |date=2021-02-01 |title=Samsung Galaxy M02 announced with 6.5" display and 5,000 mAh battery |url=https://www.gsmarena.com/samsung_galaxy_m02_specs_price_sale_date-news-47521.php |access-date=2026-01-25 |website=GSMArena.com |language=en-US}}</ref> the '''Galaxy M02s''' (first announced on January 7, 2021),<ref name=":3">{{Cite web|title=Samsung Galaxy M02s is official with big battery and aggressive price|url=https://www.gsmarena.com/samsung_galaxy_m02s_is_official_with_a_cheap_price_and_big_battery-news-47072.php|website=GSMArena.com|access-date=2026-01-26|language=en-US|last=Yordan|date=2021-01-07}}</ref> and the '''Galaxy F02s''' (first announced on April 5, 2021).<ref name=":4">{{Cite web|title=Samsung Galaxy F02s, Galaxy F12 launched in India as rebadged Galaxy M02s/M12|url=https://www.gizmochina.com/2021/04/05/samsung-galaxy-f02s-f12-india-launch-price-specs-features/|website=Gizmochina|date=2021-04-05|access-date=2026-01-26|language=en-US|first=Sudarshan|last=Ravichandran}}</ref>
+
+== Specifications ==
+=== Design ===
+All devices feature a plastic back and frame with a glass front. A distinctive pattern differentiates these models: the A02/M02 features a stripped back, while the A02s/M02s/F02s have a prism back pattern.<ref name=":5">{{Cite web|title=Samsung Galaxy A02s/M02s review (Design)|url=https://www.gsmarena.com/samsung_galaxy_a02s_m02s-review-2233p2.php|website=GSMArena|access-date=2026-01-26|language=en-US|date=2021-03-07}}</ref>
+{| class="wikitable"
+!Galaxy A02<br>Galaxy M02 
+!Galaxy A02s
+!Galaxy M02s<br>Galaxy F02s 
+|-
+|{{ubl|{{Color icon|#b81a29|}} Red|{{Color icon|#254576|}} Blue|{{Color icon|#d0d1d3|}} Gray|{{Color icon|#161824|}} Black}}
+|{{ubl|{{Color icon|#b81a29|}} Red|{{Color icon|#254576|}} Blue|{{Color icon|#edeeec|}} White|{{Color icon|#161824|}} Black}}
+|{{ubl|{{Color icon|#b81a29|}} Red|{{Color icon|#254576|}} Blue|{{Color icon|#161824|}} Black|}}
+|}
+
+=== Hardware ===
+==== Display ====
+All devices feature the same 6.5 in [[Thin-film-transistor liquid-crystal display|PLS TFT]] capacitive [[touchscreen]] with a resolution of 720 x 1600 (~270 ppi).<ref name=":0"/><ref name=":2" /><ref name=":4" /><ref name=":3" />
+
+==== Cameras ====
+The Galaxy A02/M02 feature a dual-camera setup arranged vertically on the left side of the rear of the phone along with the flash. The main camera is a 13&nbsp;MP wide lens and the second is a 2&nbsp;MP depth sensor. The main camera can record video up at 1080p @ 30&nbsp;fps. A single 5&nbsp;MP front-facing camera is present in a notch.<ref name=":6">{{Cite web|title=Samsung silently introduces Galaxy A02 with a 5,000mAh battery|url=https://www.sammobile.com/news/samsung-galaxy-a02-launched-5000mah-battery/|website=SamMobile|date=2021-01-27|access-date=2026-01-26|language=en-US|first=Asif Iqbal|last=Shaik}}</ref>
+
+The Galaxy A02s/M02s/F02s feature a triple-camera setup arranged vertically on the left side of the rear of the phone along with the flash. The main camera is a 13&nbsp;MP wide lens, a 2&nbsp;MP depth sensor, and a 2&nbsp;MP macro sensor. The main camera can record video up at 1080p @ 30&nbsp;fps. A single 5&nbsp;MP front-facing camera is present in a notch.<ref name=":5" />
+
+==== Processor and memory ====
+The A02/M02 is powered by the [[MediaTek]] MT6739W quad-core [[System on a chip|SoC]],<ref name=":0"/> while the A02s/M02s/F02s is powered by the [[Qualcomm]] Snapdragon 450 octa-core SoC.<ref name=":5" />
+
+All variants can have either 32 GB or 64 GB of [[Read-only memory|internal storage]] as well as either 2 GB, 3 GB, or 4 GB (for the "s" variants) of [[random-access memory|RAM]]. Internal storage can be expanded via a [[microSD]] card up to 512&nbsp;GB. All variants use [[MultiMediaCard|eMMC]] for its internal storage.<ref>{{Cite web|title=Samsung Galaxy A02s smartphone review – Korean smartphone with a WLAN problem|url=https://www.notebookcheck.net/Samsung-Galaxy-A02s-smartphone-review-Korean-smartphone-with-a-WLAN-problem.527824.0.html|website=Notebookcheck|date=2021-03-16|access-date=2026-01-26|language=en|first=Florian|last=Schmitt|quote=Slow eMMC flash is the standard in this price class, and only the OnePlus Nord N100 is able to offer UFS storage here. However, the Galaxy A02s makes pretty good use of the possibilities of its storage in terms of read and write speeds.}}</ref>
+
+==== Battery ====
+The A02/M02 have a non-removable 5000&nbsp;mAh [[lithium-ion battery]] with 7.75W charging.<ref name=":6" /> The A02s/M02s/F02s have the same battery capacity as the A02/M02 but features a faster 15W charging.<ref name=":1" />
+
+=== Software ===
+Both phones come with [[One UI]] Core 2.5 based on [[Android 10]], and are upgradable to One UI Core 3.1 based on [[Android 11]].<ref>{{Cite web|title=Samsung Galaxy A02 Getting Its Android 11-Based One UI 3.1 Update: Report|url=https://gadgets.ndtv.com/mobiles/news/samsung-a02-update-android-11-one-ui-3-1-update-russia-september-2021-security-patch-galaxy-2559095|access-date=2022-02-03|website=NDTV Gadgets 360|date=30 September 2021|language=en|archive-date=2022-02-03|archive-url=https://web.archive.org/web/20220203162740/https://gadgets.ndtv.com/mobiles/news/samsung-a02-update-android-11-one-ui-3-1-update-russia-september-2021-security-patch-galaxy-2559095|url-status=live}}</ref> Only the Galaxy A02s got Android 12 with One UI Core 4.1,<ref>{{Cite web|title=Galaxy A02s joins Galaxy A01 in getting Android 12 update in the US|url=https://www.sammobile.com/news/galaxy-a02s-android-12-update-usa-unlocked/|access-date=2023-01-01|website=Sammobile|date=December 24th, 2022|language=en|archive-date=2023-01-01|archive-url=https://web.archive.org/web/20230101095145/https://www.sammobile.com/news/galaxy-a02s-android-12-update-usa-unlocked/|url-status=live}}</ref> possibly due to hardware limitations on the Galaxy A02.
+
+== References ==
+
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A02]]
+[[Category:Samsung Galaxy A series|A02]]

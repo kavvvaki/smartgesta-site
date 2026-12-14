@@ -1,0 +1,69 @@
+{{short description|2020 mid-range smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+|name = Samsung Galaxy M21
+|logo = [[File:Samsung Galaxy M21 logo.svg|235px]]
+|image = [[File:M21 photo.png|200px]]
+|caption = Samsung Galaxy M21 device inside original packaging
+|brand = [[Samsung]]
+|manufacturer = [[Samsung Electronics]]
+|series = [[Samsung Galaxy M series|Galaxy M]]
+|family = [[Samsung Galaxy]]
+|type = [[Smartphone]]
+|networks = [[LTE (telecommunication)|LTE]], [[3G]], [[2G]], [[Wi-Fi]]
+|available = {{Start date and age|2020|03|18}}
+|predecessor = [[Samsung Galaxy M20]]
+|successor = [[Samsung Galaxy M21s]]<br>Samsung Galaxy M21 (2021 Edition)<br>[[Samsung Galaxy M22]]
+|related = [[Samsung Galaxy M31]]<br>[[Samsung Galaxy M30s]]<br>[[Samsung Galaxy M11]]
+|os = '''Original:''' [[Android 10]] with [[One UI|One UI Core]] 2.0<br>'''Current:''' [[Android 12]] with One UI Core 4.1
+|dimensions = 159 x 75.1 x 8.9 mm
+|memory = 4GB or 6GB RAM (Dependent on model)
+|battery = 6000 [[mAh]]
+|cpu = Exynos 9611 Octa-core (4x2.3 GHz Cortex-A73 & 4x1.7 GHz Cortex-A53)
+|display = 6.4" FHD+ Super [[AMOLED]] Display (403ppi)
+|charging = Fast charging at 15W, USB Type-C
+|gpu = Mali-G72 MP3
+|weight = 188g
+|soc = Samsung [[Exynos]] 9 Octa 9611
+|rear_camera = 48 MP, f/2.0, 26mm (wide)
+8 MP, f/2.2, 123˚ (ultrawide)
+5 MP, f/2.2 (depth camera)
+|front_camera = 20 MP, f/2.2 (26 mm focal length)
+|storage = 64GB, 128GB (Expandable via microSD card up to 512GB)
+|connectivity = Wi-Fi 5
+Bluetooth v5.0
+USB Type-C
+GPS
+|model_number = SM-M215F
+|memory_card = Expandable via microSD card (up to 512GB)
+|made_in = [[Vietnam]], [[India]], [[Bangladesh]]
+|website = {{URL|https://www.samsung.com/in/smartphones/galaxy-m21-m215f-4gb/SM-M215FZBDINS}}
+}}
+'''Samsung Galaxy M21''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured, developed and designed by [[Samsung Electronics]] as a part of [[Samsung Galaxy M series|Galaxy M series]] smartphone lineup for 2020. It was first released on March 18, 2020, as the successor to the [[Samsung Galaxy M20|Galaxy M20]] and [[Samsung Galaxy M30s|Galaxy M30s]]. It comes preinstalled with [[Android 10]] and Samsung's custom [[One UI|One UI Core 2.0]] software overlay, which is now upgraded to [[Android 12]] with One UI Core 4.1.<ref name=":1">{{Cite web|url=https://www.samsung.com/in/smartphones/galaxy-m21-m215f-6gb/SM-M215FZKGINS/|title=Buy Galaxy M21 6GB/128GB Black - Price & Offer}}</ref><ref name=":2">{{Cite web|url=https://doc.samsungmobile.com/SM-M215F/INS/doc.html|title=Notify Update}}</ref>
+
+It has an improved version of itself, the '''Samsung Galaxy M21s''', released on November 6, 2020.
+==Specifications==
+===Hardware ===
+The phone features 6.4-inch, FHD+ [[AMOLED|Super AMOLED]] panel with rounded corners, screen-to-body ratio of 91% and 19.5:9 aspect ratio. The front glass is constructed of [[Corning Gorilla Glass 3]]. There is a rear-mounted fingerprint scanner on the polycarbonate plastic back.<ref name=":3">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_m21-10111.php| title=Samsung Galaxy M21| website=GSMarena}}</ref>
+
+The camera system of the phone is similar to [[Samsung Galaxy M30s]]. It comprises 3 rear cameras:
+
+*48 MP, 1/2.0" main sensor with f/2.0 [[aperture]], 0.8 [[Micrometre|μm]] pixel size, 80° [[field of view]]
+*8 MP, 1/4.0" [[Ultra wide angle lens|ultra-wide lens]] with f/2.2 aperture, 1.12&nbsp;μm pixel size,123° field of view
+*5 MP depth sensor with f/2.2 aperture
+
+An infinity-U screen cut-out on the front houses a single&nbsp;20 MP selfie camera lens with f/2.2 aperture. Rear camera is capable of recording video up to [[4K resolution|4K]] at 30&nbsp;[[Frame rate|fps]] and front camera can record videos up to [[1080p]] at 30&nbsp;fps <ref name=":4">{{Cite web|url=https://www.sammobile.com/samsung/galaxy-m21/specs/|title=Samsung Galaxy M21 full device specifications}}</ref><ref name=":3"/>
+
+A large 6000 [[Ampere hour|mAh]] [[Lithium polymer battery|Li-Po]] battery is charged over adaptive fast charging of 15 watts.<ref name=":5">{{Cite web|url=https://www.thehindubusinessline.com/specials/technophile/samsung-galaxy-m21-all-the-battery-you-need/article31677222.ece|title=Samsung Galaxy M21: All the battery you need|date=26 May 2020}}</ref>
+===Software===
+The phone comes with [[Android 10]] and Samsung's custom [[One UI]] Core 2.0 software overlay. The phone received One UI 3.0 update based on [[Android 11]] on January 27, 2021 and One UI 3.1 on March 31, 2021. The phone also features on the list where Samsung smartphones released after 2019 have been committed to receive updates for a minimum of 4 years,<ref>{{Cite web|title=Samsung Takes Galaxy Security to the Next Level by Extending Updates|url=https://news.samsung.com/global/samsung-takes-galaxy-security-to-the-next-level-by-extending-updates|access-date=2021-02-28|website=news.samsung.com|language=en}}</ref> however if the committed security updates will translate into next Android version upgrades is yet to be cleared by Samsung.
+==References==
+{{Reflist}}
+{{Samsung Galaxy M}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+[[Category:Discontinued Samsung Galaxy smartphones|M21]]
+[[Category:Samsung Galaxy M series|M21]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

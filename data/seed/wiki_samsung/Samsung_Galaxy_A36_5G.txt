@@ -1,0 +1,178 @@
+{{Short description|2025 Android-based smartphone by Samsung}}
+{{Use dmy dates|date=March 2025}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A36 5G
+| subtitle = 
+| part_of = 
+| logo = 
+| logo_size = 100px
+| logo_alt = 
+| image = Samsung Galaxy A36 5G 2025.jpg
+| image_size = 
+| alt = 
+| caption = 
+| codename = 
+| aka = 
+| brand = [[Samsung]]
+| developer = 
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| series = [[Samsung Galaxy A series]]
+| series_label = 
+| family = 
+| model_number = 
+| networks = {{collapsible list
+| '''Technology:'''
+| GSM / HSPA / LTE / 5G
+| [[2G|2G bands]]:
+| GSM 850 / 900 / 1800 / 1900
+| [[3G|3G bands]]:
+| HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100
+| [[4G|4G bands (LTE)]]:
+| 1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 25, 26, 28, 32, 38, 40, 41, 66 - International
+| 1, 2, 3, 4, 5, 7, 12, 13, 14, 20, 25, 26, 28, 29, 30, 38, 39, 40, 41, 48, 66, 71 - USA
+| [[5G|5G bands]]:
+| 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 77, 78 SA/NSA/Sub6 - International
+| 2, 5, 25, 41, 66, 71, 77, 78 SA/NSA/Sub6/mmWave - USA
+| '''Speed:'''
+| HSPA, LTE, 5G
+}}
+| available = 
+| discontinued = <!-- {{End date|df=y|YYYY|MM|DD}} or {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A35 5G]]
+| successor = [[Samsung Galaxy A37 5G]]
+| related = [[Samsung Galaxy A06]] <br /> [[Samsung Galaxy A16]] <br /> [[Samsung Galaxy A26 5G]] <br /> [[Samsung Galaxy A56 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = 162.9 x 78.2 x 7.4 mm (6.41 x 3.08 x 0.29 in)
+| weight = 195 g (6.88 oz)
+| os = '''Original''': [[Android 15]] with [[One UI 7]]<br>'''Current''': [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = [[Qualcomm Snapdragon]] 6 Gen 3
+| cpu = Octa-core (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)
+| gpu = Adreno 710
+| modem = 
+| memory = 6 / 8 and 12{{Nbsp}}GB RAM
+| storage = 128 and 256{{Nbsp}}GB
+| sim = Nano-SIM and [[eSIM]], [[dual SIM]] and dual eSIM support
+| battery = 5,000 [[mAh]]
+| charging = Fast charging up to 45W
+| display = Super [[AMOLED]], 120Hz, 1200 nits (HBM), 1900 nits (peak), 6.7 inches, 1080 x 2340 pixels, Corning [[Gorilla Glass]] Victus+
+| front_camera = {{ubl
+| GalaxyCore GC12A2; 12 MP, f/2.2, 25mm (wide), FoV 80.6°, 1/3.2", 1.12µm
+| '''Video recording:''' 4K@30fps, 1080p@30fps, 10-bit HDR
+}}
+| media = 
+| sound = Stereo speakers
+| water_resistance = IP67, up to {{convert|1|m|ft|abbr=on}} for 30 minutes
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Sony IMX 882; 50 MP, f/1.8, 25mm, FoV 82°, 1/1.96", 0.8µm, PDAF, OIS
+| '''Ultrawide:''' GalaxyCore GC08A3; 8 MP, f/2.2, 16mm, FoV 108.7°, 1/4.0", 1.12μm
+| '''Macro:''' GalaxyCore GC05A3; 5 MP, f/2.4, 1/5.0", 1.12μm, fixed focus
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' 4K@30fps, 1080p@30/60fps, gyro-EIS
+}}
+}}
+
+The '''Samsung Galaxy A36 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|Galaxy A series]]. It was announced along with the [[Samsung Galaxy A56 5G|Galaxy A56 5G]] and [[Samsung Galaxy A26 5G|Galaxy A26 5G]] on 2 March 2025.<ref>{{Cite web |last=Romero |first=Johanna |date=2025-03-02 |title=Samsung introduces the new Galaxy A56 5G, Galaxy A36 5G, and Galaxy A26 5G mid-rangers |url=https://www.phonearena.com/news/samsung-introduces-the-new-galaxy-a56-5g-galaxy-a36-5g-and-galaxy-a26-5g-mid-rangers_id168093 |access-date=2026-09-20 |website=PhoneArena |language=en-US}}</ref> It was unveiled at [[Mobile World Congress|MWC]], [[Barcelona]] on 1 March and later in India on 3 March.<ref name=":1">{{Cite web |last=Peter |title=Samsung Galaxy A36 and Galaxy A56 launch in India with free storage upgrade |url=https://www.gsmarena.com/samsung_galaxy_a36_and_galaxy_a56_launch_in_india_with_free_storage_upgrade-news-66795.php |access-date=6 March 2025 |website=GSMArena.com |language=en-US |archive-date=13 July 2025 |archive-url=https://web.archive.org/web/20250713090143/https://www.gsmarena.com/samsung_galaxy_a36_and_galaxy_a56_launch_in_india_with_free_storage_upgrade-news-66795.php |url-status=live }}</ref><ref name=":0">{{Cite web |date=3 March 2025 |title=Samsung India Launches Galaxy A56 5G, Galaxy A36 5G Featuring Awesome Intelligence, All-New Design and Enhanced Durability |url=https://news.samsung.com/in/samsung-india-launches-galaxy-a56-5g-galaxy-a36-5g-featuring-awesome-intelligence-all-new-design-and-enhanced-durability |access-date= |website=Samsung Newsroom - India |archive-date=27 April 2025 |archive-url=https://web.archive.org/web/20250427145531/https://news.samsung.com/in/samsung-india-launches-galaxy-a56-5g-galaxy-a36-5g-featuring-awesome-intelligence-all-new-design-and-enhanced-durability |url-status=live }}</ref>
+
+== Specifications ==
+
+=== Design ===
+The front and back is made of [[Corning Inc.|Corning]] [[Gorilla Glass]] Victus+ and the frame is made of plastic. The Galaxy A36 5G continues to feature [[IP code|IP67]] dust and water resistance.<ref name=":4">{{Cite web |last=Herbrich |first=Marcus |date=2025-05-11 |title=Samsung Galaxy A36 5G review - The affordable smartphone focuses on security & a premium feel |url=https://www.notebookcheck.net/Samsung-Galaxy-A36-5G-review-The-affordable-smartphone-focuses-on-security-a-premium-feel.1013221.0.html |access-date=2026-09-20 |website=Notebookcheck |language=en}}</ref> Alongside other models in the Ax6 series, it continues to feature a flat frame and the Key Island. It also introduces a single camera module design.<ref name=":4" />
+{| class="wikitable"
+!Galaxy A36 5G
+|-
+|{{ubl|{{Color icon|#c6cce7|}} Awesome Lavender|{{Color icon|#dad9db|}} Awesome White|{{Color icon|#dfefdb|}} Awesome Lime|{{Color icon|#404145|}} Awesome Black}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The phone features a {{convert|6.7|in|mm|abbr=on}}, with an Infinity-O Display, 1080 x 2340 px resolution, 19.5:9 ratio (~385 ppi density), and Super AMOLED with 120Hz [[refresh rate]].<ref name=":3" />
+
+==== Battery ====
+The device have the same 5000mAh battery capacity from its predecessor, but upgraded its charging speed up to 45W Fast Charging (alongside the [[Samsung Galaxy A56 5G|Galaxy A56 5G]], a first for the Galaxy A series).<ref name=":2">{{Cite web |date=2025-03-01 |title=Mid-range, maxed out: Samsung unveils the Galaxy A26 5G, A36 5G & A56 5G |url=https://www.androidauthority.com/samsung-galaxy-a26-a36-a56-5g-3530959/ |access-date=2025-12-26 |website=Android Authority |language=en}}</ref>
+
+==== Processor and memory ====
+The A36 uses the [[Qualcomm Snapdragon]] 6 Gen 3 chipset.<ref name=":1" /> It marks the first time Samsung used a Qualcomm chipset on the Galaxy A series since the [[Samsung Galaxy A05|Galaxy A05s]]. Storage options include either 128GB or 256GB (both with UFS 2.2) while RAM options include 6 GB, 8 GB or 12 GB, with the latter being a first for the Galaxy A3x series.<ref name=":3" /> It is the first iteration of the Galaxy A3x series that no longer has a microSD card slot.<ref name=":3" />
+
+'''Camera'''
+
+The rear camera setup was carried over from its predecessor (50 MP main camera, 8 MP ultrawide, and 2 MP macro). A slight upgrade was made on the front camera, 12 MP (with 10-bit HDR) versus 13 MP from its predecessors.<ref name=":0" />
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|50&#x20;MP (OIS)
+|f/1.8
+|[[4K resolution|4K]]@30fps
+|-
+|''Ultra-wide''
+|8&#x20;MP
+|f/2.2
+|[[1080p]]@30fps
+|-
+|''Macro''
+|5&#x20;MP
+|f/2.4
+|—
+|-
+! colspan="2" |'''Front camera'''
+|12&#x20;MP
+|f/2.2
+|4K@30fps
+|-
+| colspan="5" |References:<ref>{{Cite web |date=2025-03-26 |title=Samsung Galaxy A36 review (Camera, photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a36-review-2814p5.php |access-date=2026-09-20 |website=GSMArena |language=en-US}}</ref>
+|}
+
+==== Ports and connectivity ====
+On the bottom of the smartphone, there is a [[USB-C]] 2.0 port, two [[Microphone|microphones]] and a [[stereo speakers]]. On the top, there is an additional microphone and a [[dual SIM]] tray (SIM 1 + SIM 2 or SIM 1 + eSIM 1 or dual eSIM — eSIM compatibility depends on region)<ref name=":2" />. On the right side, there is the volume rocker and the power button. Like its predecessors, the A36 5G doesn't have the headphone jack.
+
+=== Software ===
+Like the Galaxy A26 5G and the [[Samsung Galaxy A56 5G|Galaxy A56 5G]], it has [[Android 15]] with [[One UI#One UI 7|One UI 7]] pre-installed. It will get 6 OS updates and 6 years of security updates (until 2031).<ref name=":3">{{Cite web |title=Samsung Galaxy A36 review |url=https://www.gsmarena.com/samsung_galaxy_a36-review-2814.php |access-date=2025-12-26 |website=GSMArena.com |language=en-US}}</ref> Initially, security updates were set to end by 2031, but was quietly extended by 1 year (until March 2032).<ref name=":12">{{Cite web |last=Yash |date=2025-11-14 |title=Samsung extends 7-year updates to many devices |url=https://www.sammyfans.com/2025/11/13/samsung-extends-7-year-updates-to-many-devices/ |access-date=2026-03-26 |website=Sammy Fans |language=en-US}}</ref> Like its A5x counterparts, it is the first Galaxy A3x device to support Google's Seamless Updates (which it works by installing updates to a secondary system partition that the device boots from whenever it is restarted). <ref>{{Cite web |last=Vlad |title=One of Samsung's latest mid-rangers supports seamless updates, another one doesn't |url=https://www.gsmarena.com/one_of_samsungs_latest_midrangers_supports_seamless_updates_another_one_doesnt-news-67403.php |access-date=2026-09-13 |website=GSMArena.com |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A36 5G'''
+|[[Android 15]]<br><small>(One UI 7.0)</small>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-09-24 |title=The stable One UI 8 update is now rolling out to the Galaxy A36 |url=https://www.sammobile.com/news/stable-one-ui-8-update-rolling-out-galaxy-a36/ |access-date=2025-10-09 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-05-18 |title=Samsung updates Galaxy A36 with stable One UI 8.5 |url=https://www.sammobile.com/news/samsung-updates-galaxy-a36-with-stable-one-ui-8-5/ |access-date=2026-05-18 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-15 |title=Galaxy A36 gets stable One UI 9.0 (Android 17) update |url=https://www.sammobile.com/news/galaxy-a36-gets-stable-one-ui-9-0-android-17-update/ |access-date=2026-10-15 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|March 2032<ref name=":12" />
+|}
+
+==References==
+{{reflist}}
+
+==External links==
+
+* {{Official website|1=https://www.samsungmobilepress.com/media-assets/galaxy-a36-5g?tab=specs|name=Official Galaxy A36 5G specifications on Samsung Mobile Press}}<br />
+{{Samsung Galaxy A}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Samsung Galaxy A series|A36]]
+[[Category:Samsung smartphones|Galaxy A36]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

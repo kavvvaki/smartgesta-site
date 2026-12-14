@@ -1,0 +1,90 @@
+{{short description|2021 smartphone from Samsung}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy A82 5G <br /> <small>(Samsung Galaxy Quantum 2 in South Korea)</small>
+| codename         = 
+| logo             = <!-- file name only, i.e. example.png -->
+| logo_size        = <!-- include "px" - Uses users default image size if omitted -->
+| image            = 
+| image_size       = <!-- include "px" - Uses users default image size if omitted -->
+| alt              = 
+| caption          = 
+| brand            = [[Samsung Galaxy]]
+| manufacturer     = [[Samsung Electronics|Samsung]]
+| slogan           = <!-- Phone-specific slogan; must cite source -->
+| colors           = 
+| series           = [[Samsung Galaxy A series]]
+| model_number     = 
+| networks         = 2G / 3G / 4G LTE / 5G
+| released         = July 2021
+| available        = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued     = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = [[Samsung Galaxy A80]] <br /> [[Samsung Galaxy A71|Samsung Galaxy A Quantum]]
+| successor        = [[Samsung Galaxy M53 5G|Samsung Galaxy Quantum 3]]
+| related          = 
+| type             = [[Smartphone]]
+| form_factor      = bar
+| dimensions       = {{convert|161.9|mm|in|abbr=on}} H <br /> {{convert|73.8|mm|in|abbr=on}} W <br /> {{convert|8.1|mm|in|abbr=on}} D
+| weight           = {{convert|176|g|oz|abbr=on}}
+| os               = {{ubl|'''Original''': [[Android 11]] with [[One UI]] 3.1|'''Current''': [[Android 14]] with [[One UI]] 6.1}}
+| soc              = Qualcomm SM8150 Snapdragon 855+ (7 nm), BELA security
+| cpu              = Octa-core (1x2.96 GHz Kryo 485 & 3x2.42 GHz Kryo 485 & 4x1.78 GHz Kryo 485)
+| gpu              = Adreno 640 (700 MHz)
+| modem            = 
+| memory           = 6GB [[Random Access Memory|RAM]]
+| storage          = 128GB
+| memory_card      = microSDXC
+| sim              = Nano-SIM
+| battery          = Li-Po 4500 mAh
+| charging         = 25W fast charging
+| input            = '''Sensors''': Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass
+| display          = {{convert|6.7|in|mm|abbr=on}}<br />Dynamic AMOLED 2X, 120Hz, 1200 nits (peak)<br />1440 x 3040 pixels, 19:9 ratio<br />502 ppi density
+| external_display = 
+| rear_camera      = {{ubl
+| '''Primary:''' 64 [[Megapixel|MP]], [[f-number|f/]]1.8, 26mm, 1/1.72", 0.8[[Micrometre|µm]], [[Phase detection autofocus|PDAF]], OIS
+| '''Ultrawide:''' 12 [[Megapixel|MP]], [[f-number|f/]]2.2, 123°, 1.12[[Micrometre|µm]]
+| '''Macro:''' 5 [[Megapixel|MP]], [[f-number|f/]]2.4, 1/5.0", 1.12[[Micrometre|µm]]
+| LED flash, [[Panorama]], [[High dynamic range|HDR]]
+| [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30/60/240[[Frame rate|fps]]; gyro-EIS
+}}
+| front_camera     = {{ubl
+| 10 [[Megapixel|MP]], [[f-number|f/]]2.2, (wide)
+| [[High dynamic range|HDR]]
+| [[1080p]]@30[[Frame rate|fps]]
+}}
+| sound            = 3.5mm Audio Jack
+| connectivity     = [[USB Type-C]] 2.0<br />[[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth]] 5.0, A2DP, LE
+| water_resistance = 
+| other            = 
+| sar              = 
+| hac              = 
+| website          = <!-- {{URL|www.example.com}} -->
+| references       = <ref name=":0">{{cite web |url=https://phoneaqua.com/samsung-galaxy-a82-2044.php |title= Samsung Galaxy A82 5G Full Specifications|last= |first= |date= |website= |publisher= PhoneQUA|access-date= |quote=}}</ref><ref>{{cite web |url=https://www.gsmarena.com/samsung_galaxy_quantum_2-10850.php |title= Samsung Galaxy Quantum 2 (Samsung Galaxy A82 5G) Full Phone Specifications|last= |first= |date= |website= |publisher= GSMArena|access-date= |quote=}}</ref><ref>{{cite web |url= https://gadgets360.com/samsung-galaxy-a82-price-in-india-100844|title= Samsung Galaxy A82 Specifications|author=<!--Not stated--> |date=|website= Gadgets360|publisher= |access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy A82 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] unveiled by Samsung Electronics.<ref>{{cite web|author1= Yordan|url=https://www.gsmarena.com/samsung_accidentally_confirms_the_galaxy_a82_5g_existence-news-48968.php|title= Samsung confirms the Galaxy A82 5G's existence|date= |website= |publisher= GSMArena|access-date= |quote=}}</ref> The phone has a triple-camera setup with a 64 MP main camera, a 6.7 in (161.9 mm) FHD+ Infinity-O display, and a 4500 mAh Li-Po battery.<ref name=":0"/>
+
+== Samsung Galaxy Quantum 2 ==
+Samsung Galaxy A82 5G was released as Samsung Galaxy Quantum 2 in [[South Korea]].<ref>{{cite news |last= |first= |date= |title= Galaxy Quantum 2 specs revealed via Google Play Console - Sammobile
+|url= https://www.sammobile.com/news/galaxy-a-quantum-2-specs-revealed/|work= |location= |access-date=}}</ref>
+
+== Software ==
+The phone shipped with [[One UI#One UI 3|One UI 3.1]] and [[Android 11]]. On May 6, 2021, Samsung announced that the Galaxy A82 5G will have a quarterly security-patch upgrade from its launch.<ref>{{cite web |url=https://www.notebookcheck.net/The-Samsung-Galaxy-A82-5G-will-have-a-quarterly-security-patch-upgrade-schedule-on-its-launch.537761.0.html |title=The Samsung Galaxy A82 5G will have a quarterly security-patch upgrade schedule on its launch |website=NotebookCheck.net News |date=May 6, 2021 |accessdate=July 17, 2021 }}</ref>
+
+Banking on Samsung's 2019–2025 update schedule, the phone should be eligible for three major Android OS upgrades.
+
+In January 2022, Samsung began rolling out the [[One UI#One UI 4|One UI 4]] update to the Galaxy A82 devices.<ref>{{cite web |url=https://www.sammyfans.com/2022/01/11/android-12-based-one-ui-4-0-update-released-for-samsung-galaxy-a82-5g/ |title=Android 12 based One UI 4.0 update released for Samsung Galaxy Quantum 2 (A82 5G) |website=SammyFans |date=January 11, 2022 |accessdate=February 4, 2022}}</ref> Since then, several Galaxy devices have received the flavor of the latest software version.
+
+Samsung Galaxy A82 got three major updates until [[Android 14]] with [[One UI#One UI 6.1|One UI 6.1]].
+
+== References ==
+{{reflist}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A82]]
+[[Category:Samsung Galaxy A series|A82]]
+{{Samsung-mobile-stub}}

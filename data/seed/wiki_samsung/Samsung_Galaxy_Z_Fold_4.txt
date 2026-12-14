@@ -1,0 +1,166 @@
+{{Short description|2022 foldable smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z Fold 4
+| codename = 
+| logo = [[File:Galaxy Z Fold 4 Logo.svg|frameless|class=skin-invert]]
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy Z Fold 4.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = 
+| aka = Samsung Galaxy Fold 4 (in certain European countries)
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Graygreen, Phantom Black, Beige, Burgundy
+| series = [[Samsung Galaxy Z series|Galaxy Z]]
+| model_number = '''International models''':<br>SM-F936x (last letter varies by carrier and international models)<br>'''Japanese models''':<br>SCG16 ([[au (mobile phone company)|au]])<br>SC-55C ([[NTT Docomo]])
+| networks = GSM / CDMA / HSPA / EVDO / LTE / [[5G]]
+| released = {{Start date and age|2022|08|25}}
+| available = {{Start date and age|2022|08|25}}
+| discontinued = {{End date and age|2023|07|26}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy Z Fold 3]]
+| successor = [[Samsung Galaxy Z Fold 5]]
+| related = [[Samsung Galaxy S22]]<br>[[Samsung Galaxy Z Flip 4]]
+| type = [[Foldable smartphone]]
+| form_factor = Foldable [[Slate phone|slate]]
+| dimensions = '''Folded:'''<br>{{convert|155.1|mm|in|abbr=on}} H<br>{{convert|67.1|mm|in|abbr=on}} W<br>{{convert|14.2-15.8|mm|in|abbr=on}} D<br>'''Unfolded:'''<br>{{convert|155.1|mm|in|abbr=on}} H<br>{{convert|130.1|mm|in|abbr=on}} W<br>{{convert|6.3|mm|in|abbr=on}} D
+| weight = {{convert|263|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 12L]] with [[One UI#One UI 4|One UI 4.1.1]]<br>'''Current:''' [[Android 16]] with [[One UI#One UI 8|One UI 8]]
+| soc = [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8/8+_Gen 1_(2022)|8+ Gen 1]]
+| cpu = Octa-core (1x 3.19 GHz Cortex-X2 & 3x 2.75 GHz Cortex-A710 & 4x 2.0 GHz Cortex-A510)
+| gpu = [[Adreno]] 730
+| modem = 
+| memory = 12{{Nbsp}}GB RAM
+| storage = 256{{Nbsp}}GB, 512{{Nbsp}}GB and 1{{Nbsp}}TB  [[Universal Flash Storage|UFS]] 3.1
+| memory_card = Non-expandable
+| sim = [[Nano-SIM]] and [[eSIM]]
+| battery = 4400 mAh
+| charging = USB PD: 25W (PPS), 15W (non-PPS)<br>Fast wireless charging 15W<br>Reverse wireless charging 4.5W
+| input = {{Plainlist|
+*[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 3.2]]
+*[[Fingerprint scanner]]
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Proximity sensor]]
+*[[Compass]]
+*[[Barometer]]
+}}
+| display = Dynamic [[AMOLED]] 2X<br>{{resx|2176|1812}}, 7.6 in (19.3 cm), ~6:5 [[Display aspect ratio|aspect ratio]], 373 [[Pixel density|ppi]],<br>[[HDR10+]], 120{{nbsp}}Hz [[refresh rate]], 1200 nits (peak)
+| external_display = {{ubl
+|Dynamic AMOLED 2X
+|{{resx|2316|904}}, 6.2 in (15.7 cm), ~23.1:9 ratio, 401 ppi,
+|120{{nbsp}}Hz refresh rate, 1000 nits (peak), [[Gorilla Glass|Corning Gorilla Glass Victus+]]
+}}
+| rear_camera = 50 MP, f/1.8, 24mm (wide), 1/1.76", 1.0μm, Dual Pixel PDAF, OIS<br>10 MP, f/2.4, 52mm (telephoto), 1/3.6", 1.0μm, PDAF, OIS, 3x optical zoom<br>12 MP, f/2.2, 123°, 12mm (ultrawide), 1.12μm<br>LED flash, HDR, panorama<br>8K@24fps, 4K@60fps, 1080p@60/240fps (gyro-EIS), 720p@960fps (gyro-EIS), HDR10+
+| front_camera = 16 MP, f/1.8, 1.0μm, under display<br>'''Cover camera:'''<br>10 MP, f/2.2, 24mm (wide), 1/3", 1.22μm
+| sound = Stereo speakers
+| connectivity = [[Wi-Fi]] 802.12 7, [[dual-band]], [[Wi-Fi Direct]], hotspot<br>[[Bluetooth#Bluetooth_5.2|Bluetooth 5.2]], A2DP, LE, aptX HD<br>A-GPS, GLONASS, GALILEO, BDS
+| water_resistance = [[IP Code|IPX8]] (up to 1.5m for 30 mins
+| other = 
+| sar = 0.96 W/kg (head)<br>0.92 W/kg (body)
+| hac = 
+| website = {{URL|samsung.com/us/smartphones/galaxy-z-fold4|Galaxy Z Fold 4}}
+| references = <ref>{{cite web|url=https://phoneaqua.com/samsung-galaxy-z-fold-4-5135.php|title=Samsung Galaxy Z Fold 4|author=PhoneAqua|date=|website=www.phoneaqua.com|publisher=|access-date= |quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_z_fold4-11737.php|title= Samsung Galaxy Z Fold 4|author= |date= 5 August 2022|website= GSMArena|publisher= |access-date=|quote=}}</ref><ref>{{cite web|url=https://www.samsung.com/global/galaxy/galaxy-z-fold4/specs/|title= Galaxy Z Fold4 - Specs|author=<!--Not stated--> |date= 10 August 2022|website=Samsung|publisher=|access-date= |quote=}}</ref><ref>{{cite web|url=https://www.phonearena.com/phones/Samsung-Galaxy-Z-Fold-4_id11909|title= Samsung Galaxy Z Fold 4 Specs|author=<!--Not stated--> |date= 10 August 2022|website=PhoneArena|publisher=|access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy Z Fold 4''' (stylized as '''''Samsung Galaxy Z Fold4''''', sold as '''''Samsung Galaxy Fold 4''''' in certain territories) is an [[Android (operating system)|Android]]-based [[foldable smartphone]] developed and marketed by [[Samsung Electronics]], as part of its [[Samsung Galaxy Z series|Galaxy Z series]]. It was announced on August 10, 2022, at the [[Samsung]]'s [[Galaxy Unpacked]] event,<ref>{{cite web|url=https://news.samsung.com/global/invitation-galaxy-unpacked-august-2022-unfold-your-world|title= [Invitation] Galaxy Unpacked August 2022: Unfold Your World|author=<!--Not stated--> |date= 20 July 2022|website= Samsung Newsroom|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_z_fold4_unveiled_with_refined_displays_and_better_cameras-news-55365.php|title=Samsung Galaxy Z Fold4 unveiled with better cameras, refined design|author= Peter|date= 10 August 2022|website=GSMArena|publisher= |access-date= |quote=}}</ref> alongside the [[Samsung Galaxy Z Flip 4|Galaxy Z Flip 4]] and the [[Samsung Galaxy Watch 5|Galaxy Watch 5]], and released subsequently on August 25, 2022, as the successor to the [[Samsung Galaxy Z Fold 3|Galaxy Z Fold 3]].<ref>{{cite web |url= https://www.techradar.com/news/samsung-galaxy-z-fold-4|title= Samsung Galaxy Z Fold 4: here's everything we know so far|first=Tom |last=Bedford |date= 18 August 2022|publisher= TechRadar}}</ref><ref>{{cite web|url=https://www.techadvisor.com/news/mobile-phone/samsung-galaxy-z-fold-4-3811933/|title= Samsung Galaxy Z Fold 4: Everything you need to know|first=Lewis|last=Painter|date=15 March 2022|publisher=TechAdvisor}}</ref>
+
+The Galaxy Z Fold 4 was succeeded by the [[Samsung Galaxy Z Fold 5|Galaxy Z Fold 5]] on July 26, 2023.
+
+== Specifications ==
+=== Design ===
+The Z Fold 4's outer display and back panel use [[Gorilla Glass]] Victus+, whilst the foldable inner display is made of Samsung's proprietary "Ultra-Thin Glass" with two protective [[PET plastic]] layers covering it, the top of which is a replaceable screen protector.
+
+The Z Fold 4 has an IPX8 ingress protection rating for water resistance, with dust resistance not being rated. The outer frame is constructed from aluminum, marketed as 'Armor Frame' by Samsung.
+
+The Samsung Galaxy Z Fold 4 is available in four colors: Phantom Black, Beige, Graygreen and Burgundy.<ref>{{cite web |url= https://www.phonearena.com/news/galaxy-z-fold-4-official-colors_id140059|title= Galaxy Z Fold 4 colors - all the official colors are here!|last= Mariyan|first= Slavov|date= 12 August 2022|website= PhoneArena|publisher= |access-date= |quote=}}</ref>
+
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Galaxy Z Fold 4
+|-
+! scope="row" |Base colors
+|{{ubl|{{Color icon|#313131|}} Phantom Black|{{Color icon|#D5CDC0|}} Beige|{{Color icon|#4D5A62|}} Graygreen|{{Color icon|#997179|}} Burgundy|}}
+|}
+
+=== Hardware ===
+The Galaxy Z Fold 4 has two screens: its 6.2-inch external cover display and its foldable 7.6-inch inner display featuring support for the S Pen Pro and the S Pen Fold Edition, with both running at 120 Hz and including support for [[variable refresh rate]] to help maximize power efficiency. 
+
+Compared to the prior generation [[Samsung Galaxy Z Fold 3|Z Fold 3]], the inner display now has a slightly more square aspect ratio (~6:5 vs ~5:4) due to the external cover display being made moderately wider by about +3 mm; along with both it and the actual phone itself being made ever so slightly shorter. Both of these changes end up combining for a notably wider and thus closer to "traditional phone shaped" ~23.1:9 aspect ratio on the external cover display when it's folded, as compared to the Fold 3's notably narrower ~24.5:9.
+
+The device has 12 GB of RAM, and either 256 GB, 512 GB or 1 TB of [[Universal Flash Storage|UFS]] 3.1 flash storage, with no support for expanding the device's storage capacity via micro-SD cards.
+
+The Z Fold 4 is powered by the [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8/8+_Gen 1_(2022)|8+ Gen 1]].<ref>{{cite web |url= https://www.sammobile.com/news/galaxy-z-fold-4-benchmarked-snapdragon-8-plus-gen-1-chipset/|title= Galaxy Z Fold 4 gets benchmarked with the Snapdragon 8+ Gen 1 chipset|last= Adnan|first= Farooqui|date= 14 June 2022|website= SAMMOBILE|publisher= |access-date= |quote=}}</ref>
+
+The device's included battery is a 4400 [[Ampere hour|mAh]] dual-cell unit that fast charges via [[USB-C]] up to 25 W, or via wireless charging up to 15 W. 
+
+The Z Fold 4 features three rear cameras, including a 50 MP wide-angle camera, a 12 MP ultra-wide camera, and a 10 MP telephoto camera. The wide camera shares its sensor with the S22 and S22+, replacing the previous 12 MP sensor, and the telephoto camera has been upgraded from 2x to 3x optical zoom. It has two front-facing cameras, with a 10 MP camera on the cover display and a 4 MP under-display camera on the right half of the inner display, which now has a less visibly apparent display covering with almost double the pixel density of the previous model.<ref>{{cite web |url= https://www.phonearena.com/news/galaxy-z-fold-4-camera_id140538|title= Galaxy Z Fold 4 camera — the official camera specs are here!|last= Aleksandar|first= Anastasov|date= 18 August 2022|website= PhoneArena|publisher= |access-date= |quote=}}</ref>
+
+=== Software ===
+The Samsung Galaxy Z Fold 4 ships with [[Android 12L]] based [[One UI]] 4.1.1.<ref>{{cite web |last1=Andronico |first1=Mike |title=Is the $1,799 Galaxy Z Fold 4 worth preordering? Here are our early impressions |url=https://www.cnn.com/cnn-underscored/electronics/samsung-galaxy-z-fold-4-pre-order |website=CNN Underscored |access-date=10 August 2022 |language=en |date=10 August 2022}}</ref> They enabled a couple of new "Labs" features for multi-window fans. With these new options enabled, users can now swipe the corner of an app inward to enable Pop-Up View. They can also swipe from the edges of the screen using two fingers to enable multi-window mode on the fly. It was eligible for 4 Android OS upgrades and 5 years of security updates (until 2027).<ref name="Website-1">{{Cite web |last=Iyer |first=Karthik |date=2022-08-24 |title=How many software updates will the Samsung Galaxy Z Fold 4 get? |url=https://www.xda-developers.com/samsung-galaxy-z-fold-4-software-updates/ |access-date=2026-10-15 |website=XDA |language=en}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''Z Fold 4'''
+|[[Android 12|Android 12L]]<br><small>(One UI 4.1.1)</small>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022<ref name=":0">{{cite web |url=https://www.gsmarena.com/samsung_galaxy_z_flip4_and_z_fold4_get_stable_one_ui_50_with_android_13-news-56567.php |title=Samsung Galaxy Z Flip4 and Z Fold4 get stable One UI 5.0 and Android 13 |publisher=GSMArena |date=17 November 2022 |accessdate=10 December 2022}}</ref>''</small><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite news |last=Schoon |first=Ben |date=2023-02-13 |title=Samsung is also rolling out One UI 5.1 to Galaxy Z Fold 4, Fold 3, and Flip 3 |url=https://9to5google.com/2023/02/13/samsung-galaxy-z-fold-4-one-ui-5-1/ |archive-url=https://web.archive.org/web/20230327173539/https://9to5google.com/2023/02/13/samsung-galaxy-z-fold-4-one-ui-5-1/ |archive-date=2023-03-27 |access-date=2026-07-17 |work=9to5Google |language=en-US}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''Dectember 2023<ref name=":1">{{cite web |url=https://www.sammobile.com/news/galaxy-z-fold-4-flip-4-official-one-ui-6-update-usa/ |title=Galaxy Z Fold 4 and Flip 4 get official One UI 6 update at long last |publisher=SamMobile |date=16 December 2023 |accessdate=7 January 2024}}</ref>''</small><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-05-02 |title=BREAKING: Galaxy Z Fold 4 gets One UI 6.1 update with AI features |url=https://www.sammobile.com/news/galaxy-z-fold-4-one-ui-6-1-update-released-korea/ |access-date=2026-07-17 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1.1)</small><br><small>''September 2024''</small><ref>{{Cite web |last=Vasile |first=Cosmin |date=2026-07-16 |title=Samsung expands One UI 6.1.1 to more devices: Galaxy S22, Z Flip 4, and Z Fold 4 |url=https://www.phonearena.com/news/samsung-galaxy-s22-flip4-fold4-one-ui-6.1.1-update_id162825 |access-date=2026-07-17 |website=PhoneArena |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025<ref name=":2">{{cite web |url=https://www.sammobile.com/news/us-galaxy-z-fold-4-and-z-flip-4-get-the-one-ui-7-update/ |title=US Galaxy Z Fold 4 and Z Flip 4 get the One UI 7 update |publisher=SamMobile |date=2 May 2025 |accessdate=4 May 2025}}</ref>''</small>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-10-07 |title=One UI 8 reaches Galaxy Z Flip 4 and Z Fold 4 |url=https://www.sammobile.com/news/one-ui-8-reaches-galaxy-z-flip-4-fold-4/ |access-date=2026-10-15 |website=SamMobile |language=en-US}}</ref>
+|''Within 2027''<ref name="Website-1" />
+|}
+
+
+== Gallery ==
+<gallery>
+File:Front of the Samsung Galaxy Z Fold 4.jpg|Front of the Samsung Galaxy Z Fold 4
+</gallery>
+== See also==
+{{Commons category}}
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Z Flip 4]]
+
+{{S-start}}
+{{S-bef
+| before = [[Samsung Galaxy Z Fold 3]]
+}}
+{{S-ttl
+| title = Samsung Galaxy Z Fold 4
+| years = 2022
+}}
+{{S-aft
+| after = [[Samsung Galaxy Z Fold 5]]
+}}
+{{S-end}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.samsung.com/us/smartphones/galaxy-z-fold4/}}
+
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Foldable smartphones]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with 8K video recording]]
+[[Category:Flagship smartphones]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z Fold 4]]
+[[Category:Samsung Galaxy Z series]]

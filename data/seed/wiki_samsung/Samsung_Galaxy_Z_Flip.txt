@@ -1,0 +1,161 @@
+{{short description|2020 foldable smartphone by Samsung Electronics}}
+{{about|the first-generation Z Flip|the series|Samsung Galaxy Z series}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z Flip<br>Samsung Galaxy Z Flip 5G
+| codename = Bloom
+| logo = [[File:Galaxy Z Flip Logo.svg|frameless|class=skin-invert]]
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = [[File:Samsung Galaxy Z Flip fold cr.jpg|175px]][[File:Samsung Galaxy Z Flip - 7.jpg|175px]]
+| family = [[Samsung Galaxy]]
+| caption = Top: the first-generation Galaxy Z Flip unfolded to an approximate 90 degree angle<br/>Bottom: the phone folded (glossy purple version shown here)
+| aka = Samsung Galaxy Flip (in certain European territories)
+| brand = [[Samsung]]
+| series = [[Samsung Galaxy Z series|Galaxy Z Flip]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| model_number = '''International models:'''<br>SM-F700x (LTE)<br>SM-F707x (5G)<br>(Last letter varies by carrier and international models)<br>'''Japanese models:'''<br>SCV47 ([[au (mobile phone company)|au]], 4G)<br>SCG04 (au, 5G)
+| networks = [[2G]], [[3G]], [[4G]], [[4G LTE]], [[5G]]
+| released = '''4G''': {{Start date and age|2020|02|11}}<br>'''5G''': {{Start date and age|2020|06|22}}
+| available = '''4G''': {{Start date and age|2020|02|14}}<br>'''5G''': {{Start date and age|2020|08|07}}
+| discontinued = {{End date and age|2021|08|11}}
+| units_sold = 
+| units_shipped = 
+| predecessor = 
+| successor = [[Samsung Galaxy Z Flip 3]]
+| related = [[Samsung Galaxy Fold]]<br>[[Samsung Galaxy S20]]<br>[[Samsung Galaxy Note 20]]<br>[[Samsung Galaxy Z Fold 2]]
+| type = [[Foldable smartphone]]
+| form_factor = Foldable [[Form factor (mobile phones)#Slate|slate]]
+| dimensions = '''Unfolded:''' {{convert|167.3|mm|in|abbr=on}} H<br>{{convert|73.6|mm|in|abbr=on}} W<br>{{convert|7.2|mm|in|abbr=on}} D<br>'''Folded:''' {{convert|1|mm|in|abbr=on}} H<br>{{convert|73.6|mm|in|abbr=on}} W<br>{{convert|17.3|mm|in|abbr=on}} D
+| weight = {{convert|183|g|oz|abbr=on}}
+| os = '''Original:'''<br>'''Z Flip''': [[Android 10]] with [[One UI]] 2.1<br>'''Z Flip 5G''': Android 10 with One UI 2.5<br>'''Current:'''<br>[[Android 13]] with One UI 5.1.1
+| soc = '''4G''': [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_800_series_(2013–2021)|855+]]<br>'''5G''': Qualcomm Snapdragon [[List of Qualcomm Snapdragon systems on chips#Snapdragon_800_series_(2013–2021)|865+]]
+| cpu = '''4G''': Octa-core (1x2.95 GHz, 3x2.41 GHz and 4x1.78 GHz) [[Kryo]] 485<br>'''5G''': Octa-core (1x3.09 GHz, 3x2.40 GHz and 4x1.80 GHz) [[Kryo]] 585
+| gpu = '''4G''': [[Adreno]] 640<br>'''5G''': Adreno 650
+| modem = 
+| memory = 8 GB [[LPDDR4X]]
+| storage = 256 GB<br>'''4G''': [[Universal Flash Storage|UFS 3.0]]<br>'''5G''': [[Universal Flash Storage|UFS 3.1]]
+| memory_card = non-expandable
+| battery = 3300 mAh
+| input = {{plainlist|
+*[[Accelerometer]]
+*[[Barometer]]
+*[[Capacitive touchscreen]]
+*[[Electronic fingerprint recognition|Fingerprint scanner]] (side-mounted)
+*[[Pressure sensor]]
+*[[Gyroscope]]
+*[[Hall sensor]]
+*[[Proximity sensor]]
+*[[Magnetometer]]
+*Power button
+*Volume rocker
+}}
+| display = Dynamic [[AMOLED]], HDR10+, 1080 × 2636, {{convert|6.7|in|cm|abbr=on}}, ~22:9 [[Display aspect ratio|aspect ratio]], 425 [[pixel density|ppi]]
+| external_display = Super AMOLED, 112 × 300, {{convert|1.1|in|cm|abbr=on}}, 8:3 aspect ratio, 291 ppi
+| rear_camera = {{val|12|u=MP}}, f/1.8, 27mm, 1/2.55", 1.4&nbsp;μm (wide) + {{val|12|u=MP}}, f/2.2, 12mm, 1.12&nbsp;μm (ultrawide), Dual Pixel PDAF, OIS, LED flash, HDR10+, panorama, 4K@30/60fps, 1080p@60/240fps, 720p@960fps
+| front_camera = {{val|10|u=MP}}, f/2.4, 26mm, 1.22&nbsp;μm, PDAF, HDR, 4K@30fps
+| sound = [[Dolby Atmos]] stereo speakers
+| connectivity = [[Bluetooth#Bluetooth 5|Bluetooth 5.0]]<br>
+[[Wi-Fi]] b/g/n/ac/6
+| other = Physical sound volume keys<br>[[USB-C]]
+| sar = 
+| hac = 
+| website = {{url|https://www.samsung.com/global/galaxy/galaxy-z-flip/}}
+| references = 
+}}
+The '''Samsung Galaxy Z Flip''' is a [[foldable smartphone]] developed and designed by [[Samsung Electronics]] as part of the [[Samsung Galaxy Z series|Galaxy Z series]],<ref>{{Cite web|last=SamMobile|date=12 February 2020|title=Samsung's foldable devices will fall under the Galaxy Z umbrella|url=https://www.sammobile.com/news/samsung-foldable-device-portfolio-new-naming-convention/|access-date=2020-07-11|website=SamMobile|language=en-US}}</ref><ref name="Verge1">{{Cite news|last=Kastrenakes|first=Jacob|date=2020-02-11|title=Samsung's Galaxy Z Flip has the first folding glass display|url=https://www.theverge.com/2020/2/11/21128085/samsung-galaxy-z-flip-folding-glass-display-foldable-phone-unpacked-event|access-date=2020-02-13|website=The Verge|language=en}}</ref> released on February 14, 2020 after being announced in conjunction with the [[Samsung Galaxy S20|Galaxy S20]] series on February 11. It uses a [[flexible display]] that folds, a technology that had appeared previously on the company's [[Samsung Galaxy Fold|Galaxy Fold]], in a [[clamshell design]]. It was the first foldable smartphone with an "ultra-thin" [[glass]] panel (the Galaxy Fold used dual-layer plastic).<ref>{{Cite web |date=2020-02-11 |title=Samsung Galaxy Z Flip rumors: $1,400 foldable phone takes aim at Motorola Razr - CNET |url=https://www.cnet.com/tech/mobile/samsung-galaxy-z-flip-foldable-phone-specs-camera-rumors-1400-price-rival-motorola-razr/?_gl=1*1wc9phz*_up*MQ..*_ga*NTcwOTExOTYuMTc4NjkwOTM5MQ..*_ga_8TEVGCYPY5*czE3ODY5MDkzOTAkbzEkZzAkdDE3ODY5MDkzOTAkajYwJGwwJGgw*_ga_R820W8QX02*czE3ODY5MDkzOTAkbzEkZzAkdDE3ODY5MDkzOTAkajYwJGwwJGgxMjk2ODI2MjU0 |access-date=2026-08-16 |language=en-US}}</ref><ref>[https://news.samsung.com/in/infographic-galaxy-z-flip-a-standout-device-for-those-who-live-to-stand-out <nowiki>[Infographic] Galaxy Z Flip: A Standout Device for Those Who Live to Stand Out – Samsung Newsroom India</nowiki>]</ref>
+
+As with other [[Samsung Galaxy|Galaxy]] devices, the Galaxy Z Flip runs [[Android (operating system)|Android]] and Samsung's [[One UI]] interface. It was the first of the 'Z Flip' line of foldables: its successor, the [[Samsung Galaxy Z Flip 3]], was introduced in 2021.<ref>{{Cite news|last=Gibbs|first=Samuel|date=2021-08-11|title=Samsung launches first water-resistant folding phone and Google watch|url=https://www.theguardian.com/technology/2021/aug/11/samsung-launches-first-water-resistant-folding-phone-and-google-watch|access-date=2025-05-20|work=The Guardian|language=en-GB|issn=0261-3077}}</ref>
+
+== History and release ==
+The Samsung Galaxy Z Flip's existence was first revealed in an advertisement during the [[92nd Academy Awards|2020 Academy Awards]].<ref>{{Cite news|url=https://www.cnn.com/2020/02/10/tech/samsung-galaxy-z-flip/index.html|title=Samsung unexpectedly shows off the Galaxy Z Flip|author=Jordan Valinsky|website=CNN|access-date=2020-02-11}}</ref>  It was unveiled on February 11, 2020 (alongside the [[Samsung Galaxy S20|Galaxy S20]]) and was released on February 14, 2020, or February 28, 2020 in Japan. Unlike the [[Samsung Galaxy Z Fold|Galaxy Z Fold]], the device folds horizontally and uses a hybrid glass coating branded as "Infinity Flex Display".<ref>{{Cite news|url=https://www.theverge.com/2020/2/11/21132345/samsung-galaxy-z-flip-foldable-phone-photos-videos-specs-price-hands-on|title=Samsung Galaxy Z Flip First Look: Folding Glass Changes Everything|work=[[The Verge]]|last=Bohn|first=Dieter|date=11 February 2020|access-date=11 February 2020}}</ref><ref>{{Cite news|url=https://www.cnet.com/news/samsung-galaxy-z-flips-foldable-glass-screen-already-more-impressive-than-razr/|title=Samsung Galaxy Z Flip's foldable glass screen: Already more impressive than the Razr|work=[[CNET]]|last=Dolcourt|first=Jessica|date=13 February 2020|access-date=14 February 2020}}</ref><ref>{{Cite news|url=https://arstechnica.com/gadgets/2020/02/the-galaxy-z-flip-launches-as-samsungs-answer-to-the-moto-razr/|title=Samsung's Galaxy Z Flip is the first foldable with a flexible glass cover|work=[[Ars Technica]]|last=Amadeo|first=Ron|date=11 February 2020|access-date=11 February 2020}}</ref> It was released available in three colors: Mirror Purple, Mirror Black, and Mirror Gold. 
+
+Introduced shortly after the [[Motorola Razr (2020)]]'s release, the Samsung Galaxy Z Flip was widely compared to and served as the main competitor to Motorola's Razr in the emerging foldable clamshell market.<ref>{{Cite web |date=2026-07-24 |title=We're about to witness a critical moment for Samsung's Galaxy Z Flip series |url=https://www.androidauthority.com/samsung-galaxy-z-flip-8-critical-moment-3689798/ |access-date=2026-08-16 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Haselton |first=Todd |date=2020-02-18 |title=The newest folding phones from Samsung and Motorola are already breaking and attracting scratches |url=https://www.cnbc.com/2020/02/18/samsung-galaxy-z-flip-and-motorola-razr-phones-already-have-problems.html |access-date=2026-08-16 |website=CNBC |language=en}}</ref>
+
+On July 22, 2020, Samsung announced a [[5G]] version of the Galaxy Z Flip.<ref>{{Cite web |date=2020 |title=Introducing Galaxy Z Flip 5G: Express Yourself with a Stylish, 5G-Enabled Foldable Smartphone |url=https://news.samsung.com/us/galaxy-z-flip-5g-enabled-foldable-smartphone-unpacked/ |website=Samsung Newsroom}}</ref> This variant was released in two colors:<ref>{{Cite web|last=Schoon|first=Ben|date=2020-07-22|title=Galaxy Z Flip 5G goes official w/ upgraded specs|url=https://9to5google.com/2020/07/22/samsung-galaxy-z-flip-5g-official-specs-price/|access-date=2020-08-08|website=[[9to5Google]]|language=en-US}}</ref> Mystic Bronze and Mystic Gray. The 5G version was also made available in a limited-edition "Mystic White" color.<ref>{{Cite web|last=Davenport|first=Corbin|date=2020-11-30|title=Samsung debuts limited-edition 'Mystic Red' Galaxy Note20 and 'Mystic White' Z Flip 5G|url=https://www.androidpolice.com/2020/11/30/samsung-debuts-limited-edition-mystic-red-galaxy-note20-and-mystic-white-z-flip-5g/}}</ref> In Japan, the Galaxy Z Flip 5G was released on 4 November 2020.
+
+== Specifications ==
+
+=== Design ===
+The Galaxy Z Flip is constructed with an aluminum frame, and {{convert|30|micron|in|abbr=on}}-thick "ultra-thin glass" with a plastic layer similar to the Galaxy Fold, manufactured by Samsung with materials from [[Schott AG]], which is "produced using an intensifying process to enhance its flexibility and durability", and injected with a "special material up to an undisclosed depth to achieve a consistent hardness"; conventional [[Gorilla Glass]] is used for the back panels.<ref>{{Cite web|url=https://www.theverge.com/2020/2/19/21142728/samsung-foldable-glass-galaxy-z-flip-explained-schott-corning|title=Folding Glass: how, why, and the truth of Samsung's Z Flip|last=Hollister|first=Sean|date=19 February 2020|work=[[The Verge]]|language=en|access-date=19 February 2020}}</ref> The Z Flip is the first foldable smartphone to use a glass display, while previous foldable phones such as the [[Motorola Razr (2020)|Motorola Razr]] and the Galaxy Fold have used plastic displays. Using a glass display results in a more durable screen, and reduces the screen crease in the folding point. The hinge mechanism is strengthened with nylon fibers designed to keep dust out; Samsung rated the fold mechanism as supporting up to 200,000 uses.<ref>{{Cite web|url=https://www.theverge.com/2020/2/11/21132345/samsung-galaxy-z-flip-foldable-phone-photos-videos-specs-price-hands-on|title=Hands on with Samsung's Galaxy Z Flip foldable phone|last=Bohn|first=Dieter|date=2020-02-11|website=The Verge|language=en|access-date=2020-02-14}}</ref><ref name="Verge1"/> The device comes in 3 colors for the LTE version which are Mirror Purple, Mirror Black and Mirror Gold. It also comes in 2 colors for the 5G version which are Mystic Bronze and Mystic Gray. However, the color availability may vary depending on country or carrier. The Z Flip is also available in a Limited Edition [[Thom Browne]] model, featuring a red, white, and blue stripe on a gray base.<ref>{{Cite web|url=https://www.samsung.com/global/galaxy/galaxy-z-flip/specs/|title=Specs {{!}} Samsung Galaxy Z Flip|website=The Official Samsung Galaxy Site|language=en|access-date=2020-02-12}}</ref>
+
+=== Hardware ===
+The device uses a [[clamshell design]] to conceal a 6.7" [[21:9 aspect ratio|21:9]] Dynamic [[AMOLED]] display which supports HDR10+. The screen has a circular cutout at the top of the display for the [[front-facing camera]]. The exterior features a small 1.1" external display adjacent to the camera module, which can display the time, date and battery status, interact with notifications, answer phone calls and act as a viewfinder. The [[Qualcomm Snapdragon]] 855+ SoC and [[Adreno]] 640 GPU are utilized, with 8 GB of LPDDR4X RAM and 256 GB of non-expandable UFS 3.0 storage. It uses two batteries which have a total capacity of 3300 mAh, and can be recharged over USB-C at up to 15W wired or wirelessly via [[Qi (standard)|Qi]]. The power button is embedded in the frame and doubles as the fingerprint sensor, with the volume rocker located above. A dual camera setup on the rear has a 12 MP primary sensor and a 12 MP ultrawide sensor. The front-facing camera has a 10 MP sensor.
+
+=== Software ===
+{{See also|Android 10|One UI}}
+The Z Flip is pre-installed with [[Android 10]] and Samsung's [[One UI]] 2 skin. [[Split screen (computing)|Split-screen]] functionality, called "Flex mode" is supported with certain apps like [[YouTube]] and [[Google Duo]].<ref>{{Cite web|url=https://www.theverge.com/2020/2/11/21133907/samsung-galaxy-z-flip-google-split-screen-flex-mode-other-foldables|title=The Galaxy Z Flip's split-screen mode isn't just for Samsung foldables, says Google
+|work=[[The Verge]]|last=Peters|first=Jay|date=11 February 2020|access-date=14 February 2020}}</ref>
+
+==== Software lifecycle ====
+On 18 August 2020, Samsung announced that the Z Flip alongside a selection of other Samsung Galaxy devices, would be supported for three generations of Android software updates, and 4 years of security updates.<ref name=Extended>{{cite web |url=https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades |title=Samsung Raises the Bar for Mobile Experience Innovation Committing to Three Generations of Android OS Upgrades |website=news.samsung.com |language=en |date=31 December 2020 |accessdate=21 May 2021}}</ref>
+
+In December 2020, Samsung announced the Z Flip to be eligible for the [[Android 11]] upgrade with [[One UI#One UI 3|One UI 3]].<ref>{{cite web |url=https://glamsham.com/world/technology/android-11-for-galaxy-z-flip-with-one-ui-3-0-starts-rolling-out/ |title=Android 11 for Galaxy Z Flip with One UI 3.0 starts rolling out |website=Glamsham |language=en |date=1 January 2021 |accessdate=22 February 2021}}</ref>
+
+Owing to the Z Flip being eligible for three generations of Android OS upgrades, Samsung highly likely announced in January 2021 that the phone would receive two more major Android upgrades after receiving Android 11.<ref name=Extended/>
+
+In January 2022, Samsung released the second major OS upgrade for the device, [[One UI#One UI 4|One UI 4]], based on [[Android 12]].<ref>{{cite web |url=https://www.sammobile.com/news/galaxy-z-flip-android-12-update-usa/ |title=Galaxy Z Flip starts getting Android 12 and One UI 4.0 update in the US |publisher=SamMobile |date=10 January 2022 |accessdate=16 May 2022}}</ref> [[Android 13]] with [[One UI#One UI 5|One UI 5]], issued by January 2023, was the last major OS update for the Z Flip.<ref>{{cite web |url=https://www.sammobile.com/news/carrier-locked-galaxy-z-flip-3-z-flip-5g-january-2023-security-update-usa/ |title=Carrier-locked Galaxy Z Flip 3, Z Flip 5G get January 2023 security update in USA |publisher=SamMobile |date=26 January 2023 |accessdate=10 February 2023}}</ref>
+
+==Reception==
+The Z Flip was met with mixed to positive reviews at launch. It was praised for its flagship hardware, form factor, software/UI, display, and camera, but criticized for the price, size of the cover display, and perceived overall fragility. Sascha Segan of ''[[PC Magazine]]'' gave the Z Flip a 3/5, stating that "the Samsung Galaxy Z Flip is the first folding phone to really work, but it's still a costly and potentially fragile fashion object rather than a mainstream hit".<ref>{{Cite web|url=https://www.pcmag.com/reviews/samsung-galaxy-z-flip|title=Samsung Galaxy Z Flip Review|work=[[PC Magazine]]|last=Segan|first=Sascha|date=19 February 2020|access-date=19 February 2020}}</ref>
+
+Jessica Dolcourt of [[CNET]] gave the Z Flip a 7.9/10, calling it "a cohesive device that's easy to pick up and use right away". Dolcourt called Flex Mode "the most unique, interesting and effective feature by far", while noting that battery life was just average and most multimedia was incompatible with the device's aspect ratio, resulting in [[pillarbox]]ing.<ref>{{Cite web|url=https://www.cnet.com/reviews/samsung-galaxy-z-flip-review/|title=Galaxy Z Flip review: Samsung's killer feature is its freestanding screen|work=[[CNET]]|last=Dolcourt|first=Jessica|date=20 February 2020|access-date=20 February 2020}}</ref> Chris Velazco of ''[[Engadget]]'' gave it a 78, praising the form factor, performance and cameras while criticizing the cover display and overall fragility.<ref>{{Cite web|url=https://www.engadget.com/2020/02/21/samsung-galaxy-z-flip-review/|title=Samsung Galaxy Z Flip review: Admire it, don't buy it|work=[[Engadget]]|last=Velazco|first=Chris|date=21 February 2020|access-date=23 February 2020}}</ref><ref>{{cite web |last1=Welch |first1=Chris |title=Galaxy Z Flip durability test calls Samsung's Ultra Thin 'Glass' into question |url=https://www.theverge.com/2020/2/16/21139897/samsung-galaxy-z-flip-ultra-thin-glass-durability-scratch-test-jerryrigeverything |website=The Verge |date=16 February 2020 |access-date=16 Feb 2020}}</ref>
+
+Dieter Bohn of ''[[The Verge]]'' gave the Z Flip a 6/10, concluding that "as with previous [[Foldable smartphone|folding phones]] it is more of an expensive experiment than a real product anybody should buy". Bohn praised the performance and hinge design, but was critical of the price and cameras, noting that the screen's plastic covering was still susceptible to scratches.<ref>{{Cite web|url=https://www.theverge.com/2020/2/21/21146465/samsung-galaxy-z-flip-review-folding-glass-flip-phone-screen-camera-price|title=Galaxy Z Flip review: temper your expectations|work=[[The Verge]]|last=Bohn|first=Dieter|date=21 February 2020|access-date=22 February 2020}}</ref> Samuel Gibbs of ''[[The Guardian]]'' praised the phone's durability, reporting that "the screen looks and works just as great today as it did fresh out of the box" despite being unfolded several dozen times each day for four months.<ref>{{Cite web|url=https://www.theguardian.com/technology/2020/jun/05/samsung-galaxy-z-flip-review-four-months-with-the-folding-phone|title=Samsung Galaxy Z Flip review: four months with the folding phone|work=[[The Guardian]]|last=Gibbs|first=Samuel|date=5 June 2020|access-date=2 September 2020}}</ref>
+
+In comparison to its main rival, [[Motorola Razr (2020)|Motorola Razr]], critics generally felt that the Samsung was more polished and more powerful while also praising its cheaper price.<ref>{{Cite web |last=Muyanja |first=Louise |date=2020-02-13 |title=Five ways the Galaxy Z Flip is more cutting-edge than the Razr |url=https://www.which.co.uk/news/article/five-ways-the-galaxy-z-flip-is-more-cutting-edge-than-the-razr-a6Tqy5e051uW |access-date=2026-08-16 |website=Which? |language=en}}</ref> Industry estimates suggested that Samsung held a dominant share of about 86% and 87% of the foldable market in 2020 and 2021 respectively, although this includes Samsung's Z Fold series as well as Z Flip.<ref>{{Cite web |last=Mohan |first=Babu |date=2022-02-28 |title=Samsung grabbed 96% of the global foldable smartphone market in Q4 2021 |url=https://www.androidcentral.com/samsung-foldable-smartphone-market-q4-2021 |access-date=2026-08-16 |website=Android Central |language=en}}</ref>
+
+[[iFixit]] gave the device a repairability score of 2/10.<ref>{{Cite web|url=https://www.ifixit.com/Teardown/Samsung+Galaxy+Z+Flip+Teardown/131002|title=Samsung Galaxy Z Flip Teardown|work=[[iFixit]]|date=18 February 2020|access-date=19 February 2020}}</ref>
+
+== Gallery ==
+<gallery>
+File:Samsung Galaxy Z Flip (unfolded).png|Unfolded Galaxy Z Flip in Mystic Bronze
+File:Samsung Galaxy Z Flip closed cr.jpg|Galaxy Z Flip when folded
+File:Samsung Galaxy Z Flip opened.jpg|Galaxy Z Flip when opened
+File:Galaxy Z 5G.jpg|Unfolded Galaxy Z Flip & Z Fold 2
+File:Galaxy Z Flip 5G & Galaxy Z Fold2 5G.jpg|Galaxy Z Flip & Z Fold 2 when folded
+File:Samsung Galaxy Z smartphones.jpg|Galaxy Z Flip & Z Fold 2 when opened
+</gallery>
+
+==See also==
+{{Commons category}}
+*[[Huawei Mate X]]
+*[[Xiaomi Mi MIX Alpha]]
+*[[Motorola Razr (2020)]]
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Fold]]
+* {{portal-inline|Telephones}}
+
+{{S-start}}
+{{S-bef
+| before = N/A
+}}
+{{S-ttl
+| title = Samsung Galaxy Z Flip
+| years = 2020
+}}
+{{S-aft
+| after = [[Samsung Galaxy Z Flip 3]]
+}}
+{{S-end}}
+
+==References==
+{{reflist}}
+
+== External links ==
+{{Commons category|Samsung Galaxy Z Flip}}
+* {{Official website| https://www.samsung.com/global/galaxy/galaxy-z-flip/}}
+* {{Official website|https://www.galaxyzflip5manual.com|Samsung Galaxy Z Flip5 User Manual}} – Official Samsung Galaxy Z Flip5 User Manual
+
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Foldable smartphones]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Flip phones]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z Flip]]
+[[Category:Samsung Galaxy Z series]]

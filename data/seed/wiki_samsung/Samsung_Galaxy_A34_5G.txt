@@ -1,0 +1,162 @@
+{{Short description|2023 Android-based smartphone by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A34 5G
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = 삼성 갤럭시 A34.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Front of the Samsung Galaxy A34 5G
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = {{ubl|Awesome Lime| Awesome Graphite|Awesome Silver| Awesome Violet}}
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = SM-A346x<br>(last letter varies by carrier and international models)
+| networks = {{blist|[[2G]]|[[3G]]|[[4G]]|[[5G]]}}
+| released = {{Start date and age|2023|03|24}}
+| available = {{Start date and age|2023|03|24}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A33 5G]]
+| successor = [[Samsung Galaxy A35 5G]]
+| related = [[Samsung Galaxy A04]]<br />[[Samsung Galaxy A14]]<br />[[Samsung Galaxy A24]]<br />[[Samsung Galaxy A54 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|161.3|mm|in|abbr=on}} H <br /> {{convert|78.1|mm|in|abbr=on}} W <br /> {{convert|8.2|mm|in|abbr=on}} D
+| weight = {{convert|199|g|oz|abbr=on}}
+| os = {{ubl|'''Original: '''[[Android 13]] with [[One UI|One UI 5.1]]|'''Current: '''[[Android 17]] with One UI 9.0}}
+| soc = [[MediaTek]] [[List of MediaTek systems on chips|Dimensity]] 1080 (6 nm)
+| cpu = Octa-core (2x2.6 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MC4
+| modem = 
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB, 256{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = Single SIM (Nano-SIM) or Hybrid Dual SIM (Nano-SIM, dual stand-by)
+| battery = 5000 mAh
+| charging = Fast charging 25W
+| display = {{convert|6.6|in|mm|abbr=on}}<br />1080 x 2340 pixels, 19.5:9 ratio (~390 ppi density)<br />Super AMOLED, 120Hz [[refresh rate]]<br />[[Gorilla Glass|Corning Gorilla Glass]] 5
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Sony IMX 582; 48 [[Megapixel|MP]], {{F/|1.8}}, 25mm, FoV 81.4°, 1/2.0", 0.8µm, PDAF, OIS
+| '''Ultrawide:''' Samsung S5K4HAYX or Siliconfile SR846D; 8 [[Megapixel|MP]], {{F/|2.2}}, 16mm, FoV 108.7°, 1/4.0", 1.12µm
+| '''Macro:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], {{F/|2.4}}, 25mm, 1/5.0", 1.12µm, fixed focus
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' [[4k resolution|4K]]@30fps,
+| [[1080p]]@30/60fps
+| [[720p]]@480fps
+}}
+| front_camera = {{ubl
+| Sony IMX 258; 13 [[Megapixel|MP]], {{F/|2.2}}, 25mm (wide), FoV 80.9°, 1/3.06", 1.12µm
+| '''Video recording:'''
+| [[1080p]]@30fps
+| [[4K resolution|4K]]@30fps
+}}
+| sound = Stereo speakers
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth|Bluetooth 5.3]], A2DP, LE<br />A-GPS, GLONASS, GALILEO, BDS, QZSS
+| water_resistance = IP67 dust/water resistant (up to 1m for 30 mins)
+| other = 
+| sar = 
+| hac = 
+| website = 
+| references = <ref>{{cite web |title=Galaxy A34 5G |url=https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a34-5g-lime-128gb-sm-a346elgcins/#specs |website=samsung.com |publisher=Samsung |access-date=30 June 2023}}</ref><ref>{{cite web |title=Samsung Galaxy A34 |url=https://www.gsmarena.com/samsung_galaxy_a34-12074.php |website=gsmarena.com |publisher=GSMArena |access-date=30 June 2023}}</ref>
+}}
+The '''Samsung Galaxy A34 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by [[Samsung Electronics]] as part of its [[Samsung Galaxy A series|Galaxy A series]]. The device was announced alongside the [[Samsung Galaxy A54 5G|Galaxy A54 5G]] on March 15, 2023.<ref>{{cite web |url= https://www.phonearena.com/galaxy-a54-a34-release-date-price-features-news|title= Galaxy A54 and Galaxy A34 release date, price, features, and news|last= Iskra|first= Petrova|date= 2023-03-15|website= PhoneArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a54_a34_official_price_availablitity-news-57909.php|title= Samsung Galaxy A54 and Galaxy A34 debut with 120Hz SuperAMOLED screens|last= |first= |date= 2023-03-15|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://news.samsung.com/global/the-samsung-galaxy-a54-5g-and-galaxy-a34-5g-awesome-experiences-for-all|title= The Samsung Galaxy A54 5G and Galaxy A34 5G: Awesome Experiences for All|last= |first= |date= 2023-03-16|website= Samsung Newsroom|publisher= |access-date= |quote=}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The front has [[Gorilla Glass]] 5 protection, while the back and sides are of plastic material. The Galaxy A34 5G is protected against moisture and dust according to the IP67 standard.<ref>{{Cite web |date=2023-04-19 |title=Samsung Galaxy A34 5G review: Green machine |url=https://www.techadvisor.com/article/1789943/samsung-galaxy-a34-5g-review.html |access-date=2026-09-20 |website=Tech Advisor |language=English}}</ref>
+{| class="wikitable"
+!Galaxy A34 5G
+|-
+|{{ubl|{{Color icon|#8d8ad1|}} Awesome Violet|{{Color icon|#c0c0c0|}} Awesome Silver|{{Color icon|#dcf1a6|}} Awesome Lime|{{Color icon|#202425|}} Awesome Graphite}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The device has a 6.6-inch Super AMOLED Infinity-U display with a 120Hz refresh rate. Compared to the A33 5G, it features a 0.2-inch smaller display screen at 6.4 inches, but with an aspect ratio similar to that of the [[Samsung Galaxy A50|Galaxy A50]].<ref name=":0">{{Cite web |date=2023-04-10 |title=Samsung Galaxy A34 review |url=https://www.gsmarena.com/samsung_galaxy_a34-review-2554.php |access-date=2026-06-12 |website=GSMArena |language=en-US}}</ref>
+
+==== Battery ====
+It is equipped with a 5000 mAh battery and 25W Fast Charging, like [[Samsung Galaxy A33 5G|its predecessor]].<ref name=":0" />
+
+==== Processor and memory ====
+The Galaxy A34 5G is powered by the [[MediaTek]] Dimensity 1080 chipset. It is paired with 6 GB or 8 GB of RAM and 128 GB or 256 GB of internal storage (both with UFS 2.2).<ref>{{Cite web |last=Masiero |first=Manuel |date=2023-04-27 |title=Samsung Galaxy A34 5G smartphone review: Affordable all-rounder with an extra-bright OLED display |url=https://www.notebookcheck.net/Samsung-Galaxy-A34-5G-smartphone-review-Affordable-all-rounder-with-an-extra-bright-OLED-display.709909.0.html |access-date=2025-12-31 |website=Notebookcheck |language=en |quote=Like the Galaxy A33 5G, the Galaxy A34 5G uses UFS 2.2 memory, but can utilize the speed of the storage chips better than the predecessor, especially in sequential reading, which shortens the times of loading processes.}}</ref> It has expandable storage up to 1 TB.
+
+==== Camera ====
+The device features a triple rear camera setup, with the depth sensor removed from this generation. It has a 48 MP main with OIS, 8 MP ultrawide, and 5 MP [[Macro photography|macro]]. The front camera maintains a 13 MP sensor. Like its predecessor, It can record videos up to [[4K resolution|4K]]@30fps at both rear and front.<ref>{{Cite web |date=2025-01-27 |title=Samsung Galaxy A34 5G review: Should you buy it? |url=https://www.androidauthority.com/samsung-galaxy-a34-5g-review-3328618/ |access-date=2026-06-12 |website=Android Authority |language=en}}</ref>
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|48&#x20;MP (OIS)
+|f/1.8
+|[[4K resolution|4K]]@30fps
+|-
+|''Ultra-wide''
+|8&#x20;MP
+|f/2.2
+|[[1080p]]@30fps
+|-
+|''Macro''
+|5&#x20;MP
+|f/2.4
+|—
+|-
+! colspan="2" |'''Front camera'''
+|13&#x20;MP
+|f/2.2
+|4K@30fps
+|-
+| colspan="5" |References:<ref>{{Cite web |date=2023-04-10 |title=Samsung Galaxy A34 review (Camera: photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a34-review-2554p5.php |access-date=2026-09-20 |website=GSMArena.com |language=en-US}}</ref>
+|}
+
+==== Ports and connectivity ====
+The phone uses [[USB-C]]; much like other recent phones. There are two microphones; the first is between the speaker and the charging port, and the second microphone is located on the top. Depending on the version, the phone features a slot for 1 [[SIM card]] and a [[microSD]] memory card up to 1 TB or a hybrid slot for 2 SIM cards. On the right side are the volume buttons and the power button.<ref name=":0" />
+
+=== Software ===
+The device comes with [[Android 13]] and One UI 5.1 pre-installed, and like its predecessor, supports 4 OS upgrades and 5 years of security updates (support ending within 2028).<ref name=":1">{{Cite web |last=Matei |first=Mihai |date=2023-03-15 |title=Samsung's Galaxy A54 5G and A34 5G will get lots of updates |url=https://www.sammobile.com/news/samsung-galaxy-a54-a34-5g-four-major-os-upgrades/ |access-date=2026-09-20 |website=SamMobile |language=en-US}}</ref> Alongside the [[Samsung Galaxy A05|Galaxy A05]], [[Samsung Galaxy A14|A14]], [[Samsung Galaxy A24|A24]] and [[Samsung Galaxy A54 5G|A54 5G]], it is the last Galaxy A series device to support 32-bit applications.<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |archive-date=2025-02-07 |access-date=2025-02-07 |website=docs.samsungknox.com}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A34 5G'''
+|[[Android 13]]<br><small>(One UI 5.1)</small>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-11-23 |title=Galaxy A34 is also getting stable Android 14 (One UI 6) update! |url=https://www.sammobile.com/news/galaxy-a34-stable-android-14-one-ui-6-update-released/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-05-13 |title=One UI 6.1 update released to Galaxy A34 without any AI features |url=https://www.sammobile.com/news/galaxy-a34-one-ui-6-1-update-released-no-ai-features/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''June 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-06-09 |title=Galaxy A34 finally gets Android 15 (One UI 7) update! |url=https://www.sammobile.com/news/galaxy-a34-gets-android-15-one-ui-7-update/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-10-01 |title=Galaxy A54 and A34 owners: One UI 8 for your phone is here! |url=https://www.sammobile.com/news/galaxy-a54-a34-one-ui-8-android-16-update/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''June 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-01 |title=Samsung updates Galaxy A34 with stable One UI 8.5 |url=https://www.sammobile.com/news/samsung-updates-galaxy-a34-with-stable-one-ui-8-5/ |access-date=2026-06-12 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''November 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-11-04 |title=Samsung updates Galaxy A34 with One UI 9.0 (Android 17) |url=https://www.sammobile.com/news/samsung-updates-galaxy-a34-with-one-ui-9-0-android-17/ |access-date=2026-11-06 |website=SamMobile |language=en-US}}</ref>
+|''Expected within 2028''<ref name=":1" />
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+
+* {{Official website|1=https://www.samsungmobilepress.com/media-assets/galaxy-a34-5g?tab=specs|name=Official Galaxy A34 5G specifications on Samsung Mobile Press}}<br />
+{{Samsung Galaxy A}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Discontinued Samsung Galaxy smartphones|A34]]
+[[Category:Samsung Galaxy A series|A34]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

@@ -1,0 +1,171 @@
+{{Distinguish||text=the Japanese version of the Galaxy A25 5G, which is a rebranded [[Samsung Galaxy A06|Galaxy A06 5G]]}}
+{{Short description|2024 Android-based smartphone manufactured by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A25 5G
+| subtitle = 
+| part_of = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| logo_alt = 
+| image = Samsung Galaxy A25 5G 2024.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Samsung Galaxy A25 5G on display in the Philippines
+| aka = 
+| developer = 
+| manufacturer = [[Samsung Electronics]]
+| colors = Blue Black, Blue, Light Blue, Yellow
+| series = [[Samsung Galaxy A series]]
+| family = [[Samsung Galaxy]]
+| model_number = 
+| networks = 2G / 3G / 4G LTE / 5G NR
+| released = {{Start date and age|2023|12|16}}
+| available = <!-- Country {{Start date|df=y|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|df=y|YYYY|MM|DD}} or {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A24]]
+| successor = [[Samsung Galaxy A26 5G]]
+| related = [[Samsung Galaxy A05]]<br />[[Samsung Galaxy A15]]<br />[[Samsung Galaxy A35 5G]]<br />[[Samsung Galaxy A55 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|161|mm|in|abbr=on}} H <br /> {{convert|76.5|mm|in|abbr=on}} W <br /> {{convert|8.3|mm|in|abbr=on}} D
+| weight = {{convert|197|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 14]] with [[One UI#Versions|One UI 6.0]]<br>'''Current:''' [[Android 17]] with One UI 9.0
+| soc = [[Exynos]] 1280 (5 nm)
+| cpu = Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G68
+| modem = 
+| memory = 6, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128, 256{{Nbsp}}GB
+| memory_card = Micro SD up to 1TB
+| sim = Nano-SIM
+| battery = Li-Ion 5000 mAh
+| charging = Fast charging 25W (in-box charger not included)
+| display = {{convert|6.5|in|mm|abbr=on}}<br />1080 x 2340 px resolution, 19.5:9 ratio (~396 ppi density)<br />Super AMOLED, 120Hz, 1000 nits (HBM)
+| sound = Stereo speakers
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Samsung ISOCELL (S5K)JN1; 50 MP, f/1.8, 27mm, FoV 78.5°, 1/2.76", 0.64µm, PDAF, OIS
+| '''Ultrawide:''' Samsung ISOCELL (S5K)4HA; 8 MP, f/2.2, 16mm, FoV 108.7°, 1/4.0", 1.12µm
+| '''Macro:''' GalaxyCore GC02M1; 2 MP, f/2.4, 1/5.0", 1.75µm, fixed focus
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' 4K@30fps, 1080p@30/60fps, 720p@30fps; gyro-EIS
+}}
+| front_camera = {{ubl
+| Hynix Hi-1339; 13 MP, f/2.2, 25mm (wide), FoV 81.1°, 1/3.06", 1.12µm
+| '''Video recording:''' 1080p@30fps
+}}
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct<br />Bluetooth 5.3, A2DP, LE
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]]
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Compass]]
+| water_resistance =
+| other = 
+| status = 
+| sar = 
+| hac = 
+| test_mode = 
+| made_in = 
+| website = 
+| references = <ref name="specs">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a25-12555.php|title=Samsung Galaxy A25|website=GSMArena|date=11 December 2023|access-date=23 January 2024|archive-date=11 August 2025|archive-url=https://web.archive.org/web/20250811154439/https://www.gsmarena.com/samsung_galaxy_a25-12555.php|url-status=live}}</ref><ref>{{Cite web|url=https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a25-5g-blue-128gb-sm-a256ezbgins/#specs|title=Galaxy A25 5G - Specs|date=11 December 2023|website=Samsung Electronics|access-date=23 January 2024|archive-date=29 April 2025|archive-url=https://web.archive.org/web/20250429220213/https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a25-5g-blue-128gb-sm-a256ezbgins/#specs|url-status=live}}</ref>
+}}
+
+The '''Samsung Galaxy A25 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|Galaxy A series]]. It was announced on 11 December 2023 and was released along with the [[Samsung Galaxy A15]] 5 days later.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a15_a15_5g_and_galaxy_a25_5g_announced-news-60884.php|title=Samsung Galaxy A15, A15 5G and Galaxy A25 5G announced|date=11 December 2023|website=GSMArena|access-date=23 January 2024|archive-date=2 August 2025|archive-url=https://web.archive.org/web/20250802045206/https://www.gsmarena.com/samsung_galaxy_a15_a15_5g_and_galaxy_a25_5g_announced-news-60884.php|url-status=live}}</ref><ref>{{Cite web|url=https://www.gadgets360.com/mobiles/news/samsung-a25-a15-5g-4g-price-vietnam-launch-specifications-galaxy-4659609|title=Samsung Galaxy A25 5G, Galaxy A15 5G, Galaxy A15 4G Launched: Price, Specifications|date=11 December 2023|website=Gadgets360|access-date=23 January 2024|archive-date=27 March 2025|archive-url=https://web.archive.org/web/20250327134519/https://www.gadgets360.com/mobiles/news/samsung-a25-a15-5g-4g-price-vietnam-launch-specifications-galaxy-4659609|url-status=live}}</ref><ref>{{Cite web|url=https://news.samsung.com/in/samsung-galaxy-a25-5g-galaxy-a15-5g-with-awesome-camera-and-new-editing-features-launched-in-india|title=Samsung Galaxy A25 5G, Galaxy A15 5G with Awesome Camera and New Editing Features Launched in India|date=27 December 2023|website=Samsung Newsroom}}</ref><ref name=":1">{{Cite web|url=https://www.sammobile.com/news/galaxy-a15-and-galaxy-a25-go-official-with-key-island-design/|title=Galaxy A15 and Galaxy A25 go official with 'Key Island' design|date=11 December 2023|website=SamMobile|last=Mihai|first=Matei|access-date=23 January 2024|archive-date=24 January 2025|archive-url=https://web.archive.org/web/20250124102432/https://www.sammobile.com/news/galaxy-a15-and-galaxy-a25-go-official-with-key-island-design/|url-status=live}}</ref> It was released on January 17, 2024, in the United States.<ref>{{Cite web|url=https://www.phonearena.com/news/samsung-galaxy-a25-5g-us-release-price-launch-deals-amazon-best-buy_id154460|title=Samsung has quietly put the Galaxy A25 5G mid-ranger on sale in the US alongside the Galaxy S24|date=18 January 2024|website=PhoneArena|last=Diaconescu|first=Adrian|access-date=27 February 2024|archive-date=21 February 2025|archive-url=https://web.archive.org/web/20250221060423/https://www.phonearena.com/news/samsung-galaxy-a25-5g-us-release-price-launch-deals-amazon-best-buy_id154460|url-status=live}}</ref>
+
+Starting from this device model, only a 5G model would be released, with [[Samsung Galaxy A24|its predecessor]] being the last A2x model to be released with 4G connectivity only.
+
+== Specifications ==
+
+=== Design ===
+The display is made of Corning [[Gorilla Glass]] 5. The frame and back panel are made of plastic. The design of the device looks almost similar to its predecessor, but the rear panel is now completely flat, and the transition between the rear panel and the camera unit is smoother.<ref name=":02">{{Cite web |title=Samsung Galaxy A25 review |url=https://www.gsmarena.com/samsung_galaxy_a25-review-2661.php |access-date=2025-10-12 |website=GSMArena.com |language=en-US}}</ref>
+
+On the right side are the volume buttons and the smartphone lock button combined with a fingerprint sensor. It is also the last A2x device to include a 3.5mm headset jack.<ref name=":0">{{Cite web |title=Samsung Galaxy A25 review |url=https://www.gsmarena.com/samsung_galaxy_a25-review-2661.php |access-date=2025-10-12 |website=GSMArena.com |language=en-US}}</ref>
+{| class="wikitable"
+!Galaxy A25 5G
+|-
+|{{ubl|{{Color icon|#edeeec|}} Light Blue|{{Color icon|#9aa9c7|}} Blue|{{Color icon|#161824|}} Blue Black|{{Color icon|#f4f5b3|}} Yellow}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+It has a 6.5 inch diagonal notched display, Super AMOLED type, rounded corners and a resolution of 1080 × 2340 pixels, with a maximum refresh rate of 120 Hz.<ref name=":1" />
+
+==== Battery ====
+The Galaxy A25 5G is equipped with a 5000 mAh battery and 25W Fast Charging, like [[Samsung Galaxy A24|its predecessor]].<ref>{{Cite web |last=Akhtar |first=Iyaz |date=2024-04-06 |title=Samsung Galaxy A25 5G Review |url=https://www.pcmag.com/reviews/samsung-galaxy-a25-5g |access-date=2026-07-08 |website=PCMag |language=en}}</ref>
+
+==== Processor and memory ====
+The chipset uses the Samsung Exynos 1280, which was first used on the [[Samsung Galaxy A33 5G|Galaxy A33 5G]] and [[Samsung Galaxy A53 5G|Galaxy A53 5G]]. Its internal storage is either 128 or 256 GB (which uses UFS 2.2<ref>{{Cite web |last=Herbrich |first=Marcus |date=2024-02-17 |title=Samsung Galaxy A25 5G smartphone review - Colorful, sustainable and really good! Is there a catch? |url=https://www.notebookcheck.net/Samsung-Galaxy-A25-5G-smartphone-review-Colorful-sustainable-and-really-good-Is-there-a-catch.803305.0.html |access-date=2025-12-30 |website=Notebookcheck |language=en |quote=The Samsung handset has only opted for the UFS 2.2 standard which is ok compared to the competition, however, in general, it can't be regarded as really fast.}}</ref>) expandable with a microSD card up to 1 TB, while the RAM options are either in 6 or 8 GB.<ref>{{Cite news |last=Romero |first=Andrew |date=2023-12-13 |title=Samsung reveals the first two Galaxy A phones with funky ‘Key Island’ design |url=https://9to5google.com/2023/12/13/samsung-key-island-galaxy-a25-a15/ |archive-url=https://web.archive.org/web/20251216164036/https://9to5google.com/2023/12/13/samsung-key-island-galaxy-a25-a15/ |archive-date=2025-12-16 |access-date=2026-07-08 |work=9to5Google |language=en-US}}</ref>
+
+==== Camera ====
+The device features a rear triple-camera setup: 50 MP main (now with OIS, a first in the Galaxy A2x series), 8 MP ultrawide (up from the 5 MP on its predecessor), 2 MP [[Macro photography|macro]]. Its front camera has a 13 MP sensor. It can record videos up to [[4K resolution|4K]]@30fps for the rear only and [[1080p]]@60fps at both rear and front.<ref name=":2">{{Cite web |date=2024-01-25 |title=Samsung Galaxy A25 review (Camera, photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a25-review-2661p5.php |access-date=2026-07-08 |website=GSMArena |language=en-US}}</ref>
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|50&#x20;MP (OIS)
+|f/1.8
+|[[4K resolution|4K]]@30fps
+|-
+|''Ultra-wide''
+|8&#x20;MP
+|f/2.2
+|[[1080p]]@30fps
+|-
+|''Macro''
+|2&#x20;MP
+|f/2.4
+|—
+|-
+! colspan="2" |'''Front camera'''
+|13&#x20;MP
+|f/2.2
+|1080p@30fps
+|-
+| colspan="5" |References:<ref name=":2" />
+|}
+
+=== Software ===
+Alongside the [[Samsung Galaxy A15|Galaxy A15]], [[Samsung Galaxy A35 5G|Galaxy A35]], and the [[Samsung Galaxy A55 5G|Galaxy A55 5G]], the device is slated to receive 4 OS upgrades and 5 years of security updates (expected within 2029).<ref name=":04">{{Cite web |date=11 March 2024 |title=Samsung Galaxy A55 5G and Galaxy A35 5G: Awesome Innovations and Security Engineered for Everyone |url=https://news.samsung.com/global/samsung-galaxy-a55-5g-and-galaxy-a35-5g-awesome-innovations-and-security-engineered-for-everyone |website=Samsung Newsroom (Global)}}</ref> It also marks the last time these devices will receive this level of support, as its successors all had 6 years of support.<ref>{{Cite web |last=Romero |first=Johanna |date=2025-03-02 |title=Samsung introduces the new Galaxy A56 5G, Galaxy A36 5G, and Galaxy A26 5G mid-rangers |url=https://www.phonearena.com/news/samsung-introduces-the-new-galaxy-a56-5g-galaxy-a36-5g-and-galaxy-a26-5g-mid-rangers_id168093 |access-date=2025-12-26 |website=PhoneArena |language=en-US}}</ref>
+
+Starting with the Galaxy A25, the Galaxy A2x series no longer supports 32-bit ARMv7 applications due to restrictions in the SoC. Devices that were released prior to the Galaxy A25 continue to support 32-bit apps.<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=2025-02-07 |website=docs.samsungknox.com |archive-date=2025-02-07 |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live }}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A25 5G'''
+|[[Android 14]]<br><small>(One UI 6.0)</small>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-22 |title=Galaxy A25 gets the One UI 7 update! |url=https://www.sammobile.com/news/galaxy-a25-one-ui-7-android-15-update-released-korea/ |access-date=2025-12-30 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-10-06 |title=Galaxy A25 gets One UI 8 (Android 16) update |url=https://www.sammobile.com/news/galaxy-a25-one-ui-8-android-16-update/ |access-date=2025-12-30 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''June 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-01 |title=Galaxy A25 gets stable One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-a25-gets-stable-one-ui-8-5-update/ |access-date=2026-06-04 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''November 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-11-16 |title=Samsung releases stable One UI 9.0 update for Galaxy A25 |url=https://www.sammobile.com/news/samsung-releases-stable-one-ui-9-0-update-galaxy-a25/ |access-date=2026-11-16 |website=SamMobile |language=en-US}}</ref>
+|
+|''Within 2029''<ref name=":04" />
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+
+[[Category:Samsung Galaxy A series|A25]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung smartphones|Galaxy A25]]
+[[Category:Mobile phones with multiple rear cameras]]

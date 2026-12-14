@@ -1,0 +1,72 @@
+{{Short description|2020 Android smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Xcover Pro
+| codename = 
+| logo = Samsung Galaxy X Cover Pro logo.jpg
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Xcover Pro back view.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| brand = [[Samsung]]
+| caption = Back of the Samsung Galaxy Xcover Pro
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = 
+| series = [[Samsung Galaxy Xcover series|Galaxy Xcover]]
+| model_number = SM-G715FN/DS (International); SM-G715W (Canada); SM-G715U (USA); SM-G715U1 (USA Unlocked)
+| networks = 
+| released = {{Start date and age|2020|01}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy Xcover FieldPro]]
+| successor = [[Samsung Galaxy Xcover 6 Pro]]
+| related = 
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|159.9|mm|in|abbr=on}} H<br>{{convert|76.7|mm|in|abbr=on}} W<br>{{convert|10|mm|in|abbr=on}} D
+| weight = {{convert|218|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 10]] with [[One UI|One UI 2.0]]<br>'''Current:''' [[Android 13]] with [[One UI|One UI 5.1]]
+| soc = [[Samsung Exynos]] 9611 (10nm)
+| cpu = Octa-core (4x2.3 GHz Cortex-A73 & 4x1.7 GHz Cortex-A53)
+| gpu = Mali-G72 MP3
+| modem = 
+| memory = 4{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 64{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = Single SIM (Nano-SIM) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = 4050 mAh
+| charging = Fast charging 15W
+| input = 
+| display = {{convert|6.3|in|mm|abbr=on}}<br>{{resx|1080|2340}} resolution, 19.5:9 aspect ratio (~409 ppi density)<br>[[Gorilla Glass|Corning Gorilla Glass 5]]
+| external_display = 
+| rear_camera = 25 MP, f/1.7, 26mm (wide), PDAF
+8 MP, f/2.2, 123˚ (ultrawide), 1/4.0", 1.12&nbsp;μm<br>Dual-LED flash, HDR, panorama<br>1080p@30fps
+| front_camera = 13 MP, f/2.0, (wide), 1/3.1", 1.12&nbsp;μm<br>1080p@30fps
+| sound = 
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac/k/v/r, dual-band, Wi-Fi Direct, hotspot<br>Bluetooth 5.0, A2DP, LE
+| water_resistance = IP68 dust/water resistant (up to 1.5m for 35 mins)
+| other = 
+| sar = 
+| hac = 
+| website = <!-- {{URL|www.example.com}} -->
+| references = <ref name=":gsmarena">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_xcover_pro-10001.php|title=Samsung Galaxy Xcover Pro|author=GSMArena|date=|website=www.gsmarena.com|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://gadgets360.com/samsung-galaxy-xcover-pro-price-in-india-91428|title=Samsung Galaxy Xcover Pro Specifications|author=Gadgets360|date=|website=www.gadgets360.com|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url= https://www.gizmochina.com/product/samsung-galaxy-xcover-pro/|title=Samsung Galaxy Xcover Pro|author=GIZMOCHINA|date=|website=www.gizmochina.com|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.phonearena.com/phones/Samsung-Galaxy-XCover-Pro_id11321|title=Samsung Galaxy Xcover Pro specs|author=PhoneArena|date=11 October 2022|website=www.phonearena.com|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://phoneaqua.com/samsung-galaxy-xcover-pro-2010.php|title=Samsung Galaxy Xcover Pro|author=PhoneAqua|date=|website=www.phoneaqua.com|publisher=|access-date=|quote=}}</ref>
+}}
+The '''Samsung Galaxy Xcover Pro''' is an Android-based smartphone designed and manufactured by Samsung. The device is intended to be a work-friendly device as opposed to a more personal cellular device. It has a tough, rugged design that is supposed to protect the devices internals. The device does not feature 5G capabilities, which are often found in personal devices. The device is intended to work on Wi-Fi connection.<ref>{{Cite web|date=2021-09-12|title=Samsung Galaxy XCover Pro review: Form over function|url=https://www.androidauthority.com/samsung-galaxy-xcover-pro-review-1645599/|access-date=2022-05-27|website=Android Authority|language=en}}</ref> The phone was announced and released in January 2020.<ref name=":gsmarena"/>
+
+== Walmart ==
+In the Spring of 2020, the worldwide retail store Walmart made a deal with Samsung to purchase 740,000 Samsung Galaxy Xcover Pro devices. This agreement is Samsung's largest mobile enterprise deal in the US. These devices were to be used by Walmart Associates in stores. The devices are used to assist associates in daily tasks and also were chosen to replace the use of Walkie-Talkies and barcode scanners. They are starting to be replaced by Google Pixel 8a beginning in 2025.<ref>{{Cite web |date=2020-06-04 |title=Walmart buys 740,000 Samsung Galaxy XCover Pros for use in its stores in the US |url=https://www.gsmarena.com/walmart_buys_740000_samsung_galaxy_xcover_pros_for_use_in_its_stores_in_the_us-news-49468.php |access-date=2024-02-25 |website=GSMArena |language=en}}</ref>
+
+== References ==
+{{Reflist}}
+
+{{Samsung Galaxy Xcover}}
+{{Samsung phones}}
+
+[[Category:Discontinued Samsung Galaxy smartphones|Xcover Pro]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with user-replaceable battery]]
+
+{{Telecomm-stub}}

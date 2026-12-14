@@ -1,0 +1,83 @@
+{{Short description|2023 Android smartphone manufactured by Samsung}}{{About|5G version of Galaxy M14|the 4G version|Galaxy M14}}{{Infobox mobile phone
+| name = Samsung Galaxy M14 5G
+| codename = 
+| logo = 
+| logo_size = 260px
+| image = Samsung Galaxy M14 5G in Navy Blue.jpg
+| caption = Samsung Galaxy M14 5G in Navy Blue
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| colors = Navy Blue, Light Blue, Silver
+| series = [[Samsung Galaxy M series]]
+| model_number = SM-M146B, SM-M146B/DSN
+| networks = GSM / HSPA / LTE / 5G
+| released = <!-- {{Start date and age|2023|04|17}} -->
+| available = <!-- india{{Start date|2023|04|21}} (Samsung) --> Global {{Start Date|2023|05}} (Samsung)
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| related = 
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|166.8|mm|in|abbr=on}} H <br /> {{convert|77.2|mm|in|abbr=on}} W <br /> {{convert|9.4|mm|in|abbr=on}} D
+| weight = {{convert|206|g|oz|abbr=on}}
+| os = [[Android 13]] with [[One UI|One UI 5.1]]<br> upgradable to [[Android 15]] with [[One UI|One UI 7]]<ref>{{Cite web |last=Tech |first=NDTV Profit |date=2025-05-30 |title=Samsung Provides Android 15-Based One UI 7 Update To Galaxy M14, Other Devices |url=https://www.ndtvprofit.com/technology/samsung-provides-android-15-based-one-ui-7-update-to-galaxy-m14-other-devices |access-date=2025-07-24 |website=NDTV Profit |language=en}}</ref>
+| soc = [[Exynos]] 1330 (5nm)
+| cpu = Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MP2
+| modem = 
+| memory = 4 and 6 {{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 64/128GB ([[eMMC 5.1]])
+| memory_card = microSDHC
+| sim = Single SIM (Nano-SIM) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = 6000 mAh
+| charging = Fast charging 15W (Global) and 25W (India)
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Proximity sensor]]
+* [[Compass]]
+| display = 6.6 inches Full HD+ 90Hz and Gorilla Glass 5
+| rear_camera = {{ubl
+ |50 MP, f/1.8, (wide), PDAF
+ |2 MP, f/2.4, (macro)
+ |2 MP, f/2.4, (depth)
+ |LED flash, panorama, HDR
+ |1080p@30fps
+}}
+| front_camera = {{ubl
+ | 13 MP, f/2.0, (wide)
+ | 1080p@30fps
+}}
+| sound = Yes
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct<br />Bluetooth	5.2, A2DP, LE
+| water_resistance = Unsupported
+| other = 
+| sar = * 0.48 W/kg (head)
+* 1.53 W/kg (body)
+| hac = 
+| website = <!-- {{URL|www.samsung.com/in}} -->
+| references = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m14-12160.php|title= Samsung Galaxy M14|last= |first= |date= 8 March 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref>
+<ref>{{cite web |url= https://techsgenie.com/samsung-galaxy-m14-5g-mobile-launching-today|title= Samsung Galaxy M14|last= |first= |date= 14 May 2023|website= Techs Genie|publisher= |access-date= |quote=}}</ref>
+| made_in = Vietnam(Global), United Kingdom(Global)
+and India
+| predecessor = [[Samsung Galaxy M13|Samsung Galaxy M13 5G]]
+| successor = [[Samsung Galaxy M15 5G]]
+}}
+The '''Samsung Galaxy M14 5G''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed and manufactured by [[Samsung Electronics]]. This phone was announced on March 8, 2023.<ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m14_5g_price_availability-news-57822.php|title= Samsung Galaxy M14 5G brings Exynos 1330 and 6,000mAh battery|date= 8 March 2023|website= GSMArena}}</ref><ref>{{cite web|url= https://www.91mobiles.com/hub/samsung-galaxy-m14-5g-launched-support-page-live-india/|title= Samsung Galaxy M14 5G with Exynos 1330 SoC, 6,000mAh battery launched|last= Sai|first= Krishna|date= 8 March 2023|website= 91 Mobiles|publisher= |access-date= |quote= |archive-date= 23 March 2023|archive-url= https://web.archive.org/web/20230323023108/https://www.91mobiles.com/hub/samsung-galaxy-m14-5g-launched-support-page-live-india/|url-status= dead}}</ref><ref>{{cite web |url= https://www.msn.com/en-in/money/topstories/samsung-galaxy-m14-5g-launched-with-6-000mah-battery-50mp-camera-specs-price-and-more/amp/ar-AA18p2Ii|title= Samsung Galaxy M14 5G launched with 6,000mAh battery, 50MP camera: Specs, price and more|last= |first= |date= 8 March 2023|website= [[Microsoft Start]]|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.androidauthority.com/samsung-galaxy-m14-5g-3294171/|title= Samsung Galaxy M14 5G launched: This is a budget battery beast|last= Hadlee|first= Simons|date= 8 March 2023|website= Android Authority|publisher= |access-date= |quote=}}</ref> It was released with Android 13 out of the box and received its first major OS update, Android 14, in December 2023 and its last major update, Android 15, based on [[One UI 7]].<ref>{{cite web|url= https://samorbit.com/samsung-galaxy-m14-5g-android-14-update/|title= Stable Android 14 Arrives for Samsung Galaxy M14 5G|date= 12 December 2023|website= SAMOrbit|publisher= |access-date= |quote= |archive-date= 12 December 2023|archive-url= https://web.archive.org/web/20231212101058/https://samorbit.com/samsung-galaxy-m14-5g-android-14-update/|url-status= dead}}</ref>
+
+== References ==
+{{reflist}}
+
+{{Samsung phones}}
+{{Samsung Galaxy M}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M14 5G]]
+[[Category:Samsung Galaxy M series|M14 5G]]

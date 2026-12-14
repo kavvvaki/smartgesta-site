@@ -1,0 +1,174 @@
+{{short description|2023 Android smartphone by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A14<br />Samsung Galaxy A14 5G
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy A14 5G 2023 model (cropped).jpg
+| image_size = 250px
+| alt = Samsung Galaxy A14 5G back
+| caption = The back of the Galaxy A14 5G
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Black, Light Green, Dark Red, Silver
+| series = [[Samsung Galaxy A series]]
+| model_number = (A14 5G) SM-A146B, SM-A146B/DS, SM-A146P, SM-A146P/DS, SM-A146U, SM-A146U1, SM-A146U1/DS, SM-A146W, SM-A146P/N, SM-A146P/DSN, SM-S146VL, SM-A146M, (A14 LTE) SM-A145F, SM-A145F/DSN, SM-A145M, SM-A145M/DS, SM-A145P, SM-A145R
+| networks = {{ubl
+ |'''A14:''' GSM / HSPA / LTE
+ |'''A14 5G:''' GSM / HSPA / LTE / 5G
+}}
+| released = {{ubl
+ |'''A14:''' {{Start date and age|2023|03|27}}
+ |'''A14 5G:''' {{Start date and age|2023|01|12}}
+}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A13]]
+| successor = [[Samsung Galaxy A15]]
+| related = [[Samsung Galaxy A04]]<br />[[Samsung Galaxy A24]]<br />[[Samsung Galaxy A34 5G]]<br />[[Samsung Galaxy A54 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|167.7|mm|in|abbr=on}} H <br /> {{convert|78|mm|in|abbr=on}} W <br /> {{convert|9.1|mm|in|abbr=on}} D
+| weight = {{ubl
+ |'''A14:''' {{convert|201|g|oz|abbr=on}}
+ |'''A14 5G:''' {{convert|202|g|oz|abbr=on}}
+}}
+| os = {{ubl|'''Original: '''[[Android 13]] with [[One UI Core]] 5.0|'''Current: '''[[Android 15]] with [[One UI]] 7}}
+| soc = {{ubl
+ |'''A14:''' [[Mediatek]] MT6769 Helio G80 (12 nm) (Europe & Middle East) or [[Exynos]] 850 (8 nm) (America & Asia)
+ |'''A14 5G(SM-A146P):''' [[Mediatek]] MT6833 Dimensity 700 (7 nm)
+ |'''A14 5G(SM-A146B):'''[[Exynos]] 1330 (5 nm)
+}}
+| cpu = {{ubl
+ |'''A14:''' Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)
+ |'''A14 5G:''' (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+}}
+| gpu = {{ubl
+ |'''A14:''' Mali-G52 MC2
+ |'''A14 5G(SM-A146P)''' Mali-G57 MC2
+ |'''A14 5G(SM-A146B)''' Mali-G68 MP2
+}}
+| modem = 
+| memory = 4 and 6{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 64 and 128{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = Nano-SIM
+| battery = Li-Po 5000 mAh
+| charging = 15W Adaptive Fast Charging
+| input = * [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Compass]]
+* [[Barometer]]
+* [[Near-field communication|NFC]]
+| display = {{ubl
+ |'''A14:''' {{convert|6.6|in|mm|abbr=on}}<br />1080 x 2408 px resolution, 20:9 ratio (~400 ppi density)<br />PLS LCD, 60 Hz [[refresh rate]]
+ |'''A14 5G:''' {{convert|6.6|in|mm|abbr=on}}<br />1080 x 2408 px resolution, 20:9 ratio (~400 ppi density)<br />PLS LCD, 90 Hz [[refresh rate]]
+}}
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''A14:'''
+| '''Primary:''' [[Samsung]] [[ISOCELL]] (S5K)JN1; 50 [[Megapixel|MP]], {{F/|1.8}}, 26mm, FoV 78.8°, 1/2.76", 0.64&nbsp;[[Micrometre|µm]], [[Phase detection autofocus|PDAF]]
+| '''[[Ultra wide angle lens|Ultrawide]]:''' Hynix Hi-556; 5 [[Megapixel|MP]], {{F/|2.2}}, 17mm, FoV 102°, 1/5.0", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''Macro:''' 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]], FF
+| '''A14 5G:'''
+| '''Primary:''' [[Samsung]] [[ISOCELL]] (S5K)JN1; 50 [[Megapixel|MP]], {{F/|1.8}}, 26mm, FoV 78.8°, 1/2.76", 0.64&nbsp;[[Micrometre|µm]], [[Phase detection autofocus|PDAF]]
+| '''Macro:''' GalaxyCore GC02M1; 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC02M1B; 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]]
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]], [[720p]]@30[[Frame rate|fps]]
+}}
+| front_camera = {{ubl
+| Hynix Hi-1336; 13 [[Megapixel|MP]], {{F/|2.0}}, 27mm (wide), FoV 78.1°, 1/3.06", 1.12µm, FF
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]], [[720p]]@30[[Frame rate|fps]]
+}}
+| sound = Mono speaker, 3.5 mm auxiliary (headphone jack)
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct<br />[[Bluetooth#Bluetooth 5.2|Bluetooth 5.2]], A2DP, LE
+| water_resistance = None
+| other = 
+| sar = 
+| hac = 
+| website = * {{URL|https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a14-silver-128gb-sm-a145fzswxme/}}
+* {{URL|https://www.samsungmobilepress.com/media-assets/galaxy-a14-5g}}
+| references = <ref name="gsmarena-4g">{{Cite web |url= https://www.gsmarena.com/samsung_galaxy_a14-12151.php|title= Samsung Galaxy A14|last= |first= |date= 28 February 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref name="gsmarena-5g">{{Cite web |url= https://www.gsmarena.com/samsung_galaxy_a14_5g-12004.php|title= Samsung Galaxy A14 5G|last= |first= |date= |website= GSMArena|publisher= |access-date= |quote=}}</ref><ref name="gadgetsnow-5g">{{cite web |url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-A14-5G|title= Samsung Galaxy A14 5G Price & Specs|last= |first= |date= |website= GadgetsNow|publisher= |access-date= |quote=}}</ref><ref name="gadgetsnow-4g">{{cite web |url=https://gadgetsnow.indiatimes.com/mobile-phones/samsung-galaxy-a14-4g |title=Samsung Galaxy A14 4G Price in India, Full Specifications (10 Jan 2025) |last= |first= |date= |website= GadgetsNow|publisher= |access-date= |quote=}}</ref><ref name="phonearena-5g">{{cite web |url=https://www.phonearena.com/phones/Samsung-Galaxy-A14-5G_id12080 |title=
+Samsung Galaxy A14 5G Specs |last= |first= |date= 28 October 2025|website=PhoneArena |publisher= |access-date= |quote=}}</ref>
+}}
+
+The '''Samsung Galaxy A14''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed and manufactured by [[Samsung Electronics]]. The 5G model was announced on January 4, 2023,<ref name=":2">{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a14_5g_brings_an_fhd_screen_and_13mp_selfie_camera-news-57078.php|title= Samsung Galaxy A14 5G brings an FHD+ screen and 13MP selfie camera|last= |first= |date= 4 January 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref name=":1">{{cite web |last=Abhijeet |first=Mishra |date=4 January 2023 |title=Galaxy A14 5G official as Samsung's first 2023 Galaxy A series phone |url=https://www.sammobile.com/news/samsung-galaxy-a14-5g-announced-specs-features/ |access-date= |website=SamMobile |publisher= |quote=}}</ref><ref name=":3">{{cite web |url= https://www.phonearena.com/news/samsung-galaxy-a14-5g-official-specs-features-us-att-release-price_id144620|title= Samsung's super-low-cost Galaxy A14 5G is official with high-res screen and Android 13|last= Adrian|first= Diaconescu|date= 4 January 2023|website= PhoneArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.theverge.com/2023/1/4/23537433/samsung-galaxy-a14-5g-price-screen-camera-specs|title= Samsung's $200 Galaxy A14 5G comes with an upgraded display|last= Allison|first= Johnson|date= 5 January 2023|website= [[The Verge]]|publisher= |access-date= |quote=}}</ref> and the 4G LTE model was announced on February 28, 2023.<ref name=":4">{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a14_4g_specs_price_sale_date-news-57724.php|title= Samsung Galaxy A14 4G goes official with 50MP camera and 5,000 mAh battery|last= |first= |date= 28 February 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url= https://www.91mobiles.com/hub/samsung-galaxy-a14-4g-launched-price-specifications/|title= Samsung Galaxy A14 4G with MediaTek Helio G80, 50MP camera launched: price, specifications|last= Sai|first= Krishna|date= 28 February 2023|website= 91Mobiles|publisher= |access-date= |quote= |archive-date= 28 February 2023|archive-url= https://web.archive.org/web/20230228123725/https://www.91mobiles.com/hub/samsung-galaxy-a14-4g-launched-price-specifications/|url-status= dead}}</ref> The devices also marked several as last, such as the use of an LCD panel display, eMMC storage, 15W Fast Charging only, and shorter software support, as [[Samsung Galaxy A15|its successor]] began introducing several upgrades.
+
+== Specifications ==
+=== Design ===
+Similar to [[Samsung Galaxy A13|its predecessor]], the back and sides are made of plastic, and the front uses glass with an unspecified protection. While both models have a plastic back cover, they feature distinctive patterns to differentiate them: the LTE model has a stripes pattern<ref>{{Cite web |last=Winkel |first=Benedikt |date=2023-07-21 |title=Samsung Galaxy A14 LTE smartphone review - Is this an update? |url=https://www.notebookcheck.net/Samsung-Galaxy-A14-LTE-smartphone-review-Is-this-an-update.735590.0.html |access-date=2026-01-01 |website=Notebookcheck |language=en}}</ref>, while the 5G model has a ripple pattern.<ref>{{Cite web |date=2023-02-24 |title=Samsung Galaxy A14 5G review (Design, build quality, handling) |url=https://www.gsmarena.com/samsung_galaxy_a14_5g-review-2534.php |access-date=2026-01-01 |website=GSMArena.com |language=en-US |quote=Samsung has spiced things up on the A14 and added a pattern on the panel - concentric circles with a center in the top left corner. They make that specific sound when you run your fingernail across that you love and people around you hate.}}</ref>
+{| class="wikitable"
+!Galaxy A14 LTE
+!Galaxy A14 5G
+|-
+| colspan="2" |{{ubl|{{Color icon|#874f60|}} Dark Red|{{Color icon|#c0c0c0|}} Silver|{{Color icon|#c9dda2|}} Light Green|{{Color icon|#000000|}} Black}}
+|}
+
+=== Hardware ===
+==== Display ====
+Both models come with a {{convert|6.6|in|adj=on}} PLS LCD FHD display (1080 x 2408). This device would be the last Galaxy A1x model to have an LCD panel, as [[Samsung Galaxy A15|its successors]] use an AMOLED display.<ref>{{Cite web |title=Samsung Galaxy A15 4G review (Our lab tests - display, battery life, charging speed, speaker) |url=https://www.gsmarena.com/samsung_galaxy_a15-review-2662.php |access-date=2026-01-01 |website=GSMArena.com |language=en-US |quote=The new 6.5-inch Super AMOLED screen is the most notable upgrade for the entire Galaxy A1x series in a while. The new panel has 2,340 x 1,080 pixels or 396ppi and supports up to 90Hz refresh rate.}}</ref>
+
+The LTE model comes in a basic 60 Hz [[refresh rate]] screen, while the 5G model screen comes with a 90 Hz refresh rate screen.<ref name=":0">{{Cite web |last=Tomala |first=Artur |date=2023-11-29 |title=Samsung Galaxy A14 vs A14 5G: Which is the better buy? |url=https://www.techadvisor.com/article/2149107/samsung-galaxy-a14-vs-a14-5g.html |access-date=2026-01-01 |website=Tech Advisor |language=en}}</ref>
+
+==== Battery ====
+Both phones come with the same 5000 mAh non-removable Li-Po battery, that supports fast charging of 15 W (Wired USB-C).<ref name=":4" /><ref name=":2" />
+
+==== Processor and memory ====
+The devices use different chipsets and also vary by country: the LTE model either used the [[Samsung]] [[Exynos]] 850 (8 nm)<ref>{{Cite web |last=Jimenez |first=Neil |date=2023-03-10 |title=Samsung A14 LTE with Exynos 850 and 50MP rear cameras now available in [Philippines]! |url=https://www.gizguide.com/2023/03/samsung-a14-lte-.html |access-date=2026-02-10 |website=GIZGUIDE}}</ref> or the [[MediaTek]] MT6769 Helio G80 (12 nm) chipset,<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-01-31 |title=Galaxy A14's 4G version is coming soon with MediaTek chip, 60Hz screen |url=https://www.sammobile.com/news/galaxy-a14-4g-coming-soon-mediatek-chip-60hz-screen/ |access-date=2026-02-10 |website=SamMobile |language=en-US}}</ref> while the 5G model either used the [[Exynos]] 1330 (5 nm)<ref>{{Cite web |date=2023-01-05 |title=Galaxy A14 5G announced: Samsung promises 4 years of updates |url=https://www.gizchina.com/samsung/galaxy-a14-5g-announced-samsung-promises-4-years-of-updates |access-date=2026-02-10 |website=Gizchina |language=en |quote=The model, which has a Samsung Exynos 1330 processor, comes with 4 GB of RAM and 64 GB of storage space as its base configuration.}}</ref> or the [[MediaTek]] Dimensity 700 (7 nm) chipset.<ref>{{Cite web |last=Vlad |date=2023-01-13 |title=Samsung Galaxy A14 goes on sale in the US for just $199.99 |url=https://www.gsmarena.com/samsung_galaxy_a14_goes_on_sale_in_the_us_for_just_19999-news-57179.php |access-date=2026-02-10 |website=GSMArena.com |language=en-US |quote=It comes with a 6.6-inch 1080x2408 90 Hz LCD touchscreen, the MediaTek Dimensity 700 SoC, 4GB of RAM, 64GB of expandable storage, a side-mounted fingerprint scanner embedded in the power key, and a 5,000 mAh battery.}}</ref>
+
+Both models offer multiple RAM and storage options, ranging from 4 GB to 8 GB of RAM and 64 GB to 128 GB of internal storage.<ref name=":0" /> The LTE model uses the eMMC storage (which also marks the last A1x model to do so)<ref>{{Cite web |last=Winkel |first=Benedikt |date=2023-07-21 |title=Samsung Galaxy A14 LTE smartphone review - Is this an update? |url=https://www.notebookcheck.net/Samsung-Galaxy-A14-LTE-smartphone-review-Is-this-an-update.735590.0.html |access-date=2026-01-02 |website=Notebookcheck |language=en |quote=The storage used here is affordable eMMC storage, which is also clearly apparent when analyzing the read and write speeds. Compared to the predecessor, we notice that the storage in the A14 is even slightly slower.}}</ref>, while the 5G model now uses the UFS 2.2 storage, a first for the overall A1x series.<ref>{{Cite web |last=Schmidt |first=Daniel |date=2023-05-10 |title=Samsung Galaxy A14 5G review - A pepped up introductory smartphone for a low price |url=https://www.notebookcheck.net/Samsung-Galaxy-A14-5G-review-A-pepped-up-introductory-smartphone-for-a-low-price.716111.0.html |access-date=2026-01-02 |website=Notebookcheck |language=en |quote=In the Galaxy A14 5G, Samsung uses fast UFS 2.2 storage for the first time in this series, which noticeably benefits the performance. Both read and write rates are on a consistently high level.}}</ref>
+
+Both phones come with expandable storage, the LTE and 5G international models using a dedicated microSDXC card slot, and the 5G USA's microSDXC using a sharedSIM slot.<ref name=":3" />
+
+==== Camera ====
+Both models include a triple camera rear setup, although include different cameras.<ref name=":1" /> They both come with the same 50 MP f/1.8 (wide-angle) main camera with [[phase detection autofocus]] (PDAF), and a 2 MP f/2.4 (macro) camera. The 4G model comes with a 5 MP f/2.2 Ultrawide,<ref name=":4" /> while the 5G model includes a 2 MP f/2.4 depth lens.<ref name=":2" /> Both models use the same 13 MP f/2.0 selfie camera that is capable of 1080@30 fps video.<ref name=":2" /><ref name=":1" />
+
+==== Ports and connectivity ====
+Both phones come with a 3.5 mm headphone jack, NFC, Bluetooth 5.1, side-mounted fingerprint scanner, GPS, accelerometer, proximity sensor, and compass.<ref>{{Cite web |title=Samsung Galaxy A14 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_a14-12151.php |access-date=2026-02-10 |website=GSMArena}}</ref><ref name=":5">{{Cite web |title=Samsung Galaxy A14 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_a14_5g-12004.php |access-date=2026-02-10 |website=GSMArena}}</ref> The 5G model also comes with a Bluetooth 5.2 gyro sensor, barometer (USA only), and FM Radio (Exynos 1330 only).<ref name=":5" />
+
+=== Software ===
+Both phones were released with [[One UI Core|One UI Core 5]] on top of [[Android 13]].<ref name=":1" /><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-02-28 |title=Samsung makes Galaxy A14 4G official with MediaTek chip, 10W charging |url=https://www.sammobile.com/news/samsung-galaxy-a14-4g-launched-specifications-price/ |access-date=2026-01-02 |website=SamMobile |language=en-US}}</ref> They are slated to have two OS updates and 4 years of security updates (until 2027).<ref>{{cite web |url=https://screenrant.com/galaxy-a14-5g-software-updates/ |title=How Many Software Updates Will The Galaxy A14 5G Get? |website=[[Screen Rant]] |date=July 16, 2023 |accessdate=November 7, 2023}}</ref> It also marks the last time these devices will receive this limited support, as later Galaxy A1x models would have an extended support.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A14 LTE'''
+|[[Android 13]]<br><small>(One UI Core 5)</small>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''December 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-12-04 |title=Galaxy A14 LTE variant gets One UI 6 (Android 14) update |url=https://www.sammobile.com/news/galaxy-a14-lte-one-ui-6-android-14-update/ |access-date=2026-01-02 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''July 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-07-22 |title=Galaxy A14 (LTE) finally gets Android 15 and One UI 7 more widely |url=https://www.sammobile.com/news/galaxy-a14-lte-android-15-one-ui-7-update-more-widely/ |access-date=2026-01-02 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |''Expected within 2027''
+|-
+|'''A14 5G'''
+|Android 13<br><small>(One UI Core 5)</small><br><br>''Minor One UI update:''<br><small>(One UI Core 5.1)</small><br><small>March 2023</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-03-24 |title=One UI 5.1 update reaches the Galaxy A14 5G |url=https://www.sammobile.com/newws/galaxy-a14-5g-one-ui-5-1-update-released/ |access-date=2026-01-02 |website=SamMobile |language=en-US}}</ref>
+|Android 14<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-11-27 |title=One UI 6 update released for the affordable Galaxy A14 5G |url=https://www.sammobile.com/news/galaxy-a14-one-ui-6-update-released/ |access-date=2026-01-02 |website=SamMobile |language=en-US}}</ref>
+|Android 15<br><small>(One UI 7.0)</small><br><small>''June 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-06-20 |title=Galaxy A14 5G gets Android 15 (One UI 7) update in India |url=https://www.sammobile.com/news/galaxy-a14-5g-android-15-one-ui-7-update-india/ |access-date=2026-01-02 |website=SamMobile |language=en-US}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A14 / A14 5G
+ | years  = 2023
+ | before = [[Samsung Galaxy A13]]
+ | after  = [[Samsung Galaxy A15]]
+}}
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|A14]]
+[[Category:Samsung Galaxy A series|A14]]
+[[Category:mobile phones introduced in 2023]]
+[[Category:mobile phones with multiple rear cameras]]

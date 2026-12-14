@@ -1,0 +1,164 @@
+{{Short description|2023 foldable smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z Flip 5
+| codename = 
+| logo = [[File:Galaxy Z Flip 5 logo.svg|frameless|class=skin-invert]]
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung-Galaxy-Z-Flip-5 vonkajsi-displej.jpg
+| brand = [[Samsung]]
+| alt = The Samsung Galaxy Flip 5 foldable smartphone cover screen
+| aka = Samsung Galaxy Flip 5 (in certain European countries)
+| caption = Samsung Galaxy Z Flip 5
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Mint, Graphite, Cream, Lavender, Gray, Blue, Green, Yellow
+| series = [[Samsung Galaxy Z series|Galaxy Z]]
+| model_number = '''International models''':<br>SM-F731x (last letter varies by carrier and international models)<br>'''Japanese models''':<br>SCG23 ([[au (mobile phone company)|au]])<br>SC-54D ([[NTT Docomo]])
+| networks = GSM / CDMA / HSPA / EVDO / LTE / 5G
+| released = {{Start date and age|2023|08|11}}
+| available = {{Start date and age|2023|08|11}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy Z Flip 4]]
+| successor = [[Samsung Galaxy Z Flip 6]]<br>[[Samsung Galaxy Z Flip 7 FE]]
+| related = [[Samsung Galaxy S23]]<br>[[Samsung Galaxy Z Fold 5]]
+| type = [[Foldable smartphone]]
+| form_factor = Foldable [[Slate phone|slate]]
+| dimensions = '''Unfolded:''' {{convert|165.1|mm|in|abbr=on}} H<br>{{convert|71.9|mm|in|abbr=on}} W<br>{{convert|6.9|mm|in|abbr=on}} D<br>'''Folded:''' {{convert|85.1|mm|in|abbr=on}} H<br>{{convert|71.9|mm|in|abbr=on}} W<br>{{convert|15.1|mm|in|abbr=on}} D
+| weight = <!-- {{convert|NNN|g|oz|abbr=on}} -->
+| os = '''Original:''' [[Android 13]] with [[One UI#One UI 5|One UI 5.1.1]]<br>'''Current:''' [[Android 17]] with [[One UI#One UI 9.0|One UI 9.0]]
+| soc = [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8_Gen 2_(2023)|8 Gen 2 for Galaxy]]
+| cpu = Octa-core (1x3.36 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)
+| gpu = [[Adreno]] 740
+| modem = 
+| memory = 8 GB [[Random Access Memory|RAM]]
+| storage = 256 and 512{{Nbsp}}GB [[Universal Flash Storage|UFS]] 4.0
+| memory_card = 
+| sim = Nano-SIM and [[eSIM]]
+| battery = Li-Ion 3,700 mAh
+| charging = Fast wired charging up to 25W<br>Fast wireless charging up to 15W<br>Reverse wireless charging up to 4.5W
+| input = *[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 2.0]]
+*[[Fingerprint scanner]]
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Proximity sensor]]
+*[[Compass]]
+*[[Barometer]]
+| display = {{convert|6.7|in|mm|abbr=on}}<br>1080 x 2640 pixels (~426 ppi density)<br>Foldable Dynamic AMOLED 2X, 120Hz [[refresh rate]], HDR10+, 1200 nits (peak)
+| external_display = {{convert|3.4|in|mm|abbr=on}}<br>720 x 748 pixels (Gorilla Glass Victus2), 305 ppi<br>Super AMOLED
+| rear_camera = 12 MP, f/1.8, 24mm (wide), 1/1.76", 1.8μm, Dual Pixel PDAF, OIS, Samsung S5K2LD sensor<br>12 MP, f/2.2, 123° (ultrawide), 1.12μm, Sony IMX258 sensor<br>LED flash, HDR, panorama<br>[[4K resolution|4K]]@30/60fps, [[1080p]]@60/240fps, [[720p]]@960fps, [[HDR10+]]
+| front_camera = 10 MP, f/2.2, 26mm (wide), 1.22μm, Samsung S5K3J1 sensor<br>[[4K resolution|4K]]@30fps, [[High Dynamic Range|HDR]]
+| sound = [[Stereo speakers]]
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac/6, [[tri-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.3, A2DP, LE
+| water_resistance = IPX8 water resistant (up to 1.5m for 30 min)
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-z-flip5/}}
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_z_flip5-12252.php|title=Samsung Galaxy Z Flip 5|last=|first=|date=26 July 2023|website=|publisher=|access-date=|quote=}}</ref>
+}}
+
+The '''Samsung Galaxy Z Flip 5''' (stylized as '''''Samsung Galaxy Z Flip5''''', sold as '''''Samsung Galaxy Flip 5''''' in certain territories) is a [[Clamshell design|clamshell]]-styled [[foldable smartphone]] by [[Samsung Electronics]], first released on August 11, 2023.<ref>{{cite web|url=https://www.androidauthority.com/samsung-galaxy-z-flip-5-release-date-rumors-specs-price-leaks-3293052/|title=Samsung Galaxy Z Flip 5: Release date, price, specs, and all we know so far|last=Adamya|first=Sharma|date=26 July 2023|website=Android Authority|publisher=|access-date=|quote=}}</ref> It marked the fourth-generation of the [[Galaxy Z]] foldable line, specifically the flip phone branch, succeeding the [[Samsung Galaxy Z Flip 4]]. Originally shipping with the [[Android 13]] operating system, it is upgradable to [[Android 17]] with [[One UI]] 9.0.
+
+While its predecessor provided mainly internal improvements over the [[Z Flip 3]], the Z Flip 5 on the other hand had a major exterior redesign with a new cover screen dubbed "Flex Window", measuring 3.4-inches big. Samsung also complemented it with further functionalities using this cover screen such as a full keyboard for text replies. The phone's mechanism was renewed with a teardrop-style screen folding mechanism, effectively ridding of the gap near the hinge on the previous mechanism design. While it uses the same battery as its predecessor, the Samsung Galaxy Flip 5 has higher battery life because of its more efficient processor.<ref>{{Cite web |last=bio |first=See full |date=2023-11-15 |title=Galaxy Z Flip 5 Upgrade Guide: How It Compares to Older Flips - CNET |url=https://www.cnet.com/tech/mobile/should-you-upgrade-to-the-galaxy-z-flip-5-how-it-compares-to-older-flips/ |access-date=2026-10-08 |language=en-US}}</ref><ref>{{Cite web |last=Velasco |first=John |date=2023-07-30 |title=Samsung Galaxy Z Flip 5 review: The Flip finally grows up |url=https://www.tomsguide.com/reviews/samsung-galaxy-z-flip-5 |access-date=2026-10-08 |website=Tom's Guide |language=en}}</ref>
+
+== History ==
+The phone was announced on July 26, 2023, alongside the [[Samsung Galaxy Z Fold 5|Galaxy Z Fold 5]], [[Samsung Galaxy Tab S9|Galaxy Tab S9]] and [[Samsung Galaxy Watch 6|Galaxy Watch 6]]. Its unveiling marked the first time that the [[Galaxy Unpacked]] event was held in the company's home country of South Korea.<ref>{{cite web|url=https://www.tomsguide.com/news/samsung-galaxy-z-flip-5|title=Samsung Galaxy Z Flip 5 rumors — release date, price, specs and leaks|last=Tom|first=Pritchard|date=26 July 2023|website=Tom's Guide|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.techadvisor.com/article/1351670/samsung-galaxy-z-flip-5.html|title=Samsung Galaxy Z Flip 5: Everything you need to know|last=Dominic|first=Preston|date=26 July 2023|website=TechAdvisor|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.techradar.com/news/samsung-galaxy-z-flip-5|title=Samsung Galaxy Z Flip 5: latest news, rumors and everything we know so far|last= Alex|first=Walker-Todd|date=26 July 2023|website=TechRadar|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/the_samsung_galaxy_z_flip5_loses_the_gap_gains_a_much_larger_cover_display-news-59316.php|title=The Samsung Galaxy Z Flip5 loses the gap, gains a much larger cover display|first=|date= 26 July 2023|website=GSMArena|publisher=|access-date=|quote=}}</ref> 
+
+== Design ==
+[[File:20230729 삼성 갤럭시 Z 플립5 펼친상태.jpg|thumb|Samsung Galaxy Z Flip 5 unfolded]]
+The device features a clamshell-style foldable design with a redesigned hinge that allows the device to close completely flat, reducing the visible gap when folded.<ref>{{Cite web |last=Akhtar |first=Iyaz |date=2023-08-01 |title=Samsung Galaxy Z Flip 5 Review |url=https://www.pcmag.com/reviews/samsung-galaxy-z-flip-5 |access-date=2026-04-28 |website=PCMAG |language=en}}</ref> The exterior is constructed with an Armor Aluminum frame and protected by [[Gorilla Glass|Gorilla Glass Victus 2]] on both the cover screen and back panel. The device also carries an IPX8 rating for water resistance.<ref>{{Cite web |last=Farooqui |first=Adnan |date=2023-08-09 |title=Why the Galaxy Z Flip 5 is a masterclass in harmonious design |url=https://www.sammobile.com/news/why-galaxy-z-flip-5-masterclass-in-harmonious-design/ |access-date=2026-04-28 |website=SamMobile |language=en-US}}</ref>
+
+It is available in multiple color options, including several online-exclusive variants:<ref>{{Cite web |last=Iyer |first=Karthik |date=2023-07-26 |title=What colors does the Samsung Galaxy Z Flip 5 come in? |url=https://www.xda-developers.com/samsung-galaxy-z-flip-5-colors/ |access-date=2026-04-28 |website=XDA |language=en}}</ref>
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Galaxy Z Flip 5
+|-
+! scope="row" |Base colors
+|{{ubl|{{Color icon|#53565a|}} Graphite|{{Color icon|#d4c7d9|}} Lavender|{{Color icon|#cad9d3|}} Mint|{{Color icon|#f0eae0|}} Cream|}}
+|-
+! scope="row" |Online<br>exclusive<br>colors
+|{{ubl|{{Color icon|#c7c8ca|}} Gray|{{Color icon|#6f8aad|}} Blue|{{Color icon|#749d8c|}} Green|{{Color icon|#f7d887|}} Yellow}}
+|}
+
+== Specifications ==
+
+=== Display ===
+The Galaxy Z Flip 5 features a 6.7‑inch Dynamic AMOLED 2X main display with a resolution of 2640 × 1080 pixels (21:9 aspect ratio) and a pixel density of approximately 425 ppi. It supports a variable refresh rate from 1 to 120 Hz, enabling adaptive performance based on content type. The display also supports HDR10+ and is protected by Ultra Thin Glass (UTG).<ref>{{Cite web |date=2024-04-11 |title=Samsung Galaxy Z Flip 5 review: open and shut case |url=https://www.stuff.tv/review/samsung-galaxy-z-flip-5-review/ |access-date=2026-04-28 |website=Stuff |language=en-US}}</ref><ref>{{Cite web |last=Matei |first=Mihai |date=2023-07-27 |title=Top Galaxy Z Flip 5 features, from hardware to software |url=https://www.sammobile.com/news/top-galaxy-z-flip-5-features-hardware-software/ |access-date=2026-04-28 |website=SamMobile |language=en-US}}</ref>
+
+==== Cover Display and FlexMode ====
+For the first time in the Galaxy Z Flip series, the device's cover screen now features a 3.4-inch Super AMOLED display with a folder-like shape, upgraded from the rectangular-shaped 1.9-inch found on its predecessor, the [[Samsung Galaxy Z Flip 4|Galaxy Z Flip 4]].<ref>{{Cite web |last=Matei |first=Mihai |date=2023-07-26 |title=Galaxy Z Flip 5's odd cover screen design won't trouble you when it's off |url=https://www.sammobile.com/news/galaxy-z-flip-5-flex-window-almost-invisible-turned-off/ |access-date=2026-04-28 |website=SamMobile |language=en-US}}</ref> The screen is protected by [[Corning Gorilla Glass|Gorilla Glass Victus 2]].<ref>{{Cite web |last=Kellen |date=2023-08-17 |title=Galaxy Z Flip 5 Review: Its Big Cover Screen Disappoints |url=https://www.droid-life.com/2023/08/17/samsung-galaxy-z-flip-5-review-i-wanted-to-like-the-big-cover-screen/ |access-date=2026-04-28 |language=en-US}}</ref>
+
+Alongside the upgraded cover screen, it also introduced several improvements optimized for the new cover screen. These include '''Flex Mode''' (which enables the device to stay partially folded at various stable angles, and the app's user interface automatically adjusts when supported),<ref name="auto">{{Cite web |last=Matei |first=Mihai |date=2023-07-27 |title=Galaxy Z Flip 5 Flex Window cover screen enables cool new features |url=https://www.sammobile.com/news/galaxy-z-flip-5-flex-window-cover-screen-cool-new-features/ |access-date=2026-04-28 |website=SamMobile |language=en-US}}</ref> '''Flex Cam''' (enhancing camera functionality for hands-free use, such as when the device is partially folded and placed on a flat surface to take selfies or record videos),<ref>{{Cite web |last=Davies |first=Hannah |date=2023-07-28 |title=What is Samsung FlexCam? The Galaxy Z Flip 5 feature explained |url=https://www.trustedreviews.com/explainer/what-is-samsung-flexcam-4258751 |access-date=2026-04-28 |website=Trusted Reviews |language=en-GB}}</ref> and support for widgets (and certain apps<ref>{{Cite web |last=Ivan |date=2023-07-23 |title=You can run any app on the Galaxy Z Flip5's cover screen, sort of |url=https://www.gsmarena.com/you_can_run_any_app_on_the_galaxy_z_flip5s_cover_screen_sort_of-news-59333.php |access-date=2026-04-28 |website=GSMArena.com |language=en-US}}</ref>) on cover screen without unfolding.<ref name="auto"/>
+
+=== Performance ===
+The device is equipped with [[Qualcomm Snapdragon]] 8 Gen 2 for Galaxy, which was first used on the [[Samsung Galaxy S23|Galaxy S23 series]] and also on the [[Samsung Galaxy Tab S9|Galaxy Tab S9 series]].<ref>{{Cite news |last=Schoon |first=Ben |date=2023-08-02 |title=Galaxy Z Flip 5 Review: Near-perfect hardware just barely misses the mark on software |url=https://9to5google.com/2023/08/02/samsung-galaxy-z-flip-5-review/ |archive-url=https://web.archive.org/web/20230809004644/https://9to5google.com/2023/08/02/samsung-galaxy-z-flip-5-review/ |archive-date=2023-08-09 |access-date=2026-04-28 |work=9to5Google |language=en-US}}</ref> The device is only sold in 8 GB of RAM, and storage options either in 256 GB or 512 GB (both with UFS 4.0<ref>{{Cite web |last=Schmidt |first=Daniel |date=2023-08-21 |title=Samsung Galaxy Z Flip5 5G review - The foldable phone with a large cover display |url=https://www.notebookcheck.net/Samsung-Galaxy-Z-Flip5-5G-review-The-foldable-phone-with-a-large-cover-display.742501.0.html |access-date=2026-04-28 |website=Notebookcheck |language=en}}</ref>), being the first Z Flip device to drop the 128 GB option (which was last offered on the [[Samsung Galaxy Z Flip 4|Galaxy Z Flip 4]]).<ref>{{Cite web |last=Matei |first=Mihai |date=2023-07-26 |title=Galaxy Z Flip 5, the ultimate pocketable self-expression tool, is official |url=https://www.sammobile.com/news/galaxy-z-flip-5-ultimate-pocketable-self-expression-tool-official/ |access-date=2026-04-28 |website=SamMobile |language=en-US}}</ref>
+
+=== Battery ===
+Just like its predecessor, it has a 3,700 mAh dual-cell battery. It also supports 25W fast wired charging and 15W wireless charging.<ref>{{Cite web |last=published |first=John Velasco |date=2023-07-28 |title=Samsung Galaxy Z Flip 5 battery life tested — here’s how it stacks up |url=https://www.tomsguide.com/news/samsung-galaxy-z-flip-5-battery-life-tested-heres-how-it-stacks-up |access-date=2026-04-30 |website=Tom's Guide |language=en}}</ref>
+
+=== Camera ===
+Also similar to its predecessor, it inherited the same dual camera setup, consisting of 12 MP wide angle sensor and a 12 MP ultra-wide camera sensor. Camera features include LED flash, HDR, and panorama.<ref>{{Cite web |date=2023-08-05 |title=Samsung Galaxy Z Flip5 review (Camera quality) |url=https://www.gsmarena.com/samsung_galaxy_z_flip5-review-2597p5.php |access-date=2026-04-30 |website=GSMArena.com |language=en-US}}</ref> On the front, the main display includes a 10 MP front-facing selfie camera.<ref>{{Cite web |last=published |first=Derrek Lee |date=2023-08-10 |title=Samsung Galaxy Z Flip 5 review: Bigger really is better |url=https://www.androidcentral.com/phones/samsung-galaxy-z-flip-5-review |access-date=2026-04-30 |website=Android Central |language=en}}</ref>
+
+The device supports camera functionality through the external cover display. Using the Flex Window interface, users can preview shots, take selfies with the rear camera, and access selected camera features without opening the device. The Flex Mode enables hands-free shooting by positioning the phone at different angles.<ref>{{cite web |title=Samsung Galaxy Z Flip 5: The top features every owner should know |url=https://www.androidpolice.com/best-samsung-galaxy-z-flip-5-features/ |website=Android Police |date=13 March 2024 |access-date=2025-07-04}}</ref>
+
+== Software ==
+The Galaxy Z Flip 5 was released with [[Android 13]] and [[One UI 5 |One UI 5.1.1]]. The software includes features designed for foldable use cases, such as Flex Mode support and cover screen interactions through the Flex Window interface. Alongside the [[Samsung Galaxy Z Fold 5|Galaxy Z Fold 5]], [[Samsung Galaxy S23|Galaxy S23]] and [[Samsung Galaxy Tab S9|Galaxy Tab S9]] series, they are the last Samsung flagships to support 32-bit applications<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=2025-02-07 |website=docs.samsungknox.com |archive-date=7 February 2025 |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live }}</ref> and are set to receive 4 OS upgrades and 5 years of security updates (support ending within 2028).<ref name=":0">{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-07-26 |title=Galaxy Z Flip 5 software updates: How many will it get? |url=https://www.sammobile.com/news/samsung-galaxy-z-flip-5-software-updates/ |access-date=2026-04-30 |website=SamMobile |language=en-US}}</ref> It also marks the last time these devices will receive this level of support, as its successors all had 7 years of support.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2024-07-10 |title=Galaxy Z Fold 6 and Z Flip 6 will get OS and security updates for seven years |url=https://www.sammobile.com/news/galaxy-z-fold-6-flip-6-seven-years-os-feature-security-updates/ |access-date=2026-04-30 |website=SamMobile |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''Z Flip 5'''
+|[[Android 13]]<br><small>(One UI 5.1.1)</small>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-11-22 |title=BREAKING: Official Galaxy Z Flip 5 One UI 6 update is here! |url=https://www.sammobile.com/news/galaxy-z-flip-5-one-ui-6-update-stable-usa-locked/ |access-date=2026-04-30 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''March 2024''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2024-03-28 |title=Galaxy Z Flip 5 One UI 6.1 update is now rolling out! |url=https://www.sammobile.com/news/galaxy-z-flip-5-one-ui-6-1-update-live/ |access-date=2026-04-30 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1.1)</small><br><small>''September 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-09-12 |title=One UI 6.1.1 update is out now for Galaxy Z Flip 5! |url=https://www.sammobile.com/news/galaxy-z-flip-5-one-ui-6-1-1-update-released/ |access-date=2026-04-30 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''April 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-04-22 |title=Galaxy Z Fold 5 and Flip 5 get One UI 7 update! |url=https://www.sammobile.com/news/galaxy-z-fold-5-flip-5-one-ui-7-update-korea/ |access-date=2026-04-30 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-09-29 |title=Galaxy Z Fold 5, Flip 5 get stable One UI 8 update |url=https://www.sammobile.com/news/galaxy-z-fold-5-flip-5-get-stable-one-ui-8-update/ |access-date=2026-04-30 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-05-18 |title=Galaxy Z Fold 5, Flip 5 get stable One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-z-fold-5-flip-5-get-stable-one-ui-8-5-update/ |access-date=2026-05-19 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-14 |title=Galaxy Z Fold 5, Z Flip 5 get stable One UI 9.0 (Android 17) update |url=https://www.sammobile.com/news/galaxy-z-fold-5-z-flip-5-get-stable-one-ui-9-0-android-17-update/ |access-date=2026-10-15 |website=SamMobile |language=en-US}}</ref>
+|''Expected within 2028''<ref name=":0" />
+|}
+== See also ==
+{{Commons category}}
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Z Fold 5]]
+
+{{S-start}}
+{{S-bef
+| before = [[Samsung Galaxy Z Flip 4]]
+}}
+{{S-ttl
+| title = Samsung Galaxy Z Flip 5
+| years = 2023
+}}
+{{S-aft
+| after = [[Samsung Galaxy Z Flip 6]]
+}}
+{{S-end}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.samsung.com/us/smartphones/galaxy-z-flip5/}}
+
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Foldable smartphones]]
+[[Category:Flip phones]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Samsung Galaxy Z series]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z Flip 5]]
+[[Category:Discontinued flagship smartphones]]

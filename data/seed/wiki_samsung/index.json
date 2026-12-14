@@ -1,0 +1,822 @@
+{
+ "38981": {
+  "name": "Galaxy A07 5G",
+  "title": "Samsung Galaxy A07",
+  "file": "Samsung_Galaxy_A07.txt"
+ },
+ "38976": {
+  "name": "Galaxy A08",
+  "title": "Samsung Galaxy A08",
+  "file": "Samsung_Galaxy_A08.txt"
+ },
+ "38977": {
+  "name": "Galaxy A18",
+  "title": "Samsung Galaxy A18",
+  "file": "Samsung_Galaxy_A18.txt"
+ },
+ "268533": {
+  "name": "Galaxy A27 5G",
+  "title": "Samsung Galaxy A27 5G",
+  "file": "Samsung_Galaxy_A27_5G.txt"
+ },
+ "38962": {
+  "name": "Galaxy A37 5G",
+  "title": "Samsung Galaxy A37 5G",
+  "file": "Samsung_Galaxy_A37_5G.txt"
+ },
+ "38964": {
+  "name": "Galaxy A57 5G",
+  "title": "Samsung Galaxy A57 5G",
+  "file": "Samsung_Galaxy_A57_5G.txt"
+ },
+ "268534": {
+  "name": "Galaxy M47 5G",
+  "title": "Samsung Galaxy A27 5G",
+  "file": "Samsung_Galaxy_A27_5G.txt"
+ },
+ "38969": {
+  "name": "Galaxy S26",
+  "title": "Samsung Galaxy S26",
+  "file": "Samsung_Galaxy_S26.txt"
+ },
+ "38979": {
+  "name": "Galaxy S26 FE",
+  "title": "Samsung Galaxy S26",
+  "file": "Samsung_Galaxy_S26.txt"
+ },
+ "38971": {
+  "name": "Galaxy S26 Ultra",
+  "title": "Samsung Galaxy S26 ",
+  "file": "Samsung_Galaxy_S26_.txt"
+ },
+ "38970": {
+  "name": "Galaxy S26+",
+  "title": "Samsung Galaxy S26",
+  "file": "Samsung_Galaxy_S26.txt"
+ },
+ "38828": {
+  "name": "Galaxy A06 5G",
+  "title": "Samsung Galaxy A06",
+  "file": "Samsung_Galaxy_A06.txt"
+ },
+ "38833": {
+  "name": "Galaxy A07",
+  "title": "Samsung Galaxy A07",
+  "file": "Samsung_Galaxy_A07.txt"
+ },
+ "38840": {
+  "name": "Galaxy A17",
+  "title": "Samsung Galaxy A17",
+  "file": "Samsung_Galaxy_A17.txt"
+ },
+ "38844": {
+  "name": "Galaxy A17 5G",
+  "title": "Samsung Galaxy A17",
+  "file": "Samsung_Galaxy_A17.txt"
+ },
+ "38782": {
+  "name": "Galaxy A26 5G",
+  "title": "Samsung Galaxy A26 5G",
+  "file": "Samsung_Galaxy_A26_5G.txt"
+ },
+ "38783": {
+  "name": "Galaxy A36 5G",
+  "title": "Samsung Galaxy A36 5G",
+  "file": "Samsung_Galaxy_A36_5G.txt"
+ },
+ "38786": {
+  "name": "Galaxy A56 5G",
+  "title": "Samsung Galaxy A56 5G",
+  "file": "Samsung_Galaxy_A56_5G.txt"
+ },
+ "38788": {
+  "name": "Galaxy F06 5G",
+  "title": "Samsung Galaxy F series",
+  "file": "Samsung_Galaxy_F_series.txt"
+ },
+ "38791": {
+  "name": "Galaxy F16 5G",
+  "title": "Samsung Galaxy A16",
+  "file": "Samsung_Galaxy_A16.txt"
+ },
+ "38800": {
+  "name": "Galaxy M06 5G",
+  "title": "Samsung Galaxy A06",
+  "file": "Samsung_Galaxy_A06.txt"
+ },
+ "38913": {
+  "name": "Galaxy M07",
+  "title": "Samsung Galaxy A07",
+  "file": "Samsung_Galaxy_A07.txt"
+ },
+ "38803": {
+  "name": "Galaxy M16 5G",
+  "title": "Samsung Galaxy A16",
+  "file": "Samsung_Galaxy_A16.txt"
+ },
+ "38809": {
+  "name": "Galaxy M56 5G",
+  "title": "Samsung Galaxy M series",
+  "file": "Samsung_Galaxy_M_series.txt"
+ },
+ "38814": {
+  "name": "Galaxy S25",
+  "title": "Samsung Galaxy S25",
+  "file": "Samsung_Galaxy_S25.txt"
+ },
+ "38810": {
+  "name": "Galaxy S25 Edge",
+  "title": "Samsung Galaxy S25",
+  "file": "Samsung_Galaxy_S25.txt"
+ },
+ "38811": {
+  "name": "Galaxy S25 FE",
+  "title": "Samsung Galaxy S25",
+  "file": "Samsung_Galaxy_S25.txt"
+ },
+ "38813": {
+  "name": "Galaxy S25 Ultra",
+  "title": "Samsung Galaxy S25",
+  "file": "Samsung_Galaxy_S25.txt"
+ },
+ "38812": {
+  "name": "Galaxy S25+",
+  "title": "Samsung Galaxy S25",
+  "file": "Samsung_Galaxy_S25.txt"
+ },
+ "38882": {
+  "name": "Galaxy Z Flip7 FE",
+  "title": "Samsung Galaxy Z Flip 7 FE",
+  "file": "Samsung_Galaxy_Z_Flip_7_FE.txt"
+ },
+ "38823": {
+  "name": "Galaxy Z TriFold",
+  "title": "Samsung Galaxy Z TriFold",
+  "file": "Samsung_Galaxy_Z_TriFold.txt"
+ },
+ "38619": {
+  "name": "Galaxy A06",
+  "title": "Samsung Galaxy A06",
+  "file": "Samsung_Galaxy_A06.txt"
+ },
+ "38620": {
+  "name": "Galaxy A16",
+  "title": "Samsung Galaxy A16",
+  "file": "Samsung_Galaxy_A16.txt"
+ },
+ "38621": {
+  "name": "Galaxy A16 5G",
+  "title": "Samsung Galaxy A16",
+  "file": "Samsung_Galaxy_A16.txt"
+ },
+ "38624": {
+  "name": "Galaxy A35 5G",
+  "title": "Samsung Galaxy A35 5G",
+  "file": "Samsung_Galaxy_A35_5G.txt"
+ },
+ "38626": {
+  "name": "Galaxy A55 5G",
+  "title": "Samsung Galaxy A55 5G",
+  "file": "Samsung_Galaxy_A55_5G.txt"
+ },
+ "38628": {
+  "name": "Galaxy F05",
+  "title": "Samsung Galaxy A05",
+  "file": "Samsung_Galaxy_A05.txt"
+ },
+ "38631": {
+  "name": "Galaxy F15 5G",
+  "title": "Samsung Galaxy F15 5G",
+  "file": "Samsung_Galaxy_F15_5G.txt"
+ },
+ "38632": {
+  "name": "Galaxy F55 5G",
+  "title": "Samsung Galaxy M55 5G",
+  "file": "Samsung_Galaxy_M55_5G.txt"
+ },
+ "38634": {
+  "name": "Galaxy M05",
+  "title": "Samsung Galaxy A05",
+  "file": "Samsung_Galaxy_A05.txt"
+ },
+ "38638": {
+  "name": "Galaxy M15 5G",
+  "title": "Samsung Galaxy A15",
+  "file": "Samsung_Galaxy_A15.txt"
+ },
+ "38640": {
+  "name": "Galaxy M35 5G",
+  "title": "Samsung Galaxy M35 5G",
+  "file": "Samsung_Galaxy_M35_5G.txt"
+ },
+ "38641": {
+  "name": "Galaxy M55 5G",
+  "title": "Samsung Galaxy M55 5G",
+  "file": "Samsung_Galaxy_M55_5G.txt"
+ },
+ "38642": {
+  "name": "Galaxy M55s 5G",
+  "title": "Samsung Galaxy M55 5G",
+  "file": "Samsung_Galaxy_M55_5G.txt"
+ },
+ "38644": {
+  "name": "Galaxy S24",
+  "title": "Samsung Galaxy S24",
+  "file": "Samsung_Galaxy_S24.txt"
+ },
+ "38645": {
+  "name": "Galaxy S24 FE",
+  "title": "Samsung Galaxy S24",
+  "file": "Samsung_Galaxy_S24.txt"
+ },
+ "38647": {
+  "name": "Galaxy S24 Ultra",
+  "title": "Samsung Galaxy S24",
+  "file": "Samsung_Galaxy_S24.txt"
+ },
+ "38646": {
+  "name": "Galaxy S24+",
+  "title": "Samsung Galaxy S24",
+  "file": "Samsung_Galaxy_S24.txt"
+ },
+ "38654": {
+  "name": "Galaxy Z Fold Special Edition",
+  "title": "Samsung Galaxy Z Fold 6",
+  "file": "Samsung_Galaxy_Z_Fold_6.txt"
+ },
+ "38652": {
+  "name": "Galaxy Z Fold6",
+  "title": "Samsung Galaxy Z Fold 6",
+  "file": "Samsung_Galaxy_Z_Fold_6.txt"
+ },
+ "38461": {
+  "name": "Galaxy A05",
+  "title": "Samsung Galaxy A05",
+  "file": "Samsung_Galaxy_A05.txt"
+ },
+ "38462": {
+  "name": "Galaxy A05s",
+  "title": "Samsung Galaxy A05",
+  "file": "Samsung_Galaxy_A05.txt"
+ },
+ "38463": {
+  "name": "Galaxy A14",
+  "title": "Samsung Galaxy A14",
+  "file": "Samsung_Galaxy_A14.txt"
+ },
+ "38464": {
+  "name": "Galaxy A14 5G",
+  "title": "Samsung Galaxy A14",
+  "file": "Samsung_Galaxy_A14.txt"
+ },
+ "38479": {
+  "name": "Galaxy A15",
+  "title": "Samsung Galaxy A15",
+  "file": "Samsung_Galaxy_A15.txt"
+ },
+ "38480": {
+  "name": "Galaxy A15 5G",
+  "title": "Samsung Galaxy A15",
+  "file": "Samsung_Galaxy_A15.txt"
+ },
+ "38483": {
+  "name": "Galaxy A24",
+  "title": "Samsung Galaxy A24",
+  "file": "Samsung_Galaxy_A24.txt"
+ },
+ "38485": {
+  "name": "Galaxy A25 5G",
+  "title": "Samsung Galaxy A25 5G",
+  "file": "Samsung_Galaxy_A25_5G.txt"
+ },
+ "38487": {
+  "name": "Galaxy A34 5G",
+  "title": "Samsung Galaxy A34 5G",
+  "file": "Samsung_Galaxy_A34_5G.txt"
+ },
+ "38496": {
+  "name": "Galaxy A54 5G",
+  "title": "Samsung Galaxy A54 5G",
+  "file": "Samsung_Galaxy_A54_5G.txt"
+ },
+ "38507": {
+  "name": "Galaxy F04",
+  "title": "Samsung Galaxy F04",
+  "file": "Samsung_Galaxy_F04.txt"
+ },
+ "38509": {
+  "name": "Galaxy F14 5G",
+  "title": "Samsung Galaxy M14 5G",
+  "file": "Samsung_Galaxy_M14_5G.txt"
+ },
+ "38512": {
+  "name": "Galaxy F34 5G",
+  "title": "Samsung Galaxy M34 5G",
+  "file": "Samsung_Galaxy_M34_5G.txt"
+ },
+ "38513": {
+  "name": "Galaxy F54 5G",
+  "title": "Samsung Galaxy M54 5G",
+  "file": "Samsung_Galaxy_M54_5G.txt"
+ },
+ "38515": {
+  "name": "Galaxy M14 5G",
+  "title": "Samsung Galaxy M14 5G",
+  "file": "Samsung_Galaxy_M14_5G.txt"
+ },
+ "38519": {
+  "name": "Galaxy M34 5G",
+  "title": "Samsung Galaxy M34 5G",
+  "file": "Samsung_Galaxy_M34_5G.txt"
+ },
+ "38968": {
+  "name": "Galaxy M44 5G",
+  "title": "Samsung Galaxy M series",
+  "file": "Samsung_Galaxy_M_series.txt"
+ },
+ "38522": {
+  "name": "Galaxy M54 5G",
+  "title": "Samsung Galaxy M54 5G",
+  "file": "Samsung_Galaxy_M54_5G.txt"
+ },
+ "38525": {
+  "name": "Galaxy S23",
+  "title": "Samsung Galaxy S23",
+  "file": "Samsung_Galaxy_S23.txt"
+ },
+ "38526": {
+  "name": "Galaxy S23 FE",
+  "title": "Samsung Galaxy S23",
+  "file": "Samsung_Galaxy_S23.txt"
+ },
+ "38528": {
+  "name": "Galaxy S23 Ultra",
+  "title": "Samsung Galaxy S23",
+  "file": "Samsung_Galaxy_S23.txt"
+ },
+ "38527": {
+  "name": "Galaxy S23+",
+  "title": "Samsung Galaxy S23",
+  "file": "Samsung_Galaxy_S23.txt"
+ },
+ "38557": {
+  "name": "Galaxy Z Flip5",
+  "title": "Samsung Galaxy Z Flip 5",
+  "file": "Samsung_Galaxy_Z_Flip_5.txt"
+ },
+ "38559": {
+  "name": "Galaxy Z Fold5",
+  "title": "Samsung Galaxy Z Fold 5",
+  "file": "Samsung_Galaxy_Z_Fold_5.txt"
+ },
+ "38269": {
+  "name": "Galaxy A04",
+  "title": "Samsung Galaxy A04",
+  "file": "Samsung_Galaxy_A04.txt"
+ },
+ "38270": {
+  "name": "Galaxy A04e",
+  "title": "Samsung Galaxy A04",
+  "file": "Samsung_Galaxy_A04.txt"
+ },
+ "38279": {
+  "name": "Galaxy A04s",
+  "title": "Samsung Galaxy A04",
+  "file": "Samsung_Galaxy_A04.txt"
+ },
+ "38084": {
+  "name": "Galaxy A13",
+  "title": "Samsung Galaxy A13",
+  "file": "Samsung_Galaxy_A13.txt"
+ },
+ "38292": {
+  "name": "Galaxy A23",
+  "title": "Samsung Galaxy A23",
+  "file": "Samsung_Galaxy_A23.txt"
+ },
+ "38293": {
+  "name": "Galaxy A23 5G",
+  "title": "Samsung Galaxy A23",
+  "file": "Samsung_Galaxy_A23.txt"
+ },
+ "268531": {
+  "name": "Galaxy A23 5G (Japan)",
+  "title": "Samsung Galaxy A23",
+  "file": "Samsung_Galaxy_A23.txt"
+ },
+ "38311": {
+  "name": "Galaxy A33 5G",
+  "title": "Samsung Galaxy A33 5G",
+  "file": "Samsung_Galaxy_A33_5G.txt"
+ },
+ "38313": {
+  "name": "Galaxy A53 5G",
+  "title": "Samsung Galaxy A53 5G",
+  "file": "Samsung_Galaxy_A53_5G.txt"
+ },
+ "38316": {
+  "name": "Galaxy A73 5G",
+  "title": "Samsung Galaxy A73 5G",
+  "file": "Samsung_Galaxy_A73_5G.txt"
+ },
+ "38324": {
+  "name": "Galaxy F13",
+  "title": "Samsung Galaxy F13",
+  "file": "Samsung_Galaxy_F13.txt"
+ },
+ "38326": {
+  "name": "Galaxy F23 5G",
+  "title": "Samsung Galaxy M23 5G",
+  "file": "Samsung_Galaxy_M23_5G.txt"
+ },
+ "38330": {
+  "name": "Galaxy M04",
+  "title": "Samsung Galaxy M04",
+  "file": "Samsung_Galaxy_M04.txt"
+ },
+ "38336": {
+  "name": "Galaxy M13",
+  "title": "Samsung Galaxy M13",
+  "file": "Samsung_Galaxy_M13.txt"
+ },
+ "268530": {
+  "name": "Galaxy M13 5G",
+  "title": "Samsung Galaxy M13",
+  "file": "Samsung_Galaxy_M13.txt"
+ },
+ "38339": {
+  "name": "Galaxy M23 5G",
+  "title": "Samsung Galaxy M23 5G",
+  "file": "Samsung_Galaxy_M23_5G.txt"
+ },
+ "38343": {
+  "name": "Galaxy M33 5G",
+  "title": "Samsung Galaxy M33 5G",
+  "file": "Samsung_Galaxy_M33_5G.txt"
+ },
+ "38345": {
+  "name": "Galaxy M53 5G",
+  "title": "Samsung Galaxy M53 5G",
+  "file": "Samsung_Galaxy_M53_5G.txt"
+ },
+ "38351": {
+  "name": "Galaxy S21 FE",
+  "title": "Samsung Galaxy S21",
+  "file": "Samsung_Galaxy_S21.txt"
+ },
+ "38360": {
+  "name": "Galaxy S22",
+  "title": "Samsung Galaxy S22",
+  "file": "Samsung_Galaxy_S22.txt"
+ },
+ "38357": {
+  "name": "Galaxy S22 Ultra",
+  "title": "Samsung Galaxy S22",
+  "file": "Samsung_Galaxy_S22.txt"
+ },
+ "38355": {
+  "name": "Galaxy S22+",
+  "title": "Samsung Galaxy S22",
+  "file": "Samsung_Galaxy_S22.txt"
+ },
+ "38365": {
+  "name": "Galaxy XCover6 Pro",
+  "title": "Samsung Galaxy Xcover 6 Pro",
+  "file": "Samsung_Galaxy_Xcover_6_Pro.txt"
+ },
+ "38371": {
+  "name": "Galaxy Z Flip4",
+  "title": "Samsung Galaxy Z Flip 4",
+  "file": "Samsung_Galaxy_Z_Flip_4.txt"
+ },
+ "38389": {
+  "name": "Galaxy Z Fold4",
+  "title": "Samsung Galaxy Z Fold 4",
+  "file": "Samsung_Galaxy_Z_Fold_4.txt"
+ },
+ "38068": {
+  "name": "Galaxy A02",
+  "title": "Samsung Galaxy A02",
+  "file": "Samsung_Galaxy_A02.txt"
+ },
+ "38073": {
+  "name": "Galaxy A03",
+  "title": "Samsung Galaxy A03",
+  "file": "Samsung_Galaxy_A03.txt"
+ },
+ "38074": {
+  "name": "Galaxy A03 Core",
+  "title": "Samsung Galaxy A03",
+  "file": "Samsung_Galaxy_A03.txt"
+ },
+ "38078": {
+  "name": "Galaxy A03s",
+  "title": "Samsung Galaxy A03",
+  "file": "Samsung_Galaxy_A03.txt"
+ },
+ "38085": {
+  "name": "Galaxy A13 5G",
+  "title": "Samsung Galaxy A13",
+  "file": "Samsung_Galaxy_A13.txt"
+ },
+ "38179": {
+  "name": "Galaxy A22",
+  "title": "Samsung Galaxy A22",
+  "file": "Samsung_Galaxy_A22.txt"
+ },
+ "38088": {
+  "name": "Galaxy A22 5G",
+  "title": "Samsung Galaxy A22",
+  "file": "Samsung_Galaxy_A22.txt"
+ },
+ "268529": {
+  "name": "Galaxy A22 5G (Japan)",
+  "title": "Samsung Galaxy A22",
+  "file": "Samsung_Galaxy_A22.txt"
+ },
+ "38091": {
+  "name": "Galaxy A32",
+  "title": "Samsung Galaxy A32",
+  "file": "Samsung_Galaxy_A32.txt"
+ },
+ "38191": {
+  "name": "Galaxy A32 5G",
+  "title": "Samsung Galaxy A32",
+  "file": "Samsung_Galaxy_A32.txt"
+ },
+ "38099": {
+  "name": "Galaxy A52",
+  "title": "Samsung Galaxy A52",
+  "file": "Samsung_Galaxy_A52.txt"
+ },
+ "268528": {
+  "name": "Galaxy A52 5G",
+  "title": "Samsung Galaxy A52",
+  "file": "Samsung_Galaxy_A52.txt"
+ },
+ "38108": {
+  "name": "Galaxy A52s 5G",
+  "title": "Samsung Galaxy A52",
+  "file": "Samsung_Galaxy_A52.txt"
+ },
+ "38115": {
+  "name": "Galaxy A72",
+  "title": "Samsung Galaxy A72",
+  "file": "Samsung_Galaxy_A72.txt"
+ },
+ "38139": {
+  "name": "Galaxy A82 5G",
+  "title": "Samsung Galaxy A82 5G",
+  "file": "Samsung_Galaxy_A82_5G.txt"
+ },
+ "38116": {
+  "name": "Galaxy F02s",
+  "title": "Samsung Galaxy F series",
+  "file": "Samsung_Galaxy_F_series.txt"
+ },
+ "38117": {
+  "name": "Galaxy F12",
+  "title": "Samsung Galaxy A12",
+  "file": "Samsung_Galaxy_A12.txt"
+ },
+ "38118": {
+  "name": "Galaxy F22",
+  "title": "Samsung Galaxy F series",
+  "file": "Samsung_Galaxy_F_series.txt"
+ },
+ "38119": {
+  "name": "Galaxy F42 5G",
+  "title": "Samsung Galaxy F42 5G",
+  "file": "Samsung_Galaxy_F42_5G.txt"
+ },
+ "38120": {
+  "name": "Galaxy F52 5G",
+  "title": "Samsung Galaxy F52 5G",
+  "file": "Samsung_Galaxy_F52_5G.txt"
+ },
+ "38122": {
+  "name": "Galaxy F62",
+  "title": "Samsung Galaxy F62",
+  "file": "Samsung_Galaxy_F62.txt"
+ },
+ "38123": {
+  "name": "Galaxy M02",
+  "title": "Samsung Galaxy A02",
+  "file": "Samsung_Galaxy_A02.txt"
+ },
+ "38126": {
+  "name": "Galaxy M02s",
+  "title": "Samsung Galaxy M series",
+  "file": "Samsung_Galaxy_M_series.txt"
+ },
+ "38127": {
+  "name": "Galaxy M12",
+  "title": "Samsung Galaxy A12",
+  "file": "Samsung_Galaxy_A12.txt"
+ },
+ "38254": {
+  "name": "Galaxy M22",
+  "title": "Samsung Galaxy M22",
+  "file": "Samsung_Galaxy_M22.txt"
+ },
+ "38255": {
+  "name": "Galaxy M32",
+  "title": "Samsung Galaxy M32",
+  "file": "Samsung_Galaxy_M32.txt"
+ },
+ "38130": {
+  "name": "Galaxy M32 5G",
+  "title": "Samsung Galaxy M32",
+  "file": "Samsung_Galaxy_M32.txt"
+ },
+ "38133": {
+  "name": "Galaxy M42 5G",
+  "title": "Samsung Galaxy A42 5G",
+  "file": "Samsung_Galaxy_A42_5G.txt"
+ },
+ "38134": {
+  "name": "Galaxy M52 5G",
+  "title": "Samsung Galaxy M52 5G",
+  "file": "Samsung_Galaxy_M52_5G.txt"
+ },
+ "38137": {
+  "name": "Galaxy M62",
+  "title": "Samsung Galaxy F62",
+  "file": "Samsung_Galaxy_F62.txt"
+ },
+ "38140": {
+  "name": "Galaxy S21",
+  "title": "Samsung Galaxy S21",
+  "file": "Samsung_Galaxy_S21.txt"
+ },
+ "38144": {
+  "name": "Galaxy S21 Ultra",
+  "title": "Samsung Galaxy S21",
+  "file": "Samsung_Galaxy_S21.txt"
+ },
+ "38141": {
+  "name": "Galaxy S21+",
+  "title": "Samsung Galaxy S21",
+  "file": "Samsung_Galaxy_S21.txt"
+ },
+ "37897": {
+  "name": "Galaxy A01",
+  "title": "Samsung Galaxy A01",
+  "file": "Samsung_Galaxy_A01.txt"
+ },
+ "37813": {
+  "name": "Galaxy A01 Core",
+  "title": "Samsung Galaxy A01",
+  "file": "Samsung_Galaxy_A01.txt"
+ },
+ "37818": {
+  "name": "Galaxy A02s",
+  "title": "Samsung Galaxy A02",
+  "file": "Samsung_Galaxy_A02.txt"
+ },
+ "37819": {
+  "name": "Galaxy A11",
+  "title": "Samsung Galaxy A11",
+  "file": "Samsung_Galaxy_A11.txt"
+ },
+ "37820": {
+  "name": "Galaxy A12",
+  "title": "Samsung Galaxy A12",
+  "file": "Samsung_Galaxy_A12.txt"
+ },
+ "37822": {
+  "name": "Galaxy A21",
+  "title": "Samsung Galaxy A21s",
+  "file": "Samsung_Galaxy_A21s.txt"
+ },
+ "268527": {
+  "name": "Galaxy A21 (Japan)",
+  "title": "Samsung Galaxy A21s",
+  "file": "Samsung_Galaxy_A21s.txt"
+ },
+ "37823": {
+  "name": "Galaxy A21s",
+  "title": "Samsung Galaxy A21s",
+  "file": "Samsung_Galaxy_A21s.txt"
+ },
+ "37824": {
+  "name": "Galaxy A31",
+  "title": "Samsung Galaxy A31",
+  "file": "Samsung_Galaxy_A31.txt"
+ },
+ "37827": {
+  "name": "Galaxy A41",
+  "title": "Samsung Galaxy A41",
+  "file": "Samsung_Galaxy_A41.txt"
+ },
+ "37828": {
+  "name": "Galaxy A42 5G",
+  "title": "Samsung Galaxy A42 5G",
+  "file": "Samsung_Galaxy_A42_5G.txt"
+ },
+ "37832": {
+  "name": "Galaxy A51 5G",
+  "title": "Samsung Galaxy A51",
+  "file": "Samsung_Galaxy_A51.txt"
+ },
+ "37945": {
+  "name": "Galaxy A71",
+  "title": "Samsung Galaxy A71",
+  "file": "Samsung_Galaxy_A71.txt"
+ },
+ "37834": {
+  "name": "Galaxy A71 5G",
+  "title": "Samsung Galaxy A71",
+  "file": "Samsung_Galaxy_A71.txt"
+ },
+ "37836": {
+  "name": "Galaxy F41",
+  "title": "Samsung Galaxy F41",
+  "file": "Samsung_Galaxy_F41.txt"
+ },
+ "37424": {
+  "name": "Galaxy J2 Core (2020)",
+  "title": "Samsung Galaxy J2 Core",
+  "file": "Samsung_Galaxy_J2_Core.txt"
+ },
+ "37842": {
+  "name": "Galaxy M01",
+  "title": "Samsung Galaxy M01",
+  "file": "Samsung_Galaxy_M01.txt"
+ },
+ "37844": {
+  "name": "Galaxy M11",
+  "title": "Samsung Galaxy A11",
+  "file": "Samsung_Galaxy_A11.txt"
+ },
+ "37845": {
+  "name": "Galaxy M21",
+  "title": "Samsung Galaxy M21",
+  "file": "Samsung_Galaxy_M21.txt"
+ },
+ "37846": {
+  "name": "Galaxy M21s",
+  "title": "Samsung Galaxy M21",
+  "file": "Samsung_Galaxy_M21.txt"
+ },
+ "37847": {
+  "name": "Galaxy M31",
+  "title": "Samsung Galaxy M31",
+  "file": "Samsung_Galaxy_M31.txt"
+ },
+ "37849": {
+  "name": "Galaxy M31s",
+  "title": "Samsung Galaxy M31",
+  "file": "Samsung_Galaxy_M31.txt"
+ },
+ "37850": {
+  "name": "Galaxy M51",
+  "title": "Samsung Galaxy M51",
+  "file": "Samsung_Galaxy_M51.txt"
+ },
+ "37856": {
+  "name": "Galaxy Note20",
+  "title": "Samsung Galaxy Note 20",
+  "file": "Samsung_Galaxy_Note_20.txt"
+ },
+ "37862": {
+  "name": "Galaxy S10 Lite",
+  "title": "Samsung Galaxy S10",
+  "file": "Samsung_Galaxy_S10.txt"
+ },
+ "37863": {
+  "name": "Galaxy S20",
+  "title": "Samsung Galaxy S20",
+  "file": "Samsung_Galaxy_S20.txt"
+ },
+ "37865": {
+  "name": "Galaxy S20 FE",
+  "title": "Samsung Galaxy S20",
+  "file": "Samsung_Galaxy_S20.txt"
+ },
+ "37879": {
+  "name": "Galaxy S20 Ultra",
+  "title": "Samsung Galaxy S20",
+  "file": "Samsung_Galaxy_S20.txt"
+ },
+ "37877": {
+  "name": "Galaxy S20+",
+  "title": "Samsung Galaxy S20",
+  "file": "Samsung_Galaxy_S20.txt"
+ },
+ "37885": {
+  "name": "Galaxy XCover Pro",
+  "title": "Samsung Galaxy Xcover Pro",
+  "file": "Samsung_Galaxy_Xcover_Pro.txt"
+ },
+ "37887": {
+  "name": "Galaxy Z Flip",
+  "title": "Samsung Galaxy Z Flip",
+  "file": "Samsung_Galaxy_Z_Flip.txt"
+ },
+ "268526": {
+  "name": "Galaxy Z Flip 5G",
+  "title": "Samsung Galaxy Z Flip",
+  "file": "Samsung_Galaxy_Z_Flip.txt"
+ }
+}

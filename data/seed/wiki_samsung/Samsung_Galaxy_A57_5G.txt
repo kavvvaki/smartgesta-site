@@ -1,0 +1,143 @@
+{{Short description|2026 mid-range smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A57 5G
+| logo = 
+| logo_size = 
+| image = Samsung Galaxy A57 5G.jpg
+| caption = 
+| aka = 
+| manufacturer = [[Samsung Electronics]]
+| brand = [[Samsung]]
+| also_sold_as = Galaxy Quantum 7 (in [[South Korea]])
+| colors = {{ubl|{{Color icon|#b8bce6|}} Awesome Lilac|{{Color icon|#afc7d3|}} Awesome Icyblue|{{Color icon|#304561|}} Awesome Navy Blue|{{Color icon|#59565d|}} Awesome Gray}}
+| series = [[Samsung Galaxy A series|Galaxy A]]
+| model_number = SM-A576x<br>(last letter varies by carrier and international models)
+| family = [[Samsung Galaxy]]
+| networks = {{collapsible list
+| '''Technology:'''
+| GSM / HSPA / LTE / 5G
+| [[2G|2G bands]]:
+| GSM 850 / 900 / 1800 / 1900
+| [[3G|3G bands]]:
+| HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100
+| [[4G|4G bands (LTE)]]:
+| 1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 25, 26, 28, 32, 38, 40, 41, 66
+| [[5G|5G bands]]:
+| 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 77, 78 SA/NSA/Sub6
+| '''Speed:'''
+| HSPA, LTE, 5G
+}}
+| released = {{Start date and age|2026|03|25}}
+| available = {{Start date and age|2026|04|09}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| predecessor = [[Samsung Galaxy A56 5G]]
+| successor = 
+| related = [[Samsung Galaxy A07]]<br>[[Samsung Galaxy A17]]<br>[[Samsung Galaxy A27 5G]]<br>[[Samsung Galaxy A37 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|161.5|mm|in|abbr=on}} H <br/> {{convert|76.8|mm|in|abbr=on}} W <br/> {{convert|6.9|mm|in|abbr=on}} D
+| weight = {{convert|179|g|oz|abbr=on}}
+| os = '''Original''': [[Android 16]] with [[One UI#One UI 8|One UI 8.5]]<br>'''Current''': [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = [[Exynos]] 1680
+| cpu = [[Octa-core]] (1x2.9 GHz Cortex-720 & 4x2.6 GHz Cortex-720 & 3x1.95 GHz Cortex-520)
+| gpu = Xclipse 550
+| modem = 
+| memory = 8 GB / 12 GB
+| storage = 128 GB / 256 GB / 512 GB
+| memory_card = N/A
+| sim = {{ubl
+| [[nano-SIM]] + [[eSIM]]
+| [[nano-SIM]] + [[nano-SIM]] + [[eSIM]] + [[eSIM]] (max 2 at a time)
+}}
+| battery = {{val|5000|u=mAh}}
+| charging = 45 W Super Fast Charging
+| input = 
+| display = {{convert|6.7|in|mm|abbr=on}}<br />1080 x 2340 px resolution, 19.5:9 ratio (~385 ppi density)<br />Super [[AMOLED]]+, 120Hz, 1200 nits (HBM), 1900 nits (peak)<br />Corning Gorilla Glass Victus+, Mohs level 5
+| rear_camera = {{ubl|'''Primary:''' Sony IMX 906 or [[Samsung]] [[ISOCELL]] (S5K)GNJ (region dependent); 50 [[Megapixel|MP]], [[f-number|f/]]1.8, 23mm, FoV 85.3°, 1/1.56", 1.0&nbsp;[[Micrometre|μm]], [[Phase detection autofocus|PDAF]], [[Optical image stabilization|OIS]]
+|'''Ultrawide:''' Samsung ISOCELL (S5K)3L6; 12 [[Megapixel|MP]], [[f-number|f/]]2.2, 13mm, FoV 116.3°, 1/3.06", 1.12&nbsp;[[Micrometre|μm]], FF
+|'''Macro:''' GalaxyCore GC05A3; 5 [[Megapixel|MP]], [[f-number|f/]]2.4, 25mm, 1/5.0", 1.12&nbsp;[[Micrometre|μm]], FF
+|'''Camera features:''' Best Face, LED flash, [[Panorama]], [[High dynamic range|HDR]]
+|'''Video recording:''' [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30/60[[Frame rate|fps]], [[High dynamic range|HDR]], gyro-EIS
+}}
+| front_camera = Sony IMX 823; 12 [[Megapixel|MP]], [[f-number|f/]]2.2, 25mm (wide), FoV 82°, 1/3.2", 1.12&nbsp;[[Micrometre|μm]], FF<br>[[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30/60[[Frame rate|fps]], 10-bit [[High dynamic range|HDR]]
+| sound = Stereo speakers
+| connectivity = 5G, [[Bluetooth]] 6
+| water_resistance = IP68 dust tight and water resistant (immersible up to 1.5m for 30 min)
+| other = 
+| status = 
+| sar = 
+| hac = 
+| test_mode = 
+| made_in = 
+| website = 
+| subtitle = 
+| codename = 
+| references =
+}}
+The '''Samsung Galaxy A57 5G''' is an upper-mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured and developed by [[Samsung Electronics]], as part of the mid-range [[Samsung Galaxy A series|Galaxy A series]], announced on March 25, 2026, alongside the Galaxy A37 5G.<ref>{{Cite web |last=Peter |date=2026-03-25 |title=Samsung Galaxy A57 arrives with a new chipset and an IP68 rating, Galaxy A37 tags along |url=https://www.gsmarena.com/galaxy_a57_arrives_with_a_new_chipset_and_an_ip68_rating_slimmer_galaxy_a37_tags_along-news-72089.php |access-date=2026-03-25 |website=GSMArena.com |language=en-US}}</ref>
+
+In [[South Korea]], this device is sold as the '''Galaxy Quantum7''', which was announced and released on August 26, 2026.<ref>{{Cite web |last=Brecher |first=Hannes |date=2026-08-26 |title=Samsung unveils Galaxy Quantum 7 with 6 years of updates, but without QRNG chip |url=https://www.notebookcheck.net/Samsung-unveils-Galaxy-Quantum-7-with-6-years-of-updates-but-without-QRNG-chip.1379181.0.html |access-date=2026-10-07 |website=Notebookcheck |language=en}}</ref>
+
+== Specifications ==
+
+=== Design ===
+Similar to [[Samsung Galaxy A56 5G|its predecessor]], it continues to feature an aluminum frame and a glass back (protected with [[Corning Inc.|Corning]] [[Gorilla Glass]] Victus+).<ref>{{Cite web |last=Matei |first=Mihai |date=2026-03-25 |title=Galaxy A57 slims down, sheds weight, and tightens display bezels |url=https://www.sammobile.com/news/galaxy-a57-slims-down-sheds-weight-and-tightens-display-bezels/ |access-date=2026-03-25 |website=SamMobile |language=en-US}}</ref> For the first time in the Galaxy A series since the release of the [[Samsung Galaxy A8 (2018)|Galaxy A8 (2018)]], the device now has an [[IP code|IP68]] rating, up from the IP67 on its predecessors.<ref>{{Cite web |last=Farooqui |first=Adnan |date=2026-03-25 |title=Galaxy A57 and A37 bring back IP68 to Samsung's mid-rangers |url=https://www.sammobile.com/news/galaxy-a57-and-a37-bring-back-ip68-to-samsungs-mid-rangers/ |access-date=2026-03-25 |website=SamMobile |language=en-US}}</ref> It also has a much thinner and lighter build (at 6.9 mm and 179g), compared to its predecessor (at 7.4 mm and 198g).<ref>{{Cite web |last=Matei |first=Mihai |date=2026-03-25 |title=Galaxy A57 is official: Thinner, lighter, faster, but more expensive |url=https://www.sammobile.com/news/galaxy-a57-is-official-thinner-lighter-faster-but-more-expensive/ |access-date=2026-04-03 |website=SamMobile |language=en-US}}</ref> 
+{| class="wikitable"
+!Galaxy A57 5G
+|-
+|{{ubl|{{Color icon|#b8bce6|}} Awesome Lilac|{{Color icon|#afc7d3|}} Awesome Icyblue|{{Color icon|#304561|}} Awesome Navy Blue|{{Color icon|#59565d|}} Awesome Gray}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+Similar to its predecessor, it features a {{convert|6.7|in|mm|abbr=on}}, with an Infinity-O Display, a 1080 x 2340 px resolution, 19.5:9 ratio (~385 ppi density), and 120Hz [[refresh rate]].<ref>{{Cite news |last=Chokkattu |first=Julian |title=Samsung’s 2 New Midrange Phones Get Price Hikes and Small Updates |url=https://www.wired.com/story/samsung-galaxy-a37-galaxy-a57/ |access-date=2026-03-25 |work=Wired |language=en-US |issn=1059-1028}}</ref> The display type is upgraded to a [[AMOLED|SuperAMOLED+]] display, which was last used on the [[Samsung Galaxy M54 5G|Galaxy M54 5G]] and the [[Samsung Galaxy A73 5G|Galaxy A73 5G]].<ref>{{Cite web |last=Matei |first=Mihai |date=2026-03-25 |title=Galaxy A57 brings back Super AMOLED+, is it really better? |url=https://www.sammobile.com/news/galaxy-a57-brings-back-super-amoled-is-it-really-better/ |access-date=2026-03-25 |website=SamMobile |language=en-US}}</ref> Alongside the upgrade to its display type, it is also the first Galaxy A device to have a display panel that comes from CSOT Display (a Chinese display maker), as opposed to Samsung Display used on its predecessors, resulting in thinner bezels.<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-04-02 |title=Samsung adopts new strategy to tackle rising smartphone prices |url=https://www.sammobile.com/news/samsung-new-strategy-fight-smartphone-price-inflation/ |access-date=2026-04-03 |website=SamMobile |language=en-US |quote=Samsung started using OLED panels from Chinese display maker CSOT for mid-range devices such as the Galaxy A57. Previously, Samsung’s smartphone division primarily relied on OLED panels from Samsung Display. However, rising costs of memory chips and application processors have forced the company to source more components from Chinese suppliers for its entry-level and mid-range devices.}}</ref> 
+
+==== Battery ====
+It is equipped with a 5000 mAh battery and 45W Fast Charging, like its predecessors.<ref>{{Cite web |last=Bonggolto |first=Jay |date=2026-03-25 |title=Samsung’s Galaxy A57 and A37 finally match flagships where it matters most |url=https://www.androidcentral.com/phones/samsung-galaxy/samsungs-galaxy-a57-and-a37-finally-match-flagships-where-it-matters-most |access-date=2026-03-26 |website=Android Central |language=en}}</ref>
+==== Processor and memory ====
+The Galaxy A57 5G is powered by the 4&nbsp;nm [[Exynos]] 1680 chipset, which features the Xclipse 550 graphics processing unit.<ref>{{Cite web |date=2026-03-25 |title=Exynos 1680 is here: Is Samsung's Galaxy A57 chip any good? |url=https://www.androidauthority.com/samsung-exyno-1680-3651808/ |access-date=2026-03-26 |website=Android Authority |language=en}}</ref> RAM options remain at 8 or 12 GB, while a 512 GB internal storage option is now offered (a first for the Galaxy A series), joining the existing 128 GB and 256 GB configurations.<ref>{{Cite web |last=Matei |first=Mihai |date=2026-03-25 |title=The Galaxy A57 is the first A series phone with 512GB of storage |url=https://www.sammobile.com/news/galaxy-a57-first-a-series-phone-with-512gb-of-storage/ |access-date=2026-03-26 |website=SamMobile |language=en-US}}</ref> Also similar to its predecessor is the use of [[Universal Flash Storage|UFS]] 3.1 internal storage type, and the absence of the microSD card slot.<ref>{{Cite web |date=2026-04-08 |title=Samsung Galaxy A57 review (Software, performance) |url=https://www.gsmarena.com/samsung_galaxy_a57-review-2950p4.php |access-date=2026-06-28 |website=GSMArena.com |language=en-US |quote=The Galaxy A57 is available in three memory configurations with LPDDR5X / UFS 3.1 storage - 8GB/128GB, 8GB/256GB, and 12GB/512GB.}}</ref>
+
+==== Camera ====
+The camera setup (both front and rear) remains unchanged from its predecessor: 50 MP main with OIS, 12 MP ultrawide, 5 MP [[Macro photography|macro]], and a 12 MP front camera.<ref>{{Cite web |date=2026-03-25 |title=Samsung's Galaxy A57 & A37 are officially here to take on the Pixel 10a |url=https://www.techadvisor.com/article/3059458/samsung-galaxy-a57-a37-release-date-price-specs-ultimate-guide.html |access-date=2026-03-26 |website=Tech Advisor |language=en}}</ref> While it maintained the camera setup, it includes improvements when switching between ultrawide and main cameras, similar to the mechanism used on the Galaxy S devices.<ref>{{Cite web |last=Bedford |first=Tom |date=2026-03-29 |title=I tested Samsung's new cheap phones and they fix my tiny but frustrating pet peeve |url=https://www.androidpolice.com/samsungs-new-cheap-phones-fix-tiny-but-frustrating-pet-peeve/ |access-date=2026-04-03 |website=Android Police |language=en}}</ref>
+=== Software ===
+The Galaxy A57 5G, like the [[Samsung Galaxy A37 5G|Galaxy A37 5G]], has [[Android 16]] with [[One UI#One UI 8|One UI 8.5]] pre-installed, being the second set of Galaxy devices to have One UI 8.5 pre-installed.<ref>{{Cite web |last=Farooqui |first=Adnan |date=2026-03-25 |title=Galaxy A57 and Galaxy A37 will get six years of Android OS upgrades |url=https://www.sammobile.com/news/galaxy-a57-and-galaxy-a37-will-get-six-years-of-android-os-upgrades/ |access-date=2026-03-26 |website=SamMobile |language=en-US}}</ref> Like its predecessor, it is supported for 6 OS upgrades and 6 years of security updates (until 2032).<ref name=":0">{{Cite web |last=Farooqui |first=Adnan |date=2026-03-25 |title=Galaxy A57 and Galaxy A37 will get six years of Android OS upgrades |url=https://www.sammobile.com/news/galaxy-a57-and-galaxy-a37-will-get-six-years-of-android-os-upgrades/ |access-date=2026-03-26 |website=SamMobile |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A57 5G'''<br><small>'''''Quantum 7 (South Korea)'''''</small>
+|[[Android 16]]<br><small>(One UI 8.5)</small>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-06 |title=Samsung releases stable One UI 9.0 update for Galaxy A57 |url=https://www.sammobile.com/news/samsung-releases-stable-one-ui-9-0-update-galaxy-a57/ |access-date=2026-10-07 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|
+|''Within 2032''<ref name=":0" />
+|}
+
+== References ==
+<references />
+
+== External links ==
+* [https://www.samsungmobilepress.com/media-assets/galaxy-a57-5g?tab=specs Official Galaxy A57 5G specifications page on Samsung Mobile Press]
+
+{{Samsung Galaxy A}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Samsung Galaxy A series|A57]]
+[[Category:Samsung smartphones|Galaxy A57]]
+[[Category:Mobile phones introduced in 2026]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

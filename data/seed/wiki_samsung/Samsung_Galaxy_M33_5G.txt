@@ -1,0 +1,80 @@
+{{Short description|Android-based smartphone}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M33 5G
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = 
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption =
+| aka = Samsung Galaxy Jump2 (''South Korea'')
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Deep Ocean Blue, Mystique Green, Emerald Brown
+| series = [[Samsung Galaxy M series]]
+| model_number = SM-M336B, SM-M336B/DS, SM-M336BU, SM-M336BU/DS, SM-M336K
+| networks = 
+| released = {{Start date and age|2022|04|08}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy M32]]<br />[[Samsung Galaxy M32 5G]]
+| successor = [[Samsung Galaxy M34 5G]]
+| related = [[Samsung Galaxy M13]]<br />[[Samsung Galaxy M23 5G]]<br />[[Samsung Galaxy M53 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|165.4|mm|in|abbr=on}} H <br /> {{convert|76.9|mm|in|abbr=on}} W <br /> {{convert|9.4|mm|in|abbr=on}} D
+| weight = {{convert|198|g|oz|abbr=on}}
+| os = [[Android 12]] with [[One UI]] 4.1 upgradeable to [[Android 16]] with One UI 8.0
+| soc = [[Samsung Exynos 1280]] (5 nm)
+| cpu = Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MP4
+| modem = 
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB RAM
+| storage = 128{{Nbsp}}GB UFS 2.2
+| memory_card = microSDXC up to 1TB
+| sim = Dual SIM (Nano-SIM, dual stand-by)
+| battery = {{ubl
+ |'''International:''' 5000 mAh
+ |'''India:''' 6000 mAh
+}}
+| charging = Super Fast charging up to 25W (charging adapter not included)
+| input = {{Plainlist|
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Compass]]
+}}
+| display = {{convert|6.6|in|mm|abbr=on}}, Infinity-V display<br />1080 x 2408 resolution, 20:9 ratio (~394 ppi density)<br />TFT LCD, 120Hz [[refresh rate]]<br />[[Gorilla Glass|Corning Gorilla Glass 5]]
+| external_display = 
+| rear_camera = 50 [[Megapixel|MP]], f/1.8, (wide), PDAF<br />5 [[Megapixel|MP]], f/2.2, (ultrawide), 1/4", 1.12&nbsp;μm<br />2 MP, f/2.4, (depth)<br />2 [[Megapixel|MP]], f/2.4, (macro)<br />LED flash, panorama, HDR<br />4K@30fps, 1080p@30/60fps, 720p@30fps
+| front_camera = 8 [[Megapixel|MP]], f/2.2, 26mm (wide)<br />4K@30fps, 1080p@30fps
+| sound = Loudspeaker, 3.5mm Audio Jack
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, hotspot<br />Bluetooth 5.1, A2DP, LE
+| water_resistance = 
+| other = 
+| sar = 1.04 W/kg (head)     1.38 W/kg (body)
+| hac = 
+| website = {{URL|www.samsung.com/in/smartphones/galaxy-m/galaxy-m33-5g-blue-128gb-storage-6gb-ram-sm-m336bzbpins/}}
+| references = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m33-11404.php|title= Samsung Galaxy M33|author= GSMArena|date= 4 March 2022|website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://gadgets360.com/samsung-galaxy-m33-5g-price-in-india-104898|title= Samsung Galaxy M33 5G|author= Gadgets360|date= 4 March 2022|website= www.gadgets360.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url=https://www.91mobiles.com/samsung-galaxy-m33-5g-price-in-india|title= Samsung Galaxy M33 5G Specs|author= 91 Mobiles|date= 4 March 2022|website= www.91mobiles.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-M33-5G|title= Samsung Galaxy M33 5G|author= GadgetsNow|date= 4 March 2022|website= www.gadgetsnow.com|publisher= |access-date= |quote=}}</ref>
+}}
+
+The '''Samsung Galaxy M33 5G''' is an [[Android (operating system)|Android]]-based [[smartphone]] produced by [[Samsung]]. This phone was announced on 4 March 2022 with general availability from 8 April 2022.<ref>{{Cite web|url=https://www.gsmarena.com/samsungs_galaxy_m33_and_m23_are_official-news-53427.php|title=Samsung's Galaxy M33 and M23 are official|website=gsmArena|date=4 March 2022}}</ref> Galaxy M33 5G is powered by 5&nbsp;nm-based chipset consisting of 8 cores at up to 2.4&nbsp;GHz. It also comes with RAM Plus, which is the Samsung marketing name for [[memory paging]] on Android, using up to 12 GB of device storage as virtual RAM. It also came equipped with 6.6-inch FHD+ display with 120&nbsp;Hz refresh rate. The phone also brings Power Cool Tech and Voice Focus feature.
+
+== References ==
+{{reflist}}
+
+{{Samsung phones}}
+{{Samsung Galaxy M}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M33]]
+[[Category:Samsung Galaxy M series|M33]]
+{{Samsung phones-stub}}

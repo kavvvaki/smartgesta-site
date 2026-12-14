@@ -1,0 +1,180 @@
+{{Short description|2025 mid-range Android smartphones manufactured by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A17<br />Samsung Galaxy A17 5G
+| logo = 
+| image = Samsung Galaxy A17 5G 2026 (4).jpg
+| brand = [[Samsung]]
+| also_sold_as = Galaxy M17 5G<br>Galaxy F17 5G<br>Galaxy Buddy 5 (South Korea)<br>Galaxy Wide 9 (South Korea)
+| manufacturer = [[Samsung Electronics]]
+| series = [[Samsung Galaxy A series|Galaxy A]]
+| family = [[Samsung Galaxy]]
+| type = [[Smartphone]]
+| networks = 2G GSM, 3G WCDMA, 4G LTE, 5G Sub6 <ref name="sam">{{cite web |title=Galaxy A17 5G |url=https://www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/ |website=Samsung UK |location=United Kingdom |publisher=Samsung |access-date=August 21, 2025}}</ref>
+| released = '''4G:''' {{Start date and age|2025|09|18}}<br>'''5G:''' {{Start date and age|2025|08|06}}
+| available = '''4G:''' {{Start date and age|2025|09|18}}<br>'''5G:''' {{Start date and age|2025|08|18}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| predecessor = [[Samsung Galaxy A16]]
+| successor = [[Samsung Galaxy A18]]
+| related = [[Samsung Galaxy A07]]<br>[[Samsung Galaxy A27 5G]]<br>[[Samsung Galaxy A37 5G]]<br>[[Samsung Galaxy A57 5G]]
+| form_factor = Slate
+| colors = Black, Blue, Grey
+| dimensions = {{convert|164.4|mm|in|abbr=on}} H <br> {{convert|77.9|mm|in|abbr=on}} W <br> {{convert|7.5|mm|in|abbr=on}} D
+| weight = '''4G:''' {{convert|190|g|oz|abbr=on}}<br />'''5G:''' {{convert|192|g|oz|abbr=on}}
+| os = {{ubl|'''Original''': [[Android 15]] with [[One UI#One UI 7|One UI 7.0]]|'''Current''': [[Android 17]] with [[One UI|One UI 9.0]]}}
+| soc = '''4G:''' MediaTek Helio G99<br /> '''5G:''' [[Samsung Exynos]] 1330
+| cpu = {{plainlist|
+* '''4G:''' Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+* '''5G:''' Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)
+}}
+| gpu = '''4G:''' [[Mali (GPU)|Mali]]-G57 MC2<br /> '''5G:''' [[Mali (GPU)|Mali]]-G68 MP2
+| memory = 4&nbsp;GB / 6&nbsp;GB / 8&nbsp;GB (LPDDR4X)
+| storage = 128&nbsp;GB / 256&nbsp;GB
+| memory_card = [[microSDXC]] (uses shared SIM slot), expandable up to 2 TB
+| sim = Dual [[nano-SIM]]
+| battery = 5000&nbsp;mAh
+| charging = 25W Super Fast Charging
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Compass]]
+| display = {{convert|6.7|in|mm|abbr=on}}<br />1080 x 2340 px resolution, 19.5:9 ratio (~385 ppi density)<br />Super [[AMOLED]], 90Hz, 800 nits (HBM)<br />Corning Gorilla Glass Victus
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' [[Samsung]] ISOCELL S5KJN1; 50 [[Megapixel|MP]], [[f-number|f/]]1.8, 26mm, FoV 78.7°, 1/2.76", 0.64[[Micrometre|µm]], AF, OIS
+| '''Ultrawide:''' SmartSens SC501CS; 5 [[Megapixel|MP]], [[f-number|f/]]2.2, 17mm, FoV 104.3°, 1/5.0", 1.12[[Micrometre|µm]], FF
+| '''Macro:''' GalaxyCore GC02M1; 2 [[Megapixel|MP]], [[f-number|f/]]2.4, 22mm, 1/5.0", 1.75[[Micrometre|µm]], FF
+| '''Camera features:''' LED flash, [[Panorama]], [[High dynamic range|HDR]]
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]], gyro-EIS
+}}
+| front_camera = {{ubl
+| GalaxyCore GC13A0; 13 [[Megapixel|MP]], [[f-number|f/]]2.0, 27mm (wide), FoV 78.1°, 1/3.06", 1.12[[Micrometre|µm]], FF
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]]
+}}
+| water_resistance = IP54 dust protected and water resistant (water splashes)
+| website = {{hlist
+  | {{URL|www.samsung.com/uk/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzkaeub/ | UK Website}} 
+  | {{url|https://www.samsung.com/us/smartphones/galaxy-a17-5g/ | US Website}}
+  }}
+| references = {{ubl
+  | {{cite web |url=https://www.gsmarena.com/samsung_galaxy_a17_5g-14041.php | title=Samsung Galaxy A17 5G |last= |first= |date= |website=GSMArena |publisher= |quote= |archive-date= |archive-url= |url-status= | access-date=13 October 2026 }} 
+  | {{cite web |title=Samsung Galaxy A17 4G |url=https://www.gsmarena.com/samsung_galaxy_a17-14157.php |website=GSMArena |access-date=13 October 2026}}
+  }}
+}}
+
+The '''Samsung Galaxy A17''' and '''Galaxy A17 5G''' are [[Android (operating system)|Android]]-powered [[smartphone]]s developed and marketed by [[Samsung Electronics|Samsung]] in 2025. The '''5G model''' was first unveiled on August 6, 2025,<ref>{{Cite web |last=Michail |date=2025-08-04 |title=Samsung Galaxy A17 makes surprise debut |url=https://www.gsmarena.com/samsung_galaxy_a17_makes_surprise_debut-news-68898.php |access-date=2026-07-05 |website=GSMArena.com |language=en-US}}</ref> while the '''LTE model''' was unveiled on September 18, 2025.<ref>{{Cite web |last=Michail |date=2025-09-18 |title=Samsung Galaxy A17 4G is finally official |url=https://www.gsmarena.com/samsung_galaxy_a17_4g_is_finally_official-news-69575.php |access-date=2026-07-05 |website=GSMArena.com |language=en-US}}</ref> Like its predecessor, the [[Samsung Galaxy A16]], it will receive 6 years of software updates, ceasing to receive further updates in 2031.<ref name=":2" /> The phone is part of the [[Samsung Galaxy A series]].
+
+There were also rebranded versions of this device: the '''Galaxy F17 5G''' (released on September 11, 2025<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-09-11 |title=Samsung's new affordable phone has a durable body and 6 OS updates |url=https://www.sammobile.com/news/samsung-new-affordable-phone-durable-body-6-os-updates/ |access-date=2026-03-12 |website=SamMobile |language=en-US}}</ref>), the '''Galaxy M17 5G''' (released on October 10, 2025<ref>{{Cite web |last=Michail |title=Samsung Galaxy M17 debuts in India as a rebadged Galaxy F17/A17 |url=https://www.gsmarena.com/samsung_galaxy_m17_debuts_in_india_as_a_rebadged_galaxy_f17_a17_-news-69868.php |access-date=2026-03-12 |website=GSMArena.com |language=en-US}}</ref>), the '''Galaxy Buddy 5''' (released on May 15, 2026<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-05-15 |title=Samsung launches an affordable phone with OIS camera in its home country |url=https://www.sammobile.com/news/samsung-galaxy-buddy-5-launched-ois-camera-korea/ |access-date=2026-07-02 |website=SamMobile |language=en-US}}</ref>), and the '''Galaxy Wide 9''' (released on July 3, 2026<ref>{{Cite web |last=Shang-hee |first=Ahn |date=2026-07-03 |title=SK Telecom launches budget Galaxy Wide 9 in South Korea |url=https://biz.chosun.com/en/en-it/2026/07/03/CQ76IM5MJFAZPFE7INPPX3ZKOU/ |access-date=2026-07-05 |website=CHOSUNBIZ |language=en}}</ref>), with the latter two devices exclusively sold for South Korea.
+
+==Specifications==
+
+=== Design ===
+Both devices continue to have a similar rear (camera layout) and Key Island design. The LTE model have a slightly reflective back texture,<ref name=":0">{{Cite web |last=Schmitt |first=Florian |date=2025-10-24 |title=Samsung Galaxy A17 4G smartphone test - Unusually well-equipped budget phone |url=https://www.notebookcheck.net/Samsung-Galaxy-A17-4G-smartphone-test-Unusually-well-equipped-budget-phone.1146414.0.html |access-date=2026-03-13 |website=Notebookcheck |language=en}}</ref> while the 5G models have a matte finish.<ref>{{Cite web |last=Hristov |first=Victor |date=2026-01-16 |title=Samsung Galaxy A17 5G Review: Strong budget phone with one big catch |url=https://www.phonearena.com/reviews/samsung-galaxy-a17-5g-review_id7827 |access-date=2026-03-13 |website=PhoneArena |language=en-US}}</ref>
+{| class="wikitable"
+!Galaxy A17 LTE
+!Galaxy A17 5G<br><small>'''''Galaxy Buddy 5'''''</small>
+!Galaxy M17 5G<br><small>'''''Galaxy Wide 9'''''</small>
+!Galaxy F17 5G
+|-
+|{{ubl|{{Color icon|#212721|}} Black|{{Color icon|#707071|}} Gray|{{Color icon|#afc7d3|}} Light Blue}}
+|{{ubl|{{Color icon|#212721|}} Black|{{Color icon|#707071|}} Gray|{{Color icon|#304561|}} Blue}}
+|{{Unbulleted list|{{Color icon|#181d39|}} Sapphire Black|{{Color icon|#c9c9c8|}} Moonlight Silver}}
+|{{Unbulleted list|{{Color icon|#404145|}} Neo Black|{{Color icon|#848dc5|}} Violet Pop}}
+|}
+
+===Hardware===
+
+==== Display ====
+All models continue to have the same 6.7-inch Super AMOLED display as before, with a refresh rate of 90&nbsp;Hz, but now features [[Corning Inc.|Corning]] [[Gorilla Glass|Gorilla Glass Victus]] protective glass (a first for the Galaxy A1x series).<ref>{{Cite web|last=Michail|title=Samsung Galaxy A17 makes surprise debut|url=https://www.gsmarena.com/samsung_galaxy_a17_makes_surprise_debut-news-68898.php|access-date=2025-08-31|website=GSMArena.com|language=en-US|archive-date=August 11, 2025|archive-url=https://web.archive.org/web/20250811175639/https://www.gsmarena.com/samsung_galaxy_a17_makes_surprise_debut-news-68898.php|url-status=live }}</ref> Despite having a Super AMOLED display like its predecessors, it does not support an '[[always-on display]]' function.<ref>{{Cite web |last=Mehrotra |first=Shikhar |date=2025-09-18 |title=Galaxy A17 5G Review: Looks Premium, But Does the Experience Match the Design? |url=https://www.smartprix.com/bytes/galaxy-a17-5g-review-looks-premium-but-does-the-experience-match-the-design/ |access-date=2026-03-25 |website=Smartprix |language=en}}</ref>
+
+==== Battery ====
+All models continue to have a 5000&nbsp;mAh battery and 25W fast charging support.<ref name=":0" /><ref name=":1">{{Cite web |last=Schmitt |first=Florian |date=2025-09-25 |title=Can you go wrong with updates until 2031 at a low price? – Samsung Galaxy A17 5G smartphone review |url=https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html |access-date=2026-03-13 |website=Notebookcheck |language=en}}</ref>
+
+==== Performance ====
+The LTE models continue to use the [[MediaTek]] Helio G99 system-on-a-chip (SoC) (which was used since the release of the [[Samsung Galaxy A15|Galaxy A15 LTE]]),<ref name=":0" /> while the 5G models also continue to use the Samsung [[Exynos 1330]] SoC (which was also used for select variants of the [[Samsung Galaxy A14|Galaxy A14 5G]] and [[Samsung Galaxy A16|Galaxy A16 5G]]).<ref name="gsm">{{cite web |title=Samsung Galaxy A17 5G review |url=https://www.gsmarena.com/samsung_galaxy_a17_5g-review-2869.php |website=GSMArena |access-date=August 22, 2025}}</ref>
+
+Also similar to its predecessors, it features 128&nbsp;GB and 256&nbsp;GB storage options, 4&nbsp;GB, 6&nbsp;GB and 8&nbsp;GB memory options and a [[microSDXC]] card slot. All models continue to use [[Universal Flash Storage|UFS]] 2.2 for its internal storage.<ref name=":0" /><ref name=":1" />
+
+==== Camera ====
+Its cameras are now housed together in one camera portion, and are now thinner than the A16. The cameras' setup themselves are the same as the A16, though, with the same 50 MP main (albeit with [[Optical image stabilisation|OIS]], a first for the Galaxy A1x/M1x/F1x lineup), 5MP ultrawide and 2 MP macro back cameras and 13 MP front camera as before.<ref name=":0" /><ref name=":3">{{Cite web |date=2025-08-18 |title=Samsung Galaxy A17 5G review (Camera, photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a17_5g-review-2869p5.php |access-date=2026-07-05 |website=GSMArena.com |language=en-US}}</ref>
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|50 MP (OIS)
+|f/1.8
+| rowspan="2" |[[1080p]]@30fps
+|-
+|''Ultra-wide''
+|5 MP
+|f/2.2
+|-
+|''Macro''
+|2 MP
+|f/2.4
+|—
+|-
+! colspan="2" |'''Front camera'''
+|13 MP
+|f/2.0
+|[[1080p]]@30fps
+|-
+| colspan="5" |References:<ref name=":3" />
+|}
+
+===Software===
+All models originally came with [[Android 15]] with [[One UI#One UI 7|One UI 7]] out of the box. It is scheduled to receive 6 major software updates and 6 years of security updates, ceasing to receive further major updates in 2031.<ref name=":2">{{Cite web |date=2025-10-01 |title=Do it All – Do it Awesome: Meet the new Samsung Galaxy A17 |url=https://news.samsung.com/za/from-ai-to-essentials-meet-the-new-samsung-galaxy-a17 |access-date=2026-03-25 |website=Samsung Newsroom (South Africa) |quote=Galaxy A17 will be supported with six generations of OS upgrades and six years of security updates from the first global launch date.}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A17 LTE'''<br>'''A17 5G'''<br><small>'''''Buddy 5 (South Korea)'''''</small>
+| rowspan="3" |[[Android 15]]<br><small>(One UI 7.0)</small>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-09-30 |title=A cheap Samsung phone got One UI 8 ahead of many high-end devices |url=https://www.sammobile.com/news/galaxy-a17-5g-gets-one-ui-8-update/ |access-date=2026-03-25 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-05-26 |title=Galaxy A17 [LTE] starts getting the One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-a17-one-ui-8-5-update-released/ |access-date=2026-05-28 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-05-29 |title=One UI 8.5 arrives on the Galaxy A17 5G |url=https://www.sammobile.com/news/galaxy-a17-5g-one-ui-8-5-update-released-features/ |access-date=2026-05-30 |website=SamMobile |language=en-US}}</ref>
+| rowspan="3" |[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-23 |title=Galaxy A17 4G users can now download One UI 9.0 (Android 17) update |url=https://www.sammobile.com/news/galaxy-a17-4g-one-ui-9-0-android-17-update/ |access-date=2026-10-28 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-21 |title=Samsung updates Galaxy A17 with One UI 9.0 (Android 17) |url=https://www.sammobile.com/news/samsung-updates-galaxy-a17-with-one-ui-9-0-android-17/ |access-date=2026-10-21 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-27 |title=One UI 9.0 update for Galaxy F17 brings many new features |url=https://www.sammobile.com/news/one-ui-9-0-update-galaxy-f17-brings-many-new-features/ |access-date=2026-10-28 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-27 |title=Galaxy M17 One UI 9.0 (Android 17) update is now live |url=https://www.sammobile.com/news/galaxy-m17-one-ui-9-0-android-17-update-live/ |access-date=2026-10-28 |website=SamMobile |language=en-US}}</ref>
+| rowspan="3" |
+| rowspan="3" |
+| rowspan="3" |
+| rowspan="3" |
+| rowspan="3" |''Within 2031''<ref name=":2" />
+|-
+|'''F17 5G'''
+| rowspan="2" | Android 16<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |title=Galaxy M17 5G (SM-M176B) Update History |url=https://doc.samsungmobile.com/SM-M176B/INS/doc.html |access-date=2026-06-04 |website=doc.samsungmobile.com}}</ref><ref>{{Cite web |title= Galaxy F17 5G (SM-E176B) Update History |url=https://doc.samsungmobile.com/SM-E176B/INS/doc.html |access-date=2026-06-04 |website=doc.samsungmobile.com}}</ref><br><small>(One UI 8.5)</small><br><small>''June 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-03 |title=New Galaxy F17, F16 updates bring One UI 8.5 |url=https://www.sammobile.com/news/new-galaxy-f17-f16-updates-bring-one-ui-8-5/ |access-date=2026-06-04 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''M17 5G'''<br><small>'''''Wide 9 (South Korea)'''''</small>
+|}
+
+==Reception==
+Mobile phone comparison website GSMArena commented on the Galaxy A17 LTE/5G, praising its build quality, OS upgrades and microSD card slot while criticising its low amount of memory and poor performance (for the version with 4GB of RAM) and display.<ref name="gsm"/>
+
+==References==
+{{reflist}}
+{{S-start}}
+{{Succession box
+| title = Samsung Galaxy A17/A17 5G
+| years = 2025
+| before = [[Samsung Galaxy A16|Samsung Galaxy A16/A16 5G]]
+| after = [[Samsung Galaxy A18]]
+}}
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+[[Category:Samsung Galaxy A series|A17]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung smartphones|Galaxy A17]]
+[[Category:Mobile phones with multiple rear cameras]]

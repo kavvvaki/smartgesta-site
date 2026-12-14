@@ -1,0 +1,421 @@
+{{short description|2020 flagship smartphones by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy S20 series
+| brand = [[Samsung]]
+| logo = [[File:Galaxy S20 Logo.svg|frameless|class=skin-invert]]
+| logo_size = 
+| image = Galaxy S20.png
+| caption = From left to right: S20 FE, S20, S20+, and S20 Ultra
+| manufacturer = [[Samsung Electronics]]
+| series = [[Samsung Galaxy S series|Galaxy S]]
+| networks = [[2G]], [[3G]], [[LTE (telecommunication)|4G LTE]], [[5G]]
+| released = '''S20, S20+ and S20 Ultra:''' {{Start date and age|2020|02|11}}<br>'''S20 FE:''' {{Start date and age|2020|09|23}}
+| available = '''S20, S20+ and S20 Ultra:''' {{date range and age in years, months, weeks and days|2020|03|06|2021|01|29}}<br>'''S20 FE:''' {{date range and age in years, months, weeks and days|2020|10|02|2022|01|07}}
+| discontinued = '''S20, S20+ and S20 Ultra:''' {{End date and age|2021|01|14}}<ref>{{cite web|last1=Hughes|first1=Alex|title=The Samsung S20 trio has been discontinued now the Galaxy S21 is here|url=https://www.techradar.com/news/samsung-s20-deals-are-discontinued-now-the-samsung-galaxy-s21-is-here#:~:text=The%20Samsung%20S20%20trio%20has%20been%20discontinued%20now%20the%20Galaxy%20S21%20is%20here,-News&text=Despite%20not%20even%20being%20a,the%20Samsung%20Galaxy%20S21%20range.|website=TechRadar|access-date=13 September 2023|language=en|date=15 January 2021}}</ref><br>'''S20 FE:''' {{End date and age|2022|01|03}}
+| predecessor = [[Samsung Galaxy S10]]<br>[[Samsung Galaxy Note FE]] (direct for S20 FE)<br>[[Samsung Galaxy Note 10|Samsung Galaxy Note 10 Lite]] (indirect for S20 FE)
+| successor = [[Samsung Galaxy S21]]
+| related = [[Samsung Galaxy Z Flip]]<br>[[Samsung Galaxy Note 20]]<br>[[Samsung Galaxy Z Fold 2]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{plainlist|
+*'''S20:''' {{convert|151.7 x 69.1 x 7.9|mm|in|abbr=on}}
+*'''S20+:''' {{convert|161.9 × 73.7 × 7.8|mm|in|abbr=on}}
+*'''S20 Ultra:''' {{convert|166.9 × 76 × 8.8|mm|in|abbr=on}}
+*'''S20 FE:''' {{convert|159.8 x 74.5 x 8.4|mm|in|abbr=on}}
+}}
+| weight = {{plainlist|
+*'''S20:''' {{convert|163|g|oz|abbr=on}}
+*'''S20+:''' {{convert|186-188|g|oz|abbr=on}}
+*'''S20 Ultra:''' {{convert|220-222|g|oz|abbr=on}}
+*'''S20 FE:''' {{convert|190|g|oz|abbr=on}}
+}}
+| os = '''Original:'''<br>'''S20, S20+, S20 Ultra:''' [[Android 10]] with [[One UI]] 2.1<br>'''S20 FE:''' [[Android 10]] with One UI 2.5<br>'''S20 FE 2022 remaster:''' [[Android 12]] with One UI 4.1<br>'''Current:'''<br> [[Android 13]] with One UI 5.1
+| soc = '''Europe, UAE, India, Indonesia, Brazil, and S20 FE 4G (except SM-G780G model):''' [[Exynos#Exynos 900 series|Samsung Exynos 990]]<br>'''Asia (except India, Indonesia and UAE), America (except Brazil), S20 FE 4G (SM-G780G) and 5G:''' [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 865 (2020)|Qualcomm Snapdragon 865]]
+| cpu = '''Exynos:''' Octa-core (2x2.73 GHz Mongoose M5, 2x2.50 GHz Cortex-A76 and 4x2.0 GHz Cortex-A55)<br>'''Snapdragon:''' Octa-core (1x2.84 GHz, 3x2.42 GHz and 4x1.8 GHz) [[Kryo]] 585
+| gpu = '''Exynos:''' [[Mali (GPU)|Mali]]-G77 MP11<br>'''Snapdragon:''' [[Adreno]] 650
+| memory = {{plainlist|
+*'''S20 & S20+:''' 8/12 GB LPDDR5
+*'''S20 Ultra:''' 12/16 GB LPDDR5
+*'''S20 FE:''' 6/8 GB LPDDR5
+*'''S20 FE 2022:''' 6&nbsp;GB LPDDR5
+}}
+| storage = {{plainlist|
+*'''S20:''' 128&nbsp;GB UFS 3.0
+*'''S20+ & S20 Ultra:''' 128/256/512 GB UFS 3.0
+*'''S20 FE:''' 128/256 GB UFS 3.1
+*'''S20 FE 2022:''' 128&nbsp;GB UFS 3.1
+}}
+| memory_card = [[microSD]], up to {{val|1|u=TB}}<ref name="samsungs20specs"/><br>'''S20 5G UW:''' non-expandable
+| sim = {{plainlist|
+*'''S20, S20+ and S20 Ultra:''' [[NanoSIM]] (single SIM or hybrid dual SIM in dual stand-by), [[eSIM]]
+*'''S20 FE:''' [[NanoSIM]] (single SIM or hybrid dual SIM in dual stand-by)<ref name="support-cacyber.samsung.com">{{Cite web|title=SAMSUNG's Digital World - Support|url=https://support-cacyber.samsung.com/cacyber/popup/iframe/pop_troubleshooting_fr.jsp?idx=884082&modelcode=SM-G781WZBAXAC|website=support-cacyber.samsung.com|access-date=2025-07-26|quote=Unfortunately, the Samsung Galaxy S20 FE does not support the eSIM feature.}}</ref>
+}}
+| battery = {{plainlist|
+*'''S20:'''  {{val|4000|u=mAh}}
+*'''S20+:''' {{val|4500|u=mAh}}
+*'''S20 Ultra:''' {{val|5000|u=mAh}}
+*'''S20 FE:'''  {{val|4500|u=mAh}}
+}}
+| charging = USB PD:
+'''S20, S20+, and S20 FE''': 25W (PPS), 15W (non-PPS)<br>'''S20 Ultra''': 45W (PPS), 15W (non-PPS)
+| input = '''Sensors:'''<br>
+{{plainlist|
+*[[Accelerometer]]
+*[[Barometer]]
+*[[Fingerprint scanner]] (ultrasonic)
+*[[Pressure sensor]]
+*[[Magnetometer]]
+*[[Gyroscope]]
+*[[Hall sensor]]
+*[[Proximity sensor]]
+*RGB light sensor
+}}
+'''Other:'''<br>
+{{plainlist|
+*Physical sound volume keys
+*[[USB-C]]
+}}
+| display = {{ubl
+|'''S20, S20+, and S20 Ultra:''' 3200×1440 [[1440p]] Dynamic AMOLED 2X Infinity-O capacitive touchscreen,
+[[Gorilla Glass]] 6, HDR10+, 120&nbsp;Hz [[refresh rate]]<br>'''S20 FE:''' 2400×1080 [[1080p]] Super AMOLED Infinity-O capacitive touchscreen,  [[Gorilla Glass]] 3, HDR10+, 120&nbsp;Hz [[refresh rate]]
+|'''S20:''' {{convert|6.2|in|mm|0|abbr=on}}, {{val|563|u=ppi}}
+|'''S20+:''' {{convert|6.7|in|mm|0|abbr=on}}, {{val|525|u=ppi}}
+|'''S20 Ultra:''' {{convert|6.9|in|mm|0|abbr=on}}, {{val|511|u=ppi}}
+|'''S20 FE:''' {{convert|6.5|in|mm|0|abbr=on}}, {{val|407|u=ppi}}
+}}(all [[PenTile matrix family#PenTile RGBG|Diamond PenTile]])
+| rear_camera = {{plainlist|
+*'''S20:''' 12 [[Pixel#Megapixel|MP]], [[Aperture|f]]/1.8, 26[[Focal length|mm]] ([[Wide-angle lens|wide]]), 1/1.76", Dual Pixel [[Autofocus#Phase detection|PDAF]], [[Image stabilization#Optical image stabilization|OIS]] + 64 MP, f/2.0, 78&nbsp;mm ([[Telephoto lens|telephoto]]), PDAF, OIS, 3x hybrid [[Zoom lens|optical zoom]] + 12 MP, f/2.2, 13&nbsp;mm ([[Ultra wide angle lens|ultrawide]]), [[Autofocus|AF]], Super Steady Video
+*'''S20+:''' In addition to above: 0.3 MP [[Time-of-flight camera|ToF]] 3D (depth)
+*'''S20 Ultra:''' 108 MP, f/1.8, 26&nbsp;mm (wide), 1/1.33", PDAF, OIS + 48 MP, f/3.5, 103&nbsp;mm, 1/2", 0.8µm (periscope telephoto), PDAF, OIS, 4x optical zoom + 12 MP, f/2.2, 13&nbsp;mm, 1.4µm (ultrawide), AF, Super Steady Video + 0.3 MP ToF 3D (depth)
+}}
+*'''S20 FE:''' 12 [[Pixel#Megapixel|MP]], [[Aperture|f]]/1.8, 26[[Focal length|mm]] ([[Wide-angle lens|wide]]), 1/1.76", Dual Pixel [[Autofocus#Phase detection|PDAF]], [[Image stabilization#Optical image stabilization|OIS]] + 8 MP, f/2.4, 76&nbsp;mm ([[Telephoto lens|telephoto]]), PDAF, OIS, 3x hybrid [[Zoom lens|optical zoom]] + 12 MP, f/2.2, 15&nbsp;mm ([[Ultra wide angle lens|ultrawide]]), [[Autofocus|AF]], Super Steady Video
+'''S20, S20+, and S20 Ultra:''' LED flash, auto-[[High-dynamic-range imaging|HDR]], panorama, 8K@24fps, 4K@30/60fps, 1080p@30/60/240fps, HDR10+, dual-video & stereo sound recording, gyro-[[Image stabilization#Digital image stabilization|EIS]]<br>'''S20 FE:'''LED flash, auto-[[High-dynamic-range imaging|HDR]], panorama, 4K@30/60fps, 1080p@30/60/240fps, HDR10+, dual-video & stereo sound recording, gyro-[[Image stabilization#Digital image stabilization|EIS]]
+| front_camera = {{plainlist|
+*'''S20 and S20+:''' 10 MP, f/2.2, 26&nbsp;mm, 1/3.2", 1.22µm, Dual Pixel PDAF
+*'''S20 Ultra:''' 40 MP, f/2.2, 26&nbsp;mm (wide), 1/2.65", 0.7µm, PDAF
+*'''S20 FE:''' 32 MP, f/2.0, 26&nbsp;mm (wide), 1/2.74", 0.8µm, PDAF
+}}
+'''All:''' Dual video call, Auto-HDR, 4K@30/60fps, 1080p@30fps
+| sound = [[Dolby Atmos]] stereo speakers tuned by [[AKG (company)|AKG]]
+| connectivity = [[Bluetooth#Bluetooth 5|Bluetooth 5.0]]<br>[[Wi-Fi]] a/b/g/n/ac/ax<br>3G/LTE/5G
+| website = {{cite web |title=Samsung Galaxy S20, S20+ & S20 Ultra 5G Features {{!}} Samsung US |url=https://www.samsung.com/us/mobile/galaxy-s20/b2bapp// |website=Samsung Electronics America}}
+| references = <ref name="S20 FE 2022">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s20_fe_2022-11459.php|title=Samsung Galaxy S20 FE 2022|author=GSMArena|date=1 April 2022|website=www.gsmarena.com}}</ref>
+| water_resistance = [[IP68]], up to {{convert|1.5|m|ft|abbr=on}} for 30 minutes
+}}
+The '''Samsung Galaxy S20''' is a series<ref name="xda-developers-2021">{{cite web|title=Should you buy the Galaxy S21 series or the Galaxy S20 series?|url=https://www.xda-developers.com/samsung-galaxy-s21-vs-s20-series/|website=xda-developers|access-date=25 January 2021|date=23 January 2021|archive-date=8 May 2021|archive-url=https://web.archive.org/web/20210508123412/https://www.xda-developers.com/samsung-galaxy-s21-vs-s20-series/|url-status=live}}</ref> of high-end [[Android (operating system)|Android]]-based [[smartphone]]s developed, manufactured, and marketed by [[Samsung Electronics]] as part of its flagship [[Samsung Galaxy S series|Galaxy S series]].<ref>{{Cite magazine|url=https://www.wired.com/story/samsung-galaxy-s20-details/|title=Samsung Galaxy S20, S20+, S20 Ultra: Price, Specs, Release Date|magazine=Wired|access-date=2020-02-11|issn=1059-1028|archive-date=2020-02-12|archive-url=https://web.archive.org/web/20200212071900/https://www.wired.com/story/samsung-galaxy-s20-details/|url-status=live}}</ref><ref>{{Cite news|url=https://www.engadget.com/2020/02/11/samsung-galaxy-s20-s20-plus-s20-ultra-hands-on-5g-space-zoom/|title=Samsung Galaxy S20 series hands-on: 5G across the board (sort of)|work=[[Engadget]]|last=Velazco|first=Chris|date=11 February 2020|access-date=11 February 2020|archive-date=12 February 2020|archive-url=https://web.archive.org/web/20200212120726/https://www.engadget.com/2020/02/11/samsung-galaxy-s20-s20-plus-s20-ultra-hands-on-5g-space-zoom/|url-status=live}}</ref> They collectively serve as the successor to the [[Samsung Galaxy S10|Galaxy S10]] series. The first three smartphones ('''Galaxy S20, Galaxy S20+,''' and the '''Galaxy S20 Ultra''') were unveiled at Samsung's [[Galaxy Unpacked]] event on February 11, 2020, alongside [[Samsung Galaxy Z Flip|Galaxy Z Flip]],<ref>{{Cite news|url=https://arstechnica.com/gadgets/2020/02/samsungs-galaxy-s20-is-official-with-bigger-screens-higher-prices/|title=Samsung's Galaxy S20 is official, with bigger screens, higher prices|work=[[Ars Technica]]|last=Amadeo|first=Ron|date=11 February 2020|access-date=11 February 2020|archive-date=12 February 2020|archive-url=https://web.archive.org/web/20200212120728/https://arstechnica.com/gadgets/2020/02/samsungs-galaxy-s20-is-official-with-bigger-screens-higher-prices/|url-status=live}}</ref><ref>{{Cite news|url=https://www.cnet.com/news/samsungs-galaxy-s20-raises-the-bar-for-phones-in-8-ways/|title=Samsung's Galaxy S20 raises the bar for phones in 8 ways|work=[[CNET]]|last=Hiner|first=Jason|date=21 February 2020|access-date=21 February 2020|archive-date=19 May 2020|archive-url=https://web.archive.org/web/20200519200857/https://www.cnet.com/news/samsungs-galaxy-s20-raises-the-bar-for-phones-in-8-ways/|url-status=live}}</ref> and they were released in the United States on March 6, 2020<ref>{{Cite news|url=https://www.techradar.com/deals/the-best-samsung-galaxy-s20-deals-to-pre-order-right-now|title=Samsung Galaxy S20 price and deals: here's where you can get it in the US|first=Mark|last=Knapp|website=TechRadar|language=en|access-date=2020-02-12|archive-date=2020-02-12|archive-url=https://web.archive.org/web/20200212120734/https://www.techradar.com/deals/the-best-samsung-galaxy-s20-deals-to-pre-order-right-now|url-status=live}}</ref> and in Europe on March 13, 2020. Two additional versions of the Galaxy S20 smartphone were released: the '''Galaxy S20 5G UW''' was announced on June 4, 2020 and released on [[AT&T]] in the United States on the same day, and the '''Galaxy S20 FE''' "Fan Edition" was announced on September 23, 2020 and released on October 2, 2020.<ref>{{Cite web |last=Farooqui |first=Adnan |date=2020-09-23|title=Official Samsung Galaxy S20 FE price and release date details |url=https://www.sammobile.com/news/official-samsung-galaxy-s20-fe-price-release-date-details/ |access-date=2025-10-24 |website=SamMobile |language=en-US}}</ref> In May 2020, a rugged variant for military use named the "Tactical Edition" was released.<ref>{{Cite web |last=Matei |first=Mihai |date=2020-05-20 |title=Galaxy S20 Tactical Edition is an S20 built for US military operators|url=https://www.sammobile.com/news/galaxy-s20-tactical-edition-built-for-us-military-operators/ |access-date=2025-10-24 |website=SamMobile |language=en-US}}</ref>
+
+It is the first Galaxy smartphone lineup with all models having a 120&nbsp;Hz [[High frame rate|high refresh rate]] display,{{efn|Users can choose to run the device at either 60&nbsp;Hz or 120&nbsp;Hz with 60&nbsp;Hz mode being the default option, however 120&nbsp;Hz mode only supports FHD+ resolution.<ref>{{Cite web|url=https://www.pcworld.com/article/3526452/samsungs-galaxy-s20-makes-you-choose-between-a-high-refresh-rate-and-high-resolution.html|title=Samsung's Galaxy S20 makes you choose between a high refresh rate and high resolution|work=[[PC World]]|last=Simon|first=Michael|date=11 February 2020|access-date=20 March 2020|archive-date=22 April 2021|archive-url=https://web.archive.org/web/20210422163745/https://www.pcworld.com/article/3526452/samsungs-galaxy-s20-makes-you-choose-between-a-high-refresh-rate-and-high-resolution.html|url-status=live}}</ref>}} an upgrade from the previous 60&nbsp;Hz.<ref>{{Cite web |last=Gartenberg |first=Chaim |date=2020-02-13 |title=The Galaxy S20 is the first high-refresh display phone many people will own |url=https://www.theverge.com/2020/2/13/21135446/galaxy-s20-high-refresh-rate-display-phone-120hz-google-pixel-oneplus-7-pro |access-date=2026-08-07 |website=The Verge |language=en-US}}</ref> Its [[Telephoto lens|telephoto]] camera zoom is also improved past 10x, with the S20 and S20+ having 30x,{{efn|The camera's optical zoom factor is actually 1.06x, and uses cropping and processing algorithms to achieve the claimed 3x factor, and it's 64MP telephoto camera is digitally zoomed in to achieve 30X zoom.<ref>{{Cite web|url=https://www.notebookcheck.net/Fake-Zoom-Samsung-Neither-Galaxy-S20-nor-S20-feature-real-Telephoto-or-Zoom-Cameras.453934.0.html|title=Fake Zoom, Samsung! Neither Galaxy S20 nor S20+ feature real Telephoto or Zoom Cameras|website=notebookcheck|date=15 February 2020|access-date=14 March 2020|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413015510/https://www.notebookcheck.net/Fake-Zoom-Samsung-Neither-Galaxy-S20-nor-S20-feature-real-Telephoto-or-Zoom-Cameras.453934.0.html|url-status=live}}</ref>}} and the S20 Ultra gaining 100x zoom alongside a 108MP main sensor.<ref name=":0">{{Cite news|url=https://news.samsung.com/global/samsungs-108mp-isocell-bright-hm1-delivers-brighter-ultra-high-res-images-with-industry-first-nonacell-technology|title=Samsung's 108Mp ISOCELL Bright HM1 Delivers Brighter Ultra-High-Res Images with Industry-First Nonacell Technology|website=Samsung Newsroom|date=12 February 2020|access-date=12 February 2020|archive-date=12 February 2020|archive-url=https://web.archive.org/web/20200212202643/https://news.samsung.com/global/samsungs-108mp-isocell-bright-hm1-delivers-brighter-ultra-high-res-images-with-industry-first-nonacell-technology|url-status=live}}</ref> All models received USB fast-charger certification from the [[USB Implementers Forum]] (USB-IF).<ref>{{Cite web|url=https://www.theverge.com/2020/2/25/21152462/samsung-galaxy-s20-fast-charger-certified-usb-implimenters-forum|title=Samsung's Galaxy S20 lineup is first to get USB certification for new fast charging tech|last=Porter|first=Jon |date=2020-02-25 |website=The Verge|language=en|access-date=2020-02-27 |archive-date=2023-10-05|archive-url=https://web.archive.org/web/20231005041511/https://www.theverge.com/2020/2/25/21152462/samsung-galaxy-s20-fast-charger-certified-usb-implimenters-forum |url-status=live}}</ref><ref>{{Cite web|url=https://www.engadget.com/2020/02/25/samsung-galaxy-s20-usb-fast-charging-certification/|title=Samsung Galaxy S20 is the first phone certified for USB fast charging|website=Engadget|date=25 February 2020|language=en|access-date=2020-02-27|archive-date=2020-02-26|archive-url=https://web.archive.org/web/20200226235421/https://www.engadget.com/2020/02/25/samsung-galaxy-s20-usb-fast-charging-certification/|url-status=live}}</ref> The Galaxy S20 models (except the S20 5G UW) are the last in the Galaxy S series to include a [[microSD card]] slot.
+
+The Galaxy S20 was succeeded by the [[Samsung Galaxy S21|Galaxy S21]], which was announced on January 14, 2021.<ref>{{cite web|last1=Grunin|first1=Lori|title=Galaxy S21 through S21 Ultra, Galaxy Buds and SmartTag: Everything Samsung announced today|url=https://www.cnet.com/news/galaxy-s21-through-s21-ultra-galaxy-buds-and-smarttag-everything-samsung-announced-today/|website=CNET|access-date=14 January 2021|date=January 14, 2021|archive-date=14 January 2021|archive-url=https://web.archive.org/web/20210114170354/https://www.cnet.com/news/galaxy-s21-through-s21-ultra-galaxy-buds-and-smarttag-everything-samsung-announced-today/|url-status=live}}</ref> In April 2022, following the release of its new flagship, the [[Samsung Galaxy S22|Galaxy S22]], Samsung released a refreshed version of the Galaxy S20 FE known as the '''Galaxy S20 FE 2022''', which has the same processor as the Galaxy S20 series. It has 6 GB of RAM and 128 GB of internal storage and ships with [[One UI]] 4 based on [[Android 12]].<ref name="S20 FE 2022"/>
+
+== History ==
+The title of the phone was originally presumed to be the Galaxy S11, due to it being the logical extension from its predecessor, the Galaxy S10. However, successive leaks in January 2020 revealed the title of the phone to be named the Galaxy S20, because it was released in the year 2020.<ref>{{Cite news|url=https://www.cnet.com/news/galaxy-s20-galaxy-s11-samsung-rumored-name-change-makes-my-head-spin/|title=Galaxy S20 vs Galaxy S11: Samsung's rumored name change makes my head spin|last=Dolcourt|first=Jessica|website=CNET|language=en|access-date=2020-02-11|archive-date=2021-06-23|archive-url=https://web.archive.org/web/20210623222253/https://www.cnet.com/news/galaxy-s20-galaxy-s11-samsung-rumored-name-change-makes-my-head-spin/|url-status=live}}</ref>
+
+Leaker Max Weinbach obtained the actual phone a month before the release, confirming the leaks, and that by February, "almost everything the company is planning to introduce has already leaked out."<ref>{{Cite news|url=https://bgr.com/2020/02/01/galaxy-s20-release-photo-leak-specs/|title=Samsung's full Galaxy S20 lineup just leaked in a real-life photo|last=Heisler|first=Yoni|date=2020-02-01|website=BGR|language=en|access-date=2020-02-11|archive-date=2021-04-11|archive-url=https://web.archive.org/web/20210411183704/https://bgr.com/2020/02/01/galaxy-s20-release-photo-leak-specs/|url-status=dead}}</ref> In addition to charts on the phone's specifications, marketing material and images of the phones themselves in real life were leaked.<ref>{{Cite news|url=https://www.androidauthority.com/samsung-galaxy-s20-cameras-1081976/|title=Here's tons of Samsung Galaxy S20 marketing material if you haven't seen enough|date=2020-02-10|website=Android Authority|language=en-US|access-date=2020-02-11|archive-date=2023-07-20|archive-url=https://web.archive.org/web/20230720183003/https://www.androidauthority.com/samsung-galaxy-s20-cameras-1081976/|url-status=live}}</ref>
+
+== Design ==
+[[File:Back of a Samsung Galaxy S20 Plus 5G.jpg|thumb|left|Back of an S20 Plus]]
+The Galaxy S20 series has a design similar to the [[Samsung Galaxy Note 10]], with an Infinity-O display containing a circular punch-hole in the top center this time for the frontal selfie camera.
+
+In a departure from past Galaxy S designs (except the S10 Lite where it has the camera at the left), the rear camera array is not centered, but located in the corner with a rectangular protrusion similar to that of the [[iPhone 11]], [[Google Pixel 4]] and past Samsung flagships such as the Note 10, [[Samsung Galaxy S (1st generation)|Galaxy S]] and the original [[Samsung Galaxy (2009 smartphone)|Samsung Galaxy]]. The S20 and S20 FE house three cameras, while the S20+ has four cameras in the bump, while the S20 Ultra houses four cameras in a larger bump.<ref>{{Cite web|url=https://www.techradar.com/news/samsung-galaxy-s20-series|title=Samsung Galaxy S20 release date, price and everything you need to know|first=John|last=McCann|website=TechRadar|language=en|access-date=2020-02-11}}</ref>
+{| class="wikitable"
+!
+!Galaxy S20 FE
+!Galaxy S20 and S20+
+!Galaxy S20 Ultra
+|-
+!Base colors
+|{{ubl|{{Color icon|#485167|}} Cloud Navy|{{Color icon|#dfcce7|}} Cloud Lavender|{{Color icon|#b6cfcf|}} Cloud Mint|{{Color icon|#b73438|}} Cloud Red|{{Color icon|#f4c19b|}} Cloud Orange|{{Color icon|#f0f0f1|}} Cloud White}}
+|{{ubl|{{Color icon|#5e6366|}} Cosmic Gray|{{Color icon|#2d2926|}} Cosmic Black|{{Color icon|#dbabba|}} Cloud Pink|{{Color icon|#a4c8e1|}} Cloud Blue|{{Color icon|#f00c2d|}} Aura Red|{{Color icon|#03257e|}} Aura Blue (''Galaxy S20+ only'')}}
+|{{ubl|{{Color icon|#fcfcff|}} Cloud White|{{Color icon|#666971|}} Cosmic Gray|{{Color icon|#2d2926|}} Cosmic Black}}
+|}In June 2020, [[Verizon Wireless|Verizon]] released the Galaxy S20 5G UW (Ultra Wideband). Differences from the S20 include the addition of mmWave, only 8&nbsp;GB of RAM (compared to the usual 12&nbsp;GB), and no microSD slot.<ref>{{cite web |last1=Diaconescu |first1=Adrian |title=Verizon's Samsung Galaxy S20 5G makes two unexpected compromises |url=https://www.phonearena.com/news/verizon-samsung-galaxy-s20-5g-uw-no-microsd-card-slot-8gb-ram_id125149 |website=Phone Arena |date=6 June 2020 |access-date=9 July 2020 |archive-date=13 April 2023 |archive-url=https://web.archive.org/web/20230413015325/https://www.phonearena.com/news/verizon-samsung-galaxy-s20-5g-uw-no-microsd-card-slot-8gb-ram_id125149 |url-status=live }}</ref><ref>{{cite web |last1=Ismail |first1=Adam |title=The cheapest Samsung Galaxy S20 just hit Verizon — and you can save big right now |url=https://www.tomsguide.com/news/the-cheapest-samsung-galaxy-s20-just-hit-verizon-and-you-can-save-big-right-now |website=Tom's Guide |date=19 May 2020 |access-date=9 July 2020 |language=en |archive-date=7 June 2023 |archive-url=https://web.archive.org/web/20230607033251/https://www.tomsguide.com/news/the-cheapest-samsung-galaxy-s20-just-hit-verizon-and-you-can-save-big-right-now |url-status=live }}</ref> Moreover, Samsung released the Galaxy S20+ 5G [[BTS]] Edition in the summer of 2020, with the color "Haze Purple."<ref>{{cite web |title=BTS Edition Samsung Galaxy S20+ 5G and Buds+ |url=https://www.samsung.com/us/mobile/galaxy-s20-5g/bts-edition/ |website=Samsung Electronics America |access-date=15 July 2020 |archive-date=22 February 2021 |archive-url=https://web.archive.org/web/20210222122744/https://www.samsung.com/us/mobile/galaxy-s20-5g/bts-edition/ |url-status=live }}</ref><ref>{{cite web |last1=Diaconescu |first1=Adrian |title=Samsung Galaxy S20+ 5G BTS Edition now on pre-order, get 50% off on Galaxy Buds+ BTS Edition |url=https://www.phonearena.com/news/samsung-galaxy-s20-plus-5g-galaxy-buds-plus-bts-editions-official_id125319 |website=Phone Arena |date=19 June 2020 |access-date=15 July 2020 |archive-date=13 April 2023 |archive-url=https://web.archive.org/web/20230413015357/https://www.phonearena.com/news/samsung-galaxy-s20-plus-5g-galaxy-buds-plus-bts-editions-official_id125319 |url-status=live }}</ref>
+
+== Specifications ==
+=== Hardware ===
+==== Chipsets ====
+The S20 line comprises three models with various hardware specifications; international models of the S20 utilize the Exynos 990 system-on-chip, while the U.S., Canadian, Korean, Chinese and Japanese models utilize the Qualcomm Snapdragon 865.<ref>{{Cite news |last=Bohn |first=Dieter |date=11 February 2020 |title=Samsung's Galaxy S20, Plus, and Ultra First Look: Cameras, 5G, and 120&nbsp;Hz Screens |url=https://www.theverge.com/2020/2/11/21128230/samsung-galaxy-s20-plus-ultra-price-camera-5g-features-video-hands-on |url-status=live |archive-url=https://web.archive.org/web/20200212120732/https://www.theverge.com/2020/2/11/21128230/samsung-galaxy-s20-plus-ultra-price-camera-5g-features-video-hands-on |archive-date=12 February 2020 |access-date=11 February 2020 |work=[[The Verge]]}}</ref>
+
+==== Display ====
+The first three Galaxy S20 models feature a 1440p [[AMOLED|Dynamic AMOLED 2X]] display with [[HDR10+]] support and "dynamic tone mapping" technology.<ref>{{Cite news |date=2020-02-21 |title=Samsung's Galaxy S20 raises the bar for phones in 8 ways - CNET |url=https://www.cnet.com/tech/mobile/samsungs-galaxy-s20-raises-the-bar-for-phones-in-8-ways/ |access-date=2026-08-07 |work=CNET |language=en-US}}</ref> The S20 FE also features the same HDR10+ support and "dynamic tone mapping" technology, but has a lower 1080p resolution and superAMOLED display.<ref>{{Cite web |last=Lumb |first=David |date=2020-09-23 |title=Samsung Galaxy S20 Fan Edition revealed with nearly top specs for a lower price |url=https://www.techradar.com/news/samsung-galaxy-s20-fan-edition-brings-top-specs-and-120hz-screen-at-affordable-flagship-prices |access-date=2026-08-07 |website=TechRadar |language=en}}</ref>
+
+The S20, S20 FE, and S20+ have a 6.2-inch, 6.5-inch, and 6.7-inch display, respectively, while the S20 Ultra has a 6.9-inch display. Except for the S20 FE, displays have curved sides that slope over the horizontal edges of the device. All devices utilize 20:9 [[Display aspect ratio|aspect ratio]] in addition to a 120&nbsp;Hz [[refresh rate]], double that of the S10.{{efn|Users can choose to run the device at either 60&nbsp;Hz or 120&nbsp;Hz with 60&nbsp;Hz mode being the default option, however 120&nbsp;Hz mode only supports FHD+ resolution.<ref>{{Cite web|url=https://www.pcworld.com/article/3526452/samsungs-galaxy-s20-makes-you-choose-between-a-high-refresh-rate-and-high-resolution.html|title=Samsung's Galaxy S20 makes you choose between a high refresh rate and high resolution|work=[[PC World]]|last=Simon|first=Michael|date=11 February 2020|access-date=20 March 2020|archive-date=22 April 2021|archive-url=https://web.archive.org/web/20210422163745/https://www.pcworld.com/article/3526452/samsungs-galaxy-s20-makes-you-choose-between-a-high-refresh-rate-and-high-resolution.html|url-status=live}}</ref>}} The S20, S20+, and S20 Ultra utilize an ultrasonic in-screen [[Fingerprint scanner|fingerprint sensor]] while the S20 FE utilises a more traditional optical in-screen [[Fingerprint scanner|fingerprint sensor]].
+{| class="wikitable" style="text-align:center"
+!Spec
+!Galaxy S20 FE
+!Galaxy S20
+!Galaxy S20+
+!Galaxy S20 Ultra
+|-
+!Display size
+|{{convert|6.5|in|0|abbr=on}}
+|{{convert|6.2|in|0|abbr=on}}
+|{{convert|6.7|in|0|abbr=on}}
+|{{convert|6.8|in|0|abbr=on}}
+|-
+!Resolution
+|2400×1080
+| colspan="3" |3200×1440
+|-
+!Density
+|~407 ppi
+|~563 ppi
+|~525 ppi
+|~511 ppi
+|-
+!Aspect ratio
+| colspan="4" |20:9
+|-
+!Refresh rate
+| colspan="4" |60 Hz / 120 Hz{{efn|Users can choose to run the device at either 60&nbsp;Hz or 120&nbsp;Hz with 60&nbsp;Hz mode being the default option, however 120&nbsp;Hz mode only supports FHD+ resolution.<ref>{{Cite web|url=https://www.pcworld.com/article/3526452/samsungs-galaxy-s20-makes-you-choose-between-a-high-refresh-rate-and-high-resolution.html|title=Samsung's Galaxy S20 makes you choose between a high refresh rate and high resolution|work=[[PC World]]|last=Simon|first=Michael|date=11 February 2020|access-date=20 March 2020|archive-date=22 April 2021|archive-url=https://web.archive.org/web/20210422163745/https://www.pcworld.com/article/3526452/samsungs-galaxy-s20-makes-you-choose-between-a-high-refresh-rate-and-high-resolution.html|url-status=live}}</ref>}}
+|-
+!Panel
+|superAMOLED, HDR10+
+| colspan="3" |Dynamic AMOLED 2X, HDR10+
+|-
+!Cover glass
+|[[Gorilla Glass|Gorilla Glass 3]]
+| colspan="3" |[[Gorilla Glass|Gorilla Glass 6]]
+|-
+!{{Reference column heading}}
+| colspan="4" |<ref>{{Cite web |last= |first= |title=Galaxy S20 FE Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy_s20_fe/specs |access-date=2026-08-07 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S20 Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy_s20/specs |access-date=2026-08-07 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S20+ Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy_s20_plus/specs |access-date=2026-08-07 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S20 Ultra Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy_s20_ultra/specs |access-date=2026-08-07 |website=Samsung Mobile Press |language=en}}</ref>
+|}
+
+==== Cameras ====
+The cameras on the Galaxy S20 series improved considerably over its predecessors, although unlike the S9 and S10, the aperture on the main lens is fixed. While the megapixels of the main and [[Ultra wide angle lens|ultra wide sensors]] remained unchanged on the S20 and S20+, the telephoto sensor received some improvements. The 64-megapixel telephoto camera, branded as ''“Space Zoom”'', supports 3X hybrid optical zoom{{efn|The camera's optical zoom factor is actually 1.06x, and uses cropping and processing algorithms to achieve the claimed 3x factor.<ref>{{Cite web|url=https://www.notebookcheck.net/Fake-Zoom-Samsung-Neither-Galaxy-S20-nor-S20-feature-real-Telephoto-or-Zoom-Cameras.453934.0.html|title=Fake Zoom, Samsung! Neither Galaxy S20 nor S20+ feature real Telephoto or Zoom Cameras|website=notebookcheck|date=15 February 2020|access-date=14 March 2020|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413015510/https://www.notebookcheck.net/Fake-Zoom-Samsung-Neither-Galaxy-S20-nor-S20-feature-real-Telephoto-or-Zoom-Cameras.453934.0.html|url-status=live}}</ref>}} (branded as "Hybrid Optic Zoom") and 30X digital zoom at 64 megapixels on the new telephoto sensor instead of 12 megapixels at two times on the [[Samsung Galaxy S10|S10]] and 30 times digitally (branded as "Super-Resolution Zoom").
+
+The S20+ has a [[Time-of-flight camera|time-of-flight sensor]] (branded as "DepthVision Camera") in addition to the regular S20's cameras. The Galaxy S20 Ultra has a quadruple lens setup that supports 4X [[optical zoom]] and 100X [[digital zoom]], with a 108-megapixel wide [[image sensor]], a 12-megapixel ultra-wide sensor and a 48-megapixel periscope telephoto sensor accompanied by a time-of-flight sensor. Both the wide-angle and telephoto sensors use [[Bayer filter|pixel binning]] to output higher quality images at a standard resolution, with the wide-angle sensor using Nonacell technology which groups 3x3 pixels to capture more light.<ref name=":0" />
+
+The front camera is able to record video footage at 2160p.<ref name="GSMArena-Video">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_s20_ultra_5g-review-2074.php|title=Samsung Galaxy S20 Ultra review|website=GSMArena.com|access-date=2021-02-11|archive-date=2021-03-14|archive-url=https://web.archive.org/web/20210314225756/https://www.gsmarena.com/samsung_galaxy_s20_ultra_5g-review-2074.php|url-status=live}}</ref>
+
+A new camera mode was introduced called Single Take, which allows users to capture photos or videos at the same time with different sensors automatically.<ref name="Specs">{{Cite web |title=Specs {{!}} Samsung Galaxy S20, S20+ & S20 Ultra |url=https://www.samsung.com/global/galaxy/galaxy-s20/specs/ |url-status=live |archive-url=https://web.archive.org/web/20200212172943/https://www.samsung.com/global/galaxy/galaxy-s20/specs/ |archive-date=2020-02-12 |access-date=2020-02-11 |website=The Official Samsung Galaxy Site |language=en}}</ref>
+{| class="wikitable" style="text-align:center"
+!Models
+!Galaxy S20 FE
+!Galaxy S20
+!Galaxy S20+
+!Galaxy S20 Ultra<ref>{{Cite web |title=Samsung Galaxy S20 Ultra 5G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_s20_ultra_5g-10040.php |access-date=2023-08-08 |website=www.gsmarena.com}}</ref>
+|-
+!Wide
+| colspan="3" |12 MP (f/1.8)
+|108 MP (f/1.8)
+|-
+!Ultrawide
+| colspan="4" |12 MP (f/2.2)
+|-
+!Telephoto
+|8 MP (3×) (f/2.4)
+| colspan="2" |64 MP (1.1×) (f/2.0)
+|48 MP (4×) (f/3.5)
+|-
+!ToF
+| colspan="2" |n/a
+| colspan="2" |(640 x 480) 307.2 KP
+|-
+!Front
+|32 MP (f/2.2)
+| colspan="2" |10 MP (f/2.2)
+|40 MP (f/2.2)
+|-
+! colspan="5" |Galaxy S20/S20+/S20 Ultra support 8K video recording at up to 24fps<ref>{{Cite web|url=https://www.theverge.com/2020/2/12/21134451/samsung-galaxy-s20-8k-footage-recording-600mb-minute-storage-capacity|title=Shooting 8K videos on the Galaxy S20 requires 600&nbsp;MB per minute|last=Porter|first=Jon|date=2020-02-12|website=The Verge|language=en|access-date=2020-02-12|archive-date=2023-06-02|archive-url=https://web.archive.org/web/20230602213121/https://www.theverge.com/2020/2/12/21134451/samsung-galaxy-s20-8k-footage-recording-600mb-minute-storage-capacity|url-status=live}}</ref><br>Galaxy S20 FE support 4K video recording at up to 60fps
+|}
+==== Storage ====
+The base amount of RAM is 6&nbsp;GB with an additional 8&nbsp;GB option for the S20 FE, while the base amount is 8&nbsp;GB, with an additional 12&nbsp;GB option for the S20 & S20+ and a 16&nbsp;GB option for the S20 Ultra. 128&nbsp;GB of internal storage is standard with the S20 FE offering a 256&nbsp;GB option while the S20+ & S20 Ultra also offers 256&nbsp;GB and 512&nbsp;GB options, with up to 1&nbsp;TB of expansion via the microSD card slot.<ref name="samsungs20specs">{{cite web |title=Specs Galaxy S20, S20+ and S20 Ultra 5G Samsung US |url=https://www.samsung.com/us/mobile/galaxy-s20-5g/specs/ |website=Samsung Electronics America |access-date=14 March 2022 |archive-date=9 August 2022 |archive-url=https://web.archive.org/web/20220809150320/https://www.samsung.com/us/mobile/galaxy-s20-5g/specs/ |url-status=live }}</ref> Verizon's Galaxy S20 5G UW model is not equipped with a microSD slot.<ref name="samsungs20specs" />
+{| class="wikitable defaultcenter"
+! scope="col" |Model
+! scope="col" |Memory
+! scope="col" |Storage options
+! scope="col" |Storage type
+|-
+!Galaxy S20 FE
+|6 GB / 8 GB
+|128 GB / 256 GB
+|UFS 3.1
+|-
+! scope="row" |Galaxy S20
+| rowspan="2" |8 GB / 12 GB
+|128 GB
+| rowspan="3" |UFS 3.0
+|-
+! scope="row" |Galaxy S20+
+| rowspan="2" |128 GB / 256 GB / 512 GB
+|-
+! scope="row" |Galaxy S20 Ultra
+|12 GB / 16 GB
+|-
+!{{Reference column heading}}
+| colspan="3" |<ref>{{Cite web |last=Schmitt |first=Florian |date=2020-03-25 |title=Samsung Galaxy S20 Smartphone Review – High-Quality Smartphone with Quirks |url=https://www.notebookcheck.net/Samsung-Galaxy-S20-Smartphone-Review-High-Quality-Smartphone-with-Quirks.458910.0.html |access-date=2026-08-30 |website=Notebookcheck |language=en}}</ref><ref>{{Cite web |last=Masiero |first=Manuel |date=2020-11-20 |title=Samsung Galaxy S20 FE 5G Smartphone Review: After Community feedback, the best Galaxy S20 |url=https://www.notebookcheck.net/Samsung-Galaxy-S20-FE-5G-Smartphone-Review-After-Community-feedback-the-best-Galaxy-S20.505239.0.html |access-date=2026-08-30 |website=Notebookcheck |language=en}}</ref>
+|}
+
+==== Batteries ====
+[[File:Sgs20chrchart20250422.png|thumb|Charging chart]]
+The S20, S20 FE, S20+, & S20 Ultra contain non-removable 4000&nbsp;mAh, 4500&nbsp;mAh, 4500&nbsp;mAh, and 5000&nbsp;mAh [[Lithium polymer battery|Li-Po]] batteries respectively, and [[Qi (standard)|Qi]] [[inductive charging]] is supported at up to 15&nbsp;W as well as the ability to charge other Qi-compatible devices from the S20's own battery power, which is branded as ''“Samsung PowerShare”''. Wired charging is supported over USB-C at up to 25&nbsp;W for the S20, S20 FE, & S20+ and 45&nbsp;W for the S20 Ultra.<ref name=":2">{{Cite web |last=Schmidt |first=Daniel |date=2020-02-12 |title=First Impressions: Samsung Galaxy S20 Series Hands-On |url=https://www.notebookcheck.net/First-Impressions-Samsung-Galaxy-S20-Series-Hands-On.453764.0.html |access-date=2026-08-30 |website=Notebookcheck |language=en}}</ref><ref name=":3">{{Cite web |last=Sachdeva |first=Anmol |date=2020-09-23 |title=Samsung Galaxy S20 FE with Snapdragon 865, 120Hz Display & 4,500mAh Battery Launched |url=https://beebom.com/samsung-galaxy-s20-fe-launched-specs-price-availability/ |access-date=2026-08-30 |website=Beebom |language=en-US}}</ref> They support reverse charging at 4.5&nbsp;W.<ref name=":2" /><ref name=":3" />
+{| class="wikitable" style="text-align:center"
+!
+!Galaxy S20 FE
+! scope="col" |Galaxy S20
+! scope="col" |Galaxy S20+
+! scope="col" |Galaxy S20 Ultra
+|-
+! scope="row" |Battery capacity
+|4,500 mAh
+|4,000 mAh
+|4,500 mAh
+|5,000 mAh
+|-
+! scope="row" |Wired charging speed
+| colspan="3" |25&#x20;W
+|45&#x20;W
+|-
+! scope="row" |Qi wireless charging speed
+| colspan="4" |15&#x20;W
+|-
+! scope="row" |Reverse wireless charging speed
+| colspan="4" |4.5&#x20;W
+|-
+! scope="row" |{{Reference column heading}}
+| colspan="4" |<ref name=":2" /><ref name=":3" />
+|}
+
+==== Connectivity ====
+The S20 series comes with [[5G]] standard connectivity, though some regions may have special [[LTE (telecommunications)|LTE]] variants. However, only Verizon models are compatible with higher-speed millimeter-wave networks.<ref>{{Cite news|url=https://www.theverge.com/2020/5/19/21263408/samsung-galaxy-s20-uw-ultra-wideband-mmwave-verizon-date-color|title=Samsung's mmWave-compatible Galaxy S20 is coming to Verizon on June 4th|work=[[The Verge]]|last=Porter|first=Jon|date=19 May 2020|access-date=24 June 2020|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413015446/https://www.theverge.com/2020/5/19/21263408/samsung-galaxy-s20-uw-ultra-wideband-mmwave-verizon-date-color|url-status=live}}</ref> For the first time in the Galaxy S series, the 3.5&nbsp;mm audio jack has been omitted entirely.<ref>{{Cite web|url=https://www.techradar.com/reviews/samsung-galaxy-s20-review|title=Hands on: Samsung Galaxy S20 review|work=[[TechRadar]]|last=Swider|first=Matt|date=11 February 2020|access-date=11 February 2020|archive-date=6 March 2020|archive-url=https://web.archive.org/web/20200306080608/https://www.techradar.com/reviews/samsung-galaxy-s20-review|url-status=live}}</ref>
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Wi-Fi
+! scope="col" |Bluetooth
+!USB
+!NFC
+|-
+!Galaxy S20 FE
+| rowspan="4" |Wi-Fi 6
+| rowspan="4" |5.0
+| rowspan="4" |USB-C 3.2<br>''(5Gbps)''
+| rowspan="4" {{Yes}}
+|-
+! scope="row" |Galaxy S20
+|-
+! scope="row" |Galaxy S20+
+|-
+! scope="row" |Galaxy S20 Ultra
+|-
+!{{Reference column heading}}
+| colspan="4" |<ref>{{Cite web |title=Specifications {{!}} Galaxy S20, S20+ and S20 Ultra {{!}} Samsung Caribbean |url=https://www.samsung.com/latin_en/smartphones/galaxy-s20/specs/ |archive-url=https://web.archive.org/web/20251221164254/https://www.samsung.com/latin_en/smartphones/galaxy-s20/specs/ |archive-date=2025-12-21 |access-date=2026-08-30 |website=Samsung (Latin America)}}</ref>
+|}
+
+=== Software ===
+All four phones initially ran on [[Android 10]] and Samsung's custom skin [[One UI]] 2.1. On 18 August 2020, it was announced that all variants of the S20 series would be eligible for 3 OS upgrades and 4 years of security updates.<ref>{{Cite web|title=Samsung Raises the Bar for Mobile Experience Innovation Committing to Three Generations of Android OS Upgrades|url=https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|date=31 December 2020|access-date=20 May 2021|website=news.samsung.com|language=en|archive-date=1 May 2022|archive-url=https://web.archive.org/web/20220501221909/https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|url-status=live}}</ref> Initially, security updates were due to end in 2024, but was quietly extended by 1 year (until 2025).<ref>{{cite web|title=Galaxy S20 and Galaxy Note 20 lineups will no longer get monthly security updates|url=https://www.sammobile.com/news/galaxy-s20-note-20-lineups-will-no-longer-get-monthly-security-updates/|publisher=SamMobile|date=2 April 2024|accessdate=14 July 2026|archive-date=14 February 2026|archive-url=https://web.archive.org/web/20260214162731/https://www.sammobile.com/news/galaxy-s20-note-20-lineups-will-no-longer-get-monthly-security-updates/|url-status=live}}</ref>
+
+S20 phones sold in Europe had news aggregator [[upday]] in partnership with [[Axel Springer SE]] preinstalled, triggering notifications.<ref>{{Cite web |date=May 29, 2020 |title=Upday-Meldungen deaktivieren auf Samsung-Geräten |url=https://www.heise.de/tipps-tricks/Upday-Meldungen-deaktivieren-auf-Samsung-Geraeten-4074482.html |url-status=live |archive-url=https://web.archive.org/web/20220421200243/https://www.heise.de/tipps-tricks/Upday-Meldungen-deaktivieren-auf-Samsung-Geraeten-4074482.html |archive-date=2022-04-21 |access-date=2022-04-21 |website=[[heise online]] |language=de}}</ref><ref>{{Cite web |date=March 19, 2020 |title=UPDAY launches in 18 additional European countries |url=https://www.axelspringer.com/en/ax-press-release/upday-launches-in-18%e2%80%afadditional-european-countries |url-status=live |archive-url=https://web.archive.org/web/20220614120125/https://www.axelspringer.com/en/ax-press-release/upday-launches-in-18%e2%80%afadditional-european-countries |archive-date=2022-06-14 |access-date=2022-04-21 |website=www.axelspringer.com |language=en-GB}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="3" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+|-
+|'''S20'''<br>'''S20+'''<br>'''S20 Ultra'''
+|[[Android 10]]<br><small>(One UI 2.1)</small><br><br>''Minor One UI update:''<br><small>(One UI 2.5)</small><br><small>August 2020</small><ref>{{cite web |url=https://in.mashable.com/tech/16518/samsung-has-begun-rolling-out-oneui-25-to-its-galaxy-s20-lineup |title=Samsung Has Begun Rolling Out OneUI 2.5 To Its Galaxy S20 Lineup |website=Mashable |date=21 August 2020 |accessdate=10 January 2021 |archive-url=https://web.archive.org/web/20210617043505/https://in.mashable.com/tech/16518/samsung-has-begun-rolling-out-oneui-25-to-its-galaxy-s20-lineup |archive-date=17 June 2021}}</ref>
+|[[Android 11]]<br><small>(One UI 3.0)</small><br><small>''December 2020''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2 December 2020 |title=Stable Galaxy S20 Android 11 One UI 3.0 update is out! |url=https://www.sammobile.com/news/stable-galaxy-s20-android-11-one-ui-3-0-update-is-out/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 3.1)</small><br><small>''February 2021''</small><ref>{{Cite web |last=Vyas |first=Kishan |date=18 February 2021 |title=Samsung's One UI 3.1 update brings select Galaxy S21 features to older Samsung phones |url=https://www.xda-developers.com/samsung-one-ui-3-1-update-galaxy-s21-features-older-smartphones/ |access-date=1 June 2026 |website=XDA |language=en}}</ref>
+|[[Android 12]]<br><small>(One UI 4.0)</small><br><small>''December 2021''</small><ref name=":1">{{Cite web |last=Mishra |first=Abhijeet |date=28 December 2021 |title=BREAKING: Galaxy S20 and Note 20 series get official Android 12 and One UI 4.0 update! |url=https://www.sammobile.com/news/galaxy-s20-note-20-series-official-android-12-one-ui-4-0-update-is-out/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 4.1)</small><br><small>''March 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=22 March 2022 |title=One UI 4.1 update rolling out to Galaxy Note 20, Galaxy S20, Galaxy Z Fold 2 in Korea |url=https://www.sammobile.com/news/galaxy-note-20-ultra-one-ui-4-1-update-released/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=7 November 2022 |title=Stable Galaxy S20 Android 13 One UI 5.0 update also rolling out! |url=https://www.sammobile.com/news/stable-galaxy-s20-android-13-one-ui-5-0-update-rolling-out/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=13 February 2023 |title=One UI 5.1 update out for the Galaxy S20 series! |url=https://www.sammobile.com/news/galaxy-s20-series-one-ui-5-1-update/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|April 2025<ref>{{Cite web |last=Matei |first=Mihai |date=8 April 2025 |title=It's time to say goodbye to the Galaxy S20 as support ends |url=https://www.sammobile.com/news/its-time-to-say-goodbye-to-the-galaxy-s20-as-support-ends/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''S20 FE'''
+|Android 10<br><small>(One UI 2.5)</small>
+|Android 11<br><small>(One UI 3.0)</small><br><small>''December 2020''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=18 December 2020 |title=Galaxy S20 FE gets One UI 3.0 update! |url=https://www.sammobile.com/news/galaxy-s20-fe-one-ui-3-0-stable-update-released/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 3.1)</small><br><small>''February 2021''</small><ref>{{Cite web |last=Farooqui |first=Adnan |date=10 February 2021 |title=Galaxy S20 FE One UI 3.1 update has been released! |url=https://www.sammobile.com/news/galaxy-s20-fe-one-ui-3-1-update-released/ |access-date=2026-06-01 |website=SamMobile |language=en-US}}</ref>
+|Android 12<br><small>(One UI 4.0)</small><br><small>''December 2021''</small><ref name=":1" /><br><small>(One UI 4.1)</small><br><small>''March 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=25 March 2022 |title=One UI 4.1 update brings dozens of new features to Galaxy S20 FE 5G |url=https://www.sammobile.com/news/galaxy-s20-fe-5g-one-ui-4-1-update/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|Android 13<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=21 November 2022 |title=BREAKING: Galaxy S20 FE gets Android 13 (One UI 5.0) update |url=https://www.sammobile.com/news/galaxy-s20-fe-android-13-update-one-ui-5-0-released/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Matei |first=Mihai |date=February 13, 2023 |title=Samsung surprises Galaxy S20 FE 5G users with One UI 5.1 update |url=https://www.sammobile.com/news/samsung-surprises-galaxy-s20-fe-5g-users-with-one-ui-5-1-update/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|October 2025<ref>{{Cite web |last=Matei |first=Mihai |date=27 October 2025 |title=It's time to say goodbye to the Galaxy S20 FE after 5 amazing years |url=https://www.sammobile.com/news/time-to-say-goodbye-to-galaxy-s20-fe-after-5-amazing-years/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|}
+
+=== Known issues ===
+Even before the general release, reviewers have seen autofocus and skin smoothing issues with the cameras, especially with the Galaxy S20 Ultra. Samsung is working on a fix,<ref>{{Cite web|url=https://www.theverge.com/2020/2/26/21155255/samsung-galaxy-s20-camera-issues-update-promised|title=Samsung pledges to improve Galaxy S20 camera after reviewers see issues|first=Sam|last=Byford|date=February 26, 2020|website=The Verge|access-date=March 1, 2020|archive-date=May 28, 2020|archive-url=https://web.archive.org/web/20200528002508/https://www.theverge.com/2020/2/26/21155255/samsung-galaxy-s20-camera-issues-update-promised|url-status=live}}</ref><ref>{{cite web |last1=Dent |first1=Steve |title=Samsung is already working to fix the Galaxy S20 cameras |url=https://www.engadget.com/2020/02/27/samsung-galaxy-s20-ultra-camera-issues/ |website=Engadget |access-date=19 March 2020 |language=en |date=27 February 2020 |archive-date=18 March 2020 |archive-url=https://web.archive.org/web/20200318093512/https://www.engadget.com/2020/02/27/samsung-galaxy-s20-ultra-camera-issues/ |url-status=live }}</ref> but the Exynos model continues to have autofocus issues after an update that was supposed to fix them.<ref name="Android Authority-2020">{{Cite web|url=https://www.androidauthority.com/samsung-galaxy-s20-ultra-auto-focus-overheating-1105822/|title=Users report autofocus, heating problems with Exynos Galaxy S20 Ultra|date=April 13, 2020|website=Android Authority|access-date=April 19, 2020|archive-date=May 26, 2020|archive-url=https://web.archive.org/web/20200526112112/https://www.androidauthority.com/samsung-galaxy-s20-ultra-auto-focus-overheating-1105822/|url-status=live}}</ref>
+
+Galaxy S20 Ultra can only record at 720p480fps and it interpolates with AI to 720p960fps, Galaxy S20 and S20+ can record at 720p960fps.<ref>{{Cite web|last=Brecher|first=Hannes|title=Fake-Zeitlupe: Das Samsung Galaxy S20 Ultra kann gar nicht mit 960 fps filmen|url=https://www.notebookcheck.com/Fake-Zeitlupe-Das-Samsung-Galaxy-S20-Ultra-kann-gar-nicht-mit-960-fps-filmen.453853.0.html|access-date=2021-01-20|website=Notebookcheck|date=13 February 2020|language=de|archive-date=2021-01-22|archive-url=https://web.archive.org/web/20210122230835/https://www.notebookcheck.com/Fake-Zeitlupe-Das-Samsung-Galaxy-S20-Ultra-kann-gar-nicht-mit-960-fps-filmen.453853.0.html|url-status=live}}</ref>
+
+Users have reported that the Snapdragon version has GPS lock issues.<ref>{{Cite web|url=https://www.androidpolice.com/2020/03/19/samsung-galaxy-s20-owners-are-experiencing-gps-lock-issues/|title=Samsung Galaxy S20 owners are experiencing GPS lock issues|date=March 19, 2020|access-date=March 24, 2020|archive-date=April 8, 2020|archive-url=https://web.archive.org/web/20200408045604/https://www.androidpolice.com/2020/03/19/samsung-galaxy-s20-owners-are-experiencing-gps-lock-issues/|url-status=live}}</ref> The Exynos model is also known to have heating issues.<ref name="Android Authority-2020" /> Some devices also suffer from green display tint issues after a software update.<ref>{{Cite web|url=https://9to5google.com/2020/06/24/s20-ultra-display-issues/|title=Galaxy S20 Ultra woes continue with display green tint issues|first=Damien|last=Wilde|work=9to5Google|date=June 24, 2020|access-date=February 11, 2021|archive-date=January 27, 2021|archive-url=https://web.archive.org/web/20210127072527/https://9to5google.com/2020/06/24/s20-ultra-display-issues/|url-status=live}}</ref> The camera glass has been reported of spontaneously cracking, particularly on the Ultra version.<ref>{{Cite web|url=https://www.extremetech.com/mobile/309931-some-galaxy-s20-ultra-owners-claim-camera-glass-spontaneously-shatters|title=Some Galaxy S20 Ultra Owners Claim Camera Glass Spontaneously Shatters – ExtremeTech|website=www.extremetech.com|date=29 April 2020|access-date=10 May 2020|archive-date=31 May 2020|archive-url=https://web.archive.org/web/20200531073543/https://www.extremetech.com/mobile/309931-some-galaxy-s20-ultra-owners-claim-camera-glass-spontaneously-shatters|url-status=live}}</ref><ref>{{Cite web |url=https://www.digitaltrends.com/mobile/samsung-galaxy-s20-ultra-camera-glass-breaking-issue/ |title=Galaxy S20 Ultra owners report sudden crack in their phones' camera bumps |date=28 April 2020 |access-date=2020-05-10 |archive-date=2020-05-28 |archive-url=https://web.archive.org/web/20200528064608/https://www.digitaltrends.com/mobile/samsung-galaxy-s20-ultra-camera-glass-breaking-issue/ |url-status=live }}</ref>
+
+Some users reported instances of the Galaxy S20 FE suffering from touchscreen issues such as "ghost" touches and jittery movement when scrolling or zooming. Samsung attempted to fix the issue with several updates.<ref>{{Cite web|author1=Enrique |url=https://www.gsmarena.com/samsung_pushes_another_update_to_address_galaxy_s20_fe_touchscreen_issues-news-46202.php|title=Samsung pushes another update to address Galaxy S20 FE touchscreen issues|website=www.gsmarena.com|access-date=27 November 2020|archive-date=4 October 2023|archive-url=https://web.archive.org/web/20231004180406/https://www.gsmarena.com/samsung_pushes_another_update_to_address_galaxy_s20_fe_touchscreen_issues-news-46202.php|url-status=live}}</ref>
+
+Some users in India reported that after being updated to One UI 4.0, a vertical line started appearing on the front display. These devices were out of warranty and Samsung India concluded it was user error. They charged around 16,000 INR to those users who were looking for a screen replacement. Around a thousand affected users tweeted about it asking for help and others decided to take legal action. Samsung India has still failed to acknowledge this issue.<ref>{{Cite web|url=https://www.gadgets360.com/mobiles/news/samsung-s20-plus-display-vertical-lines-pink-green-user-reports-complaints-india-fix-update-galaxy-2891276|title=Samsung Galaxy S20+ Starts Showing Vertical Lines to Some Users in India|work=Gadgets 360 |date=15 April 2022|access-date=9 December 2022|archive-date=9 December 2022|archive-url=https://web.archive.org/web/20221209112431/https://www.gadgets360.com/mobiles/news/samsung-s20-plus-display-vertical-lines-pink-green-user-reports-complaints-india-fix-update-galaxy-2891276|url-status=live}}</ref><ref>{{Cite web|url = https://www.androidpolice.com/samsung-galaxy-s20-display-failure/|title = Samsung Galaxy S20 displays are mysteriously failing|date = 14 April 2022|access-date = 19 April 2022|archive-date = 18 April 2022|archive-url = https://web.archive.org/web/20220418114023/https://www.androidpolice.com/samsung-galaxy-s20-display-failure/|url-status = live}}</ref>
+
+== Samsung Galaxy S20 Tactical Edition ==
+{{Infobox mobile phone
+| name = Samsung Galaxy S20 Tactical Edition
+| codename = Galaxphones
+| manufacturer = [[Samsung Electronics]]
+| logo = Galaxy S20 Tactical Edition logo.jpg
+| image = SamsungGalaxyS20TacticalEdition.jpg
+| released = {{start date and age|2020|5|20|df=yes}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| rear_camera = 12[[Megapixel|MP]] + 64MP
+| front_camera = 10MP
+| display = {{convert|6.2|in|mm|abbr=on}} (1440×3200 [[pixel|px]])
+| successor = Galaxy S23
+Tactical Edition
+| type = [[Smartphone]]
+| os = '''Current:''' [[Android 13]]
+| soc = Samsung [[Exynos]] 990
+| cpu = 2GHz [[Octa-core]]
+| memory = 12GB RAM
+| storage = 128GB
+| memory_card = [[Secure Digital|microSD]]
+| charging = Super Fast charging up to 20W<br />[[Qi (standard)|Qi]] wireless charging
+| input = Touch Screen
+| networks = [[5G]]
+| battery = Non-removable 4000 mAh
+| website = {{URL|https://www.samsung.com/us/business/solutions/industries/government/tactical-edition/|Official website}}
+}}
+
+The '''Samsung Galaxy S20 Tactical Edition (TE)''' is a [[Touchscreen|touchscreen-enabled]], [[Mobile phone form factors#Slate|slate-format]] [[Android (operating system)|Android]] [[smartphone]]<ref>{{Cite web |title=Samsung Galaxy S20 Tactical Edition Price in India, Specifications, Comparison (28th August 2020) |url=https://www.gadgets360.com/samsung-galaxy-s20-tactical-edition-price-in-india-93990 |url-status=live |archive-url=https://web.archive.org/web/20200901150237/https://www.gadgets360.com/samsung-galaxy-s20-tactical-edition-price-in-india-93990 |archive-date=2020-09-01 |access-date=2020-08-28 |website=NDTV Gadgets 360 |publisher=[[NDTV]]}}</ref> designed, developed, and marketed by [[Samsung Electronics]].<ref name="Samsung US Newsroom-2020">{{Cite web |date=2020-05-20 |title=Samsung Introduces Next Generation of Tactical Mobility with the Galaxy S20 Tactical Edition |url=https://news.samsung.com/us/galaxy-s20-tactical-edition-next-generation-tactical-mobility-enterprise/ |url-status=live |archive-url=https://web.archive.org/web/20200702023801/https://news.samsung.com/us/galaxy-s20-tactical-edition-next-generation-tactical-mobility-enterprise/ |archive-date=2020-07-02 |access-date=2020-08-28 |website=Samsung US Newsroom |publisher=[[Samsung]]}}</ref><ref>{{Cite web |title=Military Smartphone: Galaxy S20 Tactical Edition :Samsung Business |url=https://www.samsung.com/us/business/solutions/industries/government/tactical-edition/ |url-status=live |archive-url=https://web.archive.org/web/20200824183845/https://www.samsung.com/us/business/solutions/industries/government/tactical-edition/ |archive-date=2020-08-24 |access-date=2020-08-28 |website=Samsung Electronics America |publisher=[[Samsung]] |language=en-US |location=U.S.}}</ref>
+
+The device is built matching the needs of operators in the [[U.S. federal government]] and U.S. Department of Defense. The mobile is Commercial Solutions for Classified Program (CSfC) component approved,<ref name="Samsung US Newsroom-2020" /> with support to [[night vision]], [[stealth mode]],<ref>{{Cite magazine |author=Sushant Talwar |date=May 21, 2020 |title=Samsung announces Galaxy S20 Tactical Edition for the army, brings night vision and stealth mode |url=https://www.indiatoday.in/technology/news/story/samsung-announces-galaxy-s20-tactical-edition-for-the-army-brings-night-vision-and-stealth-mode-1680339-2020-05-21 |url-status=live |magazine=India Today |archive-url=https://web.archive.org/web/20200530061122/https://www.indiatoday.in/technology/news/story/samsung-announces-galaxy-s20-tactical-edition-for-the-army-brings-night-vision-and-stealth-mode-1680339-2020-05-21 |archive-date=2020-05-30 |access-date=2020-08-28}}</ref> [[Unmanned aerial vehicle|drone]] feeds and [[laser range finder]]s.<ref>{{Cite web |title=Samsung's new Galaxy S20 Tactical Edition supports drone feeds, laser range finders - Battleborn |url=https://economictimes.indiatimes.com/tech/samsungs-new-galaxy-s20-tactical-edition-supports-drone-feeds-laser-range-finders/battleborn/slideshow/77738587.cms |url-status=live |archive-url=https://web.archive.org/web/20200908052405/https://economictimes.indiatimes.com/tech/samsungs-new-galaxy-s20-tactical-edition-supports-drone-feeds-laser-range-finders/battleborn/slideshow/77738587.cms |archive-date=2020-09-08 |access-date=2020-08-28 |website=The Economic Times |location=India}}</ref> It can connect to tactical radios and mission systems, and runs applications like Battlefield assisted trauma distributed observation kit (BATDOK) etc.<ref>{{Cite web |last=Reichert |first=Corinne |title=Samsung unveils the Galaxy S20 Tactical Edition |url=https://www.cnet.com/news/samsung-unveils-the-galaxy-s20-tactical-edition/ |url-status=live |archive-url=https://web.archive.org/web/20200706155336/https://www.cnet.com/news/samsung-unveils-the-galaxy-s20-tactical-edition/ |archive-date=2020-07-06 |access-date=2020-08-28 |website=CNET |language=en}}</ref>
+
+== Reception ==
+''[[IGN]]'' praised the Galaxy S20 Ultra in its review for its build quality, performance, 120 Hz screen, battery life, and charging speed, but criticized the image quality of the 100x zoom feature and high price.<ref>{{Cite web |last=Lee |first=Kevin |date=2020-03-02 |title=Samsung Galaxy S20 Ultra Review |url=https://www.ign.com/articles/samsung-galaxy-s20-ultra-review |access-date=2026-11-02 |website=IGN |language=en}}</ref> ''[[The Verge]]''<nowiki/>'s review similarly praised the phone's design, performance, and 120 Hz screen, also positively highlighting the [[5G]] network support, but finding its starting price "very expensive".<ref>{{Cite web |last=Bohn |first=Dieter |date=2020-02-27 |title=Samsung Galaxy S20 Ultra review: shutter bug |url=https://www.theverge.com/2020/2/27/21155012/samsung-galaxy-s20-ultra-review-5g-screen-camera-space-zoom-price |access-date=2026-11-02 |website=The Verge |language=en-US}}</ref>
+
+==Gallery==
+<gallery>
+Samsung Galaxy S20 Ultra.png|Galaxy S20 Ultra
+GalaxyS20FElogo.svg|Galaxy S20 FE logo
+GalaxyS20FE.png|Galaxy S20 FE
+</gallery>
+
+==Notes==
+{{notelist}}
+
+== See also ==
+* [[Digital zoom#iZoom|Digital zoom § ''iZoom'']]
+* [[Samsung Galaxy]]
+* [[Samsung Galaxy S series]]
+* [[Exynos]]
+* [[List of Qualcomm Snapdragon processors]]
+* [[AMOLED]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category|Samsung Galaxy S20}}
+* {{Official website|https://web.archive.org/web/20200220230850/https://www.samsung.com/global/galaxy/galaxy-s20/|name=Archived official page of the Galaxy S20 series}}
+* {{Official website|https://www.samsung.com/us/business/solutions/industries/government/tactical-edition/|name=Official page (for the Tactical Edition)}}
+
+{{S-start}}
+{{S-bef| before = [[Samsung Galaxy S10]]}}
+{{S-ttl| title = Samsung Galaxy S20| years = 2020}}
+{{S-aft| after = [[Samsung Galaxy S21]]}}
+{{S-end}}
+
+{{Samsung Galaxy S|smartphones=yes|tablets =yes}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|S20]]
+[[Category:Samsung Galaxy S series|S20]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 8K video recording]]

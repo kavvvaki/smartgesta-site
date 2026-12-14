@@ -1,0 +1,206 @@
+{{short description|2020 Android smartphone by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A12<br />Samsung Galaxy A12 Nacho<br>Samsung Galaxy M12<br>Samsung Galaxy F12
+| codename = 
+| logo = Galaxy A12 Logo.svg{{!}}class=skin-invert
+| logo_size = 
+| image = Galaxy_A12_front_and_Back.png
+| image_size = 
+| alt = 
+| caption = Samsung Galaxy A12 in Black
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| colors =
+*'''A12:''' Black, White, Blue and Red
+*'''M12, F12:''' Black, Blue and Green
+| series = [[Samsung Galaxy A series|Galaxy A series]]<br/>[[Samsung Galaxy M series|Galaxy M series]]<br/>[[Samsung Galaxy F series|Galaxy F series]]
+| model_number = *'''A12:''' SM-A125F/DSN, SM-A125F/DS, SM-A125F, SM-A125U, SM-A125U1, SM-A125M/DSN, SM-A125M/DS, SM-A125W, SM-A127N
+*'''A12 Nacho:''' SM-A127F/DS, SM-A127F/DSN, SM-A127F, SM-A127M, SM-A127U
+*'''M12:''' SM-M127F/DS, SM-M127F/DSN, SM-M127F, SM-M127G/DS, SM-M127G/DSN, SM-M127G
+*'''F12:''' SM-F127G, SM-F127G/DS, SM-F127F, SM-F127F/DS
+| networks = [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]]
+| released =
+*'''A12:''' {{Start date and age|2020|11|24}}
+*'''M12:'''
+** {{Start date and age|2021|2|5}} ''(India)''
+** {{Start date and age|2021|4|19}} ''(Europe)''
+*'''F12:''' {{Start date and age|2021|4|5}}
+| available =
+*'''A12:'''
+** {{Start date|2020|12|21}} ''(Global)''
+** {{Start date|2021|2|16}} ''(India, original)''
+** April, 2021 ''(U.S.)''
+*'''M12:'''
+** {{Start date|2021|3|18}} ''(India)''
+** {{Start date|2021|4|30}} ''(Europe)''
+*'''F12:''' {{Start date|2021|4|12}}
+*'''A12 Nacho:'''
+** {{Start date|2021|8|9}} ''(Original)''
+** {{Start date|2021|8|12}} ''(Rebranded as '''A12''')''
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A11]]<br />[[Samsung Galaxy M11]]
+| successor = [[Samsung Galaxy A13]]<br>[[Samsung Galaxy M13]]<br>[[Samsung Galaxy F13]]
+| related = [[Samsung Galaxy A02|Samsung Galaxy A02/A02s]]<br>[[Samsung Galaxy A22]]<br />[[Samsung Galaxy A32]]<br />[[Samsung Galaxy A42 5G]]<br />[[Samsung Galaxy A52]]<br />[[Samsung Galaxy A72]]<br />[[Samsung Galaxy M22]]<br />[[Samsung Galaxy M32]]<br />[[Samsung Galaxy M52 5G]]<br />[[Samsung Galaxy F52 5G]]<br />[[Samsung Galaxy F62|Samsung Galaxy F62/M62]]
+| type = [[Smartphone]]
+| form_factor = [[Glass]] front, [[plastic]] back, plastic frame
+| dimensions =
+*'''A12:'''<br> {{convert|164|mm|in|abbr=on}} H <br /> {{convert|75.8|mm|in|abbr=on}} W <br /> {{convert|8.9|mm|in|abbr=on}} D
+*'''M12, F12:'''<br> {{convert|164|mm|in|abbr=on}} H <br /> {{convert|75.9|mm|in|abbr=on}} W <br /> {{convert|9.7|mm|in|abbr=on}} D
+| weight =
+*'''A12:''' {{convert|205|g|oz|abbr=on}}
+*'''M12 ''(India)'', F12:''' {{convert|221|g|oz|abbr=on}}
+*'''M12 ''(Europe)'':''' {{convert|212|g|oz|abbr=on}}
+| os = {{ubl|'''Original (A12):''' [[Android 10]] with [[One UI|One UI Core]] 2.5|'''Original (M12, F12, A12 Nacho):''' [[Android 11]] with One UI Core 3.1|'''Current (A12):''' [[Android 12]] with One UI Core 4.1|'''Current (M12, F12, A12 Nacho):''' [[Android 13]] with One UI Core 5.1}}
+| soc = '''A12:''' [[Mediatek]] [[List of MediaTek processors#Helio P Series|MT6765 Helio P35]] (12nm) <br /> '''M12, F12, A12 Nacho:''' [[Samsung]] [[Exynos#List of entry-level and mid-range ARMv8 Exynos SoCs#Exynos 850 series (2020)|Exynos 850 (S5E3830)]] (8nm)
+| cpu =  '''A12:''' Octa-core 4x 2.35 GHz [[ARM Cortex-A53|Cortex-A53]] + 4x 1.8 GHz [[ARM Cortex-A53|Cortex-A53]]<br>'''M12, F12, A12 Nacho:''' Octa-core 8x 2.0 GHz [[ARM Cortex-A53|Cortex-A55]]
+| gpu = '''A12:''' [[PowerVR#Series8XEP (Rogue)|PowerVR GE8320]] <br/> '''M12, F12, A12 Nacho:''' [[Arm Holdings|ARM]] [[Mali (processor)#Variants|Mali-G52]]
+| modem = 
+| memory = 3 GB, 4 GB, or 6 GB
+| storage = 32 GB, 64 GB or 128 GB ([[eMMC]] 5.1)
+| memory_card = [[SD card#2004–2005: Micro cards|MicroSD]]{{Broken anchor|date=2024-06-13|bot=User:Cewbot/log/20201008/configuration|target_link=SD card#2004–2005: Micro cards|reason= The anchor (2004–2005: Micro cards) [[Special:Diff/1143693577|has been deleted]].}} (up to 1 TB)
+| sim = Dual-slot [[nanoSIM]]
+| battery =
+*'''A12, M12 ''(Europe)'':''' 5000 mAh [[Lithium polymer battery|lithium polymer]]
+*'''M12 ''(India)'', F12:''' 6000 mAh [[Lithium polymer battery|lithium polymer]]
+| charging = 15W fast charging via USB Type-C
+| display =
+*'''A12:''' 60Hz refresh rate, [[IPS LCD]] {{resx|720|1600}}, {{convert|6.5|in|mm|abbr=on}}, 20:9 ratio, ~85.8% screen-to-body ratio, ~270 ppi density
+*'''M12, F12:''' 90Hz refresh rate, [[IPS LCD]] {{resx|720|1600}}, {{convert|6.5|in|mm|abbr=on}}, 20:9 ratio, ~81.9% screen-to-body ratio, ~270 ppi density, [[Gorilla Glass]] protection ''(Galaxy F12 only)''
+| external_display = 
+| rear_camera = {{ubl
+| '''Quad-Camera Setup'''
+| '''A12:'''
+| '''Primary:''' [[Samsung]] [[ISOCELL]] S5KGM2 (Global) / [[Samsung]] [[ISOCELL]] S5K2P6 (U.S.); 16 [[Megapixel|MP]] (U.S.) / 48 [[Megapixel|MP]] (Global), {{F/|2.0}}, 25mm (wide), FoV 82°, 1/3.06" (U.S.) / 1/2.0" (Global), 1.0&nbsp;[[Micrometre|µm]] (U.S.) / 0.8&nbsp;[[Micrometre|µm]] (Global), AF
+| '''[[Ultra wide angle lens|Ultrawide]]:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], {{F/|2.2}}, 14mm, FoV 115°, 1/5.0", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''Macro:''' GalaxyCore GC02M1; 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC02M1B; 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]]
+| '''A12 Nacho / M12 / F12:'''
+| '''Primary:''' [[Samsung]] [[ISOCELL]] S5KGM2; 48 [[Megapixel|MP]], {{F/|2.0}}, 25mm (wide), FoV 82°, 1/2.0", 0.8&nbsp;[[Micrometre|µm]], AF (A12 Nacho), [[Phase detection autofocus|PDAF]] (M12 / F12)
+| '''[[Ultra wide angle lens|Ultrawide]]:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], {{F/|2.2}}, 14mm, FoV 115°, 1/5.0", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''Macro:''' GalaxyCore GC02M1; 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC02M1B; 2 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]]
+| '''Camera features:''' [[LED flash]], [[Panorama]], [[High dynamic range|HDR]]
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]]
+}}
+| front_camera = {{ubl
+| [[Samsung]] [[ISOCELL]] S5K4HAYX or Siliconfile SR846D; 8 [[Megapixel|MP]], {{F/|2.2}}, 25mm (wide), FoV 81.1°, 1/4.0", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''Camera features:''' [[High dynamic range|HDR]]
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]]
+}}
+| sound = Loudspeaker, 3.5mm audio jack
+| connectivity = [[Phone connector (audio)|3.5 mm aux]], Bluetooth 5.0, Wi-Fi 802.11 b/g/n 2.4GHz, [[FM radio]]
+| input =  {{Ubl
+ | [[Fingerprint recognition#Fingerprint Sensors|Fingerprint scanner]] (side-mounted)
+ | [[Accelerometer]]
+ | [[Proximity sensor]]
+ }}
+| water_resistance =
+| other = NFC (market/region dependent)
+| sar = {{ubl|0.67 W/kg (head)
+|1.38 W/kg (body)}} ''(Galaxy A12)''
+| hac = 
+| website = {{URL|https://web.archive.org/web/20210501061133/https://www.samsung.com/us/mobile/phones/galaxy-a/galaxy-a12-unlocked-sm-a125uzkdxaa/}}
+| references =
+}}
+
+The '''Samsung Galaxy A12''' is an entry-level 64-bit [[Android (operating system)|Android]]-based [[smartphone]] manufactured by [[Samsung Electronics]]. It was announced on November 24, 2020 as a successor to the [[Samsung Galaxy A11]].<ref name=":1">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a12_galaxy_a02s_specs_price-news-46419.php|title=Samsung Galaxy A12 and Galaxy A02s announced: 6.5" screens and 5,000 mAh batteries|website=GSMArena|access-date=2021-08-25|archive-date=2021-01-20|archive-url=https://web.archive.org/web/20210120014808/https://www.gsmarena.com/samsung_galaxy_a12_galaxy_a02s_specs_price-news-46419.php|url-status=live}}</ref><ref>{{Cite web |last=Campbell |first=Ian Carlos |date=2020-11-24 |title=Samsung announces the entry-level A12 and A02S for Europe |url=https://www.theverge.com/2020/11/24/21628573/samsung-a12-a02s-phones-budget-price-specs-2021 |access-date=2024-01-14 |website=The Verge |language=en |archive-date=2024-01-14 |archive-url=https://web.archive.org/web/20240114102255/https://www.theverge.com/2020/11/24/21628573/samsung-a12-a02s-phones-budget-price-specs-2021 |url-status=live }}</ref><ref name=":2">{{Cite web|last=Johnson|first=Allison|date=April 7, 2021|title=Samsung is bringing its lowest-cost 5G phones to the US|url=https://www.theverge.com/2021/4/7/22370189/samsung-galaxy-a52-a42-a32-5g-a12-a02s-price-specs-price|access-date=July 25, 2021|website=The Verge|language=en|archive-date=April 10, 2023|archive-url=https://web.archive.org/web/20230410102512/https://www.theverge.com/2021/4/7/22370189/samsung-galaxy-a52-a42-a32-5g-a12-a02s-price-specs-price|url-status=live}}</ref> There were several rebranded versions of the device: the '''Galaxy M12''' (announced on February 5, 2021),<ref name=":3">{{Cite web |last=Peter |date=2021-02-05 |title=Samsung unveils Galaxy M12 with 6,000 mAh battery, 48 MP main camera |url=https://www.gsmarena.com/samsung_unveils_galaxy_m12_with_6000_mah_battery_48_mp_main_camera-news-47600.php |access-date=2026-01-24 |website=GSMArena.com |language=en-US}}</ref> the '''Galaxy F12''' (announced on April 5, 2021),<ref name=":4">{{Cite web |last=Michail |date=2021-04-05 |title=Samsung Galaxy F12 and F02s introduced in India |url=https://www.gsmarena.com/samsung_galaxy_f12_and_f02s_introduced_in_india-news-48509.php |access-date=2026-01-24 |website=GSMArena.com |language=en-US}}</ref> and the '''Galaxy A12 Nacho''' (announced on August 9, 2021).<ref name=":5">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a12_nacho_arrives_with_exynos_850-news-50440.php|title=Samsung Galaxy A12 Nacho arrives with Exynos 850|website=GSMArena|access-date=2021-08-26|archive-date=2021-08-26|archive-url=https://web.archive.org/web/20210826112157/https://www.gsmarena.com/samsung_galaxy_a12_nacho_arrives_with_exynos_850-news-50440.php|url-status=live}}</ref><ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a12_exynos_850_specs_price_sale_date-news-50491.php|title=Samsung launches a new Galaxy A12 in India with an Exynos chip|website=GSMArena.com|access-date=2021-08-26|archive-date=2021-10-28|archive-url=https://web.archive.org/web/20211028013117/https://www.gsmarena.com/samsung_galaxy_a12_exynos_850_specs_price_sale_date-news-50491.php|url-status=live}}</ref><ref>{{Cite web |last=Bosnjak |first=Dominik |date=2021-08-09 |title=Anyone hungry? Galaxy A12 Nacho launches out of nowhere |url=https://www.sammobile.com/news/galaxy-a12-nacho-launch-europe-surprise/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The Samsung Galaxy A12 features a plastic back covered with a diagonal stripe texture, except for the bottom quarter, which is flat and joined with a metallic Samsung logo. Additionally, the Samsung Galaxy M12 features a plastic back which is covered with a vertical stripe texture (with small horizontal stripes) and a black Samsung logo at the bottom. The fingerprint sensor is integrated into the power button on the right side.<ref>{{cite web|url=https://www.gizmochina.com/product/samsung-galaxy-a12/|title=Samsung Galaxy A12|website=Gizmochina|access-date=December 30, 2020|archive-date=June 27, 2021|archive-url=https://web.archive.org/web/20210627222629/https://www.gizmochina.com/product/samsung-galaxy-a12/|url-status=live}}</ref>
+{| class="wikitable"
+!Galaxy A12<br>Galaxy A12 Nacho
+!Galaxy M12
+!Galaxy F12
+|-
+|{{ubl|{{Color icon|#b81a29|}} Red|{{Color icon|#254576|}} Blue|{{Color icon|#edeeec|}} White|{{Color icon|#161824|}} Black}}
+| colspan="2" |{{ubl|{{Color icon|#37b6cd|}} Green|{{Color icon|#6c9cca|}} Light Blue|{{Color icon|#1b3146|}} Black|}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+All variants have a {{convert|6.5|in|mm|abbr=on}} [[IPS panel|IPS LCD]] Infinity-V display with HD+ (720×1600) resolution.<ref name=":0">{{Cite news |date=December 10, 2020 |title=Samsung Launches Entry-Level Smartphone Galaxy A12 |website=Samsung |url=https://www.samsung.com/hk_en/news/product/entry-level-smartphone-galaxy-a12/ |access-date=December 30, 2020 |archive-date=June 28, 2021 |archive-url=https://web.archive.org/web/20210628172341/https://www.samsung.com/hk_en/news/product/entry-level-smartphone-galaxy-a12/ |url-status=live }}</ref> The only difference is the 90&nbsp;hz refresh rate found on the Galaxy M12 and Galaxy F12.<ref name=":3" /><ref name=":4" />
+
+==== Cameras ====
+All variants feature quad rear-facing cameras housed in a black rounded square with a separate LED flash. The camera system comprises a 48 MP primary camera, an 8 MP ultrawide camera, and two 2 MP sensors for macro and depth.<ref name=":1" /><ref name=":3" /><ref name=":4" /> The North American version of the A12 uses a 16 MP main camera sensor instead of 48 MP found in the original.<ref name=":2" />
+
+The front-facing camera has an 8 MP resolution. Video can be recorded at up to 1080p at 30&nbsp;fps on the main, ultrawide and selfie cameras.
+
+==== Processor and memory ====
+The original variant of the Galaxy A12 is powered by the [[MediaTek]] Helio P35 [[System on a chip|SoC]], while all of its rebranded versions and the Galaxy A12 Nacho uses the Samsung [[Exynos#Exynos 800 series|Exynos 850]] [[System on a chip|SoC]].<ref name=":5" />
+
+All variants have a dedicated slot for microSDXC and internal storage configurations ranging from 32&nbsp;GB to 128&nbsp;GB as well as memory configurations ranging from 3 GB to 6 GB.<ref name=":1" /><ref name=":3" /><ref name=":4" /> All variants also use [[MultiMediaCard|eMMC]] for its internal storage.<ref>{{Cite web|title=Samsung Galaxy A12 review: Budget Samsung smartphone with NFC and huge battery life|url=https://www.notebookcheck.net/Samsung-Galaxy-A12-review-Budget-Samsung-smartphone-with-NFC-and-huge-battery-life.523299.0.html|website=Notebookcheck|date=2021-02-23|access-date=2026-01-24|language=en|first=Marcus|last=Herbrich}}</ref><ref>{{Cite web|title=Samsung Galaxy A12 Exynos review: Does the new SoC make it a better smartphone?|url=https://www.notebookcheck.net/Samsung-Galaxy-A12-Exynos-review-Does-the-new-SoC-make-it-a-better-smartphone.588443.0.html|website=Notebookcheck|date=2021-12-25|access-date=2026-01-24|language=en|first=Marcus|last=Herbrich}}</ref>
+
+==== Battery ====
+The Galaxy A12, Galaxy A12 Nacho, and international Galaxy M12 feature a 5000mAh non-removable battery with 15W fast charging support. The Indian variants of the Galaxy M12 and F12 offer a larger 6000mAh battery capacity while maintaining the same 15W charging speed.<ref name=":3" /><ref name=":4" />
+
+=== Software ===
+The Samsung Galaxy A12 were pre-installed with [[Android 10]] and [[One UI|One UI Core 2.5]], while the Galaxy M12, Galaxy F12 and Galaxy A12 Nacho were pre-installed with [[One UI|One UI Core 3.1]] and [[Android 11]]. Like its predecessors, they were eligible to have two OS updates and 4 years of security updates.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A12 LTE'''
+|[[Android 10]]<br><small>(One UI Core 2.5)</small>
+|Android 11<br><small>(One UI Core 3.1)</small><br><small>''May 2021''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2021-05-10 |title=Galaxy A12 starts getting the Android 11 update |url=https://www.sammobile.com/news/galaxy-a12-android-11-update-released/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|[[Android 12]]<br><small>(One UI Core 4.1)</small><br><small>''August 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-08-18 |title=Galaxy A12 users, rejoice! Your Android 12 update is here |url=https://www.sammobile.com/news/galaxy-a12-android-12-update-released-features/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+| rowspan="4" |January 2025<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-01-07 |title=Galaxy A02s, A12, and Chinese Z Fold 2 will stop getting updates |url=https://www.sammobile.com/news/chinese-galaxy-z-fold-2-a02s-a12-update-support-ends/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''A12 Nacho'''
+| rowspan="3" |[[Android 11]]<br><small>(One UI Core 3.1)</small>
+|Android 12<br><small>(One UI Core 4.1)</small><br><small>''May 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-05-24 |title=Galaxy A12 Nacho gets Android 12 and One UI 4.1 update |url=https://www.sammobile.com/news/galaxy-a12-nacho-android-12-update-one-ui-4-1/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI Core 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-12-15 |title=Galaxy A12 Nacho gets the One UI 5.0 update out of nowhere |url=https://www.sammobile.com/news/galaxy-a12-nacho-gets-one-ui-5-0-update-out-of-nowhere/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref><br><small>(One UI Core 5.1)</small><br><small>''April 2023''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2023-04-21 |title=Samsung surprises Galaxy A12 Nacho users with another One UI update |url=https://www.sammobile.com/news/samsung-surprises-galaxy-a12-nacho-users-with-another-one-ui-update/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''M12'''
+|Android 12<br><small>(One UI Core 4.1)</small><br><small>''July 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-07-12 |title=Galaxy M12 gets the Android 12 and One UI 4.1 goodness with new update |url=https://www.sammobile.com/news/galaxy-m12-android-12-update-one-ui-4-1-released/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|Android 13<br><small>(One UI Core 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2022-12-22 |title=Android 13 One UI 5.0 update rolling out to the Galaxy M12 |url=https://www.sammobile.com/news/samsung-galaxy-m12-android-13-one-ui-5-update/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref><br><small>(One UI Core 5.1)</small><br><small>''June 2023''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2023-06-12 |title=Galaxy M12 is finally getting One UI 5.1 and a new security patch |url=https://www.sammobile.com/news/galaxy-m12-getting-one-ui-5-1-new-security-patch/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''F12'''
+|Android 12<br><small>(One UI Core 4.1)</small><br><small>''August 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-08-02 |title=Galaxy F12 gets the goodness of Android 12 (One UI 4.1) update in India |url=https://www.sammobile.com/news/galaxy-f12-android-12-one-ui-4-1-update-india/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|Android 13<br><small>(One UI Core 5.0)</small><br><small>''January 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-01-02 |title=Galaxy F12 starts receiving Android 13 (One UI 5.0) update in India |url=https://www.sammobile.com/news/galaxy-f12-android-13-one-ui-5-0-update-india/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref><br><small>(One UI Core 5.1)</small><br><small>''April 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-04-27 |title=Samsung Galaxy F12 gets One UI Core 5.1 update |url=https://www.sammobile.com/news/samsung-galaxy-f12-gets-one-ui-core-5-1-update/ |access-date=2026-01-25 |website=SamMobile |language=en-US}}</ref>
+|}
+== References ==
+{{reflist}}
+
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A12
+ | years  = 2021
+ | before = [[Samsung Galaxy A11]]
+ | after  = [[Samsung Galaxy A13]]
+}}
+{{Succession box
+ | title  = Samsung Galaxy M12
+ | years  = 2021
+ | before = [[Samsung Galaxy M11]]
+ | after  = [[Samsung Galaxy M13]]
+}}
+{{Succession box
+ | title  = Samsung Galaxy F12
+ | years  = 2021
+ | before = N/A
+ | after  = [[Samsung Galaxy F13]]
+}}
+{{S-end}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung Galaxy M|smartphones=yes|tablets=yes}}
+{{Samsung Galaxy F|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A12]]
+[[Category:Samsung Galaxy A series|A12]]

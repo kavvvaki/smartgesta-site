@@ -1,0 +1,91 @@
+{{Short description|Samsung smartphone announced in March 2020}}
+{{About|the 2020 smartphone|the spiral galaxy with Messier object designation ''M31''|Andromeda Galaxy}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M31
+| codename = m315f
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses user's default image size if omitted -->
+| image = Samsung Galaxy M31.jpg
+| alt = An oblong rectangular device, some 16 by 7.5 cm in size, resting easily in the palm of an adult hand. The rear of the phone is black and has four camera lenses in the upper left corner, with the name "SAMSUNG" in gray lettering centered near the bottom.
+| caption = 
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Ocean Blue, Space Black, Red
+| series = [[Samsung Galaxy M series|Galaxy M]]
+| model_number = SM-M315F
+| networks = 
+| released = {{Start date and age|2020|03|05}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy M30]]
+| successor = [[Samsung Galaxy M32]]
+| related = [[Samsung Galaxy M30s]] <br> Samsung Galaxy M31s
+| type = Smartphone
+| form_factor = Slate
+| dimensions = <!-- {{convert|NNN|mm|in|abbr=on}} H <br /> {{convert|NNN|mm|in|abbr=on}} W <br /> {{convert|NNN|mm|in|abbr=on}} D -->
+| weight = {{convert|191|g|oz|abbr=on}}
+| os = '''Original:''' <br> [[Android 10]], [[One UI]] 2 <br>  '''Current:''' <br> [[Android 12]], [[One UI]] 4.1
+| soc = [[Exynos]] 7 Octa 9611 (10nm Samsung 10LPE)
+| cpu = Octa-core (4x2.3 GHz [[ARM Cortex-A73]] & 4x1.7 GHz [[Cortex-A53]])
+| gpu = [[ARM architecture|ARM]] [[Mali (GPU)|Mali]]-G72 MP3
+| modem = Shannon 337 LTE
+| memory = 6 or 8 [[Gigabyte|GB]] [[Random access memory|RAM]]
+| storage = 64 or 128 GB
+| memory_card = [[microSD]] card support (dedicated slot)
+| sim = Nano-SIM, Dedicated Slot, DSDS
+| battery = 5830&nbsp;mAh battery [[Lithium polymer battery|Lithium polymer]] (non-removable)
+| charging = 15W Samsung Fast Charging
+| input = [[Touch Screen]], Power Button, Volume Rocker, [[Fingerprint reader]], [[Depth sensor]]
+| display = {{convert|6.4|in|cm|abbr=on}} [[Super AMOLED]] 1080 x 2340 pixels, 19.5:9 ratio (~403 ppi density)
+| external_display = 
+| rear_camera = '''Quad camera setup:''' <br> 64&nbsp;MP main camera '''Samsung ISOCELL GW1'''<br> 8&nbsp;MP wide-angle camera <br> 5&nbsp;MP macro camera <br> 5&nbsp;MP depth sensor <br> '''Other features:''' <br> LED flash <br> [[4K resolution|4K]] 60fps video recording <br> Night mode
+| front_camera = 32&nbsp;MP, [[4K resolution|4K]] 30fps video recording
+| sound = Mono Loudspeaker, Dolby Atmos, 3.5mm [[stereo audio jack]]
+| connectivity = [[Wi-Fi]] <br> Wi-Fi Direct <br> [[mobile hotspot| Wi-Fi Hotspot]] <br> [[Bluetooth]] 5.0 <br> [[Near-field communication|NFC]]
+| water_resistance = 
+| other = 
+| sar = 0.52 W/kg (head) <br> 0.69 W/kg (body) <br> ('''EU''') <br> 0.48 W/kg (head) <br> 1.13 W/kg (body)
+| hac = 
+| website = {{URL|https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m31-blue-64gb-sm-m315fzbdins/}}
+| references = <ref>{{cite web |last1=Shenoy |first1=Aditya |title=Samsung Galaxy M31 Review |url=https://gadgets.ndtv.com/mobiles/reviews/samsung-galaxy-m31-review-price-india-2187345 |website=NDTV Gadgets 360 |date=28 February 2020 |access-date=5 January 2022 |language=en}}</ref><ref>{{Cite web|url=https://gadgets.ndtv.com/samsung-galaxy-m31-price-in-india-91382|title=Samsung Galaxy M31 Price in India, Specifications, Comparison (5th January 2022)|website=NDTV Gadgets 360}}</ref>
+}}
+
+The '''Samsung Galaxy M31''' is an [[Android (operating system)|Android]]-based [[smartphone]] manufactured by [[Samsung Electronics]] as part of the [[Samsung Galaxy M series|Galaxy M series]]. It was unveiled on 25 February 2020.<ref name=":1">{{Cite web |date=25 February 2020 |title=Samsung Galaxy M31 goes official with quad camera, 6,000mAh battery and Android 10 |url=https://www.gsmarena.com/samsung_galaxy_m31_goes_official_with_quad_cameras_6000mah_battery_and_android_10-news-41691.php |website=gsmarena.com}}</ref> Its key features include a 6.4 inch [[Super AMOLED]] display, a quad-camera setup and a 6000&nbsp;mAh battery.
+
+==Specifications==
+
+=== Design ===
+The Samsung Galaxy M31 has a plastic unibody design with a glossy gradient finish. On the side frame; there is a power button and a volume rocker at the right, there is a SIM card/microSD card tray at the left, and there is a [[Phone connector (audio)|3.5 mm headphone jack]], a [[USB-C]] port, a microphone and a speaker at the bottom. The rear camera setup paired with an LED flash and the capacitive fingerprint reader are located at the back.<ref name=":2" /> 
+
+The phone has a 6.4 inch Infinity-U display with a U-shaped notch for the front-facing camera and a sizable bottom bezel.<ref name=":2">{{Cite web |date=25 February 2020 |title=Samsung Galaxy M31 hands-on review |url=https://www.gsmarena.com/samsung_galaxy_m31_hands_on-review-2070.php |website=gsmarena.com}}</ref>
+
+The phone measures 159.2 mm x 75.1 mm x 8.9 mm and weighs 191 grams. It is available in Ocean Blue, Space Black and Red.<ref name=":0" /><ref>{{Cite web |date=29 April 2020 |title=Samsung Galaxy M31 hits the UK |url=https://www.gsmarena.com/samsung_galaxy_m31_goes_global-news-42926.php |website=gsmarena.com}}</ref>
+
+===Hardware===
+The Samsung Galaxy M31 has a 6.4 inch Super [[AMOLED]] display with 1080×2340 pixels (Full HD+) resolution, a standard 60 Hz refresh rate, 19.5:9 aspect ratio and ~403 ppi pixel density.<ref name=":1" /> It is powered by [[Exynos]] 9611 [[System on a chip|system-on-chip]] with an octa-core (4x2.3 GHz [[ARM Cortex-A73|Cortex-A73]] & 4x1.7 GHz [[ARM Cortex-A53|Cortex-A53]]) CPU and [[ARM architecture family|ARM]] [[Mali (GPU)|Mali]]-G72 MP3 GPU.<ref>{{Cite web |title=Exynos 9611 Octa Mobile Processor |url=https://semiconductor.samsung.com/processor/mobile-processor/exynos-9611/}}</ref><ref>{{Cite web |title=Exynos 9611 - Samsung |url=https://en.wikichip.org/wiki/samsung/exynos/9611 |website=en.wikichip.org}}</ref><ref>{{Cite web |title=Samsung Exynos 9611 SoC |url=https://www.notebookcheck.net/Samsung-Exynos-9611-SoC-Benchmarks-and-Specs.444725.0.html |website=notebookcheck.net}}</ref> It comes with either 6&nbsp;GB or 8&nbsp;GB [[Random-access memory|RAM]] and 64&nbsp;GB or 128&nbsp;GB internal storage.<ref name=":1" /> It has a 6000&nbsp;mAh non-removable [[Lithium polymer battery|lithium polymer]] (Li-Po) battery with 15 W fast charging.<ref name=":1" /><ref name=":0">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m31-10079.php|title=Samsung Galaxy M31 - Full phone specifications|website=gsmarena.com}}</ref>
+
+====Cameras====
+The Samsung Galaxy M31 has a quad-camera setup with a 64&nbsp;MP main camera, an 8&nbsp;MP wide-angle camera, a 5&nbsp;MP macro camera and a 5&nbsp;MP depth sensor. It also has a 32&nbsp;MP front-facing camera. Both the front-facing camera and the main camera can record [[4K resolution|4K]] video at 30 [[Frame rate|fps]].<ref name=":0"/>
+
+===Software===
+The Samsung Galaxy M31 comes [[Android 10]] with [[One UI]] 2.preinstalled. The phone also received One UI 2.1<ref>{{Cite web |author1=Yordan |title=Samsung Galaxy M31 and M01s get One UI 2.1 updates |url=https://www.gsmarena.com/samsungs_one_ui_starts_hitting_galaxy_m_devices__m31_and_m01s_are_first_in_line-news-45331.php |access-date=2022-06-04 |website=GSMArena.com |language=en-US}}</ref> and One UI 2.5<ref>{{Cite web |author1=Michail |title=Samsung Galaxy M31 updated to One UI 2.5 |url=https://www.gsmarena.com/samsung_galaxy_m31_updated_to_one_ui_25-news-46148.php |access-date=2022-06-04 |website=GSMArena.com |language=en-US}}</ref> user interface updates before getting a Android version update. It was then revealed that the Samsung Galaxy M31 was eligible for Android 11 version update.<ref>{{Cite web |date=2021-11-14 |title=Samsung Android 11 update: When will your phone get One UI 3.0 or 3.1? |url=https://www.androidauthority.com/samsung-android-11-update-1182706/ |access-date=2022-01-05 |website=Android Authority}}</ref> On 19 January 2021, the phone started receiving [[Android 11]] update with One UI 3 user interface.<ref name="auto">{{Cite web|url=https://gadgets.ndtv.com/mobiles/news/samsung-galaxy-m31-android-11-one-ui-3-0-stable-update-january-2021-security-patch-2354777|title=Samsung Galaxy M31 Android 11 Update Starts Rolling Out|website=NDTV Gadgets 360|date=19 January 2021 }}</ref><ref>{{Cite web |author1=Sagar |title=Samsung Galaxy M31 receiving Android 11-based One UI 3.0 stable update |url=https://www.gsmarena.com/samsung_galaxy_m31_android_11_one_ui_3_update-news-47297.php |access-date=2022-06-04 |website=GSMArena.com |language=en-US}}</ref> The phone then received an update for One UI 3.1 user interface in March 2021.<ref>{{Cite web |date=2021-03-12 |title=M31 NEW FOTA UPDATE IN INDIA |url=https://r2.community.samsung.com/t5/Galaxy-M/M31-NEW-FOTA-UPDATE-IN-INDIA/td-p/7499107 |access-date=2022-06-04 |website=r2.community.samsung.com |language=en}}</ref><ref>{{Cite web |author1=Sagar |title=Samsung Galaxy A42 5G and Galaxy M31 get One UI 3.1 |url=https://www.gsmarena.com/samsung_galaxy_a42_5g_galaxy_m31_android_11_one_ui_3_1_update-news-48192.php |access-date=2022-06-04 |website=GSMArena.com |language=en-US}}</ref> In April 2022, the phone started receiving the [[Android 12]] update with One UI 4.1, being the last user interface update it will get.<ref>{{Cite web |author1=Ivan |title=Samsung Galaxy M31 is now receiving Android 12 with OneUI 4.1 |url=https://www.gsmarena.com/samsung_galaxy_m31_is_now_receiving_android_12_with_oneui_41-news-53926.php |access-date=2022-06-04 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web |date=2023-09-13 |title=What's Samsung Galaxy m31 Android 13 update 🤨 |url=https://r2.community.samsung.com/t5/Galaxy-M/What-s-Samsung-Galaxy-m31-Android-13-update/td-p/14529856 |access-date=2025-10-04 |website=r2.community.samsung.com |language=en}}</ref>
+
+== See also ==
+*[[Samsung Galaxy M30s]]
+*[[Samsung Galaxy M series]]
+*[[One UI]]
+
+== References ==
+{{Reflist}}
+
+{{Samsung Galaxy M}}
+{{Samsung phones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M31]]
+[[Category:Samsung Galaxy M series|M31]]
+[[Category:Mobile phones with 4K video recording]]

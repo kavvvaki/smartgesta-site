@@ -1,0 +1,166 @@
+{{Short description|2026 mid-range smartphone by Samsung Electronics}}
+{{Distinguish|Itel A27}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A27 5G
+| codename = 
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = [[File:Samsung Galaxy A27 5G front panel.jpg|220px]]
+| alt = 
+| caption = Samsung Galaxy A27 (Black)
+| also_sold_as = Galaxy M47 5G<br>Galaxy Jump 5 (South Korea)<br>Galaxy F70 Pro 5G
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| type = [[Smartphone]]
+| family = [[Samsung Galaxy]]
+| colors = {{ubl|{{Color icon|#171717|}} Black|{{Color icon|#3c5b8a|}} Blue|{{Color icon|#c5e9ea|}} Light Green |{{Color icon|#ffb6c1|}} Light Pink|{{Color icon|#85273d|}} Rogue Red|{{Color icon|#217881|}} Blaze Blue|{{Color icon|#171717|}} Alpha Black|{{Color icon|#2BB5A5|}} Aura Green}}
+| series = [[Samsung Galaxy A series|Galaxy A]]/[[Samsung Galaxy M series|Galaxy M]]/[[Samsung Galaxy F series|Galaxy F]]
+| model_number = '''A27 5G:''' SM-A276x<br>'''M47 5G:''' SM-M476x<br>'''F70 Pro 5G:''' SM-E476x<br>(last letter varies by carrier & international models)
+| networks = [[2G]], [[3G]], [[4G]], [[5G]]
+| announced = <!--'''A27 5G:''' {{Start date and age|2026|06|25}}<br>'''M47 5G:''' {{Start date and age|2026|06|29}}<br>'''Jump 5:''' {{Start date and age|2026|07|02}}<br>'''F70 Pro 5G:''' {{Start date and age|2026|08|03}}-->
+| released = '''A27 5G:''' {{Start date and age|2026|06|25}}<br>'''M47 5G:''' {{Start date and age|2026|06|29}}<br>'''Jump 5:''' {{Start date and age|2026|07|02}}<br>'''F70 Pro 5G:''' {{Start date and age|2026|08|03}}
+| available = '''A27 5G:''' {{Start date and age|2026|07|03}}<br>'''M47 5G:''' {{Start date and age|2026|07|04}}<br>'''Jump 5:''' {{Start date and age|2026|07|03}} ([[South Korea]])<br>'''F70 Pro 5G:''' {{Start date and age|2026|08|08}}
+| discontinued = <!--{{End date and age|YYYY|MM|DD}}-->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A26 5G]]<br>[[Samsung Galaxy M36 5G]] (Galaxy Jump 4)
+| successor = 
+| related = [[Samsung Galaxy A07]]<br>[[Samsung Galaxy A17]]<br>[[Samsung Galaxy A37 5G]]<br>[[Samsung Galaxy A57 5G]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = 
+| weight = 
+| os = '''Original:''' [[Android 16]] with [[One UI#One UI 8|One UI 8.5]]<br>'''Current:''' [[Android 17]] with [[One UI]] 9.0
+| soc = [[List_of_Qualcomm_Snapdragon_systems_on_chips#Snapdragon_6_(since_2022) | Qualcomm SM6475-AB Snapdragon 6 Gen 3 (4 nm)]]
+| cpu = [[Octa-core]] (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)
+| gpu = [[Adreno]] 710
+| modem = 
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB or 256{{Nbsp}}GB
+| memory_card = [[microSDXC]]
+| sim = Single SIM ([[Nano-SIM]]) or [[Dual SIM]] (Nano-SIM, dual stand-by)
+| battery = '''A27 5G:''' 5000 [[mAh]]<br>'''M47 5G & F70 Pro 5G:''' 6000 mAh
+| charging = '''A27 5G:''' Fast charging 25W<br>'''M47 5G & F70 Pro 5G:''' Fast charging 45W
+| input = [[Multi-touch]] [[Touchscreen|screen]]<br>[[USB-C|USB Type-C 2.0]]<br>[[Fingerprint scanner]] (side-mounted)<br>[[Accelerometer]]<br>[[Gyroscope]]<br>[[Compass]]
+| display = 
+| rear_camera = '''Triple-Camera Setup'''<br>'''Primary:''' 50{{Nbsp}}[[Megapixel|MP]], f/1.8, 27mm, FoV 78.4°, 1/2.76", 0.64&nbsp;μm, PDAF, OIS<br>'''Ultrawide:''' 8{{Nbsp}}[[Megapixel|MP]], f/2.2, 16mm, FoV 108.7°, 1/4.0", 1.12&nbsp;μm<br>'''Macro:''' 2{{Nbsp}}[[Megapixel|MP]], f/2.4, 1/5.0", 1.75&nbsp;μm<br>'''Camera features:''' LED flash, [[panorama]], [[High dynamic range|HDR]]<br>'''Video recording:''' [[4K resolution|4K]]@30fps, [[1080p]]@60fps [[1080p]]@30fps, [[720p]]@480fps, gyro-EIS
+| front_camera = 12{{Nbsp}}[[Megapixel|MP]], f/2.2, 25mm (wide), FoV 80.6°, 1/3.06", 1.12&nbsp;μm<br>'''Video recording:''' [[1080p]]@30fps
+| sound = 
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br>[[Bluetooth#Bluetooth 5|Bluetooth 5.3]], [[A2DP]], [[LE]]<br>[[GPS]], [[GALILEO]], [[GLONASS]], [[BDS]], [[QZSS]], [[Near-field communication|NFC]]
+| water_resistance = IP64 dust/water splashes or spray from all directions
+| other = 
+| sar = 
+| hac = 
+| website = {{Official website|1=https://samsungmobilepress.com/media-assets/galaxy-a27-5g?tab=specs|name=Galaxy A27 5G}}
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a27_5g-14606.php|title=Samsung Galaxy A27 - Full phone specifications|last=|first=|date=25 June 2026|website=GSMArena|publisher=|access-date=|quote=|url-status=live}}</ref>
+}}
+The '''Samsung Galaxy A27 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured, developed, designed and marketed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|Galaxy A series]]. The phone was announced on June 25, 2026,<ref name=":1">{{Cite web|date=2026-06-25|title=Samsung Galaxy A27 5G Brings an Immersive Display and Awesome Intelligence to More Users|url=https://news.samsung.com/global/samsung-galaxy-a27-5g-brings-an-immersive-display-and-awesome-intelligence-to-more-users|access-date=2026-06-25|website=Samsung Newsroom}}</ref><ref>{{Cite web|last=Ivan|date=2026-06-25|title=Samsung Galaxy A27 5G arrives with thinner bezels and a punch hole camera|url=https://www.gsmarena.com/samsung_galaxy_a27_5g_arrives_with_thinner_bezels_and_a_punch_hole_camera-news-73423.php|access-date=2026-06-26|website=GSMArena.com|language=en-US}}</ref> and was released in select countries on July 3, 2026.<ref name=":0">{{Cite web|date=2026-06-25|title=Samsung Galaxy A27 5G launch date, colours and specs revealed|url=https://www.newsweek.com/samsung-galaxy-a27-5g-launch-date-colors-and-specs-revealed-12119691|access-date=2026-06-25|website=Newsweek|language=en}}</ref><ref>{{Cite web|last=Soumyakanti|date=2026-06-25|title=Samsung Galaxy A27 5G debuts globally with Snapdragon 6 Gen 3, 50MP OIS camera & 6yrs of Android updates|url=https://www.gizmochina.com/2026/06/25/samsung-galaxy-a27-5g-launched-specs-price/|access-date=2026-06-26|website=Gizmochina|language=en-US}}</ref>
+
+The device also had rebranded versions: the '''Galaxy M47 5G''' (announced on June 29, 2026<ref name=":4">{{Cite web|last=Michail|date=2026-06-29|title=Samsung Galaxy M47 goes official with SD 6 Gen 3 and 6,000mAh battery|url=https://www.gsmarena.com/samsung_galaxy_m47_goes_official_with_sd_6_gen_3_and_6000mah_battery_-news-73485.php|access-date=2026-06-29|website=GSMArena.com|language=en-US}}</ref><ref name=":5">{{Cite web|last=Shaik|first=Asif Iqbal|date=2026-06-29|title=Galaxy M47 goes official with a surprisingly low price tag and 6,000mAh battery|url=https://www.sammobile.com/news/galaxy-m47-launched-india-low-price-6000mah-battery/|access-date=2026-06-29|website=SamMobile|language=en-US}}</ref>), the '''Galaxy Jump 5''' for South Korea (announced on July 2, 2026<ref>{{Cite web|last=Shaik|first=Asif Iqbal|date=2026-07-02|title=Galaxy A27 launched with a new name in Korea|url=https://www.sammobile.com/news/galaxy-a27-launched-jump-5-korea-price-benefits/|access-date=2026-07-03|website=SamMobile|language=en-US}}</ref>), and the '''Galaxy F70 Pro 5G''' (announced on August 3, 2026<ref>{{Cite web |last=Siddharth |date=2026-08-03 |title=Samsung Galaxy F70 Pro is official with a 6,000mAh battery, triple camera setup |url=https://www.gsmarena.com/samsung_galaxy_f70_pro_is_official_with_a_6000mah_battery_triple_camera_setup-news-73980.php |access-date=2026-08-04 |website=GSMArena.com |language=en-US}}</ref>).
+
+==Specifications==
+[[File:Samsung Galaxy A27 5G rear panel.jpg|left|thumb|400x400px|Rear panel of the A27 5G]]
+===Design===
+The phone, just like [[Samsung Galaxy A26 5G|its predecessor]], features a glass front and back and has a plastic frame. Its IP rating was downgraded from the [[IP code|IP]]67 found on its predecessor, to just IP64.<ref name=":2">{{Cite web|last=Matei|first=Mihai|date=2026-06-25|title=Galaxy A27 vs A26: Samsung’s unexpected downgrades|url=https://www.sammobile.com/news/galaxy-a27-vs-a26-samsungs-unexpected-downgrades/|access-date=2026-06-26|website=SamMobile|language=en-US}}</ref>
+{|class="wikitable"
+!Galaxy A27 5G<br><small>Galaxy Jump 5</small>
+!Galaxy M47 5G
+!Galaxy F70 Pro 5G
+|-
+|{{ubl|{{Color icon|#171717|}} Black|{{Color icon|#3c5b8a|}} Blue|{{Color icon|#c5e9ea|}} Light Green |{{Color icon|#ffb6c1|}} Light Pink}}
+|{{ubl|{{Color icon|#85273d|}} Rogue Red|{{Color icon|#217881|}} Blaze Blue||}}
+|{{ubl|{{Color icon|#171717|}} Alpha Black|{{Color icon|#2BB5A5|}} Aura Green||}}
+|}
+===Hardware===
+====Display====
+The phone features a 6.7 in Super AMOLED display with a 120 Hz refresh rate, same as [[Samsung Galaxy A26 5G|its predecessor]]. The only change is the screen cut-out, which now has an Infinity-O display instead of the teardrop notch found on the previous Galaxy A2x models, the first since the release of the [[Samsung Galaxy A21s|Galaxy A21]].<ref>{{Cite web|last=Matei|first=Mihai|date=2026-06-25|title=Galaxy A27 vs A26: Every upgrade Samsung packed in|url=https://www.sammobile.com/news/galaxy-a27-vs-a26-every-upgrade-samsung-packed-in/|access-date=2026-06-26|website=SamMobile|language=en-US}}</ref>
+====Battery====
+The Galaxy A27 has the same 5000mAh battery with 25W Fast Charging support from its predecessor.<ref>{{Cite web|date=2026-06-25|title=The Galaxy A27 is here, and this is the screen upgrade we all needed|url=https://www.androidcentral.com/phones/samsung-galaxy/the-galaxy-a27-5gs-screen-is-the-best-thing-samsung-couldve-done-to-make-it-interesting|access-date=2026-06-26|website=Android Central|language=en}}</ref> The Galaxy M47 and F70 Pro, meanwhile, have a larger 6000mAh battery with 45W Fast Charging support.<ref name=":4"/>
+====Processor and memory====
+All models uses the [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] 6 Gen 3 processor, which was also used on the [[Samsung Galaxy A36 5G|Galaxy A36]].<ref name=":6">{{Cite web|last=Shaik|first=Asif Iqbal|date=2026-06-26|title=Samsung Galaxy A27: Everything you need to know|url=https://www.sammobile.com/news/samsung-galaxy-a27-everything-to-know/|access-date=2026-06-26|website=SamMobile|language=en-US}}</ref> Storage and RAM options are the same as its predecessor (either 128GB or 256GB, and 6 GB or 8 GB, respectively).<ref name=":3">{{Cite web|last=Priyadarshini|first=Manisha|date=2026-06-25|title=Samsung’s new budget phone Galaxy A27 5G costs $50 more, yet downgrades two key features|url=https://www.digitaltrends.com/phones/samsungs-new-budget-phone-galaxy-a27-5g-costs-50-more-but-downgrades-two-key-features/|access-date=2026-06-26|website=Digital Trends|language=en-us}}</ref> Support for microSD cards is still present.<ref>{{Cite web|date=2026-06-25|title=The Samsung Galaxy A27 has landed as the budget successor to the A26, but it’s an odd mix of upgrades and downgrades|url=https://www.techradar.com/phones/samsung-galaxy-phones/the-samsung-galaxy-a27-lands-with-several-key-upgrades-over-the-a26-but-one-core-feature-has-surprisingly-gotten-worse|access-date=2026-06-26|website=TechRadar|language=en}}</ref>
+
+A first for the Galaxy A2x lineup is the UFS 3.1 internal storage type, an upgrade from the UFS 2.2 on [[Samsung Galaxy A26 5G|the predecessor]].<ref name=":7"/>
+
+====Camera====
+All models have a triple rear camera setup: the primary rear and macro cameras remain at 50 MP and 2 MP, respectively, while the ultrawide camera was downgraded to 5 MP (its predecessor had an 8 MP ultrawide).<ref name=":3"/> The front uses a 12MP camera, a slight difference from the 13 MP found on its predecessor.<ref name=":2"/>
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|50&#x20;MP (OIS)
+|f/1.8
+|[[4K resolution|4K]]@30fps
+|-
+|''Ultra-wide''
+|5&#x20;MP
+|f/2.2
+|[[1080p]]@30fps
+|-
+|''Macro''
+|2&#x20;MP
+|f/2.4
+|{{n/a}}
+|-
+! colspan="2" |'''Front camera'''
+|12&#x20;MP
+|f/2.2
+|1080p@30fps
+|-
+| colspan="5" |References:<ref>{{Cite web |date=2026-07-07 |title=Samsung Galaxy A27 review (Camera - photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a27-review-2977p5.php |access-date=2026-09-19 |website=GSMArena |language=en-US}}</ref>
+|}
+
+===Software===
+The devices are set to receive 6 OS upgrades and 6 years of security updates (until 2032). It also has AI features dubbed "Awesome Intelligence".<ref name=":7">{{Cite web|last=Matei|first=Mihai|date=2026-06-25|title=Samsung defines the Galaxy A27 experience with three features|url=https://www.sammobile.com/news/samsung-defines-the-galaxy-a27-experience-with-three-features/|access-date=2026-06-26|website=SamMobile|language=en-US}}</ref>
+{|class="wikitable" style="text-align:center;"
+!rowspan="2"|
+!rowspan="2"|Pre-installed OS
+!colspan="6"|OS Upgrades history
+!rowspan="2"|End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A27 5G'''<br><small>'''''Jump 5 (South Korea)'''''</small>
+| rowspan="3" |[[Android 16]]<br><small>(One UI 8.5)</small>
+| rowspan="3" |[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-14 |title=Samsung releases stable One UI 9.0 update for Galaxy A27 |url=https://www.sammobile.com/news/samsung-releases-stable-one-ui-9-0-update-galaxy-a27/ |access-date=2026-10-15 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-23 |title=Samsung releases One UI 9.0 (Android 17) update for Galaxy M47 |url=https://www.sammobile.com/news/samsung-releases-one-ui-9-0-android-17-update-galaxy-m47/ |access-date=2026-10-28 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-10-27 |title=One UI 9 update brings loads of new features to Galaxy F70 Pro |url=https://www.sammobile.com/news/galaxy-f70-pro-one-ui-9-update-released-new-features/ |access-date=2026-10-28 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|
+| rowspan="3" |''Within 2032''<ref name=":6"/><ref name=":5"/>
+|-
+|'''M47 5G'''
+|
+|
+|
+|
+|
+|-
+|'''F70 Pro 5G'''
+|
+|
+|
+|
+|
+|}
+==References==
+{{Reflist}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung Galaxy M}}
+{{Samsung Galaxy F}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+{{Samsung-phone-stub}}
+[[Category:Samsung Galaxy A series|A27]]
+[[Category:Samsung smartphones|Galaxy A27]]
+[[Category:Mobile phones introduced in 2026]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

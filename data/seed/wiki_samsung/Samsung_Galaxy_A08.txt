@@ -1,0 +1,131 @@
+{{confusion|Samsung Galaxy A8}}
+{{Short description|2026 Android smartphones manufactured by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A08
+| logo = [[File:Galaxy A (2022).svg|frameless|class=skin-invert]]
+| logo_size = 
+| image = 
+| caption = 
+| also_sold_as = Galaxy M08<br>Galaxy F08
+| manufacturer = [[Samsung Electronics]]
+| brand = [[Samsung]]
+| colors = 
+| series = [[Samsung Galaxy A series|Galaxy A series]]<br>[[Samsung Galaxy M series|Galaxy M series]]<br>[[Samsung Galaxy F series|Galaxy F series]]
+| model_number = 
+| family = [[Samsung Galaxy]]
+| networks = {{collapsible list
+|[[2G|2G bands]]: GSM 850 / 900 / 1800 / 1900
+|[[3G|3G bands]]: HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100
+|[[4G|4G bands (LTE)]]: 1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 40, 41, 66
+}}
+| released = '''A08:''' {{Start date and age|2026|9|15}}<br>'''M08 and F08:''' {{Start date and age|2026|10|1}}
+| available = 
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| predecessor = [[Samsung Galaxy A07|Samsung Galaxy A07/A07 5G]]
+| successor = 
+| related = [[Samsung Galaxy A18]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = 
+| weight = 
+| os = '''Original''': [[Android 17]] with [[One UI|One UI 9.0]]
+| soc = [[MediaTek]]
+| cpu = 
+| gpu = 
+| modem = 
+| memory = 4, 6, 8&nbsp;GB
+| storage = 64, 128, 256&nbsp;GB
+| memory_card = Yes, up to 2 TB
+| sim = Dual [[nano-SIM]]
+| battery = '''LTE models:''' 6000&nbsp;[[mAh]]
+| charging = 25W Super Fast Charging
+| input = *[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 2.0]]
+*[[Fingerprint scanner]] (side-mounted)
+*[[Accelerometer]]
+*[[Proximity sensor]]
+| display = 
+| rear_camera = {{ubl
+|'''Dual-Camera Setup'''
+|'''Primary:''' [[Samsung]] ISOCELL (S5K)JN1; 50 MP, f/1.8, 26mm, 1/2.76", 0.64μm, PDAF
+|'''Depth:''' GalaxyCore GC02M1B; 2 MP, f/2.4, 1/5.0", 1.75μm<br>'''Camera features:''' LED flash<br>'''Video recording:''' [[1080p]]@30/60fps
+}}
+| front_camera = GalaxyCore GC08A8; 8 MP, f/2.0, 26mm (wide), 1/4.0", 1.12μm<br>'''Video recording:''' [[1080p]]@30fps
+| sound = Loudspeaker, 3.5 mm auxiliary (headphone jack)
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.3, A2DP, LE
+| water_resistance = [[IP64]] dust protected and water resistant (water splashes)
+| other = 
+| status = 
+| sar = 
+| hac = 
+| test_mode = 
+| made_in = 
+| website = [https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdmea/ UAE Website]
+| subtitle = 
+| codename = 
+| references = <ref>{{Cite web |url=https://www.gsmarena.com/samsung_galaxy_a08-14938.php |access-date=2026-09-15 |website=www.gsmarena.com |title= Samsung Galaxy A08 4G }}</ref>
+}}
+
+The '''Samsung Galaxy A08''' is an entry-level [[Android (operating system)|Android]]-based [[smartphone]] manufactured, developed and marketed by [[Samsung Electronics]], as part of the [[Samsung Galaxy A series|Galaxy A series]]. The LTE variant of the A08 was announced and released on September 15, 2026.<ref>{{Cite web |last=Vlad |title=Samsung quietly makes the Galaxy A08 official with a bigger battery |url=https://www.gsmarena.com/samsung_quietly_makes_the_galaxy_a08_official_with_a_bigger_battery-news-74614.php |access-date=2026-09-16 |website=GSMArena.com |language=en-US}}</ref> 
+
+There were rebranded versions of the device: the '''Galaxy M08 and Galaxy F08''' were both announced on October 1, 2026.<ref>{{Cite web |url=https://en.smartphones24.org/news/807000-samsung-galaxy-m08-galaxy-f08 |title=Samsung Galaxy M08 and Galaxy F08 unveiled with MediaTek Helio G99+ chips |publisher=Smartphones24 |date=October 1, 2026 |access-date=October 2, 2026}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The build has a glass front, plastic back, and plastic frame and is the first A0x series device to have a IP64 certification (an upgrade from IP54 on [[Samsung Galaxy A07|its predecessor]]).<ref name=":2" />
+{| class="wikitable"
+! scope="col" |Galaxy A08 LTE
+|-
+|{{ubl|{{Color icon|#041E42|}} Dark Blue|{{Color icon|#477A7B|}} Green|{{Color icon|#CBD3EA|}} Silver}}
+|}
+
+=== Hardware ===
+The device is equipped with GSM, HSPA, LTE, Wi-Fi 802.11 a/b/g/n/ac dual-band, Wi-Fi Direct, Bluetooth 5.3 with A2DP and LE. It has support for FM Radio. It has a USB Type-C 2.0 port and a 3.5mm jack.<ref name=":1">{{Cite web |last=Lucic |first=Kristijan |date=2026-09-14 |title=Samsung Galaxy A08 Just Went Official Without a Formal Announcement — Here's What It Offers |url=https://www.androidheadlines.com/2026/09/samsung-galaxy-a08-just-went-official-without-a-formal-announcement-heres-what-it-offers.html |access-date=2026-09-14 |website=Android Headlines |language=en-US}}</ref><ref name=":2">{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-09-15 |title=Galaxy A08 goes official with a bigger battery than Galaxy A07 |url=https://www.sammobile.com/news/galaxy-a08-launched-bigger-battery-ip-rating/ |access-date=2026-09-15 |website=SamMobile |language=en-US}}</ref>
+
+==== Display ====
+Like [[Samsung Galaxy A07|its predecessor]], the LTE variant has a 6.7-inch 90 Hz touchscreen, with PLS LCD, Infinity-U, and HD+ (1600 x 720 pixels) resolution.<ref name=":3">{{Cite web |last=Baloch |first=Huzefa |date=2026-09-13 |title=Samsung officially reveals 6,000mAh phone with LPDDR5X memory and 3.5mm headphone jack |url=https://www.notebookcheck.net/Samsung-officially-reveals-6-000mAh-phone-with-LPDDR5X-memory-and-3-5mm-headphone-jack.1397805.0.html |access-date=2026-09-18 |website=Notebookcheck |language=en}}</ref>
+
+==== Battery ====
+The LTE variant has a 6000 [[mAh]] battery (an upgrade from the 5000 mAh found on its predecessor) and supports 25W Super fast charging.<ref>{{Cite web |last=Pier |first=Sebastian |date=2026-09-17 |title=This brand-new ~$240 Samsung phone packs three things that even the Galaxy S27 Ultra won't |url=https://www.phonearena.com/news/this-brand-new-samsung-phone-packs-three-things-that-even-the-galaxy-s27-ultra-wont_id183412 |access-date=2026-09-18 |website=PhoneArena |language=en-US}}</ref>
+
+==== Performance ====
+The A08 and its counterparts use the [[MediaTek]] Helio G99+ processor, which is a modified variant of the MediaTek Helio G99 (used on [[Samsung Galaxy A07|its predecessors]]).<ref>{{Cite web |last=Regmi |first=Rajesh |date=2026-09-16 |title=Samsung announces new Galaxy budget phone with Helio G99 chipset |url=https://www.gizmochina.com/2026/09/16/samsung-galaxy-a08-launched-specs-price/ |access-date=2026-09-18 |website=Gizmochina |language=en-US}}</ref><ref>{{Cite web |date=2026-09-25 |title=Samsung Galaxy A08 Lands In Malaysia With Helio G99+ SoC, 6,000mAh Battery |url=https://www.lowyat.net/2026/405441/samsung-galaxy-a08-lands-in-malaysia/ |access-date=2026-09-28 |website=Lowyat.NET |language=en-US}}</ref>
+
+Also the same as its predecessor, it features 64 GB, 128 GB, and 256 GB internal storage options (with support for microSD cards), while RAM options are in 4 GB, 6 GB, or 8 GB.<ref>{{Cite web |date=2026-09-15 |title=This global Android bestseller gets a successor with a bigger battery |url=https://www.androidauthority.com/samsung-galaxy-a08-4g-3711381/ |access-date=2026-09-18 |website=Android Authority |language=en}}</ref>
+
+==== Camera ====
+The rear camera uses the same dual camera setup from its predecessor: 50 MP main camera and 2 MP depth camera. The front camera uses a 8 MP single camera, capable of recording up to 1080p at 30 fps.<ref name=":1" /><ref name=":2" />
+
+=== Software ===
+The LTE variants come with the [[Android 17]] and [[One UI 9]] pre-installed. The variants are set to receive 6 Android OS upgrades and 6 years of security updates (with support ending in October 2032).<ref name=":3" /><ref name="Icogo1">{{Cite web |last=Icogo |first=Peter Jan |date=2026-10-28 |title=Samsung Galaxy A08 now official in [the Philippines] |url=https://www.gizguide.com/2026/10/samsung-galaxy-a08-now-official-in-ph.html |access-date=2026-10-28 |website=GIZGUIDE |quote=Samsung also promises six years of OS upgrades and security updates through October 2032.}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A08 LTE'''
+|[[Android 17]]<br><small>(One UI 9.0)</small>
+|
+|
+|
+|
+|
+|
+|October 2032<ref name="Icogo1" />
+|}
+
+== References ==
+{{reflist}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+
+[[Category:Samsung Galaxy A series|A08]]
+[[Category:Mobile phones introduced in 2026]]

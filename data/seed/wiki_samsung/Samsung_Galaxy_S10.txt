@@ -1,0 +1,233 @@
+{{short description|2019 flagship smartphones by Samsung Electronics}}
+{{Distinguish|Samsung Galaxy Tab S10}}
+{{Infobox mobile phone
+| name = Samsung Galaxy S10 series
+| codename = Beyond0 (S10e)<br>Beyond1 (S10)<br>Beyond2 (S10+)<br>BeyondX (S10 5G)
+| logo = [[File:Samsung Galaxy S10 logo.svg|frameless|class=skin-invert]]
+| image = File:Samsung S10 Phone.png
+| alt = Samsung Galaxy S10+
+| caption = Samsung Galaxy S10 and Samsung Galaxy S10+
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| type = '''S10 and S10e:''' [[Smartphone]]<br>'''S10+, S10 5G and S10 Lite:''' [[Phablet]]<ref>{{cite web|url=https://www.androidauthority.com/best-phablets-2-821601/|title=The best phablets of 2019: Super-size your displays with these big phones|publisher= Android Authority|date=3 November 2019}}</ref>
+| series = [[Samsung Galaxy S series|Galaxy S]]
+| family = [[Samsung Galaxy]]
+| networks = [[2G]] / [[3G]] / [[4G]] / [[LTE (telecommunication)|4G LTE]]<br>'''S10 5G:''' [[5G NR]]
+| model_number = {{Ubl
+|'''International models:'''<br>SM-G973x (S10)<br>SM-G970x (S10e)<br>SM-G975x (S10+)<br>SM-G977x (S10 5G)<br>SM-G770x (S10 Lite)<br>(Last letter varies by carrier and international models.)
+|'''Japanese models:'''<br>SCV41 ([[Au (mobile phone company)|au]], S10)<br>SC-03L ([[NTT Docomo]], S10)<br>SM-G973C ([[Rakuten]] Mobile, S10)<br>SCV42 (au, S10+)<br>SC-04L (NTT Docomo, S10+)<br>SC-05L (NTT Docomo, S10+ Olympic Games Edition)
+}}
+| announced = <!--'''S10, S10e, S10+ and S10 5G:''' {{Start date and age|df=yes|2019|02|20}}<br>'''S10 Lite:''' {{Start date and age|df=yes|2020|01|03}}-->
+| released = '''S10, S10e, S10+ and S10 5G:''' {{Start date and age|df=yes|2019|03|08}}<br>'''S10 Lite:''' {{Start date and age|df=yes|2020|01|20}}
+| available = South Korea: {{dts|format=dmy|2019|02|20}}<br>United States & Australia: {{dts|format=dmy|2019|03|06}}<br>Global: {{dts|format=dmy|2019|03|08}}
+| discontinued = '''S10, S10e, S10+ and S10 5G:''' {{End date and age|df=yes|2020|03|06}}<br>'''S10 Lite:''' {{End date and age|df=yes|2020|10|02}}
+| units_sold = 
+| predecessor = [[Samsung Galaxy S9]]<br>[[Samsung Galaxy A90 5G]] (for S10 Lite)<br>[[Samsung Galaxy S5|Samsung Galaxy S5 Neo]] (for S10e or S10 Lite)
+| successor = [[Samsung Galaxy S20]]<br>'''S20''' (direct for S10 & S10e/indirect for S10 5G)<br>'''S20+''' (direct for S10+/indirect for S10 5G)<br>'''S20 Ultra''' (direct for S10 5G)<br>'''S20 FE''' (for S10e or S10 Lite)
+| related = [[Samsung Galaxy Note 10]]<br>[[Samsung Galaxy Fold]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''S10:''' {{convert|149.9|xx|70.4|xx|7.8|mm|in|abbr=on}}<br>'''S10e:''' {{convert|142.2|xx|69.9|xx|7.9|mm|in|abbr=on}}<br>'''S10+:''' {{convert|157.6|xx|74.1|xx|7.8|mm|in|abbr=on}}<br>'''S10 5G:''' {{convert|162.6|xx|77.1|xx|7.9|mm|in|abbr=on}}<br>'''S10 Lite:''' {{convert|162.5|xx|75.6|xx|8.1|mm|in|abbr=on}}
+| weight = '''S10:''' {{convert|157|g|oz|abbr=on}}<br>'''S10e:''' {{convert|150|g|oz|abbr=on}}<br>'''S10+:''' {{convert|175|g|oz|abbr=on}}, {{convert|198|g|oz|abbr=on}} with ceramic color<br>'''S10 5G:''' {{convert|198|g|oz|abbr=on}}<br>'''S10 Lite:''' {{convert|186|g|oz|abbr=on}}
+| os = '''S10, S10e, S10+ and S10 5G:'''<br>'''Original:''' [[Android Pie]] with [[One UI]] 1.1<br>'''Current:''' [[Android 12]] with One UI 4.1<br>'''S10 Lite:'''<br>'''Original:''' [[Android 10]] with One UI 2.0<br>'''Current:''' [[Android 13]] with One UI 5.1<ref>{{cite news|last1=Romero|first1=Andrew|title=Samsung brings Android 13 to Galaxy 10 Lite, more device|url=https://9to5google.com/2022/11/29/samsung-expands-its-android-13-update-to-galaxy-s10-lite-and-a-few-other-devices/|access-date=2 August 2025|date=29 November 2022|website=9to5Google}}</ref>
+| soc = '''Worldwide (except S10 Lite):''' [[Exynos|Samsung Exynos]] 9 Series 9820<br>'''U.S., Canada, Hong Kong, China, Japan, Latin America (except Brazil), and S10 Lite:''' [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 855 and 855+ (2019)|Snapdragon 855]]
+| cpu = '''Exynos:''' Octa-core (2{{nnbsp}}×{{nnbsp}}2.73&nbsp;GHz Mongoose-M4, 2{{nnbsp}}×{{nnbsp}}2.31&nbsp;GHz Cortex-A75 and 4{{nnbsp}}×{{nnbsp}}1.95&nbsp;GHz Cortex-A55)<br>'''[[Qualcomm Snapdragon|Snapdragon]]:''' Octa-core (1{{nnbsp}}×{{nnbsp}}2.84&nbsp;GHz, 3{{nnbsp}}×{{nnbsp}}2.42&nbsp;GHz and 4{{nnbsp}}×{{nnbsp}}1.8&nbsp;GHz [[Kryo]] 485)
+| gpu = '''Exynos:''' Mali-G76 MP12<br>'''Snapdragon:''' [[Adreno]] 640
+| memory = LPDDR4X-4266 [[Random Access Memory|RAM]]<br>'''S10 and S10 5G:''' 8&nbsp;GB<br>'''S10e:''' 6 or 8&nbsp;GB<br>'''S10+:''' 8 or 12&nbsp;GB<br>'''S10 Lite:''' 6 or 8&nbsp;GB
+| storage = '''S10:''' UFS 128, 256, 512 or 1024 GB<br>'''S10e:''' UFS 128 or 256 GB<br>'''S10+:''' UFS 128, 256, 512 or 1TB<br>'''S10 5G:''' UFS 256, 512 or 1TB<br>'''S10 Lite:''' UFS 128 or 512 GB
+| memory_card = '''S10e, S10, S10+ and S10 Lite:''' [[microSD]], up to 1 TB<br>'''S10 5G:''' none
+| sim = [[nanoSIM]]<br>Single SIM or Hybrid [[Dual SIM]] in dual stand-by
+| battery = '''S10:''' {{val|3400|u=mAh}}<br>'''S10e:'''  {{val|3100|u=mAh}}<br>'''S10+:''' {{val|4100|u=mAh}}<br>'''S10 5G:''' {{val|4500|u=mAh}}<br>'''S10 Lite:''' {{val|4500|u=mAh}}<ref name="S10Lite-5G-e"/>
+| charging = 10W+ [[Qi (standard)|Qi]] wireless charging<ref>{{cite web|title=Specifications {{!}} Samsung Galaxy S10e, S10 & S10+ – The Official Samsung Galaxy Site|url=https://www.samsung.com/global/galaxy/galaxy-s10/specs/|date=16 March 2022|archive-url=https://web.archive.org/web/20220316195223/https://www.samsung.com/global/galaxy/galaxy-s10/specs/|archive-date=16 March 2022|language=en-GB}}</ref><br>USB PD: Qualcomm QC 2.0 Type C<br>15W (S10, S10e and S10+)<br>25W (PPS), 15W (non-PPS) (S10 5G and S10 Lite)
+| input = {{plainlist|
+*[[Accelerometer]]
+*[[Barometer]]
+*[[Capacitive touchscreen]]
+*[[Fingerprint scanner]]
+*[[Magnetometer]]
+*[[Gyroscope]]
+*[[Hall sensor]]
+*[[Pressure sensor]]
+*[[Proximity sensor]]
+*[[Satellite navigation]] ([[GPS]] / [[GLONASS]] / [[BeiDou Navigation Satellite System|BeiDou]] / [[Galileo (satellite navigation)|Galileo]])
+*[[Heart rate]] and blood pressure sensor (except S10e and S10 5G)
+*RGB light sensor
+*Power button
+*Volume rocker
+*[[Bixby (voice assistant)|Bixby]] key
+}} (except S10 Lite)
+| display = {{ubl
+|'''All models except S10e and S10 Lite:'''
+3040×1440 [[1440p]] Dynamic AMOLED capacitive touchscreen [[Gorilla Glass]] 6 HDR10+ Infinity-O display<br>([[PenTile matrix family#PenTile RGBG|Diamond PenTile]])
+|'''S10:'''  6.1 in (155.1 mm) ({{val|550|u=ppi}})<br>'''S10e:''' 2280×1080 [[1080p]] Dynamic AMOLED capacitive touchscreen Gorilla Glass 5 HDR10+ Infinity-O display | 5.8 in (146.1 mm) ({{val|438|u=ppi}})<br>'''S10+:''' 6.4 in (163.5 mm) ({{val|522|u=ppi}})<br>'''S10 5G:''' 6.7 in (169.2 mm) ({{val|505|u=ppi}})<br>'''S10 Lite:''' 2400×1080 1080p Super AMOLED Plus capacitive touchscreen Gorilla Glass 3+ HDR10+ Infinity-O display | 6.7 in (169.5 mm) ({{val|394|u=ppi}})
+}}
+| rear_camera = {{Ubl
+|'''S10e:''' 12 MP, f/1.5-2.4, 26&nbsp;mm (wide), 1/2.55", 1.4&nbsp;μm, Dual Pixel PDAF, OIS + 16 MP, f/2.2, 12&nbsp;mm (ultrawide), 1/3.1", 1.0&nbsp;μm, Super Steady video
+|'''S10 and S10+:''' 12 MP, f/2.4, 52&nbsp;mm (telephoto), 1/3.6", 1.0&nbsp;μm, AF, OIS, 2x optical zoom + 12 MP, f/1.5-2.4, 26&nbsp;mm (wide), 1/2.55", 1.4&nbsp;μm, Dual Pixel PDAF, OIS + 16 MP, f/2.2, 12&nbsp;mm (ultrawide), 1/3.1", 1.0&nbsp;μm, Super Steady video
+|'''S10 5G:''' 12 MP, f/2.4, 52&nbsp;mm (telephoto), 1/3.6", 1.0&nbsp;μm, AF, OIS, 2x optical zoom + 12 MP, f/1.8, 26&nbsp;mm (wide), 1/1.76", 1.8&nbsp;μm, Dual Pixel PDAF, OIS + 16 MP, f/2.2, 12&nbsp;mm (ultrawide), 1/3.1", 1.0&nbsp;μm, Super Steady video + 0.3 MP, ToF 3D (Depth Camera)
+|'''S10 Lite:''' 48 MP, f/2.0, 26&nbsp;mm (wide), 1/2.0", 0.8&nbsp;μm, PDAF, Super Steady OIS + 12 MP, f/2.2, 12&nbsp;mm (ultrawide) + 5 MP, f/2.4 (macro)
+}}
+| front_camera = '''S10 and S10e:''' 10 MP, f/1.9, 26&nbsp;mm (wide), 1/3", 1.22&nbsp;μm, Dual Pixel PDAF<br>'''S10+:''' 10 MP, f/1.9, 26&nbsp;mm (wide), 1/3", 1.22&nbsp;μm, Dual Pixel PDAF + 8 MP, f/2.2, 22&nbsp;mm (wide), 1/4", 1.12&nbsp;μm, depth sensor<br>'''S10 5G:''' 10 MP, f/1.9, 26&nbsp;mm (wide), 1/3", 1.22&nbsp;μm, Dual Pixel PDAF + [[Time-of-flight camera|ToF]] 3D Depth Camera<br>'''S10 Lite:''' 32 MP, f/2.2, 25&nbsp;mm (wide), 1/2.8", 0.8&nbsp;μm
+| sound = [[Dolby Atmos]] stereo speakers tuned by [[AKG (company)|AKG]] (except S10 Lite)
+| connectivity = [[Bluetooth#Bluetooth 5|Bluetooth 5.0]]<br>[[Wi-Fi]] a/b/g/n/ac/ax<br>[[USB-C]]<br>[[Phone connector (audio)|3.5mm headphone jack]] (except S10 Lite)
+| sar = {{Ubl
+|'''S10:''' Head/Body = 0.48/1.59<ref>{{cite web |url=https://www.samsung.com/sar/sarMain?site_cd=&prd_mdl_name=SM-G973F&selNatCd=GB&languageCode=EN |title=Samsung Galaxy S10 SAR information |publisher=Samsung |access-date=1 March 2019 |archive-date=2 March 2019 |archive-url=https://web.archive.org/web/20190302090535/https://www.samsung.com/sar/sarMain?site_cd=&prd_mdl_name=SM-G973F&selNatCd=GB&languageCode=EN |url-status=live }}</ref>
+|'''S10e:''' Head/Body = 0.58/1.58<ref>{{cite web|url=https://www.samsung.com/sar/sarMain?site_cd=&prd_mdl_name=SM-G970F&selNatCd=GB&languageCode=EN|title=Samsung Galaxy S10e SAR information|publisher=Samsung|language=en-GB|access-date=1 March 2019|archive-date=2 March 2019|archive-url=https://web.archive.org/web/20190302024804/https://www.samsung.com/sar/sarMain?site_cd=&prd_mdl_name=SM-G970F&selNatCd=GB&languageCode=EN|url-status=live}}</ref>
+|'''S10+:''' Head/Body = 0.52/1.58<ref>{{cite web|url=https://www.samsung.com/sar/sarMain?site_cd=&prd_mdl_name=SM-G975F&selNatCd=GB&languageCode=EN|title=Samsung Galaxy S10+ SAR information|publisher=Samsung|language=en-GB|access-date=1 March 2019|archive-date=2 March 2019|archive-url=https://web.archive.org/web/20190302090538/https://www.samsung.com/sar/sarMain?site_cd=&prd_mdl_name=SM-G975F&selNatCd=GB&languageCode=EN|url-status=live}}</ref><ref>{{cite web|url=https://informamoz.site/samsung-galaxy-s10-s10e-comeca-a-receber-atualizacao-do-android-11-na-india/|title=Samsung Galaxy S10, S10e começa a receber atualização do Android 11 na Índia|publisher=Informamoz|access-date=24 January 2021|archive-date=24 January 2021|archive-url=https://web.archive.org/web/20210124140327/https://informamoz.site/samsung-galaxy-s10-s10e-comeca-a-receber-atualizacao-do-android-11-na-india/|url-status=dead}}</ref>
+}}
+| hac = M3/T3
+| website = {{cite web|title=Samsung Galaxy S10e, S10 & S10+ Features & Highlights {{!}} Samsung US|url=https://www.samsung.com/us/mobile/galaxy-s10/b2bapp/|website=Samsung Electronics America}}
+| water_resistance = '''S10, S10e, S10+ and S10 5G''': [[IP68]], up to {{convert|1.5|m|ft|abbr=on}} for 30 minutes (except S10 Lite)
+}}
+The '''Samsung Galaxy S10''' is a series of [[Android (operating system)|Android]]-based [[smartphone]]s manufactured, developed, designed and marketed by [[Samsung Electronics]] as part of its flagship [[Samsung Galaxy S series|Galaxy S series]] mainly in [[4G]] LTE versions with a [[5G]]-compatible version also available.<ref>{{Cite news|last=Peter|title=Flashback: a look back at the first 5G smartphone|url=https://www.gsmarena.com/flashback_a_look_back_at_the_first_5g_smartphone-news-51105.php |archive-url=https://web.archive.org/web/20250629103215/https://www.gsmarena.com/flashback_a_look_back_at_the_first_5g_smartphone-news-51105.php|archive-date=2025-06-29|access-date=2026-04-20|work=GSMArena.com|language=en-US}}</ref> For this iteration, five different models were released (a first in the Galaxy S series): the '''Galaxy S10e''', '''Galaxy S10''', '''Galaxy S10+''', and the '''Galaxy S10 5G''' were all announced on 20 February 2019 (during the [[Galaxy Unpacked]] press event alongside the [[Samsung Galaxy Fold|Galaxy Fold]], the [[Samsung Galaxy Watch Active|Galaxy Watch Active]], the [[Samsung Galaxy Fit (smartwatch)|Galaxy Fit/Fit e]] and the [[Samsung Galaxy Buds|Galaxy Buds]]),<ref>{{Cite web |last=Peter |date=2019-02-20 |title=Samsung Galaxy S10e, S10 and S10+ arrive with world's first HDR10+ screens, ultrasonic FP readers |url=https://www.gsmarena.com/samsung_galaxy_s10_trio_brings_worlds_first_hdr10_displays_ultrasonic_fp_readers-news-35607.php |access-date=2026-08-30 |website=GSMArena.com |language=en-US}}</ref> and made available to most countries in the following month;<ref name="verge-s10unveil">{{Cite web|url=https://www.theverge.com/2019/2/20/18232248/samsung-galaxy-s10-plus-camera-price-release-date-features-size-photos-hands-on-video|title=Samsung officially announces the Galaxy S10 and S10 Plus, starting at $899|last=Seifert|first=Dan|date=20 February 2019|website=The Verge|access-date=2019-02-20|archive-date=24 February 2019|archive-url=https://web.archive.org/web/20190224085039/https://www.theverge.com/2019/2/20/18232248/samsung-galaxy-s10-plus-camera-price-release-date-features-size-photos-hands-on-video|url-status=live}}</ref> a mid-range variant, the '''Galaxy S10 Lite''', was announced on 3 January 2020, alongside the [[Samsung Galaxy Note 10|Galaxy Note 10 Lite]].<ref>{{Cite web |last=Bonifacic |first=Igor |date=2020-01-03 |title=The Galaxy S10 and Note 10 Lite are cheaper takes on Samsung's flagships |url=https://www.engadget.com/2020-01-03-samsung-galaxy-s10-lite-note-10-lite-annoucement.html |access-date=2026-08-30 |website=Engadget |language=en-US}}</ref>
+
+The Galaxy S10 models were the first in the Galaxy S series with a punch-hole display and an under-screen [[fingerprint scanner]], and the last with a [[3.5mm headphone jack]] (except the S10 Lite) and a physical [[Bixby (software)|Bixby]] button (except the S10 Lite), as well as the last without a [[120 Hz]] display.
+
+On 6 March 2020, Samsung launched the successors to the S10e & S10 & S10+, the [[Samsung Galaxy S20|Galaxy S20 & S20+]].<ref>{{Cite web|url=https://www.cnbc.com/2020/02/11/samsung-galaxy-s20-galaxy-s20-galaxy-s20-ultra-5g-announced-price-release-date.html|title=Samsung just announced its new 5G Galaxy S20 Android phones|date=11 February 2020|access-date=2021-10-13|website=CNBC|last=Haselton|first=Todd|archive-date=28 October 2021|archive-url=https://web.archive.org/web/20211028170641/https://www.cnbc.com/2020/02/11/samsung-galaxy-s20-galaxy-s20-galaxy-s20-ultra-5g-announced-price-release-date.html|url-status=live}}</ref> The Galaxy S10 5G has been succeeded indirectly by the Galaxy S20 & S20+ and directly by the Galaxy S20 Ultra, which also came in a 4G LTE-only model sold in select regions. The S10e and S10 Lite were later succeeded by the Galaxy S20 FE.
+
+==Specifications==
+===Hardware===
+====Chipsets====
+Like the predecessors, chipsets used for the devices (except for the S10 Lite) vary by country.<ref>{{Cite web |last=Zarkov |first=Georgi |date=2026-08-30 |title=The new Samsung Galaxy S10, S10+, S10e, S10 5G smartphones are official, here's everything you need to know! |url=https://www.phonearena.com/news/Samsung-Galaxy-S10-official-announcement_id113849 |access-date=2026-08-31 |website=PhoneArena |language=en-US}}</ref> International models of the S10 use the [[Exynos#Exynos 9800 series (2018/19)|Exynos 9820]] system-on-chip, while the U.S., Canadian, and Chinese models use the [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 855 and 855+ (2019)|855]].<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s10-9536.php|title=Samsung Galaxy S10 specifications|publisher=GSMArena|access-date=2019-02-21|archive-date=16 May 2021|archive-url=https://web.archive.org/web/20210516213136/https://www.gsmarena.com/samsung_galaxy_s10-9536.php|url-status=live}}</ref><ref>{{cite web|url=https://www.anandtech.com/show/13960/samsung-announces-the-galaxy-s10-10th-anniversary-trio|archive-url=https://web.archive.org/web/20190221022127/https://www.anandtech.com/show/13960/samsung-announces-the-galaxy-s10-10th-anniversary-trio|url-status=dead|archive-date=21 February 2019|title=Samsung Announces The Galaxy S10: 10th Anniversary Trio|last=Frumusanu|first=Andrei|date=20 February 2019|website=AnandTech|access-date=2019-02-20}}</ref><ref>{{Cite web|url=https://www.techradar.com/reviews/samsung-galaxy-s10|title=Hands on: Samsung Galaxy S10 review|last1=Swider|first1=Matt|last2=McCann|first2=John|date=3 April 2019|website=TechRadar|language=en|access-date=2019-04-07|archive-date=26 February 2019|archive-url=https://web.archive.org/web/20190226124124/https://www.techradar.com/reviews/samsung-galaxy-s10|url-status=live}}</ref>
+
+The Galaxy S10 Lite, meanwhile, uses the Qualcomm Snapdragon 855 worldwide, which is also used on select models of the first four S10 devices.<ref>{{Cite web |last=Mohan |first=Babu |date=2020-01-23 |title=Galaxy S10 Lite with Snapdragon 855, 4500mAh battery launches in India for ₹39,999 ($561) |url=https://www.androidcentral.com/galaxy-s10-lite-snapdragon-855-4500mah-battery-launches-india-39999-561 |access-date=2026-08-31 |website=Android Central |language=en}}</ref>
+
+====Display====
+The S10 line have five models with various display specifications which include Dynamic [[AMOLED]] displays (superAMOLED for S10 Lite) with [[HDR10+]] support and dynamic tone mapping technology.<ref>{{Cite web|url=https://www.engadget.com/2019/02/20/samsung-infinity-o-amoled-dynamic-oled/|title=The Galaxy S10 features Samsung's first dynamic AMOLED screen|last=Wollman|first=Dana|date=20 February 2019|website=Engadget|language=en|access-date=2019-02-21|archive-date=21 February 2019|archive-url=https://web.archive.org/web/20190221144516/https://www.engadget.com/2019/02/20/samsung-infinity-o-amoled-dynamic-oled/|url-status=live}}</ref> For the first time in the Galaxy S series, all S10 models began using a punch-hole display (branded as Infinity-O) instead of using a traditional notch.<ref>{{Cite web |last=Cipriani |first=Jason |date=2019-02-21 |title=Galaxy S10's Infinity-O display really is special. Here's why |url=https://www.zdnet.com/article/galaxy-s10s-infinity-o-display-really-is-special-heres-why/ |access-date=2026-08-31 |website=ZDNET |language=en}}</ref> 
+
+The S10, S10+, and S10 5G have a curved screen on its sides that slope over the horizontal edges of the device,<ref>{{Cite web |last=Nguyen |first=Hubert |last2= |first2= |date=2019-02-20 |title=Samsung Galaxy S10e, S10, S10+ and S10 5G Differences |url=https://www.ubergizmo.com/articles/galaxy-s10e-s10-s10-s10-5g-differences/ |access-date=2026-08-31 |website=Ubergizmo |language=en}}</ref> while the S10e and S10 Lite have a flat display.<ref>{{Cite web |date=2019-02-20 |title=Samsung Galaxy S10, S10 Plus, S10e, and S10 5G are here! |url=https://www.androidauthority.com/samsung-galaxy-s10-plus-879600/ |access-date=2026-08-31 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Segan |first=Sascha |date=2020-01-03 |title=Samsung Adds Low-Cost Note 10 Lite, S10 Lite to Galaxy Lineup |url=https://www.pcmag.com/news/samsung-adds-low-cost-note-10-lite-s10-lite-to-galaxy-lineup |access-date=2026-08-31 |website=PCMAG |language=en}}</ref> This iteration also mark the first time to have an on-screen fingerprint reader (ultrasonic for the S10, S10+, and S10 5G,<ref name="verge-s10unveil" /> while optical for the S10 Lite<ref>{{Cite web |last=Tim |date=2020-01-03 |title=Samsung Galaxy S10 Lite, Note 10 Lite Official: Here are All the Details You Need |url=https://www.droid-life.com/2020/01/03/samsung-galaxy-s10-lite-note-10-lite-official-here-are-all-the-details-you-need/ |access-date=2026-08-31 |language=en-US}}</ref>).<ref>{{Cite web |last=Scrivens |first=Scott |date=2019-02-21 |title=Why Samsung using ultrasonic tech for the Galaxy S10's in-screen fingerprint scanner matters |url=https://www.androidpolice.com/2019/02/21/why-samsung-using-ultrasonic-tech-for-the-galaxy-s10s-in-screen-fingerprint-scanner-matters/ |access-date=2026-08-31 |website=Android Police |language=en}}</ref> The S10e continues to have a physical fingerprint reader (embedded on the power button).<ref name=":1">{{Cite web |last=Savov |first=Vlad |date=2019-02-20 |title=The Galaxy S10’s ultrasonic fingerprint reader is amazing |url=https://www.theverge.com/2019/2/20/18232113/samsung-galaxy-s10-plus-fingerprint-sensor-screen-reader-ultrasonic-protector |access-date=2026-08-31 |website=The Verge |language=en-US}}</ref>
+
+The ultrasonic fingerprint readers outperform optical in-screen models but aren't compatible with all screen protectors.<ref name=":1" /> Due to this, the phones ship with a pre-installed plastic screen protector.<ref>{{Cite web|url=https://www.theverge.com/2019/2/28/18244693/samsung-galaxy-s10-free-screen-protector|title=Samsung will include preinstalled screen protector on Galaxy S10 and S10 Plus|last=Welch|first=Chris|date=28 February 2019|website=The Verge|access-date=2019-03-26|archive-date=26 March 2019|archive-url=https://web.archive.org/web/20190326173203/https://www.theverge.com/2019/2/28/18244693/samsung-galaxy-s10-free-screen-protector|url-status=live}}</ref>
+{| class="wikitable" style="text-align:center"
+!Spec
+!Galaxy S10 Lite
+!Galaxy S10e
+!Galaxy S10
+!Galaxy S10+
+!Galaxy S10 5G
+|-
+!Display size
+|{{convert|6.7|in|0|abbr=on}}
+|{{convert|5.8|in|0|abbr=on}}
+|{{convert|6.1|in|0|abbr=on}}
+|{{convert|6.4|in|0|abbr=on}}
+|{{convert|6.7|in|0|abbr=on}}
+|-
+!Resolution
+|2400×1080
+|2280×1080
+| colspan="3" |3040×1440
+|-
+!Density
+|~394 ppi
+|~438 ppi
+|~550 ppi
+|~522 ppi
+|~502 ppi
+|-
+!Aspect ratio
+|20:9
+| colspan="4" |19:9
+|-
+!Panel
+|superAMOLED, HDR10+
+| colspan="4" |Dynamic AMOLED, HDR10+
+|-
+!Cover glass
+|[[Gorilla Glass|Corning Gorilla Glass]] 3+
+|Corning Gorilla Glass 5
+| colspan="3" |Corning Gorilla Glass 6
+|-
+!{{Reference column heading}}
+| colspan="5" |<ref>{{Cite web |last= |first= |title=Galaxy S10 |url=https://www.samsungmobilepress.com/media-assets/galaxy_s10/specs |access-date=2026-08-31 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S10+ |url=https://www.samsungmobilepress.com/media-assets/galaxy_s10_plus/specs |access-date=2026-08-31 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S10 5G |url=https://www.samsungmobilepress.com/media-assets/galaxy_s10_5g/specs |access-date=2026-08-31 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S10e |url=https://www.samsungmobilepress.com/media-assets/galaxy_s10e/specs |access-date=2026-08-31 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S10 Lite |url=https://www.samsungmobilepress.com/media-assets/galaxy_s10_lite/specs |access-date=2026-08-31 |website=Samsung Mobile Press |language=en}}</ref>
+|}
+
+====Cameras====
+The S10 features a 3-lens rear-facing camera setup; it retains the dual-aperture 12 MP and 12 MP telephoto lenses of the Galaxy S9+, but now uses a camera module introduced on the [[Samsung Galaxy Note 9|Note 9]] and also adds a 16 MP ultra-wide angle lens. The front-facing camera on the S10+ is accompanied by a second RGB depth sensor, which Samsung states helps improve the quality of photo effects and [[augmented reality]] image filters. 
+
+Both devices support rear-facing [[4K resolution|4K (2160p)]] video recording at 60 frames per second. The front camera records in 2160p as well, at 30 frames per second, raising the front-facing video resolution from the 1440p that had been in place since the [[Samsung Galaxy Note 4|Note 4]] (2014) and [[Samsung Galaxy S6|S6]] (2015).<ref>{{cite web |url=https://uk.pcmag.com/smartphones/119969/samsung-galaxy-s10 |title=Samsung Galaxy S10+ Review - Review 2019 |website=PCMag UK |author=Sascha Segan |date=2019-03-06 |access-date=2026-09-25 |quote=The rear camera can record 4K video at 60 frames per second; the front camera can do it at 30. }}</ref> The rear-facing camera supports [[HDR10+]] video capture for the first time on the [[Samsung Galaxy S series|S series]].<ref>{{cite web |url=https://www.samsung.com/sg/support/mobile-devices/hdr10-video-recording-on-s10-series/ |website=Samsung Singapore |title=HDR10+ Video Recording with Samsung S10 Series |access-date=2026-09-25 }}</ref><ref>{{cite web |url=https://www.gsmarena.com/samsung_galaxy_s10_plus-review-1901p8.php |title=Samsung Galaxy S10+ review: Video recording |date=2019-02-27 |access-date=2026-09-25 |website=GSM Arena |language=en }}</ref><!-- Front camera does not appear to support HDR10 Plus video capture. No mention on [https://www.dxomark.com/samsung-galaxy-s10-front-camera-review/ DxOMark] and prior sources. -->
+
+The camera software includes a new "Shot Suggestion" feature to assist users, "Artistic Live Filters", as well as the ability to post directly to [[Instagram]] posts and stories. The S10+ uses a double hole punch design for the front camera, while the S10 uses a single hole punch design. The Galaxy S10e and S10 make use of "advanced heat-pipe" cooling systems, but the more expensive Galaxy S10+ uses a vapor chamber cooling system.<ref>{{Cite web|url=https://www.engadget.com/2019/02/20/samsung-galaxy-s10-camera/|title=Samsung's Galaxy S10 goes wide with a third camera lens|last=Baldwin|first=Roberto|date=20 February 2019|website=Engadget|language=en|access-date=2019-02-21|archive-date=6 July 2019|archive-url=https://web.archive.org/web/20190706224246/https://www.engadget.com/2019/02/20/samsung-galaxy-s10-camera/|url-status=live}}</ref><ref>{{Cite web|url=https://www.theverge.com/circuitbreaker/2019/2/21/18234400/galaxy-s10-camera-vs-pixel-iphone-preview|title=The Galaxy S10 camera doesn't look like a big step forward|last=Byford|first=Sam|date=21 February 2019|website=The Verge|access-date=2019-02-21|archive-date=29 May 2023|archive-url=https://web.archive.org/web/20230529030229/https://www.theverge.com/circuitbreaker/2019/2/21/18234400/galaxy-s10-camera-vs-pixel-iphone-preview|url-status=live}}</ref><ref>{{Cite web|url=https://www.cnet.com/news/galaxy-s10-plus-camera-hands-on/|title=A closeup look at the Galaxy S10 Plus' five cameras|last=Hoyle|first=Andrew|website=CNET|language=en|access-date=2019-02-21|archive-date=7 November 2020|archive-url=https://web.archive.org/web/20201107233340/https://www.cnet.com/news/galaxy-s10-plus-camera-hands-on/|url-status=live}}</ref><ref name=":0">{{Cite web|url=https://www.theverge.com/2019/2/20/18233130/samsung-galaxy-event-s10-cameras-specs-photos-wide-angle-tele-hole-punch|title=Samsung's Galaxy S10 has up to six cameras: here's what they all do|last=Welch|first=Chris|date=20 February 2019|website=The Verge|access-date=2019-02-21|archive-date=30 August 2023|archive-url=https://web.archive.org/web/20230830041924/https://www.theverge.com/2019/2/20/18233130/samsung-galaxy-event-s10-cameras-specs-photos-wide-angle-tele-hole-punch|url-status=live}}</ref>
+
+In the manual mode, the exposure time can be increased up to ten seconds.<ref name="ManualCam">{{Cite web|url=https://www.samsung.com/au/support/mobile-devices/how-to-use-light-exposure-on-galaxy/|archive-url=https://web.archive.org/web/20210310133822/https://www.samsung.com/au/support/mobile-devices/how-to-use-light-exposure-on-galaxy/|archive-date=10 March 2021|title=How to use Long Exposure on my Samsung Phone &#124; Samsung Support Australia|website=Samsung au}}</ref>
+
+====Models====
+Alongside the main S10 and S10+, Samsung also unveiled two additional models. The S10e is a compact version of the S10, featuring a smaller, flat, 5.8-inch [[1080p]] display with no curved edges. Its fingerprint reader is contained within the power button on the right side rather than in-display, and it excludes the 12-megapixel telephoto camera of the S10. It still includes the dual-aperture 12-megapixel and 16-megapixel ultra-wide-angle sensors.<ref>{{Cite web|url=https://www.theverge.com/2019/2/20/18229761/samsung-galaxy-s10e-price-size-differences-cheap-hands-on-photos|title=The Samsung Galaxy S10E is small without skimping too much|last=Bohn|first=Dieter|date=20 February 2019|website=The Verge|access-date=2019-02-20|archive-date=24 February 2019|archive-url=https://web.archive.org/web/20190224082356/https://www.theverge.com/2019/2/20/18229761/samsung-galaxy-s10e-price-size-differences-cheap-hands-on-photos|url-status=live}}</ref> It has a smaller battery.<ref name="S10Lite-5G-e">{{Cite web|title=Compare Samsung Galaxy S10 Lite vs. Samsung Galaxy S10 5G vs. Samsung Galaxy S10e – GSMArena.com|url=https://www.gsmarena.com/compare.php3?idPhone1=9917&idPhone3=9537&idPhone2=9588|access-date=2020-07-25|website=www.gsmarena.com}}</ref>
+
+There is also a larger, [[phablet]]-sized premium model known as the S10 5G, which features support for [[5G]] wireless networks, a 6.7-inch display, 256 or 512&nbsp;GB of non-expandable storage, additional 3D [[time-of-flight camera]]s on both the front and rear, and a non-user-replaceable 4,500 mAh battery. This model was temporarily exclusive to [[Verizon Wireless]] on launch in 2019 before expanding to other carriers in the weeks after launch.<ref name=":0"/><ref>{{Cite web|url=https://www.theverge.com/2019/2/20/18231384/samsung-galaxy-s10-5g-verizon-announcement-specs|title=Samsung announces the Galaxy S10 5G|last=Welch|first=Chris|date=20 February 2019|website=The Verge|access-date=2019-02-20|archive-date=24 February 2019|archive-url=https://web.archive.org/web/20190224082356/https://www.theverge.com/2019/2/20/18231384/samsung-galaxy-s10-5g-verizon-announcement-specs|url-status=live}}</ref> It is the first Samsung model in the Galaxy S series alongside the S20 5G UW that does not feature the [[microSD]] card slot since the [[Samsung Galaxy S6|Galaxy S6]] in 2015.
+
+Charging speeds are 25 W on the S10 5G & S10 Lite, and 15 W on the S10e, the first two of which mark the first increase since the 2014 [[Samsung Galaxy Note 4|Galaxy Note 4]] and 2015 [[Samsung Galaxy S6|Galaxy S6]].<ref name="S10Lite-5G-e"/>
+
+The S10 series (except the S10 Lite) is the last models in the Galaxy S series to feature a 3.5&nbsp;mm headphone jack, as its successors, the S20, S20+, and S20 Ultra, do not.<ref>{{Cite web |last=La |first=Lynn |date=2020-02-26 |title=Does the Galaxy S20 have a 3.5mm headphone jack? |url=https://www.cnet.com/tech/mobile/does-the-galaxy-s20-have-a-3-5mm-headphone-jack/ |access-date=2026-10-31 |website=[[CNET]] |language=en-US}}</ref>
+
+On 20 January 2020, the S10 Lite was released. It is a mid-range variant of the S10, containing the same cameras as the main variant. It features 128&nbsp;GB of expandable storage, a 6.7-inch 1080p screen on an aluminum frame, and a 4,500&nbsp;mAh battery. This variant removes the 3.5&nbsp;mm headphone jack featured on all of the 2019 variants of the S10, as well as wireless charging, instead being equipped with 25 W Super Fast Charging picked up from the [[Samsung Galaxy Note 10|Galaxy Note 10]]. Unlike the main variants, the S10 Lite is only offered with Snapdragon 855 chipset.{{fact|date=April 2026}}
+
+====Colors====
+Galaxy S10e, S10, and S10+ are available in the colors Prism White, Prism Black, Prism Green, Prism Blue, Prism Silver, Cardinal Red, Flamingo Pink, and Smoke Blue. Galaxy S10e is also available in Canary Yellow. Galaxy S10 5G comes in the colors Crown Silver, Majestic Black, and Royal Gold. Galaxy S10+ and Galaxy S10+ Performance Edition offer two additional color choices: Ceramic Black and White. The Performance Edition ceramic models offer 12&nbsp;GB RAM and 1&nbsp;TB of internal storage.
+
+===Software===
+The S10 range ships with [[Android Pie|Android 9.0 "Pie"]]. They are the first Samsung smartphones to ship with a major revamp of Samsung's Android user experience known as [[One UI]].<ref>{{Cite web|url=https://www.theverge.com/2019/1/29/18202448/samsung-galaxy-s9-note-9-android-pie-one-ui-update-us-rollout-carriers|title=Samsung begins US rollout of Android 9 Pie and One UI, but slowly|last=Bohn|first=Dieter|date=29 January 2019|website=The Verge|access-date=2019-02-20|archive-date=19 February 2019|archive-url=https://web.archive.org/web/20190219015923/https://www.theverge.com/2019/1/29/18202448/samsung-galaxy-s9-note-9-android-pie-one-ui-update-us-rollout-carriers|url-status=live}}</ref> A main design element of One UI is intentional repositioning of key user interface elements in stock apps to improve usability on large screens. Many apps include large headers that push the beginning of content towards the center of the display, while navigation controls and other prompts are often displayed near the bottom of the display instead.<ref>{{Cite web|url=https://www.theverge.com/2019/2/19/18229339/samsung-one-ui-update-android-9-pie-galaxy-s10-plus-s10e|title=Samsung's One UI is the best software it's ever put on a smartphone|last=Bohn|first=Dieter|date=19 February 2019|website=The Verge|access-date=2019-02-20|archive-date=20 February 2019|archive-url=https://web.archive.org/web/20190220034150/https://www.theverge.com/2019/2/19/18229339/samsung-one-ui-update-android-9-pie-galaxy-s10-plus-s10e|url-status=live}}</ref><ref>{{Cite web|url=https://www.cnet.com/news/samsung-redesigns-its-smartphone-user-interface-with-one-ui/|title=Samsung redesigns its smartphone user interface with One UI|last=Tibken|first=Shara|website=CNET|language=en|access-date=2019-02-20|archive-date=22 February 2019|archive-url=https://web.archive.org/web/20190222181606/https://www.cnet.com/news/samsung-redesigns-its-smartphone-user-interface-with-one-ui/|url-status=live}}</ref>
+
+Samsung released the [[Android 10]] update to the Galaxy S10 series on 28 November 2019. The update includes [[One UI]] version 2.0.<ref>{{cite news|url=https://www.sammobile.com/news/list-official-galaxy-s10-android-10-update-countries/|publisher=SamMobile|author=Adnan F.|title=[List] Official Galaxy S10 Android 10 update is out in these countries|date=28 November 2019}}</ref>
+
+On 18 August 2020, it was announced by Samsung that all variants of the S10 series had promised 3 years of major Android OS and security updates and 1 additional year of security-exclusive updates for a total of 4 years worth of updates.<ref>{{Cite web|title=Samsung Raises the Bar for Mobile Experience Innovation Committing to Three Generations of Android OS Upgrades|url=https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|accessdate=5 December 2020|website=news.samsung.com|language=en|archive-date=1 May 2022|archive-url=https://web.archive.org/web/20220501221909/https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|url-status=live}}</ref>
+
+An official list released by Samsung on 2 December 2020, further confirmed that all S10 models would be receiving the Android 11 upgrade with One UI 3.0.<ref>{{Cite web|date=4 December 2020|title=Samsung Android 11 update roadmap: When will you get One UI 3.0? (Update)|url=https://www.androidauthority.com/samsung-android-11-update-1182706/|access-date=2020-12-05|website=Android Authority|language=en-US|archive-date=2 December 2020|archive-url=https://web.archive.org/web/20201202093033/https://www.androidauthority.com/samsung-android-11-update-1182706/|url-status=live}}</ref>
+
+In January 2022, the Galaxy S10 series received the [[Android 12]] upgrade with One UI 4, which marked the last major operating system upgrade for the series.<ref>{{Cite web|last=SamMobile|title=Galaxy S10 gets Android 12 update in the US|url=https://www.sammobile.com/news/galaxy-s10-android-12-update-released-usa/|access-date=2022-11-16|website=SamMobile|date=19 January 2022|language=en-US|archive-date=16 November 2022|archive-url=https://web.archive.org/web/20221116231234/https://www.sammobile.com/news/galaxy-s10-android-12-update-released-usa/|url-status=live}}</ref> Due to its later release date with Android 10, the Galaxy S10 Lite was expected to receive its final major software update, with Samsung announcing in October 2022 that it would receive [[Android 13]] and [[One UI#One UI 5|One UI 5]].<ref>{{cite web|url=https://www.androidheadlines.com/2023/01/android-13-live-galaxy-s10-lite-us.html|title=Android 13 is live for Galaxy S10 Lite in the US|website=Headlines|publisher=[[Android (operating system)|Android]]|date=19 January 2023|accessdate=4 August 2023}}</ref>
+
+The first four Galaxy S10 phones reached its end of life in April 2023 with the March 2023 security patch,<ref>{{Cite web|date=5 April 2023|title=The Samsung Galaxy S10 series has reached its end of life|url=https://www.androidpolice.com/samsung-galaxy-s10-series-reached-end-of-life/|access-date=2023-07-30|website=Android Police|language=en|archive-date=30 July 2023|archive-url=https://web.archive.org/web/20230730202402/https://www.androidpolice.com/samsung-galaxy-s10-series-reached-end-of-life/|url-status=live}}</ref> while the Galaxy S10 Lite reached its end of life in March 2024 with the January 2024 security patch.<ref>{{cite web|url=https://www.sammyfans.com/2024/03/05/farewell-samsung-ends-software-update-support-for-galaxy-s10-lite-and-note-10-lite/|title=Farewell: Samsung ends software update support for Galaxy S10 Lite and Note 10 Lite|website=Sammy Fans|language=en-US|date=5 March 2024|accessdate=16 April 2024|archive-date=26 August 2025|archive-url=https://web.archive.org/web/20250826095351/https://www.sammyfans.com/2024/03/05/farewell-samsung-ends-software-update-support-for-galaxy-s10-lite-and-note-10-lite/|url-status=live}}</ref>
+
+==Known issues==
+The fingerprint scanner had a security flaw that allowed anyone to unlock the phone with a silicone screen protector, which also affected the [[Samsung Galaxy Note 10|Note 10]].<ref>{{Cite news|url=https://www.bbc.com/news/technology-50080586|title=Samsung: Anyone's thumbprint can unlock Galaxy S10 phone|work=BBC News|date=17 October 2019|archive-date=16 May 2020|access-date=18 October 2019|archive-url=https://web.archive.org/web/20200516072833/https://www.bbc.com/news/technology-50080586|url-status=live}}</ref> Samsung rolled out a patch to fix this problem on 23 October 2019.<ref>{{Cite web|url=https://www.digitaltrends.com/mobile/samsung-develops-fix-for-the-galaxy-s10-and-note-10-fingerprint-flaw/|title=Samsung develops a fix for the Galaxy S10 and Note 10 fingerprint flaw|date=25 April 2023|first=Trevor|last=Mogg|access-date=1 August 2025|website=Digital Trend|archive-date=9 August 2020|archive-url=https://web.archive.org/web/20200809063139/https://www.digitaltrends.com/mobile/samsung-develops-fix-for-the-galaxy-s10-and-note-10-fingerprint-flaw/|url-status=live}}</ref> Some users reported software bugs in the Samsung Galaxy S10 Plus and the Note 10 Plus that caused the navigation buttons and the recent applications shortcuts to overlap. Samsung fixed the issue in the next update.<ref>{{YouTube|title=Samsung Galaxy Glitches|hDu3YN1dbe4}}</ref>
+
+==Reception==
+Dan Seifert from ''[[The Verge]]'' gave the S10 a score of 8.5/10, praising its excellent display, performance, battery life, versatile camera system and headphone jack inclusion. However, he noted that the new in-screen fingerprint scanner was slower and more finicky and camera performance was not as good as the [[Pixel 3|Google Pixel 3]]'s in low light.<ref>{{Cite web|url=https://www.theverge.com/2019/3/1/18245446/samsung-galaxy-s10-plus-android-phone-review-price-specs-features|title=Samsung Galaxy S10 Plus review: the anti-iPhone|last=Seifert|first=Dan|date=1 March 2019|website=The Verge|access-date=2019-03-10|archive-date=2 June 2023|archive-url=https://web.archive.org/web/20230602174459/https://www.theverge.com/2019/3/1/18245446/samsung-galaxy-s10-plus-android-phone-review-price-specs-features|url-status=live}}</ref>
+
+Andrei Frumusanu from ''[[AnandTech]]'' reported that the Exynos 9820 performed significantly better than the previous year's Exynos 9810, although he also stated that the Exynos 9820 still couldn't keep up with the Snapdragon 855.<ref>{{Cite web|url=https://www.anandtech.com/show/14031/samsung-galaxy-s10-first-exynos-9820-vs-snapdragon-855-scores|archive-url=https://web.archive.org/web/20190227010812/https://www.anandtech.com/show/14031/samsung-galaxy-s10-first-exynos-9820-vs-snapdragon-855-scores|url-status=dead|archive-date=27 February 2019|title=Samsung Galaxy S10: First Exynos 9820 vs Snapdragon 855 Scores|last=Frumusanu|first=Andrei|date=26 February 2019|website=AnandTech|access-date=2019-03-10}}</ref> The Exynos 9820 was stated to be a lot less efficient than the Snapdragon but despite that in the Web Browsing test it actually outdid the Snapdragon by 0.33 hours; the Exynos however suffered in the PCMark battery life test scoring a 0.55-hour deficit compared to the Snapdragon equipped model.<ref>{{cite web|last1=Frumusanu|first1=Andrei|title=The Samsung Galaxy S10+ Snapdragon & Exynos Review: Almost Perfect, Yet So Flawed|url=https://www.anandtech.com/show/14072/the-samsung-galaxy-s10plus-review/12|archive-url=https://web.archive.org/web/20200306130719/https://www.anandtech.com/show/14072/the-samsung-galaxy-s10plus-review/12|url-status=dead|archive-date=6 March 2020|website=www.anandtech.com|access-date=5 December 2021}}</ref>
+
+[[Marques Brownlee]] praised the S10's One UI for improving one-handed usability. He labelled the S10+ as one of the few $1000 smartphones that are worth their price tag.<ref>{{YouTube|title=Samsung Galaxy S10+ Review: The Bar is Set!|id=Lg8B4aTZf7o}}</ref>
+
+Jeffrey Van Camp from [[Wired (magazine)|''Wired'']] rated the S10 9/10 for its all-screen design, fun features, ultrasonic fingerprint sensor, wireless charging with power sharing and headphone jack inclusion. His complaints were that the camera, while fantastic, still couldn't rival the Pixel 3's night shots, it could be difficult to find what the user wanted in the settings menus, wireless power sharing was slow and the edges needed palm rejection.<ref>{{Cite magazine|url=https://www.wired.com/review/review-samsung-galaxy-s10/|title=Samsung's Galaxy S10 Delivers a One-Two Hole-Punch|last=Van Camp|first=Jeffrey|date=4 March 2019|magazine=[[Wired (magazine)|WIRED]]|access-date=2019-03-10|archive-date=3 June 2023|archive-url=https://web.archive.org/web/20230603161621/https://www.wired.com/review/review-samsung-galaxy-s10/|url-status=live}}</ref>
+
+The S10+ received an overall score of 109 from ''[[DXOMARK]]''; it had a photo score of 114, a video score of 97, and a selfie score of 96.<ref>{{Cite web|url=https://www.dxomark.com/samsung-galaxy-s10-camera-review/|title=Samsung Galaxy S10+ camera review|last=Rehm|first=Lars|date=21 February 2019|work=[[DxOMark]]|access-date=2 March 2019|archive-date=29 July 2023|archive-url=https://web.archive.org/web/20230729071037/https://www.dxomark.com/samsung-galaxy-s10-camera-review/|url-status=live}}</ref> The S10 5G received an overall score of 112, tying it as the site's top ranked phone at the time along with the [[Huawei P30|Huawei P30 Pro]]. It had a photo score of 117, a video score of 100, and a selfie score of 97.<ref>{{Cite web|url=https://www.dxomark.com/samsung-galaxy-s10-5g-camera-review/|title=Samsung Galaxy S10 5G camera review|last=Cardinal|first=David|date=16 April 2019|work=[[DxOMark]]|access-date=16 April 2019|archive-date=16 April 2019|archive-url=https://web.archive.org/web/20190416232314/https://www.dxomark.com/samsung-galaxy-s10-5g-camera-review/|url-status=live}}</ref>
+
+Sales of the S10 have exceeded that of the preceding [[Samsung Galaxy S9|S9]], with the S10+ being the most popular model followed by the regular S10 and then the S10e.<ref>{{Cite web|url=https://bgr.com/2019/07/02/samsung-galaxy-s10-series-sales-better-than-s9/|title=Samsung's Galaxy S10 smartphones are already selling better than the Galaxy S9|work=[[Boy Genius Report|BGR]]|last=Meek|first=Andy|date=2 July 2019|access-date=2 July 2019|archive-date=2 July 2019|archive-url=https://web.archive.org/web/20190702221103/https://bgr.com/2019/07/02/samsung-galaxy-s10-series-sales-better-than-s9/|url-status=dead}}</ref>
+
+==Gallery==
+<gallery>
+Samsung Galaxy S10.png|Samsung Galaxy S10
+Samsung Galaxy S10+ back side Blue version.jpg|Back side of a Prism Blue S10+
+Samsung Galaxy S10 Box.jpg|The S10+'s scope of delivery
+Samsung Galaxy S10 Lite.png|Samsung Galaxy S10 Lite
+</gallery>
+
+==See also==
+*[[Samsung Galaxy]]
+*[[Comparison of Samsung Galaxy S smartphones]]
+
+==References==
+{{Reflist}}
+
+==External links==
+{{Commons category|Samsung Galaxy S10}}
+*{{Official website|https://www.samsung.com/global/galaxy/galaxy-s10/}}
+*[https://www.samsung.com/in/smartphones/galaxy-s10-lite-sm-g770-8gb/SM-G770FZBSINU/ Samsung S10 Lite official website]
+
+{{s-start}}
+{{s-bef|before=[[Samsung Galaxy S9]]}}
+{{s-ttl|title=Samsung Galaxy S10|years=2019}}
+{{s-aft|after=[[Samsung Galaxy S20]]}}
+{{s-end}}
+
+{{Use dmy dates|date=November 2024}}
+{{Samsung Galaxy S|smartphones=yes|tablets=yes}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Mobile phones introduced in 2019]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|S10]]
+[[Category:Samsung Galaxy S series|S10]]
+[[Category:Mobile phones with a variable-aperture camera]]

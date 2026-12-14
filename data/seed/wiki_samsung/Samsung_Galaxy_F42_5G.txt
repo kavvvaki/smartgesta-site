@@ -1,0 +1,65 @@
+{{Short description|2021 online-exclusive mid-range smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+|name=Samsung Galaxy F42 5G
+|logo=Samsung Galaxy F42 5G logo.svg
+|logo_size=<!-- include "px" - Uses users default image size if omitted -->
+|image=<!-- file name only, i.e. example.png -->
+|alt=
+|caption=
+|aka=Galaxy Wide5 (in South Korea)
+|brand=[[Samsung]]
+|manufacturer=[[Samsung Electronics]]
+|type=[[Smartphone]]
+|series=[[Samsung Galaxy F series|Galaxy F]]
+|family=[[Samsung Galaxy]]
+|colors=
+|model_number=SM-E426
+|form_factor=[[Bar phone|Bar]]
+|networks=[[2G]], [[3G]], [[4G]], [[5G]]
+|announced=<!--{{Start date and age|2021|09|29}}-->
+|released={{Start date and age|2021|10|03}}
+|available={{Start date and age|2021|10|03}}
+|discontinued=<!--{{End date and age|2022|MM|DD}} -->
+|units_sold=
+|units_shipped=
+|predecessor=[[Samsung Galaxy F41]]<br>[[Samsung Galaxy A20|Samsung Galaxy Wide4]]
+|successor=[[Samsung Galaxy A13|Samsung Galaxy Wide6]]
+|related=[[Samsung Galaxy A22]]<br>[[Samsung Galaxy F22]]<br>[[Samsung Galaxy F52 5G]]<br>[[Samsung Galaxy F62]]
+|os='''Original:''' [[Android 11]] with [[One UI]] 3.1<br>'''Current:''' [[Android 13]] with One UI 5.1
+|dimensions={{convert|167.2|mm|in|abbr=on}} H<br>{{convert|76.4|mm|in|abbr=on}} W<br>{{convert|9|mm|in|abbr=on}} D
+|input='''Sensors:''' [[Fingerprint sensor]] (side-mounted)<br>[[Accelerometer]]<br>[[Gyroscope]]<br>[[Proximity sensor]]<br>[[Compass]]
+|soc=[[MediaTek]] MT6833 Dimensity 700 5G (7 nm)
+|cpu=[[Octa-core]] (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+|gpu=Mali-G57 MC2
+|modem=
+|memory=6GB, 8GB
+|storage=128GB
+|memory_card=microSDXC
+|sim=[[Dual SIM]] ([[Nano-SIM]], dual stand-by)
+|battery=Li-Po 5000 [[mAh]]
+|charging=Fast charging 15W
+|display=6.6 inches, 104.9 cm2 (~82.1% screen-to-body ratio)<br>TFT, 90Hz<br>1080 x 2408 pixels, 20:9 ratio (~400 ppi density)
+|weight={{convert|203|g|oz|abbr=on}}
+|rear_camera=64 MP, f/1.8, (wide), PDAF<br>5 MP, f/2.2, 115˚ (ultrawide), 1/5.0", 1.12&nbsp;μm<br>2 MP, f/2.4, (depth)<br>LED flash, panorama, HDR<br>1152p@30fps
+|front_camera=8 MP, f/2.0, (wide)<br>1080p@30fps
+|sound=Loudspeaker<br>3.5mm jack
+|connectivity=[[USB Type-C]] 2.0<br>[[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]], [[Wi-Fi hotspot|hotspot]]<br>[[Bluetooth]] 5.0, A2DP, LE
+|water_resistance=
+|other=
+|sar=
+|hac=
+|website=
+|codename=
+|references=<ref name=":0">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_f42_5g-11124.php|title= Samsung Galaxy F42 5G Full Specifications|last=|first=|date=|website=|publisher=GSMArena|access-date=|quote=}}</ref><ref>{{cite web|url=https://phoneaqua.com/samsung-galaxy-f42-5g-5276.php|title=Samsung Galaxy F42 5G|author=<!--Not stated-->|date=|website=PhoneAqua|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url= https://gadgets360.com/samsung-galaxy-f42-5g-price-in-india-103949|title=Samsung Galaxy F42 5G specifications|author=<!--Not stated-->|date=|website=Gadgets360|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gizmochina.com/product/samsung-galaxy-f42-5g/|title= Samsung Galaxy F42 5G Specs, Price|author=<!--Not stated-->|date=|website=GIZMOCHINA|publisher=|access-date=|quote=}}</ref>
+}}
+The '''Samsung Galaxy F42 5G''' is a mid-range [[smartphone]] manufactured, developed and designed by [[Samsung Electronics]], it was announced on September 29, 2021, and released on October 3, 2021. The phone has a triple-camera setup with a 64 MP main camera as well as a 5 MP front facing camera,<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f42_5g_arrives_with_familiar_specs-news-51181.php|title=Samsung Galaxy F42 5G debuts with a 64MP main camera|website=gsmArena|date=29 September 2021}}</ref> a 6.6 inches FHD+ Infinity-V display, and a 5000 mAh Li-Po battery. It ships with Android 11 and is upgradeable to Android 13.<ref name=":0"/>
+==References==
+{{Reflist}}
+{{Samsung Galaxy F}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|F42 5G]]
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Mobile phones with multiple rear cameras]]
+{{Samsung-mobile-stub}}

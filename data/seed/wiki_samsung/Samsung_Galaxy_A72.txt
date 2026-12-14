@@ -1,0 +1,126 @@
+{{Short description|2021 mid-range Android-based smartphone from Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A72
+| codename = 
+| logo = Galaxy A72 Logo.svg
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = 
+| image_size = 250px
+| alt = 
+| caption = Galaxy A72 with [[Samsung Galaxy Buds Pro]] in Awesome Purple
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| colors = Awesome Black, Awesome White, Awesome Violet, Awesome Blue
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = 
+| networks = 
+| released = {{Start date and age|2021|03|17}}
+| available = {{Start date and age|2021|03|26}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A71]]
+| successor = [[Samsung Galaxy A73 5G]]<br>[[Samsung Galaxy A53 5G]] (for North America)
+| related = [[Samsung Galaxy A52]]<br>[[Samsung Galaxy A32]]<br> [[Samsung Galaxy A22]]
+| type = 
+| form_factor = 
+| dimensions = {{convert|165|mm|in|abbr=on}} H <br /> {{convert|77.4|mm|in|abbr=on}} W <br /> {{convert|8.4|mm|in|abbr=on}} D
+| weight = {{convert|203|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 11]] with [[One UI]] 3.1<br>'''Current:''' [[Android 14]] with [[One UI]] 6.1
+| soc = [[List of Qualcomm Snapdragon processors#Snapdragon 720G/730/730G/732G (2019/20)|Qualcomm Snapdragon 720G]] (8 nm)
+| cpu = Octa-core (2x2.3 GHz Kryo 465 Gold & 6x1.8 GHz Kryo 465 Silver)
+| gpu = [[Adreno|Adreno 618]]
+| modem = 
+| memory = 6 GB or 8 GB [[Random-access memory|RAM]]
+| storage = 128 GB or 256 GB
+| memory_card = [[microSD]], up to 1 TB
+| battery = 5000 [[Ampere hour|mAh]] [[Lithium polymer battery|Li-Ion non-removable]]
+| charging = 25 W Fast-charging
+| input = [[USB-C]]
+| display = {{convert|6.7|in|mm|abbr=on}} 90 Hz [[Super AMOLED]], {{resx|1080|2400}}, 20:9 [[Aspect ratio|ratio]], ~393 ppi, 800 nits peak brightness
+| external_display = 
+| rear_camera = {{ubl
+| '''Quad-Camera Setup'''
+| '''Primary:''' [[Sony]] IMX 682; 64 [[Megapixel|MP]], {{F/|1.8}}, 24mm, FoV 83°, 1/1.73", 0.8&nbsp;[[Micrometre|µm]], [[Phase detection autofocus|PDAF]], [[Optical image stabilization|OIS]]
+| '''[[Telephoto lens|Telephoto]]:''' Hynix Hi-847; 8 [[Megapixel|MP]], {{F/|2.4}}, (telephoto), 1/4.4", 1.0&nbsp;[[Micrometre|µm]], [[Phase detection autofocus|PDAF]], [[Optical image stabilization|OIS]], 3x optical zoom
+| '''[[Ultra wide angle lens|Ultrawide]]:''' [[Samsung]] [[ISOCELL]] (S5K)3L6; 12 [[Megapixel|MP]], {{F/|2.2}}, 13mm, FoV 123°, 1/3.0", 1.12&nbsp;[[Micrometre|µm]]
+| '''Macro:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.12&nbsp;[[Micrometre|µm]]
+| '''Features:''' LED flash, [[Panorama]], [[High dynamic range|HDR]]
+| '''Video:''' [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30/60[[Frame rate|fps]]; [[Electronic image stabilization|gyro-EIS]]
+}}
+| front_camera = {{ubl
+| [[Sony]] IMX 616; 32 [[Megapixel|MP]], {{F/|2.2}}, 25mm ([[Wide-angle lens|wide]]), FoV 82.5°, 1/2.8", 0.8&nbsp;[[Micrometre|µm]]
+| '''Features:''' [[High dynamic range|HDR]]
+| '''Video:''' [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30[[Frame rate|fps]]
+}}
+| sound = Loudspeaker (stereo)
+| connectivity = 
+| water_resistance = [[IP Code|IP67]]
+| other = 
+| sar = 
+| hac = 
+| website = <!-- {{URL|www.example.com}} -->
+| references = <ref>{{Cite web|title=Samsung Galaxy A72 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a72-10469.php|access-date=2021-03-17|website=www.gsmarena.com}}</ref>
+}}
+
+The '''Samsung Galaxy A72''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by [[Samsung Electronics]]. The phone, announced alongside the [[Samsung Galaxy A52|Galaxy A52]] at Samsung's virtual ''Awesome Unpacked'' event on 17 March 2021,<ref>{{Cite web|title=Samsung announces Galaxy A52, Galaxy A52 5G and Galaxy A72|url=https://www.gsmarena.com/samsung_announces_galaxy_a52_galaxy_a52_5g_and_galaxy_a72-news-48251.php|website=gsmarena.com}}</ref> serves as the successor to the [[Galaxy A71]]. The Galaxy A72 retains many of the features of its previous iteration, but also includes an upgraded 5,000 mAh battery, [[IP Code|IP67]] water and dust resistance, and the inclusion of an 8 MP telephoto camera.<ref>{{Cite web|last=Wilde|first=Damien|date=2021-03-17|title=Samsung Galaxy A52, A52 5G, and A72 officially launch|url=https://9to5google.com/2021/03/17/galaxy-a52-and-a72-5g-go-official-w-high-refresh-rate-displays-affordable-prices/|access-date=2021-03-17|website=[[9to5Google]]|language=en-US}}</ref> Unlike its predecessor, the Galaxy A72 doesn't have a 5G variant (a 5G A7x model would later return to its successor).
+
+== Specifications ==
+
+=== Design ===
+The Galaxy A72 has a similar design with its predecessor. It has an Infinity-O display with a cutout for the front-facing camera, just like the Galaxy A71. However, the device has matte color options rather than the glossy gradient finishes on the Galaxy A71. The display is protected by Corning Gorilla Glass 3 while the frame and back panel is made of plastic. It has IP67 water and dust resistance.
+{| class="wikitable"
+!Galaxy A72
+|-
+|{{ubl|{{Color icon|#b7b9d6|}} Awesome Violet|{{Color icon|#68b8df|}} Awesome Blue|{{Color icon|#edece5|}} Awesome White|{{Color icon|#444e56|}} Awesome Black}}
+|}
+
+=== Hardware ===
+Galaxy A72 has Bluetooth 5.0,<ref>{{cite web |url=https://www.samsung.com/my/smartphones/galaxy-a/galaxy-a72-awesome-black-256gb-sm-a725fzkhxme/|title=Samsung Galaxy A72 &#124; Samsung Malaysia}}</ref> Wi-Fi 802.11 a/b/g/n/ac, a 3.5 mm headphone jack, and NFC.  Galaxy A72 has stereo speakers, an under-display fingerprint sensor and a hybrid Dual-SIM slot (Nano-SIM/MicroSD card combo).
+
+==== Display ====
+Galaxy A72 has a 6.7-inch Super [[AMOLED]] display with 800 nits maximum brightness, 20:9 aspect ratio, 1080×2400 resolution, ~393 PPI pixel density and 90 Hz refresh rate. The display also has a punch hole for the front-facing camera.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a72-10469.php|title=Samsung Galaxy A72 - Full phone specifications}}</ref><ref>{{Cite web|title=[Infographic] Do More, More Seamlessly with the Galaxy A72|url=https://news.samsung.com/global/infographic-do-more-more-seamlessly-with-the-galaxy-a72|website=news.samsung.com}}</ref> 
+
+==== Battery ====
+It has a 5000 mAh non-removable battery with 25W fast charging support. There is a 25W charger in the box, unlike the Galaxy A52 shipping with a 15W charger.<ref>{{Cite web|title=Samsung Galaxy A72 and A52 star in unboxing and promo videos|url=https://www.gsmarena.com/samsung_galaxy_a72_and_a52_official_unboxing_and_promo_videos_highlight_key_features-news-48273.php|website=gsmarena.com}}</ref> 
+
+==== Processor and memory ====
+The Galaxy A72 uses the [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] 720G [[System on a chip|SoC]] octa-core [[Central processing unit|CPU]], and paired with 6 or 8 [[Gigabyte|GB]] [[Random-access memory|RAM]] and 128 GB internal storage (the storage uses UFS 2.0<ref>{{Cite web |last=Masiero |first=Manuel |date=2021-05-21 |title=Samsung Galaxy A72 smartphone review - Fine tuning for the mid-range champion |url=https://www.notebookcheck.net/Samsung-Galaxy-A72-smartphone-review-Fine-tuning-for-the-mid-range-champion.540277.0.html |access-date=2026-01-21 |website=Notebookcheck |language=en}}</ref>).
+
+==== Camera ====
+Galaxy A72 has a quad rear camera setup with a 64 MP main camera with optical image stabilization (OIS), a 12 MP wide-angle camera, an 8 MP telephoto camera (with optical image stabilization and 3x optical (lossless) zoom) and a 5 MP macro.<ref>{{Cite web|title=Samsung announces Galaxy A52, Galaxy A52 5G and Galaxy A72|url=https://www.gsmarena.com/samsung_announces_galaxy_a52_galaxy_a52_5g_and_galaxy_a72-news-48251.php|website=gsmarena.com}}</ref> The phone is capable of zooming up to 30x and has a 32 MP front-facing camera. The rear camera setup also includes an LED flash.
+
+=== Software ===
+The A72 was shipped with [[Android 11]] and [[Samsung]]'s [[One UI#One UI 3|One UI 3.1]]. In May 2021, the Galaxy A52 and A72 were announced to receive three generations of Android software update support.<ref>{{Cite web|title=Galaxy A52 and Galaxy A72 will get three major OS upgrades|date=17 March 2021|url=https://www.sammobile.com/news/galaxy-a52-galaxy-a72-three-major-os-upgrades/|access-date=27 May 2023}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="3" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+|-
+|'''A72'''
+|[[Android 11]]<br><small>(One UI 3.1)</small>
+|[[Android 12]]<br><small>(One UI 4.0)</small><br><small>''January 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-01-05 |title=Galaxy A72 just got Android 12, it's Christmas all over again! |url=https://www.sammobile.com/news/galaxy-a72-android-12-update-released/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-11-24 |title=Galaxy A72 gets Android 13 (One UI 5.0) update |url=https://www.sammobile.com/news/galaxy-a72-android-13-update-released-one-ui-5-0/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''January 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-01-06 |title=Samsung's belated new year's gift to Galaxy A72 users is Android 14 update |url=https://www.sammobile.com/news/galaxy-a72-android-14-update-one-ui-6-0/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{cite web|title=One UI 6.1 update is making its way to Galaxy A72 users|url=https://www.sammobile.com/news/galaxy-a72-users-one-ui-6-1-update-first-release/|website=News|publisher=SamMobile|date=31 May 2024|access-date=28 January 2025}}</ref>
+|April 2025<ref>{{cite web |date=8 April 2025 |title=Samsung ends software updates for five amazing Galaxy phones |url=https://www.sammobile.com/news/samsung-stops-updates-for-galaxy-s20-a32-a52-a72/ |accessdate=29 April 2025 |publisher=SamMobile |quote=In addition to the Galaxy S20, S20+, S20 Ultra, A52 5G, and A72, Samsung will stop releasing updates for the Galaxy A32. Support is ending for the S20 series after five years and after four years for the mid-range devices.}}</ref>
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|A72]]
+[[Category:Samsung Galaxy A series|A72]]

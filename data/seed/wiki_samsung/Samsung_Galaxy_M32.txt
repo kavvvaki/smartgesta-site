@@ -1,0 +1,83 @@
+{{Short description|Samsung smartphone announced in June 2021}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M32
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| alt = 
+| caption = 
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Black, Light Blue
+| series = [[Samsung Galaxy M series]]
+| dimensions = <!-- {{convert|159.3|mm|in|abbr=on}} H <br /> {{convert|74|mm|in|abbr=on}} W <br /> {{convert|8.4|mm|in|abbr=on}} D -->
+| codename = 
+| networks = 
+| model_number = SM-M325F
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy M31]]
+| successor = [[Samsung Galaxy M33 5G]]
+| related = Samsung Galaxy M32 5G
+| type = Smartphone
+| form_factor = Slate
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy M32.jpg
+| released = '''India:''' <br> {{Start date and age|2021|06|28}} <br> '''Other markets:''' <br> {{Start date and age|2021|07}}
+| rear_camera = '''Quad-camera setup:''' <br> 64 MP main camera <br> 8 MP wide-angle camera <br> 2 MP macro camera <br> 2 MP depth sensor
+| os = '''Shipped:'''[[Android 11]], [[One UI]] 3.0
+'''Current:'''[[Android 13]], [[One UI]] 5
+| modem = 
+| memory = 4, 6 or 8 [[Gigabyte|GB]] [[Random access memory|RAM]]
+| storage = 64 GB or 128 GB [[eMMC]] 5.1
+| memory_card = [[SD card|microSD]] card support up to 1 TB
+| sim = Dual [[nanoSIM]], DSDS
+| battery = 5000 mAh Li-ion battery (international) <br> 6000 mAh Li-ion battery (India)
+| charging = 25W Samsung Super Fast Charging(International), 15W Samsung Fast Charging(India)
+| display = {{convert|6.4|in|cm|abbr=on}} [[Super AMOLED]], 1080 x 2400 pixels, 20:9 ratio, ~411 ppi pixel density, 90 Hz refresh rate
+| weight = {{convert|180|g|oz|abbr=on}} (international) <br> {{convert|196|g|oz|abbr=on}} (for India)
+| input = 
+| front_camera = 20 MP, f/2.2
+| sound = 3.5mm Jack
+| connectivity = [[Wi-Fi]] <br> Wi-Fi Direct <br> [[mobile hotspot|Wi-Fi Hotspot]] <br> [[Bluetooth]] 5.0 <br> [[Phone connector (audio)|3.5 mm headphone jack]] <br> [[USB-C]]
+| water_resistance = 
+| other = 
+| sar = 0.64 W/kg (head)
+| hac = 
+| website = {{URL|https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m32-black-128gb-sm-m325fzkcins/}}
+| soc = [[MediaTek]] Helio G80 MT6769V/CU (12nm)
+| cpu = Octa-core CPU (2x2.0 GHz [[ARM Cortex-A75]] & 6x1.8 GHz [[ARM Cortex-A55]])
+| gpu = [[ARM architecture|ARM]] [[Mali (GPU)|Mali]]-G52 MC2
+| references = <ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m32-10887.php|title = Samsung Galaxy M32 - Full phone specifications}}</ref><ref>{{Cite web|url=https://gadgets.ndtv.com/mobiles/reviews/samsung-m32-review-specification-camera-price-in-india-galaxy-2477856|title = Samsung Galaxy M32 Review: Only for Binge Watchers?| date=2 July 2021 }}</ref><ref>{{Cite web|url=https://gadgets.ndtv.com/mobiles/news/samsung-m32-launch-date-june-21-price-in-india-rs-15000-specifications-galaxy-2463261|title=Samsung Galaxy M32 Set to Launch in India on June 21, Amazon Reveals|date=14 June 2021 }}</ref><ref>{{Cite web|url=https://gadgets.ndtv.com/samsung-galaxy-m32-price-in-india-102055|title = Samsung Galaxy M32 Price in India, Specifications, Comparison (26th January 2022)}}</ref><ref>{{Cite web|url=https://gadgets.ndtv.com/mobiles/news/samsung-m32-india-launch-today-june-21-price-specifications-expected-amazon-galaxy-2468636|title = Samsung Galaxy M32 Set to Launch in India Today| date=21 June 2021 }}</ref><ref>{{Cite web|url=https://www.firstpost.com/tech/reviews/samsung-galaxy-m32-review-budget-samsung-smartphone-has-its-moments-9840391.html|title = Samsung Galaxy M32 review: Budget Samsung smartphone has its moments- Tech Reviews, Firstpost|date = 2 August 2021}}</ref><ref>{{Cite web|url=https://www.gadgetsnow.com/reviews/samsung-galaxy-m32-review-almost-makes-the-cut/articleshow/80710897.cms|title=Samsung Galaxy M32 Review: Almost makes the cut|access-date=2022-01-10|archive-date=2023-06-03|archive-url=https://web.archive.org/web/20230603085537/https://www.gadgetsnow.com/reviews/samsung-galaxy-m32-review-almost-makes-the-cut/articleshow/80710897.cms|url-status=dead}}</ref><ref>{{Cite web|url=https://www.91mobiles.com/hub/samsung-galaxy-m32-review/|title = Samsung Galaxy M32 Review - Pros and cons, Verdict &#124; 91Mobiles|date = 24 June 2021}}</ref>
+}}
+
+The '''Samsung Galaxy M32''' is an [[Android (operating system)|Android]]-based [[smartphone]] manufactured by [[Samsung Electronics]] as part of the [[Samsung Galaxy M series]]. It was announced on 21 June 2021 for India<ref name=":1">{{Cite web |title=Samsung Launches #BingeMonster Galaxy M32 with Segment-Best Display in India |url=https://news.samsung.com/in/samsung-launches-bingemonster-galaxy-m32-with-segment-best-display-in-india |access-date=2022-08-17 |website=news.samsung.com |language=en-IN}}</ref> and in July 2021 for other markets.<ref name=":2">{{Cite web |title=Samsung Launches the Samsung Galaxy M32, Further Expanding the Galaxy M Series |url=https://news.samsung.com/uk/samsung-launches-the-samsung-galaxy-m32-further-expanding-the-galaxy-m-series |access-date=2022-08-17 |website=news.samsung.com |language=en-GB}}</ref><ref name=":3">{{Cite web |title=Introducing Samsung Galaxy M32: An Entertainment Powerhouse Exclusively Available on Lazada |url=https://news.samsung.com/sg/introducing-samsung-galaxy-m32-an-entertainment-powerhouse-exclusively-available-on-lazada |access-date=2022-08-17 |website=news.samsung.com |language=en-SG}}</ref> Its key specifications include a 6.4-inch [[Super AMOLED]] display with 90 Hz refresh rate, and a quad-camera setup with a 64&nbsp;MP main camera.<ref name=":1" /><ref name=":2" /><ref name=":3" />
+
+== Specifications ==
+
+=== Design ===
+The Samsung Galaxy M32 comes in Black and Light Blue colors. The phone's dimensions are 159.3 × 74 × 9.3 mm in the Indian variant, and 159.3 × 74 × 8.4 mm in other variants. The phone's weight is 196 grams in the Indian variant and 180 grams in other variants.<ref name=":0" />
+
+=== Hardware ===
+The Samsung Galaxy M32 has a 6.4-inch Super [[AMOLED]] display with 90 Hz [[refresh rate]], 1080×2400 pixels resolution, 20:9 aspect ratio and ~411 ppi pixel density.  It is powered by [[MediaTek]] Helio G80 [[System on a chip|system-on-chip]]<ref>{{Cite web |title=MediaTek Helio G80 |url=https://www.mediatek.com/products/smartphones-2/mediatek-helio-g80 |access-date=2022-08-17 |website=MediaTek |language=en}}</ref><ref>{{Cite web |title=MediaTek announces Helio G80 gaming-focused mid-range chipset |url=https://www.gsmarena.com/mediatek_announces_its_gamingfocused_helio_g70_and_g80_chipsets-news-41337.php |access-date=2022-08-17 |website=GSMArena.com |language=en-US}}</ref> with an octa-core (2×2.0&nbsp;GHz [[ARM Cortex-A75]] & 6×1.8&nbsp;GHz [[ARM Cortex-A55]]) [[Central processing unit|CPU]] and an [[ARM architecture family|ARM]] [[Mali (GPU)|Mali]]-G52 MC2 [[Graphics processing unit|GPU]]. It comes with either 4 GB, 6&nbsp;GB, or 8&nbsp;[[Gigabyte|GB]] of [[Random-access memory|RAM]] and 64&nbsp;GB or 128&nbsp;GB of internal storage, which can be expanded up to 1 TB via the microSD card slot. Furthermore, it has a 6000&nbsp;mAh Li-ion battery in the Indian variant, and a 5000 mAh [[Lithium-ion battery|Li-ion]] battery in other variants. The phone supports 25W fast charging but comes with a 15W fast charger.<ref name=":1" /><ref name=":2" /><ref name=":3" /><ref name=":0">{{Cite web|title=Samsung Galaxy M32 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m32-10887.php|access-date=2022-01-08|website=www.gsmarena.com}}</ref>
+
+==== Cameras ====
+The Samsung Galaxy M32 has a quad-camera setup with a 64 MP main camera, an 8 MP ultrawide camera, a 2 MP macro camera, and a 2 MP depth sensor. It also has a 20 MP front camera. Both the cameras can record [[1080p]] video at 30 [[Frame rate|fps]].<ref name=":1" /><ref name=":2" /><ref name=":3" /><ref name=":0" />
+
+=== Software ===
+The Samsung Galaxy M32 comes preinstalled with [[Android 11]] with [[One UI]] 3.1. This phone is eligible for [[Android 12]] update.<ref>{{Cite web|last=SamMobile|title=[List] Galaxy devices that will be eligible for One UI 4.0 (Android 12) update|url=https://www.sammobile.com/news/list-galaxy-devices-eligible-for-one-ui-4-0-android-12-update/|access-date=2022-01-08|website=SamMobile|date=15 November 2021 |language=en-US}}</ref>
+
+== See also ==
+
+* [[Samsung Galaxy M31]]
+* [[Samsung Galaxy M series]]
+* [[One UI]]
+
+== References ==
+{{Reflist}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M32]]
+[[Category:Samsung Galaxy M series|M32]]

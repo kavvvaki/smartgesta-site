@@ -1,0 +1,93 @@
+{{Short description|Android-based smartphone}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy M22
+| codename         = 
+| logo             = <!-- file name only, i.e. example.png -->
+| logo_size        = <!-- include "px" - Uses users default image size if omitted -->
+| image            = <!-- file name only, i.e. example.png -->
+| image_size       = <!-- include "px" - Uses users default image size if omitted -->
+| alt              = 
+| caption          = 
+| brand            = [[Samsung Galaxy]]
+| manufacturer     = [[Samsung Electronics]]
+| slogan           = <!-- Phone-specific slogan; must cite source -->
+| colors           = 
+| series           = [[Samsung Galaxy M series|Galaxy M series]]
+| model_number     = 
+| networks         = GSM / HSPA / LTE
+| released         = {{Start date and age|2021|09|14}}
+| available        = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued     = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold       = 
+| units-shipped    = 
+| predecessor      = [[Samsung Galaxy M21]]
+| successor        = [[Samsung Galaxy M23 5G]]
+| related          = [[Samsung Galaxy A22]]<br/>[[Samsung Galaxy A02|Samsung Galaxy M02]]<br/>[[Samsung Galaxy M12]]<br/>[[Samsung Galaxy M32]]<br/>[[Samsung Galaxy A42 5G|Samsung Galaxy M42 5G]]<br/>[[Samsung Galaxy M52 5G]]
+| type             = [[Smartphone]]
+| form_factor      = [[Slate phone|Slate]]
+| dimensions       = {{convert|159.9|mm|in|abbr=on}} H <br /> {{convert|74|mm|in|abbr=on}} W <br /> {{convert|8.4|mm|in|abbr=on}} D
+| weight           = {{convert|186|g|oz|abbr=on}}
+| os               = [[Android 11]] with [[One UI]] 3.1
+| soc              = Mediatek Helio G80 (12 nm)
+| cpu              = Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)
+| gpu              = Mali-G52 MC2
+| modem            = 
+| memory           = 4{{Nbsp}}GB, 6{{Nbsp}}GB
+| storage          = 64GB, 128GB
+| memory_card      = 
+| sim              = Dual Nano-SIM
+| battery          = 5000mAh
+| charging         = Fast charging 25W
+| input            = [[Multi-touch]] [[Touchscreen|screen]]<br />[[USB-C|USB Type-C 2.0]]<br />[[Fingerprint scanner]]
+| display          = {{convert|6.4|in|mm|abbr=on}}, Infinity-U Display, 720 x 1600 resolution, 20:9 [[aspect ratio]] (~274 ppi density)<br />Super AMOLED, 90Hz [[refresh rate]], 600 nits (HDR)
+| external_display = 
+| rear_camera      = 48 MP, f/2.0, (wide), PDAF, OIS<br />8 MP, f/2.2, 123˚ (ultrawide), 1/4.0", 1.12&nbsp;μm<br />2 MP, f/2.4, (macro)<br />2 MP, f/2.4, (depth)<br />LED flash, panorama, HDR<br />[[1080p]]@30fps
+| front_camera     = 13 MP, f/2.2, (wide), 1/3.1", 1.12&nbsp;μm<br />[[1080p]]@30fps
+| sound            = Loudspeaker, Ear speaker
+| connectivity     = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5|Bluetooth 5.0]], A2DP, LE
+| water_resistance = 
+| other            = 
+| sar              = 
+| hac              = 
+| website          = <!-- {{URL|www.example.com}} -->
+| references       = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m22-11011.php|title= Samsung Galaxy M22|author= GSMArena|date= 14 September 2021|website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url= https://specs-tech.com/en/samsung-galaxy-m22/|title= Samsung Galaxy M22|author= Specs, Tech|date= 14 September 2021|website= www.specs-tech.com|publisher= |access-date= |quote= |archive-date= 3 June 2023|archive-url= https://web.archive.org/web/20230603083346/https://specs-tech.com/en/samsung-galaxy-m22/|url-status= dead}}</ref><ref>{{cite web |url= https://www.gizmochina.com/product/samsung-galaxy-m22/|title= Samsung Galaxy M22 Specifications|author= GIZMOCHINA|date= 14 September 2021|website= www.gizmochina.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://gadgets360.com/samsung-galaxy-m22-price-in-india-103224|title= Samsung Galaxy M22|author= Gadgets360|date= 14 September 2021|website= www.gadgets360.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.sammobile.com/samsung/galaxy-m22/|title= Samsung Galaxy M22|author= SAMMOBILE|date= 14 September 2021|website= www.sammobile.com|publisher= |access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy M22''' is an [[Android (operating system)|Android]]-based [[smartphone]] by [[Samsung Electronics|Samsung]]. It is a part of [[Samsung Galaxy M series]]. This phone was announced on September 14, 2021.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m22_silently_launched_-news-50922.php|title=Samsung Galaxy M22 silently launched|website=gsmArena|date=14 September 2021}}</ref>
+
+== Specifications ==
+=== Hardware ===
+The Galaxy M22 is a smartphone with [[Mobile phone form factor|form factor]] of type ''[[Mobile phone form factor#Slate|slate]]'', whose dimensions are 159.9 × 74 × 8.4 mm and weighs 186 grams.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m22-11011.php|title=Samsung Galaxy M22 - Full phone specifications}}</ref>
+
+The device features [[Global System for Mobile Communications|GSM]], [[High-Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]], [[Wi-Fi]] 802.11 connectivity dual-band a/b/g/n/ac with support for [[Wi-Fi Direct]] and [[Wi-Fi hotspot|hotspot]], of [[Bluetooth]] 5.0 with [[Advanced Audio Distribution Profile|A2DP]] and [[Bluetooth Low Energy|LE]], of [[Global Positioning System|GPS]] with [[Assisted GPS|A-GPS]], [[BeiDou]], [[Galileo (satellite navigation)|Galileo]] and [[GLONASS]] positioning system and [[Near Field Communication|NFC]]. It has Dolby Atmos support. It features a [[USB-C]] 2.0 port and a 3.5mm audio jack input.
+
+It features a 6.4-inch diagonal [[Touch screen|touchscreen]] capacitive screen, [[AMOLED|Super AMOLED]] Infinity-U type, rounded corners and [[720p|HD+]] 720 × 1600 resolution [[pixel]], with a maximum refresh rate of 90 Hz.
+
+The 5000 mAh [[lithium-polymer battery|li-po battery]] is not removable by the user. Supports fast charging at 25 [[Watt|watts]].
+
+The [[chipset]] is a [[MediaTek]] Helio G80 with [[CPU]] [[Multi core|octa core]] (2 cores at 2 [[Hertz|GHz]] + 6 cores at 1.8 GHz ). The internal memory, of type [[MultiMediaCard|eMMC]] 5.1, is 128 [[Gigabyte|GB]] (expandable via microSD up to 1 TB) while the [[RAM]] is 4 GB.
+
+The rear camera has a 48 [[Pixel|megapixel]] main sensor, with f/2.0 aperture, an 8 MP [[Wide-angle lens|ultra-wide-angle]] sensor, a 2 MP depth sensor and a 2 MP for the macro, is equipped with [[autofocus]] PDAF, [[High dynamic range|HDR]] and [[Flash (photography)|flash]] [[LED]] modes, capable of recording a maximum of Full HD video at 30 [[Frame rate|frames per second]], while the front camera is a single 13 MP, with HDR support and maximum Full HD@30 fps video recording.
+
+=== Software ===
+The [[Mobile OS|OS]] is [[Android 11]], accompanied by [[user interface]] [[One UI]] Core 3.1.
+
+== Marketing ==
+The device was presented on September 14 2021. It is available, after the presentation, on the Samsung Germany website.
+
+== See also ==
+* [[Samsung Galaxy]]
+* [[Samsung Galaxy M (series)|Samsung Galaxy M]]
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy M}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M22]]
+[[Category:Samsung Galaxy M series|M22]]
+{{Telecomm-stub}}

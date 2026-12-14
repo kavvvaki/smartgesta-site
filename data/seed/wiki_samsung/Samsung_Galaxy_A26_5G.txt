@@ -1,0 +1,176 @@
+{{Short description|2025 Android-based smartphone manufactured by Samsung}}
+{{Distinguish|Itel A26}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A26 5G
+| codename = 
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy A26 5G 2025.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = <!-- include "caption" - Uses users default image caption if omitted -->
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Black, White, Mint, Peach Pink
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = SM-A266x<br>(Last letter varies by carrier & international models)
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]] / [[5G]]
+| released = {{Start date and age|2025|03|02}}
+| available = {{Start date and age|2025|03|19}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A25 5G]]
+| successor = [[Samsung Galaxy A27 5G]]
+| related = [[Samsung Galaxy A06]]<br />[[Samsung Galaxy A16]]<br />[[Samsung Galaxy A36 5G]]<br />[[Samsung Galaxy A56 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|164|mm|in|abbr=on}} H <br /> {{convert|77.5|mm|in|abbr=on}} W <br /> {{convert|7.7|mm|in|abbr=on}} D
+| weight = {{convert|200|g|oz|abbr=on}}
+| os = '''Original''': [[Android 15]] with [[One UI#One UI 7|One UI 7]]<br>'''Current''': [[Android 17]] with [[One UI#One UI 9|One UI 9]]
+| soc = [[Samsung Exynos|Exynos]] 1380 (5nm) (all except [[Latin America]])<br>Exynos 1280 (5nm) (Latin America)
+| cpu = Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) (Exynos 1280)<br>Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) (Exynos 1380)
+| gpu = Mali-G68 MP5 (Exynos 1380)<br>Mali-G58 (Exynos 1280)
+| modem = 
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB or 256{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = Single SIM (Nano-SIM) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = 5000{{Nbsp}}mAh
+| charging = Fast charging 25W
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Compass]]
+| display = {{convert|6.7|in|mm|abbr=on}}, Infinity-U Display<br />1080 x 2340 px resolution, 19.5:9 ratio (~385 ppi density)<br />Super AMOLED, 120Hz [[refresh rate]]
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Samsung ISOCELL (S5K)JN1; 50{{Nbsp}}[[Megapixel|MP]], f/1.8, 27mm, FoV 78.4°, 1/2.76", 0.64&nbsp;μm, PDAF, OIS
+| '''Ultrawide:''' Samsung ISOCELL (S5K)4HA; 8{{Nbsp}}[[Megapixel|MP]], f/2.2, 16mm, FoV 108.7°, 1/4.0", 1.12&nbsp;μm
+| '''Macro:''' GalaxyCore GC02M1; 2{{Nbsp}}[[Megapixel|MP]], f/2.4, 1/5.0", 1.75&nbsp;μm
+| '''Camera features:''' LED flash, [[panorama]], HDR
+| '''Video recording:''' [[4K resolution|4K]]@30fps, [[1080p]]@30fps, [[720p]]@480fps, gyro-EIS
+}}
+| front_camera = {{ubl
+| Hynix Hi-1339; 13{{Nbsp}}[[Megapixel|MP]], f/2.2, 25mm (wide), FoV 80.6°, 1/3.06", 1.12&nbsp;μm
+| '''Video recording:''' [[1080p]]@30fps
+}}
+| sound = 
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5|Bluetooth 5.3]], A2DP, LE<br />[[GPS]], [[Galileo (satellite navigation system)|GALILEO]], [[GLONASS]], [[BeiDou]], [[QZSS]], [[Near-field communication|NFC]]
+| water_resistance = IP67 dust/water resistant (up to 1m for 30 min)
+| other = 
+| sar = 
+| hac = 
+| website = 
+| references = <ref>{{cite web |url=https://www.gsmarena.com/samsung_galaxy_a26-13679.php |title=Samsung Galaxy A26 |last= |first= |date=2 March 2025 |website=GSMArena |publisher= |access-date= |quote= |archive-date=28 September 2025 |archive-url=https://web.archive.org/web/20250928162209/https://www.gsmarena.com/samsung_galaxy_a26-13679.php |url-status=live }}</ref>
+}}
+
+The '''Samsung Galaxy A26 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] designed, developed and marketed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|Galaxy A series]]. The phone was announced on March 2, 2025<ref>{{Cite web |last=Fating |first=Abhinav |date=2025-03-02 |title=Samsung Galaxy A26 5G launches with Exynos 1380 chipset and a 5,000 mAh battery |url=https://www.notebookcheck.net/Samsung-Galaxy-A26-5G-launches-with-Exynos-1380-chipset-and-a-5-000-mAh-battery.970335.0.html |access-date=2026-06-27 |website=Notebookcheck |language=en}}</ref> along with the [[Samsung Galaxy A36 5G|Galaxy A36 5G]] and the [[Samsung Galaxy A56 5G|Galaxy A56 5G]].<ref name=":1">{{cite magazine |url=https://www.wired.com/story/samsung-galaxy-a36-and-galaxy-a26-news/ |title=Samsung's Affordable Galaxy A36 and Galaxy A26 Will Get 6 Years of Software Updates |last=Chokkattu |first=Julian |date=March 1, 2025 |magazine=Wired |url-status=live |access-date=May 29, 2025 |archive-date=September 29, 2025 |archive-url=https://web.archive.org/web/20250929134548/https://www.wired.com/story/samsung-galaxy-a36-and-galaxy-a26-news/ }}</ref><ref name=":2">{{cite web |url=https://www.notebookcheck.net/Samsung-Galaxy-A26-5G-goes-official-in-India.985228.0.html |title=Samsung Galaxy A26 5G goes official in India |website=News |publisher=NotebookCheck.net |date=March 24, 2025 |accessdate=April 19, 2025 |archive-date=August 22, 2025 |archive-url=https://web.archive.org/web/20250822222945/https://www.notebookcheck.net/Samsung-Galaxy-A26-5G-goes-official-in-India.985228.0.html |url-status=live }}</ref> The phone was released on March 19, 2025.<ref>{{Cite web |last=Snyder |first=Brady |date=2025-03-01 |title=Samsung launches the Galaxy A56 5G, A36 5G, and A26 5G with 'Awesome Intelligence' |url=https://www.androidcentral.com/phones/samsung-launches-the-galaxy-a56-5g-a36-5g-and-a26-5g-with-awesome-intelligence |access-date=2025-12-25 |website=Android Central |language=en}}</ref>
+
+== Specifications ==
+
+=== Design ===
+[[File:Galaxy A26 5G (Back).jpg|thumb|Rear of Galaxy A26 5G in Mint Color|left|238x238px]]
+The front and the back is made of [[Gorilla Glass|Corning Gorilla Glass Victus+]] and has a plastic frame. The phone has a [[IP code|IP67]] water and dust resistance rating, a first for the A2x lineup.<ref name=":3">{{Cite web |last=Matei |first=Mihai |date=2025-03-01 |title=Galaxy A26 is official with water resistance and other upgrades |url=https://www.sammobile.com/news/galaxy-a26-official-water-resistance-other-upgrades/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref> It has a Key Island design with a flat frame, same as its predecessor.
+{| class="wikitable"
+!Galaxy A26 5G
+|-
+|{{ubl|{{Color icon|#f9b8a6|}} Peach Pink|{{Color icon|#dee0df|}} White|{{Color icon|#bae2d4|}} Mint|{{Color icon|#171717|}} Black}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The phone features a {{convert|6.7|in|mm|abbr=on}}, with an Infinity-U Display, 1080 x 2340 px resolution, 19.5:9 ratio (~385 ppi density), and Super AMOLED with 120Hz [[refresh rate]]. The front of the phone is similar to that of the Galaxy A16 and Galaxy A06. The display was manufactured by DB GlobalChip, marking the company's first foray into OLED panel production, which debuted in this device.<ref>{{Cite web |last=Matei |first=Mihai |date=2025-04-02 |title=The 'brain' that operates the Galaxy A26's screen is not Samsung's |url=https://www.sammobile.com/news/the-brain-that-operates-the-galaxy-a26s-screen-is-not-samsung/ |access-date=2025-12-25 |website=SamMobile |language=en-US |quote=Reports from Korea ...confirm that the Galaxy A26's AMOLED display driver integrated circuit (DDI), ..., was made by a local company that's never done an OLED IC before. The company is called DB GlobalChip and is a subsidiary of South Korea's DB HiTek foundry business. ...the Galaxy A26 was the launch pad for DB GlobalChip to enter the OLED DDI market segment as a manufacturer and supplier.}}</ref>
+
+==== Battery ====
+The phone features the same 5000mAh battery with 25W Fast Charging support from its predecessor.<ref name=":3" />
+
+==== Processor and memory ====
+The phone uses Samsung's [[Exynos]] 1380 in most countries and Exynos 1280 in [[Latin America]].<ref>{{Cite web |last=Frattari |first=Marcella |date=2025-07-10 |title=Samsung Galaxy A26 |url=https://www.visermark.com/post/samsung-galaxy-a26 |access-date=2025-12-25 |website=ViserMark |language=en |quote=The global variant includes the Exynos 1380, while the Latin American version features the Exynos 1280.}}</ref> The chipsets were first used on the [[Samsung Galaxy A54 5G|Galaxy A54 5G]] and the [[Samsung Galaxy A53 5G|Galaxy A53 5G]], respectively. Storage options include either 128GB or 256GB (both use UFS 2.2) while RAM options include 6 GB or 8 GB, both of which are the same from its predecessor.<ref name=":4">{{Cite web |date=2025-03-30 |title=Samsung Galaxy A26 review (Software and performance) |url=https://www.gsmarena.com/samsung_galaxy_a26-review-2816.php |access-date=2025-12-25 |website=GSMArena.com |language=en-US}}</ref> Support for microSD cards is still present.<ref name=":4" />
+
+'''Camera'''
+
+The camera setup was carried over from its predecessor (triple rear setup: 50 MP main camera with OIS, 8 MP ultrawide, and 2 MP macro; 13 MP front camera).<ref name=":2" />
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|50&#x20;MP (OIS)
+|f/1.8
+|[[4K resolution|4K]]@30fps
+|-
+|''Ultra-wide''
+|8&#x20;MP
+|f/2.2
+|[[1080p]]@30fps
+|-
+|''Macro''
+|2&#x20;MP
+|f/2.4
+|—
+|-
+! colspan="2" |'''Front camera'''
+|13&#x20;MP
+|f/2.2
+|1080p@30fps
+|-
+| colspan="5" |References:<ref>{{Cite web |date=2025-03-31 |title=Samsung Galaxy A26 review (Camera) |url=https://www.gsmarena.com/samsung_galaxy_a26-review-2816p5.php |access-date=2026-09-14 |website=GSMArena.com |language=en-US}}</ref>
+|}
+
+==== Ports and connectivity ====
+The Galaxy A26 5G has a USB-C 2.0 port on the bottom, a [[USB-C]] 2.0 port, 2 [[Microphone|microphones]], and a [[loudspeaker]]. On the left side is the SIM tray and SD card slot.<ref name=":0">{{Cite web |title=Samsung Galaxy A26 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_a26-13679.php |access-date=2025-11-27 |website=www.gsmarena.com}}</ref> On the right side are the volume and power buttons.
+
+For the first time in the Galaxy A2x line-up (and succeeding A2x models), the 3.5mm headphone jack has been removed.<ref>{{Cite web |last=Matei |first=Mihai |date=2025-03-11 |title=How the Galaxy A26 keeps boredom out of the equation |url=https://www.sammobile.com/news/how-galaxy-a26-keeps-boredom-out-of-the-equation/ |access-date=2026-08-30 |website=SamMobile |language=en-US |quote=Indeed, the Galaxy A26 is the first in the A2x series to ditch the 3.5mm headphone port. If you use wired headphones with your current Galaxy A2x phone, you'll have to find a compatible USB-C-3.5mm dongle or switch to wireless earbuds once you upgrade to the Galaxy A26.}}</ref>
+
+=== Software ===
+Like the [[Samsung Galaxy A56 5G|Galaxy A56]] and the [[Samsung Galaxy A36 5G|Galaxy A36]], the Galaxy A26 is also set to receive 6 OS upgrades and 6 years of security updates (until 2031; which is a first for the A2x line up).<ref name=":1" /> It also has AI features dubbed "Awesome Intelligence".<ref>{{Cite web |last=Bonggolto |first=Jay |date=2025-03-26 |title=Samsung's new budget phones swap full Galaxy AI for 'Awesome Intelligence' in the US |url=https://www.androidpolice.com/samsungs-new-budget-phones-arrive-in-the-us-with-awesome-intelligence/ |access-date=2025-11-30 |website=Android Police |language=en}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A26 5G'''
+|[[Android 15]]<br><small>(One UI 7.0)</small>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Sagar |date=2025-09-30 |title=Samsung Galaxy A26 is receiving the One UI 8 stable update |url=https://www.gsmarena.com/samsung_galaxy_a26_one_ui_8_stable_update-news-69720.php |access-date=2025-12-25 |website=GSMArena.com |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-05-25 |title=Stable One UI 8.5 update reaches Galaxy A26 |url=https://www.sammobile.com/news/stable-one-ui-8-5-update-reaches-galaxy-a26/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik|first=Abid Iqbal |date=2026-10-23 |title=Samsung updates Galaxy A26 with One UI 9.0 (Android 17)|url=https://www.sammobile.com/news/samsung-updates-galaxy-a26-with-one-ui-9-0-android-17/ |access-date=2026-10-23 |website=SamMobile|language=en-US}}</ref>
+|
+|
+|
+|
+|''Within 2031''<ref name=":1" />
+|}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|1=https://samsungmobilepress.com/media-assets/galaxy-a26-5g?tab=specs|name=Official Galaxy A26 5G specifications page on the Samsung Mobile Press website}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Discontinued Samsung Galaxy smartphones|A24]]
+[[Category:Samsung Galaxy A series|A24]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+
+
+{{Samsung-phone-stub}}

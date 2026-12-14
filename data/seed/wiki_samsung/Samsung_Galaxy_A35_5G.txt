@@ -1,0 +1,181 @@
+{{Short description|2024 Android-based smartphone by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A35 5G
+| subtitle = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| logo_alt = 
+| image = Samsung Galaxy A35 5G 2024 (1).jpg
+| image_size = 200px
+| alt = 
+| caption = Samsung Galaxy A35 5G on display at a Samsung store in the Philippines
+| codename = 
+| aka = 
+| brand = [[Samsung Galaxy]]
+| developer = 
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| colors = Awesome Iceblue, Awesome Lilac, Awesome Lemon, Awesome Navy.
+| series = [[Samsung Galaxy A series]]
+| series_label = 
+| family = 
+| model_number = 
+| networks = GSM / HSPA / LTE / 5G
+| released = {{Start date and age|2024|3|15}}
+| available = <!-- Country {{Start date|df=y|YYYY|MM|DD}} (Retailer) -->
+| discontinued = {{Start date and age|2025|03|02}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A34 5G]]
+| successor = [[Samsung Galaxy A36 5G]]
+| related = [[Samsung Galaxy A05]]<br /> [[Samsung Galaxy A15]]<br />[[Samsung Galaxy A25 5G]]<br />[[Samsung Galaxy A55 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = <!-- {{convert|161.7|mm|in|abbr=on}} H <br /> {{convert|78|mm|in|abbr=on}} W <br /> {{convert|8.2|mm|in|abbr=on}} D -->
+| weight = <!-- {{convert|209|g|oz|abbr=on}} -->
+| os = '''Original:''' [[Android 14]] with [[One UI#One UI 6|One UI 6.1]]<br>'''Current:''' [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = Exynos 1380 (5 nm)
+| cpu = Octa-core (4×2.4 GHz Cortex-A78 & 4×2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MP5
+| modem = 
+| memory = 6 and 8{{Nbsp}}GB RAM
+| storage = 128 and 256{{Nbsp}}GB
+| memory_card = 
+| sim = Nano-SIM and [[eSIM]]
+| battery = Li-Ion 5000 mAh
+| charging = Fast charging 25W
+| display = {{convert|6.6|in|mm|abbr=on}}<br />{{Resx|1080|2340}} px resolution, 19.5:9 ratio (~396 ppi density)<br />Super AMOLED, 120Hz [[refresh rate]]
+| media = 
+| sound = Stereo speakers
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Samsung ISOCELL (S5K)GN8; 50 MP, f/1.8, 25mm, FoV 82°, 1/1.96", 0.8μm, PDAF, OIS
+| '''Ultrawide:''' GalaxyCore GC08A3; 8 MP, f/2.2, 16mm, FoV 108.7°, 1/4.0", 1.12µm
+| '''Macro:''' GalaxyCore GC05A3; 5 MP, f/2.4, 1/5.0", 1.12µm, fixed focus
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' 4K@30fps, 1080p@30/60fps, 720p@480fps; gyro-EIS
+}}
+| front_camera = {{ubl
+| Samsung ISOCELL (S5K)3L6; 13 MP, f/2.2, 25mm (wide), FoV 80.6°, 1/3.06", 1.12µm
+| '''Video recording:''' 4K@30fps, 1080p@30/60fps
+}}
+| connectivity = [[Wi-Fi 6]] 802.11 a/b/g/n/ac/ax, dual-band, Wi-Fi Direct<br />Bluetooth	5.3, A2DP, LE
+| input = * [[Multi-Touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C]]
+| water_resistance = IP67 (up to 1m for 30 min)
+| other = 
+| status = Discontinued
+| hac = 
+| test_mode = 
+| made_in = 
+| website = 
+| references = 
+}}
+The '''Samsung Galaxy A35 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by Samsung Electronics as a part of its [[Samsung Galaxy A series|Galaxy A series]]. It was announced on March 11, 2024 and was released four days later, alongside the [[Samsung Galaxy A55 5G|Galaxy A55 5G]].<ref>{{Cite web|url=https://www.gsmarena.com/samsungs_galaxy_a55_5g_and_a35_5g_are_official_and_extra_secure-news-61922.php|title=Samsung's Galaxy A55 and A35 are official with 6.6" OLED screens, focus on security|date=11 March 2024|website=GSMArena}}</ref><ref>{{Cite web|url=https://news.samsung.com/global/samsung-galaxy-a55-5g-and-galaxy-a35-5g-awesome-innovations-and-security-engineered-for-everyone|title=Samsung Galaxy A55 5G and Galaxy A35 5G: Awesome Innovations and Security Engineered for Everyone|date=11 March 2024|website=Samsung Newsroom}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The front is made of [[Corning Inc.|Corning]] [[Gorilla Glass|Gorilla Glass Victus+]], while the back uses glass with an unspecified protection.<ref name=":3">{{Cite web|url=https://www.androidauthority.com/samsung-galaxy-a35-5g-3424260/|title=Samsung Galaxy A35 5G takes the no-nonsense approach to a dependable smartphone|last=Aamir|first=Siddiqu|website=Android Authority|date=11 March 2024 |access-date=2024-03-11|archive-date=2025-07-17|archive-url=https://web.archive.org/web/20250717193938/https://www.androidauthority.com/samsung-galaxy-a35-5g-3424260/|url-status=live}}</ref> It also features [[IP code|IP67]] dust and water resistance. The design of the Galaxy A35 5G is similar to the entire Galaxy Ax5 lineup, featuring a flat (plastic) frame and the Key Island. On the right side, there is the volume rocker and the power button.<ref>{{Cite web |last=Anastasov |first=Aleksandar |date=2026-09-19 |title=Samsung Galaxy A35 5G Review: The affordable phone camera you want to take with you |url=https://www.phonearena.com/reviews/samsung-galaxy-a35-5g-review_id6229 |access-date=2026-09-20 |website=PhoneArena |language=en-US}}</ref>
+
+Unlike its predecessors, the A35 has a hole punch display like A55 instead of a teardrop notch making it the first in the A3x lineup to have this feature.<ref>{{Cite web |last=Akhtar |first=Iyaz |date=2024-05-02 |title=Samsung Galaxy A35 5G Review |url=https://www.pcmag.com/reviews/samsung-galaxy-a35-5g |access-date=2026-09-20 |website=PCMAG |language=en}}</ref>
+{| class="wikitable"
+!Galaxy A35 5G
+|-
+|{{ubl|{{Color icon|#cbd9e7|}} Awesome Iceblue|{{Color icon|#d4c7d9|}} Awesome Lilac|{{Color icon|#e7e9a5|}} Awesome Lemon|{{Color icon|#3e424b|}} Awesome Navy}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The Galaxy A35 5G features a 6.6-inch Super AMOLED display with a 120Hz refresh rate (same as its predecessor), albeit it now has a punch-hole (Infinity-O) cutout (compared to the teardrop (Infinity-U) notch), a first for the Galaxy A3x lineup.<ref>{{Cite web |last=Akhtar |first=Iyaz |date=2024-05-02 |title=Samsung Galaxy A35 5G Review |url=https://www.pcmag.com/reviews/samsung-galaxy-a35-5g |access-date=2026-06-12 |website=PCMAG |language=en}}</ref>
+
+==== Processor and memory ====
+The smartphone is equipped with the in-house [[Exynos|Samsung Exynos]] 1380 [[System on a chip|SoC]], which was first used on the [[Samsung Galaxy A54 5G|Galaxy A54 5G]]. It is paired with 6 GB or 8GB of RAM and 128 GB or 256 GB (both with UFS 2.2)<ref>{{Cite web |last=Masiero |first=Manuel |date=2024-05-06 |title=Samsung Galaxy A35 5G review - A powerful all-rounder with Galaxy S design for under $300 |url=https://www.notebookcheck.net/Samsung-Galaxy-A35-5G-review-A-powerful-all-rounder-with-Galaxy-S-design-for-under-300.834052.0.html |access-date=2026-06-12 |website=Notebookcheck |language=en}}</ref> of internal storage. It is the last Galaxy A3x model that supports expandable storage via microSD cards.
+
+==== Battery ====
+The smartphone features a non-removable [[Lithium-ion battery|Li-Ion]] 5000&nbsp;[[Ampere-hour|mAh]] battery with a 25W fast charging support, similar with its predecessor.<ref name=":1">{{Cite news |title=Samsung Galaxy A35 review |url=https://www.gsmarena.com/samsung_galaxy_a35-review-2682.php |archive-url=https://web.archive.org/web/20251210211233/https://www.gsmarena.com/samsung_galaxy_a35-review-2682.php |archive-date=2025-12-10 |access-date=2025-12-29 |work=GSMArena |language=en-US |url-status=live }}</ref>
+
+==== Camera ====
+It has a triple rear camera setup (with the ultrawide and macro cameras carried over from [[Samsung Galaxy A34 5G|its predecessor]]): 50 MP main (a slight upgrade from the 48 MP found on its predecessor), 8 MP ultrawide (f/2.2), and 5 MP macro (f/2.4). The smartphone also features a [[Front-facing camera|front-facing]] 13&nbsp;MP wide-angle camera. Both main and front cameras can record video in [[4K resolution|4K]] resolution at 30&nbsp;[[Frame rate|fps]].<ref name=":1" />
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|50&#x20;MP (OIS)
+|f/1.8
+|[[4K resolution|4K]]@30fps
+|-
+|''Ultra-wide''
+|8&#x20;MP
+|f/2.2
+|[[1080p]]@30fps
+|-
+|''Macro''
+|5&#x20;MP
+|f/2.4
+|—
+|-
+! colspan="2" |'''Front camera'''
+|13&#x20;MP
+|f/2.2
+|4K@30fps
+|-
+| colspan="5" |References:<ref>{{Cite web |date=2024-03-21 |title=Samsung Galaxy A35 review (Camera, photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a35-review-2682p5.php |access-date=2026-09-20 |website=GSMArena |language=en-US}}</ref>
+|}
+
+==== Ports and connectivity ====
+On the bottom of the smartphone, there is a [[USB-C]] 2.0 port, two [[Microphone|microphones]] and [[Stereophonic sound|stereo speakers]]. On the top, there is an additional microphone and, depending on the model, either a hybrid [[dual SIM]] tray (SIM 1 + SIM 2 or SIM 1 + [[SD card|microSD]]) or a single SIM tray.<ref name=":3" />
+
+=== Software ===
+Alongside the [[Samsung Galaxy A15|Galaxy A15]], [[Samsung Galaxy A25 5G|Galaxy A25]], and the [[Samsung Galaxy A55 5G|Galaxy A55 5G]], the device is slated to receive 4 OS upgrades and 5 years of security updates (until 2029).<ref name=":0">{{Cite web |date=11 March 2024 |title=Samsung Galaxy A55 5G and Galaxy A35 5G: Awesome Innovations and Security Engineered for Everyone |url=https://news.samsung.com/global/samsung-galaxy-a55-5g-and-galaxy-a35-5g-awesome-innovations-and-security-engineered-for-everyone |website=Samsung Newsroom}}</ref> It also marks the last time these devices will receive this level of support, as its successors all had 6 years of support.<ref name=":2">{{Cite web |last=Mishra |first=Abhijeet |date=2024-03-11 |title=Galaxy A55 and A35: Seven years of software updates or five? |url=https://www.sammobile.com/news/samsung-galaxy-a55-a35-how-many-software-updates/ |access-date=2026-09-20 |website=SamMobile |language=en-US}}</ref>
+
+Starting with the Galaxy A35, the Galaxy A3x series no longer supports 32-bit ARMv7 applications due to restrictions in the SoC. Devices that were released prior to the Galaxy A35 continue to support 32-bit apps.<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=2025-02-07 |website=docs.samsungknox.com |archive-date=2025-02-07 |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live }}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A35 5G'''
+|[[Android 14]]<br><small>(One UI</small> <small>6.1)</small>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-08 |title=Galaxy A35 starts getting One UI 7 update |url=https://www.sammobile.com/news/galaxy-a35-one-ui-7-update-released-korea/ |access-date=2025-12-29 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-09-29 |title=Samsung releases stable One UI 8 update for Galaxy A35 |url=https://www.sammobile.com/news/samsung-releases-stable-one-ui-8-update-galaxy-a35/ |access-date=2025-12-29 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026'''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-05-26 |title=One UI 8.5 update starts rolling out to the Galaxy A35 |url=https://www.sammobile.com/news/galaxy-a35-one-ui-8-5-update-stable-released/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-21 |title=Samsung releases stable One UI 9.0 update for Galaxy A35 |url=https://www.sammobile.com/news/samsung-releases-stable-one-ui-9-0-update-galaxy-a35/ |access-date=2026-10-21 |website=SamMobile |language=en-US}}</ref>
+|
+|''Expected within 2029''<ref name=":2" />
+|}
+
+== References ==
+{{reflist}}
+
+== External links ==
+
+* {{Official website|1=https://www.samsungmobilepress.com/media-assets/galaxy-a35-5g?tab=specs|name=Official Galaxy A35 5G specifications on Samsung Mobile Press}}<br />
+{{S-start}}
+{{Succession box
+| title = Samsung Galaxy A35 5G
+| years = 2024
+| before = [[Samsung Galaxy A34 5G]]
+| after = [[Samsung Galaxy A36 5G]]
+}}
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Samsung Galaxy A series|A35]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung smartphones|Galaxy A35]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

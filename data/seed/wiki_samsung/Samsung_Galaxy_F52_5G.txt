@@ -1,0 +1,86 @@
+{{Short description|Android smartphone manufactured by Samsung Electronics}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy F52 5G
+| codename         = 
+| logo             = <!-- file name only, i.e. example.png -->
+| logo_size        = <!-- include "px" - Uses users default image size if omitted -->
+| image            = <!-- file name only, i.e. example.png -->
+| image_size       = <!-- include "px" - Uses users default image size if omitted -->
+| alt              = 
+| caption          = 
+| brand            = [[Samsung Galaxy]]
+| manufacturer     = [[Samsung Electronics|Samsung]]
+| slogan           = <!-- Phone-specific slogan; must cite source -->
+| colors           = 
+| series           = [[Samsung Galaxy F series]]
+| model_number     = 
+| networks         = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]] / [[5G]]
+| released         = {{Start date and age|2021|05|20}}
+| available        = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued     = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold       = 
+| units_shipped    = 
+| successor        = [[Samsung Galaxy M54|Samsung Galaxy F54 5G]]
+| related          = [[Samsung Galaxy F02s]] <br /> [[Samsung Galaxy F12]] <br /> [[Samsung Galaxy F22]] <br /> [[Samsung Galaxy F42 5G]] <br /> [[Samsung Galaxy F62]]
+| type             = [[Smartphone]]
+| form_factor      = 
+| dimensions       = {{convert|164.6|mm|in|abbr=on}} H <br /> {{convert|76.3|mm|in|abbr=on}} W <br /> {{convert|8.1|mm|in|abbr=on}} D
+| weight           = {{convert|199|g|oz|abbr=on}}
+| os               = '''Original:''' [[Android 11]] with [[One UI]] 3.1 <br /> '''Current:''' [[Android 13]] with One UI 5.1
+| soc              = [[Qualcomm Snapdragon]] 750G 5G (8 nm)
+| cpu              = Octa-core (2x2.2 GHz Kryo 570 & 6x1.8 GHz Kryo 570)
+| gpu              = [[Adreno]] 619
+| modem            = 
+| memory           = 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage          = 128{{Nbsp}}GB
+| memory_card      = microSDXC
+| sim              = Hybrid Dual SIM (Nano-SIM, dual stand-by)
+| battery          = 4500 mAh
+| charging         = Fast charging 25W
+| input            = [[Multi-touch]] [[Touchscreen|screen]]
+| display          = {{convert |6.6|in|mm|abbr=on}}, 104.9 cm2 (~83.6% screen-to-body ratio)<br />1080 x 2408 pixels, 20:9 ratio (~400 ppi density)
+| external_display = 
+| rear_camera      = 64 MP, f/1.8, (wide), PDAF<br />8 MP, f/2.2, (ultrawide), 1.12&nbsp;μm<br />2 MP, f/2.4, (macro)<br />2 MP, f/2.4, (depth)
+| front_camera     = 16 MP, f/2.0, (wide)
+| sound            = Loudspeaker, 3.5mm jack
+| connectivity     = Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct, hotspot<br />Bluetooth 5.0, A2DP, LE<br />A-GPS, GLONASS, GALILEO, BDS
+| water_resistance = 
+| other            = 
+| sar              = 
+| hac              = 
+| website          = <!-- {{URL|www.example.com}} -->
+| references       = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_f52_5g-ampp-10900.php|title= Samsung Galaxy F52 5G|author= GSMArena|date= 20 May 2021|website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref>
+}}
+'''Samsung Galaxy F52 5G''' is a mid-range [[Android (operating system)|Android]] [[smartphone]] manufactured by [[Samsung Electronics]] as part of the [[Samsung Galaxy F series|Galaxy F series]].<ref name=":0">{{Cite web|author1=Sagar |title=Samsung Galaxy F52 5G announced with Snapdragon 750G and 120Hz screen|url=https://www.gsmarena.com/samsung_galaxy_f52_5g_specs_price_sale_date-news-49209.php|website=gsmarena.com}}</ref><ref name=":3">{{Cite web|title=Samsung's first 5G Galaxy F phone is official in a market where no one will buy it|url=https://www.sammobile.com/news/samsung-galaxy-f52-5g-official-in-market-where-no-one-will-buy-it|website=sammobile.com|date=18 May 2021 }}</ref> It is the first 5G-capable device in the Galaxy F series. It was announced in May 2021 in [[China]]<ref name=":4">{{Cite web|title=Samsung Galaxy F52 launched with a Snapdragon 750G SoC, 8 GB of RAM and a 120 Hz display|url=https://www.notebookcheck.net/Samsung-Galaxy-F52-launched-with-a-Snapdragon-750G-SoC-8-GB-of-RAM-and-a-120-Hz-display.540834.0.html|website=notebookcheck.net|date=24 May 2021 }}</ref> and is the first phone in the Galaxy F series to be available in China.<ref>{{Cite web|title=The Samsung Galaxy F52 5G will go on pre-order this Thursday in China|url=https://www.gsmarena.com/the_samsung_galaxy_f52_5g_will_go_on_preorder_this_thursday_in_china-news-49147.php|website=gsmarena.com}}</ref>
+
+== Specifications ==
+
+=== Design ===
+Source:<ref name=":1">{{Cite web|title=Samsung Galaxy F52 5G - Full Phone Specifications|url=https://www.gsmarena.com/samsung_galaxy_f52_5g-10900.php|website=gsmarena.com}}</ref>
+
+Samsung Galaxy F52 5G measures 164.6 × 76.3 × 8.7 mm and weighs 199 grams. It has a 6.6-inch display with a punch hole at the top right for the front-facing camera.<ref name=":2">{{Cite web|author1=Michail |title=Samsung Galaxy F52 5G appears in Google Play Console listing|url=https://www.gsmarena.com/samsung_galaxy_f52_5g_appears_in_google_play_console_listing_-news-48872.php|website=gsmarena.com}}</ref> Both the frame and the back panel are made of plastic. It has a side-mounted capacitive fingerprint reader that doubles as the power button and a volume rocker at the right, a hybrid dual SIM tray with one of the SIM slots that can be used as a [[SD card|microSD]] card slot at the left, and a 3.5 mm audio jack, a [[USB-C]] port and a microphone at the bottom.<ref>{{Cite web|author1=Peter |title=Samsung Galaxy F52 5G photos and price tag surface ahead of announcement|url=https://www.gsmarena.com/samsung_galaxy_f52_5g_photos_and_price_tag_surface_ahead_of_announcement-news-49033.php|website=gsmarena.com}}</ref> It is available in white and black.
+
+=== Hardware ===
+Source:<ref name=":1" />
+
+Samsung Galaxy F52 5G is powered by the [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] 750G<ref>{{Cite web|title=Snapdragon 750G 5G Mobile Platform|url=https://www.qualcomm.com/products/snapdragon-750g-5g-mobile-platform|website=qualcomm.com}}</ref><ref>{{Cite web|title=Qualcomm Snapdragon 750G 5G|url=https://www.notebookcheck.net/Qualcomm-Snapdragon-750G-5G-Processor-Benchmarks-and-Specs.509004.0.html|website=notebookcheck.net}}</ref><ref>{{Cite web|author1=Peter |title=Snapdragon 750G unveiled with mmWave 5G support, AI noise suppression|url=https://www.gsmarena.com/snapdragon_750g_unveiled_with_mmwave_5g_support_ai_noise_suppression-news-45396.php|website=gsmarena.com}}</ref><ref name=":2" /> [[System on a chip|system-on-chip]] with 8 nm process, an integrated 5G modem, an octa-core [[Central processing unit|CPU]] consisting of a high-performance cluster with 2×2.2 GHz [[Kryo]] 570 Gold ([[ARM Cortex-A77|Cortex A77]]-based) cores and a high-efficiency cluster with 6×1.8 GHz Kryo 570 Silver ([[ARM Cortex-A55|Cortex A55]]-based) cores, and an [[Adreno]] 619 [[Graphics processing unit|GPU]]. The SoC is paired with 8 [[Gigabyte|GB]] [[Random-access memory|RAM]] and 128 GB internal storage that can be expanded through the hybrid SIM/microSD card slot up to 1 TB.<ref name=":0" /> It has a quad rear camera setup with a 64 MP main camera, an 8 MP ultrawide camera, a 2 MP macro camera and a 2 MP depth sensor.<ref name=":0" /> There is a 16 MP front-facing camera located in the punch hole on the display.<ref name=":0" /> It has a 6.6-inch [[TFT LCD]] with 1080×2408 pixels resolution, 20:9 [[Display aspect ratio|aspect ratio]], 400 PPI [[pixel density]] and 120 Hz refresh rate.<ref name=":0" /> It has a 4500 mAh non-removable battery with 25W fast charging support.<ref name=":0" />
+
+=== Software ===
+Source:<ref name=":1" />
+
+Samsung Galaxy F52 5G is shipped with [[Android 11]]<ref name=":2" /> and [[One UI]] 3.1, but it can be upgraded up to [[Android 13]] and [[One UI]] 5.1.
+
+== Release ==
+Samsung Galaxy F52 5G has only been released in [[China]] so far. It costs CNY1,999 ($310/€255) in China and is sold with 8 GB RAM and 128 GB internal storage.<ref name=":0" /><ref name=":3" /><ref name=":4" />
+
+== References ==
+{{Reflist}}
+
+{{Samsung Galaxy F}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|F52]]
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Mobile phones with multiple rear cameras]]

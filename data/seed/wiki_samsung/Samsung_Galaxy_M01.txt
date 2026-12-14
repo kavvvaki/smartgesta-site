@@ -1,0 +1,155 @@
+{{Short description|Samsung smartphone announced in June 2020}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy M01<br>Samsung Galaxy M01 Core
+| codename         = 
+| logo             = <!-- file name only, i.e. example.png -->
+| brand            = [[Samsung]]
+| image            = 
+| caption          = 
+| family           = [[Samsung Galaxy]]
+| manufacturer     = [[Samsung Electronics]]
+| slogan           = <!-- Phone-specific slogan; must cite source -->
+| colors           = Black, blue, red
+| series           = [[Samsung Galaxy M series|Galaxy M]]
+| model_number     = 
+| networks         = 
+| released         = {{Start date and age|2020|06}}
+| available        = <!-- {{Start date and age|YYYY|MM|DD}} -->
+| discontinued     = <!-- {{End date and age|YYYY|MM|DD}} -->
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = 
+| successor        = 
+| related          = Samsung Galaxy M01s
+| type             = 
+| form_factor      = 
+| dimensions       = 
+| weight           = {{convert|168|g|oz|abbr=on}}
+| os               = Original: Android 10, Upgradable to: Android 12
+| soc              = [[Qualcomm]] Snapdragon 439
+| cpu              = [[Octa-core]] (4x1.95 GHz Cortex-A53 & 4x1.45 GHz Cortex A53)
+| gpu              = [[Adreno]] 505
+| modem            = 
+| memory           = 3 GB [[Random access memory|RAM]]
+| storage          = 32 GB internal storage
+| memory_card      = 
+| sim              = 
+| battery          = 4000 [[mAh]] Li-ion battery (non-removable)
+| charging         = 
+| input            = 
+| display          = {{convert|5.7|in|cm|abbr=on}} PLS IPS 720 x 1520 pixels, 19:9 ratio (~294 ppi density)
+| external_display = 
+| rear_camera      = 13 MP wide, 2 MP depth
+| front_camera     = 5 MP
+| sound            = 
+| connectivity     = Wi-Fi, Wi-Fi Direct, [[mobile hotspot| Wi-Fi Hotspot]], Bluetooth
+| water_resistance = 
+| other            = 
+| sar              = Sar EU: 0.42 W/kg (head) 1.56 W/kg (body)
+| hac              = 
+| website          = {{URL|https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m01-black-32gb-sm-m015gzkdins/}}
+| references       = 
+<ref name="gsm">{{cite web
+ |title=Samsung Galaxy M01 – Full phone specifications
+ |url=https://www.gsmarena.com/samsung_galaxy_m01-10216.php
+ |website=GSMArena
+ |access-date=23 April 2026
+}}</ref>
+<ref name="sammobile">{{cite web
+ |title=Samsung Galaxy M01
+ |url=https://www.sammobile.com/samsung/galaxy-m01/
+ |website=SamMobile
+ |access-date=23 April 2026
+}}</ref>
+<ref name="ndtv">{{cite web
+ |title=Samsung Galaxy M01 Price in India
+ |url=https://gadgets.ndtv.com/samsung-galaxy-m01-price-in-india-94011
+ |website=NDTV Gadgets 360
+ |access-date=23 April 2026
+}}</ref>
+<ref name="indianexpress">{{cite web
+ |title=Samsung Galaxy M01, M11 launched in India: Price, specifications
+ |url=https://indianexpress.com/article/technology/mobile-tabs/galaxy-m01-m11-india-launch-price-specifications-6438905/
+ |website=The Indian Express
+ |access-date=23 April 2026
+}}</ref>
+<ref name="pickybeast">{{cite web
+ |title=Samsung Galaxy M01 Review
+ |url=https://pickybeast.com/2020/07/galaxy-m01-review.html
+ |website=PickyBeast
+ |access-date=23 April 2026
+}}</ref>
+<ref name="gizmochina">{{cite web
+ |title=Samsung Galaxy M01 Product Page
+ |url=https://www.gizmochina.com/product/samsung-galaxy-m01/
+ |website=GizmoChina
+ |access-date=23 April 2026
+}}</ref>
+<ref name="91mobiles">{{cite web
+ |title=Samsung Galaxy M01 Price in India
+ |url=https://www.91mobiles.com/samsung-galaxy-m01-price-in-india
+ |website=91mobiles
+ |access-date=23 April 2026
+}}</ref>
+<ref name="digit">{{cite web
+ |title=Samsung Galaxy M01 Price
+ |url=https://www.digit.in/mobile-phones/samsung-galaxy-m01-price-197777.html
+ |website=Digit
+ |access-date=23 April 2026
+}}</ref>
+<ref name="cashify">{{cite web
+ |title=Samsung Galaxy M01 Price in India
+ |url=https://www.cashify.in/samsung-galaxy-m01-price-in-india
+ |website=Cashify
+ |access-date=23 April 2026
+}}</ref>
+<ref name="fonearena">{{cite web
+ |title=Samsung Galaxy M01 Specifications
+ |url=https://www.fonearena.com/samsung-galaxy-m01_9480.html
+ |website=FoneArena
+ |access-date=23 April 2026
+}}</ref>
+<ref name="gadgetsnow">{{cite web
+ |title=Samsung Galaxy M01
+ |url=https://www.gadgetsnow.com/amp/mobile-phones/Samsung-Galaxy-M01
+ |website=Gadgets Now
+ |access-date=23 April 2026
+}}</ref>
+<ref name="android">{{cite web
+ |title=Samsung Galaxy A41, M01 Receive Android 11 Update
+ |url=https://gadgets.ndtv.com/mobiles/news/samsung-a41-m01-android-11-update-one-ui-3-1-core-india-a415fxxu1cud4-m015gxxu3bud9-galaxy-2423771
+ |website=NDTV Gadgets 360
+ |access-date=23 April 2026
+}}</ref>
+}}
+
+The '''Samsung Galaxy M01''' is an [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by [[Samsung Electronics]]. It was announced in June 2020. The phone has PLS IPS display, a 13 MP camera and a 2 MP depth camera. This phone has a 4000 mAh Li-ion battery.<ref name="gsm"/>
+
+==Specifications==
+===Hardware===
+The Galaxy M01 has a 5.7 inch PLS IPS display with 720x1520 pixel resolution. It has pixel density of ~294 ppi. The phone measures 147.5mm x 70.9mm x 9.8 mm. It is powered by Snapdragon 439 soc. It has an Octa-core (4x1.95 GHz Cortex-A53 & 4x1.45 GHz Cortex A53) CPU and Adreno 505 GPU. It comes with 3 RAM and 32 GB internal storage. It has 4000 mAh Li-ion battery.<ref name="gsm"/>
+
+====Cameras====
+The Samsung Galaxy M01 has a 13 MP camera and a 2 MP depth camera. It also has a 5 MP single front camera. Both the cameras can record video in 1080p in 30fps.<ref name="gsm"/>
+
+===Software===
+The Samsung Galaxy M01 comes preinstalled with [[Android 10]].<ref name="android"/> It also got Android 12 update.
+
+===Design===
+The Samsung Galaxy M01 comes in Black, blue and red colors.<ref name="gsm"/>
+
+==See also==
+*[[Samsung Electronics]]
+*[[Samsung Galaxy]]
+*[[Samsung Galaxy A01]]
+*[[Samsung Galaxy M series]]
+*[[Samsung Galaxy A series]]
+*[[One UI]]
+
+==References==
+{{Reflist}}
+
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Discontinued Samsung Galaxy smartphones|M01]]
+[[Category:Samsung Galaxy M series|M01]]
+[[Category:Mobile phones with multiple rear cameras]]

@@ -1,0 +1,81 @@
+{{Short description|Android smartphone manufactured by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M52 5G
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = SGalaxyM52 5G.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = 
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics|Samsung]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = 
+| series = [[Samsung Galaxy M series]]
+| model_number = 
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]] / [[5G]]
+| released = <!-- {{Start date and age|YYYY|MM|DD}} -->
+| available = {{Start date|2021|10|03}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy M51]]
+| successor = [[Samsung Galaxy M53 5G]]
+| related = 
+| type = [[Phablet]]
+| form_factor = Slate
+| dimensions = {{convert|164.2|mm|in|abbr=on}} H <br /> {{convert|76.4|mm|in|abbr=on}} W <br /> {{convert|7.4|mm|in|abbr=on}} D
+| weight = {{convert|173|g|oz|abbr=on}}
+| os = [[Android 11]] with [[One UI]] 3.1 upgradable to [[Android 13]] with [[One UI]] 5.1
+| soc = Qualcomm SM7325 Snapdragon 778G 5G (6 nm)
+| cpu = Octa-core (4x2.4 GHz Kryo 670 & 4x1.8 GHz Kryo 670)
+| gpu = Adreno 642L
+| modem = 
+| memory = 6 GB / 8 GB [[Random-access memory|RAM]]
+| storage = 128 [[Gigabyte|GB]]
+| memory_card = microSDXC
+| sim = Hybrid Dual SIM (Nano-SIM, dual stand-by)
+| battery = 5000 mAh Li-Ion non-removable battery
+| charging = 25W fast charging
+| input = '''Sensors''': Fingerprint (side-mounted), accelerometer, gyro, proximity, compass
+| display = 6.7 inches, 108.4 cm2 (~86.4% screen-to-body ratio)<br />1080 x 2400 pixels, 20:9 ratio (~393 ppi density)<br />Super AMOLED Plus, 120Hz, HDR10, <br />Corning Gorilla Glass 5
+| external_display = 
+| rear_camera = 64 MP, f/1.8, 26mm wide, PDAF<br />12 MP, f/2.2, 123˚, ultrawide<br />5 MP, f/2.4, macro<br />LED flash, panorama, HDR<br />4K@30fps and 1080p@30/60fps video recording
+| front_camera = 32 MP, f/2.2, wide<br />1080p@30/60fps video recording
+| sound = Loudspeaker
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct, hotspot<br />Bluetooth 5.0, A2DP, LE<br />USB [[USB-C|Type-C]] 2.0
+| water_resistance = 
+| other = 
+| sar = 
+| hac = 
+| website = <!-- {{URL|www.example.com}} -->
+| references = <ref name=":0" />
+}}
+
+The '''Samsung Galaxy M52 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy M series|Galaxy M series]]. The device was scheduled to be launched on 19 September 2021 in India but the launch event was postponed to 28 September 2021.<ref>{{Cite web|title=The Samsung Galaxy M52 misses its launch date, but is still on its way|url=https://www.notebookcheck.net/The-Samsung-Galaxy-M52-misses-its-launch-date-but-is-still-on-its-way.562928.0.html|website=noebookcheck.net|date=20 September 2021 }}</ref><ref name=":1">{{Cite web|title=Samsung Galaxy M52 5G launched in India|url=https://www.gsmarena.com/samsung_galaxy_m52_5g_india_price_sale_date-news-51157.php|website=gsmarena.com}}</ref><ref>{{Cite web|title=Samsung reveals pricing and full spec data for the Galaxy M52 5G in India|url=https://www.notebookcheck.net/Samsung-reveals-pricing-and-full-spec-data-for-the-Galaxy-M52-5G-in-India.567252.0.html|website=notebookcheck.net|date=29 September 2021 }}</ref> It was unveiled on 24 September 2021.<ref name=":2">{{Cite web|title=Samsung Galaxy M52 5G quietly goes official|url=https://www.gsmarena.com/samsung_galaxy_m52_5g_deemed_official_in_poland-news-51120.php|website=gsmarena.com}}</ref> Its key features are Qualcomm's new upper mid-range SoC Snapdragon 778G 5G,<ref>{{Cite web|title=Qualcomm launches and then delists the Snapdragon 778G 5G, a mid-range SoC based on a 6 nm process|url=https://www.notebookcheck.net/Qualcomm-launches-and-then-delists-the-Snapdragon-778G-5G-a-mid-range-SoC-based-on-a-6-nm-process.539950.0.html|website=notebookcheck.net|date=18 May 2021 }}</ref><ref name=":3">{{Cite web|title=Snapdragon 778G 5G Mobile Platform|url=https://www.qualcomm.com/products/snapdragon-778g-5g-mobile-platform|website=qualcomm.com|access-date=2021-10-04|archive-date=2021-05-18|archive-url=https://web.archive.org/web/20210518040632/https://www.qualcomm.com/products/snapdragon-778g-5g-mobile-platform|url-status=dead}}</ref> 120 Hz Super AMOLED Plus display, a triple camera setup with a 64 MP main camera and a 5000 mAh battery with 25W fast charging support.<ref name=":0">{{Cite web|title=Samsung Galaxy M52-Full Phone Specifications|url=https://www.gsmarena.com/samsung_galaxy_m52_5g-11110.php|website=gsmarena.com}}</ref><ref name=":4">{{Cite web|title=Samsung Galaxy M52 5G{{!}} Introductory Price : Starting ₹26,999|url=https://www.amazon.in/b?node=27016191031|website=amazon.in}}</ref><ref>{{Cite web|title=Samsung Galaxy M52 5G, Galaxy F42 5G Go on Sale in India With Amazon, Flipkart Festive Discounts|url=https://gadgets.ndtv.com/mobiles/news/samsung-m52-f42-5g-india-sale-amazon-great-indian-festival-flipkart-big-billion-days-discount-price-specifications-galaxy-2561262|website=gadgets.ndtv.com|date=2 October 2021 }}</ref> It went on sale on 3 October 2021 in India.<ref name=":1" />
+
+== Specifications ==
+
+=== Design ===
+Samsung Galaxy M52 5G has a plastic frame and a plastic back panel, the front side is covered by glass. It has volume buttons and a recessed power button that doubles as a fingerprint reader at the right, a [[SIM card|SIM]]/[[SD card|microSD]] card tray at the left and a [[USB-C]] port at the bottom.<ref name=":8">{{Cite web|title=Samsung Galaxy M52 5G review: Sleek design, top-notch display and big battery|url=https://www.businessinsider.in/tech/mobile/news/samsung-galaxy-m52-5g-review-sleek-design-top-notch-display-and-big-battery/articleshow/86864954.cms|website=businessinsider.com|access-date=2021-10-09|archive-date=2021-10-08|archive-url=https://web.archive.org/web/20211008150907/https://www.businessinsider.in/tech/mobile/news/samsung-galaxy-m52-5g-review-sleek-design-top-notch-display-and-big-battery/articleshow/86864954.cms|url-status=dead}}</ref> It has a 6.7 inch Infinity-O Display with a circular punch hole for the front-facing camera. It measures 164.2 x 76.4 x 7.4 mm and weighs 173 grams.<ref name=":0" /><ref name=":5">{{Cite web|title=Galaxy M52|url=https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m52-5g-light-blue-128gb-storage-8gb-ram-sm-m526blbiinu/|website=samsung.com/in}}</ref> It is available in Icy Blue, Blazing Black and White.<ref name=":0" />
+
+=== Hardware ===
+[[Samsung]] Galaxy M52 5G is powered by [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] 778G 5G [[System on a chip|system-on-chip]]<ref name=":3" /><ref>{{Cite web|title=Qualcomm Snapdragon 780G 5G vs Qualcomm Snapdragon 778G 5G|url=https://www.notebookcheck.net/SD-780G-5G-vs-SD-778G-5G_13201_13821.247596.0.html|website=notebookcheck.net}}</ref> with 6 nm process, an integrated [[5G]] modem, an octa-core [[Central processing unit|CPU]] consisting of a high performance cluster with 4x 2.4 GHz [[Kryo]] 670 Gold cores and a power efficiency cluster with 4x 1.8 GHz Kryo 670 Silver cores, and an [[Adreno]] 642L [[Graphics processing unit|GPU]]. It has a 6.7-inch (172 mm) Super [[AMOLED]] Plus display with 1080×2400 pixels resolution, 20:9 aspect ratio, ~393 ppi pixel density, 120 Hz refresh rate and 16M colors.<ref name=":0" /><ref name=":4" /><ref name=":5" /> It features a triple camera setup at the rear with a 64 MP main camera with f/1.8 aperture, a 12 MP wide-angle camera with f/2.2 aperture and 123° field-of-view, and a 5 MP macro camera with f/2.4 aperture.<ref name=":4" /><ref name=":5" /> There is a 32 MP front-facing camera with f/2.2 aperture located in the circular punch hole of the display.<ref name=":0" /><ref name=":4" /><ref name=":5" /> It supports [[4K resolution|4K]] video recording from the main camera and the front facing camera.<ref name=":0" /> It has a 5000 [[Ampere hour|mAh]] non-removable battery with 25W fast charging support.<ref name=":0" /><ref name=":4" /> However, there isn't a 25W charger<ref name=":6">{{Cite web|title=Samsung Galaxy M52 5G review: Sleek design, super performance|url=https://www.sammobile.com/samsung/galaxy-m52-5g/review/|website=sammobile.com|date=6 October 2021 }}</ref><ref name=":7">{{Cite web|title=Samsung Galaxy M52 5G Review: Solid Battery and Performance Shadow Its Tiny Flaws|url=https://www.news18.com/news/tech/samsung-galaxy-m52-5g-review-solid-battery-and-performance-shadow-its-tiny-flaws-4289243.html|website=news18.com|date=6 October 2021 }}</ref> in the box, and it needs to be bought separately.<ref name=":2" /> It comes with 6/8 [[Gigabyte|GB]] [[Random-access memory|RAM]] and 128 GB internal storage and supports memory expansion via the hybrid SIM/microSD card slot up to 1 TB. It supports 11 5G bands.<ref name=":4" /> Unlike most of the phones in the Galaxy M series, Galaxy M52 5G doesn't have a headphone jack.<ref name=":8" /><ref name=":5" /><ref name=":6" /><ref name=":7" />
+
+=== Software ===
+Samsung Galaxy M52 5G is shipped with [[Android 11]] and Samsung's proprietary user interface [[One UI]] 3.1.<ref name=":2" /><ref name=":0" /><ref name=":4" /> It comes with [[Samsung Knox|Knox Security Suite]] and AltZMode.<ref name=":1" /><ref name=":4" /> The camera application includes the Single Take mode that enables users to take photo and record video from all the supported camera simultaneously.<ref name=":4" /><ref>{{Cite web|title=What Is the Single Take Mode on Samsung Phones?|url=https://www.makeuseof.com/single-take-mode-samsung-galaxy/|website=makeuseof.com|date=22 June 2021 }}</ref> The software will be updated quarterly.<ref>{{Cite web|title=Security Updates Scope|url=https://security.samsungmobile.com/workScope.smsb|website=security.samsungmobile.com}}</ref>
+
+== References ==
+{{reflist}}
+
+{{Samsung phones}}
+{{Samsung Galaxy M}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|M52]]
+[[Category:Samsung Galaxy M series|M52]]

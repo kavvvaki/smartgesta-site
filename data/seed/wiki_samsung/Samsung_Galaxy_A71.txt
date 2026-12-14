@@ -1,0 +1,133 @@
+{{short description|2020 mid-range Android smartphone from Samsung}}
+{{Infobox mobile phone
+|name = Samsung Galaxy A71<br>Samsung Galaxy A71 5G (<small>Samsung Galaxy A Quantum (in South Korea)</small>)<br>Samsung Galaxy A71 5G UW
+|codename = 
+|logo = Galaxy A71 Logo.svg
+|logo_size = 200px
+|image = GalaxyA71.png
+|image_size = 175px
+|caption = 
+|brand = [[Samsung]]
+|manufacturer = [[Samsung Electronics]]
+|family = [[Samsung Galaxy]]
+|series = [[Samsung Galaxy A series|Galaxy A]]
+|model_number = SM-A715x ([[4G]])<br>SM-A716x ([[5G]])<br>(last letter varies by carrier and international models)
+|networks = [[2G]], [[3G]], [[4G]], [[5G]]
+|released = '''4G:''' {{Start date and age|2019|12}}<br>'''5G:''' {{Start date and age|2020|04}}<br>'''5G UW:''' {{Start date and age|2020|07}}
+|available = '''4G:''' {{Start date and age|2020|01|17}}<br>'''5G:''' {{Start date and age|2020|06|15}}<br>'''5G UW:''' {{Start date and age|2020|07|16}}
+|discontinued = <!--{{End date and age|2021|MM|DD}}-->
+|units_sold = 
+|units_shipped = 
+|predecessor = [[Samsung Galaxy A70]]<br>[[Samsung Galaxy A90 5G]]
+|successor = [[Samsung Galaxy A72]]<br>[[Samsung Galaxy A82 5G|Samsung Galaxy A82 5G <small>(Quantum2 5G)</small>]]<br>[[Samsung Galaxy S20 FE]]
+|related = [[Samsung Galaxy A51]]<br>[[Samsung Galaxy S10 Lite]]<br>[[Samsung Galaxy Note 10 Lite]]
+|type = [[Phablet]]
+|form_factor = bar
+|dimensions = '''4G:'''<br>{{convert|163.6|mm|in|abbr=on}} H<br>{{convert|76|mm|in|abbr=on}} W<br>{{convert|7.7|mm|in|abbr=on}} D<br>'''5G:'''<br>{{convert|162.5|mm|in|abbr=on}} H<br>{{convert|75.5|mm|in|abbr=on}} W<br>{{convert|8.1|mm|in|abbr=on}} D
+|weight = '''4G:''' {{convert|179|g|oz|abbr=on}}<br>'''5G:''' {{convert|185|g|oz|abbr=on}}
+|os = '''Original:'''<br>'''LTE:''' [[Android 10]] with [[One UI]] 2.0<br>'''5G:''' Android 10 with One UI 2.1<br>'''Current:'''<br>'''All:''' [[Android 13]] with One UI 5.1
+|soc = '''4G:''' [[Qualcomm Snapdragon]] 730<br>'''5G Global:''' [[Exynos]] 980<br>'''5G USA:''' Qualcomm Snapdragon 765G
+|cpu = Octa-core<br>'''4G:''' 2x2.2 GHz [[Kryo]] 470 Gold & 6x1.8 GHz Kryo 470 Silver<br>'''5G:''' 2x2.2 GHz [[ARM Cortex-A77|Cortex-A77]] & 6x1.8 GHz [[ARM Cortex-A55|Cortex-A55]]<br>'''5G UW:''' 1x2.4 GHz Kryo 475 Prime & 1x2.2 GHz Kryo 475 Gold & 6x1.8 GHz Kryo 475 Silver
+|gpu = '''4G:''' [[Adreno]] 618<br>'''5G Global:''' [[Mali (GPU)|Mali]]-G76 MP5<br>'''5G USA:''' Adreno 620
+|modem = 
+|memory = 6 or 8 GB [[Random access memory|RAM]]
+|storage = 128 GB
+|memory_card = [[microSDXC]]<br>'''4G:''' Expandable up to 512 GB<br>'''5G:''' Expandable up to 1 TB
+|battery = [[Lithium polymer battery|Lithium polymer]] (non-removable)<br>4500 [[mAh]]
+|charging = 25W Super Fast Charging
+|input = [[USB Type-C]]
+|display = {{convert|6.7|in|cm|abbr=on}}, Infinity-O Display<br>[[Super AMOLED Plus]] FHD+ 1080 x 2400 pixels, 20:9 ratio (~405 ppi density)<br>[[Gorilla Glass|Corning Gorilla Glass]] 3
+|external_display = [[Always on Display|Always on]]
+|rear_camera = {{ubl
+|'''Primary:''' [[Samsung]] [[ISOCELL]] Bright (S5K)GW1; 64 MP, f/1.8, 26mm, 1/1.72", 0.8μm, PDAF
+|'''Ultrawide:''' Hynix Hi-1336; 12 MP, f/2.2, 13mm, 123°, 1/3.0", 1.12μm
+|'''Macro:''' GalaxyCore GC5035; 5 MP, f/2.4, 1/5.0", 1.12μm
+|'''Depth:''' GalaxyCore GC5035; 5 MP, f/2.2, 1/5.0", 1.12μm
+|LED flash, panorama, HDR
+|4K@30fps, 1080p@30/240fps, 1080p@960fps; gyro-EIS
+}}
+|front_camera = Sony IMX 616; 32 MP, f/2.2, 26mm (wide), 1/2.74", 0.8μm<br>HDR<br>4K@30fps, 1080p@30fps
+|sound = Loudspeaker, 3.5mm auxiliary
+|connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11]] [[IEEE 802.11a-1999|a]]/[[IEEE 802.11b-1999|b]]/[[IEEE 802.11g-2003|g]]/[[IEEE 802.11n-2009|n]]/[[IEEE 802.11ac|ac]], [[dual-band]], [[Wi-Fi Direct]], [[Wi-Fi hotspot]], [[Bluetooth]] 5.0
+|other = Optical [[fingerprint sensor]] (in display), [[accelerometer]], [[Gyroscope|gyro]], [[Distance|proximity]], [[compass]]
+|sar = 0.98 W/kg (head)<br>0.9 W/kg (body)
+|hac = 
+|website = {{URL|https://www.samsung.com/levant/smartphones/galaxy-a71-a715/SM-A715FZBGMID/|Galaxy A71 5G}}
+|references = <ref name=gsm>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a71-9995.php|title=Samsung Galaxy A71|website=GSMArena}}</ref><ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a71_5g-10146.php|title=Samsung Galaxy A71 5G|website=GSMArena}}</ref><ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a71_5g_uw-10276.php|title=Samsung Galaxy A71 5G UW|website=GSMArena}}</ref><ref>{{Cite web|url=https://news.samsung.com/global/samsung-announces-new-galaxy-a71-and-galaxy-a51|title=Samsung Announces New Galaxy A71 and Galaxy A51|website=news.samsung.com|language=en|access-date=2020-02-24}}</ref>
+|colors = Prism Crush Black, Silver, Blue, Pink
+}}
+
+The '''Samsung Galaxy A71''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed and manufactured by [[Samsung Electronics]] as part of its sixth-generation [[Samsung Galaxy A series|Galaxy A series]]. It was announced in December 2019 and released in January 2020, alongside the [[Samsung Galaxy A51|Galaxy A51]].<ref>{{Cite web|title=Samsung Galaxy A51 and Galaxy A71 announced: Infinity-O displays and L-shaped quad cameras|url=https://www.gsmarena.com/samsung_galaxy_a51_galaxy_a71_specs_price-news-40543.php|website=GSMArena.com|access-date=2025-11-29|language=en-US|last=Sagar|date=2019-12-12}}</ref> Key upgrades over the previous model, the [[Samsung Galaxy A70]], include the [[Android 10]] operating system, the [[Qualcomm Snapdragon]] 730 chipset, and the triple camera system.
+
+It also had two 5G versions, '''with [[Ultra-wideband|UW]]''' and '''without UW'''. The latter was announced in April 2020 and released in June 2020,<ref>{{Cite web|title=Galaxy A51 5G and Galaxy A71 5G with Exynos 980, Quad-Cameras Goes Official|url=https://beebom.com/galaxy-a51-5g-galaxy-a71-5g-goes-official/|website=Beebom|date=2020-04-09|access-date=2025-11-29|language=en-US|first=Anmol|last=Sachdeva}}</ref><ref>{{Cite web|url=https://www.digitaltrends.com/mobile/samsung-galaxy-a-series-2020-us-availability/|title=Samsung's Galaxy A71 and A51 pack 5G, starting at just $500|last=de Looper|first=Christian|date=8 April 2020|work=[[Digital Trends]]|access-date=8 April 2020}}</ref> while the former was announced and released in July 2020.<ref>{{Cite web|title=Verizon makes the reasonable Samsung Galaxy A71 5G UW price and release date official|url=https://www.phonearena.com/news/verizon-samsung-galaxy-a71-5g-uw-price-release-date-official_id125788|website=PhoneArena|date=2020-07-24|access-date=2025-11-29|language=en-US|first=Adrian|last=Diaconescu}}</ref><ref>{{Cite web|url=https://www.theverge.com/2020/7/7/21315936/samsung-galaxy-a71-5g-uw-release-date-specs-price-verizon|title=Samsung's Galaxy A71 5G UW is Verizon's cheapest 5G phone yet|last=Chin|first=Monica|date=7 July 2020|work=[[The Verge]]|access-date=11 July 2020}}</ref> A South Korean variant, called '''Samsung Galaxy A Quantum''', was released in May 2020.<ref>{{Cite web|title=Samsung Galaxy A Quantum is a phone with a quantum security chip|url=https://www.androidauthority.com/samsung-galaxy-a-quantum-1118992/|website=Android Authority|date=2020-05-14|access-date=2025-11-29|language=en}}</ref>
+
+== Specifications ==
+=== Design ===
+The LTE version of the Galaxy A71 had a similar body build as its predecessor, while the 5G version now brings an aluminum frame (a first since the relaunch of the Galaxy A series in 2019) but still has the same glossy plastic back from the LTE version. The back pattern varies by variant: the LTE model features a prism crystal pattern, the 5G non-UW model has a two-tone design, and the 5G UW model having a brick-styled pattern.<ref>{{Cite web |last=Winkelman |first=Steven |date=2020-09-01 |title=Samsung Galaxy A71 5G Review |url=https://www.pcmag.com/reviews/samsung-galaxy-a71-5g?test_uuid=04IpBmWGZleS0I0J3epvMrC&test_variant=B |access-date=2026-01-27 |website=PCMAG |language=en}}</ref>
+{| class="wikitable"
+!Galaxy A71 LTE
+!Galaxy A71 5G
+!Galaxy A71 5G UW
+|-
+|{{ubl|{{Color icon|#161824|}} Prism Crush Black|{{Color icon|#edeeec|}} Prism Crush White|{{Color icon|#e27386|}} Prism Crush Pink|{{Color icon|#46c3df|}} Prism Crush Blue}}
+|{{ubl|{{Color icon|#161824|}} Prism Cube Black|{{Color icon|#bbb9bc|}} Prism Cube Silver|{{Color icon|#9aa9c7|}} Prism Cube Blue|}}
+|{{ubl|{{Color icon|#161824|}} Prism Bricks Black|||}}
+|}
+The phone itself measures {{convert|163.6|mm|in|abbr=on}} x {{convert|76|mm|in|abbr=on}} x {{convert|7.7|mm|in|abbr=on}} and weighs {{convert|179|g|oz|abbr=on}} whereas the 5G variant measures 162.5&nbsp;mm (6.40&nbsp;in) x 75.5&nbsp;mm (2.97&nbsp;in) x 8.1&nbsp;mm (0.32&nbsp;in) and weighs 185 g (6.5&nbsp;oz).
+
+=== Hardware ===
+==== Display ====
+All variants of the Galaxy A71 have a 6.7-inch [[Super AMOLED Plus]] Infinity-O display with an FHD+ (1080×2400) resolution with a 20:9 aspect ratio and a ~393 ppi density with [[Corning Gorilla Glass]] 3. It also has an in-display optical fingerprint sensor.<ref>{{Cite web|url=https://www.techradar.com/reviews/samsung-galaxy-a71-hands-on|title=Hands on: Samsung Galaxy A71 review|last=McCann|first=John|website=TechRadar|language=en|access-date=2026-01-26|date=2020-10-07}}</ref>
+
+==== Battery ====
+It comes with a non-removable 4500 mAh lithium polymer battery which charges with a 25W Super Fast Charger.<ref name="gsm" />
+
+==== Processor and memory ====
+The LTE version of the phone is powered by a [[Qualcomm Snapdragon]] 730 chipset.<ref>{{Cite web|title=Hands on: Samsung Galaxy A71 review|url=https://www.techradar.com/reviews/samsung-galaxy-a71-hands-on|website=TechRadar|date=2020-10-06|access-date=2025-11-29|language=en|author1=John McCann}}</ref> The 5G (non-UW) global variant is powered by [[Exynos]] 980, while the 5G US variant uses the Qualcomm Snapdragon 765G.<ref>{{Cite web|title=Samsung Galaxy A71 5G Review|url=https://www.pcmag.com/reviews/samsung-galaxy-a71-5g|website=PCMAG|date=2020-09-01|access-date=2025-11-29|language=en}}</ref> The phone comes with either 6 GB or 8 GB RAM, as well as 128 GB internal storage (which uses [[Universal Flash Storage|UFS]] 2.0<ref>{{Cite web |last=Masiero |first=Manuel |date=2020-02-17 |title=Samsung Galaxy A71 Smartphone Review: An XXL display and quad cameras |url=https://www.notebookcheck.net/Samsung-Galaxy-A71-Smartphone-Review-An-XXL-display-and-quad-cameras.454023.0.html |access-date=2026-01-26 |website=Notebookcheck |language=en}}</ref>), which can be expanded via a [[microSD]] card of up to 512 GB.
+
+====Cameras====
+The Samsung Galaxy A71 has a four-camera setup arranged in an "L" shape located in the corner with a rectangular protrusion similar to that of the [[iPhone 11]] and the [[Pixel 4]]. The array consists of a 64 MP wide angle camera, a 12 MP ultrawide camera, a 5 MP macro camera, and a 5 MP depth sensor.<ref>{{Cite web|url=https://www.samsungmobilepress.com/mediaresources/galaxy_a71/techspecs|title=Galaxy A71|website=Samsung Mobile Press|language=en|access-date=2020-02-24|archive-date=2020-02-24|archive-url=https://web.archive.org/web/20200224163631/https://www.samsungmobilepress.com/mediaresources/galaxy_a71/techspecs|url-status=dead}}</ref> It also has a single 32 MP front-facing camera, which sits in a small punch hole on the front of the screen.
+
+The rear-facing cameras can record video up to 4K@120 fps, as well as 1080p at 120, 240, and 960 fps. The front cameras can shoot 1080p@120 fps. The rear cameras also have Super Steady EIS.<ref name="sam">{{Cite web|url=https://www.samsung.com/levant/smartphones/galaxy-a71-a71/SM-A715FZBGMID/|title=Galaxy A71 (SM-A715)|website=Samsung levant|language=en-JO|access-date=2020-02-24}}</ref>
+
+=== Software ===
+All variants of the Galaxy A71 come pre-installed with [[Android 10]] and [[One UI 2]]. On 18 August 2020, it was announced by Samsung that select Galaxy devices would be supported for three generations of Android software updates and 4 years of security updates, of which the A71 was included.<ref name=":0">{{Cite web|title=Samsung Raises the Bar for Mobile Experience Innovation Committing to Three Generations of Android OS Upgrades|url=https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|date=5 December 2020|access-date=16 February 2021|website=news.samsung.com|language=en}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="3" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+|-
+|'''A71 LTE'''
+| rowspan="3" |[[Android 10]]<br><small>(One UI 2.0)</small>
+|[[Android 11]]<br><small>(One UI 3.1)</small><br><small>''March 2021''</small><ref>{{Cite web|title=Samsung Galaxy A71 gets Android 11 update with One UI 3.1 (non-5G model)|url=https://www.phonearena.com/news/Samsung-Galaxy-A71-non-5G-Android-11-update_id130518|website=PhoneArena|date=2021-03-04|access-date=2025-11-30|language=en-US|first=Cosmin|last=Vasile}}</ref>
+|[[Android 12]]<br><small>(One UI 4.0)</small><br><small>''March 2022''</small><ref>{{Cite web|title=Android 12 goodness finally comes to Galaxy A71 with new update|url=https://www.sammobile.com/news/galaxy-a71-android-12-update-released/|website=SamMobile|date=2022-03-10|access-date=2025-11-30|language=en-US|first=Asif Iqbal|last=Shaik}}</ref> 
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web|title=Samsung Galaxy A71, F62, & Tab S7 receive Android 13 One UI 5 Update|url=https://www.gizmochina.com/2022/11/23/samsung-galaxy-a71-f62-tab-s7-oneui-5/|website=Gizmochina|date=2022-11-23|access-date=2025-11-30|language=en-US|last=Sean}}</ref>
+| rowspan="3" |March 2024<ref>{{Cite web|title=Galaxy S10 Lite, Note 10 Lite, Galaxy A71 and more will no longer get updates|url=https://www.sammobile.com/news/galaxy-s10-lite-note-10-lite-galaxy-a71-a02-will-no-longer-get-updates/|website=SamMobile|date=2024-03-05|access-date=2025-11-30|language=en-US|first=Abhijeet|last=Mishra}}</ref>
+|-
+|'''A71 5G'''
+| rowspan="2" |Android 11<br><small>(One UI 3.1)</small><br><small>''February 2021''</small><ref>{{Cite web|title=One UI 3.0 with Android 11 rolls out for Samsung's Galaxy A71 5G and A51 5G phones|url=https://www.androidcentral.com/one-ui-30-android-11-rolls-out-samsungs-galaxy-a71-5g-and-a51-5g-phones|website=Android Central|date=2021-02-10|access-date=2025-11-30|language=en|author1=Babu Mohan}}</ref>
+| rowspan="2" |Android 12<br><small>(One UI 4.0)</small><br><small>''May 2022''</small><ref>{{Cite web|title=Samsung Galaxy A42 5G and A71 5G getting Android 12 updates in the US|url=https://www.phonearena.com/news/Samsung-Galaxy-A42-A71-5G-Android-12-updates_id140021|website=PhoneArena|date=2022-05-05|access-date=2025-11-30|language=en-US|first=Cosmin|last=Vasile}}</ref>
+| rowspan="2" |Android 13<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web|title=Galaxy A71 5G gets Android 13 update nine months after Android 12|url=https://www.sammobile.com/news/galaxy-a71-5g-android-13-update-released/|website=SamMobile|date=2022-12-13|access-date=2025-11-30|language=en-US|first=Asif Iqbal|last=Shaik}}</ref>
+|-
+|'''A71 5G UW'''
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Phablets]]
+[[Category:Mobile phones introduced in 2019]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|A71]]
+[[Category:Samsung Galaxy A series|A71]]

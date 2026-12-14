@@ -1,0 +1,228 @@
+{{Short description|2025 mid-range foldable smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z Flip 7 FE
+| logo = Samsung Galaxy Z Flip7 FE logo.svg
+| image = Samsung Galaxy Flip7 FE.jpg
+| caption = Samsung Galaxy Z Flip 7 Fan Edition (unfolded)
+| aka = Samsung Galaxy Z Flip FE<br>Samsung Galaxy Flip 7 FE <small>(or Flip FE)</small> (in certain European countries)
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| colors = Black, White
+| series = [[Samsung Galaxy Z series|Galaxy Z]]
+| family = [[Samsung Galaxy]]
+| model_number = SM-F761B, SM-F761B/DS, SM-F761U1, SM-F761U
+| networks = [[2G]] / [[3G]] / [[4G]] / [[5G]]
+| released = {{Start date and age|2025|07|25}}
+| available = {{Start date and age|2025|07|25}}
+| discontinued = {{End date and age|2026|07|22}}
+| predecessor = 
+| successor = 
+| related = [[Samsung Galaxy S24]]<br>[[Samsung Galaxy Z Fold 6]]<br>[[Samsung Galaxy Z Flip 6]]<br>[[Samsung Galaxy S25]]<br>[[Samsung Galaxy Z Fold 7]]<br>[[Samsung Galaxy Z Flip 7]]<br>[[Samsung Galaxy Z TriFold]]
+| type = [[Foldable smartphone]]
+| form_factor = Foldable (clamshell)
+| dimensions = Unfolded: 165.1 × 71.9 × 6.9 mm<br>Folded: 85.1 × 71.9 × 14.9 mm
+| weight = 187 g (6.60 oz)
+| os = '''Original:''' [[Android 16]] with [[One UI#One UI 8|One UI 8.0]]<br>'''Current:''' [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = [[Exynos]] 2400 (4 nm)
+| cpu = 10-core (1x3.2GHz Cortex-X4 & 2x2.9GHz Cortex-A720 & 3x2.6GHz Cortex-A720 & 4x1.95GHz Cortex-A520)
+| gpu = [[Xclipse]] 940
+| memory = 8GB
+| storage = 128GB, 256GB
+| sim = [[Nano-SIM]] + [[eSIM]] + eSIM (max 2 at a time)
+| battery = 4000 [[mAh]]
+| charging = 25W wired, QC2.0, 50% in 30 min<br>15W wireless<br>4.5W reverse wireless
+| rear_camera = 50 MP, f/1.8, 23&nbsp;mm (wide), 1/1.57", 1.0&nbsp;μm, dual pixel PDAF, OIS<br>12 MP, f/2.2, 13&nbsp;mm, 123° (ultrawide), 1/3.2", 1.12&nbsp;μm<br>LED flash, HDR, panorama<br>4K@30/60fps, 1080p@60/120/240fps, 720p@960fps, HDR10+
+| front_camera = 10 MP, f/2.2, 23&nbsp;mm (wide), 1/3.0", 1.22&nbsp;μm<br>HDR<br>4K@30/60fps
+| display = Foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR10+, 2600 nits (peak), 6.7 inches, 101.5 cm2 (~85.5% screen-to-body ratio), 1080 x 2640 pixels, 21.9:9 ratio (~426 ppi density)
+| external_display = [[Super AMOLED]], 60Hz, 2600 nits (peak), 3.4 inches, 720 x 748 pixels (~306 ppi) (Gorilla Glass Victus 2)
+| sound = Stereo speakers
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac/6e, [[tri-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.4, A2DP, LE<br>[[GPS]], GALILEO, GLONASS, BDS, QZSS<br>[[Near field communication|NFC]]<br>[[USB Type-C]] 3.2
+| input = [[Fingerprint scanner]] (side-mounted)<br>[[Accelerometer]]<br>[[Gyroscope|Gyro]]<br>[[Proximity]]<br>[[Compass]]<br>[[Barometer]]
+| water_resistance = IP48 (up to 1.5m for 30 min)
+| status = Released
+| website = [https://www.samsung.com/us/smartphones/galaxy-z-flip7-fe/ Samsung Galaxy Z Flip7 FE (US)]
+| references = <ref>{{cite web|title=Samsung Galaxy Z Flip7 FE 5G – Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_z_flip7_fe_5g-13844.php|website=GSMArena|access-date=2025-07-09}}</ref><ref>{{cite web|title=Galaxy Z Flip 7 FE review: A budget foldable with a familiar feel|url=https://www.phonearena.com/reviews/galaxy-z-flip-7-fe-review_id7492|website=PhoneArena|date=2025-07-09|access-date=2025-07-15}}</ref>
+}}
+The '''Samsung Galaxy Z Flip 7 FE''' (stylized as '''''Samsung Galaxy Z Flip7 FE''''') is a mid-range [[Android (operating system)|Android]]-based [[foldable smartphone]] developed and marketed by [[Samsung Electronics]]. Based on the [[Samsung Galaxy Z Flip 6|Galaxy Z Flip 6]],<ref name=":0">{{Cite web |last=Khalesi |first=Ben |date=2025-12-12 |title=The Galaxy Z Flip 7 FE is just a Galaxy Z Flip 6 in disguise — and that's a problem |url=https://www.androidpolice.com/flip-7-fe-is-flip-6-rebranded/ |access-date=2026-04-25 |website=Android Police |language=en}}</ref> it is the cheaper model of the [[Samsung Galaxy Z Flip 7|Galaxy Z Flip 7]] with slightly downgraded specifications. It was officially announced on July 9, 2025, at the [[Galaxy Unpacked]] event held in [[Brooklyn]], [[New York City]], [[United States]], alongside the Galaxy Z Flip 7, [[Samsung Galaxy Z Fold 7|Galaxy Z Fold 7]], and the [[Samsung Galaxy Watch 8|Galaxy Watch 8 series]].<ref name=":1">{{Cite web |last=Ganti |first=Anil |date=2025-07-09 |title=Galaxy Z Flip 7 FE: Samsung unveils its first-ever FE-branded foldable |url=https://www.notebookcheck.net/Galaxy-Z-Flip-7-FE-Samsung-unveils-its-first-ever-FE-branded-foldable.1054281.0.html |access-date=2026-04-25 |website=Notebookcheck |language=en}}</ref> It also marks the first FE model released under the Galaxy Z series.<ref name=":1" />
+
+Both phones are very similar, but the FE model has minor specification downgrades in multiple areas: inner and outer screens, cameras, processor, memory, battery and connectivity.<ref name=":0" />
+
+== Design ==
+The Galaxy Z Flip 7 FE is only available in two color options: Black and White. Similar to the Galaxy Z Flip 7 and its predecessor, it features a matte glass back panel and aluminum frame.<ref>{{Cite web |date=2024-07-10 |title=Samsung Galaxy Z Flip 7: Everything you need to know |url=https://www.androidcentral.com/phones/samsung-galaxy-z-flip-7 |access-date=2025-07-11 |website=Android Central}}</ref>
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Galaxy Z Flip 7 FE
+|-
+! scope="row" |Base colors
+|{{ubl|{{Color icon|#000000|}} Black|{{Color icon|#ffffff|}} White|||}}
+|}
+
+==Specifications==
+
+=== Display ===
+
+==== Main display ====
+The Galaxy Z Flip 7 FE features the same display specifications as the Galaxy Z Flip 6: a 6.7‑inch Dynamic AMOLED 2X main display with a resolution of 2640 × 1080 pixels (21:9 aspect ratio and a pixel density of approximately 397 ppi), variable refresh rate from 1 to 120 Hz, HDR10+ and is protected by Ultra Thin Glass (UTG).<ref>{{Cite web |date=2024-07-10 |title=Samsung Galaxy Z Flip 7 announced — here's all the upgrades including a huge cover display |url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-z-flip-7-announced-heres-all-the-upgrades-including-a-huge-cover-display |access-date=2025-07-11 |website=Tom's Guide}}</ref><ref>{{Cite web |date=2024-07-10 |title=Samsung Galaxy Z Flip 7 hands-on review: Feels like flip phone perfection |url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-z-flip-7-hands-on-review-feels-like-flip-phone-perfection |access-date=2025-07-11 |website=Tom's Guide}}</ref>
+{| class="wikitable"
+|+Inner display comparison
+!Feature
+!Galaxy Z Flip 7
+!Galaxy Z Flip 7 FE
+|-
+!Display size
+|6.9 inches
+|6.7 inches
+|-
+!Display type
+| colspan="2" |Dynamic AMOLED 2X
+|-
+!Resolution
+|2520 x 1080 (FHD+)
+|2640 x 1080 (FHD+)
+|-
+!Aspect ratio
+|21:9
+|22:9 (same as [[Samsung Galaxy Z Flip 6|Z Flip 6]])
+|-
+!Refresh rate
+| colspan="2" |1–120 Hz (adaptive)
+|-
+!Protection
+| colspan="2" |Ultra Thin Glass + Gorilla Glass Victus 2
+|}
+
+==== Cover screen ====
+The Galaxy Z Flip 7 FE also retains the 3.4‑inch Super AMOLED cover display found in the Galaxy Z Flip 6. The screen is protected by [[Corning Gorilla Glass|Gorilla Glass Victus 2]]. It supports basic cover screen features like widgets and camera previews but lacks the expanded app compatibility and AI-driven functions offered by the FlexWindow on the Galaxy Z Flip 7.<ref name=":2">{{Cite web |date=2025-07-09 |title=I Tried the Galaxy Z Flip 7 and Flip 7 FE and I'm Here for the Larger Cover Screen |url=https://www.cnet.com/tech/mobile/i-tried-the-galaxy-z-flip-7-and-flip-7-fe-and-im-here-for-the-larger-cover-screen/ |access-date=2025-07-11 |website=CNET}}</ref><ref>{{Cite web |date=12 July 2025 |title=Samsung Galaxy Z Fold 7 and Z Flip 7 Officially Released |url=https://en.hevman.com/samsung-galaxy-z-fold-7-and-z-flip-7-officially/ |access-date=2025-07-12 |website=Hevman}}</ref>
+{| class="wikitable"
+|+Outer display comparison
+!Feature
+!Galaxy Z Flip 7
+!Galaxy Z Flip 7 FE
+|-
+!Cover display Size
+|4.1 inches
+|3.4 inches
+|-
+!Resolution
+|1048 × 948 pixels
+|720 × 748 pixels
+|-
+!Refresh Rate
+| colspan="2" |Up to 120 Hz
+|-
+!Protection
+| colspan="2" |Gorilla Glass Victus 2
+|-
+| colspan="3" |References:<ref name=":2" />
+|}
+
+===Performance===
+The Galaxy Z Flip 7 FE uses the [[Exynos]] 2400, a 4 nm deca-core processor. The chipset was first used on the [[Samsung Galaxy S24|Galaxy S24 and S24+]].<ref>{{Cite web |date=2025-07-09 |title=The Galaxy Z Flip 7 is almost good enough to convert me from the Fold |url=https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-z-flip-7-hands-on |access-date=2026-04-26 |website=Android Central |language=en}}</ref> It is the first Galaxy Z Flip device (alongside the [[Samsung Galaxy Z Flip 7]]) to use an Exynos processor, as opposed to the [[Qualcomm Snapdragon]] chipsets used since the first release of the Galaxy Z Flip.<ref>{{Cite web |last=Matei |first=Mihai |date=2025-07-09 |title=Galaxy Z Flip 7 FE mixes Exynos, Flip 5, and Flip 6 for a lower price |url=https://www.sammobile.com/news/galaxy-z-flip-7-fe-mixes-exynos-flip-5-and-flip-6-for-a-lower-price/ |access-date=2026-04-26 |website=SamMobile |language=en-US}}</ref>
+
+The chipset is configured with one Cortex-X4 core, four Cortex-A720 cores, and five Cortex-A520 cores. It features the Xclipse 940 GPU, developed in collaboration with AMD, supporting hardware-based ray tracing. Unlike the standard model, the FE version uses a more compact thermal system, which may affect sustained performance during extended workloads.
+
+The Galaxy Z Flip 7 FE only comes with 8 GB of RAM (similar to the [[Samsung Galaxy Z Flip 5|Galaxy Z Flip 5]]), and storage options include 128 GB or 256 GB, all based on UFS 4.0.<ref>{{Cite web |date=2026-04-25 |title=Samsung Galaxy Z Flip 7 FE Full Specifications |url=https://www.phonearena.com/phones/Samsung-Galaxy-Z-Flip-7-FE_id12756 |access-date=2026-04-26 |website=PhoneArena |language=en-US}}</ref><ref name=":3">{{Cite web |date=2025-07-23 |title=Samsung Galaxy Z Flip7 FE review |url=https://www.gsmarena.com/samsung_galaxy_z_flip7_fe-review-2861.php |access-date=2026-04-26 |website=GSMArena.com |language=en-US}}</ref>
+===Battery===
+The Galaxy Z Flip 7 FE features a slightly smaller 4,000 mAh dual-cell battery. It supports 25W wired charging compatible with USB Power Delivery 3.0 and Qualcomm Quick Charge 2.0, with Samsung stating that up to 50% charge can be achieved in approximately 30 minutes under optimal conditions. It also supports 15W wireless and 4.5W reverse wireless charging.<ref name="CNETFoldable">{{cite web|title=Which foldable will you flip for? Comparing Samsung's Galaxy Z Flip 7 and Z Flip 7 FE|url=https://www.cnet.com/tech/mobile/which-foldable-will-you-flip-for-comparing-samsungs-galaxy-z-flip-7-and-z-flip-7-fe/|website=CNET|access-date=2025-07-15}}</ref><ref name="PCMagComparison">{{cite web|title=Samsung Galaxy Z Flip 7 vs Galaxy Z Flip 7 FE: Which phone is worth flipping?|url=https://www.pcmag.com/comparisons/samsung-galaxy-z-flip-7-vs-galaxy-z-flip-7-fe-which-phone-is-worth-flipping|website=PCMag|date=11 July 2025|access-date=2025-07-15}}</ref>
+{|class="wikitable"
+!Specification !! Galaxy Z Flip 7 FE
+|-
+!Battery capacity
+|4,000 mAh
+|-
+!Wired charging
+|25 W (USB Power Delivery 3.0, Quick Charge 2.0)
+|-
+!Fast charging speed
+|Up to 50% in approximately 30 minutes (under optimal conditions)
+|-
+!Wireless charging
+|15 W
+|-
+!Reverse wireless charging
+|4.5 W
+|}
+===Camera===
+The Galaxy Z Flip 7 FE features a dual rear camera system, comprising a 50 MP wide-angle sensor (with optical image stabilization (OIS) and Dual Pixel autofocus) and a 12 MP ultra-wide sensor (offering a 123-degree field of view). Camera features include LED flash, HDR, and panorama.<ref name=":3" />
+
+The front-facing camera is a 10 MP sensor with HDR support and 4K video recording at 30 and 60 fps.<ref>{{cite web |title=Samsung Galaxy Z Flip 7 camera: All you need to know |url=https://www.phonearena.com/news/samsung-galaxy-z-flip-7-camera_id170140 |access-date=2025-07-15 |website=PhoneArena}}</ref>
+{| class="wikitable"
+!Specification
+!Galaxy Z Flip 7 FE
+|-
+!Rear camera configuration
+|''Dual'': <br>'''Main''': 50 MP (f/1.8, 1/1.57", 1.0μm, OIS, Dual Pixel PDAF) <br>'''Ultrawide''': 12 MP (f/2.2, 123°, 1/3.2", 1.12μm)
+|-
+!Front camera
+|10 MP (f/2.2, 1/3.0", 1.22μm)
+|-
+!Photo features
+|LED flash, HDR, panorama
+|-
+!Video recording (rear)
+|4K@30/60fps, 1080p@60/120/240fps, 720p@960fps, HDR10+
+|-
+!Video recording (front)
+|4K@30/60fps
+|}
+
+====FlexCam====
+FlexCam is a shooting mode that enables hands-free photo and video capture by partially folding the device, typically between 75 and 115 degrees. The mode uses the rear cameras with the cover screen acting as a live viewfinder.<ref name=":12">{{Cite web |date=2025-07-23 |title=Samsung Galaxy Z Flip7 review |url=https://www.gsmarena.com/samsung_galaxy_z_flip7-review-2857.php |access-date=2026-04-26 |website=GSMArena.com |language=en-US}}</ref> It is commonly used for scenarios such as group selfies, vlogging, and video calls. While the core functionality is the same on both devices, the user experience may differ depending on cover screen size and app support.<ref name="PCMagComparison2">{{cite web |date=11 July 2025 |title=Samsung Galaxy Z Flip 7 vs Galaxy Z Flip 7 FE: Which phone is worth flipping? |url=https://www.pcmag.com/comparisons/samsung-galaxy-z-flip-7-vs-galaxy-z-flip-7-fe-which-phone-is-worth-flipping |access-date=2025-07-15 |website=PCMag}}</ref><ref>{{cite web |date=2025-07-09 |title=Galaxy Z Flip 7 FE review: A budget foldable with a familiar feel |url=https://www.phonearena.com/reviews/galaxy-z-flip-7-fe-review_id7492 |access-date=2025-07-15 |website=PhoneArena}}</ref>
+
+== Software ==
+The Galaxy Z Flip 7 and Z Flip 7 FE ship with [[Android 16]] and [[One UI 8]]. Alongside the [[Samsung Galaxy Z Flip 7|Galaxy Z Flip 7]], it is promised to get up to seven years of operating system and security updates (which is a policy first introduced with the [[Samsung Galaxy S24|Galaxy S24]] series), making it the second Galaxy Z series phone to do so after the Galaxy Z6 series.<ref name=":4">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-07-10 |title=How many updates will Galaxy Z Flip 7 FE get? |url=https://www.sammobile.com/news/how-many-updates-will-galaxy-z-flip-7-fe-get/ |access-date=2026-04-26 |website=SamMobile |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="7" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+!7th
+|-
+|'''Z Flip 7 FE'''
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><br>''Minor One UI update:''<br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-05-06 |title=Stable One UI 8.5 update for Galaxy Z Flip 7 FE is finally here |url=https://www.sammobile.com/news/stable-one-ui-8-5-update-galaxy-z-flip-7-fe-here/ |access-date=2026-05-07 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''September 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-09-28 |title=Stable One UI 9.0 update reaches Galaxy Z Flip 7 FE |url=https://www.sammobile.com/news/stable-one-ui-9-0-update-reaches-galaxy-z-flip-7-fe/ |access-date=2026-09-28 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|
+|
+|''Within 2032''<ref name=":4" />
+|}
+
+=== Galaxy AI ===
+{{Main|Galaxy AI}}
+Galaxy AI features, first introduced with the [[Samsung Galaxy S24|Galaxy S24]] lineup, are supported on both models as part of [[One UI 8]]. Key tools include Interpreter, Chat Assist, and Generative Edit, among other available features. These features use a combination of on-device and cloud-based processing, depending on the task and language.<ref>{{Cite web |last=published |first=Brady Snyder |date=2025-07-28 |title=These are the 5 best AI features on the Samsung Galaxy Z Flip 7 I actually use |url=https://www.androidcentral.com/phones/samsung-galaxy/5-best-ai-features-samsung-galaxy-z-flip-7 |access-date=2026-04-26 |website=Android Central |language=en}}</ref>
+
+==Gallery==
+<gallery>
+Samsung Galaxy Flip7 FE (2).jpg|Samsung Galaxy Z Flip 7 Fan Edition (folded)
+Samsung Galaxy Z Flip7 FE Its Look When Closed.jpg|Holding a Samsung Galaxy Z Flip 7 FE when folded
+</gallery>
+== See also ==
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Z Fold 7]]
+* [[Samsung Galaxy Z Flip 7]]
+* [[Samsung Galaxy Z TriFold]]
+
+==References==
+{{reflist}}
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+[[Category:Samsung Galaxy|Z Flip 7 FE]]
+[[Category:Android (operating system) devices]]
+[[Category:Foldable smartphones]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Samsung Galaxy Z series]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z Flip 7 FE]]

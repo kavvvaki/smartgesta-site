@@ -1,0 +1,64 @@
+{{Short description|2024 online-exclusive smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy F15 5G
+|logo = Samsung Galaxy F15 5G logo.svg
+|image = [[File:Samsung F15 5G screen.jpg|215px]]
+|caption = Samsung Galaxy F15 5G
+|brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+|colors = {{Color box|#262626|border=grey}} Ash Black<br>{{Color box|#e6ccff|border=grey}} Groovy Violet<br>{{Color box|#e6ffe6|border=grey}} Jazzy Green
+| series = [[Samsung Galaxy F series|Galaxy F]]
+|family = [[Samsung Galaxy]]
+| model_number = SM-E156B, SM-E156B/DS
+|networks = [[2G]], [[3G]], [[4G]] ([[LTE Advanced|LTE+]]), [[5G]]
+|announced = <!--{{Start date and age|2024|03|04}}-->
+|released = {{Start date and age|2024|03|04}}
+| available = {{flag|India}}
+|discontinued = <!--{{End date and age|YYYY|MM|DD}}-->
+|predecessor = [[Samsung Galaxy F14 5G]]
+|successor = [[Samsung Galaxy F16 5G]]
+|related = [[Samsung Galaxy F05]]<br>[[Samsung Galaxy F55 5G]]
+| type = [[Smartphone]]
+|form_factor = [[Slate phone|Slate]]
+| weight = {{convert|217|g|oz|abbr=on}}
+|os = '''Original:''' [[Android 14]] with [[One UI]] 6.0<br>'''Current:''' [[Android 16]] QPR2 with [[One UI]] 8.5
+| cpu = 2.2 GHz [[MediaTek]] MT6835, octa-core
+| gpu = Mali-G57 MC2
+| memory = {{hlist|4|6|8 GB}}
+| storage = 128 GB
+| memory_card = [[Secure Digital|microSDXC]] class 10 (supports up to 1 TB)
+| sim = [[nanoSIM]] (hybrid, dual stand-by)
+|battery = 6000 [[mAh]] (non-replaceable)
+| charging = Fast charging up to 25W
+|display = {{convert|6.6|in|mm|abbr=on}} [[Full HD|FHD+]] [[Super AMOLED]], 90Hz<br>1080 x 2340 px, 19.5:9 aspect-ratio
+| rear_camera = {{unbulleted list|50 MP, f/1.8, (wide), AF|5 MP, f/2.2, (ultrawide)|2 MP, f/2.4, (macro)}}
+| front_camera = 13 MP, f/2.0, (wide)
+|website = [https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f15-5g-green-128gb-sm-e156blghins/ Galaxy F15 5G]
+}}
+The '''Samsung Galaxy F15 5G''' is a low-range online-exclusive [[Android (operating system)|Android]]-based [[smartphone]] manufactured, developed and designed by [[Samsung Electronics]], as part of its [[Samsung Galaxy F series|Galaxy F series]]. It was announced and released on March 4, 2024 in [[India]] and was available in the international market on March 11, 2024.<ref name=":0">{{Cite news|date=2024-03-03|title=Samsung Galaxy F15 to launch in India tomorrow: Expected price, specs and more|url=https://timesofindia.indiatimes.com/gadgets-news/samsung-galaxy-f15-to-launch-in-india-tomorrow-expected-price-specs-and-more/articleshow/108174287.cms|access-date=2024-10-22|work=The Times of India|issn=0971-8257}}</ref>
+
+Galaxy F15 5G has a 6000 [[mAh]] battery, 50 MP main camera, as well as an ultra-wide and depth sensor, and a 6.6-inch [[Super AMOLED]] display.
+
+==Specifications==
+===Software===
+Galaxy F15 5G was shipped with [[Android 14]] with [[One UI]] 6.0. Its first update of One UI was version 6.1 which was released in September 2024.<ref>{{Cite web|last=Andrabi|first=Saima|date=2024-03-04|title=Samsung Galaxy F15 5G Launched in India: Features, Specifications, Price & Sale|url=https://www.thequint.com/tech-and-auto/tech-news/samsung-galaxy-f15-5g-launched-in-india-features-specifications-price-sale|access-date=2024-10-22|website=TheQuint|language=en}}</ref> [[Samsung]] has promised 4 years of major Android OS and security updates and 1 additional year of only security updates for a total of 5 years worth of updates.<ref>{{cite web|url=https://news.samsung.com/in/samsung-unveils-galaxy-f15-5g-with-segment-best-samoled-display-4-generations-of-android-upgrades-5-years-of-security-updates-and-6000mah-battery|title=Samsung Unveils Galaxy F15 5G With Segment Best sAMOLED Display, 4 Generations of Android Upgrades, 5 Years of Security Updates and 6000mAh Battery|website=Newsroom India|publisher=[[Samsung]]|date=March 4, 2024|access-date=March 27, 2024}}</ref>
+===Hardware===
+[[File:Samsung F15 5G back side.jpg|150px|thumb|left|Back side of Galaxy F15 5G]]
+Galaxy F15 5G is powered with [[MediaTek]] [[List of MediaTek systems on chips#Dimensity 6000 Series|Dimension 6100+]] [[System on a chip|system-on-chip]] with 7&nbsp;nm process, an integrated 5G modem, an octa-core [[Central processing unit|CPU]] consisting of a high-performance cluster with 2×2.2&nbsp;GHz [[MediaTek]] MT6835 processor.<ref name=":0"/>
+
+It has a 6000 mAh non-removable battery with 25W fast charging support using [[USB-C|USB type-C]] charging adapter. It has in-build Bluetooth version 5.3. Furthermore, it has a triple rear camera of 50 MP (wide), 5 MP (ultra-wide) and 2 MP (macro) with 1080p@30 fps full HD Video Recording and a 13 MP Front Camera.<ref>{{Cite web|date=2024-03-04|title=Samsung Galaxy F15 5G With 6,000mAh Battery Debuts in India: See Price|url=https://www.gadgets360.com/mobiles/news/samsung-f15-5g-price-in-india-launch-sale-flipkart-specifications-features-galaxy-5172908|access-date=2024-10-22|website=Gadgets 360|language=en}}</ref>
+
+The Galaxy F15 5G has [[Biometric device|biometric]] capabilities—a [[fingerprint sensor]] side-mounted on the lock key and a [[Facial recognition system|face recognition]] on the front camera.<ref>{{Cite news|last=|first=|date=2024-03-04|title=Samsung Galaxy F15 5G launched in India|url=https://www.thehindu.com/sci-tech/technology/gadgets/samsung-galaxy-f15-5g-launched-in-india/article67912663.ece|archive-url=https://web.archive.org/web/20240304095120/https://www.thehindu.com/sci-tech/technology/gadgets/samsung-galaxy-f15-5g-launched-in-india/article67912663.ece|url-status=live|archive-date=March 4, 2024|access-date=2024-10-22|work=The Hindu|language=en-IN|url-access=limited|issn=0971-751X}}</ref>
+
+Galaxy F15 5G has a Water Drop Notch display of 6.6-inch [[Super AMOLED]] Screen with [[Full HD|full HD resolution]] of 1080×2340 pixels (399 PPI) under 90&nbsp;Hz Refresh Rate.<ref>{{Cite web|last=|first=|last2=|first2=|date=2024-02-21|title=Samsung Galaxy F15 5G to launch in India on March 4: Details here|url=https://www.indiatvnews.com/technology/apps/samsung-galaxy-f15-5g-to-launch-in-india-on-march-4-details-here-2024-02-21-917987|access-date=2024-10-22|website=India TV News|language=en}}</ref>
+===Design===
+Galaxy F15 5G has a thickness of 9.3&nbsp;mm and weighs 217g. It offers three colors — {{Color box|#e6ffe6|border=grey}} Jazzy Green, {{Color box|#e6ccff|border=grey}} Groovy Violet and {{Color box|#262626|border=grey}} Ash Black.<ref>{{Cite web|title=Samsung Galaxy F15 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_f15-12831.php|access-date=2024-10-22|website=www.gsmarena.com}}</ref>
+==References==
+{{Reflist|2}}
+{{Samsung Galaxy F}}
+{{Samsung phones}}
+[[Category:Samsung Galaxy|F15 5G]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Samsung smartphones|Galaxy F15 5G]]
+[[Category:Android (operating system) devices]]

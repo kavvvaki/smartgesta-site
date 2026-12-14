@@ -1,0 +1,363 @@
+{{short description|2021 flagship smartphones by Samsung Electronics}}
+{{Use dmy dates|date=April 2021}}
+{{Infobox mobile phone
+| name = Samsung Galaxy S21 series
+| logo = [[File:Galaxy S21 Logo.svg|frameless|class=skin-invert]]
+| image = GalaxyS21.png
+| caption = From left to right: S21, S21 FE, S21+, and S21 Ultra
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| colors = {{Collapsible list|title=S21: {{Legend||N/A}} {{Legend||N/A}} {{Legend||N/A}} {{Legend||N/A}}}}
+| series = [[Samsung Galaxy S series|Galaxy S]]
+| networks = [[2G]], [[3G]], [[4G]], [[5G]]
+| released = '''S21, S21+ and S21 Ultra:''' {{Start date and age|2021|01|14}}<br>'''S21 FE:''' {{Start date and age|2022|01|04}}
+| available = '''S21, S21+ and S21 Ultra:''' {{Start date and age|2021|01|29}}<br>'''S21 FE:''' {{Start date and age|2022|01|07}}
+| discontinued = '''S21, S21+ and S21 Ultra:''' {{End date and age|2022|02|25}}<br>'''S21 FE:''' {{End date and age|2023|10|03}}
+| units_shipped = 25.5 million
+| predecessor = [[Samsung Galaxy S20]]<br>[[Samsung Galaxy Note 20]] (indirect for S21 Ultra)
+| successor = [[Samsung Galaxy S22]]<br>[[Samsung Galaxy S23 FE]] (for S21 FE)
+| related = [[Samsung Galaxy Z Fold 3]]<br>[[Samsung Galaxy Z Flip 3]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''S21''': {{convert|151.7xx71.2xx7.9|mm|in|abbr=on}}<br>'''S21+''': {{convert|161.5xx75.6xx7.8|mm|in|abbr=on}}<br>'''S21 Ultra''': {{convert|165.1xx75.6xx8.9|mm|in|abbr=on}}<br>'''S21 FE''': {{convert|155.7xx74.5xx7.9|mm|in|abbr=on}}
+| weight = '''S21''': {{convert|169|g|oz|abbr=on}}<br>'''S21+''': {{convert|200|g|oz|abbr=on}}<br>'''S21 Ultra''': {{convert|227|g|oz|abbr=on}}<br>'''S21 FE''': {{convert|177|g|oz|abbr=on}}
+| os = '''S21, S21+ and S21 Ultra''':<br>'''Original''': [[Android 11]] with [[One UI]] 3.1<br>'''Current: '''[[Android 15]] with [[One UI]] 7<br>'''S21 FE''':<br>'''Original''': [[Android 12]] with [[One UI]] 4<br>'''Current''': [[Android 16]] with [[One UI]] 8
+| soc = {{ubl
+|'''International''': [[Exynos#Exynos 1000/2000 series (2021)|Samsung Exynos 2100]]
+|'''United States''', '''Canada''', '''China''', '''Japan''': [[List of Qualcomm Snapdragon systems on chips#Snapdragon 800 series (2013–2021)|Qualcomm Snapdragon 888]]}}
+| cpu = '''Exynos''': Octa-core (1x2.9 GHz [[ARM Cortex-X1|Cortex-X1]], 3x2.80 GHz [[ARM Cortex-A78|Cortex-A78]] and 4x2.2 GHz [[ARM Cortex-A55|Cortex-A55]])<br>'''Snapdragon''': Octa-core (1x2.84 GHz, 3x2.42 GHz and 4x1.80 GHz) [[Kryo]] 680
+| gpu = '''Exynos''': [[Mali (GPU)|Mali]]-G78 MP14<br>'''Snapdragon''': [[Adreno]] 660
+| memory = '''S21 and S21+''': 8&nbsp;GB [[Random-access memory|RAM]]<br>'''S21 Ultra''': 12/16 GB RAM<br>'''S21 FE''': 6/8 GB [[Random-access memory|RAM]]
+| storage = '''S21, S21+ and S21 FE''': 128/256 GB [[Universal Flash Storage|UFS 3.1]]<br>'''S21 Ultra''': 128/256/512 GB UFS 3.1
+| memory_card = None
+| sim = [[nanoSIM]], [[eSIM]]<br>Single SIM or Hybrid Dual SIM in dual stand-by
+| battery = '''S21''': {{val|4000|u=mAh}} [[Lithium polymer battery|Lithium polymer]]<br>'''S21+''': {{val|4800|u=mAh}} Lithium polymer<br>'''S21 Ultra''': {{val|5000|u=mAh}} Lithium polymer<br>'''S21 FE''': {{val|4500|u=mAh}} Lithium polymer
+| charging = USB PD: 25W (PPS), 15W (non-PPS)<br>15 W QI wireless<br>4.5 W Reverse wireless
+| input = [[USB-C]] 3.2
+'''Sensors''':<br>
+{{plainlist|
+*[[Accelerometer]]
+*[[Barometer]]
+*[[Fingerprint scanner]] (S21, S21+ and S21 Ultra: ultrasonic)<br>(S21 FE: optical)
+*[[Pressure sensor]]
+*[[Magnetometer]]
+*[[Gyroscope]]
+*[[Hall sensor]]
+*[[Proximity sensor]]
+*[[RGB color model|RGB]] Light Sensor
+}}
+| display = {{ubl|Dynamic [[AMOLED]] 2X Infinity-O capacitive touchscreen, 10Hz-120 Hz [[refresh rate]], 20:9 [[Display aspect ratio|aspect ratio]], [[HDR10+]],<br>([[PenTile matrix family#PenTile RGBG|Diamond PenTile]])
+|'''S21''': {{convert|6.2|in|mm|abbr=on}} {{resx|2400|1080}} (2.5 MP) (421 ppi) 1300 nits
+|'''S21+''': {{convert|6.7|in|mm|abbr=on}} {{resx|2400|1080}} (394 ppi) 1300 nits
+|'''S21 Ultra''': {{convert|6.8|in|mm|abbr=on}} {{resx|3200|1440}} (4.6 MP) (515 ppi) 1600 nits
+|'''S21 FE''': {{convert|6.4|in|mm|abbr=on}} {{resx|2340|1080}} (411 ppi) 1300 nits}}
+| external_display = [[Always on Display|Always on]]
+| rear_camera = '''All''': Features: LED flash, auto-HDR, [[Panoramic photography|panorama]]<br>
+Video: [[8K resolution|8K]]@24fps, [[4K resolution|4K]]@30/60fps, [[1080p]]@30/60/120fps, 720p@960fps, HDR10+, stereo sound rec., gyro-EIS & OIS<br>
+'''S21 and S21+''':<br>12 [[Pixel#Megapixel|MP]], [[Aperture|f]]/1.8, 26&nbsp;mm ([[Wide-angle lens|wide]]), 1/1.76", 1.8&nbsp;μm, Dual Pixel [[Autofocus#Phase detection|PDAF]], [[Image stabilization#Optical image stabilization|OIS]]<br>64 MP, f/2.0, 28&nbsp;mm ([[Telephoto lens|telephoto]]), 1/1.76", 0.8&nbsp;μm, PDAF, OIS, 1.1x optical, 3x hybrid<br>12 MP, f/2.2, 13&nbsp;mm 120° ([[Ultra wide angle lens|ultrawide]]), 1/2.55" 1.4&nbsp;μm, Super Steady video
+'''S21 Ultra''':<br>108 [[Pixel#Megapixel|MP]] (2nd gen), [[Aperture|f]]/1.8, 26&nbsp;mm ([[Wide-angle lens|wide]]), 1/1.33", 0.8&nbsp;μm, [[Autofocus#Phase detection|PDAF]], Laser AF, [[Image stabilization#Optical image stabilization|OIS]]<br>10 MP, f/4.9, 240&nbsp;mm (periscope telephoto), 1/3.24", 1.22&nbsp;μm, dual pixel PDAF, OIS, 10x optical<br>10 MP, f/2.4, 70&nbsp;mm ([[Telephoto lens|telephoto]]), 1/3.24", 1.22&nbsp;μm, dual pixel PDAF, OIS, 3x optical<br>12 MP, f/2.2, 13&nbsp;mm ([[Ultra wide angle lens|ultrawide]]), 1/2.55", 1.4&nbsp;μm, dual pixel PDAF, Super Steady video
+'''S21 FE''':<br>12 [[Pixel#Megapixel|MP]], [[Aperture|f]]/1.8, 26&nbsp;mm ([[Wide-angle lens|wide]]), Dual Pixel [[Autofocus#Phase detection|PDAF]], [[Image stabilization#Optical image stabilization|OIS]]<br>8 MP, f/2.4, 76&nbsp;mm ([[Telephoto lens|telephoto]]), 1/1.76", 0.8&nbsp;μm, PDAF, 3x optical<br>12 MP, f/2.2, 13&nbsp;mm 123° ([[Ultra wide angle lens|ultrawide]])
+| front_camera = '''S21 and S21+''': 10 MP, f/2.2, 26&nbsp;mm (wide), 1/3.24", 1.22&nbsp;μm, Dual Pixel PDAF<br>'''S21 Ultra''': 40 MP, f/2.2, 26&nbsp;mm (wide), 1/2.8", 0.7&nbsp;μm, PDAF<br>'''S21 FE''': 32 MP, f/2.2, 26&nbsp;mm (wide), 1/2.74", 0.8&nbsp;μm, Dual Pixel PDAF
+| sound = [[Dolby Atmos]] stereo speakers tuned by [[AKG (company)|AKG]]
+| connectivity = [[Bluetooth#Bluetooth 5.2|Bluetooth 5.2]]<br>[[Wi-Fi]] 802.11 a/b/g/n/ac/ax(Wi-Fi 6E: S21 Ultra)
+| water_resistance = [[IP Code|IP68]] water/dust resistance, up to 1.5&nbsp;m for 30 minutes
+| website = *[https://www.samsung.com/us/smartphones/galaxy-s21-5g/ Galaxy S21 & S21+]
+*[https://www.samsung.com/us/smartphones/galaxy-s21-ultra-5g/ Galaxy S21 Ultra]
+*[https://www.samsung.com/us/smartphones/galaxy-s21-5g/galaxy-s21-fe-5g/ Galaxy S21 FE]
+| references = <ref>{{Cite web|title=Samsung Galaxy S21 5G|url=https://www.gsmarena.com/samsung_galaxy_s21_5g-10626.php|url-status=live|archive-url=https://web.archive.org/web/20210117111547/https://www.gsmarena.com/samsung_galaxy_s21_5g-10626.php|archive-date=17 January 2021|access-date=14 January 2021|website=GSMArena}}</ref><ref>{{Cite web|title=Samsung Galaxy S21+ 5G|url=https://www.gsmarena.com/samsung_galaxy_s21+_5g-10625.php|url-status=live|archive-url=https://web.archive.org/web/20210117111528/https://www.gsmarena.com/samsung_galaxy_s21+_5g-10625.php|archive-date=17 January 2021|access-date=14 January 2021|website=GSMArena}}</ref><ref>{{Cite web|title=Samsung Galaxy S21 Ultra 5G|url=https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php|url-status=live|archive-url=https://web.archive.org/web/20210103160500/https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php|archive-date=3 January 2021|access-date=14 January 2021|website=GSMArena}}</ref><ref>{{Cite web|title=Samsung Galaxy S21 FE 5G|url=https://gsmarena.com/samsung_galaxy_s21_fe_5g-10954.php|url-status=live|archive-url=https://web.archive.org/web/20220104061506/https://www.gsmarena.com/samsung_galaxy_s21_fe_5g-10954.php|archive-date=4 January 2022|access-date=4 January 2022|website=GSMArena}}</ref>
+}}
+
+The '''Samsung Galaxy S21''' is a series of high-end [[Android (operating system)|Android]]-based [[smartphones]] developed, marketed, and manufactured by [[Samsung Electronics]] as part of its flagship [[Samsung Galaxy S series|Galaxy S series]]. They collectively serve as the successor to the [[Samsung Galaxy S20|Galaxy S20 series]]. The first three smartphones ('''Galaxy S21, Galaxy S21+, Galaxy S21 Ultra''') were unveiled at Samsung's [[Galaxy Unpacked]] event on January 14, 2021,<ref>{{Cite news |last=Gartenberg |first=Chaim |date=14 January 2021 |title=Samsung Galaxy S21, S21 Plus, and S21 Ultra First Look: Polished Design (and prices) |url=https://www.theverge.com/22227772/samsung-galaxy-s21-plus-ultra-price-specs-release-date-unpacked |url-status=live |archive-url=https://web.archive.org/web/20210114150216/https://www.theverge.com/22227772/samsung-galaxy-s21-plus-ultra-price-specs-release-date-unpacked |archive-date=14 January 2021 |access-date=14 January 2021 |work=The Verge}}</ref><ref name=":0">{{Cite web |last=Huseman |first=Hayato |date=2021-01-14 |title=Samsung Galaxy S21 series is official with better cameras, S Pen support, and lower prices for 2021 |url=https://www.androidcentral.com/samsung-galaxy-s21-announcement |access-date=2026-08-06 |website=Android Central |language=en}}</ref> while the '''Galaxy S21 FE''' was unveiled at Samsung's CES on January 4, 2022.<ref>{{Cite web |date=4 January 2022 |title=The Galaxy S21 FE is Samsung's new affordable phone — here's our CES 2022 hands-on |url=https://us.cnn.com/2022/01/04/cnn-underscored/samsung-galaxy-s21-fe-ces-2022/index.html |url-status=live |archive-url=https://web.archive.org/web/20220402065832/https://us.cnn.com/2022/01/04/cnn-underscored/samsung-galaxy-s21-fe-ces-2022/index.html |archive-date=2 April 2022 |access-date=4 January 2022 |website=CNN |language=en}}</ref><ref name=":1">{{Cite web |date=2022-01-04 |title=Samsung finally launches the much-leaked Galaxy S21 FE |url=https://www.techadvisor.com/article/745481/samsung-finally-launches-the-much-leaked-galaxy-s21-fe.html |access-date=2026-08-06 |website=Tech Advisor |language=English}}</ref> The first three phones were released in the United States and Europe on January 29, 2021,<ref>{{Cite web |date=2021-01-14 |title=Samsung's Galaxy S21 is official: Release date, price, features, specs and everything else you need to know |url=https://www.zdnet.com/article/samsungs-galaxy-s21-is-official-release-date-price-features-specs-and-everything-else-you-need-to-know/ |access-date=2026-08-06 |website=ZDNET |language=en}}</ref> while the Fan Edition was released globally on January 7, 2022.<ref>{{Cite web |date=2022-01-04 |title=CES 2022: Samsung Galaxy S21 FE revealed with flagship features and affordable price |url=https://www.zdnet.com/article/ces-2022-samsung-galaxy-s21-fe-revealed-with-flagship-features-and-affordable-price/ |access-date=2026-08-06 |website=ZDNET |language=en}}</ref> All four S21 series models were the first Samsung candybar flagships not given a [[4G]] version. They were succeeded by the [[Samsung Galaxy S22|Galaxy S22]] series announced on February 9, 2022.<ref>{{Cite news|last=Sohn|first=Jiyoung|date=2022-02-09|title=Samsung Unveils New Galaxy S22 Smartphones and Keeps Old Prices|language=en-US|work=Wall Street Journal|url=https://www.wsj.com/articles/samsung-unveils-new-galaxy-s22-smartphones-and-keeps-old-prices-11644418801|url-access=subscription|access-date=2022-02-09|issn=0099-9660|archive-date=28 April 2022|archive-url=https://web.archive.org/web/20220428151411/https://www.wsj.com/articles/samsung-unveils-new-galaxy-s22-smartphones-and-keeps-old-prices-11644418801|url-status=live}}</ref>
+
+== Lineup ==
+The line-up consists of four devices: Galaxy S21, Galaxy S21+, Galaxy S21 Ultra,<ref name=":0" /> and the Galaxy S21 FE.<ref name=":1" /><ref>{{Cite web |last=Priday |first=Richard |date=14 January 2021 |title=Samsung Galaxy S21 vs Galaxy S21 Plus vs Galaxy S21 Ultra: What's different? |url=https://www.tomsguide.com/news/samsung-galaxy-s21-vs-galaxy-s21-plus-vs-galaxy-s21-ultra-all-the-differences |url-status=live |archive-url=https://web.archive.org/web/20210114151617/https://www.tomsguide.com/news/samsung-galaxy-s21-vs-galaxy-s21-plus-vs-galaxy-s21-ultra-all-the-differences |archive-date=14 January 2021 |access-date=14 January 2021 |website=Tom's Guide}}</ref> The devices would be the first time since the [[Samsung Galaxy S6|Galaxy S6]] to remove the microSD card slot.<ref>{{Cite web |last=Blumenthal |first=Eli |date=2021-01-14 |title=Samsung is ditching the microSD card slot on the Galaxy S21 line - CNET |url=https://www.cnet.com/tech/mobile/samsung-is-ditching-the-microsd-card-slot-on-the-galaxy-s21line/ |access-date=2026-08-06 |language=en-US}}</ref> The S21 Ultra is the first phone in the Galaxy S series to support the [[S-pen|S Pen]], albeit sold separately and with limited functionality.<ref>{{Cite news |last=Cipriani |first=Jason |date=14 January 2021 |title=Galaxy S21 Ultra works with Samsung S Pen, Pro stylus: Price, features and limitations |publisher=CNET |url=https://www.cnet.com/how-to/galaxy-s21-ultra-works-with-samsung-s-pen-pro-stylus-price-features-limitations-more/ |url-status=live |access-date=14 January 2021 |archive-url=https://web.archive.org/web/20210114175740/https://www.cnet.com/how-to/galaxy-s21-ultra-works-with-samsung-s-pen-pro-stylus-price-features-limitations-more/ |archive-date=14 January 2021}}</ref> It is the last phone of the Galaxy S series to use the former "SM-G9xx" model number format for the flagship device which had been in use since the [[Galaxy S5]] as Samsung started to use the new "SM-S123X" model number format for future flagships starting with the [[Galaxy S22]].<ref>{{Cite web |last=Rathore |first=Yash |date=2021-07-26 |title=Samsung to finally end S series’ confusing model numbers with Galaxy S22 |url=https://www.sammyfans.com/2021/07/26/samsung-to-finally-end-s-series-confusing-model-numbers-with-galaxy-s22/ |access-date=2026-08-06 |website=Sammy Fans |language=en-US}}</ref>
+
+=== Performance ===
+The S21 line comprises four models with different chipsets used. International and Korean models of the S21 utilize the [[Exynos#Exynos 1000/2000 series (2021)|Exynos]] 2100 SoC, while the [[United States|U.S.]], Canadian, Chinese, Taiwanese, Hong Kong and Japanese models utilize the [[Qualcomm]] [[List of Qualcomm Snapdragon processors#Snapdragon 888/888+ 5G (2021)|Snapdragon 888]].<ref>{{Cite web |last=Spoonauer |first=Mark |date=17 January 2021 |title=Samsung Galaxy S21 Ultra review (hands on) |url=https://www.tomsguide.com/reviews/samsung-galaxy-s21-ultra |access-date=17 January 2021 |website=Tom's Guide |archive-date=21 January 2021 |archive-url=https://web.archive.org/web/20210121060131/https://www.tomsguide.com/reviews/samsung-galaxy-s21-ultra |url-status=live }}</ref> The U.S., Canadian, Chinese, and international (European) models of the S21 FE use the Snapdragon 888, while Korean, Indian, Brazilian and Australian markets use Exynos 2100.<ref>{{Cite web |last=Ravichandran |first=Sudarshan |date=2022-01-04 |title=Galaxy S21 FE: Europe gets Snapdragon 888, Exynos 2100 in Asia |url=https://www.gizmochina.com/2022/01/04/galaxy-s21-fe-europe-gets-snapdragon-888-exynos-2100-in-asia/ |access-date=2026-08-06 |website=Gizmochina |language=en-US}}</ref>
+
+== Design ==
+The Galaxy S21 series has a design similar to its predecessor, with an Infinity-O display containing a circular cutout in the top center for the front selfie camera. The S21 and S21 FE's back panel is reinforced poly-carbonate (plastic) similar to the [[Samsung Galaxy S20|S20 FE]] and [[Samsung Galaxy Note 20|Note 20]], while the S21+ and S21 Ultra use Gorilla Glass Victus.<ref>{{Cite web |last=Schoon |first=Ben |date=14 January 2021 |title=Galaxy S21 unboxing and first impressions: No charger, but a whole lot of phone [Video] |url=https://9to5google.com/2021/01/14/samsung-galaxy-s21-unboxing-impressions/ |access-date=17 January 2021 |website=[[9to5Google]] |archive-date=28 January 2021 |archive-url=https://web.archive.org/web/20210128160814/https://9to5google.com/2021/01/14/samsung-galaxy-s21-unboxing-impressions/ |url-status=live }}</ref> The rear camera array has been integrated into the phone body except for the S21 FE which is made out of reinforced poly-carbonate integrated instead on the back cover and has a metallic surround; the S21 Ultra has a carbon fiber camera surround for exclusive colors.
+
+{| class="wikitable"
+!
+! Galaxy S21 FE
+! Galaxy S21
+! Galaxy S21+
+! Galaxy S21 Ultra
+|-
+! Base colors
+| {{ubl|
+{{Color icon|#fcfcff|}} White
+|{{Color icon|#666971|}} Graphite
+|{{Color icon|#ccccee|}} Lavender
+|{{Color icon|#bab86c|}} Olive
+}}
+| {{ubl|
+{{Color icon|#fcfcff|}} Phantom White
+|{{Color icon|#666971|}} Phantom Gray
+|{{Color icon|#ccccee|}} Phantom Violet
+|{{Color icon|#ffccdd|}} Phantom Pink
+}}
+| {{ubl|
+{{Color icon|#ccccdd|}} Phantom Silver
+|{{Color icon|#111111|}} Phantom Black
+|{{Color icon|#ccccee|}} Phantom Violet
+}}
+| {{ubl|
+{{Color icon|#fcfcff|}} Phantom Silver
+|{{Color icon|#111111|}} Phantom Black
+}}
+|-
+! Online exclusive colors
+| {{n/a}}
+| {{n/a}}
+| {{ubl|
+{{Color icon|#eeccaa|}} Phantom Gold
+|{{Color icon|#ee0107|}} Phantom Red
+}}
+| {{ubl|
+{{Color icon|#808080|}} Phantom Titanium
+|{{Color icon|#222255|}} Phantom Navy
+|{{Color icon|#663333|}} Phantom Brown
+}}
+|}
+
+== Specifications ==
+=== Hardware ===
+==== Display ====
+
+The S21 series features "Dynamic [[AMOLED]] 2X" displays with [[HDR10+]] support and "dynamic [[tone mapping]]" technology.<ref>{{Cite web |date=2021-01-21 |title=Samsung Galaxy S21, S21+, S21 Ultra review: Distilled excellence |url=https://www.hardwarezone.com.sg/mobile/smartphones/feature-samsung-galaxy-s21-galaxy-s21-ultra-review-features-performance-price-distilled-excellence |access-date=2026-08-06 |website=HardwareZone Singapore |language=en-SG}}</ref> All models except the S21 FE utilize a second-generation ultrasonic in-screen [[fingerprint sensor]] with the latter opting for an optical in-screen system instead. The S21 Ultra is also now able to use 120&nbsp;Hz at 1440p unlike its predecessor (which was limited to 120&nbsp;Hz at only 1080p).<ref name="auto">{{Cite web|title=Specs {{!}} Samsung Galaxy S21 5G vs S21+ 5G vs S21 Ultra 5G|url=https://www.samsung.com/global/galaxy/galaxy-s21-ultra-5g/specs/|access-date=16 January 2021|website=The Official Samsung Galaxy Site|language=en|archive-date=15 January 2021|archive-url=https://web.archive.org/web/20210115024552/https://www.samsung.com/global/galaxy/galaxy-s21-ultra-5g/specs/}}</ref>
+{| class="wikitable" style="text-align:center"
+!Spec
+!Galaxy S21 FE
+!Galaxy S21
+!Galaxy S21+
+!Galaxy S21 Ultra
+|-
+!Display size
+|{{convert|6.4|in|0|abbr=on}}
+|{{convert|6.2|in|0|abbr=on}}
+|{{convert|6.7|in|0|abbr=on}}
+|{{convert|6.8|in|0|abbr=on}}
+|-
+!Resolution
+|2340×1080
+| colspan="2" |2400×1080
+|3200×1440
+|-
+!Density
+|~403 ppi
+|~421 ppi
+|~394 ppi
+|~515 ppi
+|-
+!Aspect ratio
+|19.5:9
+| colspan="3" |20:9
+|-
+!Refresh rate
+|60 Hz / 120 Hz
+| colspan="2" |48&#x20;Hz to 120&#x20;Hz
+|10&#x20;Hz to 120&#x20;Hz
+|-
+!Panel
+| colspan="4" |Dynamic LTPO AMOLED 2X, HDR10+
+|-
+!Cover glass
+| colspan="4" |[[Gorilla Glass|Gorilla Glass Victus]]
+|-
+!{{Reference column heading}}
+| colspan="4" |<ref name="auto" /><ref>{{Cite web |last= |first= |title=Galaxy S21 Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy_s21/specs |access-date=2026-08-06 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S21+ Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy_s21_plus/specs |access-date=2026-08-06 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S21 Ultra Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy-s21-ultra/specs |access-date=2026-08-06 |website=Samsung Mobile Press |language=en}}</ref><ref>{{Cite web |last= |first= |title=Galaxy S21 FE 5G Official Specifications |url=https://www.samsungmobilepress.com/media-assets/galaxy_s21_fe_5g/specs |access-date=2026-08-06 |website=Samsung Mobile Press |language=en}}</ref>
+|}
+
+==== Cameras ====
+The S21 and S21+ continue to have a similar camera setup to their predecessors but benefit from improved [[software]] and image processing.<ref name=":2">{{Cite web |last=Khanna |first=Prakhar |date=2021-01-22 |title=Explained: Everything that’s new in the Galaxy S21 cameras |url=https://pocketnow.com/galaxy-s21-cameras/ |access-date=2026-08-06 |website=Pocketnow |language=en}}</ref> The S21 FE also have a similar camera setup to its predecessor but benefits from improved software and image processing.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2022-01-04 |title=The best Samsung Galaxy S21 FE features you need to know about |url=https://www.sammobile.com/samsung/best-samsung-galaxy-s21-fe-features/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref> The S21 Ultra also carries over the primary rear, ultrawide, and front camera sensors from [[Samsung Galaxy S20|its predecessor]], and introduces two different telephoto sensors.<ref>{{Cite web|url=https://www.theguardian.com/technology/2021/jan/21/samsung-galaxy-s21-ultra-review-the-new-king-of-android-phones|title=Samsung Galaxy S21 Ultra review: the new king of Android phones|last=Gibbs|first=Samuel|date=21 January 2021|work=[[The Guardian]]|access-date=2 November 2021}}</ref> The S21 Ultra also introduces support for 12-bit RAW photo capture,<ref name=":2" /> and improvements to slow-motion quality.<ref>{{Cite web|last=|date=18 January 2021|title=Galaxy S21 Slow Motion Feature is Retained!|url=https://www.hispeedcams.com/galaxy-s21-slow-motion-feature-is-retained/|access-date=18 January 2021|website=Hi Speed Cameras|language=en-US|archive-date=29 March 2022|archive-url=https://web.archive.org/web/20220329160036/https://www.hispeedcams.com/galaxy-s21-slow-motion-feature-is-retained/|url-status=dead}}</ref> All devices can record HDR10+ video and support [[High Efficiency Image File Format|HEIF]].<ref>{{Cite web|url=https://www.digitaltrends.com/mobile/how-samsung-improved-galaxy-s21-ultra-camera-ai-hardware/|title=How advanced A.I. and new hardware push the Galaxy S21 Ultra's camera forward|access-date=19 January 2021|website=[[Digital Trends]]|date=18 January 2021|archive-date=31 March 2022|archive-url=https://web.archive.org/web/20220331043104/https://www.digitaltrends.com/mobile/how-samsung-improved-galaxy-s21-ultra-camera-ai-hardware/|url-status=live}}</ref><ref>{{Cite web|date=19 January 2021|title=The Galaxy S21 and S21 Plus do at least one thing better than the Ultra|url=https://www.androidauthority.com/samsung-galaxy-s21-ultra-960fps-1194042/|access-date=19 January 2021|website=Android Authority|language=en-US|archive-date=15 April 2022|archive-url=https://web.archive.org/web/20220415042220/https://www.androidauthority.com/samsung-galaxy-s21-ultra-960fps-1194042/|url-status=live}}</ref>
+{| class="wikitable" style="text-align:center"
+|+Camera comparison on Galaxy S21 Series<ref name="auto" />
+!Models
+!Galaxy S21 & S21+
+!Galaxy S21 Ultra
+!Galaxy S21 FE
+|-
+!Wide
+|12 MP (f/1.8)
+|108 MP (f/1.8)
+|12 MP (f/1.8)
+|-
+!Ultrawide
+| colspan="3" |12 MP (120° FOV)
+|-
+!Telephoto
+|64 MP (3×) (f/2.0)
+|10 MP (3×) (f/2.4)
+|8 MP (3×) (f/2.4)
+|-
+![[Periscope lens|Periscope Telephoto]]
+| {{n/a}}
+|10 MP (10×) (f/4.9)
+| {{n/a}}
+|-
+!Front
+|10 MP (f/2.2)
+|40 MP (f/2.2)
+|32 MP (f/2.2)
+|-
+! colspan="4" |Galaxy S21/S21+/S21 Ultra support 8K video recording at up to 24fps<ref>{{cite web |title=The Galaxy S21 Camera Shoots 8K Video & Turns It Into Photos |url=https://www.androidheadlines.com/2021/01/samsung-galaxy-s21-8k-video-snap-photos-features-android-smartphones.html |website=Android Headlines |access-date=24 September 2021 |date=14 January 2021}}</ref><br>Galaxy S21 FE support 4K video recording at up to 60fps
+|}
+
+===== Moon photo controversy =====
+Users discovered that the Scene Optimizer included with Samsung Galaxy S21 and later phones use artificial intelligence to identify the [[Moon]] and add details that the camera is not capable of capturing, based on a library of existing moon photos.<ref>{{Cite web |url=https://www.engadget.com/samsung-explains-its-fake-moon-photos-170233896.html |title=Samsung explains its 'fake' Moon photos |date=15 March 2023 |access-date=21 April 2023 |archive-date=21 April 2023 |archive-url=https://web.archive.org/web/20230421005619/https://www.engadget.com/samsung-explains-its-fake-moon-photos-170233896.html |url-status=live|work=[[Engadget]]| first=Jon |last=Fingas }}</ref><ref name="The Verge">{{cite web |title=Samsung responds to fake Moon controversy |date=15 March 2023 |website=[[The Verge]] |archive-url=https://web.archive.org/web/20230526011222/https://www.theverge.com/2023/3/15/23641069/samsung-fake-moon-controversy-english-language-blog-post |archive-date=26 May 2023 |url-status=live |url=https://www.theverge.com/2023/3/15/23641069/samsung-fake-moon-controversy-english-language-blog-post|first=Jon|last=Porter}}</ref> However, this was disputed by Samsung, claiming that they have an AI enhancement algorithm that adds detail to the moon photos.<ref name="The Verge" />
+
+==== Memory and storage ====
+{| class="wikitable defaultcenter"
+! scope="col" |Model
+! scope="col" |Memory
+! scope="col" |Storage options
+! scope="col" |Storage type
+|-
+! scope="row" |Galaxy S21
+| rowspan="2" |8 GB
+| rowspan="2" |128 GB / 256 GB
+| rowspan="4" |UFS 3.1
+|-
+! scope="row" |Galaxy S21+
+|-
+! scope="row" |Galaxy S21 Ultra
+|12 GB / 16 GB
+|128 GB / 256 GB / 512 GB 
+|-
+!Galaxy S21 FE
+|6 GB / 8 GB
+|128 GB / 256 GB
+|-
+!{{Reference column heading}}
+| colspan="3" |<ref name="carrasqueira-2022">{{Cite web |last=Carrasqueira|first=João|date=2022-02-12|title=Does the Samsung Galaxy S22 series have a microSD card slot?|url=https://www.xda-developers.com/samsung-galaxy-s22-microsd/|access-date=2026-07-12|website=XDA|language=en|quote=Most common microSD cards offer maximum bus speeds of around 100MB/s, which is a big step down from the 2900MB/s of bandwidth in UFS 3.1, which is the storage standard used in the Galaxy S22 series.}}</ref>
+|}
+The S21 and S21+ offer 8&nbsp;GB of [[Random-access memory|RAM]] with 128 and 256&nbsp;GB options for internal storage. The S21 Ultra has 12&nbsp;GB of RAM with 128 and 256&nbsp;GB options as well as a 16&nbsp;GB option with 512&nbsp;GB of internal storage. The S21 FE offers 6 and 8&nbsp;GB of RAM with 128 and 256&nbsp;GB options for internal storage. All four models lack a microSD card slot, which was present in the S20 series.<ref>{{Cite news|last=Chin|first=Monica|date=14 January 2021|title=Samsung's Galaxy S21 phones don't include microSD card support|work=The Verge|url=https://www.theverge.com/2021/1/14/22230868/samsung-galaxy-s21-storage-microsd-support-slot|url-status=live|access-date=15 January 2021|archive-date=14 January 2021|archive-url=https://web.archive.org/web/20210114223705/https://www.theverge.com/2021/1/14/22230868/samsung-galaxy-s21-storage-microsd-support-slot}}</ref>
+
+==== Batteries ====
+The S21, S21 FE, S21+, and S21 Ultra contain non-removable 4000&nbsp;mAh, 4,500&nbsp;mAh, 4800&nbsp;mAh, and 5000&nbsp;mAh batteries respectively.<ref name=":3">{{Cite web|last=Hoyle|first=Andrew|date=14 January 2021|title=Samsung Galaxy S21: What to know about battery life and battery sizes|url=https://www.cnet.com/news/samsung-galaxy-s21-what-to-know-about-battery-size-battery-life/|access-date=17 January 2021|publisher=[[CNET]]|archive-date=25 March 2021|archive-url=https://web.archive.org/web/20210325152154/https://www.cnet.com/news/samsung-galaxy-s21-what-to-know-about-battery-size-battery-life/|url-status=live}}</ref> All four models support wired charging over [[USB-C]] at up to 25W (using [[USB hardware#USB Power Delivery|USB Power Delivery]]) as well as [[Qi (standard)|Qi]] [[inductive charging]] up to 15W. The phones also can charge other Qi-compatible devices from the S21's battery power, which is branded as "Wireless PowerShare," at up to 4.5W.<ref>{{Cite web|title=Samsung Galaxy S21 Ultra 5G – Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php|access-date=18 January 2021|website=gsmarena.com|archive-date=3 January 2021|archive-url=https://web.archive.org/web/20210103160500/https://www.gsmarena.com/samsung_galaxy_s21_ultra_5g-10596.php|url-status=live}}</ref>
+{| class="wikitable" style="text-align:center"
+!
+!Galaxy S21 FE
+! scope="col" |Galaxy S21
+! scope="col" |Galaxy S21+
+! scope="col" |Galaxy S21 Ultra
+|-
+! scope="row" |Battery capacity
+|4,500 mAh
+|4,000 mAh
+|4,800 mAh
+|5,000 mAh
+|-
+! scope="row" |Wired charging speed
+| colspan="4" |25&#x20;W
+|-
+! scope="row" |[[Qi2]] wireless charging speed
+| colspan="4" |15&#x20;W
+|-
+! scope="row" |Reverse wireless charging speed
+| colspan="4" |4.5&#x20;W
+|-
+! scope="row" |{{Reference column heading}}
+| colspan="4" |<ref name=":3" />
+|}
+
+==== Connectivity ====
+All four phones support [[5G]] SA/NSA networks. The Galaxy S21, S21+, and S21 FE support [[IEEE 802.11ax|Wi-Fi 6]] and [[Bluetooth#Bluetooth 5|Bluetooth 5.0]], while the Galaxy S21 Ultra supports Wi-Fi 6E and [[Bluetooth#Bluetooth 5.2|Bluetooth 5.2]]. The S21+ and S21 Ultra models also support [[Ultra-wideband|Ultra Wideband]] (UWB) for short-range communications similar to [[Near-field communication|NFC]] (not to be confused with 5G mmWave, which is marketed as Ultra Wideband by [[Verizon]]). Samsung uses this technology for their new "SmartThings Find" feature and the [[Samsung Galaxy SmartTag+]].<ref name=":4">{{Cite web|last=SamMobile|title=What is UWB and why should Galaxy S21+/S21 Ultra owners care?|url=https://www.sammobile.com/news/uwb-explained-galaxy-s21-plus-s21-ultra|access-date=19 January 2021|website=SamMobile|date=18 January 2021|language=en-US|archive-date=30 March 2022|archive-url=https://web.archive.org/web/20220330053002/https://www.sammobile.com/news/uwb-explained-galaxy-s21-plus-s21-ultra|url-status=live}}</ref>
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Wi-Fi
+! scope="col" |Bluetooth
+!UWB
+!USB
+!NFC
+|-
+!Galaxy S21 FE
+| rowspan="3" |Wi-Fi 6
+| rowspan="3" |5.0
+| rowspan="2" {{no}}
+| rowspan="4" |USB-C 3.2<br>''(5Gbps)''
+| rowspan="4" {{yes}}
+|-
+! scope="row" |Galaxy S21
+|-
+! scope="row" |Galaxy S21+
+| rowspan="2" {{yes}}
+|-
+! scope="row" |Galaxy S21 Ultra
+|Wi-Fi 6E
+|5.2
+|-
+!{{Reference column heading}}
+| colspan="5" |<ref name=":0" /><ref name=":4" />
+|}
+
+=== Software ===
+The first three S21 phones were released with [[Android 11]] (One UI 3.1),<ref>{{Cite web |date=2021-01-14 |title=Samsung's Galaxy S21 is official: Release date, price, features, specs and everything else you need to know |url=https://www.zdnet.com/article/samsungs-galaxy-s21-is-official-release-date-price-features-specs-and-everything-else-you-need-to-know/ |access-date=2026-04-23 |website=ZDNET |language=en}}</ref> while the S21 FE was released with [[Android 12]] (One UI 4).<ref>{{Cite web |last=Ivan |date=2022-01-03 |title=Samsung Galaxy S21 FE 5G is finally here with SD888, Android 12 |url=https://www.gsmarena.com/samsung_galaxy_s21_fe_5g_is_everything_we_expected_on_sale_january_11_for_749_-news-52487.php |access-date=2025-11-15 |website=GSMArena.com |language=en-US}}</ref> They all use [[Samsung Knox]] for enhanced device factory reset protection (FRP) security, and a separate version exist for enterprise use.<ref>{{Cite web|last=Moorhead|first=Patrick|title=What's New With Samsung Smartphone Security|url=https://www.forbes.com/sites/patrickmoorhead/2021/03/16/whats-new-with-samsung-smartphone-security/|access-date=2021-06-09|website=Forbes|language=en|archive-date=13 April 2023|archive-url=https://web.archive.org/web/20230413022619/https://www.forbes.com/sites/patrickmoorhead/2021/03/16/whats-new-with-samsung-smartphone-security/|url-status=live}}</ref> All of the S21 phones are eligible for four Android OS updates and five years of security updates.<ref name="UpdatePolicy">{{cite web |url=https://news.samsung.com/global/samsung-sets-the-new-standard-with-four-generations-of-os-upgrades-to-ensure-the-most-up-to-date-and-more-secure-galaxy-experience |title=Samsung Sets the New Standard With Four Generations of OS Upgrades To Ensure the Most Up-to-Date and More Secure Galaxy Experience |website=Global Newsroom |publisher=[[Samsung]] |date=10 February 2022 |accessdate=23 September 2025 |archive-date=6 October 2023 |archive-url=https://web.archive.org/web/20231006115357/https://news.samsung.com/global/samsung-sets-the-new-standard-with-four-generations-of-os-upgrades-to-ensure-the-most-up-to-date-and-more-secure-galaxy-experience |url-status=live }}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''S21'''<br>'''S21+'''<br>'''S21 Ultra'''
+|[[Android 11]]<br><small>(One UI 3.1)</small>
+|Android 12<br><small>(One UI 4.0)</small><br><small>''November 2021''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2021-11-15 |title=Galaxy S21 series One UI 4.0 update now rolling out globally! |url=https://www.sammobile.com/news/galaxy-s21-series-one-ui-4-0-update-rolling-out-globally/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 4.1)</small><br><small>''March 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-03-17 |title=The day just got better for Galaxy S21 fans: One UI 4.1 update is live |url=https://www.sammobile.com/news/the-day-just-got-better-for-galaxy-s21-fans-one-ui-4-1-update-is-live/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2022-11-07 |title=BREAKING: Public Galaxy S21 Android 13 and One UI 5.0 update is out! |url=https://www.sammobile.com/news/public-galaxy-s21-android-13-and-one-ui-5-0-update-is-out/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-02-13 |title=Galaxy S21 gets treated with One UI 5.1 update |url=https://www.sammobile.com/news/galaxy-s21-one-ui-5-1-update-released/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-11-24 |title=Galaxy S21 gets stable Android 14 update |url=https://www.sammobile.com/news/galaxy-s21-stable-android-14-update-released-europe/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2024-05-02 |title=Galaxy S21 series getting the One UI 6.1 update! |url=https://www.sammobile.com/news/samsung-galaxy-s21-one-ui-6-1-update/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''April 2025''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2025-04-29 |title=Galaxy S21 gets its last OS update, One UI 7, ahead of schedule |url=https://www.sammobile.com/news/galaxy-s21-gets-its-last-os-update-one-ui-7-ahead-of-schedule/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|February 2026<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-02-03 |title=Samsung will not release software updates to the Galaxy S21 anymore |url=https://www.sammobile.com/news/galaxy-s21-plus-ultra-software-updates-stopped/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''S21 FE'''
+|[[Android 12]]<br><small>(One UI 4.0)</small><br><br>''Minor One UI update:''<br><small>(One UI 4.1)</small><br><small>''March 2022''</small><ref>{{Cite web |last1=Iqbal |last2=Shaik |first=Asif |date=2022-03-22 |title=Galaxy S21 FE starts getting One UI 4.1 update in Asia, Europe |url=https://community.samsung.com/in/conversations/tech-talk/Galaxy-S21-FE-starts-getting-One-UI-4-1-update-in-Asia-Europe/r2_11107020 |access-date=2026-11-18 |website=SamMobile |language=en-US}}</ref>
+|Android 13<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-11-21 |title=BREAKING: One UI 5.0 update is available for Galaxy S21 FE |url=https://www.sammobile.com/news/one-ui-5-0-update-available-for-galaxy-s21-fe/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-02-27 |title=Galaxy S21 FE gets many new features with One UI 5.1 update |url=https://www.sammobile.com/news/galaxy-s21-fe-one-ui-5-1-update-released/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|Android 14<br><small>(One UI 6.0)</small><br><small>''December 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-12-05 |title=Galaxy S21 FE bags Android 14 and One UI 6.0 update in the US |url=https://www.sammobile.com/news/galaxy-s21-fe-android-14-one-ui-6-0-update-usa-carrier-locked/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2024-05-12 |title=Fan Edition Galaxy S21 joins the One UI 6.1 party! |url=https://www.sammobile.com/news/samsung-galaxy-s21-fe-one-ui-6-1-usa/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|Android 15<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-13 |title=One UI 7 rolling out for Galaxy S21 FE in Europe, Asia |url=https://www.sammobile.com/news/galaxy-s21-fe-one-ui-7-update-released-europe-asia/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-10-23 |title=Galaxy S21 FE starts getting its last major One UI update |url=https://www.sammobile.com/news/galaxy-s21-fe-last-major-one-ui-update-released/ |access-date=2026-04-23 |website=SamMobile |language=en-US}}</ref>
+|''Within 2027''
+|}
+
+== Reception ==
+''[[The Verge]]'''s review, by Dieter Bohn, praised the S21 Ultra's punchy display, fast performance, long-lasting battery life and the general improvements to the camera system, likening the latter to that of the [[iPhone 12 Pro Max]]'s; however, Bohn did note that the phone's glass back is slightly more susceptible to minor scratches.<ref>{{Cite web|last=Bohn|first=Dieter|date=21 January 2021|title=Samsung Galaxy S21 Ultra review: the real deal|url=https://www.theverge.com/22241506/samsung-galaxy-s21-ultra-review-camera-price|access-date=29 January 2021|website=The Verge|language=en|archive-date=28 January 2021|archive-url=https://web.archive.org/web/20210128122615/https://www.theverge.com/22241506/samsung-galaxy-s21-ultra-review-camera-price|url-status=live}}</ref> ''Android Authority''<nowiki/>'s review by David Imel noted the Samsung's Galaxy S21 Ultra "is a powerhouse smartphone" and that "the camera system in Samsung Galaxy S21 Ultra is one of the best you can get on Android".<ref>{{Cite web|date=2021-03-01|title=Samsung Galaxy S21 Ultra review: Ultra refined|url=https://www.androidauthority.com/samsung-galaxy-s21-ultra-review-1192508/|access-date=2021-06-09|website=Android Authority|language=en-US|archive-date=9 June 2021|archive-url=https://web.archive.org/web/20210609205919/https://www.androidauthority.com/samsung-galaxy-s21-ultra-review-1192508/|url-status=live}}</ref> Matt Sweder at Techradar gave a positive review noting its "mesmerizing design" calling it "Samsung's best-looking phone ever" and how "phenomenally powerful" the camera is, but also went on to criticize the price and lack of [[microSD]] card slot, and questioning the stylus support, which is a separate purchase, with nowhere to put the S Pen on the phone itself.<ref>{{Cite web|last=January 2021|first=Matt Swider 29|title=Samsung Galaxy S21 Ultra review|url=https://www.techradar.com/reviews/samsung-galaxy-s21-ultra-review|access-date=2021-06-09|website=TechRadar|language=en|archive-date=7 June 2021|archive-url=https://web.archive.org/web/20210607225139/https://www.techradar.com/reviews/samsung-galaxy-s21-ultra-review|url-status=live}}</ref>
+
+Criticism has been aimed at the lack of a [[AC adapter#Use of USB|charger]] and [[Smartphone#Memory cards|memory card-expandable storage]], the latter of which existed on the preceding Galaxy S20.<ref>{{cite web |last1=Schoon |first1=Ben |title=Samsung ditches microSD cards in Galaxy S21 series |url=https://9to5google.com/2021/01/14/samsung-microsd-card-support-galaxy-s21/ |website=[[9to5Google]] |date=14 January 2021 |access-date=14 April 2021 |archive-date=14 April 2021 |archive-url=https://web.archive.org/web/20210414191611/https://9to5google.com/2021/01/14/samsung-microsd-card-support-galaxy-s21/ |url-status=live }}</ref> In 2018, Samsung made fun of [[iPhone]]'s lack of the same features and an [[Smartphone#Audio connector|audio connector port]] in a series of [[commercials]] for the [[Galaxy S9]] named "Ingenious", where unhappy iPhone customers confront an [[Apple Store]] employee over the lack of functionality that the Galaxy S9 was equipped with, a feature which has since been removed from all Galaxy phones.<ref>{{cite web |title=Samsung Pokes Fun at Apple Store Employees With New Galaxy S9 'Ingenious' Ads |url=https://hypebeast.com/2018/7/samsung-ingenious-apple-ads |website=HYPEBEAST |date=23 July 2018 |access-date=14 April 2021 |archive-date=14 April 2021 |archive-url=https://web.archive.org/web/20210414191610/https://hypebeast.com/2018/7/samsung-ingenious-apple-ads |url-status=live }}</ref>
+
+[[Smartphone#Other developments in the 2020s|Following Apple]], Samsung decided not to include a wall charger or earphones when selling the Galaxy S21 series of smartphones, the reasoning being that "Samsung believes the removal of earphones and charger plugs from our in-box device packaging can help address the growing e-waste problem and unnecessary duplication of these items". However, reaching the highest charging rate possibly requires a new charger with separate packaging and shipping with a standalone environmental footprint.<ref>{{Cite web|title=Why isn't Samsung including earphones and a charger plug in the box?|url=https://www.samsung.com/uk/support/mobile-devices/why-does-samsung-not-include-a-charger-in-the-box/|access-date=2021-06-09|website=Samsung uk|language=en-GB}}</ref>
+{{clear}}
+
+== See also ==
+* [[List of longest smartphone telephoto lenses]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{Commons category|Samsung Galaxy S21}}
+* [https://www.samsung.com/us/smartphones/galaxy-s21-5g/ Galaxy S21 & S21+] – official website
+* [https://www.samsung.com/us/smartphones/galaxy-s21-ultra-5g/ Galaxy S21 Ultra] – official website
+* [https://www.samsung.com/us/smartphones/galaxy-s21-5g/galaxy-s21-fe-5g/ Galaxy S21 FE] – official website
+
+{{S-start}}
+{{S-bef| before = [[Samsung Galaxy S20]]}}
+{{S-ttl| title = Samsung Galaxy S21| years = 2021}}
+{{S-aft| after = [[Samsung Galaxy S22]]}}
+{{S-end}}
+
+{{Samsung Galaxy S|smartphones=yes|tablets =yes}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|S21]]
+[[Category:Samsung Galaxy S series|S21]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 8K video recording]]

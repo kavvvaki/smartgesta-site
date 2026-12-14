@@ -1,0 +1,155 @@
+{{Short description|2022 foldable smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z Flip 4
+| codename = 
+| logo = [[File:Galaxy Z Flip 4 Logo.svg|frameless|class=skin-invert]]
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy Z Flip 4 folded display on.jpg
+| alt = Samsung Galaxy Z Flip 4 unfolded, exterior
+| caption = Front of the Samsung Galaxy Z Flip 4
+| aka = Samsung Galaxy Flip 4 (in certain European countries)
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| colors = Bora Purple, Blue, Pink Gold, Graphite
+| series = [[Samsung Galaxy Z series|Galaxy Z]]
+| model_number = '''International models''':<br>SM-F721x (last letter varies by carrier and international models)<br>'''Japanese models''':<br>SCG17 ([[au (mobile phone company)|au]])<br>SC-54C ([[NTT Docomo]])<br>SM-F721C ([[Rakuten|Rakuten Mobile]])
+| networks = [[2G]] / [[3G]] / [[4G]] LTE / [[5G]] NR / 5G UW
+| released = {{Start date and age|2022|08|25}}
+| available = {{Start date and age|2022|08|25}}
+| discontinued = {{End date and age|2023|07|26}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy Z Flip 3]]<br>Samsung Galaxy Z Flip 3 Bespoke Edition
+| successor = [[Samsung Galaxy Z Flip 5]]
+| related = [[Samsung Galaxy S22]]<br>[[Samsung Galaxy Z Fold 4]]
+| type = [[Foldable smartphone]]
+| form_factor = Foldable [[Slate phone|slate]]
+| dimensions = '''Unfolded:''' {{convert|165.2|mm|in|abbr=on}} H<br>{{convert|71.9|mm|in|abbr=on}} W<br>{{convert|6.9|mm|in|abbr=on}} D<br>'''Folded:''' {{convert|84.9|mm|in|abbr=on}} H<br>{{convert|71.9|mm|in|abbr=on}} W<br>{{convert|15.9-17.1|mm|in|abbr=on}} D
+| weight = {{convert|187|g|oz|abbr=on}}
+| os = '''Original: '''[[Android 12L]] with [[One UI]] 4.1.1<br>'''Current: '''[[Android 16]] with One UI 8
+| soc = [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8/8+_Gen 1_(2022)|8+ Gen 1]]
+| cpu = [[Octa-core]] (1x3.19 GHz Cortex-X2 & 3x2.75 GHz Cortex-A710 & 4x1.80 GHz Cortex-A510)
+| gpu = [[Adreno]] 730
+| modem = 
+| memory = 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB, 256{{Nbsp}}GB, 512{{Nbsp}}GB [[Universal Flash Storage|UFS]] 3.1
+| memory_card = None
+| sim = [[Nano-SIM]] and [[eSIM]]
+| battery = 3700 [[mAh]]
+| charging = USB PD: 25W (PPS), 15W (non-PPS)<br>Fast wireless charging 10W<br>Reverse wireless charging 4.5W
+| input = {{Plainlist|
+*[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 2.0]]
+*[[Fingerprint scanner]]
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Proximity sensor]]
+*[[Compass]]
+*[[Barometer]]
+}}
+| display = {{convert|6.7|in|mm|abbr=on}}, Infinity-O Display<br>{{resx|2640|1080}} resolution<br>Foldable Dynamic AMOLED 2X, 120Hz, HDR10+, 1200 nits (peak)
+| external_display = {{convert|1.9|in|mm|abbr=on}}<br>{{resx|512|260}} resolution<br>Super AMOLED
+| rear_camera = 12 [[Megapixel|MP]], f/1.8, 24mm (wide), 1/2.55", 1.8&nbsp;μm, Dual Pixel PDAF, OIS<br>12 [[Megapixel|MP]], f/2.2, 123° (ultrawide), 1.12&nbsp;μm<br>4K@30/60fps, 1080p@60/240fps, 720p@960fps, HDR10+
+| front_camera = 10 [[Megapixel|MP]], f/2.4, 26mm (wide), 1.22&nbsp;μm<br>4K@30fps
+| sound = Stereo speakers<br>32-bit/384kHz audio<br>Tuned by AKG
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct, hotspot<br>[[Bluetooth#Bluetooth_5.2|Bluetooth 5.2]], A2DP, LE
+| water_resistance = [[IPX8]] water resistant (up to 1.5m for 30 mins)
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-z-flip4/| Galaxy Z Flip 4}}
+| references = <ref>{{cite web|url=https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-Z-Flip-4-5G|title=Samsung Galaxy Z Flip 4 5G|author=GadgetsNow|date=|website=www.gadgetsnow.com|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_z_flip4-11538.php|title=Samsung Galaxy Z Flip 4|author=<!--Not stated-->|date=|website= GSMArena|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.samsung.com/global/galaxy/galaxy-z-flip4/specs/|title=Galaxy Z Flip 4 - Specs|author=|date=10 August 2022|website=Samsung|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.phonearena.com/phones/Samsung-Galaxy-Z-Flip-4_id11897|title= Samsung Galaxy Z Flip 4 Specs|author=|date= 10 August 2022|website=PhoneArena|publisher=|access-date=|quote=}}</ref>
+}}
+
+The '''Samsung Galaxy Z Flip 4''' (stylized as '''''Samsung Galaxy Z Flip4''''', sold as '''''Samsung Galaxy Flip 4''''' in certain territories) is a [[Clamshell design|clamshell]]-styled, [[Android (operating system)|Android]]-based, [[foldable smartphone]] manufactured, developed and marketed by [[Samsung Electronics]], as part of its [[Samsung Galaxy Z series|Galaxy Z series]]. First released in August 2022<ref name=":5" /> succeeding the popular [[Samsung Galaxy Z Flip 3|Galaxy Z Flip 3]] as Samsung's third-generation Z Flip model, the Galaxy Z Flip 4 featured minor exterior changes like reduced bezels, and redesigned mechanical gears resulting in a slimmer hinge.<ref name=":6">{{Cite web |last=better? |first=Philip Berne The best folding phone made even |date=2022-08-22 |title=Samsung Galaxy Z Flip 4 vs Galaxy Z Flip 3 |url=https://www.techradar.com/versus/samsung-galaxy-z-flip-4-vs-galaxy-z-flip-3 |access-date=2026-10-08 |website=TechRadar |language=en}}</ref> Inside, the phone used a [[List of Qualcomm Snapdragon systems on chips|Snapdragon 8+]] processor in place of the previous power-hungry Snapdragon 888, which combined with a physically larger battery and faster (25 [[Electric power|W]], up from 15 W) charging speed was an attempt to fix the highly criticised poor battery life of its predecessor. The primary camera sensor was also upgraded.<ref name=":6" />
+
+== History ==
+[[File:Danna Paola Samsung ZFlip 4.jpg|thumb|[[Danna Paola]] in an advertisement for the Samsung Galaxy Z Flip 4]]
+It was announced on August 10, 2022 at the [[Samsung]]'s [[Galaxy Unpacked]] event,<ref>{{cite web|url=https://news.samsung.com/global/invitation-galaxy-unpacked-august-2022-unfold-your-world|title=[Invitation] Galaxy Unpacked August 2022: Unfold Your World|author=|date=20 July 2022|website=Samsung Newsroom|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_z_flip4_is_here_with_redesigned_hinge_and_larger_battery_-news-55366.php|title=Samsung Galaxy Z Flip4 is here with redesigned hinge and larger battery|author=MICHAIL|date=10 August 2022|website=GSMArena|publisher=|access-date=|quote=}}</ref> alongside the [[Samsung Galaxy Z Fold 4|Galaxy Z Fold 4]] and the [[Samsung Galaxy Watch 5|Galaxy Watch 5]], and released subsequently on August 25, 2022, as the successor to the [[Samsung Galaxy Z Flip 3|Galaxy Z Flip 3]].<ref name=":5">{{cite web|url=https://www.techadvisor.com/news/mobile-phone/samsung-galaxy-z-flip-4-3811925/|title=Samsung Galaxy Z Flip 4: Everything you need to know|author=Dominic Preston|date= 19 May 2022|website=TechAdvisor|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.techradar.com/news/samsung-galaxy-z-flip-4|title=Samsung Galaxy Z Flip 4: what we want to see|author=Tom Bedford|date=23 August 2022|website=TechRadar|publisher=|access-date=|quote=}}</ref>
+
+The Galaxy Z Flip 4 was succeeded by the [[Samsung Galaxy Z Flip 5|Galaxy Z Flip 5]] on July 26, 2023.
+
+== Design ==
+[[File:20230716 삼성 갤럭시 Z 플립 4 색상 모델.jpg|thumb|The Galaxy Z Flip 4 in its four colorways]]
+The Z Flip 4 uses the same clamshell design as the Z Flip with an aluminum frame, it has a 6.7-in display protected by ultra-thin glass made by Samsung that can be folded into a space of 4.2-inch. It also adopts 1.9-inch cover screen. This change in cover screen enables users to download widgets such as music, weather, alarm, timer, voice recorder, today's schedule, Samsung Health, and Bluetooth.
+
+The Samsung Galaxy Z Flip 4 is available in four colors: Graphite, Pink Gold, Bora Purple and Blue.<ref>{{cite web |url= https://www.phonearena.com/news/galaxy-z-flip-4-colors_id140057|title= Galaxy Z Flip 4 colors: all the official hues|last= Iskra|first= Petrova|date= 16 August 2022|website= PhoneArena|publisher= |access-date= |quote=}}</ref>
+
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Galaxy Z Flip 4
+|-
+! scope="row" |Base colors
+|{{ubl|{{Color icon|#d7d0e4|}} Bora Purple|{{Color icon|#abbcd5|}} Blue|{{Color icon|#DEA193|}} Pink Gold|{{Color icon|#41424C|}} Graphite|}}
+|}
+
+== Specifications ==
+=== Display ===
+The Galaxy Z Flip 4 continues to have similar screen specifications from [[Samsung Galaxy Z Flip 3|its predecessor]]: a 6.7-inch inner display with a 120 Hz variable refresh rate and a 1.9-inch cover display.
+
+The device has 8 GB of RAM, and either 128 GB, 256 GB or 512 GB of UFS 3.1 flash storage, with no support for expanding the device's storage capacity via micro-SD cards.
+
+The Z Flip 4 is powered by the Qualcomm Snapdragon 8+ Gen 1.
+
+The device's included battery is a 3700 mAh dual-cell unit that fast charges via USB-C up to 25 W, or via wireless charging up to 10 W.
+
+The Z Flip 4 features two rear cameras, including a 12 MP wide-angle camera and a 12 MP ultra-wide camera. It has a 10 MP front-facing camera at the top of the display.
+
+=== Software ===
+The Galaxy Z Flip 4 was shipped with [[Android 12L]] and Samsung's custom [[One UI#One UI 4|One UI 4.1.1]] skin.<ref>{{cite web |url=https://news.samsung.com/global/the-latest-features-of-galaxy-z-fold4-z-flip4-and-watch5-series-are-coming-to-previous-generations |title=The Latest Features of Galaxy Z Fold4, Z Flip4 and Watch5 Series Are Coming to Previous Generations |website=Global Newsroom |publisher=[[Samsung]] |date=September 5, 2022 |accessdate=December 9, 2022}}</ref> It has promised 4 OS upgrades and 5 years of security updates for the device (with support ending within 2027).<ref name=":4">{{Cite web |last=Iyer |first=Karthik |date=2022-08-20 |title=How many software updates will the Samsung Galaxy Z Flip 4 get? |url=https://www.xda-developers.com/samsung-galaxy-z-flip-4-software-updates/ |access-date=2026-10-04 |website=XDA |language=en |quote=Additionally, it'll also receive security updates for the next five years, meaning it's covered till 2027.}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''Z Flip 4'''
+|[[Android 12|Android 12L]]<br><small>(One UI 4.1.1)</small>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022<ref name=":0">{{cite web |url=https://www.gsmarena.com/samsung_galaxy_z_flip4_and_z_fold4_get_stable_one_ui_50_with_android_13-news-56567.php |title=Samsung Galaxy Z Flip4 and Z Fold4 get stable One UI 5.0 and Android 13 |publisher=GSMArena |date=November 17, 2022 |accessdate=January 5, 2023}}</ref>''</small><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-02-20 |title=Galaxy Z Flip 4 updated with One UI 5.1 in the US |url=https://www.sammobile.com/news/galaxy-z-flip-4-one-ui-5-1-update-released-usa-unlocked/ |access-date=2026-07-17 |website=SamMobile |language=en-US}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''Dectember 2023<ref name=":1">{{cite web |url=https://www.sammobile.com/news/galaxy-z-fold-4-flip-4-official-one-ui-6-update-usa/ |title=Galaxy Z Fold 4 and Flip 4 get official One UI 6 update at long last |publisher=SamMobile |date=December 16, 2023 |accessdate=January 7, 2024}}</ref>''</small><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2024-05-02 |title=BREAKING: Galaxy Z Flip 4 gets One UI 6.1 update with Galaxy AI features! |url=https://www.sammobile.com/news/galaxy-z-flip-4-one-ui-6-1-update-with-galaxy-ai-features/ |access-date=2026-07-17 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1.1)</small><br><small>''September 2024''</small><ref>{{Cite web |last=Vasile |first=Cosmin |date=2026-07-16 |title=Samsung expands One UI 6.1.1 to more devices: Galaxy S22, Z Flip 4, and Z Fold 4 |url=https://www.phonearena.com/news/samsung-galaxy-s22-flip4-fold4-one-ui-6.1.1-update_id162825 |access-date=2026-07-17 |website=PhoneArena |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025<ref name=":2">{{cite web |url=https://www.sammobile.com/news/us-galaxy-z-fold-4-and-z-flip-4-get-the-one-ui-7-update/ |title=US Galaxy Z Fold 4 and Z Flip 4 get the One UI 7 update |publisher=SamMobile |date=May 2, 2025 |accessdate=May 4, 2025}}</ref>''</small>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025<ref name=":3">{{cite web |url=https://www.gsmarena.com/samsung_galaxy_z_fold4_galaxy_z_flip4_galaxy_m36_galaxy_f36_android_16_one_ui_8_stable_update-news-69836.php |title=Samsung releases stable One UI 8 for the Galaxy Z Fold4, Galaxy Z Flip4, Galaxy M36, and Galaxy F36 |publisher=GSMArena |date=October 8, 2025 |accessdate=October 21, 2025}}</ref>''</small>
+|''Within 2027''<ref name=":4" />
+|}
+
+== See also ==
+{{Commons category}}
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Z Fold 4]]
+
+{{S-start}}
+{{S-bef
+| before = [[Samsung Galaxy Z Flip 3]]
+}}
+{{S-ttl
+| title = Samsung Galaxy Z Flip 4
+| years = 2022
+}}
+{{S-aft
+| after = [[Samsung Galaxy Z Flip 5]]
+}}
+{{S-end}}
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.samsung.com/us/smartphones/galaxy-z-flip4/}}
+
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Foldable smartphones]]
+[[Category:Flip phones]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z Flip 4]]
+[[Category:Samsung Galaxy Z series]]

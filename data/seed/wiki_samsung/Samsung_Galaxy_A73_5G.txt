@@ -1,0 +1,137 @@
+{{Short description|2022 Android smartphone by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A73 5G
+| codename = 
+| logo = Galaxy A73 5G Logo.svg{{!}}class=skin-invert
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung_Galaxy_A73_5G_(09-11-2022).jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Front of the Samsung Galaxy A73 5G
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = 
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = SM-A736B
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]] / [[LTE-A]] / [[5G NR]]
+| released = {{Start date and age|2022|03|17}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A72]] <br> [[Samsung Galaxy A52s 5G]]
+| successor = [[Samsung Galaxy A54]] <br> [[Samsung Galaxy M54]] <br> [[Samsung Galaxy S23 FE]]
+| related = [[Samsung Galaxy A13]]<br />[[Samsung Galaxy A23]]<br />[[Samsung Galaxy A33 5G]]<br />[[Samsung Galaxy A53 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|163.7|mm|in|abbr=on}} H <br /> {{convert|76.1|mm|in|abbr=on}} W <br /> {{convert|7.6|mm|in|abbr=on}} D
+| weight = {{convert|181|g|oz|abbr=on}}
+| os = {{ubl|'''Original:''' [[Android 12]] with [[One UI#One UI 4|One UI 4.1]]|'''Current:''' [[Android 16]] with [[One UI#One UI 8|One UI 8]]}}
+Up to 4 major Android version updates
+| soc = [[Qualcomm Snapdragon|Snapdragon]] 778G 5G (6 nm)
+| cpu = Octa-core (4x2.4 GHz Kryo 670 & 4x1.8 GHz Kryo 670)
+| gpu = [[Adreno]] 642L
+| modem = Snapdragon® X53 5G Modem-RF System
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB, 256{{Nbsp}}GB
+| memory_card = microSDXC (up to 1{{Nbsp}}TB)
+| sim = Single SIM (Nano-SIM) or Hybrid Dual SIM (Nano-SIM, dual stand-by)
+| battery = 5000 mAh
+| charging = 25W Fast Charging
+| input = [[Multi-touch]] [[Touchscreen|screen]]<br />[[USB-C|USB Type-C 2.0]]<br />'''Sensors:''' {{ubl|
+* [[Fingerprint scanner]] (under display, optical)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Compass]]
+}}
+| display = {{convert|6.7|in|mm|abbr=on}}<br />Infinity-O display<br />1080 x 2400 pixels, 20:9 [[aspect ratio]] (~393 ppi density)<br />Super AMOLED+, 120Hz [[refresh rate]]<br />108.4 cm2 (~87.0% screen-to-body ratio)
+| external_display = 
+| rear_camera = {{ubl
+| '''Quad-Camera Setup'''
+| '''Primary:''' Samsung ISOCELL S5K(HM6); 108 [[Megapixel|MP]], f/1.8, 23mm, FoV 86.4°, 1/1.67", 0.64μm, PDAF, OIS
+| '''Ultrawide:''' Sony IMX 258; 12 [[Megapixel|MP]], f/2.2, 13mm, FoV 116.3°, 1/3.06", 1.12µm, FF
+| '''Macro:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], f/2.4, 23mm, 1/5.0", 1.12µm, FF
+| '''Depth:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], f/2.4, 1/5.0", 1.12µm
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' [[4K resolution|4K]]@30fps, [[1080p]]@30/60fps, [[720p]]@30fps; gyro-EIS
+}}
+| front_camera = {{ubl
+| Sony IMX 616; 32 [[Megapixel|MP]], f/2.2, 26mm (wide), FoV 78.9°, 1/2.74", 0.8µm, FF
+| '''Camera features:''' HDR
+| '''Video recording:''' [[4K resolution|4K]]@30fps, [[1080p]]@30/60fps, [[720p]]@30fps
+}}
+| sound = Stereo speakers
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac/6]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5|Bluetooth 5.0]], [[A2DP]], [[Bluetooth Low Energy|LE]]<br />[[A-GPS]], [[GLONASS]], [[Galileo (satellite navigation)|GALILEO]], [[BeiDou|BDS]]
+| water_resistance = IP67 dust/water resistant (up to 1 Meter for 30 minutes)
+| other = 
+| sar = 
+| hac = 
+| website = <!-- {{URL|www.example.com}} -->
+| references = <ref name=":0">{{cite web|url= https://www.gsmarena.com/samsung_galaxy_a73-11257.php|title= Samsung Galaxy A73 5G|author= GSMArena|date= 2022-03-17|website= www.gsmarena.com|publisher= |access-date= |quote= |archive-date= 2022-03-17|archive-url= https://web.archive.org/web/20220317154109/https://www.gsmarena.com/samsung_galaxy_a73-11257.php|url-status= live}}</ref><ref>{{cite web|url= https://www.sammobile.com/samsung/galaxy-a73-5g/specs/|title= Samsung Galaxy A73 Full device specifications|author= Sammobile|date= |website= |publisher= |access-date= |quote= |archive-date= 2022-03-18|archive-url= https://web.archive.org/web/20220318142817/https://www.sammobile.com/samsung/galaxy-a73-5g/specs/|url-status= live}}</ref><ref>{{cite web|url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-A73-5G-128GB-8GB-RAM|title= Samsung Galaxy A73 5G 128GB 8GB RAM|author= Gadgets Now|date= 2022-03-17|website= www.gadgetsnow.com|publisher= |access-date= |quote= |archive-date= 2022-04-15|archive-url= https://web.archive.org/web/20220415073116/https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-A73-5G-128GB-8GB-RAM|url-status= live}}</ref><ref>{{cite web|url= https://gadgets360.com/samsung-galaxy-a73-price-in-india-104638|title= Samsung Galaxy A73 Specifications, Release date, Latest news|author= Gadgets360|date= 17 March 2022|website= www.gadgets360.com|publisher= |access-date= |quote= |archive-date= 19 March 2022|archive-url= https://web.archive.org/web/20220319150338/https://gadgets360.com/samsung-galaxy-a73-price-in-india-104638|url-status= live}}</ref><ref>{{cite web|url= https://phoneaqua.com/samsung-galaxy-a73-5g-3348.php|title= Samsung Galaxy A73 5G Price and Specifications|author= PhoneAQUA|date= 17 March 2022|website= www.phoneaqua.com|publisher= |access-date= |quote= |archive-date= 13 May 2021|archive-url= https://web.archive.org/web/20210513153420/https://phoneaqua.com/samsung-galaxy-a73-5g-3348.php|url-status= live}}</ref>
+}}
+The '''Samsung Galaxy A73 5G''' is a mid-range [[Android (operating system)|Android]] smartphone in Samsung's [[Samsung Galaxy A series|Galaxy A series]]. It was announced on March 17, 2022, alongside the [[Samsung Galaxy A33 5G|Galaxy A33 5G]] and [[Samsung Galaxy A53 5G|A53 5G]].<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a73_a53_and_a33_announced-news-53608.php|title=Samsung Galaxy A73, A53 and A33 announced|date=17 March 2022|website=GSMArena|access-date=17 March 2022|archive-date=17 March 2022|archive-url=https://web.archive.org/web/20220317153601/https://www.gsmarena.com/samsung_galaxy_a73_a53_and_a33_announced-news-53608.php|url-status=live}}</ref><ref>{{cite web |date=17 March 2022 |title=Galaxy A73 5G launches with powerful internals and 108MP camera |url=https://www.sammobile.com/news/galaxy-a73-5g-launches-powerful-internals-108mp-camera/ |url-status=live |archive-url=https://web.archive.org/web/20220318142814/https://www.sammobile.com/news/galaxy-a73-5g-launches-powerful-internals-108mp-camera/amp/ |archive-date=18 March 2022 |access-date= |website=SamMobile |publisher= |quote=}}</ref> It was also the last Galaxy A7x device to be launched under the lineup, and was succeeded by the Galaxy A5x lineup.<ref>{{Cite web |last=Viray |first=Mike |date=2025-10-21 |title=Samsung Gives the Galaxy A73 One Big Send-off |url=https://phandroid.com/2025/10/21/samsung-gives-the-galaxy-a73-one-big-send-off/ |access-date=2025-10-21 |website=Phandroid |language=en-US |quote=The Samsung Galaxy A73 was the last of Samsung’s “A7x” series, and was launched alongside the Galaxy A53 and A33 around a couple of years ago... Samsung chose not to release a successor though, and instead continued focusing on the Galaxy A5x and A3x series.}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The screen is Corning Gorilla Glass 5, while the back panel and sides are frosted plastic. It is resistant to water and powder with IP67 certification.
+{| class="wikitable"
+!Galaxy A73 5G
+|-
+|{{ubl|{{Color icon|#808080|}} Awesome Gray|{{Color icon|#ffffff|}} Awesome White|{{Color icon|#cfffe5|}} Awesome Mint}}
+|}
+=== Hardware ===
+The Galaxy A73 5G is a smartphone with a slate-type factor form, which is 159.6&nbsp;mm&nbsp;× 74.8&nbsp;mm&nbsp;× 8.1&nbsp;mm in size and weighs 189 grams.<ref name=":0" />
+
+The device is equipped with GSM, HSPA, LTE and 5G connectivity, Wi-Fi 802.A/b/g/n/ac/ax dual-band with Wi-Fi Direct and hotspot support. It also has Bluetooth 5 with A2DP and LE, GPS with BeiDou, Galileo, GLONASS and QZSS and NFC. It has a USB-C 2.0 port but no 3.5&nbsp;mm audio jack input.
+
+==== Display ====
+It has a 6.7-inch diagonal touchscreen, Super AMOLED+ Infinity-O, rounded corners and FHD+ resolution of 1080 × 2400 pixels. The screen supports a 120&nbsp;Hz refresh rate. For screen protection, it uses Gorilla Glass 5.<ref name=":1">{{cite web|url= https://www.fonearena.com/blog/359020/samsung-galaxy-a73-price-specifications.html|title= Samsung Galaxy A73 with 6.7" FHD+ 120Hz AMOLED display, Snapdragon 778G, 108MP camera, OIS, 5000mAh battery announced|author= FoneArena|date= 17 March 2022|website= www.fonearena.com|publisher= |access-date= |quote= |archive-date= 17 March 2022|archive-url= https://web.archive.org/web/20220317163756/https://www.fonearena.com/blog/359020/samsung-galaxy-a73-price-specifications.html|url-status= live}}</ref>
+
+==== Battery ====
+The Samsung Galaxy A73 5G has a 5000 [[mAh]] lithium polymer battery with support for 25W fast charging technology.
+
+==== Processor and memory ====
+The chipset is a Qualcomm Snapdragon 778G with an octa-core CPU (4 cores at 2.4&nbsp;GHz + 4 cores at 1.8&nbsp;GHz), and the Adreno 642L GPU. Internal storage options include 128/256 GB with expandable storage with microSD up to 1 TB, while the RAM is 6 or 8 GB.<ref name=":1" />
+
+==== Camera ====
+The rear camera has a 108 MP main sensor with an f/1.8 opening, equipped with a PDAF, OIS, HDR mode and a flash LED mode, capable of recording up to 4K at 30 frames per second or 1080p at 60 frames per second. It is accompanied by a 12 MP f/2.2 ultrawide camera, 5 MP f/2.4 macro camera and a 5 MP f/2.4 depth camera. The front camera is a single 32 MP camera, capable of recording 1080p at 30fps and 4K at 30fps.<ref name=":1" /><ref>{{cite web |author= |date=17 March 2022 |title=The 108MP camera on the Galaxy A73 is just a silly marketing move |url=https://www.sammobile.com/opinion/108-megapixel-camera-on-galaxy-a73-is-just-a-silly-marketing-move/ |url-status=live |archive-url=https://web.archive.org/web/20220325234131/https://www.sammobile.com/opinion/108-megapixel-camera-on-galaxy-a73-is-just-a-silly-marketing-move/amp/ |archive-date=25 March 2022 |access-date= |website=SamMobile |publisher= |quote=}}</ref>
+
+=== Software ===
+The device comes with the [[Android 12]] operating system pre-installed with [[One UI#One UI 4|One UI 4.1]], which was the latest version of Android available at the time of its release. The A33, A53 and A73 alongside a selection of other Samsung Galaxy devices, were set to receive 4 Android OS upgrades and 5 years of security updates.<ref>{{cite web |date=March 17, 2022 |title=Samsung to give the Galaxy A33, A53 and A73 four Android OS upgrades |url=https://www.sammobile.com/news/samsung-give-galaxy-a33-a53-and-a73-four-android-os-upgrades/ |accessdate=April 2, 2022 |publisher=SamMobile}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A73 5G'''
+|[[Android 12]]<br><small>(One UI 4.1)</small>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{cite web |url=https://www.gsmarena.com/samsung_galaxy_a73_5g_gets_one_ui_50_stable_update-news-56495.php |title=Samsung Galaxy A73 5G gets One UI 5.0 stable update |publisher=GSMArena |date=November 13, 2022 |accessdate=December 5, 2022}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web|title=Galaxy A73 gets updated to One UI 5.1, gets new features|url=https://www.sammobile.com/news/galaxy-a73-one-ui-5-1-update-new-features/|website=SamMobile|date=2023-02-21|access-date=2025-11-28|language=en-US|first=Asif Iqbal|last=Shaik}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{cite web |url=https://www.gsmarena.com/samsung_galaxy_tab_s8_series_and_galaxy_a73_receive_android_14based_one_ui_60_update-news-60712.php |title=Samsung Galaxy Tab S8 series and Galaxy A73 receive Android 14-based One UI 6.0 update |publisher=GSMArena |date=November 25, 2023 |accessdate=November 27, 2023}}</ref><br><small>(One UI 6.1)</small><br><small>''June 2024''</small><ref>{{cite web |url=https://www.sammobile.com/news/galaxy-a73-now-getting-one-ui-6-1-update/ |title=Galaxy A73 is now getting the One UI 6.1 update |publisher=SamMobile |date=May 16, 2024 |accessdate=June 25, 2024}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-05-22 |title=Galaxy A73 gets Android 15 and One UI 7 update |url=https://www.sammobile.com/news/samsung-galaxy-a73-one-ui-7-android-15-update/ |access-date=2025-10-03 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-10-20 |title=Galaxy A73 joins the One UI 8 update party |url=https://www.sammobile.com/news/galaxy-a73-joins-the-one-ui-8-update-party/ |access-date=2025-11-13 |website=SamMobile |language=en-US}}</ref>
+|''Expected within 2027''
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|A73]]
+[[Category:Samsung Galaxy A series|A73]]

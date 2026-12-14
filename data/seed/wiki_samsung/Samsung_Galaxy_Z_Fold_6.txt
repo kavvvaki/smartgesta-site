@@ -1,0 +1,259 @@
+{{Short description|2024 foldable smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z Fold 6<br>Samsung Galaxy Z Fold SE
+| subtitle = 
+| part_of = 
+| logo = Galaxy Z Fold 6 logo.svg{{!}}class=skin-invert
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| logo_alt = 
+| image = {{multiple image
+|perrow = 1/2
+|border = infobox
+|total_width = 275
+|caption_align = center
+|image1 = Samsung Galaxy Z Fold6.png
+|alt1 =
+|caption1 = Samsung Galaxy Z Fold 6 (Navy), unfolded
+|image2 = Samsung Galaxy Z Fold 6 Special Edition (Korea).jpg
+|alt2 = 
+|caption2 = Galaxy Z Fold Special Edition
+}}
+| alt = 
+| caption = 
+| codename = Q6
+| aka = Samsung Galaxy Fold 6 (in certain European countries)
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| colors = Silver Shadow, Pink, Navy, Black, White
+| series = [[Samsung Galaxy Z series|Galaxy Z]]
+| series_label = 
+| family = [[Samsung Galaxy]]
+| model_number = USA: SM-F956U<br>Global: SM-F956B <br>Korea: SM-F956N
+| networks = [[2G]], [[3G]], [[4G]], [[5G]]
+| released = '''Z Fold 6:''' {{Start date and age|2024|07|31}}<br>'''Z Fold SE:''' {{Start date and age|2024|10|21}}
+| available = '''Z Fold 6:''' {{Start date and age|2024|07|31}}<br>'''Z Fold SE:''' {{Start date and age|2024|10|21}}
+| discontinued = {{End date and age|2025|07|09}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy Z Fold 5]]
+| successor = [[Samsung Galaxy Z Fold 7]]
+| related = [[Samsung Galaxy S24]]<br>[[Samsung Galaxy Z Flip 6]]<br>[[Samsung Galaxy Z Flip 7 FE]]
+| type = [[Foldable smartphone]]
+| form_factor = [[Folio]]
+| dimensions = '''Folded:''' {{convert|153.5|mm|in|abbr=on}} H<br>{{convert|68.1|mm|in|abbr=on}} W<br>{{convert|12.1|mm|in|abbr=on}} D<br>'''Unfolded:''' {{convert|153.5|mm|in|abbr=on}} H<br>{{convert|132.6|mm|in|abbr=on}} W<br>{{convert|5.6|mm|in|abbr=on}} D
+| weight = {{convert|239|g|oz|abbr=on}}
+| os = '''Original''': [[Android 14]] with [[One UI#One UI 6|One UI 6.1.1]]<br>'''Current''': [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8_Gen 3_(2023)|8 Gen 3 for Galaxy]] (4 nm)
+| cpu = Octa-core (1×3.39 GHz Cortex-X4 & 3×3.1 GHz Cortex-A720 & 2×2.9 GHz Cortex-A720 & 2×2.2 GHz Cortex-A520)
+| gpu = Adreno 750 (1 GHz)
+| modem = Qualcomm Snapdragon X70 5G
+| memory = 12 GB [[LPDDR5X]]
+| storage = 256 GB, 512 GB, 1 TB (UFS 4.0)
+| memory_card = 
+| sim = 
+| battery = Li-Ion 4400 mAh, non-removable
+| charging = 25W Super fast charging 2.0<br>15W Fast wireless charging<br>4.5W Reverse wireless charging
+| display = Foldable Dynamic LTPO [[AMOLED]] 2X, 120Hz, HDR10+, 2600 nits (peak), 7.6 inches (~91.0% screen-to-body ratio), 1856 × 2160 pixels, 20.9:18 aspect ratio, ~374 ppi
+| external_display = Dynamic LTPO [[AMOLED]] 2X, 120Hz, 1600 nits (peak), Corning Gorilla Glass Victus 2, 6.3 inches, 968 × 2376 pixels, 22:9 aspect ratio, 410 ppi
+| media = 
+| sound = Stereo speakers
+| rear_camera = 50 MP, f/1.8, 23mm (wide), 1.0 μm, dual pixel PDAF, OIS<br>10 MP, f/2.4, 66mm (telephoto), 1.0 μm, PDAF, OIS, 3x optical zoom<br>12 MP, f/2.2, 123°, 12mm (ultrawide), 1.12 μm<br>LED flash, HDR, panorama<br>8K@30fps, 4K@60fps, 1080p@60/120/240fps (gyro-EIS), 720p@960fps (gyro-EIS), HDR10+
+| front_camera = 4 MP, f/1.8, 26 mm (wide), 2.0 μm, under display<br>Cover camera:<br>10 MP, f/2.2, 24 mm (wide), 1/3", 1.22 μm<br>HDR<br>4K@30/60fps, 1080p@30/60fps, gyro-EIS
+| connectivity = Wi-Fi 802.11 a/b/g/n/ac/6e, tri-band, Wi-Fi Direct, Bluetooth 5.3, A2DP, LE, aptX HD, USB Type-C 3.2, OTG
+| input = 
+| water_resistance = IP48 (up to 1.5m for 30 minutes)
+| other = 
+| status = 
+| sar = 
+| hac = 
+| test_mode = 
+| made_in = 
+| website = <!-- {{URL|www.example.com}} -->
+| references = 
+}}
+The '''Samsung Galaxy Z Fold 6''' (stylized as '''''Samsung Galaxy Z Fold6''''') is a [[foldable smartphone]] developed by [[Samsung Electronics]]. It was officially announced on July 10, 2024, at the [[Samsung]]'s [[Galaxy Unpacked]] event held in [[Paris, France]], alongside the [[Samsung Galaxy Z Flip 6|Galaxy Z Flip 6]], [[Samsung Galaxy Watch 7|Galaxy Watch 7]], [[Samsung Galaxy Buds series|Galaxy Buds 3 series]] and [[Samsung Galaxy Ring|Galaxy Ring]]. It succeeded the [[Samsung Galaxy Z Fold 5|Galaxy Z Fold 5]] and became available on July 31, 2024.<ref>{{Cite web|url=https://www.zdnet.com/article/what-you-missed-at-samsung-unpacked-july-2024-galaxy-z-fold-6-watch-ultra-ring-ai-more/|title=What you missed at Samsung Unpacked July 2024: Galaxy Z Fold 6, Watch Ultra, Ring, AI & more|website=ZDNet|date=2024-07-13|access-date=2025-04-09}}</ref><ref>{{cite web|url=https://www.tomsguide.com/phones/samsung-galaxy-z-fold-6-all-the-rumors-so-far|title=Samsung Galaxy Z Fold 6 rumored release date, price speculation, specs and more|last=Alan|first=Martin|date=3 February 2024|website=Tom's Guide|publisher=|access-date=|quote=|archive-date=2024-06-30|archive-url=https://web.archive.org/web/20240630234928/https://www.tomsguide.com/phones/samsung-galaxy-z-fold-6-all-the-rumors-so-far|url-status=live}}</ref><ref>{{Cite web|url=https://www.techadvisor.com/article/2130340/samsung-galaxy-z-fold-6.html|title=Samsung confirms launch date for Galaxy Z Fold 6, and it's not far away|last=Artur|first=Tomala|website=TechAdvisor|access-date=2024-06-30|archive-date=2024-06-30|archive-url=https://web.archive.org/web/20240630235334/https://www.techadvisor.com/article/2130340/samsung-galaxy-z-fold-6.html|url-status=live}}</ref><ref>{{Cite web|url=https://www.cnet.com/tech/mobile/galaxy-z-fold-6-rumors-whats-next-for-samsungs-big-foldable-phone/|title=Samsung Galaxy Z Fold 6: The Biggest Rumors So Far|last=Lisa|first=Eadicicco|website=[[CNET]]}}</ref><ref>{{Cite web|url=https://m.gsmarena.com/samsung_galaxy_z_fold6_price_availability_specs-news-63645.php|title=Samsung Galaxy Z Fold6 comes with new aspect, lighter body|date=10 July 2024|website=GSMArena}}</ref>
+
+On October 21, 2024, Samsung announced a derivative model, the '''Galaxy Z Fold SE''' (Special Edition), featuring a larger display, a slimmer and lighter body, and a 200 MP main camera. This model was released exclusively in [[South Korea]].<ref>{{Cite web|url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-z-fold-special-edition-is-finally-here-but-good-luck-getting-one|title=Samsung Galaxy Z Fold Special Edition is finally here — but good luck getting one|website=Tom's Guide|date=2024-03-29|access-date=2025-04-09}}</ref><ref>{{Cite web|url=https://www.pcmag.com/news/samsung-unveils-galaxy-z-fold-6-special-edition-but-you-probably-cant-buy|title=Samsung Unveils Galaxy Z Fold 6 Special Edition, but You Probably Can't Buy|website=PCMag|date=2024-04-03|access-date=2025-04-09}}</ref>
+
+The phone has since been succeeded by the [[Samsung Galaxy Z Fold 7]] on July 9, 2025.<ref>{{Cite web |title=Everything announced at Samsung Unpacked this week: Z Fold 7, Watch 8 Classic, tri-fold phone, more |url=https://www.zdnet.com/article/everything-announced-at-samsung-unpacked-this-week-z-fold-7-watch-8-classic-tri-fold-phone-more/ |access-date=2026-07-14 |website=ZDNET |language=en}}</ref>
+
+== Design ==
+Compared to its predecessor, the [[Galaxy Z Fold 5]], the Samsung Galaxy Z Fold 6 features a more squared-off design in its display and body, closely resembling the [[Galaxy S24 Ultra]]. The camera rings incorporate concentric circle detailing for a refined aesthetic. The cover screen and back panel are constructed with Corning [[Gorilla Glass|Gorilla Glass Victus 2]], while the inner display uses Samsung's ultra-thin flexible glass (UTG). The device holds an IP48 rating, making it Samsung's first foldable smartphone with certified dust protection. Its frame is made of matte aluminum and does not include a titanium frame, unlike the Galaxy S24 Ultra.<ref>{{Cite web |url=https://www.phonearena.com/reviews/samsung-galaxy-z-fold-6-vs-galaxy-s24-ultra_id6305 |title=Samsung Galaxy Z Fold 6 vs Galaxy S24 Ultra |website=PhoneArena |date=2024-07-10 |access-date=2025-04-09}}</ref><ref name="samsung fold6">{{Cite web |url=https://news.samsung.com/global/samsung-galaxy-z-fold-6-and-z-flip-6-elevate-galaxy-ai-to-new-heights |title=Samsung Galaxy Z Fold6 and Z Flip6 Elevate Galaxy AI to New Heights |website=Samsung Newsroom |date=2024-07-10 |access-date=2025-04-09}}</ref>
+
+The Z Fold 6 is available in five colors: Silver Shadow, Pink, Navy, Crafted Black, and White. Among these, Crafted Black and White are exclusive to online channels. Notably, the Crafted Black variant features a carbon fiber pattern finish.<ref>{{Cite web |url=https://www.phonearena.com/news/z-fold-6-colors_id159180 |title=All the Samsung Galaxy Z Fold 6 colors and exclusive options |website=PhoneArena |date=2024-07-10 |access-date=2025-04-09}}</ref>
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Galaxy Z Fold 6
+!Galaxy Z Fold SE
+|-
+! scope="row" |Base colors
+|{{ubl|{{Color icon|#7f7f7f|}} Silver Shadow|{{Color icon|#ead6d8|}} Pink|{{Color icon|#3a4058|}} Navy||}}
+|{{ubl|{{Color icon|#373737|}} Crafted Black|}}
+|-
+! scope="row" |Online exclusive colors
+|{{ubl|{{Color icon|#373737|}} Crafted Black|{{Color icon|#f4f4f4|}} White|}}
+|{{n/a}}
+|}
+
+== Specifications ==
+
+=== Display ===
+It features a 6.3-inch cover display and a 7.6-inch main display, both using Dynamic AMOLED 2X technology with a 120Hz adaptive refresh rate and peak brightness of up to 2,600 nits. It supports input from the [[S Pen|S Pen Pro]] and S Pen Fold Edition. However, the device does not include a built-in slot for stylus storage.<ref name="gsmarena" /><ref>{{Cite web |url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-z-fold-6-is-at-its-best-with-an-s-pen-but-heres-why-im-still-disappointed |title=Samsung Galaxy Z Fold 6 is at its best with an S Pen – but here's why I'm still disappointed |website=Tom's Guide |date=5 August 2024 |access-date=2025-04-15}}</ref>
+
+The Galaxy Z Fold SE comes with a 6.5-inch outer display and an 8-inch inner display. Unlike the main model, it does not support S Pen input and is only available in South Korea. Other hardware specifications are largely consistent between the two.<ref name="dxo">{{Cite web |url=https://www.dxomark.com/smartphones/Samsung/Galaxy-Z-Fold6 |title=Samsung Galaxy Z Fold6 test results |website=DXOMARK |access-date=2025-04-16}}</ref>
+{| class="wikitable" style="text-align: left;"
+!Feature
+!Galaxy Z Fold 6
+!Galaxy Z Fold SE
+|-
+|'''Main display size'''
+|{{Convert|7.6|in|mm}}
+|{{Convert|8.0|in|mm}}
+|-
+|'''Cover display size'''
+|{{Convert|6.3|in|mm}}
+|{{Convert|6.5|in|mm}}
+|-
+|'''Main display'''
+| colspan="2" |Dynamic AMOLED 2X Infinity Flex & O Display
+|-
+|'''Cover display'''
+| colspan="2" |Dynamic AMOLED 2X Infinity-O Display
+|-
+|'''Main resolution'''
+|1856 x 2160 (368 ppi)
+|1968 x 2184 pixels (367 ppi)
+|-
+|'''Cover resolution'''
+|968 x 2376 (410 ppi)
+|2520 × 1080 (422 ppi)
+|-
+|'''Main aspect ratio'''
+| colspan="2" |10:9
+|-
+|'''Cover aspect ratio'''
+| colspan="2" |21:9
+|-
+|'''Refresh rate'''
+| colspan="2" |1–120 Hz (adaptive)
+|-
+|'''Peak brightness'''
+| colspan="2" |2,600 nits
+|-
+|'''HDR'''
+| colspan="2" |HDR10+
+|-
+|'''Main protection'''
+| colspan="2" |Ultra Thin Glass
+|-
+|'''Cover protection'''
+| colspan="2" |Gorilla Glass Ceramic 2
+|-
+|'''References'''
+| colspan="2" |<ref>{{Cite web |last=Matei |first=Mihai |date=2024-10-21 |title=Galaxy Z Fold Special Edition vs Fold 6: What makes one special? |url=https://www.sammobile.com/news/samsung-galaxy-z-fold-special-edition-vs-fold-6/ |access-date=2026-04-25 |website=SamMobile |language=en-US}}</ref>
+|}
+
+==== Flex mode ====
+Flex Mode is a feature available on both devices that utilizes the device's foldable hinge mechanism to enable split-screen functionality when the device is partially folded, typically between 75 and 115 degrees.<ref>{{Cite web |url=https://www.galaxus.de/en/page/samsung-galaxy-z-fold-6-review-screen-interpreter-and-e-reader-34282 |title=Samsung Galaxy Z Fold 6 review: screen, interpreter and e-reader |website=Galaxus |date=2024-08-15 |access-date=2025-04-09}}</ref><ref>{{Cite web |url=https://www.forbes.com/sites/prakharkhanna/2024/07/10/samsung-galaxy-z-fold-6-hands-on-thinner-lighter-and-mightier |title=Samsung Galaxy Z Fold 6 Hands-On: Thinner, Lighter And Mightier |website=Forbes |date=2024-07-10 |access-date=2025-04-09}}</ref>
+
+In this configuration, supported applications display content on the upper half of the screen, while interactive controls appear on the lower half. For example, in apps such as [[YouTube]], [[Samsung Notes]], and video conferencing platforms, users can view content or calls on the top screen while accessing playback tools, editing options, or a virtual touchpad below. Flex Mode enables a split-screen interface when the device is partially folded, allowing users to interact with different parts of an application simultaneously. It is designed to support multitasking by utilizing the device's foldable structure.<ref>{{Cite web |url=https://www.cnet.com/tech/mobile/galaxy-z-fold-6-my-day-in-paris-with-samsungs-new-phone/ |title=Galaxy Z Fold 6: My Day in Paris With Samsung's New Phone |website=CNET |date=2024-07-12 |access-date=2025-04-09}}</ref><ref>{{Cite web |url=https://www.techradar.com/phones/samsung-galaxy-phones/samsung-galaxy-z-fold-6-review-an-excellent-foldable-makes-another-leap-ahead |title=Samsung Galaxy Z Fold 6 review: an excellent foldable makes another leap ahead |website=TechRadar |date=2024-07-10 |access-date=2025-04-09}}</ref><ref>{{Cite web |url=https://tech.yahoo.com/general/articles/7-samsung-galaxy-z-fold-192145098.html |title=Samsung Galaxy Z Fold 6 Review: Buy or Skip? |website=Yahoo Tech |date=2024-07-10 |access-date=2025-04-09}}</ref><ref>{{Cite web |url=https://www.androidpolice.com/samsung-galaxy-z-fold-6-tips-and-tricks/ |title=6 Samsung Galaxy Z Fold 6 tips and tricks you should try |website=Android Police |date=2024-08-15 |access-date=2025-04-09}}</ref>
+=== Performance ===
+The Galaxy Z Fold 6 is equipped with 12 GB of LPDDR5X RAM and is available in 256 GB, 512 GB, or 1 TB of internal storage. It does not support microSD card expansion.<ref name="gsmarena"/> Galaxy Z Fold SE only comes with 12 GB of RAM and 512 GB of internal storage.<ref name="dxo" />
+
+=== Battery ===
+The Galaxy Z Fold 6 and Galaxy Z Fold SE are equipped with two lithium-ion polymer batteries for a total capacity of 4,400 mAh. These devices support wired charging up to 25 W, wireless charging up to 15 W, and reverse wireless charging at 4.5 W.<ref name="gsmarena"/><ref name="dxo"/>
+
+=== Camera ===
+The Galaxy Z Fold 6 features a triple rear camera system: a 50 MP wide-angle lens with Dual Pixel autofocus and OIS, a 12 MP ultra-wide lens with a 123° field of view, and a 10 MP telephoto lens with 3x optical zoom and OIS. It includes a 10 MP front-facing camera on the cover screen and a 4 MP under-display camera beneath the main display, used for video calls and facial recognition. It's also the last Z Fold to have an under-display camera on its main screen.<ref name="gsmarena">{{Cite web |url=https://www.gsmarena.com/samsung_galaxy_z_fold6-13147.php |title=Samsung Galaxy Z Fold6 - Full phone specifications |website=GSMArena |access-date=2025-04-16}}</ref> The Galaxy Z Fold SE shares this setup, except for a 200 MP main sensor. Other components and AI features remain the same.<ref name="sammobile">{{Cite web |url=https://www.sammobile.com/news/we-test-galaxy-z-fold-se-6-cameras/ |title=We tested the Galaxy Z Fold Special Edition and Fold 6 cameras |website=SamMobile |date=22 November 2024 |access-date=2025-04-16}}</ref>
+
+Samsung's [[ProVisual Engine]], an AI-based image processing system, is included to improve photo quality in various lighting conditions.<ref name="dxomark">{{Cite web |url=https://www.dxomark.com/samsung-galaxy-z-fold6-camera-test/ |title=Samsung Galaxy Z Fold6 Camera test |website=DXOMARK |date=August 2024 |access-date=2025-04-16}}</ref>
+{| class="wikitable"
+|+Rear camera setup specifications
+!
+!Galaxy Z Fold 6
+!Galaxy Fold SE
+|-
+!Wide
+|50 MP, f/1.7, 24mm (wide), 1/1.3", 0.6μm, multi-directional PDAF, OIS
+|200 MP, f/1.8, 24mm (wide), 1/1.3", 0.6μm, multi-directional PDAF, OIS
+|-
+!Telephoto
+| colspan="2" |10 MP, f/2.4, 67mm (telephoto), 1.0μm, PDAF, OIS, 3x optical zoom
+|-
+!Ultrawide
+| colspan="2" |12 MP, f/2.2, 120˚ (ultrawide), 1.4μm, dual pixel PDAF
+|-
+!''Features''
+| colspan="2" |LED flash, HDR, panorama
+|-
+!''Video recording''
+| colspan="2" |8K@30fps, 4K@60fps, 1080p@60/120/240fps (gyro-EIS), 720p@960fps (gyro-EIS), 10-bit HDR, HDR10+
+|}
+
+== Software ==
+The Galaxy Z Fold 6 and Galaxy Z Fold SE were shipped with [[Android 14]] (and One UI 6.1.1), and are the first Galaxy Z devices (alongside the [[Samsung Galaxy Z Flip 6|Galaxy Z Flip 6]]) eligible for 7 years of updates (OS upgrades and security updates).<ref name=":0">{{Cite web |last=Mishra |first=Abhijeet |date=2024-07-10 |title=Galaxy Z Fold 6 and Z Flip 6 will get OS and security updates for seven years |url=https://www.sammobile.com/news/galaxy-z-fold-6-flip-6-seven-years-os-feature-security-updates/ |access-date=2026-04-25 |website=SamMobile |language=en-US}}</ref> This version of Samsung's user interface includes software enhancements designed for foldable devices, along with support for [[Galaxy AI]] features.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="7" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+!7th
+|-
+|'''Z Fold''' '''6'''
+| rowspan="2" |[[Android 14]]<br><small>(One UI 6.1.1)</small>
+| rowspan="2" |[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''April 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-04-07 |title=Stable Galaxy Z Fold 6 One UI 7 update rolling out now! |url=https://www.sammobile.com/news/galaxy-z-fold-6-one-ui-7-update-stable-released/ |access-date=2026-04-25 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-04-07 |title=One UI 7 update rolling out to Galaxy Z Fold Special Edition |url=https://www.sammobile.com/news/galaxy-z-fold-special-edition-one-ui-7-update-released/ |access-date=2026-04-25 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-09-22 |title=Breaking: Stable One UI 8 update rolls out for Galaxy Z Flip 6 and Z Fold 6 |url=https://www.sammobile.com/news/stable-one-ui-8-update-galaxy-z-flip-6-fold-6-released/ |access-date=2026-04-25 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-09-22 |title=Galaxy Z Fold SE gets a new AI feature with One UI 8 update |url=https://www.sammobile.com/news/galaxy-z-fold-se-one-ui-8-update-new-ai-feature/ |access-date=2026-04-25 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-05-11 |title=Galaxy Z Fold 6 gets new features with stable One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-z-fold-6-stable-one-ui-8-5-update-new-features/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-06 |title=Galaxy Z Fold 6, Flip 6 get stable One UI 9.0 update |url=https://www.sammobile.com/news/galaxy-z-fold-6-flip-6-get-stable-one-ui-9-0-update/ |access-date=2026-10-07 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |
+| rowspan="2" |
+| rowspan="2" |
+| rowspan="2" |
+| rowspan="2" |''Within 2031''<ref name=":0" />
+|-
+|'''Z Fold SE'''
+|}
+=== Galaxy AI ===
+{{main|Galaxy AI}}
+Galaxy AI is a suite of artificial intelligence-powered features integrated into Samsung's software ecosystem. These tools support productivity, communication, photography, and creative tasks, and are available on supported [[Samsung Galaxy|Galaxy]] devices.<ref>{{Cite web |url=https://www.androidpolice.com/galaxy-ai-guide/ |title=Galaxy AI explained: Every feature available on Samsung Galaxy phones and tablets |website=Android Police |date=2024-07-10 |access-date=2025-04-23}}</ref>
+
+== See also ==
+{{Commons category}}
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Z Flip 6]]
+{{S-start}}
+{{S-bef
+| before = [[Samsung Galaxy Z Fold 5]]
+}}
+{{S-ttl
+| title = Samsung Galaxy Z Fold 6
+| years = 2024
+}}
+{{S-aft
+| after = [[Samsung Galaxy Z Fold 7]]
+}}
+{{S-end}}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+
+[[Category:Samsung Galaxy|Z Fold 6]]
+[[Category:Foldable smartphones]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with 8K video recording]]
+[[Category:Samsung Galaxy Z series]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z Fold 6]]
+[[Category:Discontinued flagship smartphones]]

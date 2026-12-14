@@ -1,0 +1,188 @@
+{{confusion|Samsung Galaxy A5}}
+{{Short description|2023 entry-level Android smartphones series}} 
+{{use dmy dates|date=November 2024}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A05<br>Samsung Galaxy A05s
+| image = Samsung Galaxy A05s 2024.jpg
+| alt = Galaxy A05s
+| caption = Samsung Galaxy A05s
+| brand = [[Samsung]]
+| also_sold_as = Galaxy F05<br>Galaxy F14<br>Galaxy M05<br>Galaxy M14
+| manufacturer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| series = [[Samsung Galaxy A series|Galaxy A]]/[[Samsung Galaxy M series|Galaxy M]]/[[Samsung Galaxy F series|Galaxy F]]
+| networks = [[2G]], [[3G]], [[4G]]
+| released = '''A05 & A05s:''' {{Start date and age|2023|09|25}}
+| available = '''A05:''' {{Start date and age|2023|10|15}}<br>'''A05s:''' {{Start date and age|2023|10|18}}<br>'''M05:''' {{Start date and age|2024|09|10}}<br>'''M14:''' {{Start date and age|2024|03|06}}<br>'''F05:''' {{Start date and age|2024|09|17}}<br>'''F14:''' {{Start date and age|2024|08|02}}
+| discontinued = <!--{{End date and age|YYYY|MM|DD}}-->
+| units_sold = <!-- Total number of units sold to the public. -->
+| predecessor = [[Samsung Galaxy A04]]<br>[[Samsung Galaxy F04]]<br>[[Samsung Galaxy M04]]<br>[[Samsung Galaxy M13]]<br>[[Samsung Galaxy F13]]
+| successor = [[Samsung Galaxy A06]]
+| related = [[Samsung Galaxy A15]]<br>[[Samsung Galaxy A25 5G]]<br>[[Samsung Galaxy A35 5G]]<br>[[Samsung Galaxy A55 5G]]<br>[[Samsung Galaxy F14 5G]]<br>[[Samsung Galaxy F34 5G]]<br>[[Samsung Galaxy F15 5G]]<br>[[Samsung Galaxy F55 5G]]<br>[[Samsung Galaxy M14 5G]]<br>[[Samsung Galaxy M34 5G]]<br>[[Samsung Galaxy M54 5G]]<br>[[Samsung Galaxy M15 5G]]<br>[[Samsung Galaxy M35 5G]]<br>[[Samsung Galaxy M55 5G]]
+| type = [[Phablet]]
+| form_factor = [[Slate phone|Slate]]
+| colors = '''A05:''' Black, Light Green, Silver<br>'''A05s:''' Black, Light Green, Silver, Violet<br>'''F05:''' Twilight Blue<br>'''F14:''' Moonlight Silver, Peppermint Green<br>'''M05:''' Mint Green<br>'''M14:''' Arctic Blue, Sapphire Blue
+| dimensions = <!--{{convert|NNN|mm|in|abbr=on}} H<br>{{convert|NNN|mm|in|abbr=on}} W<br>{{convert|NNN|mm|in|abbr=on}} D-->
+| weight = '''A05/F05/M05:''' {{convert|195|g|oz}}<br>'''A05s/F14/M14:''' {{convert|194|g|oz}}
+| os = '''Original:'''<br>'''A05/A05s/F14/M14:''' [[Android 13]] with [[One UI#One UI Core|One UI Core]] 5.1<ref>[https://www.gadgets360.com/samsung-galaxy-a05-price-in-india-121992#:~:text=OS,Android%2013 Samsung Galaxy A05 Specifications - Gadgets 360]</ref><br>'''F05/M05:''' [[Android 14]] with [[One UI]] 6.0<br>'''Current:'''<br>'''A05/A05s/F14/M14:''' [[Android 15]] with One UI 7.0<br>'''F05/M05:''' [[Android 16]] with One UI 8.0
+| soc = '''A05/F05/M05:''' [[Mediatek]] MT6769V/CZ Helio G85 (12nm)<ref>{{Cite web |url=https://www.gsmarena.com/samsung_galaxy_a05-12583.php#:~:text=Mediatek%20MT6769V/CZ%20Helio%20G85%20(12nm) |title=Samsung Galaxy A05 - Full phone Specifications - GSMArena |access-date=11 April 2024 |archive-date=26 August 2025 |archive-url=https://web.archive.org/web/20250826100332/https://www.gsmarena.com/samsung_galaxy_a05-12583.php#:~:text=Mediatek%20MT6769V/CZ%20Helio%20G85%20(12nm) |url-status=live }}</ref> <br /> '''A05s/F14/M14:''' [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] 680 Octa-Core 2GHz, 1.8GHz<ref>{{Cite web |url=https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a05-silver-128gb-sm-a055fzsgphl/#:~:text=Equipped%20with%20a%20powerful%20octa,by%20country%2C%20region%20or%20carrier. |title=Samsung Galaxy A05 Specs |access-date=11 April 2024 |archive-date=14 April 2025 |archive-url=https://web.archive.org/web/20250414091155/https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a05-silver-128gb-sm-a055fzsgphl/#:~:text=Equipped%20with%20a%20powerful%20octa,by%20country%2C%20region%20or%20carrier. |url-status=live }}</ref>
+| cpu = '''A05/F05/M05:''' Octa-core (2×2.0&nbsp;GHz Cortex-A75 & 6×1.8&nbsp;GHz Cortex-A55)<br>'''A05s/F14/M14:''' Octa-core (4×2.4&nbsp;GHz Kryo 265 Gold & 4×1.9&nbsp;GHz Kryo 265 Silver)
+| gpu = '''A05/F05/M05:''' [[Mali (processor)|Mali]]-G52 MC2<br>'''A05s/F14/M14:''' [[Adreno]] 610
+| modem = <!-- Modem chip manufacturer, model name/number -->
+| memory = '''A05/A05s/M14:''' 4 GB, 6 GB<br>'''F05/F14/M05:''' 4 GB <br>LPDDR4X
+| storage = '''A05/A05s/M14:''' 64 GB, 128 GB<br>'''F05/F14/M05:''' 64 GB<br>eMMC 5.1
+| memory_card = <!-- Type and maximum size allowed -->
+| sim = '''A05/A05s:''' Single SIM or [[Dual SIM]] (Nano-SIM)<br>'''F05/F14/M05/M14:''' Dual SIM (Nano-SIM)
+| battery = 5000 [[mAh]]<ref>{{Cite web|url=https://timesofindia.indiatimes.com/gadgets-news/samsung-galaxy-a05-receives-a-price-cut-in-india-heres-much-it-costs/articleshow/108146577.cms#:~:text=Keeping%20the%20device%20powered%20up%20is%20a%20robust%205000mAh%20battery%20with%20support%20for%2025W%20fast%20charging. |title=Samsung Galaxy A05 receives a price cut - Times of India|website=[[The Times of India]] |date=2 March 2024 |access-date=11 April 2024 |archive-date=3 July 2025 |archive-url=https://web.archive.org/web/20250703143850/https://timesofindia.indiatimes.com/gadgets-news/samsung-galaxy-a05-receives-a-price-cut-in-india-heres-much-it-costs/articleshow/108146577.cms#:~:text=Keeping%20the%20device%20powered%20up%20is%20a%20robust%205000mAh%20battery%20with%20support%20for%2025W%20fast%20charging. |url-status=live }}</ref>
+| charging = 25W fast charging
+| display = {{convert|17.08|cm|in}}
+| media = 
+| sound = Loudspeaker
+| rear_camera = {{ubl
+| '''Dual-Camera Setup'''
+| '''A05/F05/M05:'''
+| '''Primary:''' GalaxyCore GC50E0; 50 MP, f/1.8, 25mm, FoV 80.8°, 1/2.51", 0.7µm, AF
+| '''Depth:''' GalaxyCore GC2375H; 2 MP, f/2.4, 1/5.0", 1.75µm
+| '''Triple-Camera Setup'''
+| '''A05s/F14/M14:'''
+| '''Primary:''' Hynix Hi5022Q; 50 MP, f/1.8, 27mm, FoV 80.4°, 1/2.8", 0.64µm, AF
+| '''Macro:''' SuperPix SP2507; 2 MP, f/2.4, 1/5.0", 1.75µm
+| '''Depth:''' GalaxyCore GC2375H; 2 MP, f/2.4, 1/5.0", 1.75µm
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' 1080p@30/60fps
+}}
+| front_camera = {{ubl
+| '''A05/F05/M05:'''
+| Hynix Hi-846; 8 MP, f/2.0, 26mm (wide), FoV 79.1°, 1/3.94", 1.12µm
+| '''A05s/F14/M14:'''
+| Hynix Hi-1336; 13 MP, f/2.0, 25mm (wide), FoV 79.3°, 1/3.06", 1.12µm
+| '''Video recording:''' 1080p@30fps
+}}
+| connectivity = '''USB:''' Type-C, USB 2.0<br>'''Earjack:''' 3.5mm Stereo<br>'''Bluetooth:''' v5.3
+| input = [[Touchscreen]]
+| codename = '''A05/F05/M05:''' a05m<br>'''A05s/F14/M14:''' a05s
+| model_number = '''A05:''' SM-A055x<br>'''A05s:''' SM-A057x<br>'''F05:''' SM-E055x<br>'''F14:''' SM-E145x<br>'''M05:''' SM-M055x<br>'''M14:''' SM-M145x<br>(last letter varies by carrier and international models)
+| other = <!-- Other key capabilities and specifications not noted above (e.g. WiFi hotspot, Gorilla glass display, etc.) -->
+| status = 
+| hac = <!-- Hearing aid compatibility -->
+| test_mode = 
+| made_in = 
+| website = {{URL|https://www.samsung.com/nz/smartphones/galaxy-a/|Samsung Galaxy A Series Smartphone}}
+| references = 
+}}
+The '''Samsung Galaxy A05''' and '''Galaxy A05s''' are entry-level [[Android (operating system)|Android]]-based [[smartphone]]s manufactured and developed by [[Samsung Electronics]]. They were announced on 25 September 2023 and were released on 15 October<ref>{{Cite web |url=https://www.gsmarena.com/samsung_galaxy_a05-price-12583.php#:~:text=Released%202023%2C%20October%2015 |title=Samsung Galaxy A05 Release date - GSMArena |access-date=11 April 2024 |archive-date=19 August 2025 |archive-url=https://web.archive.org/web/20250819045243/https://www.gsmarena.com/samsung_galaxy_a05-price-12583.php#:~:text=Released%202023%2C%20October%2015 |url-status=live }}</ref> and 18 October 2023<ref>{{Cite web |url=https://www.gsmarena.com/samsung_galaxy_a05s-12584.php#:~:text=Samsung%20Galaxy%20A05s-,Released%202023%2C%20October%2018,-194g%2C%208.8mm%20thickness |title=Samsung Galaxy A05s Release date - GSMArena |access-date=11 April 2024 |archive-date=1 September 2025 |archive-url=https://web.archive.org/web/20250901034317/https://www.gsmarena.com/samsung_galaxy_a05s-12584.php#:~:text=Samsung%20Galaxy%20A05s-,Released%202023%2C%20October%2018,-194g%2C%208.8mm%20thickness |url-status=live }}</ref> respectively. It is part of the [[Samsung Galaxy A series|Galaxy A series]].
+
+Rebranded versions of the device were also released: the '''Galaxy M14''' (not to be confused with [[Samsung Galaxy M14 5G]], which is a rebranded [[Samsung Galaxy A14|Galaxy A14 5G]]) on 6 March 2024<ref>{{Cite web |last=Vlad |title=Samsung Galaxy M14 4G debuts with Snapdragon 680 |url=https://www.gsmarena.com/samsung_galaxy_m14_4g_gets_listed_by_amazon_india_all_specs_revealed-news-61895.php |access-date=2024-05-04 |website=GSMArena.com |language=en-US}}</ref>, the '''Galaxy F14''' on 2 August 2024<ref name=":0">{{Cite web |last=Chauhan |first=Vivek Singh |date=2024-01-30 |title=Samsung Galaxy F14 Google Play Console listing suggests it's a rebrand of Galaxy A05s |url=https://www.91mobiles.com/hub/samsung-galaxy-f14-google-play-console-listing-rebrand-a05s/ |url-status=dead |archive-url=https://web.archive.org/web/20250417105144/https://www.91mobiles.com/hub/samsung-galaxy-f14-google-play-console-listing-rebrand-a05s/ |archive-date=17 April 2025 |access-date=2024-05-04 |language=en-US}}</ref><ref>{{Cite web |last=Vlad |title=Samsung Galaxy F14 4G gets official with Snapdragon 680 |url=https://www.gsmarena.com/samsung_galaxy_f14_4g_gets_official_with_snapdragon_680-news-63974.php |url-status=live |archive-url=https://web.archive.org/web/20250725193147/https://www.gsmarena.com/samsung_galaxy_f14_4g_gets_official_with_snapdragon_680-news-63974.php |archive-date=25 July 2025 |access-date=2024-08-24 |website=GSMArena.com |language=en-US}}</ref>, the '''Galaxy M05''' on 10 September 2024<ref>{{Cite web |last=Michail |title=Samsung Galaxy M05 is official: Helio G85, Android 14 and 5,000mAh battery |url=https://www.gsmarena.com/samsung_galaxy_m05_is_official_helio_g85_android_14_and_5000mah_battery_-news-64499.php |access-date=2025-04-14 |website=GSMArena.com |language=en-US}}</ref>, and the '''Galaxy F05''' on 17 September 2024.<ref>{{Cite web |last=Peter |title=Samsung Galaxy F05 announced, a variant of the M05 and A05 |url=https://www.gsmarena.com/samsung_galaxy_f05_announced_for_india_a_variant_of_the_m05_and_a05-news-64563.php |url-status=live |archive-url=https://web.archive.org/web/20250414101610/https://www.gsmarena.com/samsung_galaxy_f05_announced_for_india_a_variant_of_the_m05_and_a05-news-64563.php |archive-date=14 April 2025 |access-date=2025-04-14 |website=GSMArena.com |language=en-US}}</ref> The former two devices are rebranded versions of the Galaxy A05s, while the latter two are rebranded versions of the Galaxy A05. It is the last Galaxy A0x model to be released with [[4G]] connectivity only, as [[Samsung Galaxy A06|its successor]] would also have a [[5G]] version.
+
+== Specifications ==
+
+=== Design ===
+The front is made of glass, while the back is made of plastic. The back design varies by model: glossy plastic with stripes on the Galaxy A05, plastic with a leather-like texture on the Galaxy F05, simple glossy plastic on the Galaxy M05, and matte plastic on the Galaxy A05s, Galaxy F14, and Galaxy M14.
+
+On the bottom side, there is a [[Phone connector (audio)|3.5&nbsp;mm audio jack]], a [[microphone]], a [[USB-C]] port and a [[Loudspeaker|speaker]]. On the top side, there is an additional microphone. On the left side, there is a single SIM or [[dual SIM]] tray depending on the regional models. On the right side, there is the volume rocker and the power button, which has a built-in [[fingerprint scanner]] on the Galaxy A05s, Galaxy F14 and Galaxy M14.
+{| class="wikitable"
+!Galaxy A05
+!Galaxy A05s
+!Galaxy F05
+!Galaxy F14
+!Galaxy M05
+!Galaxy M14
+|-
+|{{ubl|{{Color icon|#3b3d3f|}} Black|{{Color icon|#c1d1a6|}} Light Green|{{Color icon|#dad9db|}} Silver|}}
+|{{ubl|{{Color icon|#3b3d3f|}} Black|{{Color icon|#c1d1a6|}} Light Green|{{Color icon|#dad9db|}} Silver|{{Color icon|#d4b9d1|}} Violet}}
+|{{ubl|{{Color icon|#3a5081|}} Twilight Blue|||}}
+|{{ubl|{{Color icon|#a3ac9b|}} Peppermint Green|{{Color icon|#bbc7d6|}} Moonlight Silver||}}
+|{{ubl|{{Color icon|#a3dcd1|}} Mint Green|||}}
+|{{ubl|{{Color icon|#0a3369|}} Arctic Blue|{{Color icon|#b8c9e1|}} Sapphire Blue||}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+All models have a 6.7 inch diagonal notched display and utilize PLS LCD technology. The only difference that set the models apart are the resolution and refresh rates.
+{| class="wikitable"
+!
+!Galaxy A05<br>Galaxy M05<br>Galaxy F05
+!Galaxy A05s<br>Galaxy M14<br>Galaxy F14
+|-
+|'''Screen Resolution'''
+|HD+, 720 × 1600
+|FHD+, 1080 × 2400
+|-
+|'''Refresh Rate'''
+|60 Hz
+|90 Hz
+|}
+
+==== Battery ====
+All devices are equipped with a 5000 mAh battery (like [[Samsung Galaxy A04|its predecessor]]), but now brings a faster 25W Fast Charging, an upgrade from the 15W from its predecessors.
+
+==== Processor and memory ====
+The Galaxy A05, Galaxy F05, and Galaxy M05 are equipped with the [[MediaTek]] [[List of MediaTek systems on chips#Helio G Series (2019–present)|Helio G85]] [[System on a chip|SoC]] with the [[Mali (processor)|Mali]]-G52 MC2 [[Graphics processing unit|GPU]], while the Galaxy A05s, Galaxy F14, and Galaxy M14 feature the [[Qualcomm]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon 600 series (2013–2023)|Snapdragon 680 4G]] SoC with the [[Adreno]] 610 GPU.
+
+For all devices, RAM options are available in 4 or 6 GB, while storage options are available in 64 or 128 GB (both use eMMC 5.1)<ref>{{Cite web |date=2023-12-20 |title=Samsung Galaxy A05s review (Software, performance and benchmarks) |url=https://www.gsmarena.com/samsung_galaxy_a05s-review-2646p4.php |access-date=2025-12-30 |website=GSMArena.com |quote=It is rather unfortunate that Samsung is using eMMC 5.1 storage chips instead of some form of faster UFS storage.}}</ref>.
+
+==== Camera ====
+The Galaxy A05, M05, and F05 feature a dual rear camera setup, consisting of a 50MP primary camera and a 2MP depth sensor. The front camera has an 8 MP sensor. The Galaxy A05s, M14, and F14 feature the same rear camera layout as the A05, with the addition of a 2 MP macro camera. The front camera, meanwhile, has a higher 13 MP resolution.
+
+For all devices, it can record videos up to [[1080p]]@30fps resolution from both the rear and front cameras.
+
+=== Software ===
+The Galaxy A05, Galaxy A05s, Galaxy F14, and Galaxy M14 were released with [[One UI#One UI Core|One UI Core]] 5.1 based on Android 13, while the Galaxy F05 and Galaxy M05 were released with [[One UI]] 6.0 based in Android 14,<ref>{{Cite web |last=Matei |first=Mihai |date=2024-09-17 |title=Galaxy F05 with fake leather back is official, goes on sale this week |url=https://www.sammobile.com/news/galaxy-f05-plastic-leather-back-official-goes-on-sale-this-week/ |access-date=2025-04-14 |website=SamMobile |language=en-US |archive-date=23 May 2025 |archive-url=https://web.archive.org/web/20250523105633/https://www.sammobile.com/news/galaxy-f05-plastic-leather-back-official-goes-on-sale-this-week/ |url-status=live }}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-09-12 |title=Galaxy M05 with 50MP camera, 25W charging goes official in India |url=https://www.sammobile.com/news/galaxy-m05-launched-india-price/ |access-date=2025-04-14 |website=SamMobile |language=en-US |archive-date=18 July 2025 |archive-url=https://web.archive.org/web/20250718193914/https://www.sammobile.com/news/galaxy-m05-launched-india-price/ |url-status=live }}</ref> with the first four models being the last phones under the A0x, F1x and M1x lines respectively to support 32-bit applications. Like its predecessor, the devices are slated to receive 2 OS upgrades and 4 years of security updates.<ref>{{Cite web |date=2023-10-30 |title=Samsung Galaxy A05 and A05s, The Ultimate Long Lasting Phone |url=https://news.samsung.com/my/samsung-galaxy-a05-and-a05s-the-ultimate-long-lasting-phone |access-date=2025-12-30 |website=Samsung Newsroom (Malaysia) |quote=...protected by two generations of OS upgrades and four years of security updates to get a phone that build to last..}}</ref> 
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A05'''
+|[[Android 13]]<br><small>(One UI</small> <small>Core 5.1)</small>
+|Android 14<br><small>(One UI 6.0)</small><br><small>''January 2024''</small><ref>{{Cite web |date=2024-01-07 |title=Android 14 based One UI 6.0 update goes live for Galaxy A05 |url=https://www.ytechb.com/android-14-based-one-ui-6-0-update-goes-live-for-galaxy-a05/ |access-date=2025-12-30 |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''July 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-07-12 |title=Galaxy A05 gets updated to One UI 6.1 |url=https://www.sammobile.com/news/galaxy-a05-one-ui-6-1-update-released-india/ |access-date=2025-12-30 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''July 2025''</small><ref>{{Cite web |title=Notify Update (Galaxy A05) |url=https://doc.samsungmobile.com/SM-A055F/FWD/doc.html |access-date=2025-12-30 |website=doc.samsungmobile.com}}</ref>
+|''Expected within 2027''
+|-
+|'''M05'''
+| rowspan="2" |[[Android 14]]<br><small>(One UI</small> <small>6.0)</small>
+| rowspan="2" |Android 15<br><small>(One UI 7.0)</small><br><small>''July 2025''</small><ref>{{Cite web |title=Notify Update |url=https://doc.samsungmobile.com/SM-M055F/INS/doc.html |access-date=2026-07-29 |website=doc.samsungmobile.com}}</ref>
+| rowspan="2" |[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''November 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-11-03 |title=The ultra-affordable Galaxy F05 and Galaxy M05 are getting One UI 8.0 update |url=https://www.sammobile.com/news/galaxy-m05-f05-one-ui-8-android-16-update/ |access-date=2025-12-30 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |''Expected within 2028''
+|-
+|'''F05'''
+|-
+|'''A05s'''
+| rowspan="3" |[[Android 13]]<br><small>(One UI</small> <small>Core 5.1)</small>
+|Android 14<br><small>(One UI 6.0)</small><br><small>''February 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-02-07 |title=Android 14 (One UI 6.0) rolling out to Galaxy A05s |url=https://www.sammobile.com/news/galaxy-a05s-android-14-one-ui-6-update-released/ |access-date=2025-12-30 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''June 2024''</small><ref>{{Cite web |last=Sheetal |date=2024-06-06 |title=One UI 6.1 update rolling out to Samsung Galaxy A05s |url=https://www.sammyfans.com/2024/06/06/one-ui-6-1-update-rolling-out-to-samsung-galaxy-a05s/ |access-date=2025-12-30 |website=Sammy Fans |language=en-US}}</ref>
+|Android 15<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite news |last=Sagar |title=Samsung Galaxy A05s receiving One UI 7 stable update |url=https://www.gsmarena.com/samsung_galaxy_a05s_android_15_one_ui_7_stable_update-news-68007.php |archive-url=https://web.archive.org/web/20251211105717/https://www.gsmarena.com/samsung_galaxy_a05s_android_15_one_ui_7_stable_update-news-68007.php |archive-date=11 December 2025 |access-date=2025-12-30 |work=GSMArena.com |language=en-US |url-status=live }}</ref>
+|''Expected within 2027''
+|-
+|'''M14'''
+|
+|
+| rowspan="2" |''Expected within 2028''
+|-
+|'''F14'''
+|
+|
+|}
+
+== Reception ==
+According to Counterpoint Research, Samsung Galaxy A05 was the number 10 bestselling smartphone in the world in Q1 2024, and number 5 bestselling Android smartphone in the same quarter.<ref>{{Cite web |title=iPhone 16 Leads Global Smartphone Sales in Q1 2025 |url=https://www.counterpointresearch.com/insight/top-10-bestselling-smartphones-q1-2025/ |access-date=2025-05-31 |website=www.counterpointresearch.com |archive-date=9 August 2025 |archive-url=https://web.archive.org/web/20250809130334/https://www.counterpointresearch.com/insight/top-10-bestselling-smartphones-q1-2025/ |url-status=live }}</ref>
+
+== References ==
+{{Reflist}}
+
+{{Samsung smartphone}}
+{{Samsung phones}}
+{{Samsung Galaxy A}}
+{{Samsung Galaxy F}}
+{{Samsung Galaxy M}}
+{{Authority control}}
+
+[[Category:Samsung smartphones|Galaxy A05]]
+[[Category:Samsung Galaxy A series|A05]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with multiple rear cameras]]

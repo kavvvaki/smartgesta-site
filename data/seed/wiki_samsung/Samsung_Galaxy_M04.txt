@@ -1,0 +1,75 @@
+{{Short description|2022 entry-level smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M04
+| codename = 
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = 
+| alt = 
+| brand = [[Samsung]]
+| caption = 
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Sea Glass Green, Shadow Blue
+| series = [[Samsung Galaxy M series|Galaxy M]]
+| model_number = SM-M045F, SM-M045F/DS
+| networks = [[2G]] / [[3G]] / [[4G]]
+| released = {{Start date and age|2022|12|10|df=y}}
+| available = {{Start date and age|2022|12|16|df=y}}
+| discontinued = <!--{{End date and age|YYYY|MM|DD}}-->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy M02]]
+| successor = [[Samsung Galaxy M05]]
+| related = [[Samsung Galaxy A04]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = <!--{{convert|NNN|mm|in|abbr=on}} H<br>{{convert|NNN|mm|in|abbr=on}} W<br>{{convert|NNN|mm|in|abbr=on}} D-->
+| weight = <!-- {{convert|NNN|g|oz|abbr=on}} -->
+| os = [[Android 12]] with [[One UI Core]] 4.1
+| soc = [[Mediatek]] MT6765 [[Mediatek Helio|Helio]] P35 (12nm)
+| cpu = [[Octa-core]] (4x2.35 GHz Cortex-A53 & 4x1.8 GHz Cortex-A53)
+| gpu = PowerVR GE8320
+| modem = 
+| memory = 4{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 64 and 128{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = [[Nano-SIM]]
+| battery = [[Li-Po]] 5000 [[mAh]]
+| charging = Fast charging 15W
+| input = {{Plainlist|
+*[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 2.0]]
+*[[Accelerometer]]
+*[[Proximity sensor]]
+}}
+| display = {{convert|6.5|in|mm|abbr=on}}<br>Infinity-V Display, PLS LCD<br>720 x 1600 px resolution, 20:9 ratio (~270 ppi density)
+| external_display = None
+| rear_camera = 13 MP, f/2.2, (wide), AF<br>2 MP, f/2.4, (depth)<br>LED flash<br>1080p@30fps
+| front_camera = 5 MP, f/2.2<br>1080p@30fps
+| sound = Yes
+| connectivity = [[Wi-Fi]] 802.11 b/g/n<br>[[Bluetooth]] 5.0, A2DP, LE
+| water_resistance = None
+| other = 
+| sar = 
+| hac = 
+| website = <!-- {{URL|www.example.com}} -->
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_m04-12022.php|title=Samsung Galaxy M04|last=|first=|date=10 December 2022|website= GSMArena|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-M04|title=Samsung Galaxy M04 Price & Specs|last=|first=|date=10 December 2022|website=GadgetsNow|publisher=|access-date=|quote=}}</ref>
+}}
+The '''Samsung Galaxy M04''' is an entry-level [[Android (operating system)|Android]]-based [[smartphone]] manufactured, designed, marketed and developed by [[Samsung Electronics]], as part of the [[Samsung Galaxy M series|Galaxy M series]]. It was announced on 10 December 2022,<ref>{{cite web|url=https://news.samsung.com/in/samsung-launches-most-affordable-m-series-smartphone-galaxy-m04-announced-with-up-to-8gb-ram-with-ram-plus-for-super-fast-performance|title=Samsung Launches Most Affordable M-Series Smartphone; Galaxy M04 Announced with up to 8GB RAM with RAM Plus for Super-fast Performance|last=|first=|date=12 December 2022|website=Samsung Newsroom|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_m04_specs_price_sale_date-news-56830.php|title=Samsung Galaxy M04 unveiled: Helio P35 SoC and 5,000 mAh battery|author=SAGAR|date=10 December 2022|website=GSMArena|publisher=|access-date=|quote=}}</ref><ref name=":sammobile">{{cite web|url=https://www.sammobile.com/news/samsung-galaxy-m04-india-sale-december-16/|title=Samsung Galaxy M04 launched in India, on sale December 16|last=Adnan|first=Farooqui|date=10 December 2022|website=SAMMOBILE|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gadgets360.com/mobiles/news/samsung-m04-price-in-india-rs-8499-launch-specifications-features-galaxy-3593057|title=Samsung Galaxy M04 With 5,000mAh Battery, 128GB Storage Launched in India: Price, Specifications|last=Siddhant|first=Chandra|date=10 December 2022|website=Gadgets360|publisher=|access-date=|quote=}}</ref> and released on 16 December 2022.<ref name=":sammobile"/> It shares similarities to the [[Samsung Galaxy A04|Samsung Galaxy A04e]].
+
+== References ==
+{{Reflist}}
+
+{{Samsung Galaxy M}}
+{{Samsung phones}}
+
+
+{{Samsung-mobile-stub}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M04]]
+[[Category:Samsung Galaxy M series|M04]]

@@ -1,0 +1,148 @@
+{{Short description|2023 Android-based smartphone by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A54 5G<br/>Samsung Galaxy Quantum4
+| codename = 
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Back of the Samsung Galaxy A54 5G.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Back of the Samsung Galaxy A54 5G
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Lime, Graphite, Violet, White
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = '''International models''': <br>SM-A546x<br>(last letter varies by carrier and international models)<br>'''Japanese models''':<br>SCG21 ([[au (mobile phone company)|au]])<br>SC-53D ([[NTT Docomo]])
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]] / [[5G NR]]
+| released = {{Start date and age|2023|03|24}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A53 5G]]<br>[[Samsung Galaxy A73 5G]]
+| successor = [[Samsung Galaxy A55 5G]] <br> [[Samsung Galaxy A35 5G]] (US only)
+| related = [[Samsung Galaxy A14]]<br />[[Samsung Galaxy A24]]<br />[[Samsung Galaxy A34 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|158.2|mm|in|abbr=on}} H <br /> {{convert|76.7|mm|in|abbr=on}} W <br /> {{convert|8.2|mm|in|abbr=on}} D
+| weight = {{convert|202|g|oz|abbr=on}}
+| os = {{ubl|'''Original: '''[[Android 13]] with [[One UI]] 5.1|'''Current: '''[[Android 17]] with [[One UI]] 9.0}}
+| soc = [[Exynos]] 1380 (5 nm)
+| cpu = Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MP5
+| modem = 
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB, 256{{Nbsp}}GB
+| memory_card = 
+| sim = [[Dual SIM|Dual nano SIM]] or Nano-SIM and [[eSIM]]<br>(varies by carrier and international models)
+| battery = 5000 mAh
+| charging = Fast charging 25W
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (optical under display)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Compass]]
+| display = {{convert|6.4|in|mm|abbr =on}}<br />Infinity-O display, [[Super AMOLED]], 120Hz [[refresh rate]], 1000 nits (HBM)<br />1080 x 2340 px resolution, 19.5:9 [[aspect ratio]] (~403 ppi density)
+| external_display = [[Always on Display|Always on]]
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Sony IMX 766; 50 [[Megapixel|MP]], f/1.8, 23mm, FoV 85.3°, 1/1.56", 1.0µm, PDAF, [[Optical image stabilization|OIS]]
+| '''Ultrawide:''' Samsung S5K3L6; 12 [[Megapixel|MP]], f/2.2, 13mm, FoV 116.3°, 1/3", 1.12µm
+| '''Macro:''' 5 [[Megapixel|MP]], f/2.4, 25mm, 1/5.0", 1.12µm, fixed focus
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' [[4K resolution|4K]]@30fps, [[1080p]]@30/60fps; gyro-EIS
+}}
+| front_camera = {{ubl
+| Sony IMX 616; 32 [[Megapixel|MP]], f/2.2, 25mm (wide), FoV 82.5°, 1/2.74", 0.8µm
+| '''Camera features:''' HDR
+| '''Video recording:''' [[4K resolution|4K]]@30fps, [[1080p]]@30/60fps
+}}
+| sound = Stereo speakers
+| connectivity = [[Wi-Fi 6]] [[IEEE 802.11|802.11 a/b/g/n/ac/ax 2.4G-5GHz]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5.3|Bluetooth 5.3]], A2DP, LE<br />[[Assisted GNSS|A-GPS]], [[GLONASS]], [[Galileo (satellite navigation)|Galileo]], [[BeiDou]], [[Quasi-Zenith Satellite System|QZSS]]
+| water_resistance = IP67 dust/water resistant (up to 1m for 30 mins)
+| other = 
+| sar = 
+| hac = 
+| website = 
+| references = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a54-12070.php|title= Samsung Galaxy A54 5G|last= |first= |date= 15 March 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.phonearena.com/phones/Samsung-Galaxy-A54-5G_id12036|title= Samsung Galaxy A54 5G Specs|last= |first= |date= 15 March 2023|website= PhoneArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.91mobiles.com/samsung-galaxy-a54-5g-price-in-india|title= Samsung Galaxy A54 5G Specs|last= |first= |date= 15 March 2023|website= 91 Mobiles|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://samsungmobilepress.com/media-assets/galaxy-a54-5g?tab=specs|title= Galaxy A54 5G - Tech Specs|last= |first= |date= 15 March 2023|website= Samsung Mobile Press|publisher= |access-date= |quote=}}</ref>
+}}
+The&nbsp;'''Samsung Galaxy A54 5G''' (sold as the '''Galaxy Quantum4''' in South Korea)&nbsp;is a mid-range&nbsp;[[Android (operating system)|Android]]-based&nbsp;[[smartphone]]&nbsp;developed and manufactured by&nbsp;Samsung Electronics&nbsp;as a part of its&nbsp;[[Samsung Galaxy A series|Galaxy A series]]. It was first announced on March 15, 2023<ref>{{cite web |url= https://www.phonearena.com/galaxy-a54-a34-release-date-price-features-news|title= Galaxy A54 and Galaxy A34 release date, price, features, and news|last= Iskra|first= Petrova|date= 15 March 2023|website= PhoneArena|publisher= |access-date= |quote=}}</ref><ref name="gsm">{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a54_a34_official_price_availablitity-news-57909.php|title= Samsung Galaxy A54 and Galaxy A34 debut with 120Hz SuperAMOLED screens|last= |first= |date= 15 March 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://news.samsung.com/global/the-samsung-galaxy-a54-5g-and-galaxy-a34-5g-awesome-experiences-for-all|title= The Samsung Galaxy A54 5G and Galaxy A34 5G: Awesome Experiences for All|last= |first= |date= 16 March 2023|website= Samsung Newsroom|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.techadvisor.com/article/784109/samsung-galaxy-a54.html|title= Samsung Galaxy A54: Everything you need to know|last= Henry|first= Burrell|date= 15 March 2023|website= TechAdvisor|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.androidpolice.com/samsung-galaxy-a54/|title= Samsung Galaxy A54: Release date, price, specs, news, and features|last= Rajesh Pandy and Will Sattleburg|date= 15 March 2023|website= Android Police|publisher= |access-date= |quote=}}</ref> and was made available on March 24, 2023.<ref>{{cite web |last=Asif Iqbal Shaik |date=15 March 2023 |title=Here's the Galaxy A34 5G and A54 5G's price and release date |url=https://www.sammobile.com/news/galaxy-a34-a54-5g-price-release-date/ |access-date= |website=SAMMOBILE |publisher= |quote=}}</ref>
+
+== Specifications ==
+=== Design ===
+The front and back are made of [[Gorilla Glass]] 5,<ref>{{cite web |url= https://news.samsung.com/in/samsung-launches-all-new-galaxy-a54-5g-and-a34-5g-with-stunning-design-and-trendy-colours|title= Samsung Launches the all-new Galaxy A54 5G and A34 5G with Stunning Design and Trendy Colours|last= |first= |date= 15 March 2023|website= Samsung Newsroom|publisher= |access-date= |quote=}}</ref> an upgrade from [[Samsung Galaxy A53 5G|its predecessor]] which used a plastic back and a glass front (Corning Gorilla Glass 5). The Galaxy A54 5G is protected against moisture and dust according to the IP67 standard.
+{| class="wikitable"
+!Galaxy A54 5G
+|-
+|{{ubl|{{Color icon|#8d8ad1|}} Awesome Violet|{{Color icon|#ffffff|}} Awesome White|{{Color icon|#dcf1a6|}} Awesome Lime|{{Color icon|#202425|}} Awesome Graphite}}
+|}
+
+=== Hardware ===
+==== Display ====
+The device has a 6.4-inch Super AMOLED display with a 120Hz refresh rate.<ref name="gsm" /> Compared to the A53 5G, it has a 0.1-inch smaller display screen at 6.5-inch, but with an aspect ratio similar to the [[Samsung Galaxy A50|Galaxy A50]].
+
+==== Battery ====
+It is equipped with a 5000 mAh battery and 25W Fast Charging, like its predecessors.
+
+==== Processor and memory ====
+The Galaxy A54 5G is powered by the [[Exynos]] 1380 chipset. It is paired with 6 GB or 8 GB of RAM and 128 GB or 256 GB of internal storage (both with UFS 2.2).<ref>{{Cite web |last=Schmidt |first=Daniel |date=2023-05-01 |title=Samsung Galaxy A54 5G review - A powerful, mid-range smartphone with many upgrades |url=https://www.notebookcheck.net/Samsung-Galaxy-A54-5G-review-A-powerful-mid-range-smartphone-with-many-upgrades.710600.0.html |access-date=2025-12-31 |website=Notebookcheck |language=en |quote=In our Galaxy A53 review, the slow storage was already a point of criticism. Unfortunately, that's the same with the Galaxy A54 which has opted for the marginally quicker UFS 2.2 storage.}}</ref> It has expandable storage up to 1 TB.
+
+==== Camera ====
+The device features a triple rear camera setup, with the depth sensor already removed from this generation. It has a 50 MP main with OIS, 12 MP ultrawide, and 5 MP [[Macro photography|macro]]. The front camera maintains a 32 MP sensor. Like its predecessor, It can record videos up to [[4K resolution|4K]]@30fps and [[1080p]]@60fps at both rear and front.
+
+==== Ports and connectivity ====
+The Galaxy A54 5G, like its predecessor, the [[Samsung Galaxy A53 5G|A53 5G]], does not have a 3.5mm audio jack.
+
+At the bottom are a [[USB-C]] 2.0 connector, a speaker, and a microphone. A second microphone and speaker are located on the top, alongside a slot for either one [[SIM card]] and one [[SD card|microSD card]] or two SIM cards. On the right side are the volume buttons and the smartphone lock, power and action button.
+
+The Quantum 4 (SM-A546S) version, a localization model released in South Korea, has a built-in [[Hardware random number generator|quantum random number generator]] (QRNG) chipset developed by [[SK Telecom]].<ref>{{cite web|url=https://www.idquantique.com/sk-telecom-and-samsung-unveil-the-galaxy-quantum-4/|title=SK Telecom and Samsung unveil the Galaxy Quantum 4, providing more safety and performance with IDQ's QRNG Chip|publisher=ID Quantique|date=12 June 2023|archiveurl=https://web.archive.org/web/20231119052946/https://www.idquantique.com/sk-telecom-and-samsung-unveil-the-galaxy-quantum-4/|archivedate=19 November 2023|accessdate=19 November 2023|author=}}</ref>
+
+=== Software ===
+The device comes with [[Android 13]] and One UI 5.1 pre-installed, and like its predecessor, supports 4 OS upgrades and 5 years of security updates (support ending within 2028).<ref name="Samsung_Newsroom_(Philippines)-1">{{Cite web |title=Your new awesome best friend for years: The Galaxy A34 5G and A54 5G offer 5-year worth of security updates |url=https://news.samsung.com/ph/your-new-awesome-best-friend-for-years-the-galaxy-a34-5g-and-a54-5g-offer-5-year-worth-of-security-updates |website=Samsung Newsroom (Philippines)}}</ref>
+
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A54 5G'''
+|[[Android 13]]<br><small>(One UI 5.1)</small>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-11-21 |title=Stable Galaxy A54 One UI 6 update out in the US! |url=https://www.sammobile.com/news/galaxy-a54-one-ui-6-android-14-update-usa/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-05-14 |title=One UI 6.1 update rolling out to Galaxy A54 in Europe |url=https://www.sammobile.com/news/galaxy-a54-one-ui-6-1-update-europe-released/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-14 |title=Galaxy A54 starts getting One UI 7 update |url=https://www.sammobile.com/news/galaxy-a54-one-ui-7-update-released-korea/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-10-08 |title=One UI 8 begins rolling out to Galaxy A54 |url=https://www.sammobile.com/news/one-ui-8-rolling-out-galaxy-a54-asia-europe-latin-america/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''June 2026''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2026-06-01 |title=Samsung starts rolling out Galaxy A54 One UI 8.5 update |url=https://www.sammobile.com/news/samsung-galaxy-a54-one-ui-8-5-update-rollout/ |access-date=2026-06-01 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-28 |title=Samsung releases stable One UI 9.0 update for Galaxy A54 |url=https://www.sammobile.com/news/samsung-releases-stable-one-ui-9-0-update-galaxy-a54/ |access-date=2026-10-28 |website=SamMobile |language=en-US}}</ref>
+|''Expected within 2028''<ref name="Samsung_Newsroom_(Philippines)-1" />
+|}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|1=https://www.samsungmobilepress.com/media-assets/galaxy-a54-5g?tab=specs|name=Official Galaxy A54 specifications page from Samsung Mobile Press}}
+
+{{S-start}}
+{{Succession box
+| title  = Samsung Galaxy A54 5G
+| years  = 2023
+| before = [[Samsung Galaxy A53 5G]]
+| after  = [[Samsung Galaxy A55 5G]]
+}}
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Discontinued Samsung Galaxy smartphones|A54]]
+[[Category:Samsung Galaxy A series|A54]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

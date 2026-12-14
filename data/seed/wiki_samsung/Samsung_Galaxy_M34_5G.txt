@@ -1,0 +1,65 @@
+{{Short description|2023 mid-range smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+|name = Samsung Galaxy M34 5G
+|logo = 
+|image = 
+|brand = [[Samsung]]
+|family = [[Samsung Galaxy]]
+|manufacturer = [[Samsung Electronics]]
+|series = [[Samsung Galaxy M series|Galaxy M]]
+|model_number = SM-M346B
+|networks = [[2G]] / [[3G]] / [[4G]] / [[5G]]
+|released = {{Start date and age|2023|07|07}}
+|available = {{Start date and age|2023|07|15}}
+|predecessor = [[Samsung Galaxy M33 5G]]
+|successor = [[Samsung Galaxy M35 5G]]
+|related = [[Samsung Galaxy A34]]<br>[[Samsung Galaxy M04]]<br>[[Samsung Galaxy M14]]<br>[[Samsung Galaxy M54 5G]]
+|type = [[Smartphone]]
+|form_factor = [[Slate phone|Slate]]
+|dimensions = {{convert|161.7 x 77.2 x 8.8|mm|in|abbr=on}}
+|weight = {{convert|208|g|oz|abbr=on}}
+|os = '''Original:''' [[Android 13]] with [[One UI]] 5.1<br>'''Current:''' [[Android 16]] with One UI 8.5
+|cpu = Samsung [[Exynos]] 1280 (5 nm)
+|gpu = Mali-G68 MP4
+|memory = 6GB or 8GB LPDDR4X
+|storage = 128GB or 256GB UFS2.2
+|memory_card = Yes(hybrid slot, microSDXC up to 1TB)
+|sim = Hybrid Dual nanoSIM, DSDS
+|battery = [[Li-Po]] 6000 [[mAh]], non-removable
+|charging = 25W Super Fast Charging
+|display = {{convert|6.6|in|mm|abbr=on}}, 1080 x 2340 pixels, Super [[AMOLED]] 120Hz 19.5:9 ratio (~396 ppi density), 1000 nits peak brightness Corning Gorilla Glass 5, (8-bit, 16M Colors)
+|rear_camera = {{ubl
+| '''Primary:''' [[Samsung]] [[ISOCELL]] S5KJN1; 50 MP, f/1.8, 27mm, 1/2.76", 0.64µm, PDAF, OIS
+| '''Ultrawide:''' [[Samsung]] [[ISOCELL]] S5K4HA; 8 MP, f/2.2, 16mm, 120˚, 1/4.0", 1.12µm
+| '''Macro:''' GalaxyCore GC02M1; 2 MP, f/2.4, 1/5.0", 1.75µm, fixed focus
+| LED flash, panorama, HDR
+| 4K@30fps, 1080p@30fps
+}}
+|front_camera = {{ubl
+| Hynix Hi-1339; 13 MP, f/2.2, 25mm (wide), 1/3.06", 1.12µm
+| 1080p@30fps
+}}
+|website = {{URL|https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m34-5g-silver-128gb-sm-m346bzsdins/|Galaxy M34 5G}}
+}}
+'''Samsung Galaxy M34 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] as part of the [[Samsung Galaxy M series|Galaxy M series]], released in July 2023. Samsung Galaxy M34 5G was launched on July 7, 2023. The phone comes with a 120&nbsp;Hz refresh rate 6.50-inch touchscreen display offering a resolution of 1080x2400 pixels ([[Display resolution standards|FHD+]]).<ref>{{Cite web |title=Samsung Galaxy M34 5G - Display|url=https://www.devicespecifications.com/en/model-display/f6eb5d2f |access-date=2024-05-19|website=DeviceSpecifications |language=en}}</ref> [[Samsung Galaxy]] M34 5G is powered by an octa-core processor, [[Exynos]] 1280 based on 5nm manufacturing process.<ref>{{Cite web |title=Samsung Galaxy M34 5G - CPU|url=https://www.devicespecifications.com/en/model-cpu/f6eb5d2f |access-date=2024-05-19|website=Device Specifications |language=en}}</ref> It comes with 6GB, 8GB of RAM.<ref>{{Cite web |title=Samsung Galaxy M34 5G - Specifications|url=https://www.devicespecifications.com/en/model/f6eb5d2f|access-date=2024-05-19|website=Device Specifications|language=en}}</ref> The Samsung Galaxy M34 5G runs Android 13 and is powered by a 6000mAh non-removable battery. The Samsung Galaxy M34 5G supports proprietary fast charging.<ref>{{Cite web |title=Samsung Galaxy M34 5G - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m34_5g-11290.php|access-date=2024-05-19|website=www.gsmarena.com}}</ref>
+
+As far as the cameras are concerned, the Samsung Galaxy M34 5G on the rear packs a triple camera setup featuring a 50-megapixel primary camera, and an 8-megapixel camera. It has a single front camera setup for selfies, featuring a 13-megapixel sensor.<ref>{{Cite web |title=Samsung Galaxy M34 5G - Price in India, Specifications, Comparison (19th May 2024)|url=https://www.gadgets360.com/samsung-galaxy-m34-price-in-india-110689 |access-date=2024-05-19|website=Gadgets 360|language=en}}</ref><ref>{{Cite web|title=Galaxy M34 5G 6GB/128GB (Silver) - Display, Camera & Full Specs|url=https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m34-5g-silver-128gb-sm-m346bzsdins/ |access-date=2024-05-19|website=Samsung India |language=en-IN}}</ref>
+
+The Samsung Galaxy M34 5G runs OneUI 5 is based on Android 13 and packs 128GB, 256GB of inbuilt storage. It was launched in Midnight Blue, Prism Silver, and Waterfall Blue colours.<ref>{{Cite web |title=Galaxy M34 5G Color Options|url=https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m34-5g-dark-blue-128gb-sm-m346bdbdins/ |access-date=2024-05-19 |website=Samsung India |language=en-IN}}</ref>
+
+The phone is upgradeable to One UI 6.1 based on Android 14.<ref>{{Cite web |last=SamMobile |last2=Shaik |first2=Asif Iqbal |date=2023-12-11 |title=Galaxy M34 gets Android 14 (One UI 6.0) update |url=https://www.sammobile.com/news/galaxy-m34-android-14-one-ui-6-0-update-india/ |access-date=2024-05-19 |website=SamMobile |language=en-US}}</ref>
+
+== References ==
+<references />
+
+{{Samsung Galaxy M}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|M34]]
+[[Category:Samsung Galaxy M series|M34]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Phablets]]

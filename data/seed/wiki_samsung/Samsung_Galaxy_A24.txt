@@ -1,0 +1,132 @@
+{{Short description|2023 Android-based smartphone manufactured by Samsung}}
+{{distinguish|Samsung Galaxy S24}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A24
+| codename = 
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = 삼성 갤럭시 A24.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Samsung Galaxy A24 on display in South Korea
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Black, White, Peach, Blue
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = 
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]]
+| released = {{Start date and age|2023|04|29}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A23]]
+| successor = [[Samsung Galaxy A25 5G]]
+| related = [[Samsung Galaxy A04]]<br />[[Samsung Galaxy A14]]<br />[[Samsung Galaxy A34 5G]]<br />[[Samsung Galaxy A54 5G]]
+| type = [[Smartphone|Phone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|165.4|mm|in|abbr=on}} H <br /> {{convert|76.9|mm|in|abbr=on}} W <br /> {{convert|8.4|mm|in|abbr=on}} D
+| weight = {{convert|195|g|oz|abbr=on}}
+| os = {{ubl|'''Original: '''[[Android 13]] with [[One UI]] 5.1|'''Current: '''[[Android 17]] with [[One UI]] 9.0}}
+| soc = [[MediaTek]] MT8781 Helio G99 (6nm)
+| cpu = Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G57 MC2
+| modem = 
+| memory = 4{{Nbsp}}GB, 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = Single SIM (Nano-SIM) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = 5000{{Nbsp}}mAh
+| charging = Fast charging 25W
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Compass]]
+| display = {{convert|6.5|in|mm|abbr=on}}, Infinity-U Display<br />1080 x 2408 px resolution, 20:9 ratio (~406 ppi density)<br />Super AMOLED, 90Hz [[refresh rate]]
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Samsung ISOCELL (S5K)JN1; 50{{Nbsp}}[[Megapixel|MP]], f/1.8, 27mm, FoV 78.4°, 1/2.76", 0.64μm, PDAF, OIS
+| '''Ultrawide:''' GalaxyCore GC5035; 5{{Nbsp}}[[Megapixel|MP]], f/2.2, 17mm, FoV 104.3°, 1/5.0", 1.12μm
+| '''Macro:''' GalaxyCore GC02M1; 2{{Nbsp}}[[Megapixel|MP]], f/2.4, 1/5.0", 1.75μm, fixed focus
+| '''Camera features:''' LED flash, [[panorama]], HDR
+| '''Video recording:''' [[1080p]]@30fps, gyro-EIS
+}}
+| front_camera = {{ubl
+| Sony IMX 258 or Hynix Hi-1339; 13 MP, f/2.2, 25mm (wide), FoV 80.9°, 1/3.06", 1.12μm
+| '''Video recording:''' [[1080p]]@30fps
+}}
+| sound = 3.5mm jack
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5|Bluetooth 5.3]], A2DP, LE<br />A-GPS, GLONASS, GALILEO, BDS
+| water_resistance = 
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/vn/smartphones/galaxy-a/galaxy-a24-black-128gb-sm-a245fzkwxxv/}}
+| references = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a24_4g-12176.php|title= Samsung Galaxy A24|last= |first= |date= 19 April 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref>
+}}
+
+The '''Samsung Galaxy A24''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed and marketed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|Galaxy A series]]. This phone was announced on April 19, 2023.<ref>{{cite web |url= https://www.phonearena.com/news/samsung-galaxy-a24-official_id147003|title= Samsung officially unveils its newest affordable smartphone, the Galaxy A24|last= Cosmin|first= Vasile|date= 19 April 2023|website= PhoneArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a24_price_availability-news-58296.php|title= Samsung Galaxy A24 goes official|last= |first= |date= 19 April 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.msn.com/en-in/lifestyle/shopping/samsung-galaxy-a24-launched-with-50-megapixel-camera-5-000mah-battery-check-price-here/ar-AA1a4t8t?li=BBnb2gh|title= Samsung Galaxy A24 Launched With 50-Megapixel Camera, 5,000mAh Battery|last= |first= |date= 19 April 2023|website= [[Microsoft Start]]|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url= https://www.91mobiles.com/hub/samsung-galaxy-a24-price-specifications-design-leaked/|title= Samsung Galaxy A24 Launched With 50-Megapixel Camera, 5,000mAh Battery|last= |first= |date= 19 April 2023|website= 91Mobiles|publisher= |access-date= |quote= |archive-date= 3 May 2023|archive-url= https://web.archive.org/web/20230503133111/https://www.91mobiles.com/hub/samsung-galaxy-a24-price-specifications-design-leaked/|url-status= dead}}</ref>
+
+Unlike [[Samsung Galaxy A23|its predecessor]], there was no 5G version of this device. It also marks the last A2x device that only has LTE support, as [[Samsung Galaxy A25 5G|its successor]] is available only in a 5G version.
+
+== Specifications ==
+
+=== Design ===
+The front has glass with an unspecified protection, while the back and sides are of plastic material.
+{| class="wikitable"
+!Galaxy A24
+|-
+|{{ubl|{{Color icon|#874f60|}} Dark Red|{{Color icon|#c0c0c0|}} Silver|{{Color icon|#c9dda2|}} Light Green|{{Color icon|#000000|}} Black}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The device has a 6.5-inch Super AMOLED display with a 90Hz refresh rate. Compared to the A23 LTE/5G, it features a 0.1-inch smaller display screen at 6.6 inches, but with an aspect ratio similar to that of the [[Samsung Galaxy A50|Galaxy A50]].
+
+==== Battery ====
+It is equipped with a 5000 mAh battery and 25W Fast Charging, like [[Samsung Galaxy A23|its predecessor]].
+
+==== Processor and memory ====
+The Galaxy A24 is powered by the [[MediaTek]] Helio G99 chipset. It is paired with 4 to 8 GB of RAM and a sole 128 GB internal storage option (UFS 2.2)<ref>{{Cite web |title=Samsung Galaxy A24 4G review (Software, performance) |url=https://www.gsmarena.com/samsung_galaxy_a24_4g-review-2575p4.php |access-date=2025-12-31 |website=GSMArena.com |language=en-US |quote=The base storage version has 4GB of LPDDR4X RAM and 128GB of UFS 2.2 storage. There are also two other versions with 6GB RAM and 8GB RAM, while the storage remains the same - 128GB.}}</ref>. It has expandable storage up to 1 TB.
+
+==== Camera ====
+The device now features a triple rear camera setup, with the depth sensor already removed from this generation. It has a 50 MP main with OIS, 5 MP ultrawide, and 2 MP [[Macro photography|macro]]. The front camera now has 13 MP sensor.  Like its predecessor, It can record videos up to 1080p@30fps at both rear and front.
+
+=== Software ===
+The device comes with [[Android 13]] and One UI 5.1 pre-installed, and unlike its predecessor, this device supports 4 OS upgrades and 5 years of security updates (until 2028).
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A24'''
+|[[Android 13]]<br><small>(One UI 5.1)</small>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2023-11-29 |title=One UI 6.0 update goes live for Galaxy A24! |url=https://www.sammobile.com/news/one-ui-6-0-update-live-galaxy-a24/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''June 2024''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2024-06-19 |title=Galaxy A24 gets One UI 6.1 with May 2024 security update |url=https://www.sammobile.com/news/galaxy-a24-one-ui-6-1-may-2024-security-update/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''June 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-06-12 |title=One UI 7 rollout begins for Galaxy A24 |url=https://www.sammobile.com/news/galaxy-a24-one-ui-7-update-released-korea/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''November 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-11-25 |title=Galaxy A24 and 4G versions of A17, A15, and A16 are getting the One UI 8 update |url=https://www.sammobile.com/news/galaxy-a24-4g-a17-a15-a16-variants-one-ui-8-update/ |access-date=2025-12-31 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''June 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-22 |title=Samsung finally updates Galaxy A24 with One UI 8.5 |url=https://www.sammobile.com/news/samsung-finally-updates-galaxy-a24-with-one-ui-8-5/ |access-date=2026-06-22 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''November 2026''</small><ref>{{Cite web |last=Khatri |first=Mohammed |date=2026-11-16 |title=Galaxy A24, A25 and Tab S9 Series Get Access to One UI 9 Update |url=https://sammyguru.com/galaxy-a24-a25-tab-s9-one-ui-9-update/ |access-date=2026-11-16 |website=SammyGuru |language=en-US}}</ref>
+|''Expected within 2028''
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Discontinued Samsung Galaxy smartphones|A24]]
+[[Category:Samsung Galaxy A series|A24]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]

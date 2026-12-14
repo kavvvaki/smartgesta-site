@@ -1,0 +1,64 @@
+{{Short description|2023 Android smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+|name = Samsung Galaxy F04
+|codename = 
+|logo = 
+|logo_size = <!-- include "px" - Uses users default image size if omitted -->
+|image = 
+|image_size = <!-- include "px" - Uses users default image size if omitted -->
+|caption = 
+|brand = [[Samsung]]
+|manufacturer = [[Samsung Electronics]]
+|family = [[Samsung Galaxy]]
+|slogan = <!-- Phone-specific slogan; must cite source -->
+|colors = Jade Purple, Opal Green
+|series = [[Samsung Galaxy F series|Galaxy F]]
+|model_number = SM-E045F, SM-E045F/DS
+|networks = [[2G]] / [[3G]] / [[4G LTE]]
+|released = {{Start date and age|2023|01|04}}
+|available = {{Start date and age|2023|01|12}}
+|discontinued = <!--{{End date and age|2024|MM|DD}}-->
+|units_sold = 
+|units_shipped = 
+|predecessor = [[Samsung Galaxy F02s]]
+|successor = [[Samsung Galaxy F05]]
+|related = 
+|type = [[Smartphone]]
+|form_factor = [[Slate phone|Slate]]
+|dimensions = {{convert|164.2|mm|in|abbr=on}} H<br>{{convert|75.9|mm|in|abbr=on}} W<br>{{convert|9.1|mm|in|abbr=on}} D
+|weight = {{convert|188|g|oz|abbr=on}}
+|os = [[Android 13]] with [[One UI Core]] 5.0
+|soc = Mediatek MT6765 Helio P35 (12nm)
+|cpu = Octa-core (4x2.35 GHz Cortex-A53 & 4x1.8 GHz Cortex-A53)
+|gpu = PowerVR GE8320
+|modem = 
+|memory = 4{{Nbsp}}GB [[Random Access Memory|RAM]]
+|storage = 64{{Nbsp}}GB
+|memory_card = microSDXC
+|sim = [[Dual SIM]] ([[Nano-SIM]], dual stand-by)
+|battery = [[Li-Po]] 5000 [[mAh]]
+|charging = Fast charging 15W
+|input = [[Multi-touch]] [[Touchscreen|screen]]<br>[[USB-C|USB Type-C 2.0]]<br>[[Accelerometer]]<br>[[Proximity sensor]]
+|display = {{convert|6.5|in|mm|abbr=on}}, Infinity-V Display<br>720 x 1600 px resolution, 20:9 ratio (~270 ppi density)<br>PLS LCD
+|rear_camera = 13 MP, f/2.2, (wide), AF<br>2 MP, f/2.4, (depth)<br>LED flash<br>1080p@30fps
+|front_camera = 5 MP, f/2.2<br>1080p@30fps
+|sound = Yes
+|connectivity = [[Wi-Fi]] 802.11 b/g/n, [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.0, A2DP, LE
+|water_resistance = No
+|other = 
+|sar = 0.38 W/kg (head)
+|hac = 
+|website = {{URL|https://www.samsung.com/in/smartphones/galaxy-f/f04-launch/|Galaxy F04}}
+|references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_f04-12054.php|title=Samsung Galaxy F04|last=|first=|date= 4 January 2023|website=GSMArena|publisher=|access-date=|quote=}}</ref>
+}}
+The '''Samsung Galaxy F04''' is an entry-level [[Android (operating system)|Android]]-based [[smartphone]] designed, manufactured and developed by [[Samsung Electronics]]. It was announced on January 4, 2023 and released on January 12, 2023.<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_f04_announced_sales_start_on_january_12-news-57070.php|title= Samsung Galaxy F04 announced, sales start on January 12|last=|first=|date=4 January 2023|website=GSMArena|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://news.samsung.com/in/samsung-launches-galaxy-f04-with-up-to-8gb-ram-with-ram-plus-for-fast-performance|title=Samsung Launches Galaxy F04 with up to 8GB RAM with RAM Plus for Fast Performance|last=|first=|date=4 January 2024|website= Samsung Newsroom|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.91mobiles.com/hub/samsung-galaxy-f04-launched-india-price-specs-availability/|title= Samsung Galaxy F04 with MediaTek Helio P35, up to 8GB RAM launched in India: price, specifications, availability|last=Ronil|first=Thakkar|date= 4 January 2023|website= 91 Mobiles|publisher=|access-date=|quote=|archive-date= 7 February 2023|archive-url=https://web.archive.org/web/20230207182411/https://www.91mobiles.com/hub/samsung-galaxy-f04-launched-india-price-specs-availability/|url-status= dead}}</ref><ref>{{cite web|url=https://www.smartprix.com/bytes/samsung-galaxy-f04-launched-in-india-for-7499-inr/|title= Samsung Galaxy F04 smartphone launched in India for 7499 INR|last=Shivangi|first=Agarwal|date= 4 January 2023|website=SmartPrix|publisher=|access-date= |quote=}}</ref><ref>{{cite web|url=https://www.gadgets360.com/mobiles/news/samsung-f04-price-in-india-rs-9499-specifications-features-launch-sale-date-flipkart-january-12-galaxy-3662646|title= Samsung Galaxy F04 With 6.5-Inch HD+ Display, 5,000mAh Battery Launched in India: Price, Specifications|last= Nithya|first= P Nair|date=4 January 2023|website=Gadgets360|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://indianexpress.com/article/technology/tech-news-technology/samsung-galaxy-f04-launch-8361447/|title=Samsung Galaxy F04 launched at Rs 7,499 with promise of 2 OS upgrades|last= |first= |date= 4 January 2023|website= Indian Express|publisher= |access-date=|quote=}}</ref>
+==References==
+{{Reflist}}
+==External links==
+*{{Official website|https://www.samsung.com/in/smartphones/galaxy-f/f04-launch/|Samsung Galaxy F04}}
+{{Samsung phones}}
+{{Samsung Galaxy F}}
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|F04]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with multiple rear cameras]]

@@ -1,0 +1,127 @@
+{{short description|2021 Android smartphone produced by Samsung}}
+{{use American English|date=July 2023}}
+{{Distinguish|Samsung Galaxy M32}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A32<br>Samsung Galaxy A32 5G<br /> <small>(Samsung Galaxy Jump ''(South Korea)'')</small>
+| codename = 
+| logo = Galaxy A32 Logo.svg{{!}}class=skin-invert
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung-Galaxy-A32-2021.jpg
+| image_size = 
+| alt = 
+| caption = Samsung Galaxy A32 (4G LTE)
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| colors = 
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = '''International models''':<br>'''[[4G]]''': SM-A325F, SM-A325F/DS, SM-A325M <br>'''[[5G]]''': SM-A326B, SM-A326B/DS, SM-A326BR, SM-A326BR/DS, SM-A326W,  SM-A326U<br>'''Japanese model''':<br>SCG08 ([[au (mobile phone company)|au]], 5G)
+| networks = 
+| released = '''4G''': {{Start date and age|df=yes|2021|02|25}}<ref name=":0" /><br>
+'''5G''': {{Start date and age|df=yes|2021|01|13}}
+| available = '''4G''': {{Start date and age|df=yes|2021|02|25}}<ref name=":0" /><br>
+'''5G''': {{Start date and age|df=yes|2021|01|22}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A31]]
+| successor = [[Samsung Galaxy A33 5G]]
+| related = [[Samsung Galaxy A13]]<br> [[Samsung Galaxy A22]]<br>[[Samsung Galaxy A42 5G]]<br>[[Samsung Galaxy A52]]<br>[[Samsung Galaxy A72]]
+| type = '''4G''': [[Smartphone]]<br>'''5G''': [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''4G''':<br />{{convert|158.9|mm|in|abbr=on}} H <br />{{convert|73.6|mm|in|abbr=on}} W <br />{{convert|8.4|mm|in|abbr=on}} D <br />'''5G''':<br />{{convert|164.2|mm|in|abbr=on}} H <br />{{convert|76.1|mm|in|abbr=on}} W <br />{{convert|9.1|mm|in|abbr=on}} D
+| weight = '''4G''': {{convert|184|g|oz|abbr=on}}<br>
+'''5G''': {{convert|205|g|oz|abbr=on}}
+| os = {{ubl|'''Original:''' [[Android 11]] with [[One UI#One UI 3|One UI 3.1]]<ref name=":0" />|'''Current:''' [[Android 13]] with [[One UI#One UI 5|One UI 5.1]]}}
+| soc = '''4G''': [[MediaTek]] Helio G80 (12 nm)<ref name=":0" /><br>
+'''5G''': MediaTek Dimensity 720 (7 nm)
+| cpu = Octa-core<br>'''4G''': 2x2.0 GHz [[ARM Cortex-A75|Cortex-A75]] & 6x1.8 GHz [[ARM Cortex-A55|Cortex-A55]]<ref name=":0" /><br>'''5G''': 2x2.0 GHz [[ARM Cortex-A76|Cortex-A76]] & 6x2.0 GHz Cortex-A55
+| gpu = '''4G''': [[Mali (GPU)|Mali]]-G52 MC2, 2 core 1000 MHz <ref name=":0" /><br>
+'''5G''': Mali-G57 MC3
+| modem = 
+| memory = 4, 6 or 8 GB [[Random-access memory|RAM]]<ref name=":0" />
+| storage = 64 or 128 GB<ref name=":0" />
+| memory_card = [[microSDXC]], up to 512 GB<ref name=":0" />
+| battery = 5000 [[Ampere hour|mAh]] [[Lithium polymer battery|lithium-polymer]]
+| charging = 15W Fast charging
+| input = [[USB-C]]
+| display = '''4G''': {{convert|6.4|in|mm|abbr=on}} 90 Hz [[Super AMOLED]], {{resx|1080|2400}}, 20:9 [[Aspect ratio|ratio]], ~84.9% screen-to-body ratio, ~411 ppi, 800 nits HBM, corning gorilla glass 5 <br />
+'''5G''': {{convert|6.5|in|mm|abbr=on}} [[TFT LCD]], {{resx|720|1600}}, 20:9 ratio, ~81.6% screen-to-body ratio, ~270 ppi
+| external_display = 
+| rear_camera = '''4G''':<br>'''Primary:''' Samsung ISOCELL (S5K)GW3; 64 MP, f/1.8, 25mm, FoV 82.7°, 1/1.97", 0.7&nbsp;μm, [[Phase detection autofocus|PDAF]]<br>'''[[Ultra wide angle lens|Ultrawide]]:''' Sony IMX 355 or Siliconfile SR846D; 8 MP, f/2.2, 13mm, FoV 116.3°, 1/4.0", 1.12&nbsp;μm, FF<br>'''[[Macro photography#Equipment and techniques|Macro]]:''' GalaxyCore GC5035; 5 MP, f/2.4, 1/5.0", 1.12&nbsp;μm, FF<br>'''Depth:''' GalaxyCore GC5035; 5 MP, f/2.4, 1/5.0", 1.12&nbsp;μm<ref name=":0" /><br>1080p@30fps, 720p@30fps<br>
+'''5G''':<br>'''Primary:''' Samsung ISOCELL (S5K)GM2; 48 MP, f/1.8, 25mm, FoV 82°, 1/2.0", 0.8&nbsp;μm, PDAF<br>'''Ultrawide:''' Siliconfile SR846D; 8 MP, f/2.2, 13mm, FoV 116.3°, 1/4.0", 1.12&nbsp;μm, FF<br>'''Macro:''' GalaxyCore GC5035; 5 MP, f/2.4, 25mm, 1/5.0", 1.12&nbsp;μm, FF<br>'''Depth:''' GalaxyCore GC02M1B; 2 MP, f/2.4, 1/5.0", 1.75&nbsp;μm<br>4K@30fps, 1080p@30fps, 720p@30fps
+| front_camera = '''4G''': SK Hynix Hi-2021; 20 MP, [[Aperture|f/2.2]], 25mm (wide), FoV 81.7°, 1/2.78", 1.0&nbsp;μm, FF<ref name=":0" /><br>
+'''5G''': Samsung ISOCELL S5K3L6; 13 MP, f/2.2, 25mm (wide), FoV 80.9°, 1/3.1", 1.12&nbsp;μm, FF
+| sound = Loudspeaker (mono)
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|Hotspot]]<br />[[Bluetooth#Bluetooth 5|Bluetooth 5.0]], A2DP, LE<br />A-GPS, GLONASS, BDS, GALILEO<br />NFC, FM Radio
+| water_resistance = 
+| other = 
+| sar = 
+| hac = 
+| website = 
+| references = <ref>{{Cite web|title=Samsung Galaxy A32 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a32-10753.php|access-date=2021-03-31|website=www.gsmarena.com}}</ref><ref name=":0"/>
+}}
+
+The '''Samsung Galaxy A32''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by [[Samsung Electronics]]. It serves as the successor to the [[Samsung Galaxy A31|Galaxy A31]]. The '''5G variant''' was the first to be announced on 13 January 2021,<ref name=":0">{{Cite web |last=Peter |date=2021-01-13 |title=Samsung Galaxy A32 5G unveiled: the company's cheapest 5G phone yet at €280 |url=https://www.gsmarena.com/samsung_galaxy_a32_5g_unveiled_its_cheapest_5g_phone_yet_starts_at_280-news-47198.php |access-date=2026-01-23 |website=GSMArena.com |language=en-US}}</ref> while the '''LTE variant''' was announced subsequently on 26 February 2021.<ref name=":1">{{Cite web |last=Yordan |date=2021-02-26 |title=Samsung Galaxy A32 4G is official with Helio G80 and 64MP camera |url=https://www.gsmarena.com/samsung_galaxy_a32_4g_is_official_with_helio_g80_5000_mah_battery-news-47956.php |access-date=2026-01-23 |website=GSMArena.com |language=en-US}}</ref>
+
+{{TOC limit|4}}
+
+== Specifications ==
+=== Design ===
+Both devices uses [[Gorilla Glass|Corning Gorilla]] Glass 5 to protect the display, plastic frame and plastic back.<ref name=":2">{{Cite web|last=Schmidt|first=Daniel|title=Samsung Galaxy A32 5G review: There's more than just progress in the 5G smartphone|url=https://www.notebookcheck.net/Samsung-Galaxy-A32-5G-review-There-s-more-than-just-progress-in-the-5G-smartphone.527585.0.html|access-date=2021-03-14|website=Notebookcheck|date=14 March 2021 |language=en}}</ref> They are equipped with [[GSM]], [[3G|HSPA]], [[LTE (telecommunication)|LTE]], [[Wi-Fi]] 802.11 a/b/g/n/ac dual-band, Wi-Fi Direct, [[Bluetooth]] 5.0 with A2DP and LE, [[USB-C|USB Type-C]] 2.0, and a 3.5mm [[Phone connector (audio)|headphone jack]].
+{| class="wikitable"
+!Galaxy A32 LTE
+!Galaxy A32 5G
+|-
+| colspan="2" |{{ubl|{{Color icon|#b7b9d6|}} Awesome Violet|{{Color icon|#68b8df|}} Awesome Blue|{{Color icon|#edece5|}} Awesome White|{{Color icon|#444e56|}} Awesome Black}}
+|}
+=== Hardware ===
+
+==== Display ====
+The two variants have different display specifications. The LTE variant have a FHD+ (1080 × 2400) resolution, a [[AMOLED|SuperAMOLED]] display with an Infinity-U notch, and a 90&nbsp;Hz refresh rate.<ref name=":1" /> The 5G variant has a slightly downgraded screen specification: HD+ (720 × 1600) resolution, PLS display with an Infinity-V notch, and either 60&nbsp;Hz (International) or 90 Hz (USA) refresh rate.<ref name=":0" />
+
+==== Cameras ====
+The rear camera setup for both variants features a quad-camera layout. The key differences between the variants are their main primary camera and front-facing camera.
+
+The LTE variant features a 64 MP (f/1.8) main camera and a 20 MP (f/2.2) front camera.<ref name=":1" /> The 5G variant features a 48 MP (f/1.8) main camera and a 13 MP (f/2.2) front camera.<ref name=":0" /> For both devices, they have the same 8 MP ultrawide camera, 5 MP macro, and 5 MP depth sensors.
+
+Video recording is limited to 1080p@30fps for the front camera for both variants, while the rear primary camera is limited to 1080p@30fps for the LTE variant and 4K@30fps for the 5G variant.
+
+==== Processor and memory ====
+The LTE variant uses the [[MediaTek]] Helio G80 (12&nbsp;nm) SoC with octa-core [[Central processing unit|CPU]], while the 5G variant uses the MediaTek Dimensity 720 5G (7&nbsp;nm) SoC with octa-core CPU. Both variants offer RAM configurations from 4 GB to 8 GB and storage options of either 64 GB or 128 GB, with support for [[microSD]] cards. The 5G variant uses [[Universal Flash Storage|UFS]] 2.1 for its internal storage,<ref name=":2" /> while the LTE variant uses [[MultiMediaCard|eMMC]].
+
+=== Software ===
+The phones were pre-installed with [[One UI#One UI 3|One UI 3.1]] based on [[Android 11]]. Like its predecessor, both models are eligible for two major Android OS upgrades and 4 years of security updates.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A32 LTE'''
+| rowspan="2" |[[Android 11]]<br><small>(One UI 3.1)</small>
+|[[Android 12]]<br><small>(One UI 4.1)</small><br><small>''May 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-05-06 |title=Latest Galaxy A32 update brings Android 12 and One UI 4.1 |url=https://www.sammobile.com/news/galaxy-a32-android-12-update-released/ |access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-12-05 |title=Galaxy S20 FE 5G and Galaxy A32 LTE are now getting One UI 5.0 |url=https://www.sammobile.com/news/galaxy-s20-fe-5g-a32-lte-now-getting-one-ui-5-0/ |access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-07 |title=New update brings Android 13 and One UI 5.0 to Galaxy A32 5G |url=https://www.sammobile.com/news/galaxy-a32-5g-android-13-update/ |access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |April 2025<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-04-08 |title=Samsung ends software updates for five amazing Galaxy phones |url=https://www.sammobile.com/news/samsung-stops-updates-for-galaxy-s20-a32-a52-a72/ |access-date=2026-01-23 |website=SamMobile |language=en-US |quote=In addition to the Galaxy S20, S20+, S20 Ultra, A52 5G, and A72, Samsung will stop releasing updates for the Galaxy A32. Support is ending for the S20 series after five years and after four years for the mid-range devices.}}</ref>
+|-
+|'''A32 5G'''
+|[[Android 12]]<br><small>(One UI 4.1)</small><br><small>''April 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-04-14 |title=Android 12 and One UI 4.1 update lands on the Galaxy A32 5G |url=https://www.sammobile.com/news/android-12-one-ui-4-1-update-lands-on-galaxy-a32-5g/ |access-date=2026-01-23 |website=SamMobile |language=en-US}}</ref>
+|}
+
+== Reception ==
+The device was given a positive reception, with [[Wired (magazine)|Wired]] giving it an 8/10,<ref>{{Cite magazine|title=Samsung's Galaxy A32 5G Raises the Bar for Sub-$300 Phones|url=https://www.wired.com/review/samsung-galaxy-a32-5g/|access-date=2021-07-11|magazine=Wired|date=10 July 2021|language=en-US}}</ref> and [[The Verge]] giving it a 7.5/10.<ref>{{Cite web|last=Johnson|first=Allison|date=2021-06-12|title=Samsung Galaxy A32 5G review: 5G on a budget|url=https://www.theverge.com/2021/6/12/22529760/samsung-galaxy-a32-5g-review-price-screen-specs|access-date=2021-07-11|website=The Verge|language=en}}</ref>
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A32]]
+[[Category:Samsung Galaxy A series|A32]]

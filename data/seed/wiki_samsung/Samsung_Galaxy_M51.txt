@@ -1,0 +1,103 @@
+{{short description|2020 mid-range Android smartphone from Samsung}}
+{{distinguish|Samsung Galaxy A51}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M51
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Galaxy m51 phone.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = 
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| series = [[Samsung Galaxy M series]]
+| model_number = SM-M515F/DSN
+| networks = 
+| released = {{Start date and age|2020|08|31}}
+| available = {{Start date|2020|09|11}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = 
+| successor = [[Samsung Galaxy M52 5G]]<br/>[[Samsung Galaxy M62]]
+| related = *[[Samsung Galaxy M31]]
+*[[Samsung Galaxy A51]]
+| type = [[Phablet]]
+| form_factor = 
+| dimensions = {{convert|163.9|mm|in|abbr=on}} H <br /> {{convert|76.3|mm|in|abbr=on}} W <br /> {{convert|9.5|mm|in|abbr=on}} D
+| weight = {{convert|NNN|213|oz|abbr=on}}
+| os = [[Android 10]] with [[One UI 2.1]]
+| soc = Qualcomm SDM730 Snapdragon 730G (8 nm)
+| cpu = Octa-core (2x2.2 GHz Kryo 470 Gold & 6x1.8 GHz Kryo 470 Silver)
+| gpu = Adreno 618
+| modem = 
+| memory = 6/8GB [[Random-access memory|RAM]]
+| storage = 128GB/512GB [[Read-only memory|ROM]]
+| memory_card = [[SD card]]
+| battery = 7000 mAh non-removable [[Lithium Polymer]]
+| charging = 25W Fast Charging
+| input = [[USB-C]]
+| display = 6.7 in sAMOLED Plus 1080 x 2400 pixels, 20:9 ratio (~385 ppi density)
+| external_display = 
+| rear_camera = {{ubl
+| '''Primary:''' [[Sony]] IMX 682; 64 [[Megapixel|MP]], [[f-number|f/]]1.8, 26mm (wide), 1/1.73", 0.8[[Micrometre|µm]], [[Phase detection autofocus|PDAF]]
+| '''Ultrawide:''' [[Samsung]] [[ISOCELL]] S5K3L6; 12 [[Megapixel|MP]], [[f-number|f/]]2.2, 13mm, 123˚, 1/3.0", 1.12[[Micrometre|µm]]
+| '''Macro:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], [[f-number|f/]]2.4, 1/5.0", 1.12[[Micrometre|µm]]
+| '''Depth:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], [[f-number|f/]]2.4, 1/5.0", 1.12[[Micrometre|µm]]
+| LED flash, [[Panorama]], [[High dynamic range|HDR]]
+| [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30[[Frame rate|fps]]
+}}
+| front_camera = {{ubl
+| [[Sony]] IMX 616; 32 [[Megapixel|MP]], [[f-number|f/]]2.0, 26mm (wide), 1/2.74", 0.8[[Micrometre|µm]]
+| [[High dynamic range|HDR]]
+| [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30[[Frame rate|fps]]
+}}
+| sound = 
+| connectivity = 
+| other = 
+| sar = *0.61 W/kg (head)
+*1.45 W/kg (body)
+| hac = 
+| website = {{URL|https://www.samsung.com/in/smartphones/galaxy-m51-m515fz-6gb/SM-M515FZBDINS/}}
+| references = <ref name="gsm">{{Cite web|title=Samsung Galaxy M51 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m51-10148.php|access-date=21 September 2020|website=www.gsmarena.com}}</ref>
+<ref name="Android">{{Cite web|title= Samsung Galaxy M51 announced with 7000mAh battery, priced at Rs. 24999 in India|url= https://www.androidcrunch.com/2020/09/10/samsung-galaxy-m51-announced-with-7000mah-battery-priced-at-rs-24999-in-india/|access-date=10 September 2020|website=www.androidcrunch.com|date= 10 September 2020}}</ref>
+}}
+
+The '''Samsung Galaxy M51''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured by [[Samsung Electronics]] as part of their [[Samsung Galaxy M series|M series]]. It was announced in late August 2020 and released the following month. The phone has a 6.7 in sAMOLED Plus display, a 64 MP quad-camera setup, and a 7000 mAh battery. It is primarily derived from the [[Samsung Galaxy A71]] in terms of design and specifications.
+
+== Specifications ==
+===Hardware===
+The Samsung Galaxy M51 has a Super AMOLED Plus Infinity-O Display with a 1080 × 2400 resolution, a 20:9 aspect ratio, and a pixel density of ~385 ppi. The phone comes with 128 GB of [[Read-only memory|internal storage]], as well as either 6 or 8 GB of [[Random-access memory|RAM]]. The storage can be expanded via microSD. The phone is powered by the Qualcomm SDM730 Snapdragon 730G (8&nbsp;nm) paired with the Adreno 618 [[Graphics Processing Unit|GPU]].<ref name="gsm" /><ref>{{Cite web|last=SamMobile|title=Samsung Galaxy M51|url=https://www.sammobile.com/samsung/galaxy-m51/specs/|access-date=21 September 2020|website=SamMobile|language=en-US}}</ref>
+
+==== Battery ====
+The Samsung Galaxy M51 has a non-removable [[lithium-ion]] with a 7000 mAh capacity. This is the highest battery capacity of any Samsung Galaxy phone as of September 2020, and significantly higher than most other widely available phones.<ref>{{Cite web|last=SamMobile|title=Galaxy smartphone with nearly 7,000 mAh battery incoming|url=https://www.sammobile.com/news/samsung-galaxy-smartphone-with-nearly-7000-mah-battery-incoming/|access-date=21 September 2020|website=SamMobile|date=4 July 2020 |language=en-US}}</ref>
+
+====Cameras====
+The Samsung Galaxy M51 has a quad-camera setup arranged in an “L” shape in the top left corner of the back plastic. The camera setup consists of a 64 MP wide-angle camera, capable of 4K video recording, a 12 MP ultrawide camera, a 5 MP depth camera for close-up shots, and a 5 MP depth sensor for Live Focus. A single 32 MP front-facing camera is tucked into the punch-hole in the top center of the display.<ref>{{Cite web |last=Shenoy |first= Aditya |title=Samsung Galaxy M51 Review |url=https://gadgets.ndtv.com/mobiles/reviews/samsung-galaxy-m51-review-price-in-india-7000mah-battery-2297033 |access-date=2020-09-22 |website=NDTV Gadgets 360 |date= 17 September 2020 |language=en}}</ref>
+
+===Software===
+The Samsung Galaxy M51 comes with [[Android 10]] with Samsung's signature One UI 2.1. In late 2021, Samsung announced that Samsung Galaxy M51 will receive [[Android 12]] updates based on One UI 4.1.
+
+== History ==
+The Samsung Galaxy M51 was announced on August 31, 2020. It was released the following month on September 11, 2020.
+
+== See also ==
+* [[Samsung Galaxy M series]]
+* [[Samsung Galaxy]]
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy M}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|M51]]
+[[Category:Samsung Galaxy M series|M51]]

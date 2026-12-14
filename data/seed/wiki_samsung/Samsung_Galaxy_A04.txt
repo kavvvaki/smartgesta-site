@@ -1,0 +1,157 @@
+{{Short description|2022 entry-level smartphones by Samsung Electronics}}
+{{Distinguish|Samsung Galaxy M04}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A04<br>Samsung Galaxy A04s<br>Samsung Galaxy A04e
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy A04e back side, with the copper color.jpg
+| brand = [[Samsung]]
+| alt = Galaxy A04e back
+| caption = The back of the Galaxy A04e in copper color
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Black, Green, White, Copper, Blue
+| series = [[Samsung Galaxy A series|Galaxy A]]
+| model_number = '''A04:'''  SM-A045x<br>'''A04s:''' SM-A047x<br>'''A04e:''' SM-A042x
+| networks = [[2G]] / [[3G]] / [[4G]]
+| released = '''A04:''' {{Start date and age|2022|08|24}}<br>'''A04s:''' {{Start date and age|2022|08|31}}<br>'''A04e:''' {{Start date and age|2022|10|21}}
+| available = <!--{{Start date and age|YYYY|MM|DD}}-->
+| discontinued = {{End date and age|2025|01|25}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A03]]
+| successor = [[Samsung Galaxy A05]]
+| related = [[Samsung Galaxy A14]]<br>[[Samsung Galaxy A24]]<br>[[Samsung Galaxy A34 5G]]<br>[[Samsung Galaxy A54 5G]]<br>[[Samsung Galaxy M04]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''A04:''' {{convert|164.4|mm|in|abbr=on}} H<br>{{convert|76.3|mm|in|abbr=on}} W<br>{{convert|9.1|mm|in|abbr=on}} D<br>'''A04s:''' {{convert|164.7|mm|in|abbr=on}} H<br>{{convert|76.7|mm|in|abbr=on}} W<br>{{convert|9.1|mm|in|abbr=on}} D<br>'''A04e:''' {{convert|164.2|mm|in|abbr=on}} H<br>{{convert|75.9|mm|in|abbr=on}} W<br>{{convert|9.1|mm|in|abbr=on}} D
+| weight = '''A04:''' {{convert|192|g|oz|abbr=on}}<br>'''A04s:''' {{convert|195|g|oz|abbr=on}}<br>'''A04e:'''  {{convert|188|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 12]] with [[One UI Core|One UI Core 4.1]]<br>'''Current:''' [[Android 14]] with [[One UI|One UI 6.1]]
+| soc = '''A04/A04e:''' [[MediaTek Helio]] P35 (12nm)<br>'''A04s:''' [[Exynos]] 850 (8nm)
+| cpu = '''A04/A04e:''' [[Octa-core]] (4x2.3 GHz Cortex-A53 & 4x1.8 GHz Cortex-A53)<br>'''A04s:''' Octa-core (4x2.0 GHz Cortex-A55 & 4x2.0 GHz Cortex-A55)
+| gpu = '''A04:''' [[PowerVR]] GE8320<br>'''A04s:''' [[Mali (processor)|Mali]]-G52
+| modem = 
+| memory = 3 or 4 GB [[Random Access Memory|RAM]]
+| storage = 32, 64, 128{{Nbsp}}GB eMMC 5.1
+| memory_card = [[microSDXC]]
+| sim = Single SIM ([[Nano-SIM]]) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = [[Li-Ion]] 5000 [[mAh]]
+| charging = 
+| input = {{Plainlist|
+*[[Multi-Touch]] [[Touchscreen|screen]]
+*[[USB Type-C]] 2.0
+*[[Accelerometer]]
+*[[Proximity sensor]]
+}}
+| display = {{convert|6.5|in|mm|abbr=on}}, Infinity-V Display<br>{{Resx|720|1600}} px resolution, 20:9 [[aspect ratio]] (~270 ppi density)<br>PLS LCD
+| external_display = 
+| rear_camera = {{ubl
+| '''Dual-Camera Setup'''
+| '''A04:'''
+| '''Primary:''' Hynix Hi-5021Q; 50 MP, {{F/|1.8}}, 25mm, FoV 80.8°, 1/2.55", 0.7µm, AF
+| '''Depth:''' SmartSens SC201CS; 2 MP, {{F/|2.4}}, 1/5.1", 1.75µm
+| '''A04e:'''
+| '''Primary:''' Hynix Hi-1336; 13 MP, {{F/|2.2}}, 26mm, FoV 82.1°, 1/3.1", 1.12µm, AF
+| '''Depth:''' SmartSens SC201CS; 2 MP, {{F/|2.4}}, 1/5.1", 1.75µm
+| '''Triple-Camera Setup'''
+| '''A04s:'''
+| '''Primary:''' [[Samsung]] ISOCELL S5KJN1; 50 MP, {{F/|1.8}}, 26mm, FoV 78.8°, 1/2.76", 0.64µm, PDAF
+| '''Macro:''' GalaxyCore GC02M1; 2 MP, {{F/|2.4}}, 1/5.0", 1.75µm
+| '''Depth:''' GalaxyCore GC02M1B; 2 MP, {{F/|2.4}}, 1/5.0", 1.75µm
+| '''Features:'''
+| '''All:''' LED flash, panorama, HDR
+| '''Video:'''
+| '''All:''' 1080p@30 fps
+}}
+| front_camera = {{ubl
+| Hynix Hi-556; 5 MP, {{F/|2.2}}, 27mm (wide), FoV 76.8°, 1/5.0", 1.12µm
+| '''Video:'''
+| '''All:''' 720p@30 fps
+}}
+| sound = 
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]], [[Wi-Fi hotspot|hotspot]]<br>[[Bluetooth]] 5.0, A2DP, LE
+| water_resistance = none
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a04-black-64gb-sm-a045fzkgmeb/|Galaxy A04}}
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a04-11817.php|title=Samsung Galaxy A04|last= |first= |date= 24 August 2022|website= GSMArena|publisher= |access-date=|quote=|archive-date= 24 August 2022|archive-url=https://web.archive.org/web/20220824070827/https://www.gsmarena.com/samsung_galaxy_a04-11817.php|url-status= live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a04s-11803.php|title=Samsung Galaxy A04s|last= |first= |date= 31 August 2022|website= GSMArena|publisher= |access-date=|quote=|archive-date= 23 August 2022|archive-url=https://web.archive.org/web/20220823115220/https://www.gsmarena.com/samsung_galaxy_a04s-11803.php|url-status= live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a04e-11945.php|title=Samsung Galaxy A04e|last= |first= |date= 21 October 2022|website= GSMArena|publisher= |access-date=|quote=|archive-date= 21 October 2022|archive-url=https://web.archive.org/web/20221021091929/https://www.gsmarena.com/samsung_galaxy_a04e-11945.php|url-status= live}}</ref><ref>{{cite web|url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-A04|title= Samsung Galaxy A04 Price & Specs|last= |first= |date= 24 August 2022|website= Gadgets Now|publisher= |access-date= |quote= |archive-date= 9 May 2021|archive-url=https://web.archive.org/web/20210509042813/https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-A04|url-status=live}}</ref><ref>{{cite web|url=https://gadgets360.com/samsung-galaxy-a04-price-in-india-112445|title= Samsung Galaxy A04 Specifications|last=|first=|date= 24 August 2022|website=Gadgets360|publisher=|access-date=|quote=|archive-date= 26 August 2022|archive-url=https://web.archive.org/web/20220826004426/https://gadgets360.com/samsung-galaxy-a04-price-in-india-112445|url-status=live}}</ref><ref>{{cite web|url=https://www.samsungmobilepress.com/media-assets/galaxy-a04/?tab=specs|title= Galaxy A04 - Specs|last=|first= |date= 24 August 2022|website= Samsung Mobile Press|publisher= |access-date= |quote= |archive-date=25 August 2022|archive-url=https://web.archive.org/web/20220825221320/https://www.samsungmobilepress.com/media-assets/galaxy-a04/?tab=specs|url-status= live}}</ref>
+}}
+The '''Samsung Galaxy A04''' is a series of budget [[Android (operating system)|Android]]-based [[smartphone]]s manufactured and developed by [[Samsung Electronics]]. It was announced on August 24, 2022.<ref name=":0">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a04_specs_price_sale_date-news-55511.php|title= Samsung Galaxy A04 goes official with a 6.5" screen and 50MP camera|author=Sagar|date= 24 August 2022|website=GSMArena|publisher=|access-date=|quote=|archive-date= 24 August 2022|archive-url=https://web.archive.org/web/20220824054724/https://www.gsmarena.com/samsung_galaxy_a04_specs_price_sale_date-news-55511.php|url-status= live}}</ref> There were three different models released in this series: the base Galaxy A04, the '''Galaxy A04e''', and the '''Galaxy A04s'''. A rebranded version of this device, which is known as the '''[[Samsung Galaxy M04|Galaxy M04]]''', was released on December 10, 2022.<ref>{{Cite web|last=Sagar |date=2022-12-10|title=Samsung Galaxy M04 unveiled: Helio P35 SoC and 5,000 mAh battery|url=https://www.gsmarena.com/samsung_galaxy_m04_specs_price_sale_date-news-56830.php |access-date=2026-01-07|website=GSMArena.com |language=en-US}}</ref>
+
+== Specifications ==
+
+=== Design ===
+All three devices use plastic back and frame, while the front uses glass with an unspecified protection.
+{| class="wikitable"
+!Galaxy A04e
+!Galaxy A04<br>Galaxy A04s
+|-
+|{{ubl|{{Color icon|#161824|}} Black|{{Color icon|#9a5754|}} Copper|{{Color icon|#9aa9c7|}} Light Blue|}}
+|{{ubl|{{Color icon|#edeeec|}} White|{{Color icon|#9a5754|}} Copper|{{Color icon|#3b585a|}} Green|{{Color icon|#161824|}} Black}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The phones features a 6.5-inch PLS LCD touchscreen with a resolution of 720 x 1600 (~270 ppi). It has a 60&nbsp;Hz refresh rate for the A04e and A04, while the A04s has a 90&nbsp;Hz refresh rate, a first for the overall A0x series.<ref>{{Cite web |date=2022-11-05 |title=Samsung Galaxy A04s review (Lab tests - display, battery life, charging speed, speaker) |url=https://www.gsmarena.com/samsung_galaxy_a04s-review-2499p3.php |access-date=2026-01-07 |website=GSMArena.com |language=en-US |quote=...Interestingly enough, Samsung went for a 90&nbsp;Hz display instead of 60&nbsp;Hz.}}</ref>
+
+==== Battery ====
+The phones are equipped with a 5000 mAh battery, like its predecessors. The only difference between them are the charging speeds: 15W on the A04 and A04s, and no fast charging support for the Galaxy A04e.<ref>{{Cite web |title=Galaxy A04e |url=https://www.samsungmobilepress.com/media-assets/galaxy-a04e?tab=specs |access-date=2026-01-07 |website=Samsung Mobile Press |language=en}}</ref>
+
+==== Processor and memory ====
+The Galaxy A04s use Samsung's [[Exynos]] 850 processor, while the A04e and A04 use MediaTek Helio P35.<ref>{{Cite web |title=Compare Samsung Galaxy A04 vs. Samsung Galaxy A04s vs. Samsung Galaxy A04e - GSMArena.com |url=https://www.gsmarena.com/compare.php3?idPhone1=11817&idPhone2=11803&idPhone3=11945# |access-date=2026-01-07 |website=www.gsmarena.com}}</ref> All devices come with either 3 or 4 GB of RAM, and internal storage ranging from 32 to 128 GB (all use eMMC 5.1).<ref>{{Cite web |last=Schmitt |first=Florian |date=2022-10-30 |title=Samsung Galaxy A04s smartphone review - Inexpensive phone with scarce memory |url=https://www.notebookcheck.net/Samsung-Galaxy-A04s-smartphone-review-Inexpensive-phone-with-scarce-memory.665132.0.html |access-date=2026-01-07 |website=Notebookcheck |language=en}}</ref> Internal storage can be expanded via a microSD card up to 512 GB.
+
+==== Camera ====
+The Samsung Galaxy A04 and A04e has a dual-camera setup, while the A04s has a triple-camera setup. All three devices have its camera modules arranged vertically on the left side of the rear of the phone along with the flash. The main camera is a 50 MP wide lens (for the A04 and A04s; A04e has a 13 MP main lens) and the second is a 2 MP depth sensor. An additional 2 MP macro sensor is also present for the A04s.
+
+The main camera can record video up at 1080p at 30 fps. All three devices have a single 5 MP front-facing camera in a notch.<ref name=":0" />
+
+=== Software ===
+The A04 series comes with [[One UI Core]] 4.1 over [[Android 12]]. Like other phones in the A0x series, it will receive 2 OS updates and 4 years of security updates.<ref>{{Cite web |last=Naresh |first=Sagar |date=2022-08-25 |title=Galaxy A04 is now official with 50MP dual-camera and 5,000mAh battery |url=https://www.sammobile.com/news/galaxy-a04-is-now-official-with-50mp-dual-camera-and-5000mah-battery/ |access-date=2026-01-07 |website=SamMobile |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A04'''
+| rowspan="3" | [[Android 12]]<br><small>([[One UI]] Core 4.1)</small>
+|[[Android 13]]<br><small>([[One UI]] Core 5.0)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-02-16 |title=Galaxy A04 finally gets Android 13 update and One UI 5.0 |url=https://www.sammobile.com/news/galaxy-a04-android-13-update-released/ |access-date=2026-08-02 |website=SamMobile |language=en-US}}</ref><br><small>([[One UI]] Core 5.1)</small><br><small>''June 2023''</small><ref name=":1">{{Cite web |title=Notify Update (Galaxy A04 (SM-A045F)) |url=https://doc.samsungmobile.com/SM-A045F/XID/doc.html |access-date=2026-08-02 |website=Samsung Mobile Update Documentation}}</ref>
+|[[Android 14]]<br><small>([[One UI]] 6.0)</small><br><small>''February 2024''</small><ref name=":1" /><br><small>([[One UI]] 6.1)</small><br><small>''August 2024''</small><ref name=":1" />
+| rowspan="2" |November 2026<ref>{{Cite web |last=Rathore |first=Yash |date=2026-11-03 |title=Samsung ends software support for two Galaxy phones |url=https://www.sammyfans.com/2026/11/03/samsung-ends-software-support-for-two-galaxy-phones/ |access-date=2026-12-03 |website=Sammy Fans |language=en-US}}</ref>
+|-
+|'''A04e'''
+|Android 13<br><small>([[One UI]] Core 5.0)</small><br><small>''February 2023''</small><ref name=":2">{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-04-07 |title=Galaxy A04e gets April 2023 update ahead of many high-end phones |url=https://www.sammobile.com/news/galaxy-a04e-april-2023-update/ |access-date=2026-08-02 |website=SamMobile |language=en-US |quote=Samsung launched the Galaxy A04e six months ago with Android 12-based One UI 4.1 Core onboard. The smartphone received the Android 13-based One UI 5.0 update in February 2023 and the One UI 5.1 update in late March 2023.}}</ref><br><small>([[One UI]] Core 5.1)</small><br><small>''March 2023''</small><ref name=":2" />
+|Android 14<br><small>([[One UI]] 6.0)</small><br><small>''February 2024''</small><ref name=":3">{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-02-13 |title=Galaxy A04e grabs new features with Android 14 (One UI 6.0) update |url=https://www.sammobile.com/news/galaxy-a04e-android-14-one-ui-6-0-update/ |access-date=2026-08-02 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''A04s'''
+|Android 13<br><small>([[One UI]] Core 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-29 |title=Galaxy A04s gets updated with Android 13 (One UI 5.0) |url=https://www.sammobile.com/news/galaxy-a04s-android-13-one-ui-5-0/ |access-date=2026-08-02 |website=SamMobile |language=en-US}}</ref><br><small>([[One UI]] Core 5.1)</small><br><small>''March 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-03-31 |title=Galaxy A04s gets updated with One UI 5.1, gains new features |url=https://www.sammobile.com/news/galaxy-a04s-one-ui-5-1-update-released/ |access-date=2026-08-02 |website=SamMobile |language=en-US}}</ref>
+|Android 14<br><small>([[One UI]] 6.0)</small><br><small>''February 2024''</small><ref name=":4">{{Cite web |title=Notify Update (Galaxy A04s (SM-A047F)) |url=https://doc.samsungmobile.com/SM-A047F/025309221028/mlt.html |access-date=2026-08-02 |website=Samsung Mobile Update Documentation}}</ref><br><small>([[One UI]] 6.1)</small><br><small>''September 2024''</small><ref name=":4" />
+|October 2026<ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-09 |title=Samsung ends software support for Galaxy A04s |url=https://www.sammobile.com/news/samsung-ends-software-support-galaxy-a04s/ |access-date=2026-10-09 |website=SamMobile |language=en-US}}</ref>
+|}
+
+== References ==
+{{reflist}}
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A04
+ | years  = 2022
+ | before = [[Samsung Galaxy A03]]
+ | after  = [[Samsung Galaxy A05]]
+}}
+
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A04]]
+[[Category:Samsung Galaxy A series|A04]]

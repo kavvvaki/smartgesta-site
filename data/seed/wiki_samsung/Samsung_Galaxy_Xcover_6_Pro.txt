@@ -1,0 +1,81 @@
+{{Short description|2022 Android smartphone manufactured by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Xcover 6 Pro
+| codename = 
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy XCover 6 pro.jpg
+| brand = [[Samsung]]
+| alt = XCover-6-pro-back-side
+| caption = Galaxy Xcover 6 Pro (back)
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Black
+| series = [[Samsung Galaxy Xcover series|Galaxy Xcover]]
+| model_number = SM-G736U, SM-G736U1, SM-G736B, SM-G736B/DS
+| networks = [[2G]] / [[3G]] / [[4G LTE]] / [[5G NR]]
+| released = {{Start date and age|2022|07|13}}
+| available = <!-- {{Start date and age|2022|MM|DD}}-->
+| discontinued = <!-- {{End date and age|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy Xcover Pro]]<br>[[Samsung Galaxy Xcover 5]]
+| successor = [[Samsung Galaxy Xcover 7 Pro]]
+| related = 
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|168.8|mm|in|abbr=on}} H<br>{{convert|79.9|mm|in|abbr=on}} W<br>{{convert|9.9|mm|in|abbr=on}} D
+| weight = {{convert|235|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 12]] with [[One UI]] 4.1<br>'''Current:''' [[Android 16]] with [[One UI]] 8.0
+| soc = [[Qualcomm Snapdragon]] 778G 5G (6 nm)
+| cpu = Octa-core (1x2.4 GHz Cortex-A78 & 3x2.2 GHz Cortex-A78 & 4x1.9 GHz Cortex-A55)
+| gpu = [[Adreno]] 642L
+| modem = 
+| memory = 6{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = Single SIM (Nano-SIM) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = Li-Po 4050 mAh, removable
+| charging = 15W Fast charging
+| input = *[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 3.2]]
+*[[Fingerprint scanner]] (side-mounted)
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Proximity sensor]]
+*[[Compass]]
+*[[Barometer]]
+| display = {{convert|6.6|in|mm|abbr=on}}<br>1080 x 2408 pixels, 20:9 ratio (~400 ppi density)<br>PLS LCD, 120Hz [[refresh rate]]<br>[[Gorilla Glass|Corning Gorilla Glass Victus+]]
+| external_display = None
+| rear_camera = 50 MP, f/1.8, (wide), 1/2.76", 0.64μm, PDAF<br>8 MP, f/2.2, 123˚ (ultrawide), 1/4.0", 1.12μm<br>Dual-LED flash, HDR, panorama<br>4K@30fps, 1080p@30fps
+| front_camera = 13 MP, f/2.2, (wide), 1/3.1", 1.12μm<br>1080p@30fps
+| sound = Yes
+| connectivity = USB-C (with [[Samsung DeX]]/[[DisplayPort]] support)<br>Wi-Fi 802.11 a/b/g/n/ac/mc/6e, tri-band, Wi-Fi Direct<br>Bluetooth 5.2, A2DP, LE
+| water_resistance = IP68 dust/water resistant (up to 1.5m for 35 mins)
+| other = 
+| sar = 1.03 W/kg (head)<br>1.08 W/kg (body)
+| hac = 
+| website = {{cite web|title=Galaxy XCover6 Pro {{!}} Rugged Phone for Business {{!}} Samsung Business {{!}} undefined US |url=https://www.samsung.com/us/business/mobile/phones/galaxy-xcover-pro/|website=Samsung us|language=en}}
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_xcover6_pro-11600.php|title=Samsung Galaxy Xcover 6 Pro|last=|first=|date=29 June 2022|website=GSMArena|publisher=|access-date=|quote=|archive-date=13 January 2023|archive-url=https://web.archive.org/web/20230113153305/https://www.gsmarena.com/samsung_galaxy_xcover6_pro-11600.php|url-status=live}}</ref><ref>{{cite web|url=https://www.phonearena.com/phones/Samsung-Galaxy-XCover-6-Pro_id11935|title= Samsung Galaxy XCover 6 Pro Specs|last=|first=|date=29 June 2022|website=PhoneArena|publisher=|access-date=|quote=|archive-date=13 January 2023|archive-url=https://web.archive.org/web/20230113153304/https://www.phonearena.com/phones/Samsung-Galaxy-XCover-6-Pro_id11935|url-status=live}}</ref>
+}}
+The '''Samsung Galaxy Xcover 6 Pro''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, marketed, and manufactured by [[Samsung Electronics]]. It was announced on June 29, 2022.<ref>{{cite web|url=https://news.samsung.com/global/secure-durable-and-built-for-the-modern-enterprise-meet-the-new-galaxy-xcover6-pro|title=Secure, Durable and Built For the Modern Enterprise: Meet the New Galaxy XCover6 Pro|last=|first=|date=29 June 2022|website=Samsung Newsroom|publisher=|access-date=|quote=|archive-date=13 January 2023|archive-url=https://web.archive.org/web/20230113130357/https://news.samsung.com/global/secure-durable-and-built-for-the-modern-enterprise-meet-the-new-galaxy-xcover6-pro|url-status=live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_xcover6_pro_official_with_5g_connectivity_and_removable_back_-news-54855.php|title=Samsung Galaxy XCover6 Pro official with 5G connectivity and replaceable battery|last=|first=|date=29 June 2022|website=GSMArena|publisher=|access-date=|quote=|archive-date=13 January 2023|archive-url=https://web.archive.org/web/20230113130557/https://www.gsmarena.com/samsung_galaxy_xcover6_pro_official_with_5g_connectivity_and_removable_back_-news-54855.php|url-status=live}}</ref><ref>{{cite web|url=https://www.sammobile.com/news/samsung-end-to-leaks-announces-galaxy-xcover-6-pro-officially/|title=Samsung puts an end to leaks, announces Galaxy XCover 6 Pro officially|last=Mihai|first=Matei|date=29 June 2022|website=SAMMOBILE|publisher=|access-date=|quote=|archive-date=13 January 2023|archive-url=https://web.archive.org/web/20230113131159/https://www.sammobile.com/news/samsung-end-to-leaks-announces-galaxy-xcover-6-pro-officially/|url-status=live}}</ref><ref>{{cite web|url=https://www.androidauthority.com/samsung-galaxy-xcover-6-pro-launch-3181677/|title=Samsung Galaxy XCover 6 Pro here with removable battery, four Android upgrades|last=Scott|first=Brown|date=29 June 2022|website=Android Authority|publisher=|access-date=|quote=}}</ref>
+
+The Galaxy Xcover 6 Pro was succeeded by the [[Samsung Galaxy Xcover 7 Pro|Galaxy Xcover 7 Pro]] in 2025.
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.samsung.com/us/business/mobile/phones/galaxy-xcover/galaxy-xcover6-pro-128gb-unlocked-sm-g736uzkexaa/}}
+
+{{Samsung Galaxy Xcover}}
+{{Samsung phones}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|Xcover 6 Pro]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category: Mobile phones with 4K video recording]]
+[[Category:Mobile phones with user-replaceable battery]]

@@ -1,0 +1,191 @@
+{{short description|2020 Android phablets by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Note 20 series
+| codename = Canvas, c1, c2
+| logo = Samsung Galaxy Note20 wordmark.svg{{!}}class=skin-invert
+| logo_size = 
+| image = Samsung Galaxy Note 20 front.png
+| family = [[Samsung Galaxy]]
+| alt = 
+| caption = '''Left''': Galaxy Note 20<br>'''Right''': Galaxy Note 20 Ultra
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| series = [[Samsung Galaxy Note series|Galaxy Note]]
+| model_number = '''International models:'''<br>SM-N980x (Note 20 LTE)<br>SM-N981x (Note 20 5G)<br>SM-N985x (Note 20 Ultra LTE)<br>SM-N986x (Note 20 Ultra 5G)<br>(Last letter varies by carrier and international models)<br>'''Japanese models:'''<br>SCG06 ([[Au (mobile phone company)|au]], Note 20 Ultra 5G)<br>SC-53A ([[NTT Docomo]], Note 20 Ultra 5G)
+| released = {{Start date and age|2020|08|5}}
+| available = {{Start date and age|2020|08|21}}
+| units_sold = 
+| predecessor = [[Samsung Galaxy Note 10]]
+| successor = [[Samsung Galaxy S21|Samsung Galaxy S21 Ultra]] (indirect)<br>[[Samsung Galaxy Z Fold 3]] (indirect)<br>[[Samsung Galaxy S22|Samsung Galaxy S22 Ultra]] (direct)
+| related = [[Samsung Galaxy S20]]<br>[[Samsung Galaxy Z Flip]]<br>[[Samsung Galaxy Z Fold 2]]<br>[[Samsung Galaxy S20 FE]]
+| type = [[Smartphone]]
+| form_factor = [[Form factor (mobile phones)#Slate|Slate]]
+| weight = '''Note 20:''' {{convert|192-194|g|oz|abbr=on}}<br>'''Note 20 Ultra:''' {{convert|208|g|oz|abbr=on}}
+| memory = 8 or 12{{nbsp}}GB [[LPDDR5]]-5500 [[Random-access memory|RAM]]
+| charging = Supports Fast Charging at 25W<br>Fast Qi/PMA [[wireless charging]]<br>Reverse wireless charging at 4.5W<br>USB Power Delivery 3.0
+| connectivity = [[GSM]]/[[CDMA]]/[[High Speed Packet Access|HSPA]]/[[EVDO]]/[[LTE (telecommunication)|LTE]]/[[5G]], [[WLAN]], [[List of WLAN channels|802.11 a/b/g/n/ac/ax]], dual band, [[Wi-Fi Direct]] & [[Hotspot (Wi-Fi)|Hotspot]], [[Bluetooth]] 5.0, A2DP, LE & [[aptX]], A-GPS, [[GLONASS]], [[BeiDou Navigation Satellite System|BDS]] & [[Galileo (satellite navigation)|GALILEO]], [[Near-field communication|NFC]], USB 3.2, Type-C 1.0 reversible connector, [[USB On-The-Go]]
+| gpu = '''Exynos:''' [[Mali (GPU)#Variants|Mali-G77 MP11]]<br>'''Snapdragon:''' [[Adreno#Generations|Adreno 650]]
+| storage = 128, 256 or 512{{nbsp}}GB [[Universal Flash Storage|UFS]] 3.1
+| battery = Non-removable<br>'''Note 20:''' 4300{{nbsp}}[[Ampere hour|mAh]]<br>'''Note 20 Ultra:''' 4500{{nbsp}}mAh
+| cpu = '''Exynos:'''<br>[[Multi-core processor|Octa-core]] (2x2.73 [[Hertz|GHz]] Mongoose M5 & 2x2.50 GHz [[ARM Cortex-A76|Cortex-A76]] & 4x2.0 GHz [[ARM Cortex-A55|Cortex-A55]]<br>
+'''Snapdragon:'''<br>Octa-core (1x3.09 GHz [[Kryo#Kryo 500 Series|Kryo 585]] & 3x2.42 GHz Kryo 585 & 4x1.8 GHz Kryo 585)
+| dimensions = '''Note 20:''' {{convert|161.6 × 75.2 × 8.3|mm|in|abbr=on}}<br>'''Note 20 Ultra:''' {{convert|164.8 × 77.2 × 8.1|mm|in|abbr=on}}
+| soc = '''Europe, Middle East, Asia Pacific (Except East Asia), and Brazil:''' [[Exynos#Exynos 900 series|Samsung Exynos 990]]<br>'''East Asia ([[Greater China]], South Korea, Japan), North America and Latin America (Except Brazil):''' [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 865+ (2020)|Qualcomm Snapdragon 865+]]
+| os = '''Original:''' [[Android 10]] with [[One UI 2.5]]<br>'''Final:''' [[Android 13]] with [[One UI 5.1]]
+| rear_camera = {{ubl
+|'''Note 20:'''<br>12{{nbsp}}MP, ƒ/1.8, 26&nbsp;mm, 1/1.76", 1.8&nbsp;μm (wide) + 64{{nbsp}}MP, ƒ/2.0, 1/1.72", 0.8&nbsp;μm (telephoto) + 12{{nbsp}}MP, ƒ/2.2, 13&nbsp;mm, 1/2.55", 1.4&nbsp;μm (ultrawide)
+
+Dual Pixel [[Autofocus#Phase detection|PDAF]], 3× [[optical zoom]], 30× hybrid zoom ([[optical zoom|optical]] and [[digital zoom]] combined)
+|'''Note 20 Ultra:'''<br>108{{nbsp}}MP, ƒ/1.8, 26&nbsp;mm, 0.8&nbsp;μm, 1/1.33" (wide) + 12{{nbsp}}MP, ƒ/3.0, 103&nbsp;mm, 1/3.4" (telephoto) + 12{{nbsp}}MP, ƒ/2.2, 13&nbsp;mm, 1.4&nbsp;μm, 1/2.55" (ultrawide)
+
+PDAF, Laser AF, 5× [[Zoom lens|optical zoom]]
+}}
+'''Both:'''<br>[[8K resolution|8K]]@24[[Frames per second|fps]], [[4K resolution|4K]]@30/60fps, [[1080p]]@30/60/240fps, [[720p]]@960fps, [[High-dynamic-range imaging|HDR10+]], [[stereo sound]] recording, gyro-EIS & [[Image stabilization#Optical image stabilization|OIS]], [[LED flash]], auto-[[High-dynamic-range video|HDR]], [[panorama]]
+| front_camera = 10 MP, ƒ/2.2, 26&nbsp;mm (wide), 1/3.2", 1.22&nbsp;μm<br>4K@30/60fps, 1080p@30fps<br>Dual video call, Auto-HDR
+| external_display = [[Always on Display]]
+| memory_card = '''Note 20:''' None<br>'''Note 20 Ultra:''' [[microSDXC]], expandable up to 1 TB
+| sim = [[nanoSIM]], [[eSIM]]<br>Single SIM or Hybrid Dual SIM in dual stand-by
+| display = {{ubl
+|'''Note 20:'''<br>{{convert|6.7|in|mm|0|abbr=on}} Super [[AMOLED]] Plus capacitive touchscreen, {{resx|2400|1080}} [[1080p]] (2.5 MP), (393 [[Pixel density|ppi]]), 60{{nbsp}}Hz [[refresh rate]],<br>[[Gorilla Glass]] 5
+|'''Note 20 Ultra:'''<br>{{convert|6.9|in|mm|0|abbr=on}} Dynamic AMOLED 2X capacitive touchscreen,<br>{{resx|3088|1440}} [[1440p]], (495 ppi), 120{{nbsp}}Hz refresh rate on 1080p resolution,<br>Gorilla Glass Victus
+}}
+'''Both:''' 16M colours, [[HDR10+]]
+| sound = 32-bit/384kHz [[stereo speakers]] tuned by [[AKG (company)|AKG]]
+| website = {{URL|https://www.samsung.com/global/galaxy/galaxy-note20/}}
+| input = *[[Stylus (computing)|S Pen]]
+*[[Biometrics|Fingerprint sensor]] (under display, ultrasonic)
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Proximity sensor]]
+*[[Compass]]
+*[[Barometer]]
+*[[ANT+]]
+*[[Samsung DeX]]
+*[[Bixby (virtual assistant)|Bixby]]
+| networks = [[2G]], [[3G]], [[4G]], [[4G LTE]], [[5G]]
+| references = <ref>{{Cite web|title=Specs {{!}} Galaxy Note 20 5G & Note 20 Ultra 5G {{!}} Samsung US|url=https://www.samsung.com/us/smartphones/galaxy-note20-5g/specs/|website=Samsung US|access-date=2020-08-20|archive-date=2022-09-08|archive-url=https://web.archive.org/web/20220908095507/https://www.samsung.com/us/smartphones/galaxy-note20-5g/specs/|url-status=live}}</ref>
+| series_label = 
+| other = [[Samsung Galaxy S20]]
+| water_resistance = IP68, up to {{convert|1.5|m|ft|abbr=on}} for 30 minutes
+| discontinued = {{End date and age|2021|12}}<ref>{{cite web|url=https://9to5google.com/2021/11/25/galaxy-note-20-production-ends-dead/|title=Galaxy Note is dead; Samsung reportedly ending production on Note 20, no plans for 2022 model|website=[[9to5Google]]|last=Schoon|first=Ben|date=November 25, 2021|access-date=November 29, 2021|archive-date=March 26, 2023|archive-url=https://web.archive.org/web/20230326063531/https://9to5google.com/2021/11/25/galaxy-note-20-production-ends-dead/|url-status=live}}</ref>
+}}
+The '''Samsung Galaxy Note 20''' (stylized and marketed as '''Samsung Galaxy Note20''' and '''Galaxy Note20 Ultra''') is a series of [[Android (operating system)|Android]]-based [[smartphone]]s developed, produced, and marketed by [[Samsung Electronics]] as part of their [[Samsung Galaxy Note series|Galaxy Note series]], succeeding the [[Samsung Galaxy Note 10|Galaxy Note 10]] series.{{efn|<ref>{{Cite web|last=Bohn|first=Dieter|date=2020-08-05|title=The Galaxy Note 20 Ultra is Samsung's new spec king|url=https://www.theverge.com/2020/8/5/21353196/samsung-galaxy-note-20-ultra-price-release-date-camera-stylus-specs|access-date=2020-08-05|website=The Verge|language=en|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805153830/https://www.theverge.com/2020/8/5/21353196/samsung-galaxy-note-20-ultra-price-release-date-camera-stylus-specs|url-status=live}}</ref><ref>{{Cite web|last1=Michael|last2=ronico|last3=August 2020|first3=Philip Michaels 05|title=Samsung Galaxy Note 20: Release date, price, specs and preorders|url=https://www.tomsguide.com/news/samsung-galaxy-note-20-release-date-price-specs-and-last-minute-leaks|access-date=2020-08-05|website=Tom's Guide|language=en|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805024623/https://www.tomsguide.com/news/samsung-galaxy-note-20-release-date-price-specs-and-last-minute-leaks|url-status=live}}</ref><ref>{{Cite web|last1=Swider|first1=Matt|last2=August 2020|first2=James Peckham 05|title=Samsung Galaxy Note 20 launch: the Unpacked 2020 event as it happened|url=https://www.techradar.com/news/samsung-galaxy-note-20-launch-live-blog|access-date=2020-08-05|website=TechRadar|language=en}}</ref><ref>{{Cite web|author1=Peter |title=Samsung Galaxy Note20 and Note20 Ultra unveiled with upgraded screens, S Pen and cameras|url=https://www.gsmarena.com/galaxy_note20_and_note20_ultra_unveiled_with_upgraded_screens_s_pens_and_cameras-news-44598.php|access-date=2020-08-05|website=GSMArena.com|language=en-US|archive-date=2020-08-07|archive-url=https://web.archive.org/web/20200807062721/https://www.gsmarena.com/galaxy_note20_and_note20_ultra_unveiled_with_upgraded_screens_s_pens_and_cameras-news-44598.php|url-status=live}}</ref>}} The devices were announced on 5 August 2020 alongside the [[Samsung Galaxy Z Fold 2|Galaxy Z Fold 2]], [[Samsung Galaxy Watch 3|Galaxy Watch 3]], [[Samsung Galaxy Buds Live|Galaxy Buds Live]] and [[Samsung Galaxy Tab S7|Galaxy Tab S7]] during Samsung's Unpacked Event.{{efn|<ref>{{Cite web|last=Grunin|first=Lori|title=Samsung Unpacked: Galaxy Z Fold 2, Note 20, Tab S7 and more announced at the event|url=https://www.cnet.com/news/samsung-unpacked-galaxy-z-fold-2-note-20-tab-s7-and-more-announced-at-the-event/|access-date=2020-08-05|website=CNET|language=en|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805184529/https://www.cnet.com/news/samsung-unpacked-galaxy-z-fold-2-note-20-tab-s7-and-more-announced-at-the-event/|url-status=live}}</ref><ref>{{Cite web|author=Rishi Iyengar|title=Samsung unveils the Galaxy Note 20 and its latest foldable phone|url=https://www.cnn.com/2020/08/05/tech/samsung-galaxy-event-live/index.html|access-date=2020-08-05|website=CNN|date=5 August 2020|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805153320/https://www.cnn.com/2020/08/05/tech/samsung-galaxy-event-live/index.html|url-status=live}}</ref><ref>{{Cite web|last=Haselton|first=Todd|date=2020-08-05|title=Samsung announces Galaxy Note 20 phones, its best shot at the new iPhones coming this fall|url=https://www.cnbc.com/2020/08/05/samsung-galaxy-note-20-announced-price-release-date.html|access-date=2020-08-05|website=CNBC|language=en|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805140903/https://www.cnbc.com/2020/08/05/samsung-galaxy-note-20-announced-price-release-date.html|url-status=live}}</ref><ref>{{Cite web|url=https://arstechnica.com/gadgets/2020/08/samsung-makes-the-1300-galaxy-note-20-ultra-official/|title=Samsung makes the $1,300 Galaxy Note 20 Ultra official|work=[[Ars Technica]]|last=Amadeo|first=Ron|date=2020-08-05|access-date=2020-08-05|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805185911/https://arstechnica.com/gadgets/2020/08/samsung-makes-the-1300-galaxy-note-20-ultra-official/|url-status=live}}</ref>}}
+
+The Galaxy Note 20 was the final model in the Galaxy Note series, with Samsung beginning to integrate the functionality from the Note series into its Z series and S series "Ultra" models starting in 2021. While the [[Samsung Galaxy S21|S21 Ultra]] and Z Fold series support S-Pen input, the S-Pen is not included in packaging since there's no dedicated slot to put the pen inside, making the S-Pen available as an optional accessory for these devices. Beginning with the [[Samsung Galaxy S22|S22 Ultra]], Samsung re-introduced the S-Pen and the dedicated slot only for its S Ultra models. Note 20 devices were unveiled virtually at Samsung's newsroom in Suwon, South Korea. At the event, Samsung announced that the smartphones include support for 5G connectivity, which allows for higher-bandwidth and lower-latency mobile connections where 5G network coverage is available. The Note 20's S-Pen has up to 4× better latency than that of previous generations. Mystic Green, Mystic Bronze, and Mystic Grey are colour options for the Note 20; Mystic Bronze, Mystic Black and Mystic White are colour options for the Note 20 Ultra. Unlike its predecessor, the Note 20 range does not feature a "+" model.<ref>{{Cite web|title=[Infographic] Spec Comparison: the Galaxy Note20 Ultra vs. the Galaxy Note10+|url=https://news.samsung.com/global/infographic-spec-comparison-the-galaxy-note20-ultra-vs-the-galaxy-note10-plus|access-date=2020-08-06|website=news.samsung.com|language=en|archive-date=2022-05-02|archive-url=https://web.archive.org/web/20220502104627/https://news.samsung.com/global/infographic-spec-comparison-the-galaxy-note20-ultra-vs-the-galaxy-note10-plus|url-status=live}}</ref><ref>{{Cite web|last=Dolcourt|first=Jessica|title=Samsung Galaxy Note 20 and 20 Ultra come with one genuinely surprising change|url=https://www.cnet.com/news/galaxy-note-20-note-20-ultra-surprising-change-samsung-unpacked-announcement/|access-date=2020-08-06|website=CNET|language=en}}</ref>
+
+The Galaxy Note 20 series also include a number of new software features, which include performance optimization for mobile gaming, wireless sync with desktop and laptop PCs, and improved DeX features for remotely connected to compatible devices.{{efn|<ref name="Android Authority specs">{{Cite web|date=2020-08-05|title=Samsung Galaxy Note 20 and Note 20 Ultra specs: You give a little, get a little|url=https://www.androidauthority.com/samsung-galaxy-note-20-specs-1118928/|access-date=2020-08-06|website=Android Authority|language=en-US|archive-date=2020-05-14|archive-url=https://web.archive.org/web/20200514090208/https://www.androidauthority.com/samsung-galaxy-note-20-specs-1118928/|url-status=live}}</ref><ref>{{Cite web|title=Samsung Unpacked: Galaxy Z Fold 2, Note 20, Tab S7 and more announced at the event|url=https://www.cnet.com/news/samsung-unpacked-galaxy-z-fold-2-note-20-tab-s7-and-more-announced-at-the-event/|access-date=2020-08-05|author=Grunin|first=Lori|work=CNET|language=en|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805184529/https://www.cnet.com/news/samsung-unpacked-galaxy-z-fold-2-note-20-tab-s7-and-more-announced-at-the-event/|url-status=live}}</ref><ref>{{Cite web|title=Watch Samsung unveil its latest flagship device|url=https://www.cnn.com/2020/08/05/tech/samsung-galaxy-event-live/index.html|access-date=2020-08-05|author=Iyengar|first=Rishi|work=CNN|date=5 August 2020 |archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805153320/https://www.cnn.com/2020/08/05/tech/samsung-galaxy-event-live/index.html|url-status=live}}</ref><ref>{{Cite web|title=Samsung announces Galaxy Note 20 phones, its best shot at the new iPhones coming this fall|url=https://www.cnbc.com/2020/08/05/samsung-galaxy-note-20-announced-price-release-date.html|access-date=2020-08-05|author=Haselton|date=2020-08-05|first=Todd|work=CNBC|language=en|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805140903/https://www.cnbc.com/2020/08/05/samsung-galaxy-note-20-announced-price-release-date.html|url-status=live}}</ref><ref>{{Cite web|title=Samsung makes the $1,300 Galaxy Note 20 Ultra official|url=https://arstechnica.com/gadgets/2020/08/samsung-makes-the-1300-galaxy-note-20-ultra-official/|access-date=2020-08-05|author=Amadeo|date=2020-08-05|first=Ron|work=[[Ars Technica]]|archive-date=2020-08-05|archive-url=https://web.archive.org/web/20200805185911/https://arstechnica.com/gadgets/2020/08/samsung-makes-the-1300-galaxy-note-20-ultra-official/|url-status=live}}</ref>}}
+
+== Design ==
+The Galaxy Note 20 series maintains a similar design with the [[Samsung Galaxy Note 10|Galaxy Note 10]] and [[Samsung Galaxy S20|Galaxy S20]], with an Infinity-O display (first introduced on the Galaxy S10) containing a circular punch hole in the top center for the frontal selfie camera. The rear camera array is located in the corner with a rectangular protrusion like the Galaxy S20, housing three cameras.
+
+Unlike their predecessors, the Note 20 Ultra is the first Samsung phone that uses stainless steel as the frame material, while the regular Note 20 sticks to the more classic anodized aluminum. The Note 20 uses [[Gorilla Glass]] 5 for the screen; the back panel is reinforced [[polycarbonate]], which has not been seen on a Note series phone since the [[Samsung Galaxy Note 4|Note 4]], [[Samsung Galaxy Note Edge|Note Edge]] with the exception of the [[Note 10 Lite]]. It is also the only Galaxy Note lineup to fully omit a 3.5mm headphone jack. The Note 20 Ultra has Gorilla Glass Victus for the screen.<ref>{{Cite web|last=Sohail|first=Omar|date=2020-08-04|title=Galaxy Note 20 Ultra Is the First Smartphone in the World to Ship With Gorilla Glass Victus on the front AND the back panel.|url=https://wccftech.com/galaxy-note-20-ultra-first-smartphone-with-gorilla-glass-victus/|access-date=2020-08-06|website=wccftech|language=en-US|archive-date=2020-08-07|archive-url=https://web.archive.org/web/20200807210130/https://wccftech.com/galaxy-note-20-ultra-first-smartphone-with-gorilla-glass-victus/|url-status=live}}</ref> Global color options are, Mystic Bronze, Mystic Grey, Mystic Green, Mystic Black and Mystic White. Moreover, the Mystic Green, Mystic Bronze and Mystic Grey color options on the Note 20, have a matte finish, whereas, only the Mystic Bronze on the Note 20 Ultra, has a matte finish. Mystic Bronze is available on both models, whereas Mystic Grey and Mystic Green, are limited to the Note 20; Mystic Black and Mystic Crush White are limited to the Note 20 Ultra. For the Note 20, Aura Red is exclusive to [[SK Telecom]] with 256&nbsp;GB of storage, replacing Mystic Green in South Korea; Prism Blue was sold in India.
+
+== Specifications ==
+=== Hardware ===
+==== Chipsets ====
+The Galaxy Note 20 line comprises two models with various hardware specifications; international models of the Note 20 utilize the [[Exynos]] 990 [[System on a chip|system-on-chip]], while the United States, Korean and Chinese models utilize the Qualcomm [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 865 and 865+ (2020)|Snapdragon 865+]]. Both of the SoCs are based on a [[7 nm process|7 nm+]] processing technology node. The Exynos chipset comes with the [[Mali (GPU)#Variants|Mali-G77 MP11]] GPU, whereas the Snapdragon chipset comes with the [[Adreno]] 650 GPU.
+
+==== Display ====
+The Galaxy Note 20 does not feature a curved display like the one found on the Note 20 Ultra. The Note 20 and Note 20 Ultra feature a 6.7-inch [[1080p]] and 6.9-inch [[1440p]] display, respectively. Both use an [[AMOLED]] with [[HDR10+]] support and "dynamic tone mapping" technology, marketed as Super AMOLED Plus for the Note 20 and Dynamic AMOLED 2X for the Note 20 Ultra. The Note 20 has a fixed 60 [[Hertz|Hz]] [[refresh rate]], however, the Note 20 Ultra offers a variable 120&nbsp;Hz refresh rate. The settings have two options, 60&nbsp;Hz and Adaptive, the latter of which uses a [[variable refresh rate]] that can adjust based on the content being displayed,<ref>{{cite web |last1=Siddiqui |first1=Aamir |title=The Galaxy Note 20 Ultra is the first phone with Samsung's new VRR OLED display |url=https://www.xda-developers.com/samsung-galaxy-note-20-ultra-first-phone-new-vrr-variable-refresh-rate-oled-display/ |website=xda-developers |access-date=12 August 2020 |date=12 August 2020 |archive-date=12 August 2020 |archive-url=https://web.archive.org/web/20200812200558/https://www.xda-developers.com/samsung-galaxy-note-20-ultra-first-phone-new-vrr-variable-refresh-rate-oled-display/ |url-status=live }}</ref> enabled by a more energy efficient LTPO backplane. Unlike the S20 series, the display will remain at 120&nbsp;Hz regardless of the device's battery level, and can handle slightly higher temperatures before switching to 60&nbsp;Hz.<ref>{{Cite web|url=https://www.sammobile.com/news/galaxy-note-20-ultra-120hz-better-than-s20-series/|title=The Galaxy Note 20 Ultra does 120&nbsp;Hz a lot better than the S20 series|website=SamMobile|date=18 August 2020|access-date=18 August 2020|archive-date=20 April 2021|archive-url=https://web.archive.org/web/20210420051304/https://www.sammobile.com/news/galaxy-note-20-ultra-120hz-better-than-s20-series/|url-status=live}}</ref> Adaptive mode is limited to a [[FHD]] resolution, requiring users to switch to 60&nbsp;Hz mode to enable [[1440p|QHD]] resolution. Both models utilize an ultrasonic in-screen [[Fingerprint scanner|fingerprint sensor]].<ref name="Android Authority specs" />
+
+==== Storage ====
+The base amount of [[Random-access memory|RAM]] is 8&nbsp;GB, paired with 128 or 256&nbsp;GB of internal storage standard. The Note 20 Ultra has 12&nbsp;GB RAM and 512&nbsp;GB UFS options, and has up to 1&nbsp;TB of expandable storage via the [[SD card|microSD]] card slot.
+
+==== Batteries ====
+The Note 20 and Note 20 Ultra use non-removable [[Lithium-polymer battery|Li-Ion]] batteries, rated at 4300 mAh and 4500 mAh respectively.<ref name="Android Authority specs" />
+
+[[Qi (standard)|Qi]] [[inductive charging]] is supported as well as the ability to charge other Qi-compatible device from the Note 20's own battery power, which is branded as "''Samsung PowerShare''"; wired charging is supported over USB-C at up to 25 W.
+
+==== Connectivity ====
+The two come with [[5G]] standard connectivity, though some regions may have special [[LTE (telecommunications)|LTE]] or sub-6&nbsp;GHz only variants, and both omit the [[audio jack]].<ref name="Android Authority specs" />
+
+It has [[Near-field communication|NFC]], [[eSIM]], and [[Ultra-wideband]] technology.<ref>{{cite web |last1=Mehrotra |first1=Pranob |title=The Samsung Galaxy Note 20 Ultra features NFC, eSIM, and UWB tech in a single NXP chip |url=https://www.xda-developers.com/tsamsung-galaxy-note-20-ultra-features-nfc-esim-uwb-tech-single-nxp-chip/ |website=xda-developers |access-date=12 August 2020 |date=12 August 2020 |archive-date=12 August 2020 |archive-url=https://web.archive.org/web/20200812165807/https://www.xda-developers.com/tsamsung-galaxy-note-20-ultra-features-nfc-esim-uwb-tech-single-nxp-chip/ |url-status=live }}</ref>
+
+On April 14, 2021, the Galaxy Note 20 Ultra 5G T-Mobile updated software to support eSIM and dual SIM (DSDS). Other carriers still do not enable the two features even though the Galaxy Note20 Ultra already supports eSIM out of the box.<ref>{{Cite web|title=Samsung Galaxy Note 20 Ultra update support Dual SIM dual standby (DSDS) eSIM|url=https://samfw.com/blog/samsung-galaxy-note-20-ultra-update-support-dual-sim-dual-standby-dsds-esim|access-date=2021-04-19|website=Samsung Galaxy Note 20 Ultra update support Dual SIM dual standby (DSDS) eSIM|language=en|archive-date=2021-11-26|archive-url=https://web.archive.org/web/20211126100735/https://samfw.com/blog/samsung-galaxy-note-20-ultra-update-support-dual-sim-dual-standby-dsds-esim|url-status=live}}</ref>
+
+==== Cameras ====
+[[File:Samsung Galaxy Note 20 Ultra Mystic Bronze.jpg|thumb|left|Back of Note 20 Ultra Mystic Bronze]]
+The Note 20 features similar camera specifications to that of the [[Samsung Galaxy S20]], which include a 12 [[Megapixel|MP]] wide sensor with {{f/}}1.8 aperture, a 64 MP [[telephoto]] sensor with {{f/}}2.0 aperture, and a 12 MP ''ultrawide'' sensor with 12&nbsp;mm [[35mm equivalent|equivalent]] focal length. The telephoto camera supports 3× hybrid [[optical zoom]] and 10× [[digital zoom]], which combined enables 30× hybrid zoom.<ref name="CNET camera">{{Cite web|url=https://www.cnet.com/news/galaxy-note-20-ultra-camera-what-do-the-three-lenses-do/|title=Galaxy Note 20 Ultra camera: What do the three lenses do?|work=[[CNET]]|last=Hoyle|first=Andrew|date=12 August 2020|access-date=20 August 2020}}</ref>
+
+The Note 20 Ultra has a more advanced camera setup than its counterpart, including a 108 MP wide sensor, a 12 MP "periscope" telephoto sensor, and a 12 MP ultrawide sensor. The telephoto camera has a focal length of 120&nbsp;mm ([[35mm equivalent]]), which equals 5× optical zoom, and allows for 50× hybrid zoom (assisted by [[digital zoom]]). Laser autofocus is used in favor of the S20 Ultra's [[time-of-flight camera]].<ref name="CNET camera" />
+
+The Note 20's telephoto sensor and the Note 20 Ultra's wide sensor use [[Bayer filter|pixel binning]] to output higher quality images at a standard resolution, with the wide-angle sensor using Nonacell technology which groups 3x3 pixels to capture more light.<ref>{{Cite news|url=https://news.samsung.com/global/samsungs-108mp-isocell-bright-hm1-delivers-brighter-ultra-high-res-images-with-industry-first-nonacell-technology|title=Samsung's 108Mp ISOCELL Bright HM1 Delivers Brighter Ultra-High-Res Images with Industry-First Nonacell Technology|website=Samsung Newsroom|date=12 February 2020|access-date=12 February 2020|archive-date=12 February 2020|archive-url=https://web.archive.org/web/20200212202643/https://news.samsung.com/global/samsungs-108mp-isocell-bright-hm1-delivers-brighter-ultra-high-res-images-with-industry-first-nonacell-technology|url-status=live}}</ref>
+
+The front camera uses a 10 MP sensor, and can record 4K video.
+
+Single Take, introduced on the S20 series, allows users to capture photos or videos simultaneously with different sensors automatically. Both models can record 8K video at 24fps. On the Note 20, this is enabled by the 64 MP telephoto sensor, whereas the Note 20 Ultra's 108 MP wide sensor natively supports 8K video.
+
+==== S Pen ====
+The S Pen has better latency at 26ms on the Note 20 and 9ms on the Note 20 Ultra, reduced from 42ms on the Note 10 and Note 10+. Additionally, it gains five new Air gestures that work across the UI by utilizing the accelerometers and gyroscope, as well as 'AI-based point prediction'. Battery life has also been improved from 10 hours to 24 hours.<ref>{{Cite web|url=https://www.androidpolice.com/2020/08/05/whats-new-with-the-galaxy-note20s-s-pen/|title=What's new with the Galaxy Note20's S Pen?|website=Android Police|last=Hager|first=Ryne|date=2020-08-05|access-date=2020-08-06|archive-date=2020-08-30|archive-url=https://web.archive.org/web/20200830163020/https://www.androidpolice.com/2020/08/05/whats-new-with-the-galaxy-note20s-s-pen/|url-status=live}}</ref>
+
+==== Accessories ====
+Earbuds are included in some countries such as in Europe, the Middle East, Asia and Africa, but are not bundled in others such as the US.<ref>{{cite web |last1=Gao |first1=Richard |title=Samsung cheaped out on shipping the Note20 with earbuds in the US, but you can still get a pair |url=https://www.androidpolice.com/2020/08/14/samsung-cheaped-out-on-shipping-the-note20-with-earbuds-in-the-us-but-you-can-still-get-a-pair/ |website=Android Police |access-date=16 August 2020 |date=14 August 2020 |archive-date=20 August 2020 |archive-url=https://web.archive.org/web/20200820163219/https://www.androidpolice.com/2020/08/14/samsung-cheaped-out-on-shipping-the-note20-with-earbuds-in-the-us-but-you-can-still-get-a-pair/ |url-status=live }}</ref>
+
+=== Software ===
+{{See also|Android (operating system)}}
+The devices were shipped with [[Android 10]] and [[One UI]] 2.5.<ref>{{Cite web|last=SamMobile|title=Everything about One UI version 2.5|url=https://www.sammobile.com/samsung/one-ui-2-5/|access-date=2020-07-11|website=SamMobile|language=en-US|archive-date=2020-06-12|archive-url=https://web.archive.org/web/20200612062602/https://www.sammobile.com/samsung/one-ui-2-5/|url-status=live}}</ref> They receive 3 years of Android OS upgrades and 4 years of security updates.<ref>{{Cite web|title=Samsung Raises the Bar for Mobile Experience Innovation Committing to Three Generations of Android OS Upgrades|url=https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|date=6 December 2020|accessdate=23 May 2021|website=news.samsung.com|language=en|archive-date=1 May 2022|archive-url=https://web.archive.org/web/20220501221909/https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|url-status=live}}</ref> A beta test for [[Android 11]] was released later on in the year. Android 11 with One UI 3.0 was sent OTA (over-the-air) to the majority of Note 20 and Note 20 Ultra devices by January 2021. Both the Note 20 and Note 20 Ultra received the Android 12 update with One UI 4.0 by January 2022.<ref>{{Cite web|author1=Vlad |title=One UI 4 beta with Android 12 expands to the Galaxy Note20 and Note20 Ultra|url=https://www.gsmarena.com/one_ui_4_beta_with_android_12_expands_to_the_galaxy_note20_and_note20_ultra_-news-51771.php|access-date=2021-11-16|website=GSMArena.com|language=en-US|archive-date=2021-11-30|archive-url=https://web.archive.org/web/20211130191826/https://www.gsmarena.com/one_ui_4_beta_with_android_12_expands_to_the_galaxy_note20_and_note20_ultra_-news-51771.php|url-status=live}}</ref><ref>{{Cite web|last=SamMobile|title=[List] Galaxy devices that will be eligible for One UI 4.0 (Android 12) update|url=https://www.sammobile.com/news/list-galaxy-devices-eligible-for-one-ui-4-0-android-12-update/|access-date=2021-11-16|website=SamMobile|date=15 November 2021|language=en-US|archive-date=2021-05-22|archive-url=https://web.archive.org/web/20210522104710/https://www.sammobile.com/news/list-galaxy-devices-eligible-for-one-ui-4-0-android-12-update/|url-status=live}}</ref> {{As of|2024|05}}, the Note 20 and Note 20 Ultra received their last major upgrade, [[One UI#One UI 5|One UI 5.1]], based on [[Android 13]];<ref>{{Cite web |last1=SamMobile |last2=Mishra |first2=Abhijeet |date=2022-12-20 |title=With Android 13, Samsung's last Galaxy Note is on life support |url=https://www.sammobile.com/news/galaxy-note-20-last-big-os-upgrade-android-13/ |access-date=2023-12-18 |website=SamMobile |language=en-US |archive-date=2023-12-18 |archive-url=https://web.archive.org/web/20231218162737/https://www.sammobile.com/news/galaxy-note-20-last-big-os-upgrade-android-13/ |url-status=live }}</ref> [[Android 14]] with [[One UI#One UI 6|One UI 6]] and later versions of Android and One UI can be installed via custom mods. Samsung would later gradually extend support for the [[Samsung Galaxy S20|Galaxy S20]] and Note 20 for a 5th year in 2024, moving from monthly to quarterly.<ref>{{cite web |url=https://www.sammobile.com/news/galaxy-note-20-dropped-from-monthly-security-patches/ |title=Galaxy Note 20 got dropped from monthly security patches |website=SamMobile |date=4 September 2024 |accessdate=14 October 2024}}</ref>
+
+On September 9, 2025, support for the Galaxy Note 20 series ceased, with Android 13 and One UI 5.1 being the final OS update and the August 2025 security patch level as the final security update.<ref name="N20end">{{Cite news |last=Mishra |first=Abhijeet |date=3 September 2025 |title=It's well and truly over for Samsung's iconic Galaxy Note lineup |url=https://www.sammobile.com/news/samsung-galaxy-note-20-ultra-no-more-updates/ |access-date=12 February 2026 |work=SamMobile}}</ref>
+
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="3" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+|-
+|'''Note 20''' <br> '''Note 20 Ultra'''
+|[[Android 10]]<br><small>(One UI 2.5)</small>
+|[[Android 11]]<br><small>(One UI 3.0)</small><br><small>''December 2020''</small><ref>{{Cite news |last=Chedalla |first=Teja |date=29 December 2020 |title=Samsung Rolls Out One UI 3.0 Update For Galaxy Note 20 Series Globally |url=https://www.androidheadlines.com/2020/12/samsung-galaxy-note-20-one-ui-3.0-update-software-android.html |access-date=12 September 2026 |work=Android Headlines}}</ref><br><small>(One UI 3.1)</small><br><small>''February 2021''</small><ref>{{Cite web |last=Vyas |first=Kishan |date=18 February 2021 |title=Samsung's One UI 3.1 update brings select Galaxy S21 features to older Samsung phones |url=https://www.xda-developers.com/samsung-one-ui-3-1-update-galaxy-s21-features-older-smartphones/ |access-date=1 June 2026 |website=XDA |language=en}}</ref>
+|[[Android 12]]<br><small>(One UI 4.0)</small><br><small>''December 2021''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=28 December 2021 |title=BREAKING: Galaxy S20 and Note 20 series get official Android 12 and One UI 4.0 update! |url=https://www.sammobile.com/news/galaxy-s20-note-20-series-official-android-12-one-ui-4-0-update-is-out/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 4.1)</small><br><small>''March 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=22 March 2022 |title=One UI 4.1 update rolling out to Galaxy Note 20, Galaxy S20, Galaxy Z Fold 2 in Korea |url=https://www.sammobile.com/news/galaxy-note-20-ultra-one-ui-4-1-update-released/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=7 November 2022 |title=Stable Galaxy S20 Android 13 One UI 5.0 update also rolling out! |url=https://www.sammobile.com/news/stable-galaxy-s20-android-13-one-ui-5-0-update-rolling-out/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=13 February 2023 |title=One UI 5.1 update out for the Galaxy S20 series! |url=https://www.sammobile.com/news/galaxy-s20-series-one-ui-5-1-update/ |access-date=1 June 2026 |website=SamMobile |language=en-US}}</ref>
+|September 2025<ref name="N20end" />
+|}
+
+==== Xbox Game Pass ====
+Samsung partnered with [[Xbox]] to offer Xbox games on the Note 20. In certain markets{{Vague|date=October 2020}}, the Galaxy Note 20 has been offered with three months of free Xbox game pass along with an Xbox game pad; Xbox games will be playable from the phone to the TV.<ref>{{Cite web|last=Petrov|first=Daniel|title=Samsung bringing its game to the Galaxy Note 20, the XBOX Pass game|url=https://www.phonearena.com/news/samsung-galaxy-note-20-free-xbox-pass_id126341|access-date=2020-08-05|website=Phone Arena|date=3 August 2020|language=en-US|archive-date=2020-08-04|archive-url=https://web.archive.org/web/20200804205709/https://www.phonearena.com/news/samsung-galaxy-note-20-free-xbox-pass_id126341|url-status=live}}</ref> More than 90 Xbox games are playable on the Note 20.<ref>{{Cite web|last=SamMobile|title=Galaxy Note 20 Ultra to get Xbox Game Pass via Microsoft Project xCloud|url=https://www.sammobile.com/news/galaxy-note-20-ultra-microsoft-xbox-game-pass-project-xcloud/|access-date=2020-08-05|website=SamMobile|date=22 July 2020|language=en-US|archive-date=2020-09-08|archive-url=https://web.archive.org/web/20200908231205/https://www.sammobile.com/news/galaxy-note-20-ultra-microsoft-xbox-game-pass-project-xcloud/|url-status=live}}</ref>
+
+== Reception ==
+The Note 20 received mixed reviews. Reviews from various technology websites, such as [[TechRadar]] and [[The Verge]], praised the Note 20 series for its redesigned S-Pen and camera performance. However, the baseline Note 20 was criticized for its lower quality display and plastic back panel despite the high starting price point.<ref name=":0" /><ref>{{Cite web|date=2020-08-08|title=Samsung Galaxy Note 20: Is it okay to sell a $1,000 plastic phone?|url=https://www.androidauthority.com/samsung-galaxy-note-20-glasstic-plastic-1144317/|access-date=2020-08-13|website=Android Authority|language=en-US|archive-date=2022-01-31|archive-url=https://web.archive.org/web/20220131231709/https://www.androidauthority.com/samsung-galaxy-note-20-glasstic-plastic-1144317/|url-status=live}}</ref> Writing for TechRadar, James Peckham said in his verdict, "the Galaxy Note 20 is Samsung's new entry-level stylus-included smartphone for 2020, but it's one that doesn't seem particularly exciting for the usual Note-loving crowd. It highlights some more affordable features compared to its more exciting Ultra sibling but it may well be just as good for those who don't want to spend top dollar."<ref name=":0">{{Cite web|last=Peckham|first=James|title=Hands on: Samsung Galaxy Note 20 review|url=https://www.techradar.com/reviews/samsung-galaxy-note-20|access-date=2020-08-06|website=TechRadar|language=en|archive-date=2020-08-08|archive-url=https://web.archive.org/web/20200808064945/https://www.techradar.com/reviews/samsung-galaxy-note-20|url-status=live|date=2020-08-05}}</ref> There was a pronounced difference in the performance of the two processors available, which caused concern that Exynos models were an inferior product, as the differentials were not as large in previous models. The cooling system introduced in the [[Galaxy Note 10]] was also  removed in the Snapdragon Variants of the Note 20 series.
+
+== See also ==
+* [[Samsung Galaxy S20]]
+* [[Samsung Galaxy Z Flip]]
+* [[Samsung Galaxy Z Fold 2]]
+* [[Samsung Galaxy Note series]]
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Commons category|Samsung Galaxy Note 20}}
+*[https://www.samsung.com/us/smartphones/galaxy-note20-5g/ Official website]. {{Webarchive|url=https://web.archive.org/web/20200806043359/https://www.samsung.com/us/smartphones/galaxy-note20-5g/|date=6 August 2020}}.
+
+{{S-start}}
+{{S-bef
+| before = [[Samsung Galaxy Note 10]]
+}}
+{{S-ttl
+| title = Samsung Galaxy Note 20
+| years = 2020
+}}
+{{s-aft
+| after = [[Samsung Galaxy S22|Samsung Galaxy S22 Ultra]]
+}}
+{{S-end}}
+{{Samsung Galaxy Note|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Android tablets}}
+
+[[Category:Samsung Galaxy Note mobile phones]]
+[[Category:Mobile phones with stylus]]
+[[Category:Mobile phones with 8K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Discontinued flagship smartphones]]

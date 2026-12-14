@@ -1,0 +1,147 @@
+{{short description|2021 mid-range Android smartphones from Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A22 <br> Samsung Galaxy A22 5G
+| logo = Galaxy A22 5G Logo.svg{{!}}class=skin-invert
+| image = HK WC 灣仔道 Wan Chai Road 茂蘿街 Mallory Street shop 數碼通 SmarTone Digital smartphone window display June 2022 Px3 03 (cropped).jpg
+| caption = Samsung Galaxy A22 on display in Hong Kong
+| codename = 
+| brand = [[Samsung]]
+| colors = '''4G:''' Black, White, Mint, Violet<br />'''5G:''' Gray, White, Mint, Violet
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = '''4G:''' SM-A225F, SM-A225F/DS, SM-A225M, SM-A225M/DS<br />'''5G:''' SM-A226B, SM-A226B/DS, SM-A226B/DSN, SM-A226BR, SM-A226BR/N, SM-A226L, SC-56B
+| networks = {{collapsible list
+| [[2G|2G bands]]: GSM 850 / 900 / 1800 / 1900
+| [[3G|3G bands]]: HSDPA 850 / 900 / 1900 / 2100
+| [[4G|4G bands (LTE)]]: 1, 2, 3, 5, 7, 8, 20, 28, 38, 40, 41
+| [[5G|5G bands]]: 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 78, 79
+}}
+| released = {{Start date and age|2021|06|03}}
+| available = '''4G:''' {{Start date and age|2021|07|01}}<br />'''5G:''' {{Start date and age|2021|06|24}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A21]]<br />[[Samsung Galaxy A21s]]
+| successor = [[Samsung Galaxy A23]]
+| related = [[Samsung Galaxy A02]]<br />[[Samsung Galaxy A12]]<br />[[Samsung Galaxy A32]]<br />[[Samsung Galaxy A52]]<br />[[Samsung Galaxy A72]]
+| type = [[Phablet]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''4G:'''<br />{{convert|159.3|mm|in|abbr=on}} H<br>{{convert|73.6|mm|in|abbr=on}} W<br>{{convert|8.4|mm|in|abbr=on}} D<br />'''5G:'''<br />{{convert|167.2|mm|in|abbr=on}} H<br>{{convert|76.4|mm|in|abbr=on}} W<br>{{convert|9.0|mm|in|abbr=on}} D
+| weight = '''4G:'''<br />{{convert|186|g|oz|abbr=on}}<br />'''5G:'''<br />{{convert|203|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 11]] with [[One UI 3|One UI Core 3.1]]<br />'''Current:''' [[Android 13]] with [[One UI 5|One UI Core 5.1]]
+| soc = '''4G:'''<br />[[MediaTek]] MT6769V/CU Helio G80 (12 nm)<br />'''5G:'''<br />[[MediaTek]] [[List of MediaTek systems on chips|MT6833 Dimensity 700 5G]] (7 nm)
+| cpu = '''4G:'''<br />Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)<br />'''5G:'''<br />Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+| gpu = '''4G:'''<br />[[Mali (GPU)|Mali]]-G52 MC2<br />'''5G:'''<br />[[Mali (GPU)|Mali]]-G57 MC2
+| modem = 
+| memory = '''4G:'''<br />4, 6{{nbsp}}GB<br />'''5G:'''<br />4, 6, 8{{nbsp}}GB
+| storage = 64/128{{nbsp}}GB
+| memory_card = [[microSDXC]], expandable up to 1TB
+| battery = {{val|5000|u=mAh}} [[Lithium polymer battery|lithium-polymer]]
+| charging = 15{{nbsp}}W Fast charging
+| input = '''Sensors:'''<br />
+{{plainlist|
+* [[Accelerometer]]
+* [[Proximity sensor]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Always On Display]]
+}}
+| display = '''4G:'''<br />{{convert|6.4|in|mm|abbr=on}}<br />720 x 1600 px resolution, 20:9 ratio (~274 ppi density)<br />Super [[AMOLED]], 90Hz, 600 nits<br />'''5G:'''<br />{{convert|6.6|in|mm|abbr=on}}<br />1080 x 2400 px resolution, 20:9 ratio (~399 ppi density)<br />[[TFT LCD]], 90Hz
+| external_display = 
+| rear_camera = {{ubl
+| '''4G:'''
+| '''Primary:''' [[Samsung]] [[ISOCELL]] S5KGM2 or [[Sony]] IMX 582; 48 [[Megapixel|MP]], f/1.8, 25mm, 1/2.0", 0.8µm, PDAF, OIS
+| '''Ultrawide:''' [[Sony]] IMX 355; 8 [[Megapixel|MP]], f/2.2, 13mm, 123°, 1/4.0", 1.12µm
+| '''Macro:''' 2 [[Megapixel|MP]], f/2.4
+| '''Depth:''' 2 [[Megapixel|MP]], f/2.4
+| '''5G:'''
+| '''Primary:''' Hynix Hi-4821Q; 48 [[Megapixel|MP]], f/1.8, 25mm, 1/2.0", 0.8µm, PDAF
+| '''Ultrawide:''' Hynix Hi-556; 5 [[Megapixel|MP]], f/2.2, 13mm, 115°, 1/5.0", 1.12µm
+| '''Depth:''' 2 [[Megapixel|MP]], f/2.4
+| '''All:''' LED flash, panorama, HDR
+| '''4G:''' 1080p@30fps
+| '''5G:''' 1152p@30fps
+}}
+| front_camera = {{ubl
+| '''4G:''' [[Sony]] IMX 258; 13 MP, f/2.2, 25mm (wide), 1/3.06", 1.12µm
+| '''5G:''' GalaxyCore GC8034; 8 MP, f/2.0, 27mm (wide), 1/4.0", 1.12µm
+| '''All:''' 1080p@30fps
+}}
+| sound = Loudspeaker, 3.5{{nbsp}}mm [[headphone jack]]
+| connectivity = '''[[Wi-Fi]]:''' [[IEEE 802.11|802.11]] [[IEEE 802.11a-1999|a]]/[[IEEE 802.11b-1999|b]]/[[IEEE 802.11g-2003|g]]/[[IEEE 802.11n-2009|n]]/[[IEEE 802.11ac|ac]]<br>[[Wi-Fi Direct]]<br/>[[Wi-Fi hotspot]]<br/>
+'''[[Bluetooth]]:''' 5.0<br/> '''[[USB]]:''' 2.0, [[USB-C|Type-C]] 1.0
+| website = [https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a22-5g-mint-128gb-sm-a226blgjins/ Galaxy A22 5G]
+}}
+
+The '''Samsung Galaxy A22''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by [[Samsung Electronics]] as a part of [[Samsung Galaxy A series|Galaxy A series]]. The '''LTE''' and '''5G variants''' were first announced on 3 June 2021, making the latter the first in the Galaxy A2x series to implement [[5G]].<ref name=":0">{{Cite web |last=Peter |title=Galaxy A22 5G goes official with €230 price tag, LTE-only version in tow |url=https://www.gsmarena.com/galaxy_a22_5g_goes_official_with_230_price_tag_lteonly_galaxy_a22_also_unveiled-news-49450.php |access-date=2026-01-23 |website=GSMArena.com |language=en-US}}</ref> There were two rebranded versions of the 5G variant: the '''Galaxy F42 5G''' (in India as a [[Flipkart]] exclusive) with different color options, 64 MP main camera and a slightly different camera setup,<ref>{{Cite web|title=Galaxy F42 5G confirmed to arrive on Sept 29, design and key specs revealed|url=https://www.gsmarena.com/samsung_galaxy_f42_5g_launch_date_specs-news-51091.php|website=GSMArena|date=2021-09-23|access-date=2026-01-24}}</ref> and the '''Galaxy Wide5''' (for South Korea) which has the same specifications as the Galaxy F42 5G.<ref>{{Cite web|title=Samsung Galaxy Wide5 unveiled with a Dimensity 700 and 64MP camera|url=https://www.gsmarena.com/samsung_galaxy_wide5_unveiled_a_tweaked_a22_5g_with_a_dimensity_700_and_a_64_mp_camera-news-50879.php|website=GSMArena|date=2021-09-10|access-date=2026-01-24}}</ref>
+
+== Specifications ==
+
+=== Design ===
+Both devices feature a plastic frame and back, with a glass front. There is a side-mounted capacitive fingerprint reader at the right side.
+{| class="wikitable"
+!Galaxy A22 LTE
+!Galaxy A22 5G
+|-
+|{{ubl|{{Color icon|#b7b9d6|}} Violet|{{Color icon|#c2d5cf|}} Mint|{{Color icon|#edece5|}} White|{{Color icon|#444e56|}} Black}}
+|{{ubl|{{Color icon|#b7b9d6|}} Violet|{{Color icon|#c2d5cf|}} Mint|{{Color icon|#edece5|}} White|{{Color icon|#474749|}} Gray}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+Both devices have different screen specifications to set the two variants apart. The LTE variant features a 6.4-inch [[AMOLED|SuperAMOLED]] display and an HD+ (720x1600) resolution. The 5G variants features a 6.6-inch PLS [[TFT display|TFT]] LCD display with a FHD+ (1080x2400) resolution. Both variants have a 90&nbsp;Hz refresh rate.
+
+==== Cameras ====
+The LTE variant has a quad-camera setup: 48 MP main camera (with OIS), a 8 MP ultrawide-angle camera, and a 2 MP sensor for the macro and depth cameras. The front camera features a 13 MP sensor.
+
+The 5G variant has a triple-camera setup: 48 MP main camera (64 MP for the F42 and Wide5), a 5 MP wide-angle camera and a 2 MP depth sensor. There is an 8 MP front-facing camera located in the V-shaped notch of the display.
+
+==== Processor and memory ====
+The LTE variant is powered by the [[MediaTek]] Helio G80 processor,<ref name=":0" /> while the 5G variants are powered by the MediaTek Dimensity 700 [[System on a chip|SoC]].<ref>{{Cite web|title=Samsung Galaxy A22 5G Infographic|url=https://www.samsungmobilepress.com/articles/specs-experience-powerful-performance-and-ultra-fast-connectivity-with-galaxy-a22-5g|website=Samsung Mobile Press}}</ref><ref>{{Cite web|title=Samsung Continues to Expand its 5G Portfolio, Unveiling the Samsung Galaxy A22 5G|url=https://news.samsung.com/uk/samsung-continues-to-expand-its-5g-portfolio-unveiling-the-samsung-galaxy-a22-5g|website=news.samsung.com}}</ref><ref>{{Cite web|title=Galaxy A22 5G is official, here's what you need to know|url=https://www.sammobile.com/news/samsung-galaxy-a22-5g-launched-specs-features?__cf_chl_jschl_tk__=pmd_6RxXbAThr7iRwch3lCYHo4Z_oepc58dJ3ub2gF1psnw-1630569442-0-gqNtZGzNAhCjcnBszQa9|website=sammobile.com| date=3 June 2021 }}</ref>
+
+Both devices offer RAM options of 4 GB or 6 GB, with an 8 GB option available for the 5G variant, and internal storage options of 64 GB or 128 GB. The LTE in all variants and 5G version in 64 GB utilizes [[MultiMediaCard|eMMC]] 5.1 for its internal storage. However, the Galaxy A22 5G in 128 GB variant upgrades its storage type to [[Universal Flash Storage|UFS]] 2.1.<ref>{{Cite web|title=Samsung Galaxy A22 4G smartphone review – AMOLED in a mid-range smartphone without 5G|url=https://www.notebookcheck.net/Samsung-Galaxy-A22-4G-smartphone-review-AMOLED-in-a-mid-range-smartphone-without-5G.556766.0.html|website=Notebookcheck|date=2021-08-26|access-date=2026-01-23|language=en|first=Florian|last=Schmitt}}</ref><ref>{{Cite web|title=Samsung Galaxy A22 5G smartphone review: What does the budget 5G phone have to offer?|url=https://www.notebookcheck.net/Samsung-Galaxy-A22-5G-smartphone-review-What-does-the-budget-5G-phone-have-to-offer.554515.0.html|website=Notebookcheck|date=2021-08-12|access-date=2026-01-23|language=en|first=Florian|last=Schmitt}}</ref>
+
+====Battery====
+Both variants have a 5000&nbsp;mAh non-removable battery with 15&nbsp;W fast charging support.
+
+=== Software ===
+The phones were shipped with [[Android 11]] and [[One UI]] Core 3.1. It would receive 2 OS upgrades and 4 years of security patches.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A22 LTE'''
+| rowspan="4" |[[Android 11]]<br><small>(One UI Core 3.1)</small>
+|[[Android 12]]<br><small>(One UI Core 4.1)</small><br><small>''May 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-05-18 |title=It's the Galaxy A22's turn to taste the Android 12 sweetness |url=https://www.sammobile.com/news/galaxy-a22-android-12-update-released/ |access-date=2026-01-24 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI Core 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-06 |title=Android 13 update rolling out to Galaxy A22 |url=https://www.sammobile.com/news/galaxy-a22-android-13-update-released/ |access-date=2026-01-24 |website=SamMobile |language=en-US}}</ref>
+| rowspan="4" |July<ref>{{Cite web |last=Sheetal |date=2025-07-08 |title=No more updates: 3 Samsung devices lose software support in July 2025 |url=https://www.sammyfans.com/2025/07/08/no-more-updates-3-samsung-devices-lose-software-support-in-july-2025/ |access-date=2025-12-28 |website=Sammy Fans |language=en-US|quote=Over the past four years, the Galaxy Tab S7 FE, Galaxy F52 5G, and Galaxy A22 5G devices received major Android updates and security updates as promised by Samsung. Now, their software support has officially ended.}}</ref>/August 2025<ref>{{Cite web |last=Farooqui |first=Adnan |date=2025-08-05 |title=These popular Samsung phones will not receive any more updates now |url=https://www.sammobile.com/news/these-popular-samsung-phones-will-not-receive-any-more-updates-now/ |access-date=2025-12-28 |website=SamMobile |language=en-US|quote=It has removed three mid-range devices from the list, these include the Galaxy A22, Galaxy M32, and the Galaxy F22.}}</ref>
+|-
+|'''A22 5G'''
+| rowspan="3" |[[Android 12]]<br><small>(One UI Core 4.1)</small><br><small>''July 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-07-06 |title=Galaxy A22 5G gets Android 12 and One UI 4.1 update |url=https://www.sammobile.com/news/galaxy-a22-5g-android-12-update/ |access-date=2026-01-24 |website=SamMobile |language=en-US}}</ref>
+| rowspan="3" |[[Android 13]]<br><small>(One UI Core 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-11-30 |title=Galaxy A22 5G gets the Android 13 update in India |url=https://www.sammobile.com/news/galaxy-a22-5g-android-13-update-released-india/ |access-date=2026-01-24 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''F42 5G'''
+|-
+|'''Wide5'''
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A22 5G]]
+[[Category:Samsung Galaxy A series|A22 5G]]

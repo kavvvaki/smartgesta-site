@@ -1,0 +1,188 @@
+{{confusion|Samsung Galaxy A6}}
+{{Short description|2024 Android-based smartphones manufactured by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A06<br>Samsung Galaxy A06 5G
+| logo = 
+| logo_size = 
+| image = Samsung Galaxy A06 5G 2025.jpg
+| caption = Samsung Galaxy A06 5G
+| also_sold_as = Galaxy M06 5G<br>Galaxy F06 5G<br>Galaxy A25 5G (Japan)
+| manufacturer = [[Samsung Electronics]]
+| brand = [[Samsung]]
+| colors = {{ubl
+  | '''A06:''' Blue, Gold, White
+  | '''A06 5G:''' Black, Gray, Light Green
+  | '''M06 5G:''' Amazing Black, Sage Green
+  | '''F06 5G:''' Bahama Blue, Lit Violet
+}}
+| series = [[Samsung Galaxy A series|Galaxy A]]<br>[[Samsung Galaxy M series|Galaxy M]]<br>[[Samsung Galaxy F series|Galaxy F]]
+| model_number = {{ubl
+  | '''A06:''' SM-A065F, SM-A065F/DS, SM-A065M, SM-A065M/DS
+  | '''A06 5G:''' SM-A066B, SM-A066B/DS
+  | '''M06 5G:''' SM-M066B, SM-M066B/DS
+  | '''F06 5G:''' SM-F066B, SM-F066B/DS
+}}
+| family = [[Samsung Galaxy]]
+| networks = '''A06:''' 2G / 3G / 4G LTE<br>'''A06 5G, M06 5G and F06 5G:''' 2G / 3G / 4G LTE / 5G NR
+| released = '''A06:''' {{Start date and age|2024|8|16}}<br>'''F06 5G:''' {{Start date and age|2025|2|12}}<br>'''A06 5G:''' {{Start date and age|2025|2|19}}<br>'''M06 5G:''' {{Start date and age|2025|2|27}}
+| available = '''A06:''' {{Start date and age|2024|08|22}}<br>'''F06 5G:''' {{Start date and age|2025|2|20}}<br>'''A06 5G:''' {{Start date and age|2025|02|19}}<br>'''M06 5G:''' {{Start date and age|2025|3|7}}
+| discontinued = <!-- {{End date and age|YYYY|MM|DD}} -->
+| predecessor = [[Samsung Galaxy A05]]
+| successor = [[Samsung Galaxy A07]]
+| related = [[Samsung Galaxy A16]]<br>[[Samsung Galaxy A26 5G]]<br>[[Samsung Galaxy A36 5G]]<br>[[Samsung Galaxy A56 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|167.3|mm|in|abbr=on}} H<br>{{convert|77.3|mm|in|abbr=on}} W<br>{{convert|8|mm|in|abbr=on}} D
+| weight = '''A06:''' {{convert|189|g|oz|abbr=on}}<br>'''A06 5G, M06 5G and F06 5G:''' {{convert|191|g|oz|abbr=on}}
+| os = '''Original''':<br>'''LTE variant:''' [[Android 14]] with [[One UI|One UI 6.1]]<br>'''5G variants:''' [[Android 15]] with One UI 7.0<br>'''Current''':<br>'''LTE variant:''' [[Android 16]] with One UI 8.0<br>'''5G variants:''' [[Android 17]] with One UI 9.0
+| soc = '''A06:''' MediaTek Helio G85 (12 nm)<br>'''A06 5G, M06 5G and F06 5G:''' MediaTek Dimensity 6300 (6 nm)
+| cpu = {{plainlist|
+*'''A06:''' Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)
+*'''A06 5G:''' Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+}}
+| gpu = '''A06:''' [[Mali (GPU)|Mali]]-G52 MC2<br /> '''A06 5G, M06 5G and F06 5G:''' [[Mali (GPU)|Mali]]-G57 MC2
+| modem = 
+| memory = 4, 6 GB
+| storage = 64, 128 GB
+| sim = Dual [[nano-SIM]]
+| battery = 5000 [[mAh]]
+| charging = 25 W Super Fast Charging (Charger not included in box)
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Compass]]
+| display = '''A06:''' {{convert|6.7|in|mm|abbr=on}}<br />720 x 1600 px resolution, 20:9 ratio (~262 ppi density)<br />PLS LCD, 60Hz<br />'''A06 5G, F06 5G and M06 5G:''' {{convert|6.7|in|mm|abbr=on}}<br />720 x 1600 px resolution, 20:9 ratio (~262 ppi density)<br />PLS LCD, 90Hz
+| rear_camera = {{ubl
+  | '''Dual-Camera Setup'''
+  | '''Primary:''' [[Samsung]] ISOCELL (S5K)JN1; 50 MP, f/1.8, 26mm, FoV 79.2°, 1/2.76", 0.64µm, PDAF
+  | '''Depth:''' SmartSens SC202CS; 2 MP, f/2.4, 1/5.1", 1.75µm
+  | '''Camera features:''' LED flash
+  | '''Video recording:''' [[1080p]]@30/60fps
+}}
+| front_camera = {{ubl
+| GalaxyCore GC08A8; 8 MP, f/2.0, 26mm (wide), FoV 79°, 1/4.0", 1.12µm
+| '''Video recording:''' [[1080p]]@30fps
+}}
+| sound = Loudspeaker, 3.5 mm auxiliary (headphone jack)
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.3, A2DP, LE
+| water_resistance = '''A06 5G, M06 5G and F06 5G:''' [[IP54]]
+| other = 
+| status = 
+| sar = 
+| hac = 
+| test_mode = 
+| made_in = 
+| website = 
+| subtitle = 
+| codename = 
+| references = <ref>https://m.gsmarena.com/samsung_galaxy_a06-13265.php</ref><ref>https://m.gsmarena.com/samsung_galaxy_a06_5g-13662.php</ref>
+}}
+The '''Samsung Galaxy A06''' and '''Samsung Galaxy A06 5G''' are [[Android (operating system)|Android]] entry-level [[smartphone]]s developed by [[Samsung Electronics]], as part of the [[Samsung Galaxy A series|Galaxy A series]]. The LTE version was announced on August 16, 2024 and released 6 days later,<ref name=":0">{{Cite web |last=O'Donnell |first=Deirdre |date=2024-08-16 |title=Samsung Galaxy A06 debuts with Android 14, 90Hz display and 25W charger for ~$130 |url=https://www.notebookcheck.net/Samsung-Galaxy-A06-debuts-with-Android-14-90Hz-display-and-25W-charger-for-130.876555.0.html |access-date=2025-12-24 |website=Notebookcheck |language=en}}</ref> while the 5G version was announced and released on February 19, 2025.<ref name=":1">{{Cite web |last=Vasile |first=Cosmin |date=2025-02-19 |title=Samsung's new 5G budget phone promises as many OS updates as Galaxy S23 series |url=https://www.phonearena.com/news/samsung-galaxy-a06-5g-official-spec-price_id167762 |access-date=2025-12-24 |website=PhoneArena |language=en-US}}</ref>
+
+There are also several rebranded versions of the device: the '''Galaxy M06 5G''' (announced on February 27, 2025),<ref name=":4">{{cite web
+  | date = February 27, 2025
+  | title = Samsung Launches Galaxy M16 5G and Galaxy M06 5G in India with Refreshed Design and Monster Performance
+  | url = https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m06-5g-black-128gb-sm-m066bzkgins/
+  | website = Samsung Newsroom India
+  | access-date = July 23, 2026
+  | archive-date = January 23, 2026
+  | archive-url = https://web.archive.org/web/20260123105149/https://news.samsung.com/in/samsung-launches-galaxy-m16-5g-and-galaxy-m06-5g-in-india-with-refreshed-design-and-monster-performance
+  | language = en-US
+  | url-status = live
+}}</ref> the '''Galaxy F06 5G''' (announced on February 12, 2025),<ref name=":5">{{cite web
+  | date = February 12, 2025
+  | title = Samsung Launches Galaxy F06 5G, Its Most Affordable 5G Smartphone in India
+  | url = https://news.samsung.com/in/samsung-launches-galaxy-f06-5g-its-most-affordable-5g-smartphone-in-india
+  | website = Samsung Newsroom India
+  | access-date = July 23, 2026
+  | archive-date = March 5, 2026
+  | archive-url = https://web.archive.org/web/20260305150118/https://news.samsung.com/in/samsung-launches-galaxy-f06-5g-its-most-affordable-5g-smartphone-in-india
+  | language = en-US
+  | url-status = live
+}}</ref> and the '''Galaxy A25 5G''' for Japan (announced on February 14, 2025, which is not to be confused with [[Samsung Galaxy A25 5G|the existing model of the same name]]).<ref>{{Cite web|last=Ivan|title=Samsung resurrects Galaxy A25 5G as a dual-camera version for Japan|url=https://www.gsmarena.com/samsung_resurrects_galaxy_a25_5g_as_a_dualcamera_version_for_japan-news-66547.php|access-date=2025-02-26|website=GSMArena.com|language=en-US|archive-date=2025-02-18|archive-url=https://web.archive.org/web/20250218030434/https://www.gsmarena.com/samsung_resurrects_galaxy_a25_5g_as_a_dualcamera_version_for_japan-news-66547.php|url-status=live}}</ref>
+
+For the first time in the Galaxy A0x/M0x/F0x series, a 5G version is also available, with [[Samsung Galaxy A05|its predecessor]] being the last Galaxy A0x model to be released with [[4G|LTE]] connectivity only.
+
+== Specifications ==
+
+=== Design ===
+Similar with [[Samsung Galaxy A05|its predecessor]], it features a plastic back, plastic frame, and a glass front.
+{| class="wikitable"
+!Galaxy A06 LTE
+!Galaxy A06 5G
+|-
+|{{ubl|{{Color icon|#d3dfe9|}} Light Blue|{{Color icon|#161824|}} Black|{{Color icon|#dfcd9b|}} Gold|}}
+|{{ubl|{{Color icon|#d3dfe9|}} Light Blue|{{Color icon|#161824|}} Black|{{Color icon|#cad9d3|}} Light Green|}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+Both devices share the same screen specifications, {{convert|6.7|in|mm|abbr=on}} and 720 x 1600 px resolution (20:9 ratio (~262 ppi density)), PLS LCD, with the only difference being the refresh rate (60&nbsp;Hz for the LTE version, 90&nbsp;Hz for the 5G version).<ref name=":2">{{Cite web |last=Matei |first=Mihai |date=2025-11-11 |title=Galaxy A06's final update underlines how different its 5G twin really is |url=https://www.sammobile.com/news/galaxy-a06s-final-update-underlines-how-different-its-5g-twin-really-is/ |access-date=2025-12-24 |website=SamMobile |language=en-US}}</ref>
+
+==== Battery ====
+All variants have the same 5000mAh battery with 25W Fast Charging support.<ref name=":0"/><ref name=":4" /><ref name=":5"/>
+
+==== Processor and memory ====
+The LTE variant of the Galaxy A06 uses the [[MediaTek]] Helio G85 processor, while the 5G variants uses the MediaTek Dimensity 6300 processor.<ref name=":2" /><ref name=":4" /><ref name=":5"/> Both variants are available with the following RAM and storage configurations: 4/64 GB, 4/128 GB, and 6/128 GB. These are also the last devices in the Galaxy A/M/F series to feature eMMC 5.1 storage, but they also continue to support [[microSD]] cards.<ref>{{Cite web |title=Samsung Galaxy A06 review (Software and performance) |url=https://www.gsmarena.com/samsung_galaxy_a06-review-2743.php |access-date=2025-12-24 |website=GSMArena.com |language=en-US |quote=Unfortunately, the storage is eMMC 5.1 and thus quite slow for today's standards.}}</ref>
+
+==== Camera ====
+All variants have a dual camera setup, with a 50 MP main camera and a 2 MP macro camera. It has a 8 MP front-facing camera. The rear camera setup also includes an LED flash.<ref name=":4" /><ref name=":5"/>
+
+=== Software ===
+The LTE version was shipped with [[Android 14]] and [[One UI|One UI 6.1]], while the 5G version was shipped with [[Android 15]] and One UI 7.<ref name=":0"/><ref name=":1" /> For unknown reasons, the LTE version is only slated to receive 2 OS upgrades and 4 years of security updates (until 2028), while the 5G model and its rebranded versions are slated to receive 4 OS upgrades and the same 4 years of security updates (until 2029).<ref name=":2" /><ref name=":4" /><ref name=":5"/>
+
+Starting with the Galaxy A06 (including its variants) and all of its successors, it no longer supports 32-bit ARMv7 applications due to restrictions in the SoC. Other Galaxy devices (except watches) from 2024 onwards will also not support 32-bit ARMv7 apps.<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=2025-02-07 |website=docs.samsungknox.com |archive-date=2025-02-07 |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live }}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A06 LTE'''
+|[[Android 14]]<br><small>(One UI 6.1)</small>
+|Android 15<br><small>(One UI 7.0)</small><br><small>''July 2025''</small><ref name=":3">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-07-01 |title=One UI 7 update lands on Galaxy A06 |url=https://www.sammobile.com/news/one-ui-7-update-lands-on-galaxy-a06/ |access-date=2025-12-24 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-10-31 |title=Samsung updates Galaxy A06 with One UI 8 |url=https://www.sammobile.com/news/galaxy-a06-one-ui-8-android-16-update-released/ |access-date=2025-12-24 |website=SamMobile |language=en-US}}</ref>
+| colspan="2" {{N/a}}
+|''Expected 2028''
+|-
+|'''A06 5G'''<br><small>'''A25 5G (Japan)'''</small>
+| rowspan="3" | [[Android 15]]<br><small>(One UI 7.0)</small>
+| rowspan="3" | Android 16<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Sheetal |date=2025-10-16 |title=Samsung brings One UI 8 update to three more Galaxy devices |url=https://www.sammyfans.com/2025/10/16/samsung-brings-one-ui-8-update-to-three-more-galaxy-devices/ |access-date=2025-12-24 |website=Sammy Fans |language=en-US |quote=Samsung is rolling out the One UI 8.0 update, which is based on Android 16, to some of its more affordable devices. The latest update is now available for the Galaxy Tab S10 Lite, Galaxy A06 5G, and Galaxy F17 5G.}}</ref><br><small>(One UI 8.5)</small><br><small>''June 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-03 |title=Galaxy A06 5G, one of Samsung's cheapest phones, gets One UI 8.5 |url=https://www.sammobile.com/news/galaxy-a06-5g-one-samsungs-cheapest-phones-gets-one-ui-8-5/ |access-date=2026-06-08 |website=SamMobile |language=en-US}}</ref>
+| rowspan="3" |[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''November 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-11-05 |title=One UI 9.0 reaches Samsung’s most affordable A-series phone|url=https://www.sammobile.com/news/one-ui-9-0-reaches-samsungs-most-affordable-a-series-phone/ |access-date=2026-11-05 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-11-13 |title=Samsung releases One UI 9.0 update for Galaxy M06 |url=https://www.sammobile.com/news/samsung-releases-one-ui-9-0-update-galaxy-m06/ |access-date=2026-11-15 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-11-13 |title=Samsung updates Galaxy F06 with One UI 9.0 (Android 17) |url=https://www.sammobile.com/news/samsung-updates-galaxy-f06-with-one-ui-9-0-android-17/ |access-date=2026-11-15 |website=SamMobile |language=en-US}}</ref>
+|
+|
+| rowspan="3" |''Expected 2029''
+|-
+|'''M06 5G'''
+|
+|
+|-
+|'''F06 5G'''
+|
+|
+|}
+
+==Gallery==
+<gallery>
+Samsung Galaxy A06 2025.jpg|Samsung Galaxy A06
+</gallery>
+
+==References==
+{{Reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+
+[[Category:Samsung smartphones|Galaxy A06]]
+[[Category:Samsung Galaxy A series|A06]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Mobile phones with multiple rear cameras]]

@@ -1,0 +1,1009 @@
+{{Short description|Series of Android smartphones in 2019 by Samsung Electronics}}
+{{Infobox information appliance
+| aka = 
+| logo = [[File:Samsung_Galaxy_M_Series_logo.png|300px]]
+| developer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| type = [[Smartphone]]s
+| system_on_chip = [[Samsung Exynos]] (2019–present)<br>[[Qualcomm Snapdragon]] (2019–present)<br>[[MediaTek]] (2020–present)
+| release_date = {{start date and age|2019|02|05|df=y}}
+| predecessor = [[Samsung Galaxy J series]] (2015–2019)<br>Samsung Galaxy On series (2015–2018)
+| os = [[Android (operating system)|Android]]
+| related = [[Samsung Galaxy A series]]<br>[[Samsung Galaxy F series]]
+}}
+{{timeline of release years
+|title = Galaxy M series release timeline
+|range1 = 2019–
+|range1_color = brown
+|2019=Galaxy Mx0
+|2020=Galaxy Mx1
+|2021=Galaxy Mx2
+|2022=Galaxy Mx3
+|2023=Galaxy Mx4
+|2024=Galaxy Mx5
+|2025=Galaxy Mx6
+|2026=Galaxy Mx7
+}}
+The '''Samsung Galaxy M series''' is a line of primarily online entry-level and mid-range budget [[smartphones]] manufactured and developed by [[Samsung Electronics]], marketed primarily for India and other [[emerging market]]s. The first models in the series, the [[Samsung Galaxy M10]] and [[Samsung Galaxy M20|M20]], were released on 5 February 2019; they were followed by the [[Samsung Galaxy M30]] on 7 March and the [[Samsung Galaxy M40]] on 18 June. The [[Samsung Galaxy M10s]] and [[Samsung Galaxy M30s]] were announced on 18 September, and both were released on 29 September.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_introduces_galaxy_m10s_and_m30s_in_india_-news-39232.php|title=Samsung introduces Galaxy M10s and M30s in India|website=gsmArena|date=18 September 2019|access-date=18 September 2019}}</ref> The [[Samsung Galaxy M01|Galaxy M01]] and [[Samsung Galaxy M11|M11]] were released on 2 June 2020 and were available for sale on both online and offline platforms.<ref>{{Cite web|url=https://news.samsung.com/in/samsung-launches-galaxy-m11-galaxy-m01-two-new-m-series-smartphones-in-sub-inr-15k-segment-in-india|title=Samsung Launches Galaxy M11, Galaxy M01 – Two New M Series Smartphones in Sub INR 15K Segment in India}}</ref> On 10 September, Samsung announced the [[Samsung Galaxy M51|Galaxy M51]], the first upper mid-range model in the lineup.<ref>{{Cite web|title=Samsung Launches Galaxy M51 in India, its 'Meanest Monster Ever' with 7000mAh Battery|url=https://news.samsung.com/in/%c2%adsamsung-launches-galaxy-m51-in-india-its-meanest-monster-ever-with-7000mah-battery|access-date=2020-09-25|website=news.samsung.com|language=en-IN}}</ref>
+
+The primary selling point of the lineup is the higher-capacity [[Lithium ion battery|battery]], following the common trend within budget smartphones in the late-2010s. It is positioned below the [[Samsung Galaxy A series|Galaxy A series]], although several models were derived from the Galaxy A series with several alterations.
+
+Exclusively for the Indian market, Samsung also released a rebranded variant of the Galaxy M series, known as the '''[[Samsung Galaxy F series|Galaxy F series]]''', in collaboration with [[Flipkart]]; the Galaxy M series is still sold in India by other retailers.
+
+== Description ==
+Being positioned at the mid-range and low-end segments, all models in the series have all the essential features of an entry-level smartphone, besides some other advanced features, thus differentiating them from other series and also differ in size and design. Samsung targets Asian developing markets or the European entry-level market with the lineup as a response to the growing popularity of smartphones offered by Chinese manufacturers such as [[Xiaomi]], [[realme]] and [[infinix]].
+
+== Phones ==
+
+===Galaxy Mx0 (1st generation)===
+{|class="wikitable"
+|-
+!Legend:
+|{{Legend inline|#f8f9fa|{{abbr|Unsupported|The OS on this device is no longer receiving updates.}}|border=1px solid #aaa}}
+|{{Legend inline|#f8eaba|{{abbr|Security only|The OS on this device is only receiving security updates.}}|border=1px solid #aaa}}
+|{{Legend inline|#d4f4b4|{{abbr|Supported|The OS on this device will receive at least 1 major OS update in the future and receives security updates.}}|border=1px solid #aaa}}
+|{{Legend inline|#c1e6f5|{{abbr|Upcoming|Announced device that has not been released yet.}}|border=1px solid #aaa}}
+|}
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | [[Samsung Galaxy M10|M10]]<ref>{{Cite web|title=Samsung Galaxy M10 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m10-9508.php|access-date=2021-05-25|website=www.gsmarena.com}}</ref>
+!style="min-width: 8em"|[[Samsung Galaxy A20|M10s]]<ref>{{Cite web|title=Samsung Galaxy M10s - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m10s-9861.php|access-date=2021-05-25|website=www.gsmarena.com}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy M20|M20]]<ref>{{Cite web|title=Samsung Galaxy M20 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m20-9506.php|access-date=2021-05-25|website=www.gsmarena.com}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy M30|M30]]<ref>{{Cite web|title=Samsung Galaxy M30 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m30-9505.php|access-date=2021-05-25|website=www.gsmarena.com}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy M30s|M30s]]<ref>{{Cite web|title=Samsung Galaxy M30s - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m30s-9818.php|access-date=2021-05-25|website=www.gsmarena.com}}</ref>
+! style="min-width: 8em" | [[Samsung Galaxy M40|M40]]<ref>{{Cite web|title=Samsung Galaxy M40 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m40-9721.php|access-date=2021-05-25|website=www.gsmarena.com}}</ref>
+|-
+! colspan="2" | Support status
+| style="background:#f8f9fa" colspan="6" | Unsupported
+|-
+! rowspan="2" | Dates
+! Announced
+| January 2019
+| rowspan="2" | September 2019
+| 28 January 2019
+| 27 February 2019
+| 18 September 2019
+| rowspan="2" | June 2019
+|-
+! Released
+| February 2019
+| February 2019
+| March 2019
+| 30 October 2019
+|-
+! rowspan="2" | OS
+! Initial
+|colspan="4"|[[Samsung Experience|Samsung Experience 9.5]]<br>{{small|[[Android 8]]}}
+| colspan="2" | One UI 1.1<br />{{small|Android 9}}
+|-
+! Latest
+|colspan="4"|One UI 2<br>{{small|[[Android 10]]}}
+|colspan="2"|One UI 3.1<br>{{small|Android 11}}
+|-
+!rowspan="3"|Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|155.6|mm|in|abbr=values}}
+| {{convert|158.4|mm|in|abbr=values}}
+| {{convert|156.4|mm|in|abbr=values}}
+| colspan="2" | {{convert|159|mm|in|abbr=values}}
+| {{convert|155.3|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|75.6|mm|in|abbr=values}}
+| {{convert|74.7|mm|in|abbr=values}}
+| {{convert|74.5|mm|in|abbr=values}}
+| colspan="2" | {{convert|75.1|mm|in|abbr=values}}
+| {{convert|73.9|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|7.7|mm|in|abbr=values}}
+| {{convert|7.8|mm|in|abbr=values}}
+| {{convert|8.8|mm|in|abbr=values}}
+| {{convert|8.5|mm|in|abbr=values}}
+| {{convert|8.9|mm|in|abbr=values}}
+| {{convert|7.9|mm|in|abbr=values}}
+|-
+!colspan="2"|Weight<br>{{small|g (lb)}}
+| {{convert|163|g|lb|abbr=values}}
+| {{convert|169|g|lb|abbr=values}}
+| {{convert|186|g|lb|abbr=values}}
+| {{convert|174|g|lb|abbr=values}}
+| {{convert|188|g|lb|abbr=values}}
+| {{convert|168|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#273282|border=silver}} {{Color box|#262a29|border=silver}}
+| {{Color box|#1c215b|border=silver}} {{Color box|#262a29|border=silver}}
+| {{Color box|#273282|border=silver}} {{Color box|#262a29|border=silver}}
+| {{Color box|#495f8f|border=silver}} {{Color box|#403f43|border=silver}}
+| {{Color box|#e6e8f5|border=silver}} {{Color box|#1e7392|border=silver}} {{Color box|#0d262b|border=silver}}
+| {{Color box|#90dbe1|border=silver}} {{Color box|#ea8573|border=silver}} {{Color box|#2f2d77|border=silver}}
+|-
+! rowspan="5" | Display
+! Size
+| {{convert|6.22|in|mm|abbr=on}}
+| {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.3|in|mm|abbr=on}}
+| colspan="2" | {{convert|6.4|in|mm|abbr=on}}
+| {{convert|6.3|in|mm|abbr=on}}
+|-
+! Resolution
+| 720 x 1520
+| 720 x 1560
+| colspan="4" | 1080 x 2340
+|-
+! Refresh Rate
+| colspan="6" | 60 Hz
+|-
+! Type
+| PLS LCD
+| Super AMOLED
+| PLS LCD
+| colspan="2" | Super AMOLED
+| PLS LCD
+|-
+! Camera cutout
+| colspan="3" | Infinity-V
+| colspan="2" | Infinity-U
+| Infinity-O
+|-
+! colspan="2" | Front camera
+| 5 MP
+| colspan="2" | 8 MP
+| colspan="3" | 16 MP
+|-
+! rowspan="3" | Rear cameras
+! Wide
+| colspan="4" | 13 MP
+| 48 MP
+| 32 MP
+|-
+! Ultrawide
+| colspan="4" | 5 MP
+| colspan="2" | 8 MP
+|-
+! Depth
+| colspan="3" {{n/a}}
+| colspan="3" | 5 MP
+|-
+! colspan="2" | RAM
+|2 GB<br>3 GB
+|3 GB
+|3 GB<br>4 GB
+|3 GB<br>4 GB<br>6 GB
+|colspan="2"|4 GB<br>6 GB
+|-
+! colspan="2" | Storage
+|16 GB<br>32 GB
+| 32 GB
+|32 GB<br>64 GB
+|32 GB<br>64 GB<br>128 GB
+|colspan="2"|64 GB<br>128 GB
+|-
+! colspan="2" | Processor
+|{{small|Samsung}}<br>Exynos 7870 Octa
+|{{small|Samsung}}<br>Exynos 7884B
+|colspan="2"|{{small|Samsung}}<br>Exynos 7904
+|{{small|Samsung}}<br>Exynos 9611
+|{{small|Qualcomm}}<br>Snapdragon 675
+|-
+! rowspan="8" | Connectivity
+! Cellular
+| colspan="6" | LTE
+|-
+! Wi-Fi
+| colspan="3" | Wi-Fi 4
+| colspan="3" | Wi-Fi 5
+|-
+! Bluetooth
+| 4.2
+| colspan="5" | 5.0
+|-
+! Positioning
+| colspan="5" | GPS, GLONASS, BDS
+|<small>''Adds''</Small><br>GALILEO
+|-
+! MicroSD
+| colspan="5" {{yes}}
+| {{partial|SIM slot}}
+|-
+! 3.5mm jack
+| colspan="5" {{yes}}
+| {{no}}
+|-
+! USB
+| microUSB 2.0
+| colspan="5" | USB C 2.0
+|-
+! NFC
+| colspan="2" {{no}}
+| {{optional|Market}}
+| {{no}}
+| {{optional|Market}}
+| {{yes}}
+|-
+! rowspan="3" | Battery
+! Capacity (mAh)
+| 3400
+| 4000
+| colspan="2" | 5000
+| 6000
+| 3500
+|-
+! Replaceable
+| colspan="6" {{no}}
+|-
+! Fast Charging
+| {{no}}
+| colspan="5" {{yes|15 W}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="6" {{no}}
+|}
+</div>
+
+===Galaxy Mx1 (2nd generation)===
+{|class="wikitable"
+|-
+!Model
+!Announced Date
+!Display
+!Operating System
+!Processor
+!Memory
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy A01|Samsung Galaxy M01]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_launches_galaxy_m11_and_galaxy_m01_in_india-news-43529.php|title=Samsung unveils Galaxy M01 as Galaxy M11 arrives in India|website=gsmArena|date=2 June 2020|access-date=2 June 2020}}</ref>
+| 02 June 2020
+|5.7" HD+ PLS TFT Infinity-V Display (720 x 1520 pixels)
+| rowspan="8" |[[Android 12]]; [[One UI 4.1]]
+|Qualcomm Snapdragon 439
+|rowspan="2"|32 GB flash / 3 GB RAM
+|rowspan="2"|13 MP (Wide)
+2 MP (Depth)
+|rowspan="2|5 MP
+|No
+|rowspan="2"|4,000 mAh
+|rowspan="6"|15W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy A10s|Samsung Galaxy M01s]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m01s_unveiled_with_62inch_lcd_helio_p22_and_4000_mah_battery-news-44297.php|title=Samsung Galaxy M01s unveiled with 6.2-inch LCD and Helio P22|website=gsmArena|date=16 July 2020|access-date=16 July 2020}}</ref>
+| 16 July 2020
+|6.2" HD+ PLS TFT Infinity-V Display (720 x 1520 pixels)
+|MediaTek Helio P22
+|Rear
+|-
+|'''[[Samsung Galaxy M11]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m11_is_official_with_infinityo_display_and_three_cameras-news-42320.php|title=Samsung Galaxy M11 is official with Infinity-O display and three cameras|website=gsmArena|date=30 March 2020|access-date=30 March 2020}}</ref>
+| 30 March 2020
+|6.4" HD+ PLS TFT Infinity-O Display (720 x 1560 pixels)
+|Qualcomm Snapdragon 450
+|32 or 64 GB flash / 3 or 4 GB RAM
+|13 MP (Wide)
+5 MP (Ultrawide)
+2 MP (Depth)
+|8 MP
+|Rear
+|5,000 mAh
+|-
+|'''[[Samsung Galaxy M21]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m21_specs_price_sale_date-news-42075.php|title=Samsung Galaxy M21 is here: Exynos 9611 SoC, 48MP triple camera, and 6,000 mAh battery|website=gsmArena|date=18 March 2020|access-date=18 March 2020}}</ref>
+| 18 March 2020
+|rowspan="3"|6.4" FHD+ Super AMOLED Infinity-U Display (1080 × 2340 pixels)
+|rowspan="4"|Samsung Exynos 9611 Octa
+|rowspan="2"|64 or 128 GB flash / 4 or 6 GB RAM
+|48 MP (Wide)
+8 MP (Ultrawide)
+5 MP (Depth)
+|20 MP
+|Rear
+|rowspan="4"|6,000 mAh
+|-
+|'''[[Samsung Galaxy M21s]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m21s_specs_price-news-46168.php|title=Samsung Galaxy M21s arrives with an Exynos 9611, 64MP camera, and 6,000 mAh battery|website=gsmArena|date=6 November 2020|access-date=6 November 2020}}</ref>
+| 06 November 2020
+|64 MP (Wide)
+8 MP (Ultrawide)
+5 MP (Depth)
+|rowspan="4"|32 MP
+|Rear
+|-
+|'''[[Samsung Galaxy M31]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m31_goes_official_with_quad_cameras_6000mah_battery_and_android_10-news-41691.php|title=Samsung Galaxy M31 goes official with quad camera, 6,000mAh battery and Android 10|website=gsmArena|date=25 February 2020|access-date=25 February 2020}}</ref>
+| 25 February 2020
+|64 or 128 GB flash / 6 or 8 GB RAM ''(128 GB flash / 6 GB RAM, prime only)''
+|64 MP (Wide)
+8 MP (Ultrawide)
+
+2x 5 MP (Macro/Depth)
+|Rear
+|-
+|'''[[Samsung Galaxy M31s]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m31s_unveiled_with_65_infinityo_samoled_quad_cameras_and_25w_charging_-news-44516.php|title=Samsung Galaxy M31s unveiled with 6.5" AMOLED, quad cameras and 6,000 mAh battery|website=gsmArena|date=30 July 2020|access-date=30 July 2020}}</ref>
+| 30 July 2020
+|6.5" FHD+ Super AMOLED Infinity-O Display (1080 × 2400 pixels)
+|rowspan="2"|128 GB flash /
+6 or 8 GB RAM
+|rowspan="2"|64 MP (Wide)
+12 MP (Ultrawide)
+
+2x 5 MP (Macro/Depth)
+|Side
+|rowspan="2"|25W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M51]]'''<ref name="Android">{{Cite web|title= Samsung Galaxy M51 announced with 7000mAh battery, priced at Rs. 24999 in India|url= https://www.androidcrunch.com/2020/09/10/samsung-galaxy-m51-announced-with-7000mah-battery-priced-at-rs-24999-in-india/|access-date=10 September 2020|website=www.androidcrunch.com|date= 10 September 2020}}</ref>
+| 31 August 2020
+|6.7" FHD+ Super AMOLED Plus Infinity-O Display (1080 × 2400 pixels)
+|Qualcomm Snapdragon 730G 
+|Side
+|7,000 mAh
+|}
+
+===Galaxy Mx2 (3rd generation)===
+{|class="wikitable"
+|-
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy A02|Galaxy M02]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m02_specs_price_sale_date-news-47521.php|title=Samsung Galaxy M02 announced with 6.5" display and 5,000 mAh battery|website=gsmArena|date=2 February 2021}}</ref>
+|6.5" HD+ PLS IPS Infinity-V Display (720 x 1600 pixels)
+|[[Android 10]]; [[One UI|One UI 2]]
+|MediaTek MT6739W
+|2 GB
+3 GB
+|32 GB
+|13 MP (Wide)
+2 MP (Macro)
+|5 MP
+|No
+|rowspan="2"|5,000 mAh
+|No
+|-
+|'''[[Samsung Galaxy A02s|Galaxy M02s]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m02s_is_official_with_a_cheap_price_and_big_battery-news-47072.php|title=Samsung Galaxy M02s is official with big battery and aggressive price|website=gsmArena|date=7 January 2021}}</ref>   
+|6.5" HD+ PLS IPS Infinity-V Display (720 x 1600 pixels)
+|[[Android 10]]; [[One UI|One UI 2]]
+|Qualcomm Snapdragon 450
+|3 GB
+4 GB
+|32 GB
+64 GB
+|13 MP (Wide)
+2 MP (Macro)<br>
+2 MP (Depth)
+|5 MP
+|No
+|rowspan="2"|15W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M12|Galaxy M12]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_unveils_galaxy_m12_with_6000_mah_battery_48_mp_main_camera-news-47600.php|title=Samsung unveils Galaxy M12 with 6,000 mAh battery, 48 MP main camera|website=gsmArena|date=5 February 2021}}</ref>
+|6.5" HD+ 90 Hz PLS IPS Infinity-V Display (720 x 1600 pixels)
+|[[Android 11]]; [[One UI|One UI 3.1]]
+|Samsung Exynos 850
+|3 GB
+4 GB<br>
+6 GB (India)
+|32 GB
+64 GB<br>
+128 GB
+|48 MP (Wide)
+5 MP (Ultrawide)<br>
+2 MP (Macro)<br>
+2 MP (Depth)
+|8 MP
+|Side-mounted
+|5,000 mAh
+6,000 mAh (India)
+|-
+|'''[[Samsung Galaxy M22|Galaxy M22]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m22_silently_launched_-news-50922.php|title=Samsung Galaxy M22 silently launched|website=gsmArena|date=14 September 2021}}</ref>
+|6.4" HD+ 90 Hz Super AMOLED Infinity-U Display (720 x 1600 pixels)
+|[[Android 11]]; [[One UI|One UI 3.1]]
+| rowspan="2" |MediaTek Helio G80
+|4 GB
+6 GB
+|64 GB
+128 GB
+|48 MP (Wide)
+8 MP (Ultrawide)<br>
+2 MP (Macro)<br>
+2 MP (Depth)
+|13 MP
+|Side-mounted
+|5,000 mAh
+|rowspan="2"|25W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M32|Galaxy M32]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m32_goes_official_with_90hz_amoled_and_6000_mah_battery-news-49672.php|title=Samsung Galaxy M32 goes official with 90Hz AMOLED display and 6,000 mAh battery|website=gsmArena|date=21 June 2021}}</ref>
+|6.4” FHD+ 90 Hz Super AMOLED Infinity-U Display (1080 x 2400 pixels) 
+|[[Android 11]]; [[One UI|One UI 3.1]]
+|4 GB
+6 GB<br>
+8 GB
+|64 GB
+128 GB
+|64 MP (Wide)
+8 MP (Ultrawide)<br>
+2 MP (Macro)<br>
+2 MP (Depth)
+|20 MP
+|Side-mounted
+|5,000 mAh
+6,000 mAh (India)
+|-
+|'''[[Samsung Galaxy M32 5G|Galaxy M32 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m32_5g_specs_price_sale_date-news-50656.php|title=Samsung Galaxy M32 5G announced: Dimensity 720 and 48MP quad camera|website=gsmArena|date=25 August 2021}}</ref>
+|6.5" HD+ PLS IPS Infinity-V Display (720 x 1600 pixels)
+|[[Android 11]]; [[One UI|One UI 3.1]]
+|MediaTek Dimensity 720
+|6 GB
+8 GB
+|128 GB
+|48 MP (Wide)
+8 MP (Ultrawide)<br>
+5 MP (Macro)<br>
+2 MP (Depth)
+|13 MP
+|Side-mounted
+|rowspan="3"|5,000 mAh
+|rowspan="2"|15W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M42 5G|Galaxy M42 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m42_5g_brings_sd_750g_and_5000_mah_battery-news-48873.php|title=Samsung Galaxy M42 5G brings Snapdragon 750G and 5,000 mAh battery|website=gsmArena|date=28 April 2021}}</ref>
+|6.6" HD+ Super AMOLED Infinity-U Display (720 x 1600 pixels)
+|[[Android 11]]; [[One UI|One UI 3.1]]
+|Qualcomm Snapdragon 750G
+|6 GB
+8 GB
+|128 GB
+|48 MP (Wide)
+8 MP (Ultrawide)<br>
+5 MP (Macro)<br>
+5 MP (Depth)
+|20 MP
+|Optical
+|-
+|'''[[Samsung Galaxy M52 5G|Galaxy M52 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m52_5g_deemed_official_in_poland-news-51120.php|title=Samsung Galaxy M52 5G quietly goes official|website=gsmArena|date=24 September 2021}}</ref>
+|6.7" FHD+ 120 Hz Super AMOLED Plus Infinity-O Display (1080 x 2400 pixels)
+|[[Android 11]]; [[One UI|One UI 3.1]]
+|Qualcomm Snapdragon 778G
+|6 GB
+|128 GB
+|64 MP (Wide)
+12 MP (Ultrawide)<br>
+5 MP (Macro)
+|32 MP
+|Side-mounted
+|rowspan="2"|25W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M62|Galaxy M62]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m62_is_the_f62_for_the_rest_of_the_world_launching_on_march_3-news-47904.php|title=Samsung Galaxy M62 is the F62 for the rest of the world, launching on March 3|website=gsmArena|date=24 February 2021}}</ref>
+|6.7" FHD+ Super AMOLED Plus Infinity-O Display (1080 x 2400 pixels)
+|[[Android 11]]; [[One UI|One UI 3]]
+|Samsung Exynos 9825
+|8 GB
+|128 GB
+256 GB
+|64 MP (Wide)
+12 MP (Ultrawide)<br>
+5 MP (Macro)<br>
+5 MP (Depth)
+|32 MP
+|Side-mounted
+|7,000 mAh
+|}
+
+===Galaxy Mx3 (4th generation) ===
+
+{| class="wikitable"
+|-
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy M13|Galaxy M13]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_quietly_makes_the_galaxy_m13_official-news-54450.php|title=Samsung quietly makes the Galaxy M13 official|website=gsmArena|date=27 May 2022}}</ref>
+|6.6" FHD+ PLS IPS Infinity-V Display<br>(1080 x 2408 pixels)
+|[[Android 12]]; [[One UI|One UI Core 4/4.1]]
+|Samsung Exynos 850
+|4 GB
+6 GB
+|64 GB
+128 GB
+|50 MP (Wide)
+5 MP (Ultrawide)<br>
+2 MP (Depth)
+|8 MP
+|Side-mounted
+|5000 mAh<br>6000 mAh (India)
+|15W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M13 5G|Galaxy M13 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m13_4g_and_m13_5g_announced-news-55050.php|title=Samsung Galaxy M13 4G and M13 5G announced|website=gsmArena|date=14 July 2022}}</ref>
+|6.5" HD+ 90 Hz PLS IPS Infinity-V Display<br>(720 x 1600 pixels)
+|[[Android 12]]; [[One UI|One UI Core 4]]
+|MediaTek Dimensity 700
+|4 GB
+6 GB
+|64 GB
+128 GB
+|50 MP (Wide)
+2 MP (Depth)
+|5 MP
+|Side-mounted
+|5000 mAh
+|15W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M23 5G|Galaxy M23 5G]]'''<ref name="M23 & M33">{{Cite web|url=https://www.gsmarena.com/samsungs_galaxy_m33_and_m23_are_official-news-53427.php|title=Samsung's Galaxy M33 and M23 are official|website=gsmArena|date=4 March 2022}}</ref>
+|6.6" FHD+ 120 Hz TFT LCD Infinity-V Display (1080 x 2408 pixels)
+|[[Android 12]]; [[One UI|One UI 4.1]]
+|Qualcomm Snapdragon 750G
+|4 GB
+6 GB
+|128 GB
+|50 MP (Wide)
+8 MP (Ultrawide)<br>
+2 MP (Depth)
+|8 MP
+|Side-mounted
+|5000 mAh
+|25W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M33 5G|Galaxy M33 5G]]'''<ref name="M23 & M33"/>
+|6.6" FHD+ 120 Hz TFT LCD Infinity-V Display (1080 x 2408 pixels)
+|[[Android 12]]; [[One UI|One UI 4.1]]
+|Samsung Exynos 1280
+|6 GB
+8 GB
+|128 GB
+|50 MP (Wide)
+8 MP (Ultrawide)<br>
+2 MP (Depth)<br>
+2 MP (Macro)
+|8 MP
+|Side-mounted
+|5000 mAh<br>6000 mAh (India)
+|25W Adaptive Fast Charging
+|-
+|'''[[Samsung Galaxy M53 5G|Galaxy M53 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m53_goes_official_a_budget_a73_that_keeps_the_108mp_camera-news-53876.php|title=Samsung Galaxy M53 goes official: a budget A73 that keeps the 108MP camera|website=gsmArena|date=9 April 2022}}</ref>
+|6.7" FHD+ 120 Hz Super AMOLED Plus Infinity-O Display (1080 x 2408 pixels)
+|[[Android 12]]; [[One UI|One UI 4.1]]
+|MediaTek Dimensity 900
+|6 GB
+8 GB
+|128 GB
+256 GB
+|108 MP (Wide)
+8 MP (Ultrawide)<br>
+2 MP (Depth)<br>
+2 MP (Macro)
+|32 MP
+|Side-mounted
+|5000 mAh
+|25W Adaptive Fast Charging
+|}
+
+=== Galaxy Mx4 (5th generation) === 
+{| class="wikitable" style="margin-bottom: 10px;"
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Ultrasonc Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy M04|Galaxy M04]]'''<ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m04_specs_price_sale_date-news-56830.php|title= Samsung Galaxy M04 unveiled: Snapdragon 8 gen 3 SoC and 5,000 mAh battery|author= |date= 10 December 2022|website= GSMArena|publisher= |access-date= |quote=}}</ref>
+|6.5" HD+ PLS IPS<br>
+Infinity-V Display (720 x 1600 pixels)
+|[[Android 12]]
+One UI Core 4.1
+
+|Mediatek Helio P35
+|4 GB
+|64 GB
+128 GB
+|13 MP (Wide)
+2MP (Depth)
+|5 MP
+|No
+|5000 mAh
+|15W Fast Charging
+|-
+|'''[[Samsung Galaxy A05|Galaxy M14]]'''
+|6.7" FHD+ 90 Hz PLS IPS<br>Infinity-U Display (1080 x 2400 pixels)
+|[[Android 13]]
+[[One UI|One UI Core 5.1]]
+|Qualcomm Snapdragon 680 4G
+|4 GB
+6 GB
+|64 GB
+128 GB
+|50 MP (Wide)
+2 MP (Macro)<br>
+2 MP (Depth)
+|13 MP
+|Side-mounted
+|5000 mAh
+|25W Fast Charging
+|-
+|'''[[Samsung Galaxy M14 5G|Galaxy M14 5G]]'''<ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m14_5g_price_availability-news-57822.php|title= Samsung Galaxy M14 5G brings Exynos 1330 and 6,000mAh battery|date= 8 March 2023|website= GSMArena}}</ref>
+|6.6" FHD+ 90 Hz PLS IPS<br>
+Infinity-V Display (1080 x 2408 pixels)
+|[[Android 13]]
+[[One UI|One UI Core 5.1]]
+|Samsung Exynos 1330
+|4 GB
+6 GB
+|64 GB
+128 GB
+|50 MP (Wide)
+2 MP (Macro)<br>
+2 MP (Depth)
+|13 MP
+|Side-mounted
+|6000 mAh
+|15W Adaptive Fast Charging
+25W Adaptive Fast Charging (India)
+
+|-
+|'''[[Samsung Galaxy M34 5G|Galaxy M34 5G]]'''<ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m34_announced_with_4_os_updates_50mp_camera_with_ois-news-59116.php|title= Samsung Galaxy M34 announced with 4 OS updates, 50MP camera with OIS|date= 7 July 2023|website= GSMArena}}</ref><ref>{{cite web|url= https://www.shortenews.in/2023/07/samsung-galaxy-m34-5g-first-impression-in-india.html|title= Samsung Galaxy M34 5G: Affordable Brilliance with Powerful Camera and Vibrant Display|date= 8 July 2023|website= ShortNews|access-date= 11 July 2023|archive-date= 11 July 2023|archive-url= https://web.archive.org/web/20230711071833/https://www.shortenews.in/2023/07/samsung-galaxy-m34-5g-first-impression-in-india.html|url-status= dead}}</ref>
+|6.5" FHD+ 120 Hz Super AMOLED<br>
+Infinity-U Display (1080 x 2400 pixels)
+|[[Android 13]]
+[[One UI|One UI 5.1]]
+|Samsung Exynos 1280
+|6 GB
+8 GB
+|128 GB
+256 GB
+|50 MP (Wide)
+8 MP (Ultrawide)<br>
+2 MP (Macro)
+|13 MP
+|Side-mounted
+|6000 mAh
+|25W Fast Charging
+|-
+|'''[[Samsung Galaxy M54 5G|Galaxy M54 5G]]'''<ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m54_price_availability-news-57984.php|title= Samsung Galaxy M54 silently goes official as an amped up version of the A54|last= |first= |date= 22 March 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref>
+|6.7" FHD+ 120 Hz Super AMOLED+<br>
+Infinity-O Display (1080 x 2400 pixels)
+|[[Android 13]]
+[[One UI|One UI 5.1]]
+|Samsung Exynos 1380
+|8 GB
+|128 GB
+256 GB
+|108 MP (Wide)
+8 MP (Ultrawide)<br>
+2 MP (Macro)
+|32 MP
+|Side-mounted
+|6000 mAh
+|25W Fast Charging
+|}
+
+===Galaxy Mx5 (6th generation)===
+{|class="wikitable"
+|+
+!Model
+!Announced Date
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy M05|Galaxy M05]]'''<ref>{{Cite web|title=Samsung Galaxy M05 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m05-13327.php|access-date=2024-09-27 |website=www.gsmarena.com}}</ref>
+|10 September 2024
+|6.7" HD+ PLS LCD Display (720 x 1600 pixels)
+|[[Android 14]]; One UI Core 6.0
+|Mediatek Helio G85
+|4GB
+|64GB
+|50 MP (wide)<br>2 MP (macro)
+|8 MP
+|No
+|5000 mAh
+|rowspan="3"|25W Fast Charging
+|-
+|'''[[Samsung Galaxy M15 5G|Galaxy M15 5G]]'''<ref>{{Cite web|title=Samsung Galaxy M15 - Full phone specifications|url=https://m.gsmarena.com/samsung_galaxy_m15-12833.php|access-date=2024-06-06|website=m.gsmarena.com}}</ref>
+|09 March 2024
+|6.5" FHD+ 90 Hz Super AMOLED Display (1080 x 2340 pixels)
+|rowspan="4"|Android 14; One UI 6.1
+|Mediatek Dimensity 6100 Plus
+|4 GB<br>6 GB<br>8 GB
+|rowspan="4"|128 GB<br>256 GB
+|50 MP (wide)<br>5 MP (ultrawide)<br>2 MP (macro)
+|rowspan="2"|13 MP
+|rowspan="2"|Side-mounted
+|rowspan="2"|6,000 mAh
+|-
+|'''[[Samsung Galaxy M35 5G|Galaxy M35 5G]]'''<ref>{{Cite web|title=Samsung Galaxy M35 - Full phone specifications|url=https://m.gsmarena.com/samsung_galaxy_m35-13006.php|access-date=2024-06-17|website=m.gsmarena.com}}</ref>
+|24 May 2024
+|6.6" FHD+ 120Hz Super AMOLED Display (1080 x 2340 pixels)
+|Samsung Exynos 1380
+|6 GB<br>8 GB
+|rowspan="3"|50 MP (wide)<br>8 MP (ultrawide)<br>2 MP (macro)
+|-
+|'''[[Samsung Galaxy M55 5G|Galaxy M55 5G]]'''<ref>{{Cite web|title=Samsung Galaxy M55 5G - Price in India, Specifications, Comparison (11th June 2024)|url=https://www.gadgets360.com/samsung-galaxy-m55-5g-price-in-india-125073|access-date=2024-06-11|website=Gadgets 360|language=en}}</ref>
+|28 March 2024
+|rowspan="2"|6.7" FHD+ 120 Hz Super AMOLED+ Display (1080 x 2400 pixels)
+|rowspan="2"|Qualcomm Snapdragon 7 Gen 1
+|8 GB<br>12 GB
+|rowspan="2"|50 MP
+|rowspan="2"|In-display (Optical)
+|rowspan="2"|5,000 mAh
+|rowspan="2"|45 W Fast Charging
+|-
+|'''[[Samsung Galaxy M55s 5G|Galaxy M55s 5G]]'''<ref>{{Cite web|title=Samsung Galaxy M55s - Pictures, Prices, Full specifications|url=https://gsm-arena.com/mobiles/5538/samsung-galaxy-m55s|access-date=2024-09-27|website=gsm-arena.com}}</ref>
+|24 September 2024
+|8 GB
+|}
+
+===Galaxy Mx6 (7th generation)===
+{|class="wikitable"
+|+
+!Model
+!Announced Date
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy M06 5G|Galaxy M06 5G]]'''<ref>{{Cite web |title=Samsung Galaxy M06 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m06-13681.php |access-date=2025-03-06 |website=www.gsmarena.com}}</ref>
+| 27 February 2025
+|6.7" HD+ PLS LCD (720 x 1600 pixels) 
+|rowspan="4"|[[Android 15]]; One UI 7.0
+|rowspan="2"|Mediatek Dimensity 6300 (6 nm)
+|4 GB<br>6 GB
+|128 GB
+|50 MP (wide)<br>
+2 MP (depth)
+|8 MP
+|rowspan="3"|Side-mounted
+|rowspan="4"|5000 mAh
+|rowspan="3"|25W Fast Charging
+|-
+|'''[[Samsung Galaxy M16 5G|Galaxy M16 5G]]'''<ref>{{Cite web |title=Samsung Galaxy M16 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m16-13680.php |access-date=2025-03-06 |website=www.gsmarena.com}}</ref>
+| 27 February 2025
+|6.7" FHD+ 90 Hz Super AMOLED Display (1080 x 2340 pixels)
+|4 GB<br>6 GB<br>8 GB
+|rowspan="3"|128 GB<br>256 GB
+|50 MP (wide)<br>
+5 MP (ultrawide)<br>
+2 MP (macro)
+|rowspan="2"|13 MP
+|-
+|'''[[Samsung Galaxy M36 5G|Galaxy M36 5G]]'''<ref>{{Cite web |title=Samsung Galaxy M36 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m36_5g-13967.php |access-date=2025-07-09 |website=www.gsmarena.com}}</ref>
+| 27 June 2025
+|6.7" FHD+ 120 Hz Super AMOLED Display (1080 x 2340 pixels)
+|Samsung Exynos 1380 (5 nm)
+|6 GB<br>8 GB
+|rowspan="2"|50 MP (wide)<br>
+8 MP (ultrawide)<br>
+2 MP (macro)
+|-
+|'''[[Samsung Galaxy M56 5G|Galaxy M56 5G]]'''<ref>{{Cite web |title=Samsung Galaxy M56 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m56_5g-13801.php |access-date=2025-04-18 |website=www.gsmarena.com}}</ref>
+| 17 April 2025
+|6.74" FHD+ 120 Hz Super AMOLED+ Display (1080 x 2340 pixels)
+|Samsung Exynos 1480 (4 nm)
+|8 GB
+|12 MP
+|In-display (Optical)
+|45W Fast Charging
+|}
+
+===Galaxy Mx7 (8th generation)===
+<div class="overflowbugx" style="overflow:auto; width:100%;">
+{| class="wikitable" style="text-align:center; font-size:90%;"
+! colspan="2" | Model
+! style="min-width: 8em" | M07<ref>{{Cite web |title=Samsung Galaxy M07 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m07-14100.php |access-date=2025-11-20 |website=www.gsmarena.com}}</ref>
+! style="min-width: 8em" | M17<ref>{{Cite web |title=Samsung Galaxy M17 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m17_5g-14221.php |access-date=2025-11-20 |website=www.gsmarena.com}}</ref>
+! style="min-width: 8em" | M17e <ref>{{Cite web |title=Samsung Galaxy M17e - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m17e_5g-14534.php |access-date=2026-06-12 |website=www.gsmarena.com}}</ref>
+! style="min-width: 8em" | M47 <ref>{{Cite web |title=Samsung Galaxy M47 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_m47_5g-14749.php |access-date=2026-09-24 |website=www.gsmarena.com}}</ref>
+|-
+! colspan="2" | Support status
+| colspan="4" style="background:#d4f4b4" | Supported
+|-
+! rowspan="2" | Dates
+! Announced
+| 18 September 2025
+| 10 October 2025
+| rowspan="2" | 17 March 2026
+| 29 June 2026
+|-
+! Released
+| 01 October 2025
+| 13 October 2025
+| 04 July 2026
+|-
+! rowspan="3" | OS
+! Initial
+| colspan="2" | [[One UI|One UI 7]]<br>{{small|[[Android 15]]}}
+| colspan="1" | One UI 8<br>{{small|[[Android 16]]}}
+| colspan="1" | One UI 8.5<br>{{small|[[Android 16]]}}
+|-
+! Latest
+| colspan="3" | One UI 8<br>{{small|[[Android 16]]}}
+| colspan="1" | One UI 8.5<br>{{small|[[Android 16]]}}
+|-
+! Support
+| colspan="4" | 6 major Android updates
+|-
+! rowspan="3" | Dimensions<br>{{small|mm (in)}}
+! Height
+| {{convert|167.4|mm|in|abbr=values}}
+| {{convert|164.4|mm|in|abbr=values}}
+| {{convert|167.4|mm|in|abbr=values}}
+| {{convert|162.4|mm|in|abbr=values}}
+|-
+! Width
+| {{convert|77.4|mm|in|abbr=values}}
+| {{convert|77.9|mm|in|abbr=values}}
+| {{convert|77.4|mm|in|abbr=values}}
+| {{convert|78.2|mm|in|abbr=values}}
+|-
+! Depth
+| {{convert|7.6|mm|in|abbr=values}}
+| {{convert|7.5|mm|in|abbr=values}}
+| {{convert|8.2|mm|in|abbr=values}}
+| {{convert|8.1|mm|in|abbr=values}}
+|-
+! colspan="2" | Weight<br>{{small|g (lb)}}
+| {{convert|184|g|lb|abbr=values}}
+| {{convert|192|g|lb|abbr=values}}
+| {{convert|199|g|lb|abbr=values}}
+| {{convert|206|g|lb|abbr=values}}
+|-
+! colspan="2" | Colors
+| {{Color box|#211e16|border=silver}}
+| {{Color box|#c9c9c8|border=silver}} {{Color box|#404145|border=silver}} 
+| {{Color box|#72b0bd|border=silver}} {{Color box|#b2a1ce|border=silver}}
+| {{Color box|#1f9eaf|border=silver}} {{Color box|#b81b36|border=silver}}  
+|-
+! rowspan="6" | Display
+! Size
+| colspan="4" | {{convert|6.7|in|mm|abbr=on}}
+|-
+! Resolution
+| 720 x 1600 px
+| 1080 x 2340 px
+| 720 x 1600 px
+| 1080 x 2340 px
+|-
+! Refresh Rate
+| colspan="2" | 90&nbsp;Hz
+| colspan="2" | 120&nbsp;Hz
+|-
+! Type
+| PLS LCD
+| Super AMOLED
+| PLS LCD
+| Super AMOLED
+|-
+! Camera cutout
+| colspan="3" | Infinity-U
+| Infinity-O
+|-
+! Glass
+| {{n/a}}
+| Corning Gorilla Glass Victus
+| {{n/a}}
+| Corning Gorilla Glass Victus+
+|-
+! colspan="2" | Front camera
+| 8 MP
+| 13 MP
+| 8 MP
+| 12 MP
+|-
+! rowspan="4" | Rear cameras
+! Wide
+| colspan="4" | 50 MP
+|-
+! Ultrawide
+| {{n/a}}
+| 5 MP
+| {{n/a}}
+| 5 MP
+|-
+! Macro
+| {{n/a}}
+| 2 MP
+| {{n/a}}
+| 2 MP
+|-
+! Depth
+| 2 MP
+| {{n/a}}
+| 2 MP
+| {{n/a}}
+|-
+! colspan="2" | RAM
+| 4 GB
+| 4 GB<br>6 GB<br>8 GB
+| 4 GB<br>6 GB
+| 6 GB<br>8 GB
+|-
+! colspan="2" | Storage
+| 64 GB
+| colspan="2" | 128 GB
+| 128 GB<br>256 GB
+|-
+! colspan="2" | Processor
+| {{small|MediaTek}}<br />Helio G99 (6 nm)
+| {{small|Samsung}}<br />Exynos 1330 (5 nm)
+| {{small|MediaTek}}<br />Dimensity 6300 (6 nm)
+| {{small|Qualcomm}}<br />Snapdragon 6 Gen 3 (4 nm)
+|-
+! colspan="2" | Network Technology
+| GSM / HSPA / LTE
+| colspan="3" | GSM / HSPA / LTE / 5G
+|-
+! colspan="2" | Fingerprint Sensor
+| colspan="4" | Side-mounted
+|-
+! rowspan="3" | Battery
+! Capacity<br>(mAh)
+| colspan="2" | 5000
+| colspan="2" | 6000
+|-
+! Replaceable
+| colspan="4" {{no}}
+|-
+! Fast<br>Charging
+| colspan="3" | 25 W 
+| 45 W
+|-
+! colspan="2" | 3.5&nbsp;mm headphone jack
+| {{yes}}
+| {{no}}
+| {{yes}}
+| {{no}}
+|-
+! colspan="2" | NFC
+| {{no}}
+| {{yes}}
+| {{no}}
+| {{yes}}
+|-
+! colspan="2" | [[IP code|IP]] rating
+| colspan="3" | IP54
+| IP64
+|}
+</div>
+
+== References ==
+{{Reflist}}
+{{Samsung smartphone}}
+{{Samsung phones}}
+{{Samsung Galaxy M}}
+
+[[Category:Samsung smartphones|Galaxy M series]]
+[[Category:Samsung Galaxy|M series]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung mobile series]]
+[[Category:Samsung Galaxy M series| ]]

@@ -1,0 +1,118 @@
+{{Short description|2023 Android-based smartphone by Samsung}}
+{{Distinguish|Samsung Galaxy A54 5G}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M54 5G <br /> <small>(Samsung Galaxy F54 5G in India)</small>
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = <!-- file name only, i.e. example.png -->
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = 
+| brand = [[Samsung Galaxy]]
+| developer = [[Samsung Electronics]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = '''M54:''' Dark Blue, Silver <br /> '''F54:''' Meteor Blue, Stardust Silver
+| series = [[Samsung Galaxy M series|Galaxy M]]/[[Samsung Galaxy F series|Galaxy F]]
+| networks = GSM / HSPA / LTE / 5G
+| released = '''M54:''' {{Start date and age|2023|03|22}} <br /> '''F54:''' {{Start date and age|2023|06|06}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy M53 5G]] <br /> [[Samsung Galaxy F52 5G]]
+| successor = [[Samsung Galaxy M55 5G]]
+| related = [[Samsung Galaxy A54 5G]] <br /> [[Samsung Galaxy M04]] <br /> [[Samsung Galaxy A05|Samsung Galaxy M14]] <br /> [[Samsung Galaxy M14 5G]] <br /> [[Samsung Galaxy M34 5G]] <br /> [[Samsung Galaxy F14 5G]] <br /> [[Samsung Galaxy F34 5G]]
+| type = [[Phablet]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|164.9|mm|in|abbr=on}} H <br /> {{convert|77.3|mm|in|abbr=on}} W <br /> {{convert|8.4|mm|in|abbr=on}} D
+| weight = {{convert|199|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 13]] with [[One UI]] 5.1 <br /> '''Current:''' [[Android 16]] with [[One UI]] 8.5
+| soc = [[Exynos]] 1380 (5 nm)
+| cpu = Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MP5
+| modem = Samsung Exynos 1380
+| memory = 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = '''M54:''' 128 and 256{{Nbsp}}GB <br /> '''F54:''' 256{{Nbsp}}GB
+| memory_card = microSDXC
+| sim = Dual SIM (Nano-SIM, dual stand-by)
+| battery = 6000 mAh
+| charging = Fast charging 25W
+| input = * [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Compass]]
+| display = {{convert|6.7|in|mm|abbr=on}}, Infinity-O Display<br />1080 x 2400 px resolution, 20:9 [[aspect ratio]] (~393 ppi density)<br />Super AMOLED Plus, 120Hz [[refresh rate]]
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' [[Samsung]] [[ISOCELL]] S5KHM6; 108 [[Megapixel|MP]], {{F/|1.8}}, 23mm, FoV 87°, 1/1.67", 0.64μm, PDAF, OIS
+| '''Ultrawide:''' [[Samsung]] [[ISOCELL]] S5K4HA; 8 [[Megapixel|MP]], {{F/|2.2}}, 16mm, FoV 123°, 1/3.94", 1.12μm
+| '''Macro:''' GalaxyCore GC02M1; 2 [[Megapixel|MP]], {{F/|2.4}}, 26mm, 1/5.0", 1.75μm, fixed focus
+| '''Features:''' LED flash, panorama, HDR
+| '''Video:''' [[4K resolution|4K]]@30fps, [[1080p]]@30/60fps
+}}
+| front_camera = {{ubl
+| Sony IMX 616; 32 [[Megapixel|MP]], {{F/|2.2}}, 25mm (wide), FoV 82.1°, 1/2.76", 0.8μm
+| '''Video:''' [[4K resolution|4K]]@30fps, [[1080p]]@30fps
+}}
+| sound = Loudspeaker
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5.2|Bluetooth 5.2]], A2DP, LE<br />A-GPS, GLONASS, GALILEO, BDS
+| model_number = '''M54:''' SM-M546B, SM-M546B/DS <br /> '''F54:''' SM-E546B, SM-E546B/DS
+| codename = m54x
+| other = 
+| sar = 
+| hac = 
+| website = https://www.samsung.com
+| references = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m54-12189.php|title= Samsung Galaxy M54 5G|last= |first= |date= 22 March 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref>
+| made_in = South Korea
+}}
+The '''Samsung Galaxy M54 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy M series|Galaxy M series]]. This phone was announced on 22 March 2023.<ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m54_price_availability-news-57984.php|title= Samsung Galaxy M54 silently goes official as an amped up version of the A54|last= |first= |date= 22 March 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.phonearena.com/news/samsung-galaxy-m54-official-specs_id146394|title= Samsung Galaxy M54 quietly unveiled: massive display, impressive camera|last= Cosmin|first= Vasile|date= 22 March 2023|website= PhoneArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url= https://www.91mobiles.com/hub/samsung-galaxy-m54-launched-specifications/|title= Samsung Galaxy M54 with 6,000mAh battery, 108MP camera, 120Hz display launched: check out the complete specifications|last= Sai|first= Krishna|date= 22 March 2023|website= 91Mobiles|publisher= |access-date= |quote= |archive-date= 4 June 2023|archive-url= https://web.archive.org/web/20230604114005/https://www.91mobiles.com/hub/samsung-galaxy-m54-launched-specifications/|url-status= dead}}</ref><ref>{{cite web |url= https://www.gizmochina.com/2023/03/23/samsung-galaxy-m54-launch/|title= Samsung Galaxy M54 goes official; features a 6.7-inch FHD+ display, Exynos 1380 SoC, 8GB RAM, and more|last= |first= |date= 22 March 2023|website= Gizmochina|publisher= |access-date= |quote=}}</ref> In India, the Samsung Galaxy M54 5G was sold as the '''Samsung Galaxy F54 5G''' only in 8/256{{Nbsp}}GB memory configuration.<ref>{{Cite web |last=Peter |title=Samsung Galaxy F54 goes official |url=https://www.gsmarena.com/samsung_galaxy_f54_goes_on_preorder_in_india-news-58791.php |access-date=2025-04-14 |website=GSMArena.com |language=en-US}}</ref>
+
+== Design ==
+The front is made of [[Corning Inc.|Corning]] [[Gorilla Glass|Gorilla Glass 5]], while the back and frame are made of glossy.
+
+On the bottom side, there is a [[microphone]], a [[USB-C]] port and a [[Loudspeaker|speaker]]. On the top side, there is an additional microphone. On the left side, there is a [[dual SIM]] tray with a [[SD card#microSD|microSD]] slot. On the right side, there is the volume rocker and the power button, with a built-in [[fingerprint scanner]].
+
+The smartphones are sold in the following color options:
+{| class="wikitable mw-collapsible"
+! rowspan="2" |Color
+! colspan="2" |Name
+|-
+! Galaxy M54 5G
+! Galaxy F54 5G
+|-
+| bgcolor="142742" |
+| Dark [[Blue]]
+| Meteor Blue
+|-
+| bgcolor="Silver" | 
+| [[Silver (color)|Silver]]
+| Stardust Silver
+|}
+
+== Specifications ==
+
+=== Hardware ===
+The smartphones are equipped with the same [[Exynos]] 1380 as the [[Samsung Galaxy A54 5G]]. The Galaxy M54 5G was sold in 128&nbsp;GB and 256&nbsp;GB storage variants,<ref>{{Cite web |last=Jeet |date=2023-03-23 |title=Samsung Galaxy M54 goes official; features a 6.7-inch FHD+ display, Exynos 1380 SoC, 8GB RAM, and more |url=https://www.gizmochina.com/2023/03/23/samsung-galaxy-m54-launch/ |access-date=2025-04-15 |website=Gizmochina |language=en-US}}</ref> while the Galaxy F54 5G was sold only in 256&nbsp;GB storage variant. Both smartphones feature 8&nbsp;GB of RAM. The storage of both smartphones can be expanded by a microSD card to up to 1&nbsp;TB.
+
+The smartphones feature a non-removable lithium-polymer 6000&nbsp;mAh battery and a 25&nbsp;W fast charging support.<ref>{{Cite web |date=2023-03-23 |title=Samsung Galaxy M54 launched: A longer-lasting Galaxy A54 with 108MP camera |url=https://www.androidauthority.com/samsung-galaxy-m54-3301304/ |access-date=2025-04-15 |website=Android Authority |language=en}}</ref>
+
+=== Software ===
+The smartphones initially were released with [[One UI]] 5.1 based on [[Android 13]] and later were updated to One UI 6.1 based on [[Android 14]].
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy M}}
+{{Samsung Galaxy F}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M54]]
+[[Category:Samsung Galaxy M series|M54]]

@@ -1,0 +1,153 @@
+{{Short description|2024 Android-based smartphone by Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A55 5G<br/>Samsung Galaxy Quantum5
+| subtitle = 
+| part_of = 
+| logo = 
+| logo_size = 
+| logo_alt = 
+| image = Samsung Galaxy A55 5G 2024.jpg
+| image_size = 
+| alt = 
+| caption = 
+| codename = 
+| aka = 
+| brand = [[Samsung Galaxy]]
+| developer = 
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| colors = Awesome Iceblue, Awesome Lilac, Awesome Lemon, Awesome Navy
+| series = [[Samsung Galaxy A series]]
+| series_label = 
+| family = 
+| model_number = SM-A5560, SM-A556B, SM-A556B/DS, SM-A556E, SM-A556E/DS, SM-A556V
+| networks = GSM / HSPA / LTE / 5G
+| released = {{Start date and age|2024|03|15}}
+| available = <!-- Country {{Start date|df=y|YYYY|MM|DD}} (Retailer) -->
+| units_sold = 
+| predecessor = [[Samsung Galaxy A54 5G]]
+| successor = [[Samsung Galaxy A56 5G]]
+| related = [[Samsung Galaxy A05]]<br />[[Samsung Galaxy A15]]<br />[[Samsung Galaxy A25 5G]]<br />[[Samsung Galaxy A35 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|161.1|mm|in|abbr=on}} H <br /> {{convert|77.4|mm|in|abbr=on}} W <br /> {{convert|8.2|mm|in|abbr=on}} D
+| weight = {{convert|213|g|oz|abbr=on}}
+| os = '''Original''': [[Android 14]] with [[One UI#One UI 6|One UI 6.1]] <br> '''Current''': [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = [[Exynos]] 1480
+| cpu = Octa-core (4x2.7 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)
+| gpu = Xclipse 530
+| modem = 
+| memory = 8 and 12{{Nbsp}}GB RAM
+| storage = 128 and 256{{Nbsp}}GB
+| memory_card = 
+| sim = Nano-SIM and [[eSIM]] or [[dual SIM]] (Nano-SIM)
+| battery = Li-Ion 5000 mAh
+| charging = Super Fast charging 25W
+| display = {{convert|6.6|in|mm|abbr=on}}<br />{{Resx|1080|2340}} px resolution, 19.5:9 ratio (~396 ppi density)<br />Super AMOLED, 120Hz [[refresh rate]], [[HDR10+]]<br />[[Always On Display|Always On]]
+| media = 
+| sound = Stereo speakers
+| rear_camera = {{ubl
+| '''Triple-Camera Setup'''
+| '''Primary:''' Sony IMX 906; 50 MP, f/1.8, 23mm, FoV 85.3°, 1/1.56", 1.0µm, PDAF, OIS
+| '''Ultrawide:''' Sony IMX 258; 12 MP, f/2.2, 13mm, FoV 116.3°, 1/3.06", 1.12µm
+| '''Macro:''' 5 MP, f/2.4, fixed focus
+| '''Camera features:''' LED flash, panorama, HDR
+| '''Video recording:''' 4K@30fps, 1080p@30/60fps, 720p@480fps; gyro-EIS
+}}
+| front_camera = {{ubl
+| Sony IMX 616; 32 MP, f/2.2, 26mm (wide), FoV 82.5°, 1/2.74", 0.8µm
+| '''Video recording:''' 4K@30fps, 1080p@30/60fps
+}}
+| connectivity = [[Wi-Fi 6]] 802.11 a/b/g/n/ac/ax (dual-band, Wi-Fi Direct)<br />Bluetooth	5.3 (A2DP, LE)
+| input = * [[Multi-Touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C]] 2.0
+* [[Fingerprint scanner]]
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Barometer]]
+| water_resistance = [[IP code|IP67]]
+| other = 
+| status = 
+| hac = 
+| test_mode = 
+| made_in = 
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-a55-5g/}}
+| references =
+}}
+The '''Samsung Galaxy A55 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|Galaxy 
+A series]].<ref>{{Cite web|url=https://www.androidpolice.com/samsung-galaxy-a55/|title=Samsung Galaxy A55: News, leaks, price, and release window|last=Rajesh|first=Pandey|website=Android Police|date=9 February 2024 |access-date=2024-02-11|archive-date=2025-03-31|archive-url=https://web.archive.org/web/20250331053522/https://www.androidpolice.com/samsung-galaxy-a55/|url-status=live}}</ref><ref>{{Cite web|url=https://www.techadvisor.com/article/2095733/samsung-galaxy-a55.html|title=Samsung Galaxy A55 5G: Everything you need to know|last=Artur|first=Tomala|website=TechAdvisor|access-date=2024-02-11|archive-date=2024-11-09|archive-url=https://web.archive.org/web/20241109003324/https://www.techadvisor.com/article/2095733/samsung-galaxy-a55.html|url-status=live}}</ref> It was announced on March 11, 2024 and was released four days later, alongside the [[Samsung Galaxy A35 5G|Galaxy A35 5G]].<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a55-12824.php|title=Samsung Galaxy A55 - Full phone specifications|date=11 March 2024|website=GSMArena|access-date=17 August 2025|archive-date=17 August 2025|archive-url=https://web.archive.org/web/20250817115301/https://www.gsmarena.com/samsung_galaxy_a55-12824.php|url-status=live}}</ref><ref>{{Cite web|url=https://www.gsmarena.com/samsungs_galaxy_a55_5g_and_a35_5g_are_official_and_extra_secure-news-61922.php|title=Samsung's Galaxy A55 and A35 are official with 6.6" OLED screens, focus on security|date=11 March 2024|website=GSMArena}}</ref><ref name=":0">{{Cite web|url=https://news.samsung.com/global/samsung-galaxy-a55-5g-and-galaxy-a35-5g-awesome-innovations-and-security-engineered-for-everyone|title=Samsung Galaxy A55 5G and Galaxy A35 5G: Awesome Innovations and Security Engineered for Everyone|date=11 March 2024|website=Samsung Newsroom}}</ref><ref>{{Cite web|url=https://www.androidauthority.com/samsung-galaxy-a55-5g-3354829/|title=Samsung aims for a new mid-range champion with the Galaxy A55 5G|last=Aamir|first=Siddiqu|website=Android Authority |date=22 April 2025 }}</ref><ref>{{Cite web|url=https://www.phonearena.com/galaxy-a35-a55-release-date-price-news|title=Galaxy A55 5G and A35 5G expected release date, prices, specs, and upgrades|last=Aleksandar|first=Anastasov|website=PhoneArena |date=27 April 2024 }}</ref>
+
+In South Korea, the device is sold as the '''Galaxy Quantum5''', announced and released on September 1, 2024.<ref>{{Cite web |last=Victor |date=2024-09-01 |title=Samsung unveils the Galaxy Quantum5 – a quantum-powered secure smartphone |url=https://www.gsmarena.com/samsung_unveils_the_galaxy_quantum5__a_quantumpowered_secure_smartphone-news-64363.php |access-date=2025-12-26 |website=GSMArena.com |language=en-US}}</ref>
+
+== Specifications ==
+=== Design ===
+The front is made of [[Corning Inc.|Corning]] [[Gorilla Glass|Gorilla Glass Victus+]]. The back is made of [[Gorilla Glass|Gorilla Glass Victus+]] and has an [[aluminium]] frame. It marks the return of the aluminum frame for the first time since the relaunching of the Galaxy A series.<ref>{{Cite web |author1=Max Delaney |date=2024-05-28 |title=Samsung Galaxy A55 review: mid tier has never looked so high end |url=https://www.techradar.com/phones/samsung-phones/samsung-galaxy-a55-review-mid-tier-has-never-looked-so-high-end |access-date=2025-12-26 |website=TechRadar |language=en}}</ref> It also features [[IP code|IP67]] dust and water resistance. The design of the Galaxy A55 5G features a flat frame and the Key Island.<ref>{{Cite web |last=Vlad |title=Samsung Galaxy A55 stars in live images showcasing its metal frame |url=https://www.gsmarena.com/samsung_galaxy_a55_stars_in_photo_shoot_showcasing_its_metal_frame-news-61703.php |access-date=2024-08-13 |website=GSMArena.com |language=en-US}}</ref>
+{| class="wikitable"
+!Galaxy A55 5G
+|-
+|{{ubl|{{Color icon|#cbd9e7|}} Awesome Iceblue|{{Color icon|#d4c7d9|}} Awesome Lilac|{{Color icon|#e7e9a5|}} Awesome Lemon|{{Color icon|#3e424b|}} Awesome Navy}}
+|}
+
+=== Hardware ===
+
+==== Processor and memory ====
+The Galaxy A55 5G is equipped with the in-house [[Exynos]] 1480 [[System on a chip|SoC]], which features the Xclipse 530 [[graphics processing unit]], co-developed with [[AMD]] and based on the [[RDNA 2]] architecture.<ref>{{Cite web |title=Samsung Galaxy A55 review |url=https://www.gsmarena.com/samsung_galaxy_a55-review-2684.php |access-date=2024-08-13 |website=GSMArena.com |language=en-US |archive-date=2025-08-13 |archive-url=https://web.archive.org/web/20250813191256/https://www.gsmarena.com/samsung_galaxy_a55-review-2684.php |url-status=live }}</ref> It is paired with 8 GB or 12 GB of RAM (with the latter a first for the overall Galaxy A series<ref>{{Cite web |last=Smith |first=Chris |date=2024-03-11 |title=Samsung Galaxy A55 Is Official With A Surprise: More RAM Than The Galaxy S24 |url=https://www.bgr.com/tech/samsung-galaxy-a55-is-official-with-a-surprise-more-ram-than-the-galaxy-s24/ |access-date=2025-12-26 |website=BGR |language=en-US}}</ref>) and 128 GB or 256 GB of internal storage. It supports expandable storage via a microSD card slot.
+
+==== Battery ====
+The smartphone features a non-removable [[Lithium-ion battery|Li-Ion]] 5000&nbsp;mAh battery with a 25W fast charging support, similar to its predecessor.
+
+==== Camera ====
+The Galaxy A55 5G has a triple rear camera setup, including a 50&nbsp;[[Pixel#Megapixel|MP]] Sony IMX906 [[wide-angle lens]] with an ''f/''1.8 [[aperture]], [[Autofocus#Phase detection|phase detection autofocus]], and [[Image stabilization#Optical image stabilization|optical image stabilization]]; a 12&nbsp;MP Sony IMX258 [[Ultra wide angle lens|ultrawide-angle lens]] with an ''f/2''.2 aperture and a 123° [[field of view]]; and a 5&nbsp;MP macro lens with an ''f/2''.4 aperture. The smartphone also features a [[Front-facing camera|front-facing]] 32&nbsp;MP Sony IMX616 wide-angle camera with an ''f/2''.2 aperture. Both main and front cameras can record video in [[4K resolution|4K]] resolution at 30&nbsp;[[Frame rate|fps]].<ref>{{Cite web |date=2024-03-27 |title=Samsung Galaxy A55 review |url=https://www.gsmarena.com/samsung_galaxy_a55-review-2684.php |access-date=2025-12-26 |website=GSMArena.com |language=en-US}}</ref>
+
+==== Ports and connectivity ====
+On the bottom of the smartphone, there is a [[USB-C]] 2.0 port, two [[Microphone|microphones]] and a [[loudspeaker]]. On the top, there is an additional microphone and, depending on the model, either a hybrid [[dual SIM]] tray (SIM 1 + SIM 2 or SIM 1 + [[SD card|microSD]]) or a single SIM tray. 
+
+=== Software ===
+Alongside the [[Samsung Galaxy A15|Galaxy A15]], [[Samsung Galaxy A25 5G|Galaxy A25]], and the [[Samsung Galaxy A35 5G|Galaxy A35 5G]], the device is slated to receive 4 OS upgrades and 5 years of security updates.<ref name=":0" /> It also marks the last time these devices will receive this level of support, as its successors all had 6 years of support.<ref>{{Cite web |date=2025-03-07 |title=[MWC 2025] Powered by Awesome Intelligence: Introducing the Galaxy A56 5G and A36 5G |url=https://news.samsung.com/global/mwc-2025-powered-by-awesome-intelligence-introducing-the-galaxy-a56-5g-and-a36-5g |access-date=2025-12-27 |website=Samsung Newsroom}}</ref> It is the first Galaxy A5x device to support Google's Seamless Updates (which it works by installing updates to a secondary system partition that the device boots from whenever it is restarted).<ref>{{Cite web |last=Sagar |date=2024-03-22 |title=Samsung finally implements seamless updates feature on its smartphones, starting with the Galaxy A55 |url=https://www.gsmarena.com/samsung_galaxy_a55_march_2024_update_seamless_updates-news-62111.php |access-date=2026-05-13 |website=GSMArena.com |language=en-US}}</ref>
+
+Starting with the Galaxy A55, the Galaxy A5x series no longer supports 32-bit ARMv7 applications due to restrictions in the SoC. Devices that were released prior to the Galaxy A55 continue to support 32-bit apps.<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=2025-02-07 |website=docs.samsungknox.com |archive-date=2025-02-07 |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live }}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A55 5G'''
+|[[Android 14]]<br><small>(One UI</small> <small>6.1)</small>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Sagar |date=2025-05-20 |title=Samsung Galaxy A55 receives One UI 7 update in Europe |url=https://www.gsmarena.com/samsung_galaxy_a55_android_15_one_ui_7_update_europe-news-67860.php |access-date=2025-12-27 |website=GSMArena.com |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-09-29 |title=Stable One UI 8 update for Galaxy A55 is out now! |url=https://www.sammobile.com/news/stable-one-ui-8-update-galaxy-a55-out-now/ |access-date=2025-12-27 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-05-26 |title=Galaxy A55 grabs the stable One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-a55-grabs-stable-one-ui-8-5-update/ |access-date=2026-05-26 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-21 |title=Galaxy A55 gets stable One UI 9.0 (Android 17) update |url=https://www.sammobile.com/news/galaxy-a55-gets-stable-one-ui-9-0-android-17-update/ |access-date=2026-10-21 |website=SamMobile |language=en-US}}</ref>
+|
+|''Expected within 2029''
+|}
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+* {{Official website|https://www.samsung.com/us/smartphones/galaxy-a55-5g/}}
+
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A55 5G
+ | years  = 2024
+ | before = [[Samsung Galaxy A54 5G]]
+ | after  = [[Samsung Galaxy A56 5G]]
+}}
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Samsung Galaxy A series|A55]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung smartphones|Galaxy A55]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

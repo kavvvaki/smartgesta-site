@@ -1,0 +1,93 @@
+{{short description|Mid-range Android smartphone from Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A31
+| type = [[Smartphone]]
+| cpu = Octa-core (2x2.0 GHz [[ARM Cortex-A75|Cortex-A75]] & 6x1.7 GHz [[ARM Cortex-A55|Cortex-A55]])
+| storage = 64 and 128 GB
+| memory_card = [[microSDXC]], expandable up to 512{{nbsp}}GB
+| front_camera = 20 MP, f/2.2 (wide)
+| rear_camera = 48 MP, f/2.0, 26mm, PDAF (wide)<br>8 MP, f/2.2, 123˚ (ultrawide)<br>5 MP, f/2.4 (macro)<br>5 MP, f/2.4 (depth)
+| soc = [[MediaTek]] [[List of MediaTek processors|Helio P65]] (MT6768)
+| logo = Samsung Galaxy A Series Logo.svg
+| weight = 185 g (6.53 oz)
+| os = '''Original:''' [[Android 10]] with [[One UI]] 2.1<br>'''Current:''' [[Android 12]] with One UI 4.1
+| gpu = [[Mali (GPU)|Mali]]-G52 MC2
+| charging = Fast charging at 15W
+| image = GalaxyA31.png
+| display = 6.4" FHD [[Super AMOLED]] Display (411ppi)
+| related = [[Samsung Galaxy A11]]<br>[[Samsung Galaxy A21]]<br>[[Samsung Galaxy A51]]<br>[[Samsung Galaxy A71]]
+| dimensions = 159.3 x 73.1 x 8.6 mm (6.27 x 2.88 x 0.34 in)
+| predecessor = [[Samsung Galaxy A30]]
+| successor = [[Samsung Galaxy A32]]<br>[[Samsung Galaxy A41]]
+| released = {{Start date and age|2020|04|27|df=yes}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| series = [[Samsung Galaxy A series]]
+| manufacturer = [[Samsung Electronics]]
+| brand = [[Samsung]]
+| battery = 5000 [[mAh]]
+| memory = 4 or 6 GB RAM
+| website = {{url|https://www.samsung.com/in/microsite/galaxya/a31/|Official website}}
+}}
+
+The '''Samsung Galaxy A31''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed by [[Samsung Electronics]] as part of their 2020 [[Samsung Galaxy A series|Galaxy A series]] smartphone lineup. It was announced on March 24, 2020, and first released on April 27, 2020, as the successor to the [[Samsung Galaxy A30|Galaxy A30]] and A30s.<ref>{{Cite web|title=Introducing the Galaxy A31: Made for the Era of Live, the A31 Brings Selfies to Life in A Big Way|url=https://news.samsung.com/za/introducing-the-galaxy-a31-made-for-the-era-of-live-the-a31-brings-selfies-to-life-in-a-big-way|access-date=2020-08-29|website=news.samsung.com|language=en-ZA}}</ref><ref name=":2">{{Cite web|title=Samsung Galaxy A30 specs|url=https://www.phonearena.com/phones/Samsung-Galaxy-A30_id11118|access-date=2020-08-29|website=Phone Arena|date=15 May 2019 |language=en-US}}</ref><ref name=":3">{{Cite web|title=Samsung Galaxy A31 goes official with 48MP quad camera, 5,000mAh battery|url=https://www.gsmarena.com/samsung_galaxy_a31_goes_official_with_48mp_quad_camera_5000mah_battery-news-42204.php|access-date=2020-08-29|website=GSMArena.com|language=en-US}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The device has a glass front and plastic frame which extends to the back.
+{| class="wikitable"
+!Galaxy A31
+|-
+|{{ubl|{{Color icon|#31343B|}} Prism Crush Black|{{Color icon|#EEF2F5|}} Prism Crush Silver|{{Color icon|#333F87|}} Prism Crush Blue|{{Color icon|#CC000B|}} Prism Crush Red}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+It has a 6.4-inch, FHD+ [[AMOLED|Super AMOLED]] panel with a screen-to-body ratio of 84.9% and an [[Pixel aspect ratio|aspect ratio]] of 20:9. An optical, under-display fingerprint reader replaces the rear-mounted one seen on the previous [[Samsung Galaxy A30|A30 models]].
+
+==== Cameras ====
+The new L-shaped rear camera system (similar to the ones seen on newer Samsung phones) utilizes a quad camera setup, a 48 MP main sensor with an f/2.0 [[aperture]], an 8 MP [[Ultra wide angle lens|ultra-wide lens]] with a 123° field of view, and a 5 MP macro and depth camera, both with an f/2.4 aperture. A U-shaped screen cut-out houses a single 20 MP selfie camera lens. Both front and back camera systems are capable of recording at a maximum of 1080p-at-30fps videos.<ref name=":1">{{Cite web|last=SamMobile|title=Samsung Galaxy A31 review: A good phone for the non-gamers out there|url=https://www.sammobile.com/samsung/galaxy-a31/review|access-date=2020-08-29|website=SamMobile|date=19 June 2020 |language=en-US}}</ref>
+====Processor and memory====
+Similar to the [[Samsung Galaxy A41|Galaxy A41]], it uses the [[MediaTek]] Helio P65 chipset, with RAM options at either 4 or 6 GB, and storage options of either 64 or 128 GB.<ref name=":0" /> The storage uses [[MultiMediaCard|eMMC]].<ref>{{Cite web|title=Samsung Galaxy A31 Smartphone in review: Quad-camera for 200 Euros (~$239)|url=https://www.notebookcheck.net/Samsung-Galaxy-A31-Smartphone-in-review-Quad-camera-for-200-Euros-239.506743.0.html|website=Notebookcheck|date=2020-12-02|access-date=2026-01-28|language=en|first=Mike|last=Wobker}}</ref>
+
+====Battery====
+A large 5000 [[Ampere hour|mAh]] battery with fast charging at 15W is also supported.<ref name=":3" />
+
+=== Software ===
+The phone comes with [[Android 10]] and Samsung's custom [[One UI]] 2.1 software overlay. Like its predecessor, the [[Samsung Galaxy A30|Galaxy A30]], the phone is eligible for 4 years of security patches and two major [[Android (operating system)|Android]] upgrades.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A31'''
+|[[Android 10]]<br><small>(One UI 2.1)</small>
+|[[Android 11]]<br><small>(One UI 3.1)</small><br><small>''April 2021''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2021-04-19 |title=One of Samsung's best-selling phones is finally getting Android 11 update |url=https://www.sammobile.com/news/samsungs-best-selling-phones-getting-android-11-update/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref>
+|[[Android 12]]<br><small>(One UI 4.1)</small><br><small>''May 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-05-11 |title=Galaxy A31 gets the sweet Android 12 update |url=https://www.sammobile.com/news/galaxy-a31-android-12-update-released/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref>
+|May 2024<ref>{{Cite web |date=2024-05-07 |title=Samsung Ends Software Support for Some Galaxy Models, But Newer Ones Get Added |url=https://samlover.com/2024/05/07/samsung-ends-software-support-for-some-galaxy-models-but-newer-ones-get-added/ |access-date=2026-01-28 |website=SamLover |language=en-US}}</ref>
+|}
+
+== Reception ==
+The Samsung Galaxy A31 received mixed reviews with most reviewers acclaiming the brilliant screen, excellent battery life, software, and overall build quality. They critiqued the performance relative to the phone's main competition, the phone's poor camera quality, and the lack of a night mode and various other camera features. Reviewers were also reluctant to recommend the device considering that even in Samsung's own mid-range Galaxy A series one could get a better overall package by spending just a little more money.<ref>{{Cite web|title=Samsung Galaxy A31 Review|url=https://gadgets.ndtv.com/mobiles/reviews/samsung-galaxy-a31-review-sale-price-specifications-2248308|access-date=2020-08-29|website=NDTV Gadgets 360|date=18 June 2020 |language=en}}</ref><ref name=":0">{{Cite web|title=Samsung Galaxy A31 review|url=https://www.gsmarena.com/samsung_galaxy_a31-review-2130.php|access-date=2020-08-29|website=GSMArena.com|language=en-US}}</ref><ref name=":1" />
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [https://www.samsung.com/in/microsite/galaxya/a31/ Official website]
+
+{{Samsung smartphones}}
+{{Samsung phones}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Authority control}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A31]]
+[[Category:Samsung Galaxy A series|A31]]

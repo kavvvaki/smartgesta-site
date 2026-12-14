@@ -1,0 +1,84 @@
+{{short description|Mid-range Android phone from Samsung}}
+{{distinguish|Samsung Galaxy A41}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy F41
+| codename         = 
+| logo             = Samsung Galaxy F41 logo.jpg
+| logo_size        = <!-- include "px" - Uses users default image size if omitted -->
+| image            = <!-- file name only, i.e. example.png -->
+| image_size       = <!-- include "px" - Uses users default image size if omitted -->
+| alt              = 
+| caption          = 
+| brand            = [[Samsung]]
+| manufacturer     = [[Samsung Electronics]]
+| series           = [[Samsung Galaxy F series|Galaxy F series]]
+| model_number     = *SM-F415FZBD
+*SM-F415FZBDINS
+| networks         = 
+| released         = {{Start date and age|2020|10|08}}
+| available        = {{Start date|2020|10|16}}
+| discontinued     = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = 
+| successor        = [[Samsung Galaxy F42 5G]]
+| related          = Samsung Galaxy M31
+| type             = 
+| form_factor      = 
+| dimensions       = {{convert|159.2|mm|in|abbr=on}} H <br /> {{convert|75.1|mm|in|abbr=on}} W <br /> {{convert|8.9|mm|in|abbr=on}} D
+| weight           = {{convert|191|g|oz|abbr=on}}
+| os               = Original: [[Android (operating system)|Android 10]], [[One UI 2.1]]
+Current: [[Android (operating system) |Android 12]], [[One UI 4.1]]
+| soc              = [[Exynos|Exynos 9611]]
+| cpu              = Octa-core (4x2.3 GHz Cortex-A73 & 4x1.7 GHz Cortex-A53)
+| gpu              = Mali-G72 MP3
+| modem            = 
+| memory           = 6 GB [[Random-access memory|RAM]]
+| storage          = 64 GB, 128 GB [[Universal Flash Storage|UFS 2.1]]
+| memory_card      = up to 512 GB
+| battery          = 6000mAh
+| charging         = 15W fast charging
+| input            = 
+| display          = {{convert|6.4|in|mm|abbr=on}} super AMOLED Infinity-U Display, {{resx|1080|2340}}, 19.5:9 aspect ratio ,~84.1% screen-to-body ratio, ~403 ppi density,
+| external_display = 
+| rear_camera      = *64MP main
+*8MP ultrawide
+*5MP depth sensor
+| front_camera     = 32MP
+| sound            = 
+| connectivity     = [[USB-C]], [[3.5mm audio jack]]
+| other            = 
+| sar              = 
+| hac              = 
+| website          = {{URL|https://www.samsung.com/in/microsite/galaxy-f41/}}
+| references       = <ref name="acentral">{{Cite web|date=2020-10-08|title=Samsung's first Galaxy F series phone has a 64MP camera, 6000mAh battery|url=https://www.androidcentral.com/samsungs-first-galaxy-f-series-phone-has-64mp-camera-6000mah-battery|access-date=2020-10-08|website=Android Central}}</ref><ref name="aauthority">{{Cite web|date=2020-10-08|title=Samsung's new Galaxy F series smartphones, and more tech news today|url=https://www.androidauthority.com/tech-news-122-1166014/|access-date=2020-10-08|website=Android Authority|language=en-US}}</ref>
+}}
+
+The '''Samsung Galaxy F41''' is a mid-range [[Android (operating system)|Android]] [[smartphone]] manufactured by [[Samsung Electronics]] as part of its [[Samsung Galaxy F series|F series]]. It is the first phone to be released in the series. The phone has a 6000mAh battery, 64MP main camera, as well as an ultrawide and depth sensor, and a 6.4 in super AMOLED display.<ref name="aauthority" /> It is available in three colours (Fusion Green, Fusion Black and Fusion Blue). It has another version, the [[Samsung Galaxy M21|Galaxy M21s]], released on November 6, 2020, at USA.
+
+== Specifications ==
+=== Hardware ===
+The Samsung Galaxy F41 has a 6.4in sAMOLED Plus Infinity-U Display with a 1080 x 2340 resolution, a 19.5:9 aspect ratio. The phone is powered by the Exynos 9611 processor. It has either 64 GB or 128 GB of [[Read-only memory|internal storage]], which can be expanded up to an additional 512 GB via an [[SD card]] and 6 GB or [[Random-access memory|RAM]]. It comes with a non-removable 6000mAh battery and supports 15W fast-charging. A rear-mounted fingerprint sensor is also present.<ref name="acentral" /><ref>{{Cite web |title=Samsung Galaxy F41 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_f41-10498.php |access-date=2020-10-19 |website=www.gsmarena.com}}</ref>
+
+==== Cameras ====
+The Samsung Galaxy F41 has a triple camera array on the rear, consisting of a 64MP main camera, an 8MP ultrawide camera, and a 5MP depth sensor. The cameras are arranged vertically on the back in the top left corner, with the flash beside the ultrawide camera<ref>{{Cite web |date=1 January 2022 |title=Samsung Galaxy F41 Review |url=https://globaltechgadgets.com/samsung-f41-review-specifications-features-price/ |url-status=live |website=Global Tech Gadgets™}}</ref>.
+
+=== Software ===
+The Samsung Galaxy F41 comes with [[Android (operating system)|Android 10]] with [[One UI 2.1]]. It can be upgradable up to [[Android (operating system) |Android 12]] with [[One UI 4.1]].
+
+== History ==
+The Galaxy F41 was announced on October 8, 2020, at Samsung's #FullOn Launch Event. It was the first phone to be part of Samsung's [[Samsung Galaxy F series|F series]].<ref>{{Cite web |date=2020-10-08 |title=Samsung Launches Galaxy F41 in India, the #FullOn Smartphone for Young Shoppers This Festive Season |url=https://news.samsung.com/in/samsung-launches-galaxy-f41-in-india-the-fullon-smartphone-for-young-shoppers-this-festive-season |access-date=2026-01-02 |website=Samsung Newsroom India}}</ref>
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy F}}
+{{Samsung Galaxy M}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+{{Samsung phones}}
+
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|F41]]

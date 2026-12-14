@@ -1,0 +1,84 @@
+{{Short description|Android smartphone manufactured by Samsung Electronics}}
+{{Use dmy dates|date=April 2022}}
+{{Infobox mobile phone
+| name = Samsung Galaxy F62
+| codename = 
+| logo = Galaxy F62 Logo.svg{{!}}class=skin-invert
+| caption = 
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = 
+| series = [[Samsung Galaxy F series|Galaxy F series]]
+| model_number = SM-E625FZGDINS
+| networks = [[2G]] <br> [[3G]] <br> [[4G]]
+| available = [[India]]: {{Start date and age|df=yes|2021|02|15}} <br> [[Malaysia]]: {{Start date and age|df=yes|2021|03|03}}
+| discontinued = <!-- {{End date|df=yes|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = 
+| successor = 
+| related = 
+| type = 
+| form_factor = 
+| dimensions = {{convert|163.9|mm|in|abbr=on}} H <br /> {{convert|76.3|mm|in|abbr=on}} W <br /> {{convert|9.5|mm|in|abbr=on}} D
+| weight = {{convert|218|g|oz|abbr=on}}
+| os = '''Original:''' [[Android (operating system)|Android]] [[Android 11|11]], [[One UI]] 3.1 <br /> '''Current:''' [[Android 13]], [[One UI]] 5.1
+| soc = [[Exynos|Exynos 9825]]
+| cpu = Octa-core CPU (2x 2.73&nbsp;GHz Samsung M4 + 2x 2.4&nbsp;GHz [[ARM Cortex-A75]] + 4x 1.95&nbsp;GHz [[ARM Cortex-A55]])
+| gpu = [[ARM architecture|ARM]] [[Mali (GPU)|Mali]] G76-MP12
+| modem = 
+| memory = 6 or 8&nbsp;GB [[Random-access memory|RAM]]
+| storage = 128&nbsp;GB
+| memory_card = [[microSD]] card support up to 1&nbsp;TB
+| battery = 7000 mAh
+| charging = 25W fast charging
+| input = 
+| display = {{convert|6.7|in|mm|abbr=on}} Super [[AMOLED]] Plus (1080x2400 pixels resolution, 20:9 aspect ratio, 393 ppi pixel density, 420 nits maximum brightness)
+| rear_camera = Quad-camera setup: <br> 64 MP main camera <br> (Sony IMX682) <br> 12 MP ultrawide camera <br> (123° field of view) <br> 5 MP macro camera <br> 5 MP depth sensor <br> LED flash, autofocus, hyperlapse, night hyperlapse, night mode, slow-mo, super-steady mode <br> [[1080p]] and [[4K resolution|4K]] video recording at 30 fps
+| front_camera = 32 MP <br> [[1080p]] and [[4K resolution|4K]] video recording at 30 fps, slow-mo
+| sound = 
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]] <br> [[USB-C]] <br> [[Phone connector (audio)|3.5 mm audio jack]]
+| other = 
+| sar = 0.739 W/kg (Head)<ref>{{Cite web|url=https://www.samsung.com/sar/sarMain?site_cd=&prd_mdl_name=SM-E625F/DS&selNatCd=IN&languageCode=EN|title=Samsung}}</ref>
+| hac = 
+| website = {{URL|https://www.samsung.com/in/microsite/galaxy-f62/}}
+| references = <ref>{{Cite web|date=2021-02-15|title=Samsung's latest mid-range phone has a massive 7000mAh battery, 64MP camera|url=https://www.androidcentral.com/samsungs-latest-mid-range-phone-has-massive-7000mah-battery-64mp-camera|access-date=2021-05-20|website=Android Central}}</ref>
+}}
+
+The '''Samsung Galaxy F62''' (also known as '''Samsung Galaxy M62'''<ref>{{Cite web|author1=Ivan |title=Official Samsung Galaxy M62 listing reveals all the details|url=https://www.gsmarena.com/samsung_galaxy_m62_already_listed_on_samsung_thailands_website-news-47920.php|access-date=2021-07-15|website=GSMArena.com|language=en-US}}</ref>) is a mid-range [[Android (operating system)|Android]] [[smartphone]] manufactured by [[Samsung Electronics]] as  part of its [[Samsung Galaxy F series|Galaxy F series]]. It is the second phone to be released in the series. It has a 7000 mAh battery, a quad camera setup with a 64 MP main camera, as well as a 12 MP ultrawide camera, a 5 MP macro camera and a 5 MP depth sensor, a {{convert|6.7|in|cm|abbr=on}} Super [[AMOLED]] Plus display and the Exynos 9825 SoC previously used in the [[Samsung Galaxy Note 10|Samsung Galaxy Note 10 and Note 10+]] flagship smartphones.<ref>{{Cite web|title=Samsung Galaxy F62 Price in India, Specifications, Comparison (20th May 2021)|url=https://gadgets.ndtv.com/samsung-galaxy-f62-price-in-india-99332|access-date=2021-05-20|website=NDTV Gadgets 360|language=en}}</ref><ref>{{cite news |last=Porter |first=John |title=Samsung's Galaxy F62 is coming to India with huge 7,000mAh battery |url=https://www.theverge.com/2021/2/15/22283727/samsung-galaxy-f62-india-release-date-news-features-7000-mah-battery-quad-camera |access-date=21 May 2021 |work=The Verge |date=15 February 2021}}</ref>
+
+== Specifications ==
+
+=== Design ===
+Samsung Galaxy F62 features a very similar design to the [[Samsung Galaxy A71]] and [[Samsung Galaxy M51]]. It has a 6.7-inch Infinity-O Display with a cutout for the front facing camera. The frame and the back panel is made of plastic. It has a side-mounted capacitive fingerprint reader that doubles as the power button at the right alongside the volume rocker. There is a [[SIM card]] and [[SD card|microSD]] card tray at the left. It measures 163.9 × 76.3 × 9.5&nbsp;mm and weighs 218 grams. It has a quad rear camera setup at the back. It is available in Laser Green, Laser Grey and Laser Blue.
+
+=== Hardware ===
+Samsung Galaxy F62 is powered by Samsung's in-house [[Exynos]] 9825 [[System on a chip|SoC]]<ref>{{Cite web|title=Samsung Exynos 9825|url=https://www.notebookcheck.net/Samsung-Exynos-9825-SoC-Benchmarks-and-Specs.432496.0.html#:~:text=The%20Samsung%20Exynos%209%209825,GHz%20and%20deliver%20peak%20performance.|website=notebookcheck.net}}</ref><ref>{{Cite web|title=Mobile Processor Exynos 9825|url=https://www.samsung.com/semiconductor/minisite/exynos/products/mobileprocessor/exynos-9825/|website=samsung.com/semiconductor}}</ref><ref>{{Cite web|title=Samsung Exynos 9825|url=https://www.sammobile.com/samsung/exynos/9825/?__cf_chl_jschl_tk__=pmd_LW9czZF3rNXX1.LBWycAJ1zAFtf9wJ0mnqtoqpmMdN8-1630657129-0-gqNtZGzNAeWjcnBszQb9|website=sammobile.com}}</ref><ref>{{Cite web|author1=Yordan |title=Exynos 9825-powered Samsung Galaxy F62 surfaces on Geekbench|url=https://www.gsmarena.com/samsung_galaxy_f62_in_the_works_appears_with_exynos_9825_on_geekbench-news-46571.php|website=gsmarena.com}}</ref><ref>{{Cite web|title=Samsung Galaxy M62 shows up on Geekbench running an Exynos 9825|url=https://www.notebookcheck.net/Samsung-Galaxy-M62-shows-up-on-Geekbench-running-an-Exynos-9825.515938.0.html|website=notebookcheck.net|date=21 January 2021 }}</ref> with 7&nbsp;nm EUV process, an octa-core [[Central processing unit|CPU]] comprising the highest performance cluster with 2×2.73&nbsp;GHz Samsung Galaxy M4 fourth generation custom cores, a high-performance cluster with 2×2.4&nbsp;GHz [[ARM Cortex-A75|Cortex-A75]] cores and a high efficiency cluster with 4x 1.95&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]] cores, [[Mali (GPU)|Mali]] G76-MP12 [[Graphics processing unit|GPU]] and an [[Neural processing unit|NPU]] for AI tasks. It has a 6.7-inch Super [[AMOLED]] display with 20:9 aspect ratio, 1080×2400 pixels resolution, 420 nits of maximum brightness and 393 ppi pixel density. It has a 7000 mAh non-removable battery with 25W fast charging support and the phone ships with a 25W charger. Furthermore, it is available with 6 or 8 [[Gigabyte|GB]] [[Random-access memory|RAM]] and 128&nbsp;GB [[Read-only memory|internal storage]] expandable via dedicated [[SD card|microSD]] card slot up to 1 TB.<ref>{{Cite web|title=Galaxy F62|url=https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f62-blue-128gb-sm-e625fzbdins/|website=samsung.com}}</ref><ref name=":0">{{Cite web|title=Samsung Launches Galaxy F62, the #FullOnSpeedy Smartphone with Flagship Exynos 9825 Processor, 64MP Quad Camera and 7000mAh battery|url=https://news.samsung.com/in/samsung-launches-galaxy-f62-the-fullonspeedy-smartphone-with-flagship-exynos-9825-processor-64mp-quad-camera-and-7000mah-battery|website=news.samsung.com}}</ref><ref>{{Cite web|title=Samsung Galaxy F62 - Full Phone Specifications|url=https://www.gsmarena.com/samsung_galaxy_f62-10740.php|website=gsmarena.com}}</ref><ref>{{Cite web|title=Specs for the Samsung Galaxy F62 mid-range smartphone leak out|url=https://www.notebookcheck.net/Specs-for-the-Samsung-Galaxy-F62-mid-range-smartphone-leak-out.518289.0.html|website=notebookcheck.net|date=4 February 2021 }}</ref>
+
+==== Camera ====
+Samsung Galaxy F62 has a quad rear camera setup with a 64 [[Pixel|MP]]<ref>{{Cite web|author1=Sagar |title=Samsung Galaxy F62 confirmed to feature 64MP camera|url=https://www.gsmarena.com/samsung_galaxy_f62_64mp_camera-news-47735.php|website=gsmarena.com}}</ref> Sony IMX682 main camera, a 12 MP ultrawide camera with 123° FoV, a 5 MP macro camera and a 5 MP depth sensor. There is a 32 MP camera in the front for selfies. The phone supports night mode, night hyperlapse and super-steady and slow-mo modes. Both main camera and selfie camera supports [[4K resolution|4K]] video recording. Selfie camera supports slow-mo as well.<ref name=":0" />
+
+=== Software ===
+Samsung Galaxy F62 is shipped with [[Android 11]] and [[One UI]] 3.1. It supports Secure Folder, AltZLife, [[Samsung Knox]] (version 3.7) and [[Samsung Pay]].<ref name=":0" />
+
+The Galaxy F62 can also be upgradable up to 
+[[Android 13]], [[One UI]] 5.1.
+
+== Release ==
+On 8 February 2021, Samsung India announced via its official Instagram page that the device will be announced on 15 February 2021.<ref>{{Cite web|title=Samsung India on Instagram|url=https://www.instagram.com/p/CLBEAoDMz5Z/ |archive-url=https://ghostarchive.org/iarchive/instagram/samsungindia/2504300502984113753 |archive-date=2021-12-23 |url-access=subscription|url-status=live|website=instagram.com}}{{cbignore}}</ref><ref>{{Cite web|title=Samsung Galaxy F62 coming in February 15 with Exynos 9825 SoC|url=https://www.gsmarena.com/samsung_galaxy_f62_coming_in_february_15_with_exynos_9825_soc-news-47626.php|website=gsmarena.com}}</ref><ref>{{Cite web|title=Samsung Galaxy F62 slated for a February 15 launch|url=https://www.notebookcheck.net/Samsung-Galaxy-F62-slated-for-a-February-15-launch.519327.0.html|website=notebookcheck.net|date=8 February 2021 }}</ref> On 15 February 2021, Samsung Galaxy F62 was announced in India with 6 or 8&nbsp;GB RAM and 128&nbsp;GB internal storage.<ref>{{Cite web|title=Samsung Galaxy F62 launched in India with an Exynos 9825 SoC, four rear cameras, 7,000mAh battery, and more|url=https://www.notebookcheck.net/Samsung-Galaxy-F62-launched-in-India-with-an-Exynos-9825-SoC-four-rear-cameras-7-000mAh-battery-and-more.521404.0.html|website=notebookcheck.net|date=15 February 2021 }}</ref> 6&nbsp;GB model costs INR 23.999 and 8&nbsp;GB model costs INR 25.999.<ref>{{Cite web|author1=Michail |title=Samsung Galaxy F62 with 7,000 mAh battery announced|url=https://www.gsmarena.com/samsung_galaxy_f62_with_7000_mah_battery_announced_in_india_-news-47744.php|website=gsmarena.com}}</ref><ref name=":0" />
+
+On 3 March 2021, Samsung Galaxy F62 was launched in Malaysia as Samsung Galaxy M62. However, Laser Green color option isn't available.<ref>{{Cite web|author1=Vlad |title=Samsung Galaxy M62 is the F62 for the rest of the world, launching on March 3|url=https://www.gsmarena.com/samsung_galaxy_m62_is_the_f62_for_the_rest_of_the_world_launching_on_march_3-news-47904.php|website=gsmarena.com}}</ref>
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy F}}
+{{Samsung Galaxy M}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+{{Samsung phones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|F62]]

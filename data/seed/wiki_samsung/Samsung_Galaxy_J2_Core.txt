@@ -1,0 +1,97 @@
+{{short description|Mobile phone}}
+{{Use dmy dates|date=October 2018}}
+{{Infobox mobile phone
+| name = Samsung Galaxy J2 Core
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = <!-- file name only, i.e. example.png -->
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = 
+| brand = 
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| series = [[Samsung Galaxy J series|Galaxy J series]]
+| model_number = SM-J260F (EMEA)<br>SM-J260G (Asia)<br>SM-J260M (LATAM)<br>SM-J260Y (Philippines, New Zealand)<br>American Models:<br>SM-J260A (AT&T)<br>SM-J260AZ (Cricket Wireless)<br>SM-J260T1 (Metro by T-Mobile)<br> SM-S260DL (TracFone Wireless)<br>J2 Core 2020:<br>SM-J260FU (EMEA)<br>SM-J260GU (Asia)<br>SM-J260MU (LATAM)
+| networks = '''[[2G]] [[GSM]]/[[GPRS]]/[[EDGE (telecommunication)|EDGE]]''' 850, 900, 1800, 1900<br/>'''[[3G]] [[UMTS]]/[[High Speed Packet Access|HSDPA]]''' 850, 2100<br/>'''[[4G]] [[LTE (telecommunication)|LTE]]''' Bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 28, 38, 40, 41
+| released = {{Start date and age|2018|08|24}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = April 2019 <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy J2 (2018)|Galaxy J2 (2018)]]
+| successor = [[Samsung Galaxy A2 Core|Galaxy A2 Core]]
+| related = [[Samsung Galaxy J4 Core|Galaxy J4 Core]]
+| type = [[Smartphone]]
+| form_factor = [[Form factor (mobile phones)#Slate|Slate]]
+| dimensions = {{convert|143.4|mm|in|abbr=on}} H <br /> {{convert|72.1|mm|in|abbr=on}} W <br /> {{convert|8.9|mm|in|abbr=on}} D
+| weight = {{convert|154|g|oz|abbr=on}}
+| os = [[Android (operating system)|Android]] [[Android Oreo|8.1.0 "Oreo Go Edition"]]; [[Samsung Experience]] 9.5
+| soc = [[Exynos]] 7570
+| cpu = Quad-core (4×1.4 GHz) [[ARM Cortex-A53]]
+| gpu = ARM [[Mali (GPU)|Mali-T720]]
+| modem = 
+| memory = 1 GB RAM
+| storage = 8 or 16 GB
+| memory_card = 
+| battery = 2600 mAh
+| charging = Micro USB
+| input = 
+| display = 5.0", [[Graphics display resolution#960 × 540 (qHD)|540×960 qHD]] (220 [[Pixel density|ppi]]) [[IPS panel|IPS]] [[Liquid Crystal Display|LCD]]
+| external_display = 
+| rear_camera = 8 MP f/2.2
+| front_camera = 5 MP f/2.2
+| sound = 
+| connectivity = [[WLAN]] [[IEEE 802.11|802.11b/g/n]], [[Bluetooth]] 4.2, [[GPS]]/[[GLONASS]], [[USB hardware#Connector types|microUSB 2.0]], 3.5 mm [[Phone connector (audio)|headphone jack]]
+| other = [[FM broadcasting|FM radio]], [[Dual SIM]] (''Duos'' models only)
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/ph/smartphones/galaxy-j2-j260/SM-J260YZKDSMA/|J2 Core}}
+| references = <ref>{{Cite web|url=https://www.sammobile.com/2019/05/22/samsung-galaxy-a2-core-price-south-africa/|title=Android Go-powered Galaxy A2 Core launched in South Africa|date=2019-05-22|website=SamMobile|language=en|access-date=2020-03-26}}</ref><ref name="GSM">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_j2_core-9255.php|title=Samsung Galaxy J2 Core – Full phone specifications|website=gsmarena.com|access-date=2020-04-23}}</ref><ref>{{Cite web|url=https://www.samsungmobilepress.com/pressreleases/samsung-unveils-the-galaxy-j2-core-an-introductory-smartphone-packed-with-performance|title=Samsung Unveils the Galaxy J2 Core; an Introductory Smartphone Packed with Performance|date=2018-08-24|website=Samsung Mobile Press|language=en|access-date=2020-04-01}}</ref>
+}}
+
+The '''Samsung Galaxy J2 Core''' is a low-end [[smartphone]] manufactured by [[Samsung Electronics]]. It was released in August 2018 with its [[operating system]] [[Android Oreo|Android 8.1.0 "Oreo"]]. It is the first [[Android Go]] based phone by [[Samsung]].<ref>{{cite news|url=https://economictimes.indiatimes.com/magazines/panache/samsung-j2-core-review-impressive-battery-life-and-design/articleshow/66063028.cms?from=mdr|title=Samsung J2 Core review: Impressive battery life and design|first=Karan|last=Bajaj|date=4 October 2018|newspaper=The Economic Times}}</ref><ref>{{cite web|url=http://www.catchnews.com/technology-news/samsung-s-first-android-go-smartphone-galaxy-j2-core-scorches-the-battery-test-136633.html|title=Samsung's first Android Go smartphone, Galaxy J2 Core, scorches the battery test|website=CatchNews.com}}
+</ref><ref>{{cite web|url=https://www.sammobile.com/2019/01/23/samsung-galaxy-m10-m20-android-pie-update-august/|title=Samsung confirms Android Pie update for upcoming Galaxy M10 and M20|website=sammobile.com |date=23 January 2019 }}
+</ref>
+
+== Specifications ==
+=== Hardware ===
+The J2 Core is equipped with a 5.0 inch [[IPS panel|IPS]] [[Graphics display resolution#960 × 540 (qHD)|540 × 960 qHD]] display. It is powered by an [[Exynos]] 7570 [[System on a chip|SoC]] including a quad-core [[ARM Cortex-A53]] [[Central processing unit|CPU]] with 1.4&nbsp;GHz, an ARM [[Mali (GPU)|Mali-T720]] [[Graphics processing unit|GPU]] with 1 GB RAM and either 8 or 16 GB internal storage.<ref>{{cite web|url=https://www.gadgets.ndtv.com/samsung-galaxy-j2-core-5608%3famp=1&akamai-rum=off|archive-url=https://web.archive.org/web/20180824074241/https://gadgets.ndtv.com/samsung-galaxy-j2-core-5608?amp=1&akamai-rum=off|url-status=dead|archive-date=24 August 2018|title=Samsung Galaxy J2 Core|website=gadgets.ndtv.com|language=en|access-date=2020-04-23}}</ref> It is available in Black, Gold and Lavender.<ref name="GSM" /> A slightly refreshed version was announced in April 2020 with a 8 GB option and a new Blue color replacing Lavender. It has a 8 megapixel rear camera and 5 megapixel front camera.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_j2_core_2020_unveiled_still_an_android_80_go_phone_but_with_double_the_storage-news-42883.php|title=Samsung Galaxy J2 Core (2020) unveiled: double the storage, still Android 8 Go|website=GSMArena|date=27 April 2020|access-date=27 April 2020}}</ref>
+
+=== Software ===
+The J2 Core ships with [[Android Oreo|Android 8.1.0 "Oreo"]] and Samsung's [[Samsung Experience|Experience UI]]. It's a special version named ''[[Android Go|Go edition]]'' which is developed for low-end smartphones. A plan was made to update it to Android 9 in 2019, however the update was cancelled.{{cn|date=July 2026}}
+
+== See also ==
+
+* [[Samsung Galaxy]]
+* [[Samsung Galaxy J series]]
+* [[Samsung Galaxy J3 (2018)]]
+* [[Samsung Galaxy J4 Core]]
+* [[Samsung Galaxy J6]]
+* [[Samsung Galaxy J6+]]
+* [[Samsung Galaxy J4+]]
+* [[Samsung Galaxy J8]]
+
+== References ==
+<references />
+
+== External links ==
+* {{Official website|https://www.samsung.com/ph/smartphones/galaxy-j2-j260/SM-J260YZKDSMA/}}
+
+{{S-start}}
+{{Succession box
+| title  = Samsung Galaxy J2 Core
+| years  = 2018
+| before = [[Samsung Galaxy J2 (2018)]]
+| after  = [[Samsung Galaxy A2 Core]]
+}}
+{{S-end}}
+{{Samsung Galaxy J|smartphones=yes|tablets=yes}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+{{Samsung phones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2018]]
+[[Category:Samsung Galaxy J series|J2 Core]]
+[[Category:Mobile phones with user-replaceable battery]]

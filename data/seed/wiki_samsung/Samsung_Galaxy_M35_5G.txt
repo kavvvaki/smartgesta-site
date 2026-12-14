@@ -1,0 +1,62 @@
+{{Short description|2024 Android-based smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M35 5G
+| logo = 
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Galaxy M35 front.jpg
+| alt = 
+| caption = 
+| brand = [[Samsung]]
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| colors = Thunder Grey, DayBreak Blue, Moonlight Blue
+| series = [[Samsung Galaxy M series|Galaxy M]]
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]] / [[5G]]
+| released = {{Start date and age|2024|07|17}}
+| discontinued = <!-- {{End date and age|2025|MM|DD}} -->
+| predecessor = [[Samsung Galaxy M34 5G]]
+| successor = [[Samsung Galaxy M36 5G]]
+| related = [[Samsung Galaxy M05 5G]]<br>[[Samsung Galaxy M15 5G]]<br>[[Samsung Galaxy M55 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|162.3|mm|in|abbr=on}} H<br>{{convert|78.6|mm|in|abbr=on}} W<br>{{convert|9.1|mm|in|abbr=on}} D
+| weight = {{convert|222|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 14]] with [[One UI|One UI 6]]<br>'''Current:''' [[Android 17]] with [[One UI|One UI 9]]<br>4 Years OS Upgrades in Total
+| soc = [[Exynos|Samsung Exynos 1380]] (5 nm)
+| cpu = [[Octa-core]] (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MP5
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB [[RAM]]
+| storage = 128{{Nbsp}}GB, 256{{Nbsp}}GB, UFS 2.2
+| memory_card = [[MicroSDXC]] up to 1{{Nbsp}}TB
+| sim = Dual SIM ([[Nano-SIM]], dual stand-by)
+| battery = 6000 [[mAh]]
+| charging = Super Fast charging up to 25W
+| input = {{Plainlist|
+*[[USB-C|USB Type-C 2.0]]
+*[[Fingerprint scanner]] (side-mounted)
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Proximity sensor]]
+*[[Compass]]
+}}
+| display = {{convert|6.6|in|mm|abbr=on}}, Super AMOLED display<br>1080 x 2340 resolution, 19.5:9 ratio (~390 ppi density)<br> 120Hz [[refresh rate]]<br>[[Gorilla Glass|Corning Gorilla Glass Victus Plus]]
+| rear_camera = 50 [[Megapixel|MP]], f/1.8, (wide), PDAF, OIS<br>8 [[Megapixel|MP]], f/2.2, (ultrawide), 1/4", 1.12&nbsp;μm<br>5 [[Megapixel|MP]], f/2.4, (macro)<br>LED flash, panorama, HDR<br>4K@30fps, 1080p@30/60fps
+| front_camera = 13 [[Megapixel|MP]], f/2.2, 26mm (wide)<br>4K@30fps, 1080p@30fps
+| sound = Stereo Speakers
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]], hotspot<br>[[Bluetooth]] 5.3, A2DP, LE
+| website = {{URL|https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m35-5g-dark-blue-128gb-sm-m356bdbdins/|Galaxy M35 5G}}
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_m35-13006.php|title=Samsung Galaxy M35|author=GSMArena|website=www.gsmarena.com|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.91mobiles.com/samsung-galaxy-m35-price-in-india|title=Samsung Galaxy M35 5G Specs|author=|website=www.91mobiles.com|publisher=|access-date=|quote=}}</ref>
+}}
+The '''Samsung Galaxy M35 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured, developed and marketed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy M series|Galaxy M series]]. This phone was announced on May 24, 2024, with general availability from July 17, 2024.
+
+The Galaxy M35 5G is powered by 5nm-based chipset consisting of 8 cores at up to 2.4GHz. It has a vapour cooling chamber, which is the first in its series. It also came equipped with 6.6-inch FHD+ display with 120Hz refresh rate. and a 6000mAh battery with 25W fast charging system.<ref>{{Cite web |title=Samsung Galaxy M35 5G Price in Bangladesh|url=https://kiobostha.com/product/galaxy-m35-5g }}{{Dead link|date=October 2025 |bot=InternetArchiveBot }}</ref><ref>{{Cite web |title=Samsung Galaxy M35 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_m35-13006.php|access-date=2024-09-02|website=www.gsmarena.com}}</ref><ref>{{Cite web|title=Samsung Galaxy M35 5G|url=https://www.smartprix.com/mobiles/samsung-galaxy-m35-ppd1u8vfoq3e |website=SmartPrix}}</ref><ref>{{Cite web|title=Samsung Galaxy M35 5G - Price in India, Specifications, Comparison (2nd September 2024)|url=https://www.gadgets360.com/samsung-galaxy-m35-5g-price-in-india-126165 |access-date=2024-09-02|website=Gadgets 360|language=en}}</ref><ref>{{Cite news|date=2024-07-17|title=Samsung launches Galaxy M35 5G with Exynos processor in India: Features, price and availability|url=https://www.thehindu.com/sci-tech/technology/gadgets/samsung-launches-galaxy-m35-5g-with-exynos-processor-in-india-features-price-and-availability/article68413670.ece |archive-url=https://web.archive.org/web/20240717093852/https://www.thehindu.com/sci-tech/technology/gadgets/samsung-launches-galaxy-m35-5g-with-exynos-processor-in-india-features-price-and-availability/article68413670.ece |url-status=live |archive-date=July 17, 2024 |access-date=2024-09-02|work=The Hindu |language=en-IN |url-access=limited|issn=0971-751X}}</ref><ref>{{Cite web |date=31 December 2024 |title=Samsung Galaxy M35 5G Price in Bangladesh - full spec|url=https://kiobostha.com/product/galaxy-m35-5g |access-date=2025-02-21 |website=www.kiobostha.com |language=en }}{{Dead link|date=October 2025 |bot=InternetArchiveBot }}</ref>  The display has a punch hole design encompassing the front-facing ([[selfie]]) camera.  Samsung Galaxy M35 5G also does not have [[IP code|IP Rating]], which can certifies the device's resistance to dust and water. The device also does not have headphone jack, so, wired earphones needs to be used with an audio jack connector. This aligns with Samsung's broader shift towards a wireless future, mirroring similar moves by Apple and other major players. Samsung Galaxy M35 5G supports microSD cards for expandable storage, up to 1 TB, using its hybrid SIM slot, that means second SIM card cannot be used along with a microSD card simultaneously.<ref>{{cite web|url=https://timesofindia.indiatimes.com/technology/mobiles-tabs/samsung-galaxy-m36-5g-to-launch-in-india-soon-heres-what-we-know-so-far/articleshow/121917285.cms|title=Samsung Galaxy M36 5G, to launch in India soon |website=[[The Times of India]] |date=18 June 2025 }}</ref> Samsung Galaxy M35 supports [[Bixby (software)|Bixby]] virtual assistant.
+==References==
+{{reflist}}
+{{Samsung phones}}
+{{Samsung Galaxy M}}
+[[Category:Android (operating system) devices]]
+[[Category:Samsung smartphones|Galaxy M35]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Samsung Galaxy M series|M35]]
+[[Category:Mobile phones with multiple rear cameras]]
+{{Telecomm-stub}}

@@ -1,0 +1,192 @@
+{{confusion|Samsung Galaxy A7}}
+{{Short description|2025 Android smartphones manufactured by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A07 (LTE)
+<br>
+Samsung Galaxy A07 5G
+<br>
+Samsung Galaxy A07s
+| logo = 
+| logo_size = 
+| image = Samsung Galaxy A07 2026 (2).jpg
+| caption = Samsung Galaxy A07
+| also_sold_as = Galaxy A07s<br>Galaxy M07<br>Galaxy F07<br>Galaxy F70e 5G<br>Galaxy M17e 5G
+| manufacturer = [[Samsung Electronics]]
+| brand = [[Samsung]]
+| colors = Gray, Light Violet, Dark Green (LTE models only), Light Green (5G model only)
+| series = [[Samsung Galaxy A series|Galaxy A]]
+| model_number = SM-A075x ('''A07 LTE''')<br>SM-A077x ('''A07s''')<br>SM-A076x ('''A07 5G''')<br>SM-M075x ('''M07''')<br>SM-E075x ('''F07''')<br>SM-E076x ('''F70e 5G''')<br>SM-M076x ('''M17e 5G''')<br>(last letter varies by carrier and international models)
+| family = [[Samsung Galaxy]]
+| networks = {{collapsible list
+|[[2G|2G bands]]: GSM 850 / 900 / 1800 / 1900
+|[[3G|3G bands]]: HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100
+|[[4G|4G bands (LTE)]]: 1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 40, 41, 66
+|[[5G|5G bands]] ('''5G models''' only): 1, 3, 5, 7, 8, 26, 28, 40, 41, 66, 77, 78<br>SA/NSA/Sub6
+}}
+| released = '''A07:''' {{Start date and age|2025|08|25}}<br>'''A07s:''' {{Start date and age|2026|09|07}}<br>'''M07/F07:''' {{Start date and age|2025|10|06}}<br>'''A07 5G:''' {{Start date and age|2026|01|12}}<br>'''F70e 5G:''' {{Start date and age|2026|02|09}}<br>'''M17e 5G:''' {{Start date and age|2026|03|17}}
+| available = '''A07:''' {{Start date and age|2025|08|25}}<br>'''M07/F07:''' {{Start date and age|2025|10|06}}<br>'''A07 5G:''' {{Start date and age|2026|01|13}}<br>'''F70e 5G:''' {{Start date and age|2026|02|17}}<br>'''M17e 5G:''' {{Start date and age|2026|03|17}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| predecessor = [[Samsung Galaxy A06|Samsung Galaxy A06/A06 5G]]
+| successor = [[Samsung Galaxy A08]]
+| related = [[Samsung Galaxy A17]]<br>[[Samsung Galaxy A27 5G]]<br>[[Samsung Galaxy A37 5G]]<br>[[Samsung Galaxy A57 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''LTE models''': {{convert|167.4|mm|in|abbr=on}} H<br>{{convert|77.4|mm|in|abbr=on}} W<br>{{convert|7.6|mm|in|abbr=on}} D<br>'''5G models''': {{convert|167.4|mm|in|abbr=on}} H<br>{{convert|77.4|mm|in|abbr=on}} W<br>{{convert|8.2|mm|in|abbr=on}} D
+| weight = '''LTE models''': {{convert|184|g|oz|abbr=on}}<br>'''5G models''': {{convert|199|g|oz|abbr=on}}
+| os = '''''Original''''':<br>'''LTE versions (except A07s):''' [[Android 15]] with [[One UI#One UI 7|One UI 7.0]]<br>'''A07s:''' [[Android 16]] with [[One UI#One UI 8|One UI 8.5]]<br>'''5G versions:''' [[Android 16]] with One UI 8.0<br>'''''Current''''':<br>'''F70e 5G and M17e 5G only:''' [[Android 16]] with One UI 8.5<br>'''All (except F70e 5G and M17e 5G)''': [[Android 17]] with One UI 9.0
+| soc = '''LTE models''': [[MediaTek]] Helio G99 (6 nm)<br>'''5G models''': MediaTek Dimensity 6300 (6nm)
+| cpu = '''LTE models''': Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)<br>'''5G models''': Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+| gpu = '''LTE models''': Mali-G57 MC2<br>'''5G models''': Mali-G57 MP2
+| modem = 
+| memory = 4, 6, 8&nbsp;GB
+| storage = 64, 128, 256&nbsp;GB
+| memory_card = Yes, up to 2 TB
+| sim = Dual [[nano-SIM]]
+| battery = '''LTE models:''' 5000&nbsp;[[mAh]]<br>'''5G models:''' 6000 mAh
+| charging = 25W Super Fast Charging
+| input = *[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 2.0]]
+*[[Fingerprint scanner]] (side-mounted)
+*[[Accelerometer]]
+*[[Proximity sensor]]
+| display = {{convert|6.7|in|mm|abbr=on}}<br>720 x 1600 px resolution, 20:9 ratio (~262 ppi density)<br>PLS LCD, 90Hz (LTE models)/120Hz (5G models)
+| rear_camera = {{ubl
+|'''Dual-Camera Setup'''
+|'''Primary:''' [[Samsung]] ISOCELL (S5K)JN1; 50 MP, f/1.8, 26mm, 1/2.76", 0.64μm, PDAF
+|'''Depth:''' GalaxyCore GC02M1B; 2 MP, f/2.4, 1/5.0", 1.75μm<br>'''Camera features:''' LED flash<br>'''Video recording:''' [[1080p]]@30/60fps
+}}
+| front_camera = GalaxyCore GC08A8; 8 MP, f/2.0, 26mm (wide), 1/4.0", 1.12μm<br>'''Video recording:''' [[1080p]]@30fps
+| sound = Loudspeaker, 3.5 mm auxiliary (headphone jack)
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.3, A2DP, LE
+| water_resistance = [[IP54]] dust protected and water resistant (water splashes)
+| other = 
+| sar = 
+| hac = 
+| test_mode = 
+| made_in = 
+| website = [https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a07-5g-light-violet-128gb-sm-a076elvcmea/ UAE Website of A07]
+<br>
+[https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a07s-light-violet-64gb-sm-a077flvdmea/ UAE Website of A07s]
+[https://www.samsung.com/ae/smartphones/galaxy-a/galaxy-a07-5g-light-violet-128gb-sm-a076elvcmea/ UAE Website of Galaxy A07 5G]
+| subtitle = 
+| codename = 
+| references = {{Cite web |title=Samsung Galaxy A07 5g |url=https://www.gsmarena.com/samsung_galaxy_a07_5g-14409.php |access-date=2026-10-13 |website=GSMArea}}
+<br>
+{{cite web | title=Samsung Galaxy A07 4g | url=https://www.gsmarena.com/samsung_galaxy_a07-14066.php | access-date=October 13, 2026 | website=GSMArea}}
+{{ cite web | title=Samsung Galxy A07s | url=https://www.gsmarena.com/samsung_galaxy_a07s-14930.php | access-date=October 13, 2026 | website=GSMArea }}
+}}
+The '''Samsung Galaxy A07''' is an entry-level [[Android (operating system)|Android]]-based [[smartphone]] manufactured, developed and marketed by [[Samsung Electronics]], as part of its [[Samsung Galaxy A series|Galaxy A series]].<ref name=":4">{{Cite web |date=19 September 2025 |title=Samsung Galaxy A07 4G review |url=https://m.gsmarena.com/samsung_galaxy_a07_4g-review-2883.php |website=GSMArena |access-date=2025-12-13}}</ref> It was announced on August 25, 2025, and released on the same date,<ref name=":0">{{Cite web|date=25 August 2025|title=Samsung Galaxy A07 (4G) unveiled with Helio G99, 6 years of OS updates|url=https://m.gsmarena.com/samsung_galaxy_a07_4g_unveiled_with_helio_g99_6_years_of_os_updates-news-69194.php|access-date=2025-12-13|website=GSMArena}}</ref> while its '''5G''' version was announced on January 12, 2026.<ref>{{Cite web|last=Vlad|title=The Galaxy A07 5G is now listed on Samsung's official website|url=https://www.gsmarena.com/the_galaxy_a07_5g_is_now_listed_on_samsungs_official_website-news-71067.php|access-date=2026-01-14|website=GSMArena.com|language=en-US}}</ref>
+
+There were also several rebranded versions of the device: the '''Galaxy M07''' and the '''Galaxy F07''' (both of which were launched on October 6, 2025<ref>{{Cite web|title=Samsung launches two similar affordable phones with an IP54 rating|url=https://www.sammobile.com/news/samsung-launches-two-affordable-phones-ip54-rating/|website=SamMobile|date=2025-10-06|access-date=2026-01-30|language=en-US|first=Asif Iqbal|last=Shaik|quote=...Both of them are cheaper than the Galaxy A07. They are the Galaxy F07 and the Galaxy M07...}}</ref>), the '''Galaxy F70e 5G''' (launched on February 9, 2026<ref>{{Cite web |last=Michail |title=Samsung Galaxy F70e unveiled with Dimensity 6300 and 6,000 mAh battery |url=https://www.gsmarena.com/samsung_galaxy_f70e_unveiled_with_dimensity_6300_and_6000_mah_battery-news-71464.php |access-date=2026-03-12 |website=GSMArena.com |language=en-US}}</ref>), and the '''Galaxy M17e''' (launched on March 17, 2026<ref>{{Cite web |last=Siddharth |date=2026-03-17 |title=Samsung Galaxy M17e debuts with a 6,000mAh battery, 50MP rear camera |url=https://www.gsmarena.com/samsung_galaxy_m17e_is_a_budget_phone_with_a_6000mah_battery_50mp_rear_camera-news-71985.php |access-date=2026-03-19 |website=GSMArena.com |language=en-US}}</ref>). A re-released variant of the LTE variant was also quietly released, known as the '''Galaxy A07s''', on September 7, 2026, with the only difference being the pre-installed Android version (Android 16).<ref>{{Cite web |last=Siddharth |date=2026-09-07 |title=Samsung Galaxy A07s debuts with a 6.7-inch screen, 5,000mAh battery |url=https://www.gsmarena.com/samsung_galaxy_a07s_debuts_with_a_67inch_screen_5000mah_battery-news-74494.php |access-date=2026-09-07 |website=GSMArena.com |language=en-US}}</ref>
+
+== Specifications ==
+=== Design ===
+The build has a glass front, plastic back and plastic frame. It is the first A0x/M0x/F0x series device to have a IP54 certification.<ref name=":4" />
+{| class="wikitable"
+!Galaxy A07 LTE<br>Galaxy A07s<br>Galaxy M07<br>Galaxy F07
+!Galaxy A07 5G
+!Galaxy F70e 5G
+!Galaxy M17e 5G
+|-
+|{{ubl|{{Color icon|#252933|}} Black|{{Color icon|#b8bce6|}} Light Violet|{{Color icon|#093433|}} Dark Green}}
+|{{ubl|{{Color icon|#252933|}} Black|{{Color icon|#b8bce6|}} Light Violet|{{Color icon|#72b0bd|}} Light Green}}
+|{{Unbulleted list|{{Color icon|#749d8c|}} Limelight Green|{{Color icon|#0a3369|}} Spotlight Blue}}
+|{{Unbulleted list|{{Color icon|#72b0bd|}} Blitz Blue|{{Color icon|#b2a1ce|}} Vibe Violet}}
+|}
+=== Hardware ===
+The devices are equipped with GSM, HSPA, LTE, 5G (for the 5G models only), Wi-Fi 802.11 a/b/g/n/ac dual-band, Wi-Fi Direct, Bluetooth 5.3 with A2DP and LE. It has FM Radio. It has USB Type-C 2.0 with 3.5mm jack.
+
+==== Display ====
+Like [[Samsung Galaxy A06|its predecessor]], both variants have a 6.7-inch touchscreen, with PLS LCD, Infinity-U, and HD+ (720 x 1600 pixels) resolution. What sets the two variants apart are the refresh rates: 90&nbsp;Hz refresh rate for the LTE variants (an upgrade from the A06 LTE, which only had 60&nbsp;Hz)<ref name=":0" /> and 120&nbsp;Hz refresh rate for the 5G variants (an upgrade from the A06 5G, which only had 90&nbsp;Hz; a first for the overall Galaxy A0x series).<ref name=":1">{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-01-13 |title=Galaxy A07 5G goes official with display and battery upgrades |url=https://www.sammobile.com/news/galaxy-a07-5g-official-display-battery-upgrades/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref>
+
+==== Battery ====
+The LTE variants has a 5000 [[mAh]] battery, while the 5G variants has a 6000 mAh battery<ref name=":1" /> (the latter being a first for the overall Galaxy A/M/F series). Both variants support 25W Super fast charging.
+
+==== Performance ====
+The LTE variants uses the [[MediaTek]] Helio G99 chipset, while the 5G variants uses the MediaTek Dimensity 6300 chipset (similar to the A06 5G).<ref name=":2">{{Cite web |date=2026-01-13 |title=Samsung extends its six-year update policy to its cheapest 5G phone |url=https://www.androidauthority.com/samsung-a07-5g-six-years-updates-3631814/ |access-date=2026-01-14 |website=Android Authority |language=en}}</ref>
+
+For the first time in the Galaxy A0x series, the LTE and 5G variants now introduces an 8 GB RAM and 256 GB internal storage option,<ref>{{Cite web|title=Samsung launches Galaxy A07, its cheapest phone for 2025|url=https://www.sammobile.com/news/samsung-launches-galaxy-a07-its-cheapest-phone-2025/|website=SamMobile|date=2025-08-23|access-date=2026-01-30|language=en-US|first=Abid Iqbal|last=Shaik|quote=It has the MediaTek Dimensity Helio G99 SoC, and is available in four memory and storage configurations: 4GB RAM + 64GB storage, 4GB RAM + 128GB storage, 6GB RAM + 128GB storage, and 8GB RAM + 256GB storage.}}</ref><ref>{{Cite web|url=https://news.samsung.com/my/power-to-play-stream-and-multitask-all-at-once-with-the-new-samsung-galaxy-a07-5g|title=Power to Play, Stream, and Multitask All at Once with the new Samsung Galaxy A07 5G|date=2026-01-30|access-date=2026-01-30|website=Samsung Newsroom (Malaysia)}}</ref> alongside the existing 4 GB/64 GB,<ref>{{Cite web |title=Galaxy A07 5G, Black (4GB/64GB) product page|url=https://www.samsung.com/ph/smartphones/galaxy-a/galaxy-a07-5g-black-64gb-sm-a076bzkaphl/buy/|access-date=2026-01-26|website=Samsung (Philippines)}}</ref> 4 GB/128 GB, and 6 GB/128 GB RAM and storage combinations.<ref name=":0" /><ref name=":2" />
+
+All variants continue to have expandable storage supported up to 2 TB. Also a first in the series, [[Universal Flash Storage|UFS]] 2.2 is now used for its internal storage (for both the LTE and 5G variants) as opposed to the [[MultiMediaCard|eMMC]] 5.1 used on its predecessor.<ref>{{Cite web |date=2025-09-19 |title=Samsung Galaxy A07 4G review (Software and performance) |url=https://www.gsmarena.com/samsung_galaxy_a07_4g-review-2883.php |access-date=2025-12-24 |website=GSMArena.com |language=en-US |quote=The Galaxy A07 4G brings a welcome upgrade to UFS 2.2 storage, compared to the eMMC 5.1 on its predecessor.}}</ref>
+
+==== Camera ====
+For all variants, the rear camera uses the same dual camera setup from its predecessor: 50 MP main camera and 2 MP depth camera. The front camera also uses the same 8 MP single camera, capable of recording up to 1080p at 30 fps.<ref>{{Cite web |date=2025-09-19 |title=Samsung Galaxy A07 4G review (Camera, photo and video quality) |url=https://m.gsmarena.com/samsung_galaxy_a07_4g-review-2883p5.php |access-date=2025-12-13 |website=GSMArena}}</ref>
+
+=== Software ===
+The LTE variants come with the [[Android 15]] and [[One UI|One UI 7]] pre-installed,<ref name=":0" /> while the 5G variants comes with the [[Android 16]] and One UI 8 pre-installed.<ref name=":1" /> For the first time in the A0x/M0x/F0x series, all variants are set to receive 6 Android OS upgrades and 6 years of security updates (which will end in August 2031 for the LTE variants (except for the A07s)<ref name=":0" /> and within 2032 for the 5G variants<ref name=":2" />).
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A07 LTE'''
+| rowspan="2" |[[Android 15]]<br><small>(One UI 7.0)</small>
+|Android 16<br><small>(One UI 8.0)</small><br><small>''November 2025''</small><ref name=":3">{{Cite web |date=1 November 2025|title=Samsung Galaxy A06 4G and Galaxy A07 4G receive stable One UI 8|url=https://www.gsmarena.com/samsung_galaxy_a06_4g_galaxy_07_4g_android_16_one_ui_8_stable_update-news-70126.php|website=GSMArena|access-date=2025-12-13}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |title=Notify Update (Galaxy A07 [LTE] SM-A075F) |url=https://doc.samsungmobile.com/SM-A075F/XID/doc.html |access-date=2026-06-28 |website=Samsung Mobile Software Documentation}}</ref>
+| rowspan="2" |[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-21 |title=Samsung releases Galaxy A07 stable One UI 9.0 update |url=https://www.sammobile.com/news/samsung-releases-galaxy-a07-stable-one-ui-9-0-update/ |access-date=2026-10-22 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-10-29 |title=Galaxy F07 and Galaxy M07 get new features with the One UI 9 update |url=https://www.sammobile.com/news/galaxy-f07-m07-one-ui-9-update-released-features/ |access-date=2026-10-29 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+| rowspan="2" |August 2031<ref name=":0" />
+|-
+|'''M07'''<br>'''F07'''
+|Android 16<br><small>(One UI 8.0)</small><br><small>''November 2025''</small><ref>{{Cite web |title=Notify Update (Galaxy M07 SM-M075F) |url=https://doc.samsungmobile.com/SM-M075F/INS/doc.html |access-date=2026-03-13 |website=Samsung Mobile Software Documentation}}</ref>
+|
+|
+|
+|
+|-
+|'''A07s'''
+|[[Android 16]]<br><small>(One UI 8.5)</small><ref>{{Cite web |title=Samsung Galaxy A07s, Smartphone Samsung Paling Terjangkau dengan Performa Responsif dan Update hingga 6 Tahun|url=https://news.samsung.com/id/samsung-galaxy-a07s-smartphone-samsung-paling-terjangkau-dengan-performa-responsif-dan-update-hingga-6-tahun|access-date=2026-11-02|website=Samsung Newsroom Indonesia|lang=id}}</ref>
+|Android 17<br><small>(One UI 9.0)</small><br><small>''November 2026''</small><ref>{{Cite web |title=Notify Update (Galaxy A07s SM-A077F) |url=https://doc.samsungmobile.com/SM-A077F/XXV/doc.html |access-date=2026-11-03 |website=Samsung Mobile Software Documentation}}</ref>
+|
+|
+|
+|
+|
+|''Within 2032''
+|-
+|'''A07 5G'''
+| rowspan="3" |Android 16<br><small>(One UI 8.0)</small><br><br>Minor One UI update:<br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-05-27 |title=Even the cheapest Galaxy phone has received the One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-a07-5g-one-ui-8-5-update-released/ |access-date=2026-05-28 |website=SamMobile |language=en-US}}</ref>
+|Android 17<br><small>(One UI 9.0)</small><br><small>''November 2026''</small><ref>{{Cite web |last=Khatri |first=Mohammed |date=2026-11-05 |title=One UI 9 Makes Its Way to Galaxy A06 5G, A07 5G and XCover 7 |url=https://sammyguru.com/galaxy-a06-5g-a07-5g-xcover-7-one-ui-9-update/ |access-date=2026-11-05 |website=SammyGuru |language=en-US}}</ref>
+|
+|
+|
+|
+|
+| rowspan="3" |''Within 2032''<ref>{{Cite web |last=Matei |first=Mihai |date=2026-01-28 |title=The Galaxy A07 5G is a better upgrade than A05 users might expect |url=https://www.sammobile.com/news/galaxy-a07-5g-better-upgrade-than-a05-users-expect/ |access-date=2026-03-19 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''F70e 5G'''
+|
+|
+|
+|
+|
+|
+|-
+|'''M17e 5G'''
+|
+|
+|
+|
+|
+|
+|}
+
+==Gallery==
+<gallery>
+Samsung Galaxy A07 2026 (4).jpg|Samsung Galaxy A07
+</gallery>
+== References ==
+{{reflist}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+[[Category:Samsung Galaxy A series|A07]]
+[[Category:Mobile phones introduced in 2025]]

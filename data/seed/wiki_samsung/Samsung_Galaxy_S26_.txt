@@ -1,0 +1,400 @@
+{{Short description|2026 flagship smartphones by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy S26 series
+| brand = [[Samsung]]
+| logo = Typologo Galaxy S26.svg{{!}}class=skin-invert
+| image = 20260227 삼성 갤럭시 S26 시리즈.jpg
+| caption = Samsung Galaxy S26 series
+| manufacturer = [[Samsung Electronics]]
+| colors = {{plainlist|
+* {{Color sample|#686883}} Cobalt Violet
+* {{Color sample|#b2cbd9}} Sky Blue
+* {{Color sample|#4a4d53}} Black
+* {{Color sample|#f3f5f7}} White
+* {{Color sample|#c7c9ca}} Silver Shadow
+* {{Color sample|#e9d2c5}} Pink Gold
+}}
+| series = [[Samsung Galaxy S series|Galaxy S]]
+| family = [[Samsung Galaxy]]
+| networks = [[GSM]] [[CDMA]] [[2G]], [[HSDPA]] [[CDMA2000]] [[3G]], [[LTE (telecommunication)|4G LTE]], [[5G]]
+| announced = <!--'''S26, S26+ and S26 Ultra''': {{Start date and age|2026|02|25}}-->
+| released = '''S26, S26+ and S26 Ultra''': {{Start date and age|2026|03|11}}<br>'''S26 FE''': {{Start date and age|2026|09|04}}
+| available = '''S26, S26+ and S26 Ultra''': {{Start date and age|2026|03|11}}<br>'''S26 FE''': {{Start date and age|2026|09|04}}
+| discontinued = <!--{{End date and age|2027}}-->
+| predecessor = [[Samsung Galaxy S25]]
+| successor = <!--[[Samsung Galaxy S27]]-->
+| related = [[Samsung Galaxy Z Fold 8]]<br>[[Samsung Galaxy Z Flip 8]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''S26''': {{nowrap|H: {{convert|149.6|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|71.7|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|7.2|mm|in|abbr=on}}}}<br>'''S26+''': {{nowrap|H: {{convert|158.4|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|75.8|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|7.3|mm|in|abbr=on}}}}<br>'''S26 Ultra''': {{nowrap|H: {{convert|163.6|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|78.1|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|7.9|mm|in|abbr=on}}}}<br>'''S26 FE''': {{nowrap|H: {{convert|161.6|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|76.9|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|7.4|mm|in|abbr=on}}}}
+| weight = '''S26:''' {{convert|167|g|oz|abbr=on}}<br>'''S26+:''' {{convert|190|g|oz|abbr=on}}<br>'''S26 Ultra:''' {{convert|214|g|oz|abbr=on}}<br>'''S26 FE:''' {{convert|193|g|oz|abbr=on}}
+| os = '''Original:'''<br>'''All except S26 FE:''' [[Android 16]] with [[One UI|One UI 8.5]]<br>'''S26 FE:''' [[Android 17]] with One UI 9.0<br>
+'''Current''': <br>'''All:''' Android 17 with One UI 9.0
+| soc = '''S26 & S26+ (US, China) & S26 Ultra:''' [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8_(since_2021)|Qualcomm Snapdragon 8 Elite Gen 5 (3 nm)]]<br>'''S26 & S26+ (worldwide):''' [[Samsung Exynos#Exynos 2600|Samsung Exynos 2600 (2 nm)]]<br>'''S26 FE:''' [[Samsung Exynos]] 2500
+| cpu = 
+| gpu = '''S26 & S26+ (US, China) & S26 Ultra (worldwide):''' [[Adreno 840]]<br>'''S26 & S26+ (worldwide):''' [[Xclipse]] 960<br> '''S26 FE''': Adreno 840
+| modem = '''S26 & S26+ (US, China) & S26 Ultra (worldwide):''' Qualcomm Snapdragon X85 5G<br>'''S26 & S26+ (worldwide):''' Samsung Shannon 5410 5G<br> '''S26 FE''': Snapdragon X85 5G
+| memory = '''S26 & S26+:''' 12&nbsp;GB<br>'''S26 Ultra:''' 12&nbsp;GB, 16 GB<br>'''S26 FE:''' 8&nbsp;GB<br>[[LPDDR5X]]
+| storage = '''S26 & S26+:''' 256, 512&nbsp;GB<br>'''S26 Ultra:''' 256, 512&nbsp;GB, 1&nbsp;TB<br>'''S26 FE:''' 128, 256, 512&nbsp;GB<br>[[Universal Flash Storage|UFS]] 4.0
+| memory_card = 
+| sim = 
+| battery = '''S26:''' 4300 [[mAh]]<br>'''S26+, S26 FE:''' 4900 mAh<br>'''S26 Ultra:''' 5000 mAh
+| charging = '''S26:'''<br>25W Super Fast Charging<br>15W Fast Wireless Charging<br>'''S26+:'''<br>45W Super Fast Charging<br>20W Fast Wireless Charging<br>'''S26 Ultra:'''<br>60W Super Fast Charging<br>25W Fast Wireless Charging<br>'''S26 FE:''' Super fast charging 2.0 at 45W<br>'''All:'''<br>[[Qi2]] [[wireless charging]] at up to 15W<br>[[Inductive charging#Electronic devices|Reverse charging]] at 4.5W (wired and wireless)<br>'''All:''' 4.5W Reverse Wireless Charging
+| input = [[S Pen]] (S26 Ultra)
+| display = 
+| rear_camera = 
+| front_camera = 
+| sound = 
+| connectivity = [[Wi-Fi 7]], [[Near field communication|NFC]]
+| water_resistance = IP68, up to {{convert|1.5|m|ft|abbr=on}} for 30 minutes
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-s26/|Galaxy S26 & S26+}}<br>{{URL|https://www.samsung.com/us/smartphones/galaxy-s26-ultra/|Galaxy S26 Ultra}}<br>{{URL|https://www.samsung.com/us/smartphones/galaxy-s26-fe/|Galaxy S26 FE}}
+| references = 
+}}
+
+The '''Samsung Galaxy S26''' is a series of flagship [[Android (operating system)|Android]]-based [[smartphone]]s manufactured, developed, and marketed by [[Samsung Electronics]] as part of its flagship [[Samsung Galaxy S series|Galaxy S series]]. They collectively serve as the successor to the [[Samsung Galaxy S25|Galaxy S25 series]] released in 2025. The S26, S26+, and S26 Ultra were announced on February 25, 2026, at [[Samsung]]'s [[Galaxy Unpacked]] event in [[San Francisco]], alongside the Galaxy Buds 4 series, and were released on March 11, 2026,<ref name=":1">{{Cite news|last=Chokkattu|first=Julian|title=Everything Samsung Announced at Galaxy Unpacked 2026|url=https://www.wired.com/story/samsung-galaxy-s26-series-galaxy-unpacked/|access-date=2026-02-25|work=Wired|language=en-US|issn=1059-1028}}</ref><ref>{{Cite web|title=Samsung's Galaxy S26 Pro might get a little more screen real estate|url=https://www.theverge.com/news/776407/samsungs-galaxy-s26-pro-might-get-a-little-more-screen-real-estate|url-status=live|archive-url=https://web.archive.org/web/20250911143408/https://www.theverge.com/news/776407/samsungs-galaxy-s26-pro-might-get-a-little-more-screen-real-estate|archive-date=September 11, 2025|access-date=November 2, 2025|website=The Verge|date=September 11, 2025}}</ref><ref>{{Cite web|title=Samsung's Galaxy S26 Edge might look like an iPhone 17 Pro|url=https://www.theverge.com/news/772769/samsung-galaxy-s26-edge-render-leak-iphone-17-pro|url-status=live|archive-url=https://web.archive.org/web/20250905160935/https://www.theverge.com/news/772769/samsung-galaxy-s26-edge-render-leak-iphone-17-pro|archive-date=September 5, 2025|access-date=November 2, 2025|website=The Verge|date=September 5, 2025}}</ref><ref>{{Cite web|title=Samsung's Galaxy S26 series may ape the iPhone 17's biggest design change|url=https://www.theverge.com/news/771261/samsungs-galaxy-s26-series-may-ape-the-iphone-17s-biggest-design-change|url-status=live|archive-url=https://web.archive.org/web/20250904123918/https://www.theverge.com/news/771261/samsungs-galaxy-s26-series-may-ape-the-iphone-17s-biggest-design-change|archive-date=September 4, 2025|access-date=November 2, 2025|website=The Verge|date=4 September 2025}}</ref> while the Galaxy S26 FE was announced on August 27, 2026, and was subsequently released on September 4, 2026.<ref name=":9">{{Cite web |last=bio |first=See full |date=2026-08-27 |title=Samsung’s Galaxy S26 FE Has Flagship Features, but It’s Harder to Call It a Bargain - CNET |url=https://www.cnet.com/tech/mobile/samsungs-700-galaxy-s26-fe-is-better-but-its-getting-harder-to-call-it-a-bargain/ |access-date=2026-08-27 |language=en-US}}</ref><ref name=":15">{{Cite web |date=2026-08-27 |title=Samsung Galaxy S26 FE: Delivering the Latest Flagship Experience, Focused on What Matters Most |url=https://news.samsung.com/global/samsung-galaxy-s26-fe-delivering-the-latest-flagship-experience-focused-on-what-matters-most |access-date=2026-08-28 |website=Samsung Newsroom}}</ref>
+
+The Galaxy S26 series were an evolution of the prior year's series, with upgraded hardware and design refinements. Succeeding the S25, S25+, S25 Ultra and S25 Edge respectively, the S26 was produced in a standard model with a display size of 6.3-inch (160 mm), the S26+ has a larger 6.7 in (170 mm) display and the S26 Ultra has a larger 6.9 in (175 mm) display. The latter still has the S Pen and its dedicated slot, but introduces a new hardware-level technology called the Privacy Display, the first smartphone in the world to have a feature that decreases screen visibility from certain angles for enhanced privacy.<ref name=":7">{{Cite web|date=2026-02-25|title=Everything announced at Samsung Unpacked: The Galaxy S26 Ultra, Galaxy Buds 4 and more|url=https://www.engadget.com/mobile/everything-announced-at-samsung-unpacked-the-galaxy-s26-ultra-galaxy-buds-4-and-more-180000530.html|access-date=2026-02-26|website=Engadget|language=en-US}}</ref><ref name=":8">{{Cite web|last=Pritchard|first=Tom |date=February 26, 2026|title=Samsung Galaxy S26 Ultra has the world's first 'Privacy Display' — here's how it works|url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s26-ultra-has-the-worlds-first-privacy-display-heres-how-it-works|website=Tom's Guide}}</ref>
+
+== History ==
+
+=== Galaxy S26 ===
+Before its official announcement, rumors about the Galaxy S26 began to surface as early as July 2025, where it would be produced in three different versions: a Galaxy S26 Pro, an S26 Edge, and an S26 Ultra.<ref>{{Cite web |last=Romero |first=Andrew |date=2025-07-29 |title=Galaxy S26 'Pro' branding appears, confusingly in place of the base model |url=https://9to5google.com/2025/07/29/galaxy-s26-edge-branding-appears-again/ |archive-url=https://web.archive.org/web/20250730161454/https://9to5google.com/2025/07/29/galaxy-s26-edge-branding-appears-again/ |archive-date=2025-07-30 |access-date=2026-08-06 |work=9to5Google |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-07-14 |title=Galaxy S25 Edge may have pushed the Galaxy S26+ off the edge |url=https://www.sammobile.com/news/galaxy-s25-edge-pushed-galaxy-s26-off-edge/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref> First builds of [[One UI]] 8.5 based on [[Android 16]] for the Galaxy S26 series were also spotted.<ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-07-25 |title=Samsung moves one step ahead with Galaxy S26 Ultra's new software |url=https://www.sammobile.com/news/samsung-moves-one-step-ahead-galaxy-s26-ultra-new-software/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref>
+
+In October 2025, reports indicating that Samsung would cancel the Galaxy S26 Edge due to poor sales of the Galaxy S25 Edge.<ref>{{Cite web |last=Schoon |first=Ben |date=2025-10-16 |title=The Galaxy S25 Edge failed so badly that Samsung might give up on thin phones |url=https://9to5google.com/2025/10/16/the-galaxy-s25-edge-failed-so-badly-that-samsung-might-give-up-on-thin-phones/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-10-17 |title=Let’s not assume the Galaxy S Edge line is permanently cancelled |url=https://www.sammobile.com/news/samsung-galaxy-s-edge-line-not-permanently-cancelled/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref><ref name=":6">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-10-16 |title=Confirmed: Samsung drops Galaxy S26 Edge in favor of Galaxy S26+ |url=https://www.sammobile.com/news/galaxy-s26-edge-dropped-favor-galaxy-s26-plus-confirmed/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref> Reports also confirm that the Galaxy S26 Pro would be known as the standard Galaxy S26, while the Galaxy S26+ would launch next year.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-10-16 |title=So, about that rumored Galaxy S26 Pro |url=https://www.sammobile.com/news/samsung-galaxy-s26-pro-naming/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Sattelberg |first=Will |date=2025-10-17 |title=Samsung reportedly dumps Galaxy S26 'Pro' as its vision for copying Apple crumbles |url=https://9to5google.com/2025/10/17/samsung-reportedly-dumps-galaxy-s26-pro-branding-2026-vision-crumbles/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref><ref name=":6" /> Soon after, reports suggested that the Galaxy S26 launch would be delayed due to the cancellation of the S26 Edge, along with development issues with the line-up.<ref>{{Cite web |date=2025-10-23 |title=Bad news keeps piling up for the Galaxy S26 series |url=https://www.androidauthority.com/samsung-galaxy-s26-launch-delay-leak-3609516/ |access-date=2026-08-06 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Schoon |first=Ben |date=2025-10-23 |title=Samsung reportedly delays Galaxy S26 launch by several weeks |url=https://9to5google.com/2025/10/23/samsung-reportedly-delays-galaxy-s26-launch-by-several-weeks/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref><ref>{{Cite web |date=2025-10-23 |title=Samsung may not start mass producing the Galaxy S26 Plus until January |url=https://www.androidauthority.com/galaxy-s26-plus-mass-production-delayed-3609633/ |access-date=2026-08-06 |website=Android Authority |language=en}}</ref>
+
+In November 2025, reports confirm that the Galaxy S26 series would be unveiled on February 25, 2026, in [[San Francisco]].<ref>{{Cite web |last=Sattelberg |first=Will |date=2025-11-03 |title=Samsung reportedly planning late February launch for Galaxy S26 series |url=https://9to5google.com/2025/11/03/samsung-reportedly-planning-late-february-launch-for-galaxy-s26-series/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref><ref>{{Cite web |date=2025-11-02 |title=Mark your calendars: Samsung will reportedly 'Unpack' the Galaxy S26 series on this date! |url=https://www.androidauthority.com/samsung-galaxy-s26-launch-date-leak-unpacked-3612236/ |access-date=2026-08-06 |website=Android Authority |language=en}}</ref> In January 2026, reports suggested that the Galaxy S26 series would be available on March 11, 2026.<ref>{{Cite web |last=Schoon |first=Ben |date=2026-01-12 |title=Samsung's Galaxy S26 delay pushes release date to mid-March |url=https://9to5google.com/2026/01/12/samsung-galaxy-s26-release-date-report/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref> In addition, renders of the supposed devices, alongside alleged specs, were also reported.<ref>{{Cite web |last=Schoon |first=Ben |date=2026-01-30 |title=Galaxy S26 series specs, official-looking images leak ahead of February 25 launch [Gallery] |url=https://9to5google.com/2026/01/30/samsung-galaxy-s26-specs-images-launch-date-leak/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref> A week before its launch, a picture was posted showing the actual Galaxy S26+ that was listed for sale on [[Craigslist]].<ref>{{Cite web |last=Leon |first=Jean |date=2026-02-14 |title=Unreleased Galaxy S26+ is Already for Sale—Not by Samsung |url=https://www.androidheadlines.com/2026/02/unreleased-samsung-galaxy-s26-plus-craigslist-listing-sale-photos-leak.html |access-date=2026-08-09 |website=Android Headlines |language=en-US}}</ref>
+
+The Galaxy S26 series was announced during the Samsung's [[Galaxy Unpacked]] event in San Francisco on February 25, 2026, with its introduction of a Privacy Display, along with 60W Super Fast Charging 3.0 and a slightly thinner build on the Galaxy S26 Ultra. It is currently the thinnest Ultra Samsung has made on its S-series<ref name=":1" /><ref name=":7" /><ref name=":8" /> Pre-orders began on that same day and were made available on March 11, 2026, in multiple countries.<ref name=":1" /><ref>{{Cite news |last=Sattelberg |first=Will |date=2026-03-11 |title=The Galaxy S26 series is now officially on sale, and the trade-in values have plummeted |url=https://9to5google.com/2026/03/11/the-galaxy-s26-series-is-now-officially-on-sale-and-the-trade-in-values-have-plummeted/ |archive-url=https://web.archive.org/web/20260316070307/https://9to5google.com/2026/03/11/the-galaxy-s26-series-is-now-officially-on-sale-and-the-trade-in-values-have-plummeted/ |archive-date=2026-03-16 |access-date=2026-08-09 |work=9to5Google |language=en-US}}</ref>
+
+=== Galaxy S26 FE ===
+Development of the Galaxy S26 FE began shortly after the announcement of the Galaxy S26 series, with first signs of the S26 FE's existence were surfaced in the GSMA database in March 2026.<ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-03-17 |title=Samsung developing Galaxy S26 FE, M47 5G, F70 Pro |url=https://www.sammobile.com/news/samsung-developing-galaxy-s26-fe-m47-5g-f70-pro/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref> In June 2026, pictures were shown, showing the actual Galaxy S26 FE ahead of its unveiling,<ref>{{Cite web |last=Schoon |first=Ben |date=2026-06-07 |title=Galaxy S26 FE leaks in hands-on image with an updated, slightly funky camera bump |url=https://9to5google.com/2026/06/06/samsung-galaxy-s26-fe-leak/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref><ref>{{Cite web |date=2026-06-07 |title=First look: The Galaxy S26 FE just popped up with a real-world image |url=https://www.androidauthority.com/galaxy-s26-fe-wpc-image-3675280/ |access-date=2026-08-06 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-08 |title=Here's our first clear look at Galaxy S26 FE |url=https://www.sammobile.com/news/heres-our-first-clear-look-galaxy-s26-fe/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref> along with early wallpapers for the phone soon after.<ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-17 |title=New Galaxy S26 FE leak gives us a clear look at its wallpaper |url=https://www.sammobile.com/news/new-galaxy-s26-fe-leak-gives-clear-look-its-wallpaper/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Leon |first=Jean |date=2026-06-17 |title=Samsung Galaxy S26 FE Leaked Wallpaper Offers a Glimpse of the Upcoming Fan Edition |url=https://www.androidheadlines.com/2026/06/samsung-galaxy-s26-fe-leaked-wallpaper.html |access-date=2026-08-07 |website=Android Headlines |language=en-US}}</ref> In late-July 2026, Samsung confirms the existence of the Galaxy S26 FE in its quarterly earnings call.<ref>{{Cite web |last=Schoon |first=Ben |date=2026-07-30 |title=Samsung teases Android XR glasses, Galaxy Tab S12, S26 FE, and more |url=https://9to5google.com/2026/07/30/samsung-teases-android-xr-glasses-galaxy-tab-s12-s26-fe-and-more/ |access-date=2026-08-06 |website=9to5Google |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-07-31 |title=Samsung confirms Galaxy S26 FE, Tab S12 launch |url=https://www.sammobile.com/news/samsung-confirms-galaxy-s26-fe-tab-s12-launch/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Maxham |first=Alexander |date=2026-07-30 |title=A Samsung Executive Just Teased the Galaxy S26 FE, and It Could Be Weeks Away |url=https://www.androidheadlines.com/2026/07/a-samsung-executive-just-teased-the-galaxy-s26-fe-and-it-could-be-weeks-away.html |access-date=2026-08-07 |website=Android Headlines |language=en-US}}</ref> 
+
+In August 2026, reports confirm that the Galaxy S26 FE would launch on September 4, 2026.<ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-08-06 |title=Galaxy S26 FE, Galaxy Tab S12 series, and more launch dates, timeframes leak |url=https://www.sammobile.com/news/galaxy-s26-fe-galaxy-tab-s12-series-more-launch-dates-timeframes-leak/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Lucic |first=Kristijan |date=2026-08-06 |title=Samsung Galaxy S26 FE, Galaxy Tab S12 Series Launch Dates Just Leaked — One Date Is Surprising |url=https://www.androidheadlines.com/2026/08/samsung-galaxy-s26-fe-galaxy-tab-s12-series-launch-dates-just-leaked-one-date-is-surprising.html |access-date=2026-08-06 |website=Android Headlines |language=en-US}}</ref> In addition, firmware for the S26 FE, as well as color options for the phone and renders of the supposed devices were revealed ahead of launch.{{efn|<ref>{{Cite web |last=Lucic |first=Kristijan |date=2026-08-05 |title=First Look at the Samsung Galaxy S26 FE — New Camera Design and Three Color Options Revealed |url=https://www.androidheadlines.com/2026/08/first-look-at-the-samsung-galaxy-s26-fe-new-camera-design-and-three-color-options-revealed.html |access-date=2026-08-06 |website=Android Headlines |language=en-US}}</ref><ref>{{Cite web |last=Lucic |first=Kristijan |date=2026-08-06 |title=Exclusive: Official Samsung Galaxy S26 FE Images Show All Three Color Variants |url=https://www.androidheadlines.com/samsung-galaxy-s26-fe |access-date=2026-08-06 |website=Android Headlines |language=en-US}}</ref><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2026-08-04 |title=Leaked Galaxy S26 FE firmware shows wallpapers, hints at One UI 9.5 |url=https://www.sammobile.com/news/leaked-galaxy-s26-fe-firmware-wallpapers-one-ui-9-5/ |access-date=2026-08-06 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-08-18 |title=Galaxy S26 FE appears in two colors ahead of official announcement |url=https://www.sammobile.com/news/galaxy-s26-fe-two-colors-leaked-official-announcement/ |access-date=2026-08-18 |website=SamMobile |language=en-US}}</ref>}} The S26 FE was approved by the [[Federal Communications Commission]] (FCC) that same month.<ref>{{Cite web |date=2026-08-06 |title=Galaxy S26 FE appears at FCC with an unexpected Qualcomm twist |url=https://www.androidauthority.com/samsung-galaxy-s26-fe-chip-filing-3695141/ |access-date=2026-08-06 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Maxham |first=Alexander |date=2026-08-06 |title=The Galaxy S26 FE Is Almost Here, and It Has a Surprising Qualcomm Chip on Board |url=https://www.androidheadlines.com/2026/08/the-galaxy-s26-fe-is-almost-here-and-it-has-a-surprising-qualcomm-chip-on-board.html |access-date=2026-08-06 |website=Android Headlines |language=en-US}}</ref> 
+
+On August 19, 2026, invitations to [[Galaxy Unpacked]] was sent to media outlets with the teaser saying "August 27, 2026", which the company did not explain the subject of the event, but it was widely expected to announce the Galaxy S26 FE.<ref>{{Cite web |last=Matei |first=Mihai |date=2026-08-19 |title=Samsung announces Galaxy launch event for August 27, likely for S26 FE |url=https://www.sammobile.com/news/samsung-announces-galaxy-s26-fe-launch-event-august-27/ |access-date=2026-08-19 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Friedman |first=Alan |date=2026-08-19 |title=Gemini might have leaked news about the Galaxy S26 FE as Samsung announces an event for next week |url=https://www.phonearena.com/news/samsung-announces-event-for-next-week_id182692 |access-date=2026-08-19 |website=PhoneArena |language=en-US}}</ref><ref>{{Cite web |last=Schoon |first=Ben |date=2026-08-19 |title=Samsung confirms August 27 event for the 'newest addition to the Galaxy S26 family' |url=https://9to5google.com/2026/08/19/samsung-august-event-galaxy-s26-family/ |access-date=2026-08-20 |website=9to5Google |language=en-US}}</ref>
+
+The Galaxy S26 FE was announced on August 27, 2026, which was the newest addition to the Galaxy S26 family, and it serves as the successor to the [[Samsung Galaxy S25|Galaxy S25 FE]].<ref name=":9" /><ref name=":15" />
+
+==Line-up==
+The Galaxy S26 series currently includes four models: the Galaxy S26, Galaxy S26+, Galaxy S26 FE and the Galaxy S26 Ultra.<ref name=":5">{{Cite web |last= |first= |date=2026-02-25 |title=Samsung Unveils Galaxy S26 Series: The Most Intuitive Galaxy AI Phone Yet |url=https://samsungmobilepress.com/articles/samsung-unveils-galaxy-s26-series-intuitive-galaxy-ai |access-date=2026-07-10 |website=Samsung Mobile Press |language=en}}</ref><ref name=":9" />
+
+=== Dimensions ===
+The Galaxy S26 features a flat {{cvt|6.3|in|mm}} display (a slight increase from [[Samsung Galaxy S25|its predecessor]]). The Galaxy S26+ and Galaxy S26 Ultra offer similar internal hardware and screen sizes to its predecessor, at {{cvt|6.7|in|mm}} and {{cvt|6.9|in|mm}}, respectively.<ref name=":0">{{Cite web|last=Lee|first=Nicole|date=2026-02-25|title=Samsung Galaxy S26 Ultra vs. Galaxy S26 and S26 Plus: Flagship Specs Comparison|url=https://www.cnet.com/tech/mobile/samsung-galaxy-s26-ultra-vs-galaxy-s26-and-s26-plus-flagship-specs-comparison/|access-date=2026-02-26|website=CNET|language=en}}</ref>
+{|class="wikitable" style="text-align:center"
+|+ Galaxy S26 series dimensions<ref name=":0"/><ref>{{Cite web|title=Compare Samsung Galaxy S26 vs. Samsung Galaxy S26+ vs. Samsung Galaxy S26 Ultra |url=https://www.gsmarena.com/compare.php3?idPhone1=14456&idPhone2=14457&idPhone3=14320#diff-|access-date=2026-02-26|website=GSMArena}}</ref><ref name=":9" />
+!scope="col"|Model
+!scope="col"|Thickness
+!scope="col"|Weight
+|-
+!scope="row"|Galaxy S26
+|7.2&nbsp;mm
+|167 g
+|-
+!scope="row"|Galaxy S26+
+|7.3&nbsp;mm
+|190 g
+|-
+!scope="row"|Galaxy S26 Ultra
+|7.9&nbsp;mm
+|214 g
+|-
+!scope="row"|Galaxy S26 FE
+|7.4&nbsp;mm
+|193 g
+|}
+
+=== Performance ===
+The Galaxy S26 series (except for the S26 FE) reintroduces chipset split: the Snapdragon 8 Elite Gen 5 for Galaxy powers the S26 and S26+ in North America, China, and Japan, while the [[Exynos]] 2600 for the rest of the global markets. The S26 Ultra, however, will use the same Snapdragon 8 Elite Gen 5 for Galaxy chipset as standard worldwide.<ref>{{Cite web|last=Mishra|first=Abhijeet|date=2026-02-25|title=Galaxy S26 chip split explained: Snapdragon vs Exynos by region|url=https://www.sammobile.com/news/galaxy-s26-plus-ultra-snapdragon-exynos-region-split-explained/|access-date=2026-02-26|website=SamMobile|language=en-US}}</ref>
+
+The Galaxy S26 FE uses the Exynos 2500 chipset worldwide (which was first used on the [[Samsung Galaxy Z Flip 7|Galaxy Z Flip 7]]).<ref>{{Cite web |last=Vlad |date=2026-08-27 |title=Samsung Galaxy S26 FE uses the Exynos 2500 chipset everywhere |url=https://www.gsmarena.com/samsung_galaxy_s26_fe_uses_the_exynos_2500_chipset_everywhere-news-74374.php |access-date=2026-08-27 |website=GSMArena.com |language=en-US}}</ref>
+
+==Design==
+The S26, S26+, and S26 FE smartphones continue to have an [[aluminum]] body and a glass back, similar to the design of their predecessors. The S26, S26+, and S26 FE use [[Gorilla Glass Victus|Gorilla Glass Victus 2]] for both the front display and rear glass panels.<ref>{{Cite web|date=2026-02-25|title=Samsung Galaxy S26 vs. Galaxy S25: What’s changed and which one should you buy?|url=https://www.engadget.com/mobile/smartphones/samsung-galaxy-s26-vs-galaxy-s25-whats-changed-and-which-one-should-you-buy-181515367.html|access-date=2026-02-26|website=Engadget|language=en-US}}</ref><ref name=":11" /><ref name=":10">{{Cite web |last=Boxall |first=Andy |date=2026-08-27 |title=Samsung Galaxy S26 FE hands-on: It won't excite you, but here's why it might be a smart buy |url=https://www.androidpolice.com/samsung-galaxy-s26-fe-hands-on/ |access-date=2026-08-27 |website=Android Police |language=en |quote=Corning Gorilla Glass Victus 2 covers the front and the rear.}}</ref>
+
+The S26 Ultra brought back the aluminum frame (which was last used on the [[Samsung Galaxy S23|Galaxy S23]]), but still features a glass back;<ref>{{Cite web|last=Shaik|first=Abid Iqbal|date=2026-02-26|title=Here is why Galaxy S26 Ultra doesn't have a titanium frame|url=https://www.sammobile.com/news/samsung-galaxy-s26-ultra-why-no-titanium-frame/|access-date=2026-02-26|website=SamMobile|language=en-US}}</ref> however, the phone now features more rounded corners.<ref>{{Cite web|last=Schoon|first=Ben|date=2026-02-25|title=The Galaxy S26 Ultra is thinner and more rounded than ever, and I love it [Gallery]|url=https://9to5google.com/2026/02/25/samsung-galaxy-s26-ultra-hands-on/|access-date=2026-02-26|website=9to5Google|language=en-US}}</ref> It still has the [[Gorilla Glass|Gorilla Glass Armor 2]] for its front display and rear panel.<ref>{{Cite web|last=Matei|first=Mihai|date=2026-02-02|title=Galaxy S26 Ultra design: What's changing from the S25 Ultra?|url=https://www.sammobile.com/news/galaxy-s26-ultra-design-what-is-changing-from-s25-ultra/|access-date=2026-02-26|website=SamMobile|language=en-US}}</ref>
+{|class="wikitable"
+!scope="col"|Model
+!Galaxy S26 FE
+! scope="col" |Galaxy S26 and S26+
+!scope="col"|Galaxy S26 Ultra
+|-
+!scope="row"|Base colors
+|{{ubl|{{Color icon|#494d53|}} Graphite|{{Color icon|#666e91|}} Blueberry|{{Color icon|#bdcfce|}} Pistachio||}}
+| colspan="2" |{{ubl|{{Color icon|#4a4d53|}} Black|{{Color icon|#686883|}} Cobalt Violet|{{Color icon|#b2cbd9|}} Sky Blue|{{Color icon|#f3f5f7|}} White|}}
+|-
+!scope="row"|Online exclusive colors
+|{{n/a}}
+| colspan="2" |{{ubl|{{Color icon|#c7c9ca|}} Silver Shadow|{{Color icon|#e9d2c5|}} Pink Gold}}
+|}
+
+==Specifications==
+===Display===
+The Galaxy S26 series features a Dynamic [[LTPO]] [[AMOLED]] 2X display across all models except the Galaxy S26 FE that utilizes an LTPS panel. All models come with [[HDR10+]] support and a 120 [[Hz]] refresh rate, reaching up to 2600 nits, except the S26 FE which only gets up to 1900 nits. Each device also includes an ultrasonic in-screen fingerprint sensor, except the S26 FE which uses an optical sensor. The S26 Ultra uses [[Corning Inc.|Corning]]’s [[Gorilla Glass|Gorilla Armor 2]] protection on the front, while the S26, and S26+ use Gorilla Glass Victus 2 on both the front and back panels. Except for the S26 FE which uses Gorilla Glass Victus+.<ref name=":10" /><ref name=":11">{{Cite web |last=Kateliev |first=Preslav |date=2026-08-27 |title=Still the best? Galaxy S26 Ultra anti-reflection glass tested! |url=https://www.phonearena.com/news/Still-the-best-Galaxy-S26-Ultra-anti-reflection-glass-tested_id180745 |access-date=2026-08-27 |website=PhoneArena |language=en-US |quote=Also, worth noting, that the Galaxy S26 and Galaxy S26 Plus use a different version of glass. The S26 and S26 Plus Gorilla Glass Victus 2, while only the S26 Ultra uses Gorilla Armor 2 and has the Privacy Display feature.}}</ref>
+
+====Privacy Display====
+[[File:Galaxy S26 Ultra Privacy display.gif|thumb|300x300px|Demonstration of the Privacy Display feature for the Galaxy S26 Ultra]]
+The Galaxy S26 Ultra features the Privacy Display, a display technology developed and supplied by [[Samsung Display]]. The technology was originally developed under the name Flex Magic Pixel. When the feature is enabled in device settings, the viewing angle of the screen becomes significantly narrower, making the display difficult to see from the side while appearing normal to the user.<ref>{{Cite web|last=Martin|first=Roland Moore-Colyer|date=2026-02-25|title=Samsung Galaxy S26 Ultra has the world's first Privacy Display — here's how it works|url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s26-ultra-has-the-worlds-first-privacy-display-heres-how-it-works|website=Tom's Guide|access-date=2026-03-05|language=en}}</ref>
+
+The feature serves a similar purpose as external privacy screen protectors used to prevent others from viewing a phone screen in public places. However, unlike privacy films that add an additional polarizing layer on top of the display and may reduce brightness or clarity, Privacy Display is implemented at the panel level during manufacturing by selectively applying polarization to specific display elements.<ref>{{Cite web|last=Siddiqui|first=Aamir|author2=Brown, C. Scott|date=2026-02-26|title=Is the Galaxy S26 Ultra's Privacy Display better than a privacy screen protector? We tested both|url=https://www.androidauthority.com/samsung-galaxy-s26-ultra-privacy-display-vs-privacy-screen-protector-3644580/|website=Android Authority|access-date=2026-03-06|language=en}}</ref>
+
+It can also be enabled or disabled through software as needed. The feature can be applied only to specific areas of the display, such as notification pop-ups, or to certain applications where privacy protection is needed.<ref>{{Cite web|last=Pandey|first=Rajesh|date=2026-02-25|title=I tested the Galaxy S26 Ultra, and the Privacy Display has a major trade-off|url=https://www.androidpolice.com/samsung-galaxy-s26-ultra-hands-on/|website=Android Police|access-date=2026-03-05|language=en}}</ref><ref>{{Cite web|last=Segan|first=Sascha|date=2026-02-26|title=I Tested Samsung's Galaxy S26 Ultra Privacy Display — It Feels Like Spy Tech|url=https://www.pcmag.com/news/i-tested-samsung-galaxy-s26-ultra-privacy-display-it-feels-like-spy-tech|website=PCMag|access-date=2026-03-06|language=en}}</ref>
+{|class="wikitable" style="text-align:center"
+!scope="col"|Specification
+!Galaxy S26 FE
+! scope="col" |Galaxy S26
+!scope="col"|Galaxy S26+
+!scope="col"|Galaxy S26 Ultra
+|-
+!scope="row"|Size
+|{{convert|6.7|in|0|abbr=on}}
+|{{convert|6.3|in|0|abbr=on}}
+|{{convert|6.7|in|0|abbr=on}}
+|{{convert|6.9|in|0|abbr=on}}
+|-
+!scope="row"|Resolution
+| colspan="2" |2340×1080
+| colspan="2" |3120×1440
+|-
+!ProScaler
+| colspan="2" |No
+| colspan="2" |Yes
+|-
+!Density
+|~385 ppi
+|~411 ppi
+|~516 ppi
+|~500 ppi
+|-
+!Aspect Ratio
+| colspan="4" |19.5:9
+|-
+!scope="row"|Refresh rate
+|60 Hz / 120 Hz
+| colspan="3" |1 Hz to 120 Hz
+|-
+!scope="row"|Brightness
+|~1900 nits
+| colspan="3" |~2600 nits
+|-
+! scope="row" |Panel
+|Dynamic AMOLED 2X (LTPS)
+| colspan="3" |Dynamic AMOLED 2X (LTPO)
+|-
+! scope="row" |Cover glass
+| colspan="3" |Gorilla Glass Victus 2
+|Gorilla Armor 2
+|-
+!scope="row"|Privacy Display
+|colspan="3"{{no}}
+|{{yes}}
+|}
+
+=== Camera ===
+The Galaxy S26 and S26+ maintains the same triple rear camera setup and hardware specifications unchanged from its predecessors: a 50 MP wide‑angle main camera, a 12 MP ultrawide camera, and a 10 MP telephoto camera with 3× optical zoom, alongside a 12 MP front‑facing camera.<ref>{{Cite web|last=published|first=DCW team|date=2026-02-28|title=Samsung Galaxy S26 and S26 Plus hands-on: smarter cameras despite no hardware upgrades|url=https://www.digitalcameraworld.com/tech/android-phones/samsung-galaxy-s26-and-s26-plus-review|access-date=2026-03-11|website=Digital Camera World|language=en}}</ref><ref>{{Cite web|title=Tested: The Galaxy S26+ is nice, but niche|url=https://www.techadvisor.com/article/3080347/samsung-galaxy-s26-plus-review.html|access-date=2026-03-11|website=Tech Advisor|language=en}}</ref><ref>{{Cite web|last=Anastasov|first=Aleksandar|date=2026-02-25|title=Samsung Galaxy S26 camera: Everything you need to know|url=https://www.phonearena.com/news/samsung-galaxy-s26-camera_id174999|access-date=2026-03-11|website=PhoneArena|language=en-US}}</ref>
+
+The Galaxy S26 FE also maintains a triple rear camera system similar to its predecessor: 50 MP wide‑angle main camera, a 12 MP ultrawide camera (albeit with a change in camera sensor), and a 8 MP telephoto camera with 3× optical zoom, alongside a 12 MP front‑facing camera.<ref name=":142">{{Cite web |last=Persaud|first=Christine|date=2026-08-27|title=Samsung Galaxy S26 FE vs S25 FE: Why is the new model more expensive?|url=https://www.engadget.com/2245565/samsung-galaxy-s26-fe-vs-s25-fe-price-comparison/|access-date=2026-08-28|website=Engadget|language=en-US}}</ref><ref>{{Cite web |date=2026-11-03 |title=After using the Galaxy S26 FE for 2 weeks, I'm not convinced this is for the fans anymore |url=https://www.androidauthority.com/samsung-galaxy-s26-fe-review-3725050/ |access-date=2026-11-05 |website=Android Authority |language=en}}</ref>
+
+The Galaxy S26 Ultra features a quad‑camera system: 200 MP wide-angle camera, a 50 MP ultrawide camera, a 10 MP 3× telephoto, and a 50 MP periscope telephoto with 5× optical zoom. Compared to the Galaxy S25 Ultra, aperture for the primary wide and 5× telephoto now have a larger aperture (from f/1.7 to f/1.4 and from f/3.4 to f/2.9, respectively).<ref>{{Cite web|last=published |first=DCW team |date=2026-03-09 |title=Samsung Galaxy S26 Ultra camera hands-on review: faster lenses, pro upgrades, same Samsung processing |url=https://www.digitalcameraworld.com/tech/android-phones/samsung-galaxy-s26-ultra-review |access-date=2026-03-11 |website=Digital Camera World |language=en}}</ref> It is also the first Galaxy S Ultra model to use the All Lens On Prism (ALoP) mechanism (for the 5× telephoto camera), instead of the traditional periscope lens mechanism found in previous models.<ref>{{Cite web|last=Peter|date=2026-03-05|title=The Galaxy S26 Ultra doesn't use a periscope zoom lens - here's why that matters|url=https://www.gsmarena.com/the_galaxy_s26_ultra_doesnt_have_a_periscope__heres_why_that_matters-news-71825.php|access-date=2026-03-11|website=GSMArena.com|language=en-US}}</ref><ref>{{Cite web|last=Shaik|first=Asif Iqbal|date=2026-03-07|title=Galaxy S26 Ultra's zoom camera doesn't use a periscope lens|url=https://www.sammobile.com/news/galaxy-s26-ultra-zoom-camera-no-periscope-lens/|access-date=2026-03-11|website=SamMobile|language=en-US}}</ref>
+
+On the software side, all models support ProVisual Engine for image processing and include a Horizon Lock option within the Super Steady video stabilization mode.<ref>{{Cite web|last=Daily|first=Seoul Economic|date=2026-02-28|title=Samsung Galaxy S26 Debuts Horizon Lock, Privacy Display Features|url=https://en.sedaily.com/technology/2026/02/28/samsung-galaxy-s26-debuts-horizon-lock-privacy-display|access-date=2026-03-11|website=Seoul Economic Daily|language=en}}</ref> Horizon Lock keeps the horizon level cosnistent during video recording when the device is tilted or rotated.<ref>{{Cite web|date=2026-02-26|title=Samsung Galaxy S26 Ultra Super Steady Horizontal Lock really can handle a 360-degree turn and the results are shocking|url=https://www.techradar.com/phones/samsung-galaxy-phones/this-is-a-gimbal-inside-a-smartphone-samsung-galaxy-s26-ultra-super-steady-horizontal-lock-really-can-handle-a-360-degree-turn|access-date=2026-03-11|website=TechRadar|language=en}}</ref> The mode supports recording at resolutions of up to 4K.<ref>{{Cite web|date=2026-02-25|title=Samsung just made the 8K video on S26 worth it — for 4K capture|url=https://www.androidauthority.com/samsung-galaxy-s26-ultra-super-steady-8k-3643034/|access-date=2026-03-11|website=Android Authority|language=en}}</ref> The Galaxy S26 FE also features the My FanCam feature (which first debuted on the [[Samsung Galaxy Z Fold 8|Galaxy Z Fold 8]]),<ref>{{Cite web |last=Adhikari|first=Sumit|date=2026-08-27|title=Galaxy S26 FE Supports Horizontal Lock, My FanCam, Now Nudge and More Advanced AI Features|url=https://sammyguru.com/galaxy-s26-fe-horizontal-lock-my-fancam-now-nudge-ai-features/|access-date=2026-08-28|website=SammyGuru|language=en-US}}</ref> which also made its way to the other S26 models through its One UI 9.0 update.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2026-08-28 |title=My FanCam is now available on Galaxy S26 series with One UI 9 beta |url=https://www.sammobile.com/news/my-fancam-galaxy-s26-plus-ultra-one-ui-9-beta/ |access-date=2026-11-05 |website=SamMobile |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! colspan="2" |Camera
+!Galaxy S26 FE
+! scope="col" |Galaxy S26
+! scope="col" |Galaxy S26+
+! scope="col" |Galaxy S26 Ultra
+|-
+! rowspan="4" |Rear
+! scope="row" |Wide
+| colspan="3" |50 MP (f/1.8)
+|200 MP (f/1.4)
+|-
+! scope="row" |Ultra-wide
+| colspan="3" |12 MP<br>(120° FOV)
+|50 MP<br>(120° FOV)
+|-
+! scope="row" |Telephoto
+|8 MP (3×) (f/2.4)
+| colspan="3" |10 MP (3×) (f/2.4)
+|-
+! scope="row" |Periscope Telephoto
+| colspan="3" {{n/a}}
+|50 MP (5×) (f/2.9)
+|-
+! colspan="2" |Front camera
+| colspan="4" |12 MP (f/2.2)
+|-
+! colspan="2" |Additional features
+|Sensor-size & pixel-binning<br>Super Steady mode (with Horizon Lock)<br>My FanCam
+| colspan="2" |Sensor-size & pixel-binning<br>Super Steady mode (with Horizon Lock)<br>My FanCam (since One UI 9.0 update)
+|Space Zoom (up to 100×)<br>Sensor-size & pixel-binning<br>Super Steady mode (with Horizon Lock)<br>My FanCam (since One UI 9.0 update)
+|-
+! colspan="6" |All models support 8K video recording at up to 30 fps.
+|}
+
+===Batteries===
+The Galaxy S26 models have similar battery capacities to the S25 series, except for the smallest model (which now has a slight increase of 300 mAh). For the first time in the series, each of the three devices now offer a distinct wired charging speed: the S26 supports up to 25 W, the S26+/S26 FE accepts 45 W, and the S26 Ultra arrives to 60 W, with the latter marking the highest wired charging speed ever featured on a Galaxy smartphone.<ref>{{Cite web|last=Mishra|first=Abhijeet|date=2026-02-25|title=Galaxy S26 and S26+ charging speed upgrades: What's faster, what isn't?|url=https://www.sammobile.com/news/samsung-galaxy-s26-plus-charging-upgrades-details/|access-date=2026-03-11|website=SamMobile|language=en-US}}</ref><ref name=":2">{{Cite web|last=Anastasov|first=Aleksandar|date=2026-02-25|title=Samsung Galaxy S26 battery and charging: Everything you need to know|url=https://www.phonearena.com/news/galaxy-s26-battery-charging_id174967|access-date=2026-03-11|website=PhoneArena|language=en-US}}</ref><ref>{{Cite web|last=Farooqui|first=Adnan|date=2026-02-25|title=Your new Galaxy S26 Ultra will charge faster than ever before|url=https://www.sammobile.com/news/samsung-galaxy-s26-ultra-charging-speed-specs/|access-date=2026-03-11|website=SamMobile|language=en-US}}</ref><ref name=":12">{{Cite web |last=Matei |first=Mihai |date=2026-08-27 |title=Does the Galaxy S26 FE have a silicon-carbon battery? Here's all you need to know |url=https://www.sammobile.com/news/does-galaxy-s26-fe-have-silicon-carbon-battery/ |access-date=2026-08-28 |website=SamMobile |language=en-US}}</ref> 
+
+All three support [[Qi (standard)|Qi2.2]] [[inductive charging]] up to 25 W, and can charge other Qi-compatible devices wirelessly using battery power. Although the devices support Qi 2.2, they lack built-in magnets (required by the Qi standard), due to potential interference with the vertical camera array (on the three devices) and the [[S Pen]] on the Galaxy S26 Ultra.<ref>{{Cite news|last=Schoon|first=Ben|date=2026-02-28|title=Samsung's excuse for skipping Qi2 magnets in Galaxy S26 ignores the big picture|url=https://9to5google.com/2026/02/28/samsung-galaxy-s26-qi2-magnets-problem/|archive-url=https://web.archive.org/web/20260304070713/https://9to5google.com/2026/02/28/samsung-galaxy-s26-qi2-magnets-problem/|archive-date=2026-03-04|access-date=2026-03-11|work=9to5Google|language=en-US|url-status=live}}</ref><ref>{{Cite web|last=Zeman|first=Eric|date=2026-02-26|title=Samsung's Galaxy S26 Is Missing This One Important Thing. Is It a Deal-Breaker?|url=https://www.pcmag.com/news/samsung-galaxy-s26-is-missing-magnetic-charging-is-it-a-deal-breaker|access-date=2026-03-11|website=PCMag|language=en}}</ref><ref>{{Cite web|last=Brecher|first=Hannes|date=2026-02-26|title=Samsung Galaxy S26 Ultra issues warning on MagSafe cases|url=https://www.notebookcheck.net/Samsung-Galaxy-S26-Ultra-issues-warning-on-MagSafe-cases.1235453.0.html|access-date=2026-03-11|website=Notebookcheck|language=en}}</ref>
+{|class="wikitable" style="text-align:center"
+!Model
+!Galaxy S26 FE
+! scope="col" |Galaxy S26
+!scope="col"|Galaxy S26+
+!scope="col"|Galaxy S26 Ultra
+|-
+!scope="row"|Battery capacity
+|4,900 mAh
+|4,300 mAh
+|4,900 mAh
+|5,000 mAh
+|-
+!scope="row"|Wired charging speed
+|45&nbsp;W
+|25&nbsp;W
+|45&nbsp;W
+|60&nbsp;W
+|-
+!scope="row"|[[Qi2]] wireless charging speed
+| colspan="3" |15W / 20W
+|25&nbsp;W
+|-
+!scope="row"|Reverse wireless charging speed
+| colspan="4" |4.5&nbsp;W
+|-
+!scope="row"|{{Reference column heading}}
+| colspan="4" |<ref name=":2"/><ref name=":12" />
+|}
+
+===Memory and storage===
+Like its predecessor, all Galaxy S26 models were launched with 12 GB of RAM (8 GB of RAM for S26 FE).<ref name=":13">{{Cite web |last=Farooqui |first=Adnan |date=2026-08-27 |title=Sorry US buyers, you don't get the 512GB Galaxy S26 FE |url=https://www.sammobile.com/news/us-buyers-dont-get-512gb-galaxy-s26-fe/ |access-date=2026-08-28 |website=SamMobile |language=en-US}}</ref> The Galaxy S26 now start at 256 GB, dropping the 128 GB option previously available.<ref>{{Cite web|last=Shaik|first=Asif Iqbal|date=2026-02-25|title=Galaxy S26 uses RAM from both Samsung and its rival|url=https://www.sammobile.com/news/galaxy-s26-lpddr5x-ram-samsung-rival/|access-date=2026-03-11|website=SamMobile|language=en-US}}</ref> The 1 TB version of the S26 Ultra has 16 GB of RAM and is available worldwide.<ref name=":1"/>
+{|class="wikitable defaultcenter"
+!scope="col"|Model
+!scope="col"|Memory
+!Memory type
+! scope="col" |Storage options
+!scope="col"|Storage type
+|-
+!Galaxy S26 FE
+|8 GB
+| rowspan="4" |LPDDR5X
+|128 GB / 256 GB / 512 GB
+| rowspan="4" |UFS 4.0<ref>{{Cite web|last=Shaik|first=Asif Iqbal|date=2026-03-06|title=What UFS version does the Galaxy S26 series use for storage?|url=https://www.sammobile.com/news/what-ufs-version-galaxy-s26-storage/|access-date=2026-03-11|website=SamMobile|language=en-US}}</ref>
+|-
+! scope="row" |Galaxy S26
+| rowspan="2" |12 GB
+| rowspan="2" |256 GB / 512 GB
+|-
+!scope="row"|Galaxy S26+
+|-
+!scope="row"|Galaxy S26 Ultra
+|12 GB / 16 GB (for 1 TB version)
+|256 GB / 512 GB / 1 TB 
+|-
+!{{Reference column heading}}
+| colspan="4" |<ref name=":5" /><ref name=":13" />
+|}
+
+===Connectivity===
+All models in the Galaxy S26 series, support [[5G]] connectivity, [[Wi-Fi]] 7 (Wi-Fi 6E for S26 FE), [[Bluetooth]] 6.0 (5.4 for S26 FE and S26), NFC, and [[USB Type-C]] 3.2 (for the S26, S26+, and S26 Ultra) for data transfer and charging. [[Ultra-Wideband]] (UWB) is supported only on the S26+ and S26 Ultra models.<ref name=":3">{{Cite web|date=2026-02-26|title=Samsung Unveils Galaxy S26 Series: The Most Intuitive Galaxy AI Phone Yet|url=https://news.samsung.com/global/samsung-unveils-galaxy-s26-series-the-most-intuitive-galaxy-ai-phone-yet|access-date=2026-03-11|website=Samsung Newsroom (Global)}}</ref> For the first time since the Galaxy S10 Lite,<ref>{{Cite web |title=Specifications For Your Samsung Galaxy S10 Lite |url=https://www.o2.co.uk/help/phones-sims-and-devices/samsung/galaxy-s10-lite-android-10-0/specifications |access-date=2026-08-30 |website=O₂ United Kingdom |language=en-GB}}</ref> the Galaxy S26 FE uses an older USB Type-C 2.0 port.<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-08-28 |title=Galaxy S26 FE vs. Galaxy S25 FE: One major upgrade and one unfortunate downgrade |url=https://www.sammobile.com/news/galaxy-s26-fe-vs-galaxy-s25-fe-improvements-downgrades/ |access-date=2026-08-30 |website=SamMobile |language=en-US |quote=There is one notable drawback on the newer model: the Galaxy S26 FE steps down to a USB 2.0 Type-C port, compared to the faster USB 3.2 Gen 1 Type-C port on the Galaxy S25 FE.}}</ref>
+{|class="wikitable"
+!scope="col"|Model
+!scope="col"|Wi-Fi
+!scope="col"|Bluetooth
+!UWB
+!scope="col"|USB
+!NFC
+|-
+!Galaxy S26 FE
+|Wi-Fi 6E
+| rowspan="2" |5.4
+| rowspan="2" {{no}}
+|USB-C 2.0
+| rowspan="4" {{yes}}
+|-
+! scope="row" |Galaxy S26
+| rowspan="3" |Wi-Fi 7
+| rowspan="3" |USB-C 3.2<br>''(5Gbps)''
+|-
+!scope="row"|Galaxy S26+
+|rowspan="2"|6.0
+| rowspan="2" {{yes}}
+|-
+!scope="row"|Galaxy S26 Ultra
+|-
+!scope="row"|{{Reference column heading}}
+| colspan="5" |<ref name=":3"/><ref name=":14">{{Cite web |last=Persaud |first=Christine |date=2026-08-27 |title=Samsung Galaxy S26 FE vs S25 FE: Why is the new model more expensive? |url=https://www.engadget.com/2245565/samsung-galaxy-s26-fe-vs-s25-fe-price-comparison/ |access-date=2026-08-28 |website=Engadget |language=en-US}}</ref>
+|}
+
+==Software==
+The Galaxy S26, S26+ and S26 Ultra came pre-installed with [[Android 16]] and Samsung's custom [[One UI#One UI 8|One UI 8.5]] software overlay and Samsung has promised 7 years of security patches and OS upgrades, which is similar to the previous flagships, the [[Samsung Galaxy S24|S24]] and [[Samsung Galaxy S25|S25]] series, eventually ceasing to receive updates in 2033,<ref name=":4">{{Cite web|last=Mishra|first=Abhijeet|date=2026-02-25|title=Galaxy S26, S26+, and S26 Ultra software update policy explained|url=https://www.sammobile.com/news/samsung-galaxy-s26-software-update-policy-explained/|access-date=2026-03-12|website=SamMobile|language=en-US}}</ref> while the S26 FE came pre-installed with [[Android 17]] and Samsung's custom [[One UI 9]] software overlay and it will receive updates also until 2033.<ref>{{Cite web |last=Farooqui |first=Adnan |date=2026-08-27 |title=Galaxy S26 FE ships with One UI 9.0, gets an extra upgrade over the Galaxy S26 |url=https://www.sammobile.com/news/galaxy-s26-fe-one-ui-9-seven-years-os-updates/ |access-date=2026-08-28 |website=SamMobile |language=en-US}}</ref>
+{|class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+!colspan="7"|OS upgrades history
+!rowspan="2"|End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+!7th
+|-
+|'''S26<br>S26+<br>S26 Ultra'''
+|[[Android 16]]<br><small>(One UI 8.5)</small>
+|Android 17<br><small>(One UI 9.0)</small><br><small>''September 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-09-16 |title=Samsung releases stable One UI 9.0 update for Galaxy S26 series |url=https://www.sammobile.com/news/galaxy-s26-stable-one-ui-9-0-update-released/ |access-date=2026-09-16 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|
+|
+| rowspan="2" |''Within 2033''<ref name=":4"/>
+|-
+|'''S26 FE'''
+|[[Android 17]]<br><small>(One UI 9.0)</small>
+|
+|
+|
+|
+|
+|
+|
+|}
+=== Galaxy AI ===
+The Galaxy S26 series ships with an updated version of [[Galaxy AI]]. New features include Now Nudge, which offers suggestions based on what is on screen, and natural-language photo editing in the Photo Assist suite. Alongside Samsung's Bixby assistant, users can choose [[Google Gemini|Gemini]] or [[Perplexity AI|Perplexity]] as their assistant.<ref name=":3" />
+
+== Reception ==
+''[[The Verge]]'' praised the Galaxy S26 Ultra in its review for its new Privacy Display feature and camera improvements while criticizing its high price.<ref>{{Cite web |last=Johnson |first=Allison |date=2026-03-14 |title=Samsung Galaxy S26 Ultra review: show off |url=https://www.theverge.com/tech/893936/samsung-galaxy-s26-ultra-review-show-off |access-date=2026-11-02 |website=The Verge |language=en-US}}</ref> ''[[IGN]]'' described it as, in many ways, "the exact same phone as the S25 Ultra, just with a slightly faster processor", and praised its display and battery life while criticizing its "lackluster gaming performance" and the Privacy Display feature's washed out colors.<ref>{{Cite web |last=Thomas |first=Jacqueline |date=2026-03-31 |title=Samsung Galaxy S26 Ultra Review |url=https://www.ign.com/articles/samsung-galaxy-s26-ultra-review |access-date=2026-11-02 |website=IGN |language=en}}</ref>
+
+== Notes ==
+{{Notelist}}
+
+==References==
+{{Reflist}}
+
+== External links ==
+{{commons category|Samsung Galaxy S26}}
+* [https://www.samsung.com/us/smartphones/galaxy-s26/ Galaxy S26 & S26+] – official website
+* [https://www.samsung.com/us/smartphones/galaxy-s26-ultra/ Galaxy S26 Ultra] – official website
+* [https://www.samsung.com/us/smartphones/galaxy-s26-fe/ Galaxy S26 FE] – official website
+
+{{S-start}}
+{{S-bef| before = [[Samsung Galaxy S25]]}}
+{{S-ttl| title = Samsung Galaxy S26| years = 2026}}
+{{S-aft| after = Current}}
+{{S-end}}
+
+{{Samsung Galaxy S|smartphones=yes|tablets =yes}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Samsung Galaxy S series|S26]]
+[[Category:Android (operating system) devices]]
+[[Category:Flagship smartphones]]
+[[Category:Samsung smartphones]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones introduced in 2026]]
+[[Category:Mobile phones with 8K video recording]]

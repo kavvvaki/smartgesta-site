@@ -1,0 +1,89 @@
+{{short description|2020 entry-level smartphone by Samsung Electronics}}
+{{Use mdy dates|date=July 2023}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A01<br>Samsung Galaxy M01<br>Samsung Galaxy A01 Core<br>Samsung Galaxy M01 Core<br>Samsung Galaxy A3 Core
+| logo = 
+| image = [[File:Galaxy A01.png|200px]]
+| brand = [[Samsung]]
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]<br>Huaqin Telecom
+| series = [[Samsung Galaxy A series|Galaxy A]]/[[Samsung Galaxy M series|Galaxy M]]
+| model_number = {{br separated entries|SM-A015x|(last letter varies by carrier and international models)}}
+| predecessor = 
+| successor = [[Samsung Galaxy A02]]<br>[[Samsung Galaxy A02s]]
+| related = [[Samsung Galaxy A11]]<br>[[Samsung Galaxy A21]]<br>[[Samsung Galaxy A21s]]<br>[[Samsung Galaxy A31]]<br>[[Samsung Galaxy A41]]<br>[[Samsung Galaxy A51]]<br>[[Samsung Galaxy A71]]
+| released = '''A01:''' {{Start date and age|2019|12}}<br>'''M01:''' {{Start date and age|2020|06}}
+| available = '''A01:''' {{Start date and age|2020|01|24}}<br>'''M01:''' {{Start date and age|2020|06}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| type = [[Smartphone]]
+| dimensions = {{convert|146.3|mm|in|abbr=on}} H<br>{{convert|70.86|mm|in|abbr=on}} W<br>{{convert|8.34|mm|in|abbr=on}} D
+| weight = {{convert|151|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 10]] with [[One UI]] Core 2.0<br>'''Current:''' [[Android 12]] with One UI Core 4.0
+| soc = [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] 439 (12 nm)<br/>[[Mediatek]] MT6739 (28nm) (Core)<ref name="core gsmarena">{{Cite web|author=<!-- not stated -->|website=GSMArena|url=https://www.gsmarena.com/samsung_galaxy_a01_core-10314.php|title=Samsung Galaxy A01 Core}}</ref><ref name="core A3">{{Cite web|author=<!-- not stated -->|website=PhoneMore|url=https://www.phonemore.com/specs/samsung/galaxy-a01-core/sm-a013gds-16gb/|title=Samsung Galaxy A01 Core (SM-A013G/DS 16GB)}}</ref>
+| cpu = [[Octa-core]] (4x1.95&nbsp;GHz Cortex-A53 & 4x1.45&nbsp;GHz Cortex A53)<br/>Quad-core (4x1.5GHz Cortex-A53) (Core)<ref name="core gsmarena" /><ref name="core A3" />
+| gpu = [[Adreno]] 505 <br/>PowerVR GE8100 (Core)<ref name="core gsmarena" />&nbsp;<ref name="core A3" />
+| sim = Nano-SIM (4FF)
+| memory = 1, 2, 3 GB [[Random access memory|RAM]]
+| storage = 16/32 GB internal storage
+| memory_card = [[microSD]] (Up to 512&nbsp;GB)
+| battery = '''A01:''' 3000 [[mAh]]<br>'''M01:''' 4000 mAh
+| charging = 5W
+| input = [[Micro-USB]] (Global), [[USB-C]] (USA)
+| display = 5.7&nbsp;in. PLS TFT LCD, 720x1520 HD+
+| rear_camera = 13&nbsp;MP + 2&nbsp;MP
+| front_camera = 5&nbsp;MP
+| connectivity = Wi-Fi 802.11 b/g/n, Bluetooth 4.2
+| sar = Blist<br>0.35&nbsp;W/kg (head)<br>1.56&nbsp;W/kg (body)
+| website = {{URL|https://www.samsung.com/us/mobile/phones/galaxy-a/galaxy-a01-verizon-sm-a015vzkavzw/|Galaxy A01}}
+| references = <ref name="gsm">{{Cite web|title=Samsung Galaxy A01 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a01-9999.php|access-date=August 24, 2020|website=www.gsmarena.com|archive-date=June 13, 2020|archive-url=https://web.archive.org/web/20200613125736/https://www.gsmarena.com/samsung_galaxy_a01-9999.php|url-status=live}}</ref>
+}}
+The '''Samsung Galaxy A01''' is a budget [[Android (operating system)|Android]]-based [[smartphone]] manufactured and developed by [[Samsung Electronics]] and Huaqin Telecom,<ref>{{Cite web |last=Valiyathara |first=Anvinraj |date=2019-11-13 |title=Samsung Galaxy A01 key specs leaked through FCC certification |url=https://www.gizmochina.com/2019/11/13/samsung-galaxy-a01-key-specs-leaked-through-fcc-certification/ |access-date=2026-02-05 |website=Gizmochina |language=en-US |quote=The Galaxy A01 is built by Shanghai-based Huaqin Telecom, which also manufactures devices for Huawei.}}</ref> as part of its [[Samsung Galaxy A series|Galaxy A series]]. The phone was announced on December 17, 2019.<ref>{{Cite web |last=Peter |date=2019-12-17 |title=Samsung Galaxy A01 quietly unveiled with 5.7" HD screen |url=https://www.gsmarena.com/samsung_galaxy_a01_quietly_unveiled_with_57_hd_screen_plenty_of_memory-news-40617.php |access-date=2026-02-05 |website=GSMArena.com |language=en-US}}</ref><ref>{{cite news|last1=Winkelman|first1=Steven|title=Samsung Galaxy A01 Review|url=https://www.pcmag.com/reviews/samsung-galaxy-a01|work=[[PC Magazine]]|date=January 22, 2021|language=en|archive-date=February 18, 2023|access-date=November 3, 2021|archive-url=https://web.archive.org/web/20230218105230/https://www.pcmag.com/reviews/samsung-galaxy-a01|url-status=live}}</ref> It is the first phone under the Galaxy A0x lineup.
+
+A rebranded variant of this device, the '''Galaxy M01''', was first announced on June 2, 2020, which shares some of the features with the Galaxy A01 (but has 3GB of RAM, drops the 16GB storage option and has a bigger 4000mAh battery).<ref>{{Cite web|title=Samsung unveils Galaxy M01 as Galaxy M11 arrives in India|url=https://www.gsmarena.com/samsung_launches_galaxy_m11_and_galaxy_m01_in_india-news-43529.php|access-date=November 9, 2020|website=GSMArena.com|language=en|archive-date=June 10, 2020|archive-url=https://web.archive.org/web/20200610140229/https://www.gsmarena.com/samsung_launches_galaxy_m11_and_galaxy_m01_in_india-news-43529.php|url-status=live|date=June 2, 2020}}</ref>
+
+A '''Core variant''' of this device was also announced on July 21, 2020.<ref>{{Cite web |last=Michail |date=July 21, 2020 |title=Samsung Galaxy A01 Core quietly unveiled |url=https://www.gsmarena.com/samsung_galaxy_a01_core_quietly_unveiled_in_indonesia-news-44370.php |access-date=February 5, 2026 |website=GSMArena.com |language=en-US}}</ref> It was also known as the '''Galaxy M01 Core''' for India,<ref>{{Cite web |last=Peter |date=2020-07-27 |title=Galaxy M01 Core unveiled: the cheapest Samsung in India, running Android 10 Go edition |url=https://www.gsmarena.com/galaxy_m01_core_unveiled_the_cheapest_samsung_in_india_running_android_10_go_edition-news-44469.php |access-date=2026-02-05 |website=GSMArena.com |language=en-US}}</ref> and '''Galaxy A3 Core''' for Africa.<ref>{{Cite web |last=Matei |first=Mihai |date=2020-10-01 |title=Samsung outs Galaxy A3 Core in Africa as a rebadged ultra-budget solution |url=https://www.sammobile.com/news/samsung-galaxy-a3-core-africa-rebadged-ultra-budget-solution/ |access-date=2026-02-05 |website=SamMobile |language=en-US}}</ref>
+
+==Specifications==
+
+=== Design ===
+Both devices feature a plastic frame and back panel, with a glass front display. The A01/M01 features a matte back design, while the Core variants feature a ripple pattern.
+{| class="wikitable"
+!Galaxy A01<br>Galaxy M01
+!Galaxy A01 Core<br>Galaxy M01 Core<br>Galaxy A3 Core
+|-
+| colspan="2" |{{ubl|{{Color icon|#31343B|}} Black|{{Color icon|#333F87|}} Blue|{{Color icon|#CC000B|}} Red|}}
+|}
+
+===Hardware===
+
+==== Display ====
+The A01/M01 features a 5.7 in PLS TFT display with an HD+ resolution (720 x 1520) and an aspect ratio of 19:9, while the Core variants feature a 5.3 in PLS TFT display with an HD+ resolution (720 x 1480) and an aspect ratio of 18:9.
+
+==== Cameras ====
+The A01/M01 has a dual-camera setup arranged vertically on the left side of the phones along with the flash. The main camera is a 13&nbsp;MP wide lens and the second is a 2&nbsp;MP depth sensor. The main camera can record video up at 1080p @ 30&nbsp;fps. A single 5&nbsp;MP front-facing camera is present in a notch.
+
+The Core variants feature a single 8&nbsp;MP rear lens and a 5&nbsp;MP front camera.
+
+==== Processor and memory ====
+The A01/M01 is powered by the octa-core [[Qualcomm Snapdragon]] 439. Storage options are either 16&nbsp;GB or 32&nbsp;GB as well as 2&nbsp;GB or 3&nbsp;GB of [[Random-access memory|RAM]]. It can be expanded via [[microSD]] up to 512&nbsp;GB. 
+
+The Core variants are powered by the quad-core [[MediaTek]] MT6739. Storage options are either 16&nbsp;GB or 32&nbsp;GB as well as 1&nbsp;GB or 2&nbsp;GB of [[Random-access memory|RAM]]. It can be expanded via [[microSD]] up to 512&nbsp;GB.
+
+==== Battery ====
+The A01 and all of its Core variants have a non-removable 3000&nbsp;mAh battery, while the M01's battery has a capacity of 4000&nbsp;mAh.
+
+=== Software ===
+All devices have [[Android 10]] with [[One UI]] Core 2.0 pre-installed. It was eligible for 2 OS upgrades and 4 years of security updates.
+
+==References==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|A01]]
+[[Category:Samsung Galaxy A series|A01]]
+[[Category:Mobile phones introduced in 2019]]
+[[Category:Mobile phones with multiple rear cameras]]

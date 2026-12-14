@@ -1,0 +1,130 @@
+{{short description|Mid-range Android smartphone from Samsung}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy A41
+| codename         = 
+| logo             = Samsung Galaxy A Series Logo.svg
+| logo_size        = 
+| image            = GalaxyA41.png
+| image_size       = 
+| alt              = 
+| caption          = 
+| brand            = [[Samsung]]
+| manufacturer     = [[Samsung Electronics]]
+| slogan           = 
+| series           = [[Samsung Galaxy A series]]
+| model_number     = '''European model:'''<br>SM-A415F<br>'''Japanese models:'''<br>SCV48 ([[au (mobile phone company)|au]])<br/>SC-41A ([[NTT Docomo]])
+| networks         = [[2G]]<br />[[3G]]<br />[[4G]] [[LTE (telecommunication)|LTE]]
+| released         = {{Start date and age|2020|05|22|df=yes}}
+| available        = 
+| discontinued     = 
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = [[Samsung Galaxy A40]]
+| successor        = [[Samsung Galaxy A42 5G]]
+| related          = [[Samsung Galaxy A01]]<br />[[Samsung Galaxy A11]]<br />[[Samsung Galaxy A21]]<br />[[Samsung Galaxy A21s]]<br />[[Samsung Galaxy A31]]<br />[[Samsung Galaxy A51]]<br />[[Samsung Galaxy A71]]
+| type             = [[Smartphone]]
+| form_factor      = [[Slate phone|Slate]]
+| dimensions       = '''Europe:'''<br />{{convert|149.9|mm|in|abbr=on}} H <br /> {{convert|69.8|mm|in|abbr=on}} W <br /> {{convert|7.9|mm|in|abbr=on}} D<br />'''Japan:'''<br />{{convert|152.9|mm|in|abbr=on}} H <br /> {{convert|70.4|mm|in|abbr=on}} W <br /> {{convert|8.1|mm|in|abbr=on}} D
+| weight           = '''Europe:''' {{convert|152|g|oz|abbr=on}}<br/>'''Japan:''' {{convert|160|g|oz|abbr=on}}
+| os               = '''Original:''' [[Android 10]] with [[One UI]] 2.1<br/>'''Current:''' [[Android 12]] with One UI 4.1
+| soc              = [[MediaTek]] [[List of MediaTek processors|Helio P65 or Helio G80]] (MT6768)
+| cpu              = Octa-core (2x2.0 GHz [[ARM Cortex-A75|Cortex-A75]] & 6x1.7 GHz [[ARM Cortex-A55|Cortex-A55]])
+| gpu              = [[Mali (GPU)|Mali]]-G52 MC2
+| modem            = 
+| memory           = {{val|4|ul=Gigabyte{{!}}GB}} RAM
+| storage          = 64{{nbsp}}GB
+| memory_card      = [[microSDXC]], expandable up to 512{{nbsp}}GB
+| battery          = 3500 [[Ampere hour|mAh]] [[Lithium polymer battery|lithium-polymer]]
+| input            = '''Sensors:'''<br />
+{{plainlist|
+* [[Accelerometer]]
+* [[Proximity sensor]]
+* [[Fingerprint scanner]] (optical)
+* [[Gyroscope]]
+* [[Compass]]
+* [[Hall sensor]]
+}}
+| display          = {{convert|6.1|in|mm|abbr=on}} 1080 x 2400 [[Pixels|px]] (431 [[Pixels per inch|ppi]]) [[Super AMOLED]]<br /> 20:9 [[aspect ratio]]
+| external_display = 
+| rear_camera      = {{ubl
+| '''Primary:''' [[Sony]] IMX 582; 48 [[Megapixel|MP]], [[f-number|f/]]2.0, 26mm, 1/2.0", 0.8[[Micrometre|µm]], [[Phase detection autofocus|PDAF]]
+| '''Ultrawide:''' [[Samsung]] ISOCELL S5K4HAYX; 8 [[Megapixel|MP]], [[f-number|f/]]2.2, 123°, 1/4.0", 1.12[[Micrometre|µm]]
+| '''Depth:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], [[f-number|f/]]2.4
+| LED flash, panorama, HDR
+| 1080p@30fps
+}}
+| front_camera     = {{ubl
+| [[Sony]] IMX 576 or [[Samsung]] S5K2X5; 25 [[Megapixel|MP]], [[f-number|f/]]2.2, 25mm (wide), 1/2.8", 0.9[[Micrometre|µm]]
+|1080p@30fps
+}}
+| sound            = Loudspeaker, 3.5{{nbsp}}mm [[headphone jack]]
+| connectivity     = 
+'''[[Wi-Fi]]:''' [[IEEE 802.11|802.11]] [[IEEE 802.11a-1999|a]]/[[IEEE 802.11b-1999|b]]/[[IEEE 802.11g-2003|g]]/[[IEEE 802.11n-2009|n]]/[[IEEE 802.11ac|ac]]<br>[[Wi-Fi Direct]]<br/>[[Wi-Fi hotspot]]<br/>
+'''[[Bluetooth]]:''' 5.0<br/> '''[[USB]]:''' 2.0, [[USB-C|Type-C]] 1.0 reversible connector<br/>'''[[FeliCa]]''' (Japanese models only)
+| other            = 
+| sar              = '''Head:''' 0.59 W/kg<br /> '''Body:''' 1.50 W/kg
+| hac              = 
+| website          = {{url|https://www.samsung.com/uk/smartphones/galaxy-a41/SM-A415FZKDEUA/|Official website}}
+| references       = <ref name=":0">{{Cite web|title=Samsung Galaxy A41 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a41-10138.php|website=www.gsmarena.com}}</ref>
+}}
+The '''Samsung Galaxy A41''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed by [[Samsung Electronics]] as part of their 2020 [[Samsung Galaxy A series|A-series]] smartphone lineup. It was announced on 18 March 2020, and first released in Europe on 22 May 2020 as the successor to the [[Samsung Galaxy A40|Galaxy A40]].<ref name=":1">{{Cite web|title=Samsung Galaxy A41 arrives in Europe, will cost €299 |url=https://www.gsmarena.com/samsung_galaxy_a41_arrives_in_europe_will_cost_299-news-42573.php|date=2020-04-10|website=GSMArena.com|language=en-US}}</ref>
+
+== Specifications ==
+=== Design ===
+The display is made of [[Corning Gorilla Glass]] 3, while the back panel and sides are made of plastic.<ref name=":2" /> The device is equipped with GSM, HSPA, LTE, Wi-Fi 802.11 a/b/g/n/ac dual-band, Wi-Fi Direct, Bluetooth 5.0 with A2DP and LE. It has USB Type-C 2.0 with 3.5mm jack.
+{| class="wikitable"
+!Galaxy A41
+|-
+|{{ubl|{{Color icon|#31343B|}} Prism Crush Black|{{Color icon|#EEF2F5|}} Prism Crush Silver|{{Color icon|#333F87|}} Prism Crush Blue|{{Color icon|#CC000B|}} Prism Crush Red}}
+|}
+
+=== Hardware === 
+
+==== Display ====
+The phone has a 6.1-inch [[1080p|FHD+]] [[AMOLED|Super AMOLED]] display, with a screen-to-body ratio of 85.9% and an [[Pixel aspect ratio|aspect ratio]] of 20:9 to match that of other [[Samsung Galaxy|Galaxy]] smartphones sold in 2020. An optical, under-display fingerprint reader replaces the rear-mounted one seen on the [[Samsung Galaxy A40|A40]].<ref name=":0" />
+
+==== Camera ====
+The new L-shaped rear camera system (similar to the ones seen on newer Samsung phones) utilizes three cameras, a 48 MP wide lens, an 8 MP [[Ultra wide angle lens|ultrawide lens]] and a 5 MP depth sensor. A U-shaped screen cut-out houses the 25 MP sensor for the front-facing camera. Both camera systems are capable of recording 1080p video at 30fps.<ref name=":0" />
+
+==== Processor and memory ====
+The Galaxy A41 uses the [[MediaTek]] Helio P65 processor, available with 64 GB of storage (which uses [[MultiMediaCard|eMMC]]<ref name=":2">{{Cite web |last=Masiero |first=Manuel |date=2020-06-27 |title=Samsung Galaxy A41 Smartphone Review: Affordable despite its Super AMOLED display |url=https://www.notebookcheck.net/Samsung-Galaxy-A41-Smartphone-Review-Affordable-despite-its-Super-AMOLED-display.477563.0.html |access-date=2026-01-26 |website=Notebookcheck |language=en}}</ref>) and 4 GB of RAM. Storage can be expanded up to 512 GB through a [[microSDXC]] card.
+
+==== Battery ====
+The device is powered by a 3500 [[Ampere hour|mAh]] battery, with support for fast charging at up to 15W.<ref name=":1" />
+
+=== Software ===
+The phone comes with [[Android 10]] and Samsung’s custom [[One UI]] 2.1 software overlay. Like its predecessor, the [[Samsung Galaxy A40|Galaxy A40]], the phone is eligible for 4 years of security patches and two major Android OS upgrades.<ref>{{Cite web|last=SamMobile|title=Will my Samsung Galaxy device get Android 11?|url=https://www.sammobile.com/news/will-my-samsung-galaxy-device-get-android-11-update|access-date=2020-08-29|website=SamMobile|language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A41'''
+|[[Android 10]]<br><small>(One UI 2.1)</small>
+|[[Android 11]]<br><small>(One UI 3.1)</small><br><small>''April 2021''</small><ref>{{Cite web |date=28 April 2021 |title=Samsung releases Android 11 for three more devices |url=https://www.gsmarena.com/samsung_galaxy_m01_a41_tab_a7_android_11_one_ui_3_update-news-48869.php |access-date=14 June 2021 |website=GSMArena}}</ref>
+|[[Android 12]]<br><small>(One UI 4.1)</small><br><small>''May 2022''</small><ref>{{Cite web |last=Taylor |first=James Lee |date=18 May 2022 |title=Samsung Galaxy A41 Android 12 One UI 4.1 released |url=https://www.sammyfans.com/2022/05/18/samsung-galaxy-a41-android-12-one-ui-4-1-released/amp/ |access-date=15 June 2022 |website=Sammy Fans}}</ref>
+| June 2024<ref>{{Cite web |last=Vlad |date=2024-06-05 |title=Samsung ends support for the Galaxy A51 5G, A41, and M01 |url=https://www.gsmarena.com/samsung_ends_support_for_the_galaxy_a51_5g_a41_and_m01-news-63142.php |access-date=2026-01-26 |website=GSMArena.com |language=en-US}}</ref>
+|}
+
+== References ==
+{{Reflist}}
+
+==External links==
+* [https://www.samsung.com/uk/smartphones/galaxy-a41/SM-A415FZKDEUA Official website]
+
+{{Samsung smartphone}}
+{{Samsung phones}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Authority control}}
+
+{{DEFAULTSORT:Samsung Galaxy A41}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A41]]
+[[Category:Samsung Galaxy A series|A41]]

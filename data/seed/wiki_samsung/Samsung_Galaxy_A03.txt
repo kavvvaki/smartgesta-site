@@ -1,0 +1,186 @@
+{{short description|2021 Android smartphones from Samsung}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A03<br />Samsung Galaxy A03s<br />Samsung Galaxy A03 Core
+| codename = 
+| logo = Galaxy A03 logo.svg
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy A03 2022.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Samsung Galaxy A03
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics|Samsung]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = 
+| series = [[Samsung Galaxy A series]]
+| model_number = SM-A032x, SM-A035x, SM-A037x (last letter varies by carrier and international models)
+| networks = {{collapsible list
+| '''Technology:'''	GSM / HSPA / LTE
+| [[2G|2G bands]]
+| '''All:''' GSM 850 / 900 / 1800 / 1900
+| [[3G|3G bands]]
+| '''A03/A03 Core:'''
+| HSDPA 850 / 900 / 2100
+| '''A03s:'''
+| HSDPA 850 / 900 / 2100
+| HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 - SM-A037U
+| [[4G|4G bands (LTE)]]
+| '''A03/A03 Core:'''
+| 1, 3, 5, 7, 8, 20, 28, 38, 40, 41
+| '''A03s:'''
+| 1, 3, 5, 7, 8, 20, 28, 38, 40, 41
+| 2, 4, 5, 7, 12, 13, 14, 25, 26, 41, 66, 71 - SM-A037U
+| '''Speed:'''
+| '''A03/A03s:'''
+| HSPA 42.2/5.76 Mbps, LTE Cat4 150/50 Mbps
+| '''A03 Core:'''
+| HSPA 21.1/5.76 Mbps, LTE
+}}
+| released = '''A03s:'''<br>{{Start date and age|2021|08|18}}<br>'''A03 Core:'''<br>{{Start date and age|2021|11|15}}<br>'''A03:'''<br>{{Start date and age|2021|11|26}}
+| available = '''A03s:'''<br>{{Start date and age|2021|08|18}}<br>'''A03 Core:'''<br>{{Start date and age|2021|12|06}}<br>'''A03:'''<br>{{Start date and age|2022|01|21}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A02]]<br />[[Samsung Galaxy A02s]]
+| successor = [[Samsung Galaxy A04]]
+| related = 
+| type = [[Smartphone]]
+| form_factor = Slate
+| dimensions = {{ubl|'''A03:''' {{convert|164.1|mm|in|abbr=on}} H <br /> {{convert|75.9|mm|in|abbr=on}} W <br /> {{convert|9.1|mm|in|abbr=on}} D|'''A03s/A03 Core:''' {{convert|164.2|mm|in|abbr=on}} H <br /> {{convert|75.9|mm|in|abbr=on}} W <br /> {{convert|9.1|mm|in|abbr=on}} D
+}}
+| weight = {{ubl|'''A03/A03s:''' {{convert|196|g|oz|abbr=on}}|'''A03 Core:''' {{convert|211|g|oz|abbr=on}}
+}}
+| os = '''A03/A03s:''' Android 11 with [[One UI|One UI Core]] 3.1 (''Upgradeable to [[Android 13]] with One UI Core 5'')<br>'''A03 Core:''' [[Android 11]] [[Android Go|(Go edition)]] (''Upgradeable to Android 13 (Go edition)'')
+| soc = {{ubl|'''A03:''' Unisoc T606 (12nm)|'''A03s:''' MediaTek MT6765 Helio P35 (12nm)<br />'''A03 Core:''' Unisoc SC9863A (28nm)
+}}
+| cpu = {{ubl|'''A03:''' Octa-core (2x 1.6GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)|'''A03s''': Octa-core (4x2.35 GHz Cortex-A53 & 4x1.8 GHz Cortex-A53)|'''A03 Core:''' Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)
+}}
+| gpu = {{ubl|'''A03:''' Mali-G57 MP1|'''A03s:''' PowerVR GE8320|'''A03 Core:''' IMG8322
+}}
+| modem = 
+| memory = '''A03/A03s:''' 3 GB or 4 GB<br>'''A03 Core: '''2 GB
+| storage = 32 GB, 64 GB or 128 GB
+| memory_card = microSD
+| sim = Single SIM (Nano-SIM) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = Li-Po 5000 mAh
+| charging = '''A03:'''<br>10W Standard Charging<br>'''A03s:'''<br>15W Adaptive Fast Charging
+| input = {{Plainlist|
+* [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]] (A03s)
+* [[microUSB|microUSB 2.0]] (A03, A03 Core)
+* [[Accelerometer]]
+* [[Proximity sensor]]
+}}
+| display = {{convert|6.5|in|mm|abbr =on}}, HD<br />PLS IPS<br />Infinity-V Display (1600x720 pixels)
+| external_display = 
+| rear_camera = {{ubl
+| '''A03:'''
+| '''Primary:''' Hynix Hi-4821Q; 48 MP, f/1.8, (wide), 1/2.0", 0.8µm, AF
+| '''Depth:''' GalaxyCore GC2375H; 2 MP, f/2.4, 1/5.0", 1.75μm
+| '''A03s:'''
+| '''Primary:''' 13 MP, f/2.2, (wide), AF
+| '''Macro:''' 2 MP, f/2.4
+| '''Depth:''' 2 MP, f/2.4
+| '''A03 Core:'''
+| 8 MP, f/2.0, AF
+| '''All:''' LED flash
+| 1080p@30fps
+}}
+| front_camera = {{ubl
+| GalaxyCore GC5035; 5 MP, f/2.2,
+(wide), 1/5.0", 1.12µm
+| 1080p@30fps
+}}
+| sound = Loudspeaker<br />3.5mm jack<br />[[Dolby Atmos]]
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth]] 5.1, A2DP, LE
+| sar = 
+| water_resistance = 
+| other = 
+| website = 
+| references = <ref>{{cite web|url= https://www.gsmarena.com/samsung_galaxy_a03-11244.php|title= Samsung Galaxy A03 Full Specifications|last= |first= |date= |website= |publisher= GSMArena|access-date= |quote= |archive-date= 2022-03-20|archive-url= https://web.archive.org/web/20220320185549/https://www.gsmarena.com/samsung_galaxy_a03-11244.php|url-status= live}}</ref><ref>{{cite web|url= https://gadgets.ndtv.com/samsung-galaxy-a03-price-in-india-104594|title= Samsung Galaxy A03|date= |website= |author= Gadgets 360|publisher= |access-date= |quote= |archive-date= 2022-02-14|archive-url= https://web.archive.org/web/20220214140939/https://gadgets.ndtv.com/samsung-galaxy-a03-price-in-india-104594|url-status= live}}</ref><ref>{{cite web|url= https://www.phonearena.com/phones/Samsung-Galaxy-A03_id11848|title= Samsung Galaxy A03 Specs|author= PhoneArea|date= 3 January 2022|website= |publisher= |access-date= |quote= |archive-date= 7 March 2023|archive-url= https://web.archive.org/web/20230307150737/https://www.phonearena.com/phones/Samsung-Galaxy-A03_id11848|url-status= live}}</ref><ref>{{cite web|url= https://phoneaqua.com/samsung-galaxy-a03-3215.php|title= Samsung Galaxy A03 Price and Specifications|author= PhoneAQUA|date= |website= |publisher= |access-date= |quote= |archive-date= 2023-02-14|archive-url= https://web.archive.org/web/20230214122743/https://phoneaqua.com/samsung-galaxy-a03-3215.php|url-status= live}}</ref><ref>{{cite web|url= https://www.gsmarena.com/samsung_galaxy_a03s-10937.php|title= Samsung Galaxy A03s Full Specifications|last= |first= |date= |website= |publisher= GSMArena|access-date= |quote= |archive-date= 2021-10-19|archive-url= https://web.archive.org/web/20211019153207/https://www.gsmarena.com/samsung_galaxy_a03s-10937.php|url-status= live}}</ref><ref>{{cite web|url= https://www.gsmarena.com/samsung_galaxy_a03_core-11215.php|title= Samsung Galaxy A03 Core Full Specifications|last= |first= |date= |website= |publisher= GSMArena|access-date= |quote= |archive-date= 2023-03-15|archive-url= https://web.archive.org/web/20230315172614/https://www.gsmarena.com/samsung_galaxy_a03_core-11215.php|url-status= live}}</ref>
+}}
+
+The '''Samsung Galaxy A03''' is a series of [[Android (operating system)|Android]]-based [[smartphone]]s manufactured by [[Samsung Electronics]] that includes the base A03, '''A03s''' and '''A03 Core'''.<ref name=":0">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a03_specs_price_sale_date-news-52018.php|title=Samsung Galaxy A03 announced with a 48MP camera and 5,000 mAh battery|date=26 November 2021|website=GSMArena|access-date=26 November 2021|archive-date=24 August 2022|archive-url=https://web.archive.org/web/20220824070918/https://www.gsmarena.com/samsung_galaxy_a03_specs_price_sale_date-news-52018.php|url-status=live}}</ref><ref>{{cite web|url= https://news.samsung.com/global/infographic-the-galaxy-a03-is-upgrading-core-mobile-features-to-make-your-day-to-day-more-convenient|title= The Galaxy A03 Is Upgrading Core Mobile Features To Make Your Day-to-Day More Convenient|last= |first= |date= |website= |publisher= Samsung Newsroom|access-date= |quote= |archive-date= 2022-01-01|archive-url= https://web.archive.org/web/20220101082713/https://news.samsung.com/global/infographic-the-galaxy-a03-is-upgrading-core-mobile-features-to-make-your-day-to-day-more-convenient|url-status= live}}</ref> The A03 was first announced on November 25, 2021.<ref>{{Cite web |last=Matei |first=Mihai |date=2021-11-25 |title=Samsung quietly announces Galaxy A03 with upgraded cameras |url=https://www.sammobile.com/news/samsung-quietly-announces-galaxy-a03-upgraded-cameras/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref> The A03s was first announced on August 18, 2021,<ref name=":1">{{Cite web |date=2021-08-18 |title=Samsung India Launches Galaxy A03s with Big 6.5" Infinity-V Display and 5000mAh Battery and Fingerprint Sensor |url=https://news.samsung.com/in/samsung-india-launches-galaxy-a03s-with-big-6-5-infinity-v-display-and-5000mah-battery-and-fingerprint-sensor |access-date=2026-01-14 |website=Samsung Newsroom (India)}}</ref> followed by the Core variant on December 6, 2021.<ref name=":2">{{Cite web |date=2021-12-06 |title=Samsung Launches Galaxy A03 Core in India; Will Strengthen #PoweringDigitalIndia Initiative |url=https://news.samsung.com/in/samsung-launches-galaxy-a03-core-in-india-will-strengthen-poweringdigitalindia-initiative |access-date=2026-01-14 |website=Samsung Newsroom (India)}}</ref>
+
+== Specifications ==
+
+=== Design ===
+All models use a plastic back and frame along with a glass front.
+{| class="wikitable"
+!Galaxy A03 Core
+!Galaxy A03
+!Galaxy A03s
+|-
+|{{ubl|{{Color icon|#161824|}} Black|{{Color icon|#254576|}} Blue||}}
+|{{ubl|{{Color icon|#161824|}} Black|{{Color icon|#254576|}} Blue|{{Color icon|#b81a29|}} Red|}}
+|{{ubl|{{Color icon|#161824|}} Black|{{Color icon|#254576|}} Blue|{{Color icon|#b81a29|}} Red|{{Color icon|#edeeec|}} White}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+All three devices have a 6.5-inch PLS TFT capacitive touchscreen with a resolution of 1600×720 pixels.<ref name=":0" />
+
+==== Camera ====
+The Galaxy A03 has a dual rear camera setup: a 48&nbsp;MP wide lens and th 2&nbsp;MP depth sensor. The main camera can record video up at 1080p @ 30&nbsp;fps. A single 5&nbsp;MP front-facing camera is present in a notch.<ref name=":0"/>
+
+The Galaxy A03 Core only has a single 8 MP rear camera and 5 MP front-facing camera.<ref name=":2" /> The Galaxy A03s have a triple rear camera setup: 13 MP wide, macro and depth sensors with 2 MP each.<ref name=":1" />
+
+==== Processor and memory ====
+The Galaxy A03 uses the [[UNISOC]] T606 octa-core processor,<ref name=":0" /> while the Core and "s" variants use the UNISOC SC9863A and [[MediaTek]] Helio P35, respectively.
+
+RAM options include 3 GB or 4 GB, with storage ranging from 32 GB to 128 GB for the A03. The "s" variant offers the same RAM options but is limited to 32 GB or 64 GB of storage. The Core variant is available only with 2 GB of RAM and 32 GB of storage. All devices uses the same [[MultiMediaCard|eMMC]] storage type.<ref>{{Cite web |last=Schmitt |first=Florian |date=2022-06-06 |title=Samsung Galaxy A03 Smartphone review - Inexpensive Galaxy with fast WLAN |url=https://www.notebookcheck.net/Samsung-Galaxy-A03-Smartphone-review-Inexpensive-Galaxy-with-fast-WLAN.625651.0.html |access-date=2026-01-17 |website=Notebookcheck |language=en}}</ref><ref name=":3">{{Cite web |last=Schmitt |first=Florian |date=2021-12-19 |title=Samsung Galaxy A03s smartphone review: Cheap phone, good call quality |url=https://www.notebookcheck.net/Samsung-Galaxy-A03s-smartphone-review-Cheap-phone-good-call-quality.586550.0.html |access-date=2026-01-17 |website=Notebookcheck |language=en}}</ref> All devices also include a microSDXC slot, allowing users to expand their storage capacity up to 1&nbsp;TB.
+
+==== Battery ====
+All variants have a [[Li-Po]] 5000 [[mAh]] non-removable battery. Only the A03s has 15W Fast Charging support.<ref name=":3" />
+
+=== Software ===
+The Galaxy A03 & A03s originally came with [[Android 11]] and [[One UI]] Core 3.1 pre-installed. The Galaxy A03s have the same pre-installed OS and One UI version as with the other devices, albeit it uses the [[Android Go]] edition of the OS. Like its predecessors, it is slated to receive 2 OS upgrades and 4 years of security updates.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A03 Core'''
+|[[Android 11]]<br>([[Android Go]])<br><small>(One UI Core 3.1)</small>
+|[[Android 12]]<br>([[Android Go]])<br><small>(One UI Core 4.0)</small><br><small>''March 2023''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2023-03-27 |title=Galaxy A03 Core is finally getting a long-awaited OS upgrade |url=https://www.sammobile.com/news/galaxy-a03-core-is-finally-getting-a-long-awaited-os-upgrade/ |access-date=2026-01-18 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br>([[Android Go]])<br><small>(One UI Core 5.1)</small><br><small>''September 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-09-28 |title=Galaxy A03 Core is finally getting Android 13 Go (One UI 5.1) update |url=https://www.sammobile.com/news/galaxy-a03-core-android-13-one-ui-5-1-update-released/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref>
+|January 2026<ref>{{Cite web |last=Yash |date=2026-01-06 |title=Samsung adds and removes devices in January 2026 update plan |url=https://www.sammyfans.com/2026/01/06/samsung-january-2026-update-plan-changes/ |access-date=2026-01-17 |website=Sammy Fans |language=en-US |quote=At the same time, Samsung has removed the Galaxy A03 Core from the January 2026 update plan. This means the phone has reached the end of its update support. From January 2026, the Galaxy A03 Core will no longer receive software updates or security patches.}}</ref>
+|-
+|'''A03'''
+| rowspan="2" |[[Android 11]]<br><small>(One UI Core 3.1)</small>
+|[[Android 12]]<br><small>(One UI Core 4.1)</small><br><small>''August 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-08-18 |title=Android 12 and One UI Core 4.1 is rolling out for the Samsung Galaxy A03 |url=https://www.sammobile.com/news/android-12-one-ui-core-4-1-rolling-out-for-samsung-galaxy-a03/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI Core 5.0)</small><br><small>''January 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-01-02 |title=Galaxy A03 bags Android 13 with its latest software update |url=https://www.sammobile.com/news/galaxy-a03-android-13-update-released/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref>
+|February 2026{{Citation needed|date=June 2026}}
+|-
+|'''A03s'''
+|[[Android 12]]<br><small>(One UI Core 4.1)</small><br><small>''July 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-07-05 |title=Galaxy A03s gets updated to Android 12 and One UI Core 4.1 |url=https://www.sammobile.com/news/galaxy-a03s-android-12-update-one-ui-core-4-1/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI Core 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-12-14 |title=Galaxy A03s gets One UI 5.0 months ahead of the original schedule |url=https://www.sammobile.com/news/galaxy-a03s-gets-one-ui-5-0-months-ahead-of-original-schedule/ |access-date=2026-01-21 |website=SamMobile |language=en-US}}</ref>
+|October 2025<ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-10-16 |title=Samsung ends software support for these four phones |url=https://www.sammobile.com/news/samsung-ends-software-support-these-four-phones/ |access-date=2026-01-17 |website=SamMobile |language=en-US |quote=Samsung has ended software support for the Galaxy A03s, Galaxy A52s, Galaxy F42 5G, and Galaxy M32 5G. The tech giant stopped offering OS upgrades to these phones long ago, but it was providing them with security updates till now. However, it won't do so anymore.}}</ref>
+|}
+
+== References ==
+{{reflist}}
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A03
+ | years  = 2021
+ | before = [[Samsung Galaxy A02]]
+ | after  = [[Samsung Galaxy A04]]
+}}
+
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A03]]
+[[Category:Samsung Galaxy A series|A03]]
+[[Category:Phablets]]

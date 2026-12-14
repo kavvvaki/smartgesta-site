@@ -1,0 +1,414 @@
+{{Short description|2025 flagship smartphones by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy S25 series
+| logo = Galaxy S25 Logo.svg{{!}}class=skin-invert
+| image = 第一手！Samsung Galaxy S25系列拿到了：5个升级！S Pen不支持蓝牙了？ (2160p 50fps VP9-96kbit AAC)-00.00.07.100.png
+| caption = Samsung Galaxy S25 series
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| colors = '''S25 and S25+:''' Icyblue, Mint, Navy, Silver Shadow, Pinkgold, Coralred, Blueblack<br>'''S25 Ultra:''' Titanium Silverblue, Titanium Black, Titanium Whitesilver, Titanium Gray, Titanium Jadegreen, Titanium Jetblack, Titanium Pinkgold<br>'''S25 Edge:''' Titanium Icyblue, Titanium Silver, Titanium Jetblack<br>'''S25 FE:''' Icyblue, Jetblack, Navy, White, Blue
+| series = [[Samsung Galaxy S series|Galaxy S]]
+| family = [[Samsung Galaxy]]
+| networks = [[2G]] / [[3G]] / [[4G]] / [[5G]]
+| announced = <!--'''S25, S25+ and S25 Ultra''': {{Start date and age|2025|01|22}}<br>'''S25 Edge''': {{Start date and age|2025|05|13}}<br>'''S25 FE''': {{Start date and age|2025|09|04}}-->
+| released = '''S25, S25+ and S25 Ultra''': {{Start date and age|2025|02|07}}<br>'''S25 Edge''': {{Start date and age|2025|05|30}}<br>'''S25 FE''': {{Start date and age|2025|09|19}}
+| available = '''S25, S25+ and S25 Ultra''': {{Start date and age|2025|02|07}}<br>'''S25 Edge''': {{Start date and age|2025|05|30}}<br>'''S25 FE''': {{Start date and age|2025|09|19}}
+| discontinued = '''S25, S25+, S25 Ultra and S25 Edge''': {{Start date and age|2026|02|25}}<br>'''S25 FE''': {{Start date and age|2026|08|27}}
+| predecessor = [[Samsung Galaxy S24]]
+| successor = [[Samsung Galaxy S26]]
+| related = [[Samsung Galaxy Z Fold 7]]<br>[[Samsung Galaxy Z Flip 7]]<br>[[Samsung Galaxy Z Flip 7 FE]]<br>[[Samsung Galaxy Z TriFold]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''S25''': {{nowrap|H: {{convert|146.9|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|70.5|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|7.2|mm|in|abbr=on}}}}<br>'''S25+''': {{nowrap|H: {{convert|158.4|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|75.8|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|7.3|mm|in|abbr=on}}}}<br>'''S25 Ultra''': {{nowrap|H: {{convert|162.8|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|77.6|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|8.2|mm|in|abbr=on}}}}<br>'''S25 Edge''': {{nowrap|H: {{convert|158.2|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|75.6|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|5.8|mm|in|abbr=on}}}}<br>'''S25 FE''': {{nowrap|H: {{convert|161.3|mm|in|abbr=on}}}}, {{nowrap|W: {{convert|76.6|mm|in|abbr=on}}}}, {{nowrap|D: {{convert|7.4|mm|in|abbr=on}}}}
+| weight = '''S25:''' {{convert|162|g|oz|abbr=on}}<br>'''S25+:''' {{convert|190|g|oz|abbr=on}}<br>'''S25 Edge:''' {{convert|163|g|oz|abbr=on}}<br>'''S25 Ultra:''' {{convert|218|g|oz|abbr=on}}<br>'''S25 FE:''' {{convert|190|g|oz|abbr=on}}
+| os = '''Original:'''<br>'''All except S25 FE:''' [[Android 15]] with [[One UI#One UI 7|One UI 7]]<br>'''S25 FE:''' [[Android 16]] with [[One UI#One UI 8|One UI 8.0]]<ref name=S25-FE/><br>'''Current:'''<br>[[Android 17]] with [[One UI#One UI 9|One UI 9]]
+| soc = '''All except S25 FE:''' [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon 8 (since 2021)|8 Elite For Galaxy (3 nm)]]<br>'''S25 FE:''' [[Samsung Exynos]] 2400
+| cpu = 2x 4.47 GHz Oryon (Phoenix L) and 6x 3.53 GHz Oryon (Phoenix M)
+| gpu = [[Adreno]] 830
+| modem = Qualcomm Snapdragon X80 5G
+| memory = 12 GB across lineup<br>16 GB for only S25 Ultra 1 TB (Asia exclusive)
+| storage = '''S25 & S25 FE:''' 128/256/512 GB<br>'''S25+ & S25 Edge:''' 256/512 GB<br>'''S25 Ultra:''' 256/512 GB, 1 TB<br>[[Universal Flash Storage|UFS]] 4.0
+| sim = 1× or 2× [[nano-SIM]] and 2× [[eSIM]]
+| battery = '''S25''': [[Lithium Ion|Li-ion]] 4000 [[mAh]]<br>'''S25+ & S25 FE''': Li-ion 4900 mAh<br>'''S25 Ultra''': Li-ion 5000 mAh<br>'''S25 Edge''': Li-ion 3900 mAh
+| charging = '''S25 & S25 Edge:''' Super fast charging at 25W<br>'''S25+ & S25 Ultra & S25 FE:''' Super fast charging 2.0 at 45W<br>'''All:'''<br>[[Qi2]] [[wireless charging]] at up to 15W<br>[[Inductive charging#Electronic devices|Reverse charging]] at 4.5W (wired and wireless)
+| input = [[S Pen]] stylus (S25 Ultra)<br>[[Accelerometer]]<br>[[Barometer]]<br>[[Fingerprint scanner]] (under display, ultrasonic)<br>[[Gyroscope]]<br>[[Magnometer|Geomagnetic sensor]]<br>[[Hall sensor]]<br>[[Light sensor]]<br>[[Proximity sensor]]
+| display = Dynamic LTPO [[AMOLED]] 2X, 120 Hz,<br>HDR10+ peak brightness 2600 nits<br>'''S25''': {{convert|6.2|in|mm|abbr=on}} {{resx|2340|1080}} (416 ppi),<br>19.5:9 [[Display aspect ratio|aspect ratio]], 120&nbsp;Hz [[refresh rate]] LTPO<br>'''S25+ & S25 Edge''': {{convert|6.7|in|mm|abbr=on}} {{resx|3120|1440}} (513 ppi),<br>19.5:9 aspect ratio, 120 Hz LTPO<br>'''S25 Ultra''': {{convert|6.9|in|mm|abbr=on}} {{resx|3120|1440}} (498 ppi),<br>19.5:9 aspect ratio, 120&nbsp;Hz LTPO<br>'''S25 FE''': {{convert|6.7|in|mm|abbr=on}} {{resx|2340|1080}} (385 ppi),<br>19.5:9 aspect ratio, 120&nbsp;Hz refresh rate LTPO
+| rear_camera = '''S25 and S25+''': 50 MP, f/1.8, 24mm (wide), 1/1.56",<br>1.0μm, Dual Pixel PDAF, OIS<br>10 MP, f/2.4, 67mm (telephoto), 1/3.94",<br>1.0μm, PDAF, OIS, 3× optical zoom<br>12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55",<br>1.4μm, Super Steady video<br>'''S25 Ultra''': 200 MP, f/1.7, 24mm (wide), 1/1.3",<br>0.6μm, multi-directional PDAF, OIS<br>50 MP, f/3.4, 111mm (periscope telephoto), 1/2.52",<br>0.7μm, dual pixel PDAF, OIS, 5× optical zoom<br>10 MP, f/2.4, 67mm (telephoto), 1/3.52",<br>1.12μm, PDAF, OIS, 3× optical zoom<br>50 MP, f/1.9, 120˚ (ultrawide), 0.7μm,<br>dual pixel PDAF, Super Steady Video<br>'''S25 Edge''': 200 MP, f/1.7, 24mm (wide), 1/1.3",<br>0.6μm, multi-directional PDAF, OIS<br>12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55",<br>1.4μm, Super Steady video<br>'''S25 FE''': 50 MP, f/1.8, 24mm (wide), 1/1.57",<br>1.0μm, dual pixel PDAF, OIS<br>8 MP, f/2.4, 75mm (telephoto), 1/4.4",<br>1.0μm, PDAF, OIS, 3× optical zoom<br>12 MP, f/2.2, 13mm, 123˚ (ultrawide), 1/3.0",<br>1.12μm
+| front_camera = 12 MP, f/2.2, 26mm (wide), 1.12μm, dual pixel PDAF<br>HDR, HDR10+<br>4K@30/60fps, 1080p@30fps
+| sound = [[Stereo speakers]], [[Dolby Atmos]]
+| connectivity = [[Wi-Fi 7]] 802.11 a/b/g/n/ac/ax/be [[tri-band]], [[Bluetooth 5.4]] A2DP LE<br>'''S25+/S25 Edge/S25 Ultra''': [[Ultra-wideband|UWB]]
+| water_resistance = [[IP68]], up to {{convert|1.5|m|ft|abbr=on}} for 30 minutes
+| status = Announced on January 22, 2025<br>
+Released on February 7, 2025 (S25, S25+ and S25 Ultra)
+| hac = M2/T2, M3/T3, M4/T4
+| made_in = {{VIE}}<br>{{IND}}<br>{{EGY}}<br>{{KOR}}
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-s25/|Galaxy S25 & S25+}}<br>{{URL|https://www.samsung.com/us/smartphones/galaxy-s25-ultra/|Galaxy S25 Ultra}}<br>{{URL|https://www.samsung.com/us/smartphones/galaxy-s25-edge/|Galaxy S25 Edge}}<br>{{URL|https://www.samsung.com/us/smartphones/galaxy-s25-fe/|Galaxy S25 FE}}
+| references = <ref name="S25-GSMArena">{{Cite web|title=Samsung Galaxy S25 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_s25-13610.php|website=GSMArena|access-date=2025-05-12|archive-date=2025-01-27|archive-url=https://web.archive.org/web/20250127222305/https://www.gsmarena.com/samsung_galaxy_s25-13610.php|url-status=live}}</ref><ref name="S25plus-GSMArena">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_s25+-13609.php|title=Samsung Galaxy S25+ - Full phone specifications|website=GSMArena|access-date=2025-01-22|archive-date=2025-01-28|archive-url=https://web.archive.org/web/20250128184334/https://www.gsmarena.com/samsung_galaxy_s25+-13609.php|url-status=live}}</ref><ref name="S25edge-GSMArena">{{Cite web|title=Samsung Galaxy S25 Edge - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_s25_edge-13506.php|website=GSMArena|access-date=2025-05-12|archive-date=2025-05-12|archive-url=https://web.archive.org/web/20250512153922/https://www.gsmarena.com/samsung_galaxy_s25_edge-13506.php|url-status=live}}</ref><ref name="S25ultra-GSMArena">{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php|title=Samsung Galaxy S25 Ultra - Full phone specifications|website=GSMArena|access-date=2025-01-22|archive-date=2025-01-28|archive-url=https://web.archive.org/web/20250128164841/https://www.gsmarena.com/samsung_galaxy_s25_ultra-13322.php|url-status=live}}</ref><ref>{{cite web|url=https://www.cnbc.com/2025/01/22/samsung-s25-series-launch-specs-price-release-date-ai-features.html|title=Samsung launches S25 smartphone with boosted AI as Apple battle heats up|website=CNBC|date=22 January 2025|access-date=23 January 2025|archive-date=11 February 2025|archive-url=https://web.archive.org/web/20250211222113/https://www.cnbc.com/2025/01/22/samsung-s25-series-launch-specs-price-release-date-ai-features.html|url-status=live}}</ref>
+}}
+The '''Samsung Galaxy S25''' is a series of high-end [[Android (operating system)|Android]]-based [[smartphone]]s manufactured, developed, designed and marketed by [[Samsung Electronics]] as part of its flagship [[Samsung Galaxy S series|Galaxy S series]].<ref>{{Cite web|last=Haines|first=Ryan|title=Samsung Galaxy S25 Ultra review: Big, brilliant, and purposely boring|url=https://www.androidauthority.com/samsung-galaxy-s25-ultra-review-3523941/|website=Android Authority|date=2025-02-15|access-date=2025-05-12}}</ref><ref name="Johnson">{{Cite web|last=Johnson|first=Allison|title=The Samsung Galaxy S25 Ultra isn't so 'ultra' anymore|url=https://www.theverge.com/reviews/604154/samsung-galaxy-s25-ultra-review-ai-screen-battery|website=The Verge|date=2025-02-01|access-date=2025-05-12|archive-date=2025-05-13|archive-url=https://web.archive.org/web/20250513140759/https://www.theverge.com/reviews/604154/samsung-galaxy-s25-ultra-review-ai-screen-battery|url-status=live}}</ref> They collectively serve as the successor to the [[Samsung Galaxy S24|Galaxy S24 series]]. The first three models were announced on January 22, 2025, at the [[Samsung]]'s [[Galaxy Unpacked]] event in [[San Jose, California]], and were released on February 7, 2025.<ref name=":1">{{Cite web|last=Ermenkova|first=Tsveta|date=January 22, 2025|title=Samsung Galaxy S25 Ultra release date, price, and features|url=https://www.phonearena.com/galaxy-s25-ultra-release-date-price-features-news|url-status=live|access-date=23 January 2025|website=Phone Arena|archive-date=24 January 2025|archive-url=https://web.archive.org/web/20250124234008/https://www.phonearena.com/galaxy-s25-ultra-release-date-price-features-news}}</ref> 
+
+Two additional models were also launched in the series: the '''Galaxy S25 Edge''', was revealed at the end of the first event, then launched at Galaxy Unpacked on May 13, 2025, and later released on May 30;<ref name=":2">{{Cite web|last=|first=|date=2025-05-10|title=Latest Galaxy S25 Edge leak confirms 200MP primary camera and a solid build|url=https://www.androidcentral.com/phones/samsung-galaxy/latest-galaxy-s25-edge-leak-confirms-200mp-primary-camera-and-a-solid-build|website=Android Central|access-date=2025-05-12}}</ref><ref name="Goodwin">{{Cite web|last=Goodwin|first=Tom|title=Samsung Galaxy S25 Edge: We just got official details on a new Gorilla Glass Ceramic 2 display|url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s25-edge-we-just-got-official-details-on-a-new-gorilla-glass-ceramic-2-display|website=Tom's Guide|date=2025-05-11|access-date=2025-05-12}}</ref> and '''Galaxy S25 FE''' was launched on September 4, 2025 and was released to the market two weeks later on September 19, 2025.<ref>{{Cite web|last=Perry|first=Alex|date=2025-09-04|title=Samsung announces the budget-friendly Galaxy S25 FE|url=https://sea.mashable.com/mobile/39405/samsung-announces-the-budget-friendly-galaxy-s25-fe|access-date=2026-02-26|website=Mashable SEA|language=en-sg}}</ref>
+
+On February 25, 2026, Samsung announced the successor to the Galaxy S25 series, the [[Samsung Galaxy S26]] series.<ref>{{Cite web |last=Sattelberg |first=Will |date=2026-02-25 |title=Samsung launches Galaxy S26 series, and higher prices are basically all that's new |url=https://9to5google.com/2026/02/25/samsung-galaxy-s26-series-announcement/ |access-date=2026-07-11 |website=9to5Google |language=en-US}}</ref>
+
+== History ==
+
+=== Galaxy S25 ===
+The Galaxy S25's existence was first revealed in a video showing a Galaxy S25 Ultra, with rounded edges with a revamp of the One UI experience ahead of its unveiling, with colors for the phones also leaked.<ref>{{Cite web |last=Petrova |first=Iskra |date=2024-12-19 |title=Huge leak details all the official colors for the Galaxy S25 Ultra, S25 and S25 Plus |url=https://www.phonearena.com/news/leak-all-the-official-colors-galaxy-s25-ultra-s25-s25-plus_id166000 |access-date=2026-06-21 |website=PhoneArena |language=en-US}}</ref><ref name=":5">{{Cite web |last=Schoon |first=Ben |date=2024-11-26 |title=Galaxy S25 Ultra ditches the Galaxy Note design in first hands-on leak [Video] |url=https://9to5google.com/2024/11/26/samsung-galaxy-s25-ultra-design-leak-video/ |access-date=2026-06-21 |website=9to5Google |language=en-US}}</ref> The Unpacked event teaser was leaked in December 2024, with the Galaxy S25's design also shown.<ref>{{Cite web |last=Asim |first=Abdullah |date=2024-12-22 |title=Leaked Galaxy S25 Unpacked event teaser confirms the date you need to be hyped for |url=https://www.phonearena.com/news/leaked-galaxy-s25-release-date_id165962 |access-date=2026-06-21 |website=PhoneArena |language=en-US}}</ref> A promotional trailer for the phones was leaked online in January 2025.<ref>{{Cite web |last=Romero |first=Andrew |date=2025-01-17 |title=Leaked Galaxy S25 promo focuses on AI above all else, including Gemini [Video] |url=https://9to5google.com/2025/01/17/first-look-at-google-gemini-on-galaxy-s25/ |archive-url=https://web.archive.org/web/20250725072838/https://9to5google.com/2025/01/17/first-look-at-google-gemini-on-galaxy-s25/ |archive-date=2025-07-25 |access-date=2026-06-21 |work=9to5Google |language=en-US}}</ref><ref>{{Cite web |last=Lucic |first=Kristijan |date=2025-01-17 |title=Update: Galaxy S25 Promo Video shows Improved Nightography, Audio Eraser & more |url=https://www.androidheadlines.com/2025/01/exclusive-samsung-galaxy-s25-series-promo-video.html |access-date=2026-06-21 |website=Android Headlines |language=en-US|archive-url=https://web.archive.org/web/20250117140901/https://www.androidheadlines.com/2025/01/exclusive-samsung-galaxy-s25-series-promo-video.html|archive-date=2025-01-17}}</ref> 
+
+The Galaxy S25, S25+ and S25 Ultra were officially announced at the [[Samsung]]'s [[Galaxy Unpacked]] event in [[San Jose, California]], on January 22, 2025.<ref>{{Cite web |last=Press |first=Samsung Mobile |title=Samsung Galaxy S25 Series Sets the Standard of AI Phone as a True AI Companion |url=https://www.samsungmobilepress.com/articles/samsung-galaxy-s25-series-sets-the-standard-of-ai-phone-as-a-true-ai-companion |access-date=2026-06-21 |website=Samsung Mobile Press |language=en}}</ref><ref name=":1" /> They were the first phones to lack the [[Samsung Galaxy Note|Galaxy Note]] design, in favor of a flat design on all Galaxy S25 models.<ref>{{Cite news |last=Wilde |first=Damien |date=2024-09-10 |title=Galaxy S25 Ultra renders show fully flat sides, smaller dimensions |url=https://9to5google.com/2024/09/10/galaxy-s25-ultra-renders-show-fully-flat-sides-smaller-dimensions/ |archive-url=https://web.archive.org/web/20240910195257/https://9to5google.com/2024/09/10/galaxy-s25-ultra-renders-show-fully-flat-sides-smaller-dimensions/ |archive-date=2024-09-10 |access-date=2026-11-13 |work=9to5Google |language=en-US}}</ref> Pre-orders began on that same day and were made available on February 7, 2025.<ref name=":1" />
+
+=== Galaxy S25 Edge ===
+The Galaxy S25 Edge was first teased at [[Samsung]]'s [[Galaxy Unpacked]] event in [[San Jose, California]], on January 22, 2025 to launch later in 2025.<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-01-22 |title=Samsung teases ultra-slim Galaxy S25 Edge at Galaxy Unpacked |url=https://www.sammobile.com/news/galaxy-s25-edge-teased-galaxy-unpacked/ |access-date=2026-11-13 |website=SamMobile |language=en-US}}</ref> Ahead of its official unveiling, reports later suggest that the Galaxy S25 Edge would be using a [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] 8 Elite processor, which would help in offering long-lasting battery life on its ultra-slim phone.<ref name=":3">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-04-25 |title=Galaxy S25 Edge rumor mill is up and running again, see leaked specs |url=https://www.sammobile.com/news/galaxy-s25-edge-leaked-specifications-again/ |access-date=2026-06-21 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=published |first=David Nield |date=2025-01-10 |title=Leaked Samsung Galaxy S25 Slim benchmark hints at the phone's key specs |url=https://www.techradar.com/phones/samsung-galaxy-phones/leaked-samsung-galaxy-s25-slim-benchmark-hints-at-the-phones-key-specs |access-date=2026-06-21 |website=TechRadar |language=en}}</ref>
+
+The Galaxy S25 Edge was announced via a press release on May 13, 2025, which features a 6.7-inch (17&nbsp;cm) display, and measures 1.5mm thinner than the Galaxy S25+, and almost 2.5mm thinner than the Galaxy S25 Ultra.<ref name=":4" /><ref>{{Cite web |last=Slavov |first=Rad |date=2025-05-13 |title=The Galaxy S25 Edge should worry Apple: Samsung’s ultra-slim flagship is undeniably seductive |url=https://www.phonearena.com/news/The-Galaxy-S25-Edge-should-worry-Apple-Samsungs-ultra-slim-flagship-is-undeniably-seductive_id170292 |access-date=2026-06-21 |website=PhoneArena |language=en-US}}</ref> Pre-orders began on that same day and were made available on May 30, 2025.<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-13 |title=Galaxy S25 Edge launches as Samsung's thinnest smartphone ever |url=https://www.sammobile.com/news/galaxy-s25-edge-official-specs-features-price-details/ |access-date=2026-11-13 |website=SamMobile |language=en-US}}</ref>
+
+==Lineup==
+The Galaxy S25 lineup includes five models: Galaxy S25, Galaxy S25+, Galaxy S25 Ultra, Galaxy S25 Edge and the Galaxy S25 FE. The S25 Edge, which is the thinnest Samsung phone since the [[Samsung Galaxy A8 (2015)|Galaxy A8 (2015)]] and [[Samsung Ultra Edition|U100]] (2007), is the first Edge model since the [[Samsung Galaxy S7|S7 Edge]]<ref>{{Cite web |last=Matei |first=Mihai |date=2025-01-28 |title=Galaxy S25 Edge completely redefines the meaning of Edge |url=https://www.sammobile.com/news/galaxy-s25-edge-redefines-meaning-of-edge/ |access-date=2026-06-03 |website=SamMobile |language=en-US}}</ref> and the first Galaxy S phone since the [[Samsung Galaxy S10|S10e]] to only have two rear cameras.<ref>{{Cite web |last=Jambor |first=Max |date=2025-05-20 |title=The Galaxy S25 Edge reminds me of the Galaxy S10e, and not in a good way |url=https://www.sammobile.com/opinion/galaxy-s25-edge-galaxy-s10e-like-battery-life/ |access-date=2026-06-03 |website=SamMobile |language=en-US}}</ref>
+
+In addition to manufacturing the Galaxy S25 Ultra in [[Vietnam]] and [[India]], it was also officially manufactured in [[Egypt]] and launched in the local market through official stores and agents.<ref>{{Cite web|title=Documentary photo of the official packaging of the Samsung Galaxy S25 Ultra, with the word "Made in Egypt" printed on it, from one of the agents' stores.|url=https://x.com/engazatmasr2020/status/1930288119552569590/photo/1|access-date=2025-06-04}}</ref> It was exported to the [[Arab states of the Persian Gulf|Gulf]] and [[North Africa]]n countries as a first step towards exporting this product.{{cn|date=February 2026}}
+
+=== Dimensions ===
+The Galaxy S25 features a flat {{cvt|6.2|in|mm}} display. The Galaxy S25+ offers similar internal hardware with a larger {{cvt|6.7|in|mm}} display. The Galaxy S25 Ultra includes a {{cvt|6.9|in|mm}} display, a larger frame compared to its predecessor, and rounded corners that align more closely with the design language of the [[Galaxy S series]].<ref name="verge-s25ultra">{{Cite web|last=Johnson|first=Allison|date=22 January 2025|title=The Samsung Galaxy S25 Ultra smooths out some sharp edges|url=https://www.theverge.com/2025/1/22/24348631/samsung-galaxy-s25-ultra-hands-on-price-camera-specs|access-date=1 September 2025|website=The Verge|archive-date=28 January 2025|archive-url=https://web.archive.org/web/20250128165415/https://www.theverge.com/2025/1/22/24348631/samsung-galaxy-s25-ultra-hands-on-price-camera-specs|url-status=live}}</ref>
+
+The Galaxy S25 Edge, a new addition to the series, also has a 6.7-inch (17&nbsp;cm) display and is the thinnest and most compact model in the lineup,<ref name=":4">{{Cite web|author1=Philip Berne|date=2025-05-13|title=Hands on: I spent time with the Galaxy S25 Edge and it's the phone for Samsung fans who complain about Samsung phones|url=https://www.techradar.com/phones/samsung-phones/i-spent-time-with-the-galaxy-s25-edge-and-its-the-phone-for-samsung-fans-who-complain-about-samsung-phones|access-date=2025-05-23|website=TechRadar|language=en}}</ref><ref>{{Cite web|last=Binder|first=Matt|date=2025-04-28|title=Samsung Galaxy S25 Edge leak reveals major specs, including how thin it actually is|url=https://mashable.com/article/samsung-galaxy-s25-edge-thinnest-smartphone-leaks|access-date=2025-05-23|website=Mashable|language=en|archive-date=2025-05-01|archive-url=https://web.archive.org/web/20250501010810/https://mashable.com/article/samsung-galaxy-s25-edge-thinnest-smartphone-leaks|url-status=live}}</ref> at {{cvt|5.8|mm|in}} thick.<ref name="engadget-s25edge">{{Cite web|last=Ingraham|first=Nathan|date=22 January 2025|title=Samsung Galaxy S25 Edge review: more than just super thin|url=https://www.engadget.com/mobile/smartphones/samsung-galaxy-s25-edge-review-more-than-just-super-thin-180042172.html|access-date=1 September 2025|website=Engadget|archive-date=29 August 2025|archive-url=https://web.archive.org/web/20250829011338/https://www.engadget.com/mobile/smartphones/samsung-galaxy-s25-edge-review-more-than-just-super-thin-180042172.html|url-status=live}}</ref> Across the line-up, weights range from 162 g (Galaxy S25) to 218 g (Galaxy S25 Ultra).<ref>{{Cite web|last=Render|first=Josh|title=Massive Galaxy S25 Edge leak just revealed specs, colors and what's in the box|url=https://www.tomsguide.com/phones/samsung-phones/massive-galaxy-s25-edge-leak-just-revealed-specs-colors-and-whats-in-the-box-right-before-launch|website=Tom's Guide|date=2025-05-09|access-date=2025-05-12}}</ref><ref>{{Cite web|last=Diaconescu|first=Adrian|title=Samsung's unannounced Galaxy S25 Edge is already up for pre-order in the UK at a sky-high price|url=https://www.phonearena.com/news/samsung-galaxy-s25-edge-uk-pre-orders-start-before-launch_id170250|website=PhoneArena|date=2025-05-10|access-date=2025-05-12}}</ref><ref>{{Cite web|last=Nield|first=David|title=The latest Samsung Galaxy S25 Edge leak shows off the phone's design – and a potential price|url=https://www.techradar.com/phones/samsung-galaxy-phones/the-latest-samsung-galaxy-s25-edge-leak-shows-off-the-phones-design-and-a-potential-price|website=TechRadar|date=2025-05-11|access-date=2025-05-12|archive-date=2025-05-12|archive-url=https://web.archive.org/web/20250512055327/https://www.techradar.com/phones/samsung-galaxy-phones/the-latest-samsung-galaxy-s25-edge-leak-shows-off-the-phones-design-and-a-potential-price|url-status=live}}</ref>
+
+While the S25 and S25+ have dimensions similar to their S24 counterparts, the S25 Ultra includes design adjustments, and the S25 Edge is distinguished by a thinner chassis.<ref name="verge-s25ultra"/>
+{|class="wikitable" style="text-align:center"
+|+Galaxy S25 series dimensions<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-01-22 |title=Galaxy S25 and S25+ go official with powerful AI features |url=https://www.sammobile.com/news/galaxy-s25-plus-launched-snapdragon-8-elite-powerful-ai/ |access-date=2026-07-11 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Farooqui |first=Adnan |date=2025-01-22 |title=Samsung Galaxy S25 Ultra is powerful, beautiful, and finally official |url=https://www.sammobile.com/news/samsung-galaxy-s25-ultra-is-powerful-beautiful-and-finally-official/ |access-date=2026-07-11 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-13 |title=Galaxy S25 Edge launches as Samsung's thinnest smartphone ever |url=https://www.sammobile.com/news/galaxy-s25-edge-official-specs-features-price-details/ |access-date=2026-07-11 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-09-04 |title=Samsung Galaxy S25 FE: Everything you need to know |url=https://www.sammobile.com/news/samsung-galaxy-s25-fe-everything-to-know/ |access-date=2026-07-11 |website=SamMobile |language=en-US}}</ref>
+|-
+!Model !! Thickness !! Weight
+|-
+!Galaxy S25 
+| 7.2&nbsp;mm || 162 g
+|-
+!Galaxy S25+ 
+| 7.3&nbsp;mm || 190 g
+|-
+!Galaxy S25 Ultra 
+| 8.2&nbsp;mm || 218 g
+|-
+!Galaxy S25 Edge 
+| 5.8&nbsp;mm || 163 g
+|-
+!Galaxy S25 FE 
+| 7.4&nbsp;mm || 190 g
+|}
+
+=== Performance ===
+The Galaxy S25 series (except the FE model) is powered by the [[Qualcomm Snapdragon|Snapdragon 8 Elite]] chipset. Unlike previous Galaxy S generations that used different chipsets by region, the Snapdragon 8 Elite is used uniformly across all global variants.<ref>{{Cite magazine|last=Chokkattu|first=Julian|date=22 January 2025|title=Samsung's Galaxy S25 Phones Once Again Lean Heavily on AI|url=https://www.wired.com/story/samsung-galaxy-s25-galaxy-s25-plus-galaxy-s25-ultra/|access-date=23 January 2025|magazine=Wired|archive-date=28 January 2025|archive-url=https://web.archive.org/web/20250128173646/https://www.wired.com/story/samsung-galaxy-s25-galaxy-s25-plus-galaxy-s25-ultra/|url-status=live}}</ref> Manufactured using a 3&nbsp;nm process, the chipset features an octa-core CPU with two high-performance Oryon cores clocked up to 4.47&nbsp;GHz and six efficiency cores running at 3.53&nbsp;GHz. Its [[Adreno#Adreno 800 Series|Adreno 830]] GPU provides hardware-accelerated graphics and AI-related processing, enabling performance in resource-intensive applications.<ref name="pcmag_s25">{{cite web|url=https://www.pcmag.com/comparisons/samsung-galaxy-s25-vs-s25-plus-vs-s25-ultra-whats-the-difference|title=Samsung Galaxy S25 vs. S25+ vs. S25 Ultra: What's the Difference?|website=PCMag|date=August 25, 2025|access-date=August 26, 2025}}</ref><ref name="androidcentral_snapdragon_elite">{{cite web|url=https://www.androidcentral.com/phones/samsung-announces-snapdragon-8-elite-soc-for-galaxy-s25-series|title=Samsung announces Snapdragon 8 Elite SoC for Galaxy S25 series|website=Android Central|date=August 25, 2025|access-date=August 26, 2025|archive-date=August 9, 2025|archive-url=https://web.archive.org/web/20250809030135/https://www.androidcentral.com/phones/samsung-announces-snapdragon-8-elite-soc-for-galaxy-s25-series|url-status=live}}</ref><ref name="forbes_snapdragon_elite">{{cite web|url=https://www.forbes.com/sites/prakharkhanna/2024/10/24/snapdragon-8-elite-everything-you-need-to-know/|title=Snapdragon 8 Elite: Everything You Need To Know|last=Khanna|first=Prakhar|website=Forbes|date=October 24, 2024|access-date=August 26, 2025|archive-date=August 8, 2025|archive-url=https://web.archive.org/web/20250808161558/https://www.forbes.com/sites/prakharkhanna/2024/10/24/snapdragon-8-elite-everything-you-need-to-know/|url-status=live}}</ref><ref name="tomsguide_snapdragon_elite">{{cite web|url=https://www.tomsguide.com/phones/android-phones/snapdragon-8-elite|title=Snapdragon 8 Elite unveiled — here's how Android phones could blow away the iPhone 16|website=Tom's Guide|date=October 21, 2024|access-date=August 26, 2025}}</ref>
+
+All models in the lineup feature a redesigned [[vapor chamber]] cooling system that helps dissipate heat produced by the chipset during heavy workloads. While select models share the same processor, the vapor chamber size and design differ by device. The S25 and S25+ use chambers approximately 15% larger than those of the [[Samsung Galaxy S24|Galaxy S24 series]],<ref name="pcmag_s25"/> the S25 FE has a 10% larger vapor chamber for cooling,<ref>{{cite web|url=https://www.gsmarena.com/galaxy_s25_fe_tecno_spark_slim_and_pova_slim_arrive_week_36_in_review-news-69381.php|title=Galaxy S25 FE, Tecno Spark Slim and Pova Slim arrive – Week 36 in review|website=GSMArena|date=September 7, 2025|access-date=September 10, 2025|archive-date=September 9, 2025|archive-url=https://web.archive.org/web/20250909094853/https://www.gsmarena.com/galaxy_s25_fe_tecno_spark_slim_and_pova_slim_arrive_week_36_in_review-news-69381.php|url-status=live}}</ref> the S25 Edge adopts a vapor chamber with a thinner and wider surface area,<ref>{{cite web|url=https://www.techradar.com/phones/samsung-galaxy-phones/samsung-galaxy-s25-edge-leak-hints-at-how-the-super-thin-phone-will-stay-cool?utm_source=chatgpt.com|title=Samsung Galaxy S25 Edge leak hints at how the super-thin phone will stay cool|website=TechRadar|date=August 26, 2025|access-date=August 27, 2025}}</ref> and the S25 Ultra integrates a chamber about 40% larger with additional material layers for heat dissipation.<ref>{{cite web|url=https://www.androidheadlines.com/2025/01/the-galaxy-s25-ultra-comes-with-a-40-larger-vapor-chamber.html|title=The Galaxy S25 Ultra Comes with a 40% Larger Vapor Chamber|website=Android Headlines|date=January 25, 2025|access-date=August 26, 2025|archive-date=October 1, 2025|archive-url=https://web.archive.org/web/20251001173503/https://www.androidheadlines.com/2025/01/the-galaxy-s25-ultra-comes-with-a-40-larger-vapor-chamber.html|url-status=live}}</ref>
+
+=== Connectivity ===
+The Galaxy S25, S25+, S25 Ultra, and S25 Edge all offer the same [[eSIM]] functionality in their respective regions. International variants support dual [[Nano-SIM]] slots along with dual eSIM profiles. U.S. models include a single Nano-SIM slot with dual eSIM support, while Chinese versions retain the traditional dual Nano-SIM configuration without eSIM capability.<ref name="RoamlessESIM">{{Cite web|title=Samsung Galaxy S25 eSIM Support – What You Need to Know|url=https://roamless.com/blog/samsung-galaxy-s25-esim|website=Roamless|access-date=2025-05-14|archive-date=2025-05-23|archive-url=https://web.archive.org/web/20250523011910/https://roamless.com/blog/samsung-galaxy-s25-esim|url-status=live}}</ref>{{Better source needed|reason=The current source is insufficiently reliable ([[WP:NOTRS]]).|date=July 2026}}
+
+==Design==
+{{multiple image
+| align = left
+| total_width = 250
+| image1 = 第一手！Samsung Galaxy S25系列拿到了：5个升级！S Pen不支持蓝牙了？ (2160p 50fps VP9-96kbit AAC)-00.06.03.789.png
+| caption1 = The colors of the S25 Ultra: Titanium Silverblue, Black, Whitesilver, and Gray
+| image2 = Samsung Galaxy S25 Edge (2).jpg
+| caption2 = Galaxy S25 Edge
+| direction = vertical
+}}
+The S25 and S25+ smartphones have an [[aluminum]] body and a glass back, similar to the design of their predecessors. Both the S25 and S25+ use [[Gorilla Glass Victus|Gorilla Glass Victus 2]] for both the front display and rear glass panel.<ref name="PhoneArenaS25">{{cite web|title=Samsung Galaxy S25|url=https://www.phonearena.com/phones/Samsung-Galaxy-S25_id12340/|website=PhoneArena|access-date=2025-05-14|archive-date=2025-08-01|archive-url=https://web.archive.org/web/20250801064509/https://www.phonearena.com/phones/Samsung-Galaxy-S25_id12340|url-status=dead}}</ref>
+
+They come in five standard colors: Icy Blue, Mint, Navy, Silver Shadow, and Blue Black, having previously been available exclusively on Samsung's website alongside Pink Gold and Coral Red, which were removed from the exclusive list due to higher demand than anticipated.<ref name="TechRadarS25Colors">{{Cite web|last=Allsopp|first=Ashleigh|title=Samsung Galaxy S25 colors – all the rumored and confirmed shades|url=https://www.techradar.com/phones/samsung-galaxy-phones/samsung-galaxy-s25-colors|website=TechRadar|date=30 November 2024|publisher=Future plc|access-date=2025-05-14|archive-date=2025-05-26|archive-url=https://web.archive.org/web/20250526100148/https://www.techradar.com/phones/samsung-galaxy-phones/samsung-galaxy-s25-colors|url-status=live}}</ref><ref name="TechRadarUltraColors">{{Cite web|last=Allsopp|first=Ashleigh|title=Samsung Galaxy S25 Ultra colors – every shade you need to know about|url=https://www.techradar.com/phones/samsung-galaxy-phones/samsung-galaxy-s25-ultra-colors|website=TechRadar|date=4 December 2024|publisher=Future plc|access-date=2025-05-14|archive-date=2025-05-05|archive-url=https://web.archive.org/web/20250505105034/https://www.techradar.com/phones/samsung-galaxy-phones/samsung-galaxy-s25-ultra-colors|url-status=live}}</ref>
+
+The S25 Ultra has a titanium body and a glass back, similar to the S24 Ultra; however, the phone features rounded corners, unlike the [[S24 Ultra]]'s squared corners. Additionally, the S25 Ultra uses [[Gorilla Glass|Gorilla Glass Armor 2]] for its front display and rear panel, improving durability and reducing glare.
+
+The S25 Ultra comes in four standard colors: Titanium Silver Blue, Titanium Black, Titanium White Silver, and Titanium Grey, with Titanium Jet Black, initially an exclusive option, added to the roster later due to high demand. The S25 Ultra comes in two additional colors that are only available through Samsung's online website: Titanium Jade Green and Titanium Pink Gold.<ref name="PhoneArenaUltra">{{Cite web|title=Samsung Galaxy S25 Ultra|url=https://www.phonearena.com/phones/Samsung-Galaxy-S25-Ultra_id12343/|website=PhoneArena|access-date=2025-05-14|url-status=dead}}</ref>
+[[File:S25 Ultra.jpg|thumb|left|S25 Ultra in hand]]
+The S25 Edge is available in three colors: Titanium Icy Blue, Titanium Silver, and Titanium Jet Black.<ref name="S25Edge-TomsGuide">{{Cite web|last=Goodwin|first=Tom|title=Samsung Galaxy S25 Edge live: All the big Unpacked news as it's announced|url=https://www.tomsguide.com/phones/live/samsung-galaxy-s25-edge-live-all-the-big-unpacked-news-as-its-announced|website=Tom's Guide|date=2025-05-12|access-date=2025-05-12|archive-date=2025-05-13|archive-url=https://web.archive.org/web/20250513050834/https://www.tomsguide.com/phones/live/samsung-galaxy-s25-edge-live-all-the-big-unpacked-news-as-its-announced|url-status=live}}</ref><ref name="Goodwin"/><ref name="Engadget-S25Edge-Live">{{Cite web|title=Samsung Galaxy S25 Edge live: Updates from the Unpacked event|url=https://www.engadget.com/mobile/smartphones/samsung-galaxy-s25-edge-live-updates-from-the-unpacked-event-130052975.html|website=Engadget|date=2025-05-12|access-date=2025-05-13|archive-date=2025-05-13|archive-url=https://web.archive.org/web/20250513013207/https://www.engadget.com/mobile/smartphones/samsung-galaxy-s25-edge-live-updates-from-the-unpacked-event-130052975.html|url-status=live}}</ref>
+{|class="wikitable"
+|+ <caption class="wikitable-caption">Galaxy S25 series color options</caption>
+!Model !! Galaxy S25 and S25+ !! Galaxy S25 Ultra !! Galaxy S25 Edge !! Galaxy S25 FE
+|-
+!Base colors
+|{{ubl
+|{{Color icon|#c8d3df|}} Icy Blue
+|{{Color icon|#d3e8dd|}} Mint
+|{{Color icon|#3c5b8a|}} Navy
+|{{Color icon|#7f7f7e|}} Silver Shadow
+|{{Color icon|#4c525c|}} Blue black
+}}
+|{{ubl
+|{{Color icon|#4b4a4c|}} Titanium Black
+|{{Color icon|#b3ac9e|}} Titanium Grey
+|{{Color icon|#d9d9d7|}} Titanium Whitesilver
+|{{Color icon|#8d9fbb|}} Titanium Silverblue
+|{{Color icon|#343434|}} Titanium Jetblack
+}}
+|{{ubl
+|{{Color icon|#c4d6e6|}} Titanium Icyblue
+|{{Color icon|#d7d7d8|}} Titanium Silver
+|{{Color icon|#343434|}} Titanium Jetblack
+}}
+|{{ubl
+|{{Color icon|#e9e9e7|}} White
+|{{Color icon|#3c5b8a|}} Navy
+|{{Color icon|#d4e2f2|}} Light Blue
+|{{Color icon|#343434|}} Titanium Jetblack
+}}
+|-
+!Online exclusive colors
+|{{ubl
+|{{Color icon|#ead2c6|}} Pink gold
+|{{Color icon|#ee6779|}} Coral red
+}}
+|{{ubl
+|{{Color icon|#a3ac9b|}} Titanium Jadegreen
+|{{Color icon|#ead2c6|}} Titanium Pinkgold
+}}
+|{{n/a}}
+|{{n/a}}
+|}
+==Specifications==
+===Display===
+The Galaxy S25 series features a Dynamic [[LTPO]] [[AMOLED]] 2X display across all models with [[HDR10+]] support and a 120&nbsp;Hz refresh rate, reaching up to 2600 [[Candela per square metre|nits]]. Each device also includes an [[Ultrasonic fingerprint scanner|ultrasonic]] in-screen [[fingerprint sensor]], except for the S25 FE, which uses an optical in-screen fingerprint sensor. The S25 Ultra uses [[Corning Inc.|Corning]] [[Gorilla Glass|Gorilla Armor 2]], the S25 Edge uses Corning [[Gorilla Glass|Gorilla Glass Ceramic 2]] on the front, and the S25 and S25+ use [[Gorilla Glass|Gorilla Glass Victus 2]].<ref>{{cite web|last=Goodman|first=Tom|title=Samsung Galaxy S25 Edge — everything we know so far|url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s25-edge|website=Tom's Guide|date=27 January 2025|publisher=Future plc|access-date=2025-05-14|archive-date=2025-05-23|archive-url=https://web.archive.org/web/20250523152103/https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s25-edge|url-status=live}}</ref>
+
+According to [[Corning Inc.|Corning]], the [[Gorilla Glass|Gorilla Armor 2]] on the S25 Ultra offers enhanced durability, with over four times greater scratch resistance than conventional lithium-aluminosilicate cover glass and features anti-reflective properties to reduce surface glare.<ref>{{cite web |title=Samsung Galaxy S25 Ultra Introduces Corning Gorilla Armor 2, the Industry's First Anti-Reflective Glass-Ceramic for Mobile Devices |url=https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2025/01/Samsung-galaxy-s25-ultra-introduces-corning-gorilla-armor-2-the-industrys-first-anti-reflective-glass-ceramic-for-mobile-devices.html
+ |website=Corning |date=January 23, 2025 |access-date=2025-08-26}}</ref> Laboratory tests further reported that it can withstand drops of up to 2.2 metres onto a surface simulating concrete, while comparable glass-ceramic materials reportedly failed from 1 metre.<ref>{{Cite web |last=Byford |first=Sam |title=Samsung Galaxy S25 Ultra debuts Corning's Gorilla Armor 2 |url=https://www.androidauthority.com/corning-gorilla-armor-2-galaxy-s25-ultra-3519482/ |website=Android Authority |date=2025-01-21 |access-date=2025-08-28 |archive-date=2025-08-21 |archive-url=https://web.archive.org/web/20250821033642/https://www.androidauthority.com/corning-gorilla-armor-2-galaxy-s25-ultra-3519482/ |url-status=live }}</ref><ref>{{Cite web |last=Ryne |first=Hixson |title=The Galaxy S25 Ultra's Gorilla Armor 2 screen is seriously impressive |url=https://www.androidpolice.com/s25-ultra-gorilla-armor-2-screen-impressive/
+ |website=Android Police |date=2025-01-21 |access-date=2025-08-28}}</ref>
+====ProScaler====
+ProScaler is an AI-based upscaling technology embedded in the Galaxy S25+, S25 Edge, and S25 Ultra models. Leveraging Samsung's [[ProVisual Engine]], ProScaler is designed to enhance lower-resolution content by upscaling it to higher resolutions, improving how it appears on high-resolution displays. The ProScaler feature is optimized for QHD+ resolution (3120×1440 pixels), which provides a higher pixel density than FHD+. QHD+ allows ProScaler's AI-based upscaling to produce consistent visuals.<ref>{{cite news|title=Samsung announces the Galaxy S25 and Galaxy S25 Ultra featuring one of the best innovations from its 8K TVs|author=LewisEmpson|date=2025-01-22|website=What Hi-Fi?|url=https://www.whathifi.com/news/samsung-announces-the-galaxy-s25-and-galaxy-s25-ultra-featuring-one-of-the-best-innovations-from-its-8k-tvs}}</ref>
+{|class="wikitable" style="text-align:center"
+|-
+!scope="col" | Spec !! scope="col" | Galaxy S25 !! scope="col" | Galaxy S25+ !! scope="col" | Galaxy S25 Edge !! scope="col" | Galaxy S25 Ultra !! Galaxy S25 FE
+|-
+!scope="row" | Display size
+| {{convert|6.2|in|0|abbr=on}} || {{convert|6.7|in|0|abbr=on}} || {{convert|6.7|in|0|abbr=on}} || {{convert|6.9|in|0|abbr=on}}|| {{convert|6.7|in|0|abbr=on}}
+|-
+!scope="row" | Resolution
+| 2340×1080 || colspan="3" | 3120×1440 ||2340×1080
+|-
+!scope="row" | ProScaler
+| No || colspan="3" | Yes || No
+|-
+!scope="row" | Density
+| ~416 ppi || colspan="2" | ~513 ppi || ~498 ppi || ~385 ppi
+|-
+!scope="row" | Aspect ratio
+| colspan="5" | 19.5:9
+|-
+! scope="row" | Refresh rate
+| colspan="5" | 1&nbsp;Hz to 120&nbsp;Hz
+|-
+!scope="row" | Panel
+| colspan="5" | Dynamic LTPO AMOLED 2X, HDR10+
+|-
+!scope="row" | Cover glass
+| colspan="2" | [[Gorilla Glass|Gorilla Glass Victus 2]] || [[Gorilla Glass|Gorilla Glass Ceramic 2]] || [[Gorilla Glass|Gorilla Glass Armor 2]] || [[Gorilla Glass|Gorilla Glass Victus Plus]]
+|}
+===Camera===
+[[File:第一手！Samsung Galaxy S25系列拿到了：5个升级！S Pen不支持蓝牙了？ (2160p 50fps VP9-96kbit AAC)-00.06.03.789.png|thumb|Close-up of the S25 Ultra camera system compared to its predecessor|left]]
+The Galaxy S25 and S25+ each feature a triple rear camera system consisting of a 50 MP wide-angle (main) camera, a 12 MP [[Ultra wide angle lens|ultra-wide camera]] with a 120° field of view, and a 10 MP telephoto camera offering 3× optical zoom.<ref name=":6">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-01-22 |title=Galaxy S25 and S25+ go official with powerful AI features |url=https://www.sammobile.com/news/galaxy-s25-plus-launched-snapdragon-8-elite-powerful-ai/ |access-date=2026-07-08 |website=SamMobile |language=en-US}}</ref>
+
+The Galaxy S25 Ultra features a quad camera setup, including a 200 MP wide-angle camera, a 50 MP ultra-wide camera, a 10 MP telephoto camera with 3× optical zoom, and a 50 MP periscope telephoto camera with 5× optical zoom.<ref name=":7">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-01-22 |title=Here are all the camera upgrades Galaxy S25 Ultra brings |url=https://www.sammobile.com/news/galaxy-s25-ultra-camera-features-specs-explained/ |access-date=2026-07-08 |website=SamMobile |language=en-US}}</ref>
+
+The Galaxy S25 Edge features a dual-camera system with a 200 MP wide-angle sensor and a 12 MP ultrawide sensor, but no telephoto lens.<ref name=":8">{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-13 |title=Galaxy S25 Edge launches as Samsung's thinnest smartphone ever |url=https://www.sammobile.com/news/galaxy-s25-edge-official-specs-features-price-details/ |access-date=2026-07-08 |website=SamMobile |language=en-US}}</ref>  The Galaxy S25 FE, meanwhile, features a triple rear camera system consisting of a 50 MP wide-angle (main) camera, a 12 MP [[Ultra wide angle lens|ultra-wide camera]] with a 120° field of view, and a 8 MP telephoto camera offering 3× optical zoom.<ref name=":9">{{Cite web |last=Mishra |first=Abhijeet |date=2025-09-04 |title=Samsung Galaxy S25 FE: Everything you need to know |url=https://www.sammobile.com/news/samsung-galaxy-s25-fe-everything-to-know/ |access-date=2026-07-08 |website=SamMobile |language=en-US}}</ref>
+
+All models in the series feature a 12 MP front-facing camera (f/2.2) for selfies and video calls.<ref name=":6" /><ref name=":7" /><ref name=":8" /><ref name=":9" />
+
+Under the [[ProVisual Engine]]—a Samsung [[Galaxy AI]] imaging system—the Ultra model includes image processing features such as adaptive scene optimization and noise reduction for photography and videography. The S25 Ultra further introduces a [[ProVisual Engine#Quad Tele System|Quad Tele System]], allowing four distinct optical zoom levels (2×, 3×, 5×, and 10×), which provides flexibility in framing subjects at varying distances. All models support [[Pixel binning|pixel-binning]] techniques and include a Super Steady video mode for stabilization.<ref>{{Cite web|last=Chacksfield|first=Marc|date=2025-08-27|title=How Galaxy AI takes the Samsung Galaxy S25 camera to the next level|url=https://www.tomsguide.com/phones/samsung-phones/how-galaxy-ai-takes-the-samsung-galaxy-s25-camera-to-the-next-level|website=Tom's Guide|access-date=2025-08-27}}</ref>
+
+All models in the series can record video at up to 8K resolution at 30 fps, delivering high-resolution video capture across the lineup.<ref>{{Cite web|last=Welch|first=Chris|title=How to buy the Samsung Galaxy S25 Edge: Preorder info, price, and release date|url=https://www.theverge.com/tech/665062/samsung-galaxy-s25-edge-how-to-buy-preorder-price-release-date|website=The Verge|date=13 May 2025|publisher=Vox Media|access-date=2025-05-14|archive-date=2025-05-14|archive-url=https://web.archive.org/web/20250514010414/https://www.theverge.com/tech/665062/samsung-galaxy-s25-edge-how-to-buy-preorder-price-release-date|url-status=live}}</ref><ref>{{Cite magazine|last=Newton|first=Casey|title=Samsung Galaxy S25 Edge: Price, Features, and Release Date|url=https://www.wired.com/story/samsung-galaxy-s25-edge-price-features-release-date/|magazine=Wired|publisher=Condé Nast|access-date=2025-05-14}}</ref>
+{|class="wikitable" style="text-align:center;"
+|-
+!scope="col" | Camera Type !! scope="col" | Galaxy S25 FE !! scope="col" | Galaxy S25 !! scope="col" | Galaxy S25+ !! scope="col" | Galaxy S25 Edge !! scope="col" | Galaxy S25 Ultra
+|-
+!scope="row" | Wide
+| colspan="3" | 50 MP || colspan="2" | 200 MP
+|-
+!scope="row" | Ultra-wide
+| 12 MP<br>(123&nbsp;°FOV) || colspan="2" | 12 MP<br>(120&nbsp;°FOV) || 12 MP || 50 MP
+|-
+!scope="row" | [[Telephoto]]
+| 8 MP (3×) || colspan="2" | 10 MP (3×) || {{n/a}}
+|10 MP (3×)
+|-
+!scope="row" | [[Periscope telephoto]]
+| colspan="4" {{n/a}}
+|50 MP (5×)
+|-
+!scope="row" | Front camera
+| colspan="5" | 12 MP (f/2.2)
+|-
+!scope="row" | Additional features
+| colspan="4" | Sensor-size & pixel-binning;<br>Super Steady mode || AI-powered zoom optimization;<br>Sensor-size & pixel-binning;<br>Super Steady mode
+|-
+!colspan="6" | All models support 8K video recording at up to 30 fps.
+|}
+===Batteries===
+The Galaxy S25 models have similar battery capacities to the S24 series. However, the S25 Edge has a smaller battery than the S25+ due to its decreased thickness. The S25 and S25 Edge support wired charging at up to 25 W, whereas the S25+, S25 Ultra and S25 FE support 45 W charging. The S25 Ultra can reach up to 65% charge in around 30 minutes with a 45 W adapter, while the S25 and S25 Edge reach about 50% in the same time with a 25 W adapter.<ref>{{Cite web|title=Samsung Galaxy S25 series sets the standard of AI phone as a true AI companion|url=https://news.samsung.com/global/samsung-galaxy-s25-series-sets-the-standard-of-ai-phone-as-a-true-ai-companion|website=Samsung Newsroom|publisher=Samsung Electronics|date=2025-01-22|access-date=2025-09-01|archive-date=2025-08-04|archive-url=https://web.archive.org/web/20250804063521/https://news.samsung.com/global/samsung-galaxy-s25-series-sets-the-standard-of-ai-phone-as-a-true-ai-companion|url-status=live }}</ref><ref>{{Cite web|last=Allsopp|first=Ashleigh|title=Samsung Galaxy S25 Ultra vs Galaxy Z Fold 6|url=https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s25-ultra-vs-galaxy-z-fold-6|website=Tom's Guide|publisher=Future plc|date=2025-01-23|access-date=2025-09-01|archive-date=2025-06-19|archive-url=https://web.archive.org/web/20250619224824/https://www.tomsguide.com/phones/samsung-phones/samsung-galaxy-s25-ultra-vs-galaxy-z-fold-6|url-status=live}}</ref> All five support [[Qi2]] [[inductive charging]] up to 15 W, and can charge other Qi-compatible devices wirelessly using battery power.
+{|class="wikitable" style="text-align:center"
+!
+!Galaxy S25 Edge
+!Galaxy S25
+!Galaxy S25+
+!Galaxy S25 Ultra
+!Galaxy S25 FE
+|-
+!Battery capacity
+|3,900 mAh
+|4,000 mAh
+|4,900 mAh
+|5,000 mAh
+|4,900 mAh
+|-
+!Wired charging speed
+|colspan="2"|25&nbsp;W
+|colspan="3"|45&nbsp;W
+|-
+![[Qi2]] wireless charging speed
+|colspan="5"|15&nbsp;W
+|-
+!Reverse charging speed
+|colspan="5"|4.5&nbsp;W
+|-
+!{{Reference column heading}}
+|colspan="5"|<ref name="S25-GSMArena"/><ref name="S25plus-GSMArena"/><ref name="S25edge-GSMArena"/><ref name="S25ultra-GSMArena"/><ref>{{Cite web|last=Villas-Boas|first=Antonio|date=22 January 2025|title=Samsung just launched its Galaxy S25 phones with powerful AI features. Here are the key upgrades and how to order.|url=https://www.businessinsider.com/guides/tech/samsung-galaxy-s25-price-release-date-features-specs|access-date=23 January 2025|website=Business Insider|archive-date=22 January 2025|archive-url=https://web.archive.org/web/20250122190249/https://www.businessinsider.com/guides/tech/samsung-galaxy-s25-price-release-date-features-specs|url-status=live}}</ref>
+|}
+
+===Memory and storage===
+Unlike previous generations, all Galaxy S25 models launched with 12 GB of RAM. The S25 starts at 128 GB of storage, while the other three models start at 256 GB. The S25 Edge also comes standard with 12 GB of RAM and does not offer configurable RAM options.{{cn|date=February 2026}} 
+
+However, in the markets of [[South Korea]], the [[China|People's Republic of China]], [[Hong Kong]], and the [[Taiwan|Republic of China]] (known as Taiwan), a 16 GB RAM option exists for certain Galaxy S25 Ultra models.<ref>{{Cite web |last= |date=2025-01-23 |title=三星S25系列「0元購機」兩大電信資費公開 中華VIP最高折5000元 |url=https://www.nownews.com/news/6638953 |access-date=2026-07-08 |website=NOWnews |language=zh-Hant-TW}}</ref> For South Korean models, Titanium Jetblack phones with 1 TB of storage come with 16 GB of RAM. For the other three markets, regardless of color choice, the 1 TB storage option comes with 16 GB of RAM.{{cn|date=February 2026}}
+
+All models in the series use UFS 4.0 flash storage and LPDDR5X memory, which are supported by the Snapdragon 8 Elite platform. These technologies provide higher bandwidth and improved power efficiency compared with previous-generation mobile memory and storage standards.<ref>{{cite web|url=https://techranking.in/soc/snapdragon-8-elite|title=Qualcomm Snapdragon 8 Elite Specifications and Benchmarks|website=TechRanking|access-date=18 July 2026}}</ref>
+
+{|class="wikitable defaultcenter"
+!Model !! Memory !! Storage options
+!Storage type
+|-
+!Galaxy S25 
+| rowspan="2" | 12 GB || 128 GB / 256 GB / 512 GB
+| rowspan="5" |UFS 4.0<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-02-21 |title=Samsung confirms Galaxy S25 doesn't use in-house RAM, storage chips |url=https://www.sammobile.com/news/galaxy-s25-dram-ufs-storage-chips-confirmed-micron/ |access-date=2026-07-10 |website=SamMobile |language=en-US}}</ref>
+|-
+!Galaxy S25+ 
+| 256 GB / 512 GB
+|-
+!Galaxy S25 Ultra 
+| 12 GB / 16 GB (region-dependent) || 256 GB / 512 GB / 1 TB
+|-
+!Galaxy S25 Edge 
+| 12 GB || 256 GB / 512 GB
+|-
+!Galaxy S25 FE 
+| 8 GB || 128 GB / 256 GB / 512 GB
+|-
+!{{Reference column heading}}
+| colspan="3" |<ref name="S25-GSMArena" /><ref name="S25plus-GSMArena" /><ref name="S25edge-GSMArena" /><ref name="S25ultra-GSMArena" />
+|}
+===Connectivity===
+All models in the Galaxy S25 series, except the S25 FE, support 5G connectivity, Wi-Fi 7, Bluetooth 5.4, NFC, and USB Type-C 3.2 for data transfer and charging. [[Ultra-Wideband]] (UWB) is supported only on the S25+, S25 Edge,<ref>{{Cite web|url=https://www.samsung.com/uk/smartphones/galaxy-s25-edge/specs/|title=Specs {{pipe}} Samsung Galaxy S25 Edge {{pipe}} Samsung UK|website=Samsung uk}}</ref> and S25 Ultra models. The S25 FE only supports Wi-Fi 6E.<ref>https://news.samsung.com/us/meet-samsung-galaxy-s25-fe-gateway-galaxy-ai-flagship-essentials/</ref>
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Wi-Fi
+! scope="col" |Bluetooth
+!UWB
+!USB
+!NFC
+|-
+! scope="row" |Galaxy S25
+| rowspan="4" |Wi-Fi 7
+| rowspan="5" |5.4
+|{{no}}
+| rowspan="5" |USB-C 3.2<br>''(5Gbps)''
+| rowspan="5" {{yes}}
+|-
+! scope="row" |Galaxy S25+
+| rowspan="3" {{yes}}
+|-
+! scope="row" |Galaxy S25 Ultra
+|-
+!Galaxy S25 Edge
+|-
+!Galaxy S25 FE
+|Wi-Fi 6E
+|{{no}}
+|-
+!{{Reference column heading}}
+| colspan="5" |<ref name="S25-GSMArena" /><ref name="S25plus-GSMArena" /><ref name="S25edge-GSMArena" /><ref name="S25ultra-GSMArena" />
+|}
+
+==Software==
+[[File:Samsung Galaxy S25 Ultra 2025 (1).jpg|thumb|[[One UI 7]] on a S25 Ultra|267x267px|left]]
+The Galaxy S25, S25+, S25 Ultra, and S25 Edge were the first to be released with [[Android 15]] and [[One UI 7]]. In contrast, the S25 FE was released subsequently with [[Android 16]] and [[One UI#One UI 8|One UI 8]].<ref name=S25-FE>{{cite web|url=https://news.samsung.com/global/meet-samsung-galaxy-s25-fe-the-gateway-to-the-galaxy-ai-and-flagship-essentials|title=Meet Samsung Galaxy S25 FE: The Gateway to the Galaxy AI and Flagship Essentials|website=Newsroom|publisher=[[Samsung]]|date=September 4, 2025|access-date=September 6, 2025}}</ref> Like its predecessor, Samsung has promised 7 years of OS and security updates (with support ending within 2032, despite having different pre-installed Android OS and One UI versions<ins>)</ins>.<ref name=":0">{{Cite web|last=Romero|first=Andrew|title=Galaxy S25 series once again supports 7 years of Android OS and security updates|url=https://9to5google.com/2025/01/22/samsung-doesnt-increase-update-promise-galaxy-s25/|access-date=23 January 2025|website=9to5Google|date=22 January 2025|archive-date=22 January 2025|archive-url=https://web.archive.org/web/20250122210418/https://9to5google.com/2025/01/22/samsung-doesnt-increase-update-promise-galaxy-s25/|url-status=live}}</ref>
+
+The devices are additionally shipped with [[Galaxy AI]], Samsung's suite of artificial intelligence features. As a relatively new technology, it has received updated capabilities in the S25 series.<ref>{{Cite web|last=Truong|first=Michelle|title=Galaxy S25 and S25 Plus Review: AI That's Enjoyable Without Being Overwhelming|url=https://www.cnet.com/tech/mobile/galaxy-s25-and-s25-plus-review-ai-thats-enjoyable-without-being-overwhelming/|website=CNET|date=30 January 2025|access-date=31 March 2025|archive-date=7 April 2025|archive-url=https://web.archive.org/web/20250407123336/https://www.cnet.com/tech/mobile/galaxy-s25-and-s25-plus-review-ai-thats-enjoyable-without-being-overwhelming/|url-status=live}}</ref>
+{|class="wikitable" style="text-align:center;"
+!rowspan="2"|
+!rowspan="2"|Pre-installed OS
+!colspan="7"|OS Upgrades history
+!rowspan="2"|End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+!7th
+|-
+|'''S25<br>S25+<br>S25 Ultra'''
+|rowspan="2"|[[Android 15]]<br><small>(One UI 7.0)</small>
+|rowspan="2"|Android 16<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web|last=Mishra|first=Abhijeet|date=2025-09-15|title=Official Galaxy S25 One UI 8 update is finally rolling out!|url=https://www.sammobile.com/news/official-galaxy-s25-plus-ultra-edge-one-ui-8-update/|access-date=2025-12-07|website=SamMobile|language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web|last=Shaik|first=Abid Iqbal|date=2026-05-06|title=Stable One UI 8.5 update is rolling out to the Galaxy S25 series|url=https://www.sammobile.com/news/samsung-galaxy-s25-stable-one-ui-8-5-update/|access-date=2026-05-07|website=SamMobile|language=en-US}}</ref><ref>{{Cite web|last=Shaik|first=Abid Iqbal|date=2026-05-06|title=Samsung updates Galaxy S25 Edge with stable One UI 8.5|url=https://www.sammobile.com/news/samsung-updates-galaxy-s25-edge-with-stable-one-ui-8-5/|access-date=2026-05-07|website=SamMobile|language=en-US}}</ref>
+|rowspan="2"|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''September 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-09-28 |title=One UI 9.0 stable update for Galaxy S25 is finally here |url=https://www.sammobile.com/news/one-ui-9-0-stable-update-galaxy-s25-finally-here/ |access-date=2026-09-28 |website=SamMobile |language=en-US}}</ref><ref name=":11">{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-09-28 |title=Galaxy S25 Edge, S25 FE get the stable One UI 9.0 update |url=https://www.sammobile.com/news/galaxy-s25-edge-s25-fe-get-stable-one-ui-9-0-update/ |access-date=2026-09-28 |website=SamMobile |language=en-US}}</ref>
+|rowspan="2"|
+|rowspan="2"|
+|rowspan="2"|
+|rowspan="2"|
+|rowspan="2"|
+|rowspan="3"|''Within 2032''<ref name=":0"/>
+|-
+|'''S25 Edge'''
+|-
+|'''S25 FE'''
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><br>''Minor One UI update:''<br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web|last=Shaik|first=Asif Iqbal|date=2026-05-06|title=Stable One UI 8.5 update released for Galaxy S25 FE|url=https://www.sammobile.com/news/galaxy-s25-fe-stable-one-ui-8-5-update-released/|access-date=2026-05-07|website=SamMobile|language=en-US}}</ref>
+|Android 17<br><small>(One UI 9.0)</small><br><small>''September 2026''</small><ref name=":11" />
+|
+|
+|
+|
+|
+|
+|}
+
+==Reception==
+Whilst iterative, the S25 was reviewed as a well-balanced phone,<ref>{{Cite web|last=Priday|first=Richard|date=Jan 22, 2025|title=Samsung Galaxy S25 review: This all-in AI bet pays off|url=https://www.tomsguide.com/phones/samsung-phones/galaxy-s25-review|url-status=live|archive-url=https://web.archive.org/web/20250813055331/https://www.tomsguide.com/phones/samsung-phones/galaxy-s25-review|archive-date=August 13, 2025|access-date=September 29, 2025|website=Tom's Guide}}</ref><ref>{{Cite web|url=https://www.zdnet.com/article/ive-tested-every-single-galaxy-s25-phone-and-my-favorite-isnt-the-flagship-model/|title=I've tested every single Galaxy S25 phone - and my favorite isn't the flagship model|website=ZDNET}}</ref> and one of the best of 2025, with only its [[AI]] receiving (as a new technology) some caveats.<ref>{{Cite web|url=http://www.techspot.com/products/smartphones/samsung-sm-s931-galaxy-s25.303558/|title=Samsung Galaxy S25|date=Sep 29, 2025|website=TechSpot|access-date=September 29, 2025|archive-date=July 9, 2025|archive-url=https://web.archive.org/web/20250709102714/https://www.techspot.com/products/smartphones/samsung-sm-s931-galaxy-s25.303558/|url-status=live}}</ref> It was also praised as being the most compact of Android's high-end phones and for its ease of repair and usage of recycled materials.<ref>{{Cite web|last1=Gibbs|first1=Samuel|last2=((Gibbs))|first2=Samuel|date=Feb 21, 2025|title=Samsung Galaxy S25 review: the smallest top-tier Android left|url=https://www.theguardian.com/technology/2025/feb/21/samsung-galaxy-s25-review-smallest-top-tier-android-ai|work=theguardian.com}}</ref>
+===S Pen controversy===
+With the release of the S25 Ultra, Samsung opted to remove the [[Bluetooth]] functionality in its trademark [[S Pen]], a feature added to the stylus with the [[Samsung Galaxy Note 9|Galaxy Note 9]] in 2018. Samsung sought to remove the [[Bluetooth]] features between the phone and the pen as a cost-saving measure, claiming they were used by less than 1% of Galaxy users.<ref>{{Cite web|last=Anastasov|first=Aleksandar|date=2025-01-29|title=Samsung fans are so frustrated with the S Pen downgrade that they've started a petition|url=https://www.phonearena.com/news/samsung-fans-frustrated-s-pen-downgrade-petition_id167103|access-date=2025-02-01|website=PhoneArena|language=en-US|archive-date=2025-01-29|archive-url=https://web.archive.org/web/20250129170525/https://www.phonearena.com/news/samsung-fans-frustrated-s-pen-downgrade-petition_id167103|url-status=live}}</ref> Among the functions lost in are remote camera control, air actions, and several in-app features for programs such as [[PowerPoint]] or the native Gallery app.<ref>{{Cite web|title=The Galaxy S25 Ultra S Pen is losing its Bluetooth superpowers - and Samsung won't fix it|url=https://www.zdnet.com/article/the-galaxy-s25-ultra-s-pen-is-losing-its-bluetooth-superpowers-and-samsung-wont-fix-it/|access-date=2025-02-01|website=ZDNET|language=en|archive-date=2025-01-29|archive-url=https://web.archive.org/web/20250129063749/https://www.zdnet.com/article/the-galaxy-s25-ultra-s-pen-is-losing-its-bluetooth-superpowers-and-samsung-wont-fix-it/|url-status=live}}</ref>
+
+== Issues ==
+Many S25 Ultra users had experienced battery drain and overheating after installing the July 2026 security update.<ref name=":10">{{Cite web |last=Schoon |first=Ben |date=2026-07-30 |title=Samsung Galaxy owners report battery drain, overheating with latest updates |url=https://9to5google.com/2026/07/30/samsung-galaxy-battery-drain-july-update-issues/ |access-date=2026-07-30 |website=9to5Google |language=en-US}}</ref> Users had traced the issue over to [[WhatsApp]] where the backup process would get stuck during the installation of the update.<ref name=":10" />
+
+==See also==
+*[[Samsung Galaxy]]
+*[[List of longest smartphone telephoto lenses]]
+*[[Comparison of Samsung Galaxy S smartphones]]
+==References==
+{{Reflist}}
+==External links==
+{{commons category|Samsung Galaxy S25}}
+*[https://www.samsung.com/us/smartphones/galaxy-s25/ Galaxy S25 & S25+] – official website
+*[https://www.samsung.com/us/smartphones/galaxy-s25-edge/ Galaxy S25 Edge] – official website
+*[https://www.samsung.com/us/smartphones/galaxy-s25-ultra/ Galaxy S25 Ultra] – official website
+*[https://www.samsung.com/us/smartphones/galaxy-s25-fe/ Galaxy S25 FE] – official website
+{{S-start}}
+{{S-bef| before = [[Samsung Galaxy S24]]}}
+{{S-ttl| title = Samsung Galaxy S25| years = 2025}}
+{{S-aft| after = [[Samsung Galaxy S26]]}}
+{{S-end}}
+{{Samsung Galaxy S|smartphones=yes|tablets=yes}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Discontinued Samsung Galaxy smartphones|S25]]
+[[Category:Samsung Galaxy S series|S25]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Mobile phones with 8K video recording]]

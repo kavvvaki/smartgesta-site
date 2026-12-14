@@ -1,0 +1,138 @@
+{{short description|2019 mid-range Android smartphone from Samsung}}
+{{distinguish|Samsung Galaxy M51}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A51<br>Samsung Galaxy A51 5G
+| codename = 
+| logo = Galaxy A51 Logo.svg
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = [[File:Samsung Galaxy A51 front.png|200px]]
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| series = [[Samsung Galaxy A series|Galaxy A]]
+| model_number = '''International models:'''<br>SM-A515x (4G)<br>SM-A516x (5G)<br>(last letter varies by carrier and international models)<br>'''Japanese models:'''<br>SCG07 ([[au (mobile phone company)|au]], 5G)<br>SC-54A ([[NTT Docomo]], 5G)
+| networks = [[2G]] / [[3G]] / [[4G]] / [[5G]]
+| released = '''4G:''' {{Start date and age|2019|12|16}}
+| available = '''4G:''' {{Start date and age|2019|12|16}}<br>'''5G:''' {{Start date and age|2020|04|29}}<br>'''5G UW:''' {{Start date and age|2020|08|14}}
+| discontinued = {{End date and age|2021|04|09}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A50]]
+| successor = [[Samsung Galaxy A52]]
+| related = [[Samsung Galaxy A31]]<br>[[Samsung Galaxy A71]]
+| type = [[Phablet]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''4G:'''<br>{{convert|158.5|mm|in|abbr=on}} H<br>{{convert|73.6|mm|in|abbr=on}} W<br>{{convert|7.9|mm|in|abbr=on}} D<br> '''5G:'''<br>{{convert|158.9|mm|in|abbr=on}} H<br>{{convert|73.6|mm|in|abbr=on}} W<br>{{convert|8.7|mm|in|abbr=on}} D<br> '''5G UW:'''<br>{{convert|158.8|mm|in|abbr=on}} H<br>{{convert|73.4|mm|in|abbr=on}} W<br>{{convert|8.6|mm|in|abbr=on}} D
+| weight = '''4G:''' {{convert|172|g|oz|abbr=on}}<br>'''5G:''' {{convert|187|g|oz|abbr=on}}<br>'''5G UW:''' {{convert|188.8|g|oz|abbr=on}}
+| os = '''Original''': [[Android 10]] with [[One UI|One UI 2.0]]<br>'''Current''': [[Android 13]] with [[One UI|One UI 5.1]]
+| soc = '''4G:''' [[Exynos]] 9611<br>'''5G (International):''' Exynos 980<br>'''5G (Japan)/5G UW:''' [[Qualcomm Snapdragon]] 765G
+| cpu = [[Octa-core]]<br>'''4G:''' 4x2.3 GHz [[ARM Cortex-A73|Cortex-A73]] & 4x1.7 GHz [[ARM Cortex-A53|Cortex-A53]]<br>'''5G (International):''' 2x2.2 GHz [[ARM Cortex-A77|Cortex-A77]] & 6x1.8 GHz [[ARM Cortex-A55|Cortex-A55]]<br>'''5G (Japan)/5G UW:''' 1x2.4 GHz [[Kryo]] 475 Prime & 1x2.2 GHz Kryo 475 Gold & 6x1.8 GHz Kryo 475 Silver
+| gpu = '''4G:''' [[Mali (GPU)|Mali]]-G72 MP3<br>'''5G (International):''' Mali-G76 MP5<br>'''5G (Japan)/5G UW:''' [[Adreno]] 620
+| modem = 
+| memory = '''4G:''' 4, 6, or 8 GB [[Random access memory|RAM]]<br>'''5G:''' 6 or 8 GB RAM
+| storage = '''4G:''' 64, 128, or 256<ref>{{Cite web|date=2020-11-06|title=Samsung Galaxy A51 now available with 256GB storage|url=https://www.soyacincau.com/2020/11/06/samsung-galaxy-a51-256gb-malaysia-available-spec-price/|access-date=2020-12-06|website=SoyaCincau.com|language=en-GB}}</ref> GB<br>'''5G:''' 128 GB
+| memory_card = [[microSDXC]]<br>'''4G:''' Expandable up to 512 GB<br>'''5G:''' Expandable up to 1 TB
+| battery = [[Lithium polymer battery|Lithium polymer]] (non-removable)<br>'''4G:''' 4000 [[mAh]]<br>'''5G:''' 4500 mAh
+| charging = 15W Fast Charging
+| input = [[USB Type-C]]
+| display = {{convert|6.5|in|cm|abbr=on}} [[Super AMOLED]] FHD+ 1080 x 2400 pixels, 20:9 ratio (~405 ppi density)
+| external_display = 
+| rear_camera = {{ubl
+ |48 [[Megapixel|MP]], f/2.0, 26mm (wide), 1/2.0", 0.8μm, [[Phase detection autofocus|PDAF]]
+ |12 [[Megapixel|MP]], f/2.2, 123° (ultrawide)
+ |5 [[Megapixel|MP]], f/2.4, (macro)
+ |5 [[Megapixel|MP]], f/2.4, (depth)
+ |LED flash, panorama, HDR<br>[[4K resolution|4K]]@30fps, [[1080p]]@30/120fps; gyro-EIS
+}}
+| front_camera = 32 [[Megapixel|MP]], f/2.2, 26mm (wide), 1/2.74", 0.8μm<br>HDR, [[4K resolution|4K]]@30fps, [[1080p]]@30fps
+| sound = Loudspeaker, 3.5 mm auxiliary (headphone jack)
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11]] [[IEEE 802.11a-1999|a]]/[[IEEE 802.11b-1999|b]]/[[IEEE 802.11g-2003|g]]/[[IEEE 802.11n-2009|n]]/[[IEEE 802.11ac|ac]], [[dual-band]], [[Wi-Fi Direct]], [[Wi-Fi hotspot]], [[Bluetooth]] 5.0<br>[[FeliCa]] (Japanese models only)
+| other = Optical [[Fingerprint scanner|fingerprint sensor]] (in display), [[accelerometer]], [[Gyroscope|gyro]], [[Distance|proximity]], [[compass]]
+| sar = 0.80 W/kg (head)<br>0.67 W/kg (body)
+| hac = 
+| website = {{URL|https://www.samsung.com/in/smartphones/galaxy-a51-a515fz-6gb/SM-A515FZKWINS/|Galaxy A51}}
+| references = <ref name=gsm>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_a51-9963.php|title=Samsung Galaxy A51|website=GSMArena}}</ref><ref>{{Cite web|url=https://news.samsung.com/global/samsung-announces-new-galaxy-a71-and-galaxy-a51|title=Samsung Announces New Galaxy A71 and Galaxy A51|website=news.samsung.com|language=en|access-date=2020-02-24}}</ref><ref>{{Cite web|url=http://www.samsungmobilepress.com/mediaresources/galaxy_a51/techspecs|title=Galaxy A51|website=Samsung Mobile Press {{!}} Samsung Mobile press Official website|language=en|access-date=2020-02-25}}</ref>
+}}
+The '''Samsung Galaxy A51''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured, developed and marketed by [[Samsung Electronics]] as part of its [[Samsung Galaxy A series|Galaxy A series]]. It was announced on December 12, 2019, and released on December 16, 2019.<ref>{{Cite web |last=Sagar |date=2019-12-12 |title=Samsung Galaxy A51 and Galaxy A71 announced: Infinity-O displays and L-shaped quad cameras |url=https://www.gsmarena.com/samsung_galaxy_a51_galaxy_a71_specs_price-news-40543.php |access-date=2026-01-27 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web|url=https://www.techradar.com/reviews/samsung-galaxy-a51|title=Hands on: Samsung Galaxy A51 review|last=McCann|first=John|website=TechRadar|language=en|access-date=2020-02-24}}</ref>
+
+Like the [[Samsung Galaxy A71|Galaxy A71]], it also had two 5G versions: '''with [[Ultra-wideband|UW]]''' and '''without UW'''. The latter was announced in April 2020,<ref>{{Cite web|url=https://www.digitaltrends.com/mobile/samsung-galaxy-a-series-2020-us-availability/|title=Samsung's Galaxy A71 and A51 pack 5G, starting at just $500|last=de Looper|first=Christian|date=8 April 2020|work=[[Digital Trends]]|access-date=8 April 2020}}</ref> while the former was announced and released in August 2020.<ref>{{Cite web |date=13 August 2020 |title=Samsung's most affordable 5G phone, the Galaxy A51, is now available on Verizon |url=https://www.theverge.com/2020/8/13/21368177/samsung-galazy-a51-5g-uw-cheap-5g-phone-verizon |access-date=13 August 2020 |work=[[The Verge]]}}</ref>
+
+==Specifications==
+
+===Design===
+[[File:Samsung-Galaxy-A51.jpg|thumb|Backside of a Galaxy A51 in Prism Crush Blue]]
+Similar to the [[Samsung Galaxy A71|Galaxy A71]], it features a plastic back and plastic frame for the LTE variant, while the 5G variants feature an aluminum frame and a plastic back.<ref>{{Cite web|date=2020-06-22|title=A Splash of Color and Samsung Premium Care Come to Galaxy A51|url=https://news.samsung.com/us/samsung-galaxy-a51-premium-care-prism-crush-white-blue-new-color/|access-date=2020-10-27|website=Samsung US Newsroom|language=en-US}}</ref> The back pattern varies by variant: the LTE model features a prism crystal pattern,<ref name=":0">{{Cite web |date=2020-01-31 |title=Samsung Galaxy A51 review |url=https://www.gsmarena.com/samsung_galaxy_a51-review-2057.php |access-date=2026-01-28 |website=GSMArena.com |language=en-US}}</ref> the 5G non-UW model has a two-tone design,<ref name=":1">{{Cite web |date=2020-07-03 |title=Samsung Galaxy A51 5G review |url=https://www.gsmarena.com/samsung_galaxy_a51_5g-review-2128.php |access-date=2026-01-28 |website=GSMArena.com |language=en-US}}</ref> and the 5G UW model having a brick-styled pattern.<ref name=":2">{{Cite web |last=Allison |first=Michael |date=2020-08-14 |title=Samsung Galaxy A51 5G UW is now available from Verizon for $550 |url=https://www.androidcentral.com/samsung-brings-galaxy-a51-5g-us-499 |access-date=2026-01-28 |website=Android Central |language=en}}</ref>
+{| class="wikitable"
+!Galaxy A51 LTE
+!Galaxy A51 5G
+!Galaxy A51 5G UW
+|-
+|{{ubl|{{Color icon|#161824|}} Prism Crush Black|{{Color icon|#edeeec|}} Prism Crush White|{{Color icon|#e27386|}} Prism Crush Pink|{{Color icon|#46c3df|}} Prism Crush Blue}}
+|{{ubl|{{Color icon|#161824|}} Prism Cube Black|{{Color icon|#edeeec|}} Prism Cube White|{{Color icon|#e27386|}} Prism Cube Pink|}}
+|{{ubl|{{Color icon|#254576|}} Prism Bricks Blue|||}}
+|}
+
+===Hardware===
+
+==== Display ====
+All variants of the Galaxy A51 have a 6.5&nbsp;in [[Super AMOLED]] Infinity O display with an FHD+ 1080&nbsp;×&nbsp;2400 pixel resolution, a 20:9 aspect ratio, and a pixel density of ~405&nbsp;PPI.<ref>{{Cite web |last=Ismail |first=Adam |date=2020-05-07 |title=Samsung Galaxy A51 review |url=https://www.tomsguide.com/reviews/samsung-galaxy-a51 |access-date=2024-06-12 |website=Tom's Guide |language=en}}</ref> The front glass is constructed of [[Corning Gorilla Glass]] 3.<ref>{{Cite web|url=https://www.gizmochina.com/product/samsung-galaxy-a51/|title=Samsung Galaxy A51 - Full Specification, price, review, compare|last=Khan|first=Sana|website=Gizmochina|language=en-US|access-date=2020-02-24}}</ref>
+
+====Cameras====
+All variants have a quad camera setup arranged in an "L" shape located in the corner with a rectangular protrusion. The array consists of a 48&nbsp;MP wide angle camera, a 12&nbsp;MP ultrawide camera, a 5&nbsp;MP macro camera, and a 5&nbsp;MP depth sensor. It also has a single 32&nbsp;MP front facing camera, which sits in a small punch hole on the front of the screen.<ref name=":0" /><ref name=":1" />
+
+Both the front and rear facing cameras can record video up to 4K@30&nbsp;fps, as well as 1080p@30/120&nbsp;fps.
+
+====Processor and memory====
+The LTE variant is powered by the Samsung [[Exynos]] 9611 octa-core SoC,<ref name=":0" /> the 5G non-UW variant is powered by the Samsung Exynos 980 SoC,<ref name=":1" /> and the 5G UW variant is powered by the [[Qualcomm Snapdragon]] 765G SoC.<ref name=":2" />
+
+RAM options vary from 4 GB to 8 GB for the LTE variant and 6 GB or 8 GB for the 5G variants. Storage options for the LTE variant are available in either 64 or 128 GB, while the 5G variants are only available in 128 GB. Storage can be expanded with a [[microSD]] card up to 512&nbsp;GB.
+
+==== Battery ====
+It comes with a non-removable 4000&nbsp;mAh (for the LTE variant) or 4500&nbsp;mAh (for the 5G variants) lithium polymer battery and 15W Fast Charging.
+
+===Software===
+All variants of the Galaxy A51 originally came with [[Android 10]] and [[One UI#History|One UI 2.0]]. On 18 August 2020, Samsung announced that all variants of the Galaxy A51 would be supported for three generations of Android software updates, and 4 years of security updates. It also became one of the first Galaxy A series device (alongside [[Samsung Galaxy A71|Galaxy A71]] and [[Samsung Galaxy A90 5G|Galaxy A90 5G]]) to have longer software support.<ref>{{Cite web|title=Samsung Raises the Bar for Mobile Experience Innovation Committing to Three Generations of Android OS Upgrades|url=https://news.samsung.com/global/samsung-raises-the-bar-for-mobile-experience-innovation-committing-to-three-generations-of-android-os-upgrades|date=5 December 2020|access-date=18 February 2021|website=Samsung Newsroom (Global)|language=en}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="3" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+|-
+|'''A51 LTE'''
+| rowspan="3" |[[Android 10]]<br><small>(One UI 2.0)</small>
+|[[Android 11]]<br><small>(One UI 3.0)</small><br><small>''February 2021''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2021-02-04 |title=Samsung starts rolling out Android 11 with One UI 3.0 to Galaxy A51 |url=https://www.sammobile.com/news/galaxy-a51-android-11-one-ui-3-rolling-out/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 3.1)</small><br><small>''March 2021''</small><ref name="Matei">{{Cite web |last=Matei |first=Mihai |date=2021-03-29 |title=Samsung is now rolling out the One UI 3.1 update for the Galaxy A51 |url=https://www.sammobile.com/news/samsung-is-rolling-out-one-ui-3-1-update-for-galaxy-a51/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref>
+| rowspan="3" |[[Android 12]]<br><small>(One UI 4.1)</small><br><small>''March 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-03-28 |title=The Galaxy A51 Android 12 update is here! |url=https://www.sammobile.com/news/galaxy-a51-android-12-update-is-here/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2022-12-05 |title=Galaxy A51 is getting Android 13 and One UI 5.0 update in Europe |url=https://www.sammobile.com/news/galaxy-a51-android-13-one-ui-5-0-update-europe/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref>
+| rowspan="3" |February 2024<ref>{{Cite news |last=Schoon |first=Ben |date=2024-02-07 |title=Samsung ends software updates for Galaxy A51, Tab S6, and more |url=https://9to5google.com/2024/02/07/samsung-software-updates-galaxy-a51-ended/ |archive-url=https://web.archive.org/web/20250723191258/https://9to5google.com/2024/02/07/samsung-software-updates-galaxy-a51-ended/ |archive-date=2025-07-23 |access-date=2026-01-28 |work=9to5Google |language=en-US |url-status=live }}</ref>
+|-
+|'''A51 5G'''
+| rowspan="2" |Android 11<br><small>(One UI 3.0)</small><br><small>''February 2021''</small><ref>{{Cite web |last=Russell |first=Brandon |date=2021-02-08 |title=Samsung brings Android 11 to its Galaxy A51 5G, Galaxy A71 5G, and Galaxy M30s |url=https://www.xda-developers.com/samsung-android-11-galaxy-a51-5g-galaxy-a71-5g-galaxy-m30s/ |access-date=2026-01-28 |website=XDA |language=en}}</ref><br><small>(One UI 3.1)</small><br><small>''March 2021''</small><ref name="Matei"/>
+| rowspan="2" |Android 13<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-12 |title=Galaxy A51 5G gets Android 13 (One UI 5.0) update with December 2022 security patch |url=https://www.sammobile.com/news/galaxy-a51-5g-android-13-one-ui-5-0-update-released-december-2022-security-patch/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''March 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-03-08 |title=Galaxy A51 5G gets its last major software update (One UI 5.1) |url=https://www.sammobile.com/news/galaxy-a51-5g-one-ui-5-1-update-released/ |access-date=2026-01-28 |website=SamMobile |language=en-US}}</ref>
+|-
+|'''A51 5G UW'''
+|}
+
+== Reception ==
+''[[TechRadar]]'' praised the Galaxy A51 for its OLED screen and the presence of a headphone jack, but criticized its relatively poor performance and unreliable fingerprint sensor.<ref>{{Cite web |last=Williams |first=Andrew |date=2021-05-12 |title=Samsung Galaxy A51 |url=https://www.techradar.com/reviews/samsung-galaxy-a51-review |access-date=2026-11-09 |website=TechRadar |language=en}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+{{Commonscat}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2019]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|A51]]
+[[Category:Samsung Galaxy A series|A51]]

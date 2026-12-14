@@ -1,0 +1,346 @@
+{{Short description|2022 flagship smartphones by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy S22 series
+| logo = [[File:Samsung Galaxy S22 logo.svg|frameless|class=skin-invert]]
+| image = SamsungGalaxyS22Series.png
+| alt = 
+| caption = S22, S22+ and S22 Ultra
+| brand = [[Samsung]]
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| series = [[Samsung Galaxy S series|Galaxy S]]
+| networks = [[2G]], [[3G]], [[4G]], [[5G]]
+| released = {{Start date and age|2022|02|09}}
+| available = {{Start date and age|2022|02|25}}
+| discontinued = {{End date and age|2023|02|01}}
+| predecessor = [[Samsung Galaxy S21]]<br>[[Samsung Galaxy Note 20]] (for S22 Ultra)
+| successor = [[Samsung Galaxy S23]]
+| related = [[Samsung Galaxy Z Fold 4]]<br>[[Samsung Galaxy Z Flip 4]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''S22''': {{convert|146xx70.6xx7.6|mm|in|abbr=on}}<br>'''S22+''': {{convert|157.4xx75.8xx7.6|mm|in|abbr=on}}<br>'''S22 Ultra''': {{convert|163.3xx77.9xx8.9|mm|in|abbr=on}}
+| weight = '''S22''': {{convert|167|g|oz|abbr=on}}<br>'''S22+''': {{convert|195|g|oz|abbr=on}}<br>'''S22 Ultra''': {{convert|228|g|oz|abbr=on}}
+| os = '''Original: '''[[Android 12]] with [[One UI#One UI 4|One UI 4.1]]<br>'''Current: '''[[Android 16]] with [[One UI#One UI 8|One UI 8]]
+| soc = '''Europe''': [[Exynos|Samsung Exynos]] [[Exynos#Exynos 2000 series|2200]]<br>'''Global''': [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8/8+_Gen 1_(2022)|8 Gen 1]]
+| cpu = '''Exynos''': Octa-core, (1×2.80&nbsp;GHz [[ARM Cortex-X2|Cortex-X2]] & 3×2.50&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] & 4×1.80&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]])<br>'''Snapdragon''': Octa-core, (1×3.00&nbsp;GHz Cortex-X2 & 3×2.40&nbsp;GHz Cortex-A710 & 4×1.70&nbsp;GHz Cortex-A510)
+| gpu = '''Exynos''': Xclipse 920 (based on [[AMD RDNA 2]])<br>'''Snapdragon''': [[Adreno]] 730
+| memory = '''S22 and S22+''': 8&nbsp;GB [[Random-access memory|RAM]]<br>'''S22 Ultra''': 8 or 12 GB RAM
+| storage = [[Universal Flash Storage|UFS]] 3.1<br>'''S22/S22+''': 128 or 256 GB<br>'''S22 Ultra''': 128, 256, 512 GB or 1 TB
+| memory_card = None
+| sim = [[nanoSIM]], [[eSIM]]<br>Single SIM or Hybrid Dual SIM in dual stand-by
+| battery = '''S22''': 3700 mAh<br>'''S22+''': 4500 mAh<br>'''S22 Ultra''': 5000 mAh
+| charging = USB PD:<br>'''S22''': 25 W (PPS), 15W (non-PPS)<br>'''S22+ and S22 Ultra''': 45W (PPS), 15W (non-PPS)<br>All models: 15W wireless
+| input = {{plainlist|
+*[[S Pen]] (S22 Ultra)
+*[[Accelerometer]]
+*[[Barometer]]
+*[[Fingerprint scanner]] (under display, ultrasonic)
+*[[Pressure sensor]]
+*[[Magnetometer]]
+*[[Gyroscope]]
+*[[Hall sensor]]
+*[[Proximity sensor]]
+*[[RGB color model|RGB]] light sensor
+*Dual band [[Satellite navigation|GNSS]] ([[GPS]]/[[GLONASS]]/[[BeiDou Navigation Satellite System|BeiDou]]/[[Galileo (satellite navigation)|Galileo]]) (single band on Exynos)
+}}
+| display = {{ubl|Dynamic [[AMOLED]] 2X Infinity-O capacitive touchscreen, [[HDR10+]], 1 billion colours, 1750 nits (peak), [[PenTile matrix family#PenTile RGBG|Diamond PenTile]]
+|'''S22''': {{convert|6.1|in|mm|abbr=on}} {{resx|2340|1080}} (425 ppi), 19.5:9 [[Display aspect ratio|aspect ratio]], 120&nbsp;Hz [[refresh rate]]
+|'''S22+''': {{convert|6.6|in|mm|abbr=on}} {{resx|2340|1080}} (393 ppi), 19.5:9 aspect ratio, 120 Hz
+|'''S22 Ultra''': {{convert|6.8|in|mm|abbr=on}} {{resx|3088|1440}} (500 ppi), 19.3:9 aspect ratio, 120&nbsp;Hz LTPO}}
+| rear_camera = {{ubl|'''S22 and S22+''': 50 MP, f/1.8, 24&nbsp;mm (wide), 1/1.56", 1.0µm, Dual Pixel PDAF, OIS<br>10 MP, f/2.4, 70&nbsp;mm (telephoto), 1/3.94", 1.0µm, PDAF, OIS, 3x optical zoom<br>12 MP, f/2.2, 13&nbsp;mm, 120˚ (ultrawide), 1/2.55" 1.4µm, Super Steady video|'''S22 Ultra:''' 108 MP, f/1.8, 24&nbsp;mm (wide), 1/1.33", 0.8µm, PDAF, Laser AF, OIS<br>10 MP, f/4.9, 230&nbsp;mm (telephoto), 1/3.52", 1.12µm, dual pixel PDAF, OIS, 10x optical zoom<br>10 MP, f/2.4, 70&nbsp;mm (telephoto), 1/3.52", 1.12µm, dual pixel PDAF, OIS, 3x optical zoom<br>12 MP, f/2.2, 13&nbsp;mm, 120˚ (ultrawide), 1/2.55", 1.4µm, dual pixel PDAF, Super Steady video}}
+| front_camera = {{ubl|'''S22 and S22+''': 10 [[Megapixel|MP]], [[f-number|f]]/2.2, 26&nbsp;mm (wide),  1/3.24", 1.22µm, [[Autofocus#Phase detection|Dual Pixel PDAF]]|'''S22 Ultra''': 40 MP, f/2.2, 26&nbsp;mm (wide), 1/2.8", 0.7µm, PDAF}}
+| sound = [[Dolby Atmos]] stereo speakers tuned by [[AKG (company)|AKG]]
+| connectivity = [[USB-C]] 3.2<br>[[Wi-Fi 6|Wi-Fi 802.11 a/b/g/n/ac/6(6e: S22+ and S22 Ultra)]], dual-band (S22)/tri-band (S22+ and S22 Ultra), Wi-Fi Direct, hotspot<br>[[Bluetooth#Bluetooth 5.2|Bluetooth 5.2]], A2DP, LE
+| water_resistance = [[IP code|IP68]] water and dust resistance, up to 1.5{{nbsp}}m for 30 minutes
+| website = {{ubl
+|[https://www.samsung.com/global/galaxy/galaxy-s22/ Galaxy S22 & S22+]
+|[https://www.samsung.com/global/galaxy/galaxy-s22-ultra/ Galaxy S22 Ultra]
+}}
+| references = <ref>{{Cite web|title=Models {{!}} Compare Galaxy S22 & S22+ vs S22 Ultra {{!}} Samsung US|url=https://www.samsung.com/us/smartphones/galaxy-s22-ultra/models/|access-date=2022-02-09|website=Samsung Electronics America|language=en-US|archive-date=2022-05-10|archive-url=https://web.archive.org/web/20220510083858/https://www.samsung.com/us/smartphones/galaxy-s22-ultra/models/|url-status=live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s22_5g-11253.php|title=Samsung Galaxy S22|date=|website=|author=GSMArena|publisher=|access-date=|quote=|archive-date=2022-04-26|archive-url=https://web.archive.org/web/20220426172808/https://www.gsmarena.com/samsung_galaxy_s22_5g-11253.php|url-status=live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s22+_5g-11252.php|title=Samsung Galaxy S22+|author=GSMArena|date=|website=|publisher=|access-date=|quote=|archive-date=2022-04-26|archive-url=https://web.archive.org/web/20220426172738/https://www.gsmarena.com/samsung_galaxy_s22+_5g-11252.php|url-status=live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s22_ultra_5g-11251.php|title=Samsung Galaxy S22 Ultra|author=GSMArena|date=|website=|publisher=|access-date=|quote=|archive-date=2022-05-10|archive-url=https://web.archive.org/web/20220510144005/https://www.gsmarena.com/samsung_galaxy_s22_ultra_5g-11251.php|url-status=live}}</ref>
+}}
+
+The '''Samsung Galaxy S22''' is a series of high-end [[Android (operating system)|Android]]-based [[smartphone]]s developed, manufactured, and marketed by [[Samsung Electronics]] as part of its flagship [[Samsung Galaxy S series|Galaxy S series]]. The S22 series were unveiled at [[Samsung]]'s [[Galaxy Unpacked]] event (alongside the [[Samsung Galaxy Tab S8|Galaxy Tab S8 series]]) on February 9, 2022, and were released on February 25, 2022.<ref name="sohn-2022">{{Cite news |last=Sohn |first=Jiyoung |date=2022-02-09 |title=Samsung Unveils New Galaxy S22 Smartphones and Keeps Old Prices |url=https://www.wsj.com/articles/samsung-unveils-new-galaxy-s22-smartphones-and-keeps-old-prices-11644418801 |url-access=subscription |url-status=live |archive-url=https://web.archive.org/web/20220428151411/https://www.wsj.com/articles/samsung-unveils-new-galaxy-s22-smartphones-and-keeps-old-prices-11644418801 |archive-date=2022-04-28 |access-date=2022-02-09 |work=Wall Street Journal |language=en-US |issn=0099-9660}}</ref>
+
+The S22 Ultra serves as the official successor to the [[Samsung Galaxy Note 20|Galaxy Note 20]] and the [[Samsung Galaxy Note|Note line-up]], housing an integrated S-Pen.<ref>{{Cite web |last=Alderson |first=Alex |date=2022-03-01 |title=Samsung confirms the end of the Galaxy Note series at MWC 2022 |url=https://www.notebookcheck.net/Samsung-confirms-the-end-of-the-Galaxy-Note-series-at-MWC-2022.605243.0.html |url-status=live |archive-url=https://web.archive.org/web/20241014111115/https://www.notebookcheck.net/Samsung-confirms-the-end-of-the-Galaxy-Note-series-at-MWC-2022.605243.0.html |archive-date=2024-10-14 |access-date=2025-10-22 |website=Notebookcheck |language=en}}</ref>
+
+They collectively serve as the successor to the [[Samsung Galaxy S21]] series, except the S21 FE. This series marks the first time to not have a FE model since the release of the [[Samsung Galaxy S20 FE|Galaxy S20 FE]].<ref>{{Cite web |last=Farooqui |first=Adnan |date=2022-09-02 |title=Galaxy S22 FE cancellation leaves a gap that's difficult for Samsung to fill |url=https://www.sammobile.com/opinion/galaxy-s22-fe-cancellation-leaves-gap-difficult-for-samsung-to-fill/ |access-date=2025-10-23 |website=SamMobile |language=en-US}}</ref> The Galaxy S22 series were succeeded by the [[Samsung Galaxy S23|Galaxy S23 series]], which was announced on February 1, 2023.<ref>{{Cite web |date=2023-02-17 |title=Samsung Announces Global Launch of the Galaxy S23 Series |url=https://news.samsung.com/global/samsung-announces-global-launch-of-the-galaxy-s23-series |access-date=2026-07-12 |website=Samsung Newsroom (Global)}}</ref>
+
+== History ==
+{{Redirect|Samsung Galaxy Note 21|the line of Galaxy Note smartphones as a whole|Samsung Galaxy Note}}Before its official announcement, there were rumors the Samsung was considering cancelling the Galaxy Note series due to chip shortages.<ref>{{Cite news |title=Samsung Warns of Severe Chip Crunch While Delaying Key Phone |url=https://www.bloomberg.com/news/articles/2021-03-17/samsung-warns-of-serious-imbalance-in-the-chips-industry?srnd=premium-canada |archive-url=https://web.archive.org/web/20210319124817/https://www.bloomberg.com/news/articles/2021-03-17/samsung-warns-of-serious-imbalance-in-the-chips-industry?srnd=premium-canada |archive-date=2021-03-19 |access-date=2026-06-22 |work=Bloomberg.com |language=en}}</ref><ref>{{Cite web |last=Lamont |first=Jonathan |date=2021-03-17 |title=Samsung might not launch a Galaxy Note this year due to chip shortages |url=https://mobilesyrup.com/2021/03/17/samsung-no-galaxy-note-chip-shortages/ |access-date=2026-06-22 |website=MobileSyrup |language=en}}</ref> However, Samsung confirmed in July 2021 that there won’t be a Samsung Galaxy Note 21, and suggesting that Samsung is planning to expand "beloved Note features" to more Galaxy devices.<ref>{{Cite web |last=Lamont |first=Jonathan |date=2021-07-27 |title=Samsung confirms there won't be a Galaxy Note 21 this year |url=https://mobilesyrup.com/2021/07/27/samsung-confirms-no-galaxy-note-21/ |access-date=2026-06-22 |website=MobileSyrup |language=en}}</ref><ref>{{Cite news |last=Schoon |first=Ben |date=2021-07-26 |title=The Galaxy Note 21 is officially not coming this year, Samsung confirms |url=https://9to5google.com/2021/07/26/galaxy-note-21-not-coming-confirmed/ |archive-url=https://web.archive.org/web/20230207195141/https://9to5google.com/2021/07/26/galaxy-note-21-not-coming-confirmed/ |archive-date=2023-02-07 |access-date=2026-06-22 |work=9to5Google |language=en-US}}</ref><ref>{{cite news |last=Swider |first=Matt |date=26 July 2021 |title=Samsung Galaxy Note 21 is being replaced by the Galaxy Z Fold 3, exec confirms |url=https://www.techradar.com/news/samsung-confirms-skipping-galaxy-note-21-but-teases-galaxy-z-fold-3-and-flip-3 |url-status=live |archive-url=https://web.archive.org/web/20230328034445/https://www.techradar.com/news/samsung-confirms-skipping-galaxy-note-21-but-teases-galaxy-z-fold-3-and-flip-3 |archive-date=28 March 2023 |access-date=12 August 2021 |website=[[TechRadar]]}}</ref>
+
+In September 2021, renders were shown involving the built-in S Pen on the Galaxy S22 Ultra.<ref>{{Cite web |last=Schoon |first=Ben |date=2021-09-24 |title=First credible Galaxy S22 Ultra leak shows off its Note-inspired design, S Pen silo |url=https://9to5google.com/2021/09/24/galaxy-s22-ultra-note-design/ |archive-url=https://web.archive.org/web/20230331190047/https://9to5google.com/2021/09/24/galaxy-s22-ultra-note-design/ |archive-date=2023-03-31 |access-date=2026-07-15 |work=9to5Google |language=en-US}}</ref> The Galaxy S22's existence was first revealed in a picture showing a working Galaxy S22 Ultra, with its [[S Pen]] ahead of its unveiling.<ref name="alderson-2021">{{Cite web |last=Alderson |first=Alex |date=2021-11-05 |title=Samsung Galaxy S22 Ultra arrives months ahead of schedule in leaked hands-on photos displaying a blend of Galaxy S and Galaxy Note designs |url=https://www.notebookcheck.net/Samsung-Galaxy-S22-Ultra-arrives-months-ahead-of-schedule-in-leaked-hands-on-photos-displaying-a-blend-of-Galaxy-S-and-Galaxy-Note-designs.577555.0.html |access-date=2026-06-22 |website=Notebookcheck |language=en}}</ref><ref>{{Cite news |last=Bradshaw |first=Kyle |date=2021-11-05 |title=Alleged real-life Galaxy S22 Ultra images leak, showing same design as renders, S Pen slot |url=https://9to5google.com/2021/11/05/galaxy-s22-ultra-images-leak-design-s-pen-slot/ |archive-url=https://web.archive.org/web/20230301121332/https://9to5google.com/2021/11/05/galaxy-s22-ultra-images-leak-design-s-pen-slot/ |archive-date=2023-03-01 |access-date=2026-06-22 |work=9to5Google |language=en-US}}</ref>
+
+The S22's images were leaked in December 2021, showing a Galaxy S22 Ultra with its S Pen.<ref>{{Cite web |last=Peckham |first=James |date=2021-12-22 |title=Leaked Samsung Galaxy S22 Ultra official image just showed the new phone's design |url=https://www.techradar.com/news/leaked-samsung-galaxy-s22-ultra-official-image-just-showed-the-new-phones-design |access-date=2026-06-22 |website=TechRadar |language=en}}</ref> The Galaxy Unpacked event was teased in January 2022, confirming the S22's new design and features.<ref>{{Cite news |last=Schoon |first=Ben |date=2022-01-20 |title=Samsung teases February event for 'Note-worthy' Galaxy S22 w/ better low-light camera |url=https://9to5google.com/2022/01/20/galaxy-s22-event-teaser-samsung/ |archive-url=https://web.archive.org/web/20230402032023/https://9to5google.com/2022/01/20/galaxy-s22-event-teaser-samsung/ |archive-date=2023-04-02 |access-date=2026-06-22 |work=9to5Google |language=en-US}}</ref><ref>{{Cite news |last=Schoon |first=Ben |date=2022-01-24 |title=Leaked teaser all but confirms February 9 event for Galaxy S22 [U] |url=https://9to5google.com/2022/01/24/galaxy-s22-launch-date-report/ |archive-url=https://web.archive.org/web/20251203070438/https://9to5google.com/2022/01/24/galaxy-s22-launch-date-report/ |archive-date=2025-12-03 |access-date=2026-06-22 |work=9to5Google |language=en-US}}</ref> A picture was posted showing the Galaxy S22 series poster in an [[AT&T]] store in February 2022, two days before the official launch.<ref>{{Cite news |last=Schoon |first=Ben |date=2022-02-07 |title=Samsung's Galaxy S22 keeps appearing ahead of official unveil this week; here are the latest leaks |url=https://9to5google.com/2022/02/07/galaxy-s22-leaks-samsung-price-cases/ |archive-url=https://web.archive.org/web/20250723173811/https://9to5google.com/2022/02/07/galaxy-s22-leaks-samsung-price-cases/ |archive-date=2025-07-23 |access-date=2026-06-22 |work=9to5Google |language=en-US}}</ref><ref>{{Cite web |last=Petrov |first=Daniel |date=2022-02-07 |title=Samsung tips the Galaxy S22 preorder credit as AT&T leaks the store displays |url=https://www.phonearena.com/news/Samsung-tips-the-Galaxy-S22-preorder-credit-as-AT-T-leaks-the-store-displays_id138302 |access-date=2026-06-22 |website=PhoneArena |language=en-US}}</ref>
+
+The Galaxy S22, S22+ and S22 Ultra were officially announced during [[Samsung]]'s [[Galaxy Unpacked]] event on February 9, 2022, The S22 Ultra features a [[S Pen]] like with the [[Samsung Galaxy Note|Galaxy Note series]].<ref>{{Cite web |date=2022-02-09 |title=Samsung Galaxy S22 Ultra offers the Ultimate and Most Premium S Series Experience Yet |url=https://news.samsung.com/us/samsung-galaxy-s22-ultra-offers-ultimate-most-premium-s-series-experience-yet |access-date=June 22, 2026 |website=Samsung Newsroom}}</ref>
+
+== Lineup ==
+
+=== Dimensions ===
+The S22 line consists of three devices: the Galaxy S22 (with a {{convert|6.1|in|0|adj=on}} screen), the Galaxy S22+ (which has similar hardware in a larger form factor, with a {{convert|6.6|in|0|adj=on}} screen, faster charging and a larger battery capacity), and the Galaxy S22 Ultra has a {{convert|6.8|in|0|adj=on}} screen and the largest battery capacity in the line-up, with a more advanced camera setup and a higher resolution display compared to the S22 and S22+. The latter device also embeds the [[S Pen]], a first in the [[Samsung Galaxy S series|Galaxy S series]] after the discontinuation of the [[Samsung Galaxy Note|Galaxy Note]].<ref>{{Cite web |last=Gartenberg |first=Chaim |date=2022-02-28 |title=Samsung officially kills off the Galaxy Note brand, but the stylus stays |url=https://www.theverge.com/2022/2/28/22954605/samsung-galaxy-note-brand-name-ended-s22-ultra-mwc-2022 |access-date=2025-10-23 |website=The Verge |language=en-US}}</ref>
+
+=== Performance ===
+The S22 line comprises three models with various hardware specifications. Except for some African and all European countries that use the [[Exynos#Exynos 2000 series|Exynos 2200]] (with a new GPU with AMD), all models outside these regions use the [[Qualcomm]] [[List of Qualcomm Snapdragon processors#Snapdragon 8/8+ Gen 1 (2022)|Snapdragon 8 Gen 1]].<ref>{{Cite web |last=Michail |date=2022-02-10 |title=Samsung Galaxy S22 series chipset breakdown by region |url=https://www.gsmarena.com/samsung_galaxy_s22_series_chipset_breakdown_by_region-news-53099.php |access-date=2026-07-12 |website=GSMArena.com |language=en-US}}</ref>
+
+== Design ==
+The Galaxy S22 series has a design similar to preceding S series phones, with an Infinity-O display containing a circular cutout in the top center for the front selfie camera. All three models now use Gorilla Glass Victus+ for the back panel, unlike the S21 series, which had plastic back (for the smaller S21 model).<ref>{{Cite web |last=Garrett |first=Alexandra |date=2022-02-22 |title=Samsung Galaxy S22 vs. S21: The Biggest Differences to Note |url=https://www.cnet.com/tech/mobile/samsung-galaxy-s22-vs-s21-the-biggest-differences-to-note/ |access-date=2025-10-23 |website=CNET |language=en |quote=The Galaxy S22 has a fresh new look that feels more premium and polished. All three new phones have a glass and metal frame that feels like an upgrade over last year's Galaxy S21.}}</ref> The rear camera array on the S22 and S22+ has a metallic surround, while the S22 Ultra has a separate lens protrusion for each camera element.
+
+{| class="wikitable"
+!
+! Galaxy S22 and S22+
+! Galaxy S22 Ultra
+|-
+! Base colors
+| {{ubl|
+{{Color icon|#e9e9e7|}} Phantom White
+|{{Color icon|#24211d|}} Phantom Black
+|{{Color icon|#587876|}} Green
+|{{Color icon|#e3d2cf|}} Pink Gold
+}}
+| {{ubl|
+{{Color icon|#e9e9e7|}} Phantom White
+|{{Color icon|#24211d|}} Phantom Black
+|{{Color icon|#587876|}} Green
+|{{Color icon|#654d57|}} Burgundy
+}}
+|-
+! Online exclusive colors
+| {{ubl|
+{{Color icon|#6d7073|}} Graphite
+|{{Color icon|#b8c9e1|}} Sky Blue
+|{{Color icon|#ece1bd|}} Cream
+|{{Color icon|#b4b5df|}} Violet
+}}
+| {{ubl|
+{{Color icon|#6d7073|}} Graphite with black frame
+|{{Color icon|#b8c9e1|}} Sky Blue with black frame
+|{{Color icon|#cc5853|}} Red with black frame
+}}
+|}
+
+== Features ==
+=== Hardware ===
+==== Display ====
+The S22 series feature "Dynamic [[AMOLED]] 2X" displays with [[HDR10+]] support and "dynamic tone mapping" technology. All models use a second-generation ultrasonic in-screen [[fingerprint sensor]].<ref>{{Cite web|title=Specs {{!}} Samsung Galaxy S22 5G vs S22+ 5G vs S22 Ultra 5G|url=https://www.samsung.com/global/galaxy/galaxy-s22-ultra/specs/|access-date=10 February 2022|website=The Official Samsung Galaxy Site|language=en|archive-date=10 February 2022|archive-url=https://web.archive.org/web/20220210102431/https://www.samsung.com/global/galaxy/galaxy-s22-ultra/specs/|url-status=live}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-02-09 |title=Galaxy S22 Ultra has the world's best variable refresh rate technology |url=https://www.sammobile.com/news/galaxy-s22-ultra-world-best-variable-refresh-rate-tech/ |access-date=2026-07-12 |website=SamMobile |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center"
+!Spec
+!Galaxy S22
+!Galaxy S22+
+!Galaxy S22 Ultra
+|-
+!Display size
+|{{convert|6.1|in|0|abbr=on}}
+|{{convert|6.6|in|0|abbr=on}}
+|{{convert|6.8|in|0|abbr=on}}
+|-
+!Resolution
+| colspan="2" |2340×1080
+|3088×1440
+|-
+!ProScaler
+|No
+| colspan="2" |Yes
+|-
+!Density
+|~416 ppi
+|~513 ppi
+|~498 ppi
+|-
+!Aspect ratio
+| colspan="3" |19.5:9
+|-
+!Refresh rate
+| colspan="2" |48&nbsp;Hz to 120&nbsp;Hz
+|1&nbsp;Hz to 120&nbsp;Hz
+|-
+!Panel
+| colspan="3" |Dynamic LTPO AMOLED 2X, HDR10+
+|-
+!Cover glass
+| colspan="3" |[[Gorilla Glass|Gorilla Glass Victus+]]
+|}
+
+==== Cameras ====
+The Galaxy S22 and S22+ brings an upgraded 50 MP wide‑angle main camera (from the 12 MP found on [[Samsung Galaxy S21|its predecessor]]), but had a downgrade in the telephoto camera (12 MP vs 64 MP found on its predecessor); the front camera (10 MP) and ultrawide rear camera (12 MP) remains unchanged.<ref>{{Cite web |last=Scott |first=Lauren |last2=Kronfli |first2=Basil |last3=Scott |first3=Lauren |date=2022-05-20 |title=Samsung Galaxy S22 vs S22 Plus vs S22 Ultra: which camera phone is best? |url=https://www.digitalcameraworld.com/buying-guides/samsung-galaxy-s22-vs-s22-plus-vs-s22-ultra-which-camera-phone-is-best |access-date=2026-07-12 |website=Digital Camera World |language=en}}</ref>
+
+The Galaxy S22 Ultra, meanwhile, features a quad camera setup, featuring a 108 MP wide camera, a pair of 10 MP telephoto sensors, and 40 MP front camera.<ref>{{Cite web |date=2022-04-10 |title=Is Samsung's Galaxy S22 Ultra Worth the Upgrade? Let's Compare it to Older Phones |url=https://www.cnet.com/tech/mobile/is-samsungs-galaxy-s22-ultra-worth-the-upgrade-lets-compare-it-to-older-phones/ |access-date=2026-07-12 |website=CNET |language=en}}</ref>
+{| class="wikitable" style="text-align:center;"
+! scope="col" |Camera Type
+! scope="col" |Galaxy S22
+! scope="col" |Galaxy S22+
+! scope="col" |Galaxy S22 Ultra
+|-
+! scope="row" |Wide
+| colspan="2" |50 MP (f/1.8)
+|108 MP (f/1.8)
+|-
+! scope="row" |Ultra-wide
+| colspan="3" |12 MP
+(120° FOV)
+|-
+! scope="row" |[[Telephoto]]
+| colspan="3" |10 MP (3×) (f/2.4)
+|-
+! scope="row" |[[Periscope telephoto]]
+| colspan="2" |n/a
+|50 MP (5×) (f/2.9)
+|-
+! scope="row" |Front camera
+| colspan="2" |12 MP (f/2.2)
+|40 MP (f/2.2)
+|-
+! scope="row" |Additional features
+| colspan="2" |Sensor-size & pixel-binning
+Super Steady mode (with Horizon Lock)
+|Space Zoom (up to 100×)
+Sensor-size & pixel-binning
+Super Steady mode (with Horizon Lock)
+|-
+! colspan="4" |All models support 8K video recording at up to 24 fps.
+|}
+
+==== Memory and storage ====
+The S22 and S22+ offer 8&nbsp;GB of [[Random-access memory|RAM]] with 128 and 256&nbsp;GB options for internal storage. The S22 Ultra has 8&nbsp;GB of [[Random-access memory|RAM]] with 128&nbsp;GB as well as a 12&nbsp;GB option with 256, 512&nbsp;GB and 1&nbsp;TB options for internal storage. Unlike the S21 Ultra, the S22 Ultra doesn't feature a model with a 16&nbsp;GB RAM variant. All three models lack a microSD card slot.<ref name="carrasqueira-2022">{{Cite web |last=Carrasqueira |first=João |date=2022-02-12 |title=Does the Samsung Galaxy S22 series have a microSD card slot? |url=https://www.xda-developers.com/samsung-galaxy-s22-microsd/ |access-date=2026-07-12 |website=XDA |language=en |quote=Most common microSD cards offer maximum bus speeds of around 100MB/s, which is a big step down from the 2900MB/s of bandwidth in UFS 3.1, which is the storage standard used in the Galaxy S22 series.}}</ref>
+{| class="wikitable defaultcenter"
+! scope="col" |Model
+! scope="col" |Memory
+! scope="col" |Storage options
+! scope="col" |Storage type
+|-
+! scope="row" |Galaxy S22
+| rowspan="2" |8 GB
+| rowspan="2" |128 GB / 256 GB
+| rowspan="3" |UFS 3.1
+|-
+! scope="row" |Galaxy S22+
+|-
+! scope="row" |Galaxy S22 Ultra
+|8 GB / 12 GB
+|128 GB / 256 GB / 512 GB / 1 TB
+|-
+!{{Reference column heading}}
+| colspan="3" |<ref name="carrasqueira-2022" />
+|}
+
+==== Batteries ====
+The S22, S22+, and S22 Ultra contain integral 3,700&nbsp;mAh, 4,500&nbsp;mAh, and 5000&nbsp;mAh [[Lithium polymer battery|Li-Po]] batteries respectively. The S22 supports wired charging over [[USB-C]] at up to 25 W (using [[USB hardware#USB Power Delivery|USB Power Delivery]]) while the S22+ and S22 Ultra have faster 45W charging. Tests found there's no significant difference between the 25W and 45W charging speeds.<ref>{{Cite web |author1=Michail |title=Samsung Galaxy S22+ and S22 Ultra's 45W charging doesn't really make a difference |url=https://www.gsmarena.com/samsung_galaxy_s22_series_45w_charging_doesnt_really_make_a_difference-news-53223.php |access-date=2022-03-25 |website=GSMArena.com |language=en-US |archive-date=2022-05-09 |archive-url=https://web.archive.org/web/20220509145545/https://www.gsmarena.com/samsung_galaxy_s22_series_45w_charging_doesnt_really_make_a_difference-news-53223.php |url-status=live }}</ref> All three have [[Qi (standard)|Qi]] [[inductive charging]] up to 15W. The phones also have the ability to charge other Qi-compatible devices from the S22's own battery power, which is branded as "Wireless PowerShare," at up to 4.5W.<ref name="anastasov-2023">{{Cite web |last=Anastasov |first=Aleksandar |date=2023-04-25 |title=Galaxy S22 battery life & tests: upgrade or disappointment? |url=https://www.phonearena.com/news/Samsung-Galaxy-S22-battery-specs_id136446 |access-date=2026-07-12 |website=PhoneArena |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center"
+!
+! scope="col" |Galaxy S22
+! scope="col" |Galaxy S22+
+! scope="col" |Galaxy S22 Ultra
+|-
+! scope="row" |Battery capacity
+|3,700 mAh
+|4,500 mAh
+|5,000 mAh
+|-
+! scope="row" |Wired charging speed
+|25&#x20;W
+| colspan="2" |45&#x20;W
+|-
+! scope="row" |[[Qi2]] wireless charging speed
+| colspan="3" |15&#x20;W
+|-
+! scope="row" |Reverse wireless charging speed
+| colspan="3" |4.5&#x20;W
+|-
+! scope="row" |{{Reference column heading}}
+| colspan="3" |<ref name="anastasov-2023" />
+|}
+
+==== Connectivity ====
+All three phones support [[5G]] SA/NSA networks. The Galaxy S22 supports [[IEEE 802.11ax|Wi-Fi 6]] and [[Bluetooth#Bluetooth 5|Bluetooth 5.2]], while the Galaxy S22+ and S22 Ultra support [[IEEE 802.11ax|Wi-Fi 6E]] and [[Bluetooth#Bluetooth 5.2|Bluetooth 5.2]].<ref name="vonau-2022">{{Cite web |last=Vonau |first=Manuel |date=2022-02-09 |title=Samsung's Galaxy S22 series is official, complete with an Ultra that's a Note at heart |url=https://www.androidpolice.com/samsungs-full-galaxy-s22-series-is-official-complete-with-an-ultra-thats-a-note-at-heart/ |access-date=2026-07-12 |website=Android Police |language=en}}</ref> The S22+ and S22 Ultra models also support [[Ultra-wideband|Ultra Wideband]] (UWB) for short-range communications similar to Bluetooth (not to be confused with [[5G]] mmWave, which is marketed as Ultra Wideband by [[Verizon]]).<ref name="vonau-2022" />
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Wi-Fi
+! scope="col" |Bluetooth
+!UWB
+!USB
+!NFC
+|-
+! scope="row" |Galaxy S22
+|Wi-Fi 6
+| rowspan="3" |5.2
+|{{No}}
+| rowspan="3" | USB-C 3.2<br>''(5Gbps)''
+| rowspan="3" {{Yes}}
+|-
+! scope="row" |Galaxy S22+
+| rowspan="2" |Wi-Fi 6E
+| rowspan="2" {{Yes}}
+|-
+! scope="row" |Galaxy S22 Ultra
+|-
+!{{Reference column heading}}
+| colspan="5" |<ref name="vonau-2022" />
+|}
+
+==== S Pen ====
+The S22 Ultra is the first S series phone to include a built-in S Pen, a hallmark feature of the [[Samsung Galaxy Note series|Galaxy Note series]].<ref name="xda-2022">{{Cite web |last= |first= |date=2022-03-20 |title=Here are all the S Pen features and functions on the Samsung Galaxy S22 Ultra |url=https://www.xda-developers.com/samsung-galaxy-s22-ultra-s-pen-features/ |access-date=2026-07-12 |website=XDA |language=en}}</ref> The S Pen has latency at 2.8 ms, reduced from 26 ms on the Note 20 and 9 ms on the Note 20 Ultra and S21 Ultra (although the S21 Ultra had S Pen functionality, it was not included with the phone), and marked the introduction of an 'AI-based co-ordination prediction system'. The S Pen also supports Air gestures and the Air Action system.<ref name="xda-2022" />
+
+=== Software ===
+The S22 phones were released with [[Android 12]] (and [[One UI]] 4.1).<ref name="sohn-2022" /> [[Samsung Knox]] is included for enhanced device security, and a separate version exists for enterprise use. Samsung has promised four Android OS upgrades and 5 years of security updates (support ending within 2027).<ref>{{Cite web|title=Samsung Sets the New Standard With Four Generations of OS Upgrades To Ensure the Most Up-to-Date and More Secure Galaxy Experience|url=https://news.samsung.com/global/samsung-sets-the-new-standard-with-four-generations-of-os-upgrades-to-ensure-the-most-up-to-date-and-more-secure-galaxy-experience|date=February 10, 2022|access-date=February 9, 2024|website=news.samsung.com|language=en|archive-date=October 6, 2023|archive-url=https://web.archive.org/web/20231006115357/https://news.samsung.com/global/samsung-sets-the-new-standard-with-four-generations-of-os-upgrades-to-ensure-the-most-up-to-date-and-more-secure-galaxy-experience|url-status=live}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''S22'''<br>'''S22+'''<br>'''S22 Ultra'''
+|[[Android 12]]<br><small>(One UI 4.1)</small>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''October 2022''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2022-10-24 |title=Public Galaxy S22 Android 13 One UI 5.0 update rolling out now! |url=https://www.sammobile.com/news/public-galaxy-s22-android-13-one-ui-5-0-update-rolling-out-now/ |access-date=2026-04-24 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-02-13 |title=One UI 5.1 update rolling out to Galaxy S22 series |url=https://www.sammobile.com/news/galaxy-s22-one-ui-5-1-update-released/ |access-date=2026-04-24 |website=SamMobile |language=en-US}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-11-16 |title=Stable Galaxy S22 One UI 6 update released for some users! |url=https://www.sammobile.com/news/galaxy-s22-stable-one-ui-6-update-released-for-some-users/ |access-date=2026-04-24 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2024-05-02 |title=One UI 6.1 for Galaxy S22 series rolling out now! |url=https://www.sammobile.com/news/samsung-one-ui-6-1-update-rollout-galaxy-s22-series/ |access-date=2026-04-24 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1.1)</small><br><small>''September 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-09-19 |title=Galaxy S22 starts getting One UI 6.1.1 update |url=https://www.sammobile.com/news/galaxy-s22-one-ui-6-1-1-update-korea/ |access-date=2026-04-24 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''April 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-04-28 |title=Galaxy S22 series gets the One UI 7 update |url=https://www.sammobile.com/news/galaxy-s22-plus-ultra-one-ui-7-android-15-update-korea/ |access-date=2026-04-24 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-10-06 |title=Galaxy S22, S22+, and S22 Ultra are making the jump to One UI 8.0 |url=https://www.sammobile.com/news/samsung-galaxy-s22-plus-ultra-one-ui-8-update/ |access-date=2026-04-24 |website=SamMobile |language=en-US}}</ref>
+|''Within 2027''
+|}
+== Criticism ==
+=== Performance throttling controversy ===
+Testing performed by [[Benchmark (computing)|benchmarking]] utility [[Geekbench]] and media outlet Android Police reported that Samsung's Game Optimizing Service (GOS) was throttling the performance of the device significantly in a number of popular apps, but allowing it to run unthrottled for benchmarking utilities; one specific test on the S22+, using a copy of Geekbench 5 that was modified to look like ''[[Genshin Impact]]'' to the GOS, recorded a loss of 45% in single-core performance and 28% in multi-core performance versus an undisguised copy of the utility.<ref>{{cite web|url=https://www.androidpolice.com/samsungs-galaxy-s22-throttling-apps-games|title=Samsung will soon let you decide whether your Galaxy S22 throttles in apps and games|last=Hage|first=Ryne|date=4 March 2022|website=Android Police|access-date=13 March 2022|archive-date=2 April 2023|archive-url=https://web.archive.org/web/20230402000604/https://www.androidpolice.com/samsungs-galaxy-s22-throttling-apps-games/|url-status=live}}</ref> In response, Geekbench has permanently delisted the entire S22, S21 and S10 lineup from its service.<ref>{{cite web|url=https://www.phonearena.com/news/geekbench-removes-galaxy-s-flagships-because-of-gos-throttling_id138848|title=Geekbench delists four Galaxy S flagships because of Samsung's throttling behavior|last=Hamid|first=Anam|date=5 March 2022|website=PhoneArena|access-date=13 March 2022|archive-date=7 August 2024|archive-url=https://web.archive.org/web/20240807121031/https://www.phonearena.com/news/geekbench-removes-galaxy-s-flagships-because-of-gos-throttling_id138848|url-status=live}}</ref> Samsung has since released an update allowing S22 users to disable GOS on their devices.<ref>{{cite web|url=https://www.androidpolice.com/samsung-galaxy-s22-update-removes-performance-throttling-in-apps-and-games/|title=Samsung Galaxy S22 update now widely available, removes performance throttling in apps and games|last=Pandey|first=Rajesh|date=13 March 2022|website=Android Police|access-date=13 March 2022|archive-date=13 April 2022|archive-url=https://web.archive.org/web/20220413174025/https://www.androidpolice.com/samsung-galaxy-s22-update-removes-performance-throttling-in-apps-and-games/|url-status=live}}</ref>
+
+==Gallery==
+<gallery>
+Galaxy S22 Ultra Logo.svg|Galaxy S22 Ultra logo
+Back of the Samsung Galaxy S22.jpg|Back of the Galaxy S22
+Back of the Samsung Galaxy S22 Ultra.jpg|Back of the Galaxy S22 Ultra
+20220210 삼성 갤럭시s22 시리즈.jpg|Galaxy S22 series
+20220210 삼성 갤럭시s22.jpg|Galaxy S22
+20220210 삼성 갤럭시 S22+.jpg|Galaxy S22+
+20220210 삼성 갤럭시s22 울트라.jpg|Galaxy S22 Ultra
+Samsung Galaxy S22 Ultra Parts.jpg|Galaxy S22 Ultra parts
+</gallery>
+
+== See also ==
+* [[List of longest smartphone telephoto lenses]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{Commons category|Samsung Galaxy S22}}
+* [https://www.samsung.com/global/galaxy/galaxy-s22/ Galaxy S22 & S22+] – official website
+* [https://www.samsung.com/global/galaxy/galaxy-s22-ultra/ Galaxy S22 Ultra] – official website
+
+{{S-start}}
+{{S-bef| before = [[Samsung Galaxy S21]]}}
+{{S-ttl| title = Samsung Galaxy S22| years = 2022}}
+{{S-aft| after = [[Samsung Galaxy S23]]}}
+{{S-end}}
+
+{{Samsung Galaxy S|smartphones=yes|tablets =yes}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued Samsung Galaxy smartphones|S22]]
+[[Category:Samsung Galaxy S series|S22]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 8K video recording]]

@@ -1,0 +1,210 @@
+{{Short description|2023 foldable smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z Fold 5
+| codename = 
+| logo = [[File:Galaxy Z Fold 5 logo.svg|frameless|class=skin-invert]]
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy Fold 5.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = The Samsung Galaxy Fold 5 foldable smartphone display
+| caption = Samsung Galaxy Z Fold 5 (unfolded)
+| aka = Samsung Galaxy Fold 5 (in certain European countries)
+| brand = [[Samsung]]
+| family = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = 
+| series = [[Samsung Galaxy Z series|Galaxy Z]]
+| model_number = {{Ubl
+|'''International models''':<br>SM-F946x (last letter varies by carrier and international models)
+|'''Japanese models''':<br>SCG22 ([[au (mobile phone company)|au]])<br>SC-55D ([[NTT Docomo]])
+}}
+| networks = [[2G]], [[3G]], [[4G]], [[5G]]
+| released = {{Start date and age|2023|08|11}}
+| available = {{Start date and age|2023|08|11}}
+| discontinued = {{End date and age|2024|07|10}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy Z Fold 4]]
+| successor = [[Samsung Galaxy Z Fold 6]]
+| related = [[Samsung Galaxy S23]]<br>[[Samsung Galaxy Z Flip 5]]
+| type = [[Foldable smartphone]]
+| form_factor = Foldable [[Slate phone|slate]]
+| dimensions = {{ubl
+|'''Folded:'''
+|{{convert|154.9|mm|in|abbr=on}} H<br>{{convert|67.1|mm|in|abbr=on}} W<br>{{convert|13.4|mm|in|abbr=on}} D
+|'''Unfolded:'''
+|{{convert|154.9|mm|in|abbr=on}} H<br>{{convert|130.1|mm|in|abbr=on}} W<br>{{convert|6.1|mm|in|abbr=on}} D
+}}
+| weight = {{convert|253|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 13]] with [[One UI#One UI 5|One UI 5.1.1]]<br>'''Current:''' [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon_8_Gen 2_(2023)|8 Gen 2 for Galaxy]]
+| cpu = Octa-core (1x3.36 GHz Cortex-X3 & 2x2.8 GHz Cortex-A715 & 2x2.8 GHz Cortex-A710 & 3x2.0 GHz Cortex-A510)
+| gpu = [[Adreno]] 740
+| modem = 
+| memory = 12{{Nbsp}}GB [[RAM]]
+| storage = 256{{Nbsp}}GB, 512{{Nbsp}}GB and 1{{Nbsp}}TB
+| memory_card = None
+| sim = [[Nano-SIM]] and [[eSIM]]
+| battery = [[Li-Ion]] 4400 [[mAh]]
+| charging = USB PD: 25W (PPS), 15W (non-PPS)<br>Fast wireless charging 15W<br>Reverse wireless charging 4.5W
+| input = *[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 3.2]]
+*[[Fingerprint scanner]]
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Proximity sensor]]
+*[[Compass]]
+*[[Barometer]]
+| display = Dynamic [[AMOLED]] 2X<br>{{resx|2176|1812}}, 7.6 in (19.3 cm), ~6:5 [[Display aspect ratio|aspect ratio]], 373 [[Pixel density|ppi]],<br>[[HDR10+]], 120{{nbsp}}Hz [[refresh rate]], 1750 nits (peak)
+| external_display = {{ubl
+|Dynamic AMOLED 2X
+|{{resx|2316|904}}, 6.2 in (15.7 cm), ~23.1:9 ratio, 401 ppi,
+|120{{nbsp}}Hz refresh rate, [[Gorilla Glass|Corning Gorilla Glass Victus 2]], 1750 nits (peak)
+}}
+| rear_camera = {{ubl
+|50 MP, f/1.8, 23mm (wide), 1.0μm, Dual Pixel PDAF, OIS
+|10 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom
+|12 MP, f/2.2, 123°, 13mm (ultrawide), 1.12μm
+|LED flash, HDR, panorama
+|8K@24fps, 4K@60fps, 1080p@60/240fps (gyro-EIS), 720p@960fps (gyro-EIS), HDR10+
+}}
+| front_camera = 4 MP, f/1.8, 26mm (wide), 2.0μm, under display<br>'''Cover camera:''' 10 MP, f/2.2, 24mm (wide), 1/3", 1.22μm<br>4K@30/60fps, 1080p@30/60fps, gyro-EIS
+| sound = Stereo speakers
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac/6e/7, [[tri-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.3, A2DP, LE, aptX HD
+| water_resistance = IPX8 water resistant (up to 1.5m for 30 minutes)
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-z-fold5| Galaxy Z Fold 5}}
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_z_fold5-12418.php|title=Samsung Galaxy Z Fold 5|last=|first=|date=26 July 2023|website=GSMArena|publisher=|access-date=|quote=}}</ref>
+}}
+The '''Samsung Galaxy Z Fold 5''' (stylized as '''''Samsung Galaxy Z Fold5''''', sold as '''''Samsung Galaxy Fold 5''''' in certain territories) is an [[Android (operating system)|Android]]-based [[foldable smartphone]] that was announced by [[Samsung Electronics]] on July 26, 2023, alongside the [[Samsung Galaxy Z Flip 5|Galaxy Z Flip 5]], [[Samsung Galaxy Tab S9|Galaxy Tab S9]] and [[Samsung Galaxy Watch 6|Galaxy Watch 6]]. The unveiling marked the first time that the [[Galaxy Unpacked]] event was held in the company's home country of South Korea. The phone was released on August 11, 2023.<ref>{{cite web|url=https://www.tomsguide.com/news/samsung-galaxy-z-fold-5|title=Samsung Galaxy Z Fold 5 rumors — release date, price, specs and leaks|last= Richard|first= Priday|date= 26 July 2023|website= Tom's Guide|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.techadvisor.com/article/1353101/samsung-galaxy-z-fold-5.html|title= Samsung Galaxy Z Fold 5: Everything you need to know|last= Dominic|first=Preston|date= 26 July 2023|website=TechAdvisor|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.phonearena.com/samsung-galaxy-z-fold-5-release-date-price-features-news|title=Galaxy Z Fold 5 release date predictions, price, specs, and must-know features|last=Preslav|first= Kateliev|date= 26 July 2023|website=PhoneArena|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.androidauthority.com/samsung-galaxy-z-fold-5-release-date-rumors-specs-price-leaks-3266896/|title=Samsung Galaxy Z Fold 5: Release date, price, specs, and all we know so far|last=Adamya|first=Sharma|date=26 July 2023|website=Android Authority|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsungs_galaxy_z_fold5_announcement_price_availability-news-59315.php|title= Samsung's Galaxy Z Fold5 closes flat, packs a Snapdragon 8 Gen 2 chip|first=|date= 26 July 2023|website=GSMArena|publisher=|access-date=|quote=}}</ref>
+
+== Design ==
+The Samsung Galaxy Z Fold 5 features a book-style foldable design and is constructed with an Armor Aluminum frame and [[Gorilla Glass|Gorilla Glass Victus 2]] on the cover screen and back panel. Compared to its predecessor [[Samsung Galaxy Z Fold 4]], the device is thinner and lighter when folded, due to a redesigned hinge mechanism that minimizes the gap between screens.<ref>{{cite web |title=Galaxy Z Fold 5 colors: A closer look |url=https://www.phonearena.com/news/galaxy-z-fold-5-colors_id147155 |website=PhoneArena |date=2023-07-26 |access-date=2025-07-03}}</ref><ref>{{cite web |title=Samsung Galaxy Z Fold 5 specs |url=https://www.phonearena.com/phones/Samsung-Galaxy-Z-Fold-5_id12030 |website=PhoneArena |access-date=2025-07-03}}</ref>
+{| class="wikitable"
+! scope="col" |Model
+! scope="col" |Galaxy Z Fold 5
+|-
+! scope="row" |Base colors
+|{{ubl|{{Color icon|#0f0e0c|}} Phantom Black|{{Color icon|#a9aec1|}} Icy Blue|{{Color icon|#f2eee3|}} Cream||}}
+|-
+! scope="row" |Online exclusive colors
+|{{ubl|{{Color icon|#d9d9d9|}} Gray|{{Color icon|#7b8ca5|}} Blue}}
+|}
+
+== Specifications ==
+=== Display ===
+The Z Fold 5 features two Dynamic AMOLED 2X displays, just like its predecessor. Also carried over from its predecessor are its display size, screen resolution, and display type. It continues to have an under-display camera sensor for the main display.<ref>{{Cite web |last=Morgan-Freelander |first=Tom |date=2025-02-01 |title=Samsung Galaxy Z Fold 5 vs Fold 4: what's the difference? |url=https://www.stuff.tv/features/samsung-galaxy-z-fold-5-vs-fold-4-whats-the-difference/ |access-date=2026-05-01 |website=Stuff |language=en-US}}</ref>
+{| class="wikitable" style="text-align: left;"
+!Feature
+!Galaxy Z Fold 5
+|-
+|'''Main display size'''
+|{{Convert|7.6|in|mm}}
+|-
+|'''Cover display size'''
+|{{Convert|6.2|in|mm}}
+|-
+|'''Main display type'''
+|Dynamic AMOLED 2X Infinity Flex Display
+|-
+|'''Cover display type'''
+|Dynamic AMOLED 2X Infinity-O Display
+|-
+|'''Main resolution'''
+|2176 × 1812 (368 ppi)
+|-
+|'''Cover resolution'''
+|2316 × 904 (422 ppi)
+|-
+|'''Main aspect ratio'''
+|21.6:18
+|-
+|'''Cover aspect ratio'''
+|23.1:9
+|-
+|'''Refresh rate'''
+|Main display: 1–120 Hz (adaptive)
+|-
+|'''HDR'''
+|HDR10+
+|-
+|'''Main protection'''
+|Ultra Thin Glass
+|-
+|'''Cover protection'''
+|Gorilla Glass Victus 2
+|-
+|'''References'''
+|<ref>{{Cite web |last= |first= |title=Galaxy Z Fold5 |url=https://www.samsungmobilepress.com/media-assets/galaxy-z-fold5/specs |access-date=2026-04-30 |website=Samsung Mobile Press |language=en}}</ref><ref>{{cite web |title=Samsung Galaxy Z Fold5 Display test |url=https://www.dxomark.com/samsung-galaxy-z-fold5-display-test/ |website=DXOMARK |date=2023-08-24 |access-date=2025-07-03}}</ref><ref>{{cite web |title=Samsung Galaxy Z Fold 5 review |url=https://www.pcmag.com/reviews/samsung-galaxy-z-fold-5 |website=PCMag |date=7 August 2023 |access-date=2025-07-03}}</ref>
+|}
+
+=== Performance ===
+The Galaxy Z Fold 5 uses the [[Qualcomm Snapdragon]] 8 Gen 2 for Galaxy, which was also used on the [[Samsung Galaxy S23|Galaxy S23 series]].<ref>{{cite web |title=The Galaxy Z Fold5 review: Jack of many trades, master of most |url=https://www.forbes.com/sites/patrickmoorhead/2023/09/12/the-galaxy-z-fold5-review-jack-of-many-trades-master-of-most/ |website=Forbes |date=2023-09-12 |access-date=2025-07-03}}</ref> It is equipped with 12 GB of LPDDR5 RAM, and are available in 256 GB, 512 GB, or 1 TB (UFS 4.0<ref>{{Cite web |last=Herbrich |first=Marcus |date=2023-08-27 |title=Samsung Galaxy Z Fold5 review - Small steps toward being the best foldable smartphone? |url=https://www.notebookcheck.net/Samsung-Galaxy-Z-Fold5-review-Small-steps-toward-being-the-best-foldable-smartphone.743358.0.html |access-date=2026-05-01 |website=Notebookcheck |language=en}}</ref>) internal storage options.<ref>{{Cite web |last=Bhatia |first=Sanuj |date=2023-08-22 |title=What storage size do you need for the Samsung Galaxy Z Fold 5 or Z Flip 5? |url=https://pocketnow.com/which-samsung-galaxy-z-fold-flip-5-storage-should-i-buy/ |access-date=2026-05-01 |website=Pocketnow |language=en}}</ref>
+
+=== Battery ===
+The device has a 4,400 mAh dual-cell battery, also similar with its predecessors. It supports 25W wired fast charging, 15W wireless charging, and 4.5W reverse wireless charging.<ref>{{cite web |title=Samsung Galaxy Z Fold 5 battery life and charging speeds |url=https://www.androidauthority.com/samsung-galaxy-z-fold-5-battery-life-charging-speeds-3350140/ |website=Android Authority |date=2023-05-01 |access-date=2025-07-03}}</ref>
+
+=== Camera ===
+The Galaxy Z Fold 5 features a triple rear camera system, along with front-facing cameras on both the cover and inner displays. Among its features is Dual Preview, which is supported on the native Camera app for devices running One UI 2.1 and later.<ref>{{Cite web |title=Samsung Z Fold 5 Unleashing the Future - Foldable Smartphone |url=https://www.techorbitonline.net/blog/post/unveiling-the-samsung-z-fold-5-a-revolutionary-foldable-smartphone-redefining-mobile-technology |access-date=2023-09-01 |website=www.techorbitonline.net |language=en |archive-date=2023-09-01 |archive-url=https://web.archive.org/web/20230901054926/https://www.techorbitonline.net/blog/post/unveiling-the-samsung-z-fold-5-a-revolutionary-foldable-smartphone-redefining-mobile-technology |url-status=dead }}</ref>
+
+== Software ==
+The Samsung Galaxy Z Fold 5 was released with [[Android 13]] with Samsung's [[One UI]] 5.1.1 software. The software includes features designed for foldable use cases, such as '''Flex Mode''' support and cover screen interactions through the Flex Window interface. 
+
+Alongside the Galaxy Z Flip 5, [[Samsung Galaxy S23|Galaxy S23]] and [[Samsung Galaxy Tab S9|Galaxy Tab S9]] series, it is the last Samsung flagship device to support 32-bit applications<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=2025-02-07 |website=docs.samsungknox.com |archive-date=7 February 2025 |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live }}</ref> and is set to receive 4 OS upgrades and 5 years of security updates (support ending within 2028).<ref name=":0">{{Cite web |last=Mishra |first=Abhijeet |date=July 26, 2023 |title=Galaxy Z Fold 5 software updates: Here's how many it will get |url=https://www.sammobile.com/news/samsung-galaxy-z-fold-5-software-updates-policy/ |access-date=August 1, 2023 |website=SamMobile |language=en-US |archive-date=August 19, 2023 |archive-url=https://web.archive.org/web/20230819020618/https://www.sammobile.com/news/samsung-galaxy-z-fold-5-software-updates-policy/ |url-status=live }}</ref> It also marks the last time these devices will receive this level of support, as [[Samsung Galaxy Z Fold 6|its successors]] all had 7 years of support.<ref>{{Cite web |last=Elliott |first=Matt |date=2024-01-17 |title=Samsung Extends Android and Security Updates to 7 Years |url=https://www.cnet.com/tech/mobile/samsung-extends-android-and-security-updates-to-7-years/ |access-date=2025-11-15 |website=CNET |language=en |quote=Seven years of security and OS upgrades [for the Galaxy Z Fold 6] is a big jump up from the five years of security and four years of OS updates in last year's Galaxy Z Fold 5}}</ref>
+
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''Z Fold 5'''
+| [[Android 13]]<br><small>(One UI 5.1)</small>
+| [[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{cite web |last=Farooqui |first=Adnan |title=BREAKING: Galaxy Z Fold 5 Android 14 update out in the US |url=https://www.sammobile.com/news/breaking-galaxy-z-fold-5-android-14-update-out-in-the-us/ |access-date=April 9, 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''April 2024''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=April 9, 2024 |title=BREAKING: One UI 6.1 update released for the Galaxy Z Fold 5! |url=https://www.sammobile.com/news/galaxy-z-fold-5-one-ui-6-1-update-live-some-markets/ |access-date=April 9, 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1.1)</small><br><small>''September 2024''</small><ref>{{Cite web |last=Adhikari |first=Sumit |date=September 12, 2024 |title=Breaking! Galaxy Z Fold 5 and Flip 5 Bag One UI 6.1.1 Update |url=https://sammyguru.com/breaking-galaxy-z-fold-5-and-flip-5-bag-one-ui-6-1-1-update/ |access-date=April 9, 2026 |website=SammyGuru |language=en-US}}</ref>
+| [[Android 15]]<br><small>(One UI 7.0)</small><br><small>''April 2025''</small><ref>{{cite web |last=Adhikari |first=Sumit |date=April 22, 2025 |title=Breaking! Galaxy Z Fold 5 and Flip 5 Get One UI 7 Stable Update |url=https://sammyguru.com/breaking-galaxy-z-fold-5-and-flip-5-get-one-ui-7-stable-update/ |access-date=April 9, 2026 |website=SammyGuru |language=en-US}}</ref>
+| [[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{cite web |last1=Iqbal |last2=Shaik |first=Abid |date=September 29, 2025 |title=Galaxy Z Fold 5, Flip 5 get stable One UI 8 update |url=https://www.sammobile.com/news/galaxy-z-fold-5-flip-5-get-stable-one-ui-8-update/ |access-date=April 9, 2026 |website=SammyGuru |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>May 2026</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-05-18 |title=Galaxy Z Fold 5, Flip 5 get stable One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-z-fold-5-flip-5-get-stable-one-ui-8-5-update/ |access-date=2026-05-21 |website=SamMobile |language=en-US}}</ref>
+| [[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-14 |title=Galaxy Z Fold 5, Z Flip 5 get stable One UI 9.0 (Android 17) update |url=https://www.sammobile.com/news/galaxy-z-fold-5-z-flip-5-get-stable-one-ui-9-0-android-17-update/ |access-date=2026-10-15 |website=SamMobile |language=en-US}}</ref>
+| ''Within 2028''<ref name=":0" />
+|-
+|}
+
+== See also ==
+{{Commons category}}
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Z Flip 5]]
+
+{{S-start}}
+{{S-bef
+| before = [[Samsung Galaxy Z Fold 4]]
+}}
+{{S-ttl
+| title = Samsung Galaxy Z Fold 5
+| years = 2023
+}}
+{{S-aft
+| after = [[Samsung Galaxy Z Fold 6]]
+}}
+{{S-end}}
+
+== References ==
+{{Reflist}}
+
+[[Category:Foldable smartphones]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with 8K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Samsung Galaxy Z series]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z Fold 5]]
+[[Category:Discontinued flagship smartphones]]
+
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones}}

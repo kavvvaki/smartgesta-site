@@ -1,0 +1,510 @@
+{{short description|Series of mid-range smartphones by Samsung Electronics}}
+{{infobox information appliance
+| logo = [[File:Samsung Galaxy F Logo.svg|frameless|class=skin-invert]]
+| image = 
+| caption = 
+| family = [[Samsung Galaxy]]
+| developer = [[Samsung Electronics]]
+| type = [[Smartphone]]s
+| system_on_chip = [[Exynos]] (2020–present)<br>[[Qualcomm Snapdragon]] (2021–present)<br>[[MediaTek]] (2021–present)
+| release_date = {{start date and age|2020|10|8|df=y}}
+| predecessor = 
+| os = [[Android (operating system)|Android]]
+| camera = 
+}}
+The '''Samsung Galaxy F series''' is a line of entry-level and mid-range [[Android (operating system)|Android]]-based [[smartphones]] manufactured, marketed and developed by [[Samsung Electronics]] as part of their [[Samsung Galaxy|Galaxy line]].<ref>{{Cite web|title=Samsung Partners with Flipkart to Launch Galaxy F Series in India|url=https://news.samsung.com/in/samsung-partners-with-flipkart-to-launch-galaxy-f-series-in-india|access-date=2020-10-08|website=news.samsung.com|language=en-IN}}</ref> The first model released in the series was the [[Samsung Galaxy F41]], which was launched on 8 October 2020.<ref name="f41">{{Cite web|title=Samsung Galaxy F41 - Features & Specs|url=https://www.samsung.com/in/microsite/galaxy-f41/|access-date=2020-10-08|website=Samsung India|language=en-IN}}</ref><ref>{{Cite web|last=October 2020|first=Srivatsa Ramesh 08|title=Samsung Galaxy F41 launched in India: price, specs, and availability|url=https://www.techradar.com/news/galaxy-f41|access-date=2020-10-08|website=TechRadar India|date=8 October 2020|language=en}}</ref> The line is sold exclusively in [[India]], [[Bangladesh]] and [[China]]. In India, the series consists of rebranded [[Samsung Galaxy M series|Galaxy M]] models sold exclusively for the [[India]]n market through [[Flipkart]].<ref>{{Cite web|title=Samsung Galaxy F Series India Launch Teased|url=https://gadgets.ndtv.com/mobiles/news/samsung-f-series-official-galaxy-f41-india-launch-soon-twitter-teaser-2298006|access-date=2020-10-08|website=NDTV Gadgets 360|date=19 September 2020|language=en}}</ref>
+{{timeline of release years
+|title = Galaxy F series release timeline
+|range1 = 2020 -
+|range1_color = red
+|2020=Samsung Galaxy Fx1
+|2021=Samsung Galaxy Fx2
+|2022=Samsung Galaxy Fx3
+|2023=Samsung Galaxy Fx4
+|2024=Samsung Galaxy Fx5
+|2025=Samsung Galaxy Fx6
+|2026=Samsung Galaxy Fx7
+}}
+
+== Phones ==
+
+=== Galaxy Fx1 (2020) ===
+
+{| class="wikitable"
+|-
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy F41|Galaxy F41]]'''
+|6.4" FHD+ sAMOLED (1080 x 2340 pixels)<ref name="f41" />
+|[[Android 10]]; [[One UI|One UI 2]]
+|[[Samsung Exynos]] 9611
+|6 GB
+|64 GB
+128 GB
+|64 MP (Wide)
+8 MP (Ultrawide)<br>5 MP (Depth)
+|32 MP
+|Rear-mounted
+|6,000 mAh
+|15 W Fast Charging
+|}
+
+=== Galaxy Fx2 (2021) ===
+
+{| class="wikitable"
+|-
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''Galaxy F02s'''<ref>{{Cite web|title=Samsung Galaxy F02s Price in India, Full Specifications (21st May 2021) at Gadgets Now|url=https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-F02s|access-date=2021-05-21|website=Gadgets Now|language=en}}</ref>
+|6.5" HD+ PLS IPS Infinity-V Display (720 x 1600 pixels)
+|[[Android 10]]; [[One UI|One UI 2]]
+|Qualcomm Snapdragon 450
+|3 GB
+4 GB
+|32 GB
+64 GB
+|13 MP (Wide)
+2 MP (Macro)
+
+2 MP (Depth)
+|5 MP
+|No
+|5,000 mAh
+|15 W Fast Charging
+|-
+|'''Galaxy F12'''<ref>{{Cite web|title=Samsung Galaxy F12 Price in India, Specifications, Comparison (21st May 2021)|url=https://gadgets.ndtv.com/samsung-galaxy-f12-price-in-india-100850|access-date=2021-05-21|website=NDTV Gadgets 360|language=en}}</ref>
+|6.5" HD+ 90 Hz PLS IPS Infinity-V Display (720 x 1600 pixels)
+|[[Android 11]]; One UI 3.1
+|Samsung Exynos 850
+|4 GB
+|64 GB
+128 GB
+|48 MP (Wide)
+5 MP (Ultrawide)
+
+2 MP (Depth)
+
+2 MP (Macro)
+|8 MP
+|Side-mounted
+|6,000 mAh
+|15 W Fast Charging
+|-
+|'''Galaxy F22'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_launches_galaxy_f22_it_is_a_renamed_galaxy_a22-news-49904.php|title=Samsung launches Galaxy F22 with big battery and aggressive price
+|website=gsmArena|date=6 July 2021}}</ref>
+|6.4" HD+ 90 Hz Super AMOLED Infinity-U Display (720 x 1600 pixels)
+|Android 11; One UI Core 3.1
+|MediaTek Helio G80
+|4 GB
+6 GB
+|64 GB
+128 GB
+|48 MP (Wide)
+5 MP (Ultrawide)
+
+2 MP (Depth)
+
+2 MP (Macro)
+|13 MP
+|Side-mounted
+|6,000 mAh
+|15 W Fast Charging
+|-
+|'''[[Samsung Galaxy F42 5G|Galaxy F42 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f42_5g_arrives_with_familiar_specs-news-51181.php|title=Samsung Galaxy F42 5G debuts with a 64MP main camera|website=gsmArena|date=29 September 2021}}</ref>
+|6.6" FHD+ 90 Hz TFT LCD Infinity-V Display (1080 x 2408 pixels)
+|Android 11, One UI Core 3.1
+|MediaTek Dimensity 700
+|6 GB
+8 GB
+|128 GB
+|64 MP (Wide)
+5 MP (Ultrawide)
+
+2 MP (Depth)
+|8 MP
+|Side-mounted
+|5,000 mAh
+|15 W Fast Charging 
+|-
+|'''[[Samsung Galaxy F52 5G|Galaxy F52 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f52_5g_specs_price_sale_date-news-49209.php|title=Samsung Galaxy F52 5G announced with Snapdragon 750G and 120Hz screen|website=gsmArena|date=20 May 2021}}</ref>
+|6.6" FHD+ 120 Hz TFT LCD Infinity-O Display (1080 x 2408 pixels)
+|Android 11, One UI 3.1
+|Qualcomm Snapdragon 750G
+|8 GB
+|128 GB
+|64 MP (Wide)
+8 MP (Ultrawide)
+
+2 MP (Macro)
+
+2 MP (Depth)
+|16 MP
+|Side-mounted
+|4,500 mAh
+|25 W Fast Charging
+|-
+|'''[[Samsung Galaxy F62|Galaxy F62]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f62_with_7000_mah_battery_announced_in_india_-news-47744.php|title=Samsung Galaxy F62 with 7,000 mAh battery announced|website=gsmArena|date=15 February 2021}}</ref>
+|6.7" FHD+ Super AMOLED Plus Infinity-O Display (1080 x 2400 pixels)
+|Android 11, One UI 3.1
+|Samsung Exynos 9825
+|6 GB
+8 GB
+|128 GB
+|64 MP (Wide)
+12 MP (Ultrawide)
+
+5 MP (Macro)
+
+5 MP (Depth)
+|32 MP
+|Side-mounted
+|7,000 mAh
+|25 W Fast Charging
+|}
+
+=== Galaxy Fx3 (2022) ===
+
+{| class="wikitable"
+|-
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy F13|Galaxy F13]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f13_is_official_with_a_big_6000_mah_battery-news-54762.php|title=Samsung Galaxy F13 is official with a big 6,000 mAh battery|website=gsmArena|date=22 June 2022}}</ref>
+|6.6" FHD+ PLS IPS Infinity-V Display (1080 x 2408 pixels)
+|[[Android 12]]; [[One UI|One UI Core 4.1]]
+|Samsung Exynos 850
+|4 GB
+|64 GB
+128 GB
+|50 MP (wide)
+5 MP (ultrawide)
+
+2 MP (macro)
+|8 MP (wide)
+|Side-mounted
+|6,000 mAh
+|15 W Fast Charging
+|-
+|'''[[Samsung Galaxy M23 5G|Galaxy F23 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f23_5g_brings_120hz_screen_snapdragon_750g_chipset-news-53462.php|title=Samsung Galaxy F23 5G brings 120Hz screen, Snapdragon 750G chipset|website=gsmArena|date=8 March 2022}}</ref>
+|6.6" FHD+ 120 Hz TFT LCD Infinity-O Display (1080 x 2408 pixels)
+|[[Android 12]]; [[One UI|One UI 4.1]]
+|Qualcomm Snapdragon 750G
+|4 GB
+6 GB
+|128 GB
+|50 MP (wide)
+8 MP (ultrawide)
+
+2 MP (macro)
+|8 MP (wide)
+|Side-mounted
+|5,000 mAh
+|25 W Fast Charging
+|}
+
+=== Galaxy Fx4 (2023) ===
+
+{| class="wikitable"
+|-
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy F04|Galaxy F04]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f04_announced_sales_start_on_january_12-news-57070.php|title=Samsung Galaxy F04 announced, sales start on January 12|website=gsmArena|date=4 January 2023}}</ref>
+|6.5" HD+ PLS LCD Infinity-V Display (720 x 1600 pixels)
+|[[Android 12]]; One UI 4
+|MediaTek Helio P35
+|4 GB
+|64 GB
+|13 MP (wide)
+2 MP (depth)
+|5 MP
+|No
+|5,000 mAh
+|15 W Fast Charging
+|-
+|'''Galaxy F14 5G'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f14_launch_price_availability-news-58001.php|title=Samsung Galaxy F14 goes official with Exynos 1330 and 6000 mAh battery|website=gsmArena|date=24 March 2023}}</ref>
+|6.6" FHD+ 90 Hz PLS LCD Infinity-V Display (1080 x 2408 pixels)
+|Android 13; One UI Core 5.1
+|Samsung Exynos 1330
+|4 GB
+6 GB
+|128 GB
+|50 MP (wide)
+2 MP (macro)
+|13 MP
+|Side-mounted
+|6,000 mAh
+|25 W Fast Charging
+|-
+|'''Galaxy F34 5G'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f34_announced_with_exynos_1280_and_50mp_main_cam-news-59449.php|title=Samsung Galaxy F34 announced with Exynos 1280 and 50MP main cam|website=gsmArena|date=7 August 2023}}</ref>
+|6.5" FHD+ 120 Hz Super AMOLED Infinity-U Display (1080 x 2340 pixels)
+|Android 13; One UI 5.1
+|Samsung Exynos 1280
+|6 GB
+8 GB
+|128 GB
+|50 MP (wide)
+8 MP (ultrawide)
+
+2 MP (macro)
+|13 MP
+|Side-mounted
+|6,000 mAh
+|25 W Fast Charging
+|-
+|'''[[Samsung Galaxy M54 5G|Galaxy F54 5G]]'''<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_f54_goes_on_preorder_in_india-news-58791.php|title=Samsung Galaxy F54 goes official|website=gsmArena|date=6 June 2023}}</ref>
+|6.7" FHD+ 120 Hz Super AMOLED+ Infinity-O Display (1080 x 2400 pixels)
+|Android 13; One UI 5.1
+|Samsung Exynos 1380
+|8 GB
+|256 GB
+|108 MP (wide)
+8 MP (ultrawide)
+
+2 MP (macro)
+|32 MP
+|Side-mounted
+|6,000 mAh
+|25 W Fast Charging
+|}
+
+=== Galaxy Fx5 (2024) ===
+{| class="wikitable"
+|+
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''[[Samsung Galaxy A05|Galaxy F05]]'''<ref>{{Cite web |title=Samsung Galaxy F05 - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_f05-13345.php |access-date=2024-09-27 |website=www.gsmarena.com}}</ref>
+|6.7" HD+ PLS LCD (720 x 1600 pixels)
+|[[Android 14]]; One UI Core 6.0
+|Mediatek Helio G85
+|4GB
+|64GB
+|50 MP (wide)
+2 MP (macro)
+|8 MP
+|No
+|5000 mAh
+|25W Fast Charging
+|-
+|'''[[Samsung Galaxy A05|Galaxy F14]]'''<ref>{{Cite web |title=Samsung Galaxy F14 4G - Full phone specifications |url=https://www.gsmarena.com/samsung_galaxy_f14_4g-13247.php |access-date=2025-04-14 |website=www.gsmarena.com}}</ref>
+|6.7" FHD+ 90 Hz PLS LCD (1080 x 2400 pixels)
+|Android 13; One UI Core 5.1
+|Qualcomm Snapdragon 680 4G
+|4GB
+|64GB
+|50 MP
+(wide)
+
+2 MP (macro)
+
+2 MP (depth)
+|13 MP
+|Side-mounted
+|5000 mAh
+|25W Fast Charging
+|-
+|'''[[Samsung Galaxy F15 5G|Galaxy F15 5G]]'''<ref>{{Cite web |title=Galaxy F15 5G 6GB/128GB (Black) - Display, Camera & Features |url=https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f15-5g-black-128gb-sm-e156bzkgins/ |access-date=2024-03-09 |website=Samsung India |language=en-IN}}</ref>
+|6.45" FHD+ 90 Hz Super AMOLED Display (1080 x 2340 pixels)
+|Android 14; One UI 6.1
+|Mediatek Dimensity 6100 Plus
+|4 GB
+6 GB
+|128 GB
+|50 MP 
+(wide)
+
+5 MP (ultrawide)
+
+2 MP (macro)
+|13 MP
+|Side-mounted
+|6,000 mAh
+|25 W Fast Charging
+|-
+|'''Galaxy F55 5G'''<ref>{{Cite web |title=Samsung Galaxy F55 - Full phone specifications |url=https://m.gsmarena.com/samsung_galaxy_f55-12885.php |access-date=2024-06-06 |website=m.gsmarena.com}}</ref>
+|6.7" FHD+ 120 Hz Super AMOLED+ Display (1080 x 2400 pixels)
+|Android 14; One UI 6.1
+|Qualcomm Snapdragon 7 Gen 1
+|8 GB
+12 GB
+|128 GB
+256 GB
+|50 MP (wide)
+8 MP (ultrawide) 
+
+2 MP (macro)
+|50 MP
+|In-display
+|5,000 mAh
+|45 W Fast Charging
+|}
+
+=== Galaxy Fx6 (2025) ===
+{| class="wikitable"
+|+
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''Galaxy F06 5G'''<ref>{{Cite web |title=Samsung Galaxy F06 5G - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_f06_5g-13663.php|access-date=2025-02-26|website=www.gsmarena.com}}</ref>
+|6.7" HD+ PLS LCD (720 x 1600 pixels)
+|[[Android 15]]; One UI Core 7.0
+|Mediatek Dimensity 6300
+|4GB<br>6GB
+|128GB
+|50 MP (wide)
+2 MP (macro)
+|8 MP
+|Side-mounted
+|5000 mAh
+|25W Fast Charging
+|-
+|'''Galaxy F16'''<ref>{{Cite web |title=Samsung Galaxy F16 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_f16-13721.php|access-date=2025-03-13|website=www.gsmarena.com}}</ref>
+|6.7" FHD+ 90 Hz Super AMOLED Display (1080 x 2340 pixels)
+|Android 15; One UI 7.0
+|Mediatek Dimensity 6300 (6 nm)
+|4GB<br>6GB<br>8GB
+|128GB
+|50 MP (wide)<br>5 MP (ultrawide)<br>2 MP (macro) 
+|13 MP
+|Side-mounted
+|5000 mAh
+|25W Fast Charging
+|-
+|'''Galaxy F36'''<ref>{{Cite web|title=Samsung Galaxy F36 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_f36_5g-14009.php|access-date=2025-07-20|website=www.gsmarena.com}}</ref>
+|6.7" FHD+ 120 Hz Super AMOLED Display (1080 x 2340 pixels)
+|Android 15; One UI 7
+|Samsung Exynos 1380 (5nm)
+|6GB<br>8GB
+|128GB<br>256GB
+|50 MP (wide)<br>8 MP (ultrawide)<br>2 MP (macro) 
+|13 MP
+|Side-mounted
+|5000 mAh
+|25W Fast Charging
+|-
+|'''Galaxy F56'''<ref>{{Cite web|title=Samsung Galaxy F56 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_f56_5g-13855.php|access-date=2025-05-09|website=www.gsmarena.com}}</ref>
+|6.74" FHD+ 120 Hz Super AMOLED+ Display (1080 x 2340 pixels)
+|Android 15; One UI 7.0
+|Samsung Exynos 1480 (4nm)
+|8GB
+|128GB<br>256GB
+|50 MP (wide)<br>8 MP (ultrawide)<br>2 MP (macro) 
+|12 MP
+|In-display (Optical)
+|5000 mAh
+|45W Fast Charging
+|}
+
+=== Galaxy Fx7 (2026) ===
+{| class="wikitable"
+|+
+!Model
+!Display
+!Operating System
+!Processor
+!Memory
+!Storage
+!Rear Camera
+!Front Camera
+!Fingerprint Sensor
+!Battery
+!Fast Charging
+|-
+|'''Galaxy F17'''<ref>{{Cite web |title=Samsung Galaxy F17 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_f17_5g-14107.php|access-date=2025-09-13|website=www.gsmarena.com}}</ref>
+|6.7" FHD+ 90 Hz Super AMOLED Display (1080 x 2340 pixels)
+|Android 15; One UI 7
+|Samsung Exynos 1330 (5 nm)
+|4GB<br>6GB
+|128GB
+|50 MP (wide)<br>5 MP (ultrawide)<br>2 MP (macro) 
+|13 MP
+|Side-mounted
+|5000 mAh
+|25W Fast Charging
+|-
+|'''Galaxy F70e'''<ref>{{Cite web |title=Samsung Galaxy F70e - Full phone specifications|url=https://m.gsmarena.com/samsung_galaxy_f70e_5g-14459.php}}</ref>
+|6.7" HD+ 120 Hz PLS LCD (720 x 1600 pixels)
+|Android 16; One UI 8
+|Mediatek Dimensity 6300 (6 nm)
+|4GB<br>6GB
+|128GB
+|50 MP (wide)<br>auxiliary lens
+|8 MP
+|Side-mounted
+|6000 mAh
+|25W Fast Charging
+|}
+
+== See also ==
+* [[Samsung Galaxy M series]]
+* [[Samsung Galaxy A series]]
+* [[Samsung Galaxy Alpha]] (2014), reportedly originally planned to be titled "Galaxy F"<ref>{{Cite web |url=https://www.androidauthority.com/galaxy-alpha-specs-release-404358/ |title=Korean media: Galaxy Alpha – 4.7-inch metal body, 6mm thick, August launch (Bodgen Petrovan, Android Authority, July 14, 2014) |access-date=January 15, 2022 |archive-date=September 27, 2022 |archive-url=https://web.archive.org/web/20220927112020/https://www.androidauthority.com/galaxy-alpha-specs-release-404358/ |url-status=dead }}</ref>
+* [[Samsung Galaxy]]
+
+== References ==
+{{Reflist}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+{{Samsung phones}}
+{{Samsung Galaxy F}}
+
+[[Category:Samsung smartphones|Galaxy F series]]
+[[Category:Samsung Galaxy|F Series]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung mobile series]]

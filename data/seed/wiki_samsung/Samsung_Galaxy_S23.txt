@@ -1,0 +1,323 @@
+{{Short description|2023 flagship smartphones by Samsung Electronics}}
+{{Use dmy dates|date=February 2023}}
+{{Use American English|date=February 2023}}
+{{Infobox mobile phone
+| name = Samsung Galaxy S23 series
+| logo = [[File:Galaxy S23 Logo.svg|frameless|class=skin-invert]]
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Galaxy S23.png
+| caption = S23 (left), S23+ (center), S23 Ultra (right)
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| colors = '''S23 and S23+''': Cream, Lavender<br>'''S23 Ultra''': Green, Phantom Black<br>'''S23 FE''': Graphite, Mint, Purple
+| series = [[Samsung Galaxy S series|Galaxy S]]
+| family = [[Samsung Galaxy]]
+| networks = [[2G]] / [[3G]] / [[4G LTE]] / [[5G NR]]
+| released = '''S23, S23+ and S23 Ultra:''' {{Start date and age|2023|2|1}}<br>'''S23 FE:''' {{Start date and age|2023|10|3}}
+| available = '''S23, S23+ and S23 Ultra:''' {{Start date and age|2023|2|17}}<br>'''S23 FE:''' {{Start date and age|2023|10|26}}
+| discontinued = '''S23, S23+ and S23 Ultra:''' {{End date and age|2024|1|17}}<br>'''S23 FE:''' {{End date and age|2024|9|26}}
+| predecessor = [[Samsung Galaxy S21|Samsung Galaxy S21 FE]] (for S23 FE)<br>[[Samsung Galaxy S22]]<br>[[Samsung Galaxy A73 5G]] (for S23 FE)
+| successor = [[Samsung Galaxy S24]]
+| related = [[Samsung Galaxy Z Fold 5]]<br>[[Samsung Galaxy Z Flip 5]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = '''S23''': 146.3×70.9×7.6 mm (5.76×2.79×0.30 in)<br>'''S23+''': 157.8×76.2×7.6 mm (6.21×3.00×0.30 in)<br>'''S23 Ultra''': 163.4×78.1×8.9 mm (6.43×3.07×0.35 in)<br>'''S23 FE''': 158×76.5×8.2 mm (6.2×3.01×0.32 in)
+| weight = '''S23''': {{convert|168|g|oz|abbr=on}}<br>'''S23+''': {{convert|195|g|oz|abbr=on}}<br>'''S23 Ultra''': {{convert|233|g|oz|abbr=on}}<br>'''S23 FE''': {{convert|209|g|oz|abbr=on}}
+|os = '''Original:'''<br>'''S23, S23+ and S23 Ultra / S23 FE (Global)''':<br>[[Android 13]] with [[One UI#One UI 5|One UI 5.1]]<br>'''S23 FE (Korea & Japan)''':<br>[[Android 14]] with [[One UI#One UI 6|One UI 6.0]]<br>'''Current:'''<br>[[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| soc = '''S23, S23+ and S23 Ultra:''' [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon 8 Gen 2 (2023)|8 Gen 2 for Galaxy]]<br>'''S23 FE (International):''' [[Exynos#Exynos 2000 series|Samsung Exynos 2200]]<br>'''S23 FE (USA):''' [[List of Qualcomm Snapdragon systems on chips#Snapdragon 8/8+ Gen 1 (2022)|Qualcomm Snapdragon 8 Gen 1]]
+| cpu = '''S23, S23+ and S23 Ultra:''' Octa-Core (1x3.36&nbsp;GHz Cortex-X3 & 2x2.8&nbsp;GHz Cortex-A715 & 2x2.8&nbsp;GHz Cortex-A710 & 3x2.0&nbsp;GHz Cortex-A510)<br>'''S23 FE (International):''' Octa-core (1x2.8&nbsp;GHz Cortex-X2 & 3x2.5&nbsp;GHz Cortex-A710 & 4x1.8&nbsp;GHz Cortex-A510)<br>'''S23 FE (USA):''' Octa-core (1x3&nbsp;GHz Cortex-X2 & 3x2.5&nbsp;GHz Cortex-A710 & 4x1.8&nbsp;GHz Cortex-A510)
+| gpu = '''S23, S23+ and S23 Ultra:''' [[Adreno]] 740 @ 719 MHz<br>'''S23 FE (International):''' Xclipse 920<br>'''S23 FE (USA):''' Adreno 730
+| memory = 8 or 12{{Nbsp}}GB [[LPDDR5X]] [[Random Access Memory|RAM]]
+| storage = '''S23''': 128, 256 or 512&nbsp;GB<br>'''S23+''': 256 or 512&nbsp;GB<br>'''S23 Ultra''': 256, 512&nbsp;GB or 1&nbsp;TB<br>'''S23 FE''': 128&nbsp;GB<br>
+| sim = Nano-SIM and [[eSIM]]
+| battery = '''S23''': Li-ion 3900 mAh<br>'''S23+''': Li-ion 4700 mAh<br>'''S23 Ultra''': Li-ion 5000 mAh<br>'''S23 FE''': Li-ion 4500 mAh
+| charging = '''S23 and S23 FE:''' "Super fast charging" at 25W<br>'''S23+ and S23 Ultra:''' "Super fast charging 2.0" at 45W<br>'''All:''' [[Qi (standard)|Qi]] wireless charging at 15W
+| input = {{flatlist|
+*[[S Pen]] stylus (S23 Ultra)
+*[[Accelerometer]]
+*[[Barometer]]
+*[[Fingerprint scanner]] (under display, ultrasonic)
+*[[Pressure sensor]]
+*[[Magnetometer]]
+*[[Gyroscope]]
+*[[Hall sensor]]
+*[[Proximity sensor]]
+*[[RGB color model|RGB]] light sensor
+*Dual band [[Satellite navigation|GNSS]] ([[GPS]]/[[GLONASS]]/[[BeiDou Navigation Satellite System|BeiDou]]/[[Galileo (satellite navigation)|Galileo]])
+}}
+| display = {{ubl
+|Dynamic [[AMOLED]] 2X, Infinity-O, capacitive touchscreen, [[HDR10+]], 1 billion colors, 1750 nits (peak), [[PenTile matrix family#PenTile RGBG|Diamond PenTile]]
+|'''S23''': {{convert|6.1|in|mm|abbr=on}} {{resx|2340|1080}} (425 ppi), 19.5:9 [[Display aspect ratio|aspect ratio]], 120&nbsp;Hz [[refresh rate]]
+|'''S23+''': {{convert|6.6|in|mm|abbr=on}} {{resx|2340|1080}} (393 ppi), 19.5:9 aspect ratio, 120 Hz
+|'''S23 Ultra''': {{convert|6.8|in|mm|abbr=on}} {{resx|3088|1440}} (500 ppi), 19.3:9 aspect ratio, 120&nbsp;Hz LTPO
+|'''S23 FE''': {{convert|6.4|in|mm|abbr=on}} {{resx|2340|1080}} (403 ppi), 19.5:9 [[Display aspect ratio|aspect ratio]], 120&nbsp;Hz [[refresh rate]]
+}}
+|rear_camera = '''S23 and S23+''': 50 MP, f/1.8, 23mm (wide)<br>10 MP, f/2.4, 70mm (telephoto)<br>12 MP, f/2.2, 13mm (ultrawide)<br>'''S23 Ultra''': 200 MP, f/1.7, 23mm (wide)<br>10 MP, f/4.9, 230mm (periscope telephoto)<br>10 MP, f/2.4, 70mm (telephoto)<br>12 MP, f/2.2, 13mm (ultrawide)<br>'''S23 FE:''' 50 MP, f/1.8, 24mm (wide)<br>8 MP, f/2.4, 75mm (telephoto)<br>12 MP, f/2.2, 123˚ (ultrawide)
+| front_camera = 12 MP, f/2.2, 25mm (wide)
+| sound = [[Dolby Atmos]] stereo speakers
+| connectivity = [[Wi-Fi 6|Wi-Fi 802.11 a/b/g/n/ac/ax]], [[tri-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br>[[Bluetooth#Bluetooth 5.3|Bluetooth 5.3]], A2DP, LE
+| water_resistance = [[IP code|IP68]] water/dust resistance{{efn|Water resistance rated for up to 1.5{{nbsp}}m for 30 minutes}}
+|website = [https://www.samsung.com/global/galaxy/galaxy-s23/ Galaxy S23 & S23+]<br>[https://www.samsung.com/global/galaxy/galaxy-s23-ultra/ Galaxy S23 Ultra]<br>[https://www.samsung.com/us/smartphones/galaxy-s23-fe/ Galaxy S23 FE]
+| references = <ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s23-12082.php|title=Samsung Galaxy S23|website=GSMArena|access-date=|archive-date=February 6, 2023|archive-url=https://web.archive.org/web/20230206082323/https://www.gsmarena.com/samsung_galaxy_s23-12082.php|url-status=live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s23+-12083.php|title=Samsung Galaxy S23+|website= GSMArena|access-date=|archive-date=February 6, 2023|archive-url=https://web.archive.org/web/20230206075804/https://www.gsmarena.com/samsung_galaxy_s23+-12083.php|url-status=live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s23_ultra-12024.php|title=Samsung Galaxy S23 Ultra|website=GSMArena|access-date=|archive-date=February 6, 2023|archive-url=https://web.archive.org/web/20230206185547/https://www.gsmarena.com/samsung_galaxy_s23_ultra-12024.php|url-status=live}}</ref>
+}}
+The '''Samsung Galaxy S23''' is a series of high-end [[Android (operating system)|Android]]-based [[smartphone]]s manufactured, developed, produced, and marketed by [[Samsung Electronics]] as part of its flagship [[Samsung Galaxy S series|Galaxy S series]]. The phones were announced and unveiled on February 1, 2023, at the [[Galaxy Unpacked]] in-person event, while the '''Galaxy S23 FE''' (alongside the [[Samsung Galaxy Tab S9|Galaxy Tab S9 FE/FE+]] and the [[Samsung Galaxy Buds FE|Galaxy Buds FE]]) was unveiled on October 3, 2023.<ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s23_and_s23_announced-news-57403.php|title=Samsung Galaxy S23 and S23+ arrive with new design, bigger batteries|date=February 1, 2023|website=GSMArena|access-date=|archive-date=February 1, 2023|archive-url=https://web.archive.org/web/20230201203636/https://www.gsmarena.com/samsung_galaxy_s23_and_s23_announced-news-57403.php|url-status=live}}</ref><ref>{{cite web|url=https://www.phonearena.com/galaxy-s23-release-date-price-features-news|title=Samsung Galaxy S23 release date, price, features, and news|last=Daniel|first=Petrov|date=February 1, 2023|website= PhoneArena|access-date=|archive-date=March 30, 2022|archive-url=https://web.archive.org/web/20220330093755/https://www.phonearena.com/galaxy-s23-release-date-price-features-news|url-status=live}}</ref><ref>{{cite web|url=https://www.techadvisor.com/article/783313/samsung-galaxy-s23.html|title=Samsung Galaxy S23: Everything you need to know|last=Dominic|first=Preston|date=February 1, 2023|website=TechAdvisor|access-date=|archive-date=June 15, 2022|archive-url=https://web.archive.org/web/20220615125802/https://www.techadvisor.com/article/783313/samsung-galaxy-s23.html|url-status=live}}</ref><ref>{{cite web|url=https://www.techradar.com/news/samsung-galaxy-s23|title=Samsung Galaxy S23: what we know so far|last=James|first=Rogerson|date=February 1, 2023|website=TechRadar|access-date=|archive-date=March 19, 2022|archive-url=https://web.archive.org/web/20220319073829/https://www.techradar.com/news/samsung-galaxy-s23|url-status=live}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_s23_ultra_is_official_with_200mp_camera_and_snapdragon_8_gen_2-news-57398.php|title=Samsung Galaxy S23 Ultra is official with 200MP camera and bespoke Snapdragon 8 Gen 2|date=February 1, 2023|website=GSMArena|access-date=|archive-date=February 1, 2023|archive-url=https://web.archive.org/web/20230201183313/https://www.gsmarena.com/samsung_galaxy_s23_ultra_is_official_with_200mp_camera_and_snapdragon_8_gen_2-news-57398.php|url-status=live}}</ref> They collectively serve as the successor to the [[Samsung Galaxy S22]] series and the [[Samsung Galaxy S21|S21 FE]]. The S23, S23+ and S23 Ultra were the first to be released on February 17, 2023 while the S23 FE was released subsequently on October 26, 2023.<ref>{{Cite web|last=Johnson|first=Allison|date=October 3, 2023|title=Samsung's new "fan editions" of the Galaxy S23, Tab S9, and Buds bring flagship features to lower prices|url=https://www.theverge.com/2023/10/3/23901275/samsung-galaxy-s23-fe-tab-s9-buds-price-features|access-date=October 4, 2023|website=The Verge|language=en-US|archive-date=October 5, 2023|archive-url=https://web.archive.org/web/20231005000100/https://www.theverge.com/2023/10/3/23901275/samsung-galaxy-s23-fe-tab-s9-buds-price-features|url-status=live}}</ref>
+
+The Galaxy S23 series was succeeded by the [[Samsung Galaxy S24|Galaxy S24]] series, which was announced on January 17, 2024.<ref>{{Cite web|date=January 17, 2024|title=Everything Announced at Samsung Unpacked: S24 Phones, Galaxy AI and One Surprise Reveal|url=https://www.cnet.com/tech/mobile/everything-announced-at-samsung-unpacked-s24-phones-galaxy-ai-and-one-surprise-reveal/|access-date=October 22, 2025|website=CNET|language=en}}</ref>
+==Lineup==
+===Dimensions===
+The Galaxy S23 series includes three devices, which share the same lineup and screen sizes with the previous [[Samsung Galaxy S22|Galaxy S22]] series. The entry-level Galaxy S23 features a flat 6.1-inch (155&nbsp;mm) display. The Galaxy S23+ features similar hardware in a larger 6.6-inch (168&nbsp;mm) form factor, faster charging rate and larger battery capacity. At the top of the lineup, the Galaxy S23 Ultra features a curved 6.8-inch (173&nbsp;mm) display with the largest battery capacity in the lineup.<ref>{{Cite web|url=https://www.samsung.com/smartphones/galaxy-s23/|title=The all-new Galaxy Z Fold8 Ultra|website=www.samsung.com}}</ref>
+===Performance===
+Unlike the Samsung Galaxy S22 and previous generations, which in some African and all European and Latin American countries utilized Samsung's own [[Exynos]] chip, the Galaxy S23 series uses the Qualcomm's [[List of Qualcomm Snapdragon systems on chips#Snapdragon 8 Gen 2 (2023)|Snapdragon 8 Gen 2 for Galaxy]] chip in all countries, a first for the series.<ref>{{Cite web|last=Sohail|first=Omar|date=February 1, 2023|title=Samsung Uses A Different Snapdragon 8 Gen 2 For Every Galaxy S23; Here Are All The Differences|url=https://wccftech.com/snapdragon-8-gen-2-differences-in-the-galaxy-s23/|access-date=October 23, 2025|website=Wccftech|language=en-US}}</ref>
+
+The Qualcomm Snapdragon 8 Gen 2 for Galaxy, which is a special version of the Snapdragon 8 Gen 2 developed specifically for Samsung,<ref>{{Cite web|author1=Peter|title=Promo images feature a new 'Snapdragon 8 Gen 2 for Galaxy' logo|url=https://www.gsmarena.com/promo_images_feature_a_new_snapdragon_8_gen_2_for_galaxy_logo-news-57362.php |access-date=February 2, 2023 |website=GSMArena.com |language=en-US|archive-date=February 2, 2023 |archive-url=https://web.archive.org/web/20230202180017/https://www.gsmarena.com/promo_images_feature_a_new_snapdragon_8_gen_2_for_galaxy_logo-news-57362.php |url-status=live }}</ref><ref>{{Cite web |title=Snapdragon 8 Gen 2 Mobile Platform|url=https://www.qualcomm.com/products/application/smartphones/snapdragon-8-series-mobile-platforms/snapdragon-8-gen-2-mobile-platform |access-date=February 2, 2023|website=qualcomm.com |language=en |archive-date=December 31, 2022 |archive-url=https://web.archive.org/web/20221231042039/https://www.qualcomm.com/products/application/smartphones/snapdragon-8-series-mobile-platforms/snapdragon-8-gen-2-mobile-platform|url-status=live }}</ref> includes an Octa-Core CPU and an [[Adreno]] 740 GPU with a Qualcomm X70 modem for connectivity. The difference between the regular version of the Snapdragon 8 Gen 2 compared to the Samsung version is that the Samsung version features an overclocked Cortex-X3 core at 3.36&nbsp;GHz instead of 3.20&nbsp;GHz, and the Adreno 740 GPU has been overclocked to 719&nbsp;MHz instead of 680&nbsp;MHz.<ref>{{Cite web |title=What is the Qualcomm Snapdragon 8 Gen 2 for Galaxy? Everything you need to know|url=https://www.zdnet.com/article/what-is-the-qualcomm-snapdragon-8-gen-2-for-galaxy-everything-you-need-to-know/|access-date=February 2, 2023|publisher=ZDNet|language=en|archive-date=February 1, 2023|archive-url=https://web.archive.org/web/20230201202540/https://www.zdnet.com/article/what-is-the-qualcomm-snapdragon-8-gen-2-for-galaxy-everything-you-need-to-know/ |url-status=live }}</ref>
+==Design==
+[[File:Samsung Galaxy S23 Series Marketing Material.jpg|thumb|Back of the Samsung Galaxy S23 Cream (left), S23 Ultra Green (center), and S23+ Lavender (right)]]
+
+All models in the Samsung Galaxy S23 series are available in four standard colors: Cream, Lavender, Green, and Phantom Black, with four additional colors available only at samsung.com: Graphite and Lime, and the Galaxy S23 Ultra exclusives Red and Sky Blue.<ref>{{cite web|url=https://www.tomsguide.com/news/samsung-galaxy-s23-colors|title=Samsung Galaxy S23 colors — here are your options|last=Richard |first=Priday |date=February 1, 2023|website=Tom's Guide |access-date= |archive-date=February 2, 2023 |archive-url=https://web.archive.org/web/20230202141614/https://www.tomsguide.com/news/samsung-galaxy-s23-colors |url-status= live}}</ref><ref>{{cite web|url=https://www.phonearena.com/news/galaxy-s23-colors_id143167 |title=Galaxy S23 colors: all the official hues |last=Iskra |first=Petrova |date=February 1, 2023|website=PhoneArena |access-date= |archive-date=February 2, 2023 |archive-url=https://web.archive.org/web/20230202141650/https://www.phonearena.com/news/galaxy-s23-colors_id143167 |url-status= live}}</ref>
+{|class="wikitable"
+!
+!Galaxy S23 FE
+!Galaxy S23 and S23+
+!Galaxy S23 Ultra
+|-
+!Base colors
+|{{ubl|
+{{Color icon|#3e3e3e|}} Graphite
+|{{Color icon|#f9f3e7|}} Cream
+|{{Color icon|#615c7a|}} Purple
+|{{Color icon|#d9e5d1|}} Mint
+}}
+|{{ubl|
+{{Color icon|#232426|}} Phantom Black
+|{{Color icon|#f9f3e7|}} Cream
+|{{Color icon|#595e57|}} Green
+|{{Color icon|#eadee8|}} Lavender
+}}
+|{{ubl|
+{{Color icon|#232426|}} Phantom Black
+|{{Color icon|#f9f3e7|}} Cream
+|{{Color icon|#595e57|}} Green
+|{{Color icon|#eadee8|}} Lavender
+|{{Color icon|#343434|}} BMW M Edition
+}}
+|-
+!Online exclusive colors
+|{{ubl|
+{{Color icon|#7f93ac|}} Indigo
+|{{Color icon|#dc9c6e|}} Tangerine
+}}
+|{{ubl|
+{{Color icon|#6b6c70|}} Graphite
+|{{Color icon|#e3eabe|}} Lime
+}}
+|{{ubl|
+{{Color icon|#6b6c70|}} Graphite with black frame
+|{{Color icon|#e3eabe|}} Lime with silver frame
+|{{Color icon|#afbfd8|}} Sky Blue with silver frame
+|{{Color icon|#af4841|}} Red with black frame
+}}
+|}
+==Specifications==
+===Hardware===
+====Display====
+The Galaxy S23 series features a "Dynamic [[AMOLED]] 2X" display with [[HDR10+]] support, 1450 nits of peak brightness on the Galaxy S23 FE and 1750 nits of peak brightness on other models, and "dynamic tone mapping" technology. The Galaxy S23, S23+ and S23 Ultra use an ultrasonic in-screen [[fingerprint sensor]],<ref name=":specscompare">{{Cite web|title=Specs {{!}} Samsung Galaxy S23 vs S23+ vs S23 Ultra|url=https://www.samsung.com/global/galaxy/galaxy-s23-ultra/specs/ |access-date=February 1, 2023 |website=Samsung Global |language=en |archive-date=February 2, 2023 |archive-url=https://web.archive.org/web/20230202115354/https://www.samsung.com/global/galaxy/galaxy-s23-ultra/specs/|url-status=live}}</ref> while the Galaxy S23 FE uses an optical in-screen fingerprint sensor.
+{|class="wikitable" style="text-align:center"
+!scope="col"|Spec
+!scope="col"|Galaxy S23
+!scope="col"|Galaxy S23+
+!scope="col"|Galaxy S23 Ultra
+!Galaxy S23 FE
+|-
+!scope="row"|Display size
+|{{convert|6.1|in|0|abbr=on}}
+|{{convert|6.6|in|0|abbr=on}}
+|{{convert|6.8|in|0|abbr=on}}
+|{{convert|6.4|in|0|abbr=on}}
+|-
+!scope="row"|Resolution
+|colspan="2"|2340×1080
+|3120×1440
+|2340×1080
+|-
+!scope="row"|Density
+|~425 ppi
+|~393 ppi
+|~500 ppi
+|~403 ppi
+|-
+!scope="row"|Aspect ratio
+|colspan="3"|19.5:9
+|19.3:9
+|-
+!scope="row"|Max refresh rate
+|colspan="4"|120&nbsp;Hz
+|-
+!scope="row"|Variable refresh rate
+|colspan="2"|48&nbsp;Hz to 120&nbsp;Hz
+|1&nbsp;Hz to 120&nbsp;Hz
+|60&nbsp;Hz to 120&nbsp;Hz
+|-
+!scope="row"|Panel
+|colspan="4"|Dynamic AMOLED 2X, HDR10+
+|-
+!scope="row"|Cover glass
+|colspan="3"|[[Gorilla Glass|Gorilla Glass Victus 2]]
+|[[Gorilla Glass|Gorilla Glass 5]]
+|}
+====Cameras====
+The Galaxy S23 and S23+ have a 50&nbsp;MP wide sensor, a 10&nbsp;MP telephoto sensor and a 12&nbsp;MP ultrawide sensor. The S23 Ultra has a 200&nbsp;MP wide sensor, two 10&nbsp;MP telephoto sensors and a 12&nbsp;MP ultrawide sensor. The front camera uses a 12&nbsp;MP sensor on all three models.<ref name=":specscompare"/>
+{|class="wikitable" style="text-align:center"
+|+Camera comparison on the Galaxy S23 series<ref name=":specscompare"/><ref>{{Cite web|last=Anastasov|first=Aleksandar |date=May 20, 2024|title=Galaxy S23 camera: specs, notable features, and more|url=https://www.phonearena.com/news/samsung-galaxy-s23-camera_id143305 |access-date=July 11, 2026|website=PhoneArena|language=en-US}}</ref>
+!Models
+!Galaxy S23 FE
+!Galaxy S23 & S23+
+!Galaxy S23 Ultra
+|-
+!Wide
+|colspan="2"|50 MP (f/1.8)
+|200 MP (f/1.7)
+|-
+!Ultrawide
+|12 MP (f/2.2)
+|12 MP (f/2.2)
+|12 MP (f/2.2)
+Dual Pixel PDAF
+|-
+!Telephoto
+|8 MP (3x)
+|10 MP (3x)
+|10 MP (3x)
+|-
+![[Periscope lens|Periscope Telephoto]]
+|colspan="2"|–
+|10 MP (10x)
+|-
+!Front
+|10 MP (f/2.4)
+|colspan="2"|12 MP (f/2.2)
+|-
+!colspan="4"|All models support 8K video recording at up to 30 fps.
+|}
+====Batteries====
+The Galaxy S23, S23+, S23 Ultra, and S23 FE contain non-removable 3,900&nbsp;mAh, 4,700&nbsp;mAh, 5,000&nbsp;mAh, and 4,500&nbsp;mAh [[Lithium-ion battery|Li-ion]] batteries respectively.<ref>{{cite web|url=https://www.ifixit.com/Teardown/Galaxy+S23+Teardown/158006|title=Galaxy S23 Teardown|website=iFixit|last=Alfani|first=Andrea|date=February 17, 2023 |access-date=March 1, 2023|archive-date=March 1, 2023|archive-url=https://web.archive.org/web/20230301114033/https://www.ifixit.com/Teardown/Galaxy+S23+Teardown/158006 |url-status=live}}</ref> The S23 and S23 FE support wired charging over [[USB-C]] at up to 25W (using [[USB hardware#USB Power Delivery|USB Power Delivery]]) while the S23+ and S23 Ultra have faster 45W charging, branded by Samsung as "Super Fast Charging 2.0".<ref>{{cite web|url=https://www.dukakeen.com/product/samsung-galaxy-s23-ultra-5g-1tb-green-price-in-bahrain// |title= Samsung Galaxy S23 Ultra battery |date=February 14, 2023|website=Dukakeen|access-date= }}</ref> All three have [[Qi (standard)|Qi]] inductive charging up to 15W. The phones also have the ability to charge other Qi-compatible devices from the S23's own battery power, which is branded as "Wireless PowerShare," at up to 4.5W.<ref>{{cite web|url=https://www.phonearena.com/news/samsung-galaxy-S23-battery_id143280 |title=Samsung Galaxy S23 battery life|last=Victor |first=Haristov |date=February 1, 2023|website=PhoneArena |access-date= |archive-date=February 9, 2023 |archive-url=https://web.archive.org/web/20230209182427/https://www.phonearena.com/news/samsung-galaxy-S23-battery_id143280 |url-status= live}}</ref>
+{|class="wikitable" style="text-align:center"
+!
+!Galaxy S23
+!Galaxy S23+
+!Galaxy S23 Ultra
+!Galaxy S23 FE
+|-
+!Battery capacity
+|3,900 mAh
+|4,700 mAh
+|5,000 mAh
+|4,500 mAh
+|-
+!Wired charging speed
+|25&#x20;W
+|colspan="2"|45&#x20;W
+|25&#x20;W
+|-
+![[Qi2]] wireless charging speed
+|colspan="4"|15&#x20;W
+|-
+!Reverse wireless charging speed
+|colspan="4"|4.5&#x20;W
+|-
+!{{Reference column heading}}
+|colspan="4"|<ref>{{Cite web|last=Lee|first=Derrek|date=February 1, 2023|title=Samsung launches the Galaxy S23 series with bigger batteries and an even bigger camera|url=https://www.androidcentral.com/phones/samsung-galaxy-s23-launch |access-date=July 11, 2026 |website=Android Central |language=en}}</ref><ref>{{Cite web |date=October 26, 2023 |title=Samsung's Galaxy S23 FE Arrives With Bigger Battery and Larger Screen|url=https://www.cnet.com/tech/mobile/samsungs-galaxy-s23-fe-arrives-with-a-bigger-battery-and-larger-screen/|access-date=July 11, 2026 |website=CNET|language=en}}</ref>
+|}
+====Memory and storage====
+The Samsung Galaxy S23 and Galaxy S23 FE offer 8&nbsp;GB of RAM with 128&nbsp;GB, 256&nbsp;GB, and, in some regions, 512&nbsp;GB of internal storage options on the Galaxy S23. The Galaxy S23+ offers 8&nbsp;GB of RAM with 256&nbsp;GB and 512&nbsp;GB of internal storage options. The Galaxy S23 Ultra has 8&nbsp;GB or 12&nbsp;GB of RAM and 256&nbsp;GB, 512&nbsp;GB, and 1&nbsp;TB of internal storage options.<ref name=":specscompare"/>
+
+The 128&nbsp;GB versions of the Galaxy S23 and Galaxy S23 FE use the older [[UFS 3.1]] storage format, while versions with 256&nbsp;GB and more use the newer, faster and more efficient [[UFS 4.0]].<ref name=":1">{{Cite web |last=Shaik |first=Asif Iqbal |date=January 19, 2023 |title=Galaxy S23 uses new RAM and storage standards|url=https://www.sammobile.com/news/galaxy-s23-lpddr5x-ram-ufs-4-storage-standards/ |access-date=July 11, 2026|website=SamMobile |language=en-US}}</ref>
+{|class="wikitable defaultcenter"
+!scope="col"|Model
+!scope="col"|Memory
+!scope="col"|Storage options
+!scope="col"|Storage type
+|-
+!scope="row"|Galaxy S23
+|rowspan="2"|8 GB
+|128 GB / 256 GB / 512 GB
+|UFS 3.1 <small>(128 GB)</small><br>UFS 4.0 <small>(256/512 GB)</small>
+|-
+!scope="row"|Galaxy S23+
+|256 GB / 512 GB
+|rowspan="2"|UFS 4.0
+|-
+!scope="row"|Galaxy S23 Ultra
+|8 GB / 12 GB
+|256 GB / 512 GB / 1 TB
+|-
+!Galaxy S23 FE
+|8 GB
+|128 GB / 256 GB
+|UFS 3.1
+|-
+!{{Reference column heading}}
+|colspan="3"|<ref name=":1"/><ref>{{Cite web |last=Walker-Todd |first=Alex |date=February 15, 2023 |title=Samsung Galaxy S23 specs: S23, S23 Plus and S23 Ultra specifications and details |url=https://www.techradar.com/features/samsung-galaxy-s23-specs |access-date=July 11, 2026|website=TechRadar|language=en}}</ref><ref>{{Cite web|title=Galaxy S23 FE review (Exynos): Samsung's most value-packed 2023 phone|url=https://www.sammobile.com/samsung/galaxy-s23-fe/review/|access-date=July 11, 2026|website=SamMobile|language=en-US}}</ref>
+|}
+====Connectivity====
+Samsung Galaxy S23, S23+, and S23 Ultra support [[5G]] SA/NSA/Sub6, [[Wi-Fi 6E]], and [[Bluetooth 5.3]] connectivity.
+===Software===
+The Samsung Galaxy S23 phones were released with [[Android 13]] with Samsung's [[One UI]] 5.1 software. [[Samsung Knox]] is included for enhanced device security, and a separate version exists for enterprise use. Alongside the [[Samsung Galaxy Z Fold 5|Galaxy Z Fold 5]], [[Samsung Galaxy Z Flip 5|Galaxy Z Flip 5]] and [[Samsung Galaxy Tab S9|Galaxy Tab S9]] series, they are the last Samsung flagships to support 32-bit applications<ref>{{Cite web |title=Sunsetting 32-bit app support on Samsung devices {{!}} Knox SDK {{!}} Samsung Knox Documentation |url=https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |access-date=February 7, 2025 |website=docs.samsungknox.com |archive-date=February 7, 2025 |archive-url=https://web.archive.org/web/20250207080443/https://docs.samsungknox.com/dev/knox-sdk/kbas/kba-1150-sunsetting-32-bit-app-support-on-samsung-devices/ |url-status=live }}</ref> and are set to receive 4 OS upgrades and 5 years of security updates (support ending within 2028).<ref name=":0">{{Cite web |last1=SamMobile |last2=Matei |first2=Mihai |date=February 1, 2023 |title=How many updates will the Samsung Galaxy S23 series get? |url=https://www.sammobile.com/news/how-many-updates-samsung-galaxy-s23-series/ |access-date=February 2, 2023 |website=SamMobile |language=en-US |archive-date=February 2, 2023 |archive-url=https://web.archive.org/web/20230202180020/https://www.sammobile.com/news/how-many-updates-samsung-galaxy-s23-series/ |url-status=live }}</ref> It also marks the last time these devices will receive this level of support, as [[Samsung Galaxy S24|its successors]] all had 7 years of support.<ref>{{Cite web |last=Elliott |first=Matt |date=January 17, 2024 |title=Samsung Extends Android and Security Updates to 7 Years |url=https://www.cnet.com/tech/mobile/samsung-extends-android-and-security-updates-to-7-years/ |access-date=November 15, 2025 |website=CNET |language=en |quote=Seven years of security and OS upgrades [for the Galaxy S24] is a big jump up from the five years of security and four years of OS updates in last year's Galaxy S23 models}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''S23'''<br>'''S23+'''<br>'''S23 Ultra'''
+| rowspan="2" |[[Android 13]]<br><small>(One UI 5.1)</small>
+|rowspan="2"|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November<ref>{{Cite web|last=Mishra|first=Abhijeet |date=November 21, 2023|title=Galaxy S23 FE is getting the Android 14 One UI 6.0 update!|url=https://www.sammobile.com/news/galaxy-s23-fe-android-14-one-ui-6-0-update/ |access-date=April 9, 2026|website=SamMobile |language=en-US}}</ref>/December 2023''</small><ref>{{Cite web|last=Mishra|first=Abhijeet|date=October 30, 2023|title=BREAKING: Stable Galaxy S23 Android 14 (One UI 6.0) update is here!|url=https://www.sammobile.com/news/stable-galaxy-s23-android-14-one-ui-6-0-update-released-beta-testers/ |access-date=April 9, 2026|website=SamMobile|language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''March 2024''</small><ref>{{Cite web|last=Mishra|first=Abhijeet|date=March 28, 2024|title=BREAKING: Galaxy S23 One UI 6.1 update is now live!|url=https://www.sammobile.com/news/samsung-galaxy-s23-one-ui-6-1-update-rollout-begins/ |access-date=April 9, 2026|website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1.1)</small><br><small>''September 2024''</small>
+| rowspan="2" |[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''April 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=April 22, 2025 |title=Breaking: Galaxy S23 gets stable One UI 7.0 (Android 15) update |url=https://www.sammobile.com/news/galaxy-s23-stable-one-ui-7-android-15-update-released-korea/ |access-date=April 9, 2026 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=April 28, 2025 |title=Galaxy S23 FE starts getting One UI 7 update |url=https://www.sammobile.com/news/galaxy-s23-fe-one-ui-7-update-korea-released/ |access-date=April 9, 2026 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=September 29, 2025 |title=Stable One UI 8 update starts rolling out for Galaxy S23 series |url=https://www.sammobile.com/news/galaxy-s23-stable-one-ui-8-update-released/ |access-date=April 9, 2026 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=September 29, 2025 |title=Galaxy S23 FE too gets the One UI 8 stable update |url=https://www.sammobile.com/news/galaxy-s23-fe-gets-one-ui-8-stable-update/ |access-date=April 9, 2026 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>May 2026</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=May 18, 2026 |title=Galaxy S23 series, including Galaxy S23 FE, gets stable One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-s23-series-stable-one-ui-8-5-update/ |access-date=May 19, 2026 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=October 14, 2026 |title=Galaxy S23 stable One UI 9.0 (Android 17) update is out |url=https://www.sammobile.com/news/galaxy-s23-stable-one-ui-9-0-android-17-update-out/ |access-date=October 14, 2026 |website=SamMobile |language=en-US}}</ref>
+|rowspan="2"|''Within 2028''<ref name=":0"/>
+|-
+|'''S23 FE'''
+|
+|}
+
+==Gallery==
+<gallery>
+Samsung Galaxy S23 Series.jpg|Samsung Galaxy S23 series
+Samsung Galaxy S23 Ultra, 512 GB, Lavender 20230416 HOF00318 RAW-Export cens.png|Back view of the Samsung Galaxy S23 Ultra
+Samsung Galaxy S23 Ultra, 512 GB, Lavender mit S-Pen 20230416 HOF00335 RAW-Export cens.png|S23 Ultra with its [[S Pen]]
+Samsung Galaxy S23 Ultra, 512 GB, Lavender 20230416 HOF00358 RAW-Export.png|The protruding cameras of the S23 Ultra
+</gallery>
+==Reception==
+According to ''[[IGN]]'', the Galaxy S23 Ultra "truly delivers on every aspect of a premium Android phone", praising its display, performance, camera, and battery life, while criticizing its high price.<ref>{{Cite web|last=Lee|first=Kevin |date=2023-02-11 |title=Samsung Galaxy S23 Ultra Review|url=https://www.ign.com/articles/samsung-galaxy-s23-ultra-review |access-date=2026-11-02|website=IGN|language=en}}</ref> ''[[The Verge]]''<nowiki/>'s review praised the S23 Ultra for its "exceptional performance", but criticized the high price and lack of "groundbreaking new features".<ref>{{Cite web|last=Johnson|first=Allison|date=2023-02-15|title=Samsung Galaxy S23 Ultra review: practically peerless|url=https://www.theverge.com/23598871/samsung-galaxy-s23-ultra-review-camera-battery-screen-s-pen |access-date=2026-11-02 |website=The Verge |language=en-US}}</ref>
+==See also==
+*[[Comparison of Samsung Galaxy S smartphones]]
+*[[List of longest smartphone telephoto lenses]]
+==Notes==
+{{Notelist}}
+==References==
+{{Reflist}}
+==External links==
+{{Commons category|Samsung Galaxy S23}}
+*[https://www.samsung.com/global/galaxy/galaxy-s23/ Galaxy S23 & S23+] – official website
+*[https://www.samsung.com/global/galaxy/galaxy-s23-ultra/ Galaxy S23 Ultra] – official website
+*[https://www.samsung.com/us/smartphones/galaxy-s23-fe/ Galaxy S23 FE] – official website
+{{S-start}}
+{{S-bef|before = [[Samsung Galaxy S22]]}}
+{{S-ttl|title = Samsung Galaxy S23|years = 2023}}
+{{S-aft|after = [[Samsung Galaxy S24]]}}
+{{S-end}}
+{{Samsung Galaxy S|smartphones=yes|tablets=yes}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Discontinued Samsung Galaxy smartphones|S23]]
+[[Category:Samsung Galaxy S series|S23]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 8K video recording]]
+[[Category:Mobile phones introduced in 2023]]

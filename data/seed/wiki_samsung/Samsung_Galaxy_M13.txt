@@ -1,0 +1,86 @@
+{{Short description|Android smartphone by Samsung}}
+{{Distinguish|Samsung Galaxy A13|Samsung Galaxy F13}}
+{{Infobox mobile phone
+| name             = Samsung Galaxy M13<br />Samsung Galaxy M13 5G
+| codename         = 
+| logo             = <!-- file name only, i.e. example.png -->
+| logo_size        = <!-- include "px" - Uses users default image size if omitted -->
+| image            = Galaxym13.png
+| image_size       = 250px
+| alt              = 
+| caption          = The back of the [[India|Indian]] Samsung Galaxy M13
+| brand            = [[Samsung Galaxy]]
+| manufacturer     = [[Samsung Electronics]]
+| slogan           = <!-- Phone-specific slogan; must cite source -->
+| colors           = 
+| series           = [[Samsung Galaxy M series]]
+| model_number     = 
+| networks         = '''M13:''' GSM / HSPA / LTE<br />'''M13 5G:''' GSM / HSPA / LTE / 5G NR
+| released         = '''M13:''' {{Start date and age|2022|05|27}}<br />'''M13 5G:''' {{Start date and age|2022|07|23}}
+| available        = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued     = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = [[Samsung Galaxy M12]]
+| successor        = [[Samsung Galaxy A05|Samsung Galaxy M14]]<br />[[Samsung Galaxy M14 5G]]
+| related          = [[Samsung Galaxy F13]]<br />[[Samsung Galaxy M23 5G]]<br />[[Samsung Galaxy M33 5G]]<br />[[Samsung Galaxy M53 5G]]
+| type             = [[Smartphone]]
+| form_factor      = [[Slate phone|Slate]]
+| dimensions       = {{ubl|'''M13:''' {{convert|165.4|mm|in|abbr=on}} H <br /> {{convert|76.9|mm|in|abbr=on}} W <br /> {{convert|8.4|mm|in|abbr=on}} D
+|'''M13 5G:''' {{convert|164.5|mm|in|abbr=on}} H <br /> {{convert|76.5|mm|in|abbr=on}} W <br /> {{convert|8.8|mm|in|abbr=on}} D
+}}
+| weight           = {{ubl|'''M13:''' {{convert|192|g|oz|abbr=on}}
+|'''M13 5G:''' {{convert|195|g|oz|abbr=on}}
+}}
+| os               = [[Android 12]] with [[One UI 4.1]]
+| soc              = {{ubl|'''M13:''' [[Samsung Exynos]] 850 (8nm)
+|'''M13 5G:''' MediaTek MT6833 Dimensity 700 (7 nm)
+}}
+| cpu              = {{ubl|'''M13:''' Octa-core (4x2.0 GHz Cortex-A55 & 4x2.0 GHz Cortex-A55)
+|'''M13 5G:''' Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+}}
+| gpu              = '''M13:''' Mali-G52<br />'''M13 5G:''' Mali-G57
+| modem            = 
+| memory           = 4{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage          = 64{{Nbsp}}GB, 128{{Nbsp}}GB eMMC 5.1
+| memory_card      = microSDXC
+| sim              = Dual SIM (Nano-SIM, dual stand-by)
+| battery          = 6000{{Nbsp}}mAh
+| charging         = Fast charging 15W
+| input            = [[Multi-touch]] [[Touchscreen|screen]]<br />[[USB-C|USB Type-C 2.0]]<br />'''Sensors:''' {{ubl|
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Compass]]
+}}
+| display          = {{ubl|'''M13:''' {{convert|6.6|in|mm|abbr=on}}
+|'''M13 5G:''' {{convert|6.5|in|mm|abbr=on}}
+|'''All:''' Infinity-U Display<br />{{resx|1080|2408}} resolution, 20:9 [[aspect ratio]] (~266 ppi density)<br />PLS LCD
+}}
+| external_display = 
+| rear_camera      = {{ubl|'''M13:''' 50 MP, f/1.8, (wide), PDAF<br />5 MP, f/2.2, 123˚ (ultrawide)<br />2 MP, f/2.4, (depth)
+|'''M13 5G:''' 50 MP, f/1.8, (wide), PDAF<br />2 MP, f/2.4, (depth)
+|'''Both:''' LED flash, panorama, HDR<br />1080p@30fps
+}}
+| front_camera     = '''M13:''' 8 MP, f/2.2, (wide)<br />'''M13 5G:''' 5 MP, f/2.0, (wide)<br />'''Both:''' 1080p@30fps
+| sound            = Loudspeaker<br />3.5mm jack
+| connectivity     = Wi-Fi 802.11 a/b/g/n/ac, dual-band, hotspot<br />Bluetooth 5.0, A2DP, LE<br />A-GPS, GLONASS, GALILEO, BDS
+| water_resistance = n/a
+| other            = 
+| sar              = 
+| hac              = 
+| website          = <!-- {{URL|www.example.com}} -->
+| references       = <ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m13-11564.php|title= Samsung Galaxy M13|author=<!--Not stated--> |date= 27 May 2022|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m13_5g-11633.php|title= Samsung Galaxy M13 5G|author=<!--Not stated--> |date= 14 July 2022|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url= https://specs-tech.com/en/samsung-galaxy-m13/|title= Samsung Galaxy M13 Specifications|author= <!--Not stated-->|date= 27 May 2022|website= Specs-Tech|publisher= |access-date= |quote= |archive-date= 5 June 2023|archive-url= https://web.archive.org/web/20230605054712/https://specs-tech.com/en/samsung-galaxy-m13/|url-status= dead}}</ref><ref>{{cite web |url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-M13|title= Samsung Galaxy M13 Price & Specs|author=<!--Not stated--> |date= 29 May 2022|website= GadgetsNow|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://gadgets360.com/samsung-m13-price-in-india-107909|title= Samsung Galaxy M13|author=<!--Not stated--> |date= 29 May 2022|website= Gadgets360|publisher= |access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy M13''' is an [[Android (operating system)|Android]]-based [[smartphone]] manufactured by [[Samsung Electronics]] as a part of its [[Samsung Galaxy M series|Galaxy M series]]. This phone was announced on 27 May 2022.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_quietly_makes_the_galaxy_m13_official-news-54450.php|title=Samsung quietly makes the Galaxy M13 official|website=gsmArena|date=27 May 2022}}</ref><ref>{{cite web|url= https://timesofindia.indiatimes.com/gadgets-news/samsung-galaxy-m13-with-exynos-850-launched-specifications-price/articleshow/91839543.cms|title= Samsung Galaxy M13 with Exynos 850 launched: Specifications, price|author= TIMESOFINDIA.COM|date= 27 May 2022|website= GadgetsNow|publisher= |access-date= |quote= }}</ref><ref>{{cite web|url= https://www.91mobiles.com/hub/samsung-galaxy-m13-5g-launched-price-specifications-availability/|title= Samsung Galaxy M13 launched: 5,000mAh battery, 50MP triple cameras, and more|author= Ronil Thakkar|date= 27 May 2022|website= 91 Mobiles|publisher= |access-date= |quote= |archive-date= 5 June 2023|archive-url= https://web.archive.org/web/20230605054712/https://www.91mobiles.com/hub/samsung-galaxy-m13-5g-launched-price-specifications-availability/|url-status= dead}}</ref><ref>{{cite web |url= https://www.phonearena.com/news/Samsung-Galaxy-M13-press-renders-leaked_id140385|title= Samsung Galaxy M13 high-res renders leaked ahead of launch|author= Cosmin Vasile|date= 25 May 2022|website= PhoneArena|publisher= |access-date= |quote=}}</ref>
+
+== References ==
+{{Reflist}}
+
+{{Samsung Galaxy M}}
+{{Samsung phones}}
+
+[[Category:Discontinued Samsung Galaxy smartphones|M13]]
+[[Category:Samsung Galaxy M series|M13]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]

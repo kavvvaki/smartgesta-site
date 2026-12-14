@@ -1,0 +1,86 @@
+{{Short description|Android-based smartphone}}
+{{Distinguish|Samsung Galaxy A53 5G}}
+{{Infobox mobile phone
+| name = Samsung Galaxy M53 5G<br>Samsung Galaxy Quantum 3
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = <!-- file name only, i.e. example.png -->
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = 
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Green, Blue, Emerald Brown
+| series = [[Samsung Galaxy M series]]
+| model_number = SM-M536B, SM-M536B/DS, SM-M536B/DSN, SM-M536S
+| networks = GSM / HSPA / LTE / 5G
+| released = {{Start date and age|2022|04|07}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy M52 5G]]
+| successor = [[Samsung Galaxy M54 5G]]<br />[[Samsung Galaxy Quantum 4]]
+| related = [[Samsung Galaxy M13]]<br />[[Samsung Galaxy M23 5G]]<br />[[Samsung Galaxy M33 5G]]
+| type = [[Phablet]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|164.7|mm|in|abbr=on}} H <br /> {{convert|77|mm|in|abbr=on}} W <br /> {{convert|7.4|mm|in|abbr=on}} D
+| weight = {{convert|176|g|oz|abbr=on}}
+| os = {{ubl|'''Original: '''[[Android 12]] with [[One UI]] 4.1|'''Current: '''[[Android 16]] with [[One UI]] 8}}
+| soc = MediaTek MT6877 Dimensity 900 5G (6 nm)
+| cpu = Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MC4
+| modem = 
+| memory = 6GB, 8GB [[Random Access Memory|RAM]]
+| storage = 128GB, 256GB
+| memory_card = microSDXC
+| sim = Dual SIM (Nano-SIM, dual stand-by)
+| battery = 5000 mAh
+| charging = Fast charging 25W
+| input = {{Plainlist|
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (side-mounted)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Compass]]
+}}
+| display = {{convert|6.7|in|mm|abbr=on}}, Infinity-O Display<br />1080 x 2408 resolution, 20:9 [[aspect ratio]] (~394 ppi density)<br />Super AMOLED Plus, 120Hz [[refresh rate]]
+| external_display = 
+| rear_camera = 108 [[Megapixel|MP]], f/1.8, (wide), PDAF<br />8 [[Megapixel|MP]], f/2.2, (ultrawide), 1/4", 1.12&nbsp;μm<br />2 [[Megapixel|MP]], f/2.4, (depth)<br />2 [[Megapixel|MP]], f/2.4, (macro)<br />LED flash, panorama, HDR<br />[[4K resolution|4K]]@30fps, [[1080p]]@30/60fps
+| front_camera = 32 [[Megapixel|MP]], f/2.2, 26mm (wide)<br />[[4K resolution|4K]]@30fps, [[1080p]]@30fps
+| sound = Loudspeaker
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5.2|Bluetooth 5.2]], A2DP, LE<br />A-GPS, GLONASS, GALILEO, BDS
+| water_resistance = 
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/in/smartphones/galaxy-m53/}}
+| references = <ref name=":gsmarena">{{cite web |url= https://www.gsmarena.com/samsung_galaxy_m53-11439.php|title= Samsung Galaxy M53|author= GSMArena|date= 7 April 2022|website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref><ref name=":Specs">{{cite web |url= https://www.samsung.com/uk/smartphones/galaxy-m/galaxy-m53-5g-green-128gb-sm-m536bzggeub/|title= Samsung Galaxy M53 5G Specs|author= |date= 7 April 2022|website= Samsung UK|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-M53-5G|title= Samsung Galaxy M53 5G|author= GadgetsNow|date= 7 April 2022|website= www.gadgetsnow.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url= https://specs-tech.com/en/samsung-galaxy-m53/|title= Samsung Galaxy M53 5G Specs, Prices, and features|author= Specs Tech|date= 7 April 2022|website= www.specs-tech.com|publisher= |access-date= |quote= |archive-date= 5 June 2023|archive-url= https://web.archive.org/web/20230605060110/https://specs-tech.com/en/samsung-galaxy-m53/|url-status= dead}}</ref><ref>{{cite web |url= https://www.91mobiles.com/samsung-galaxy-m53-5g-price-in-india|title= Samsung Galaxy M53 5G Full specs|author= 91Mobiles|date= 7 April 2022|website= www.91mobiles.com|publisher= |access-date= |quote=}}</ref>
+}}
+[[File:Galaxy_M53_5G.jpg|thumb|alt=Samsung Modelo Galaxy M53 5G|Samsung Galaxy M53 5G]]
+The '''Samsung Galaxy M53 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy M series|Galaxy M series]]. This phone was announced on 7 April 2022.<ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_m53_goes_official_a_budget_a73_that_keeps_the_108mp_camera-news-53876.php|title=Samsung Galaxy M53 goes official: a budget A73 that keeps the 108MP camera|website=gsmArena|date=9 April 2022}}</ref><ref>{{cite web|url= https://www.91mobiles.com/hub/samsung-galaxy-m53-5g-specifications-design-images-launch-date/|title= Samsung Galaxy M53 5G specifications and design officially revealed; launching on March 27th|author= 91Mobiles|date= |website= www.91mobiles.com|publisher= |access-date= |quote= |archive-date= 2022-03-24|archive-url= https://web.archive.org/web/20220324175345/https://www.91mobiles.com/hub/samsung-galaxy-m53-5g-specifications-design-images-launch-date/|url-status= dead}}</ref><ref>{{cite web |last1=LLP |first1=Quick Mobile |title=Samsung Galaxy M53 5G to be launched in India on April 22 |url=https://www.quickmobile.in/blog/samsung-galaxy-m53-5g-to-be-launched-in-india-on-april-22 |website=www.quickmobile.in |access-date=19 April 2022 |language=en}}</ref> Its key features are MediaTek's SoC Dimensity 900 5G, 120&nbsp;Hz Super AMOLED Plus display, a triple camera setup with a 108 MP main camera and a 5000 mAh battery with 25W fast charging support.
+
+It is the last Samsung smartphone ever to be intended officially for market of the Russian Federation.
+
+== Specifications ==
+=== Hardware ===
+Samsung Galaxy M53 5G is powered by MediaTek Dimensity 900 5G [[System on a chip|SoC]] with 6&nbsp;nm process, an integrated [[5G]] modem, an octa-core [[Central processing unit|CPU]] comprising a high performance cluster with 2x 2.4&nbsp;GHz Cortex-A78 Gold cores and a power efficiency cluster with 6x 2.0&nbsp;GHz Cortex-A55 Silver cores and Mali-G68 MC4 [[Graphics processing unit|GPU]].<ref name=":gsmarena" /><ref name=":Specs" /> It has a 6.7 inch (172&nbsp;mm) Super [[AMOLED]] Plus display with 1080x2400 pixels resolution, 20:9 aspect ratio, ~393 ppi pixel density, 120&nbsp;Hz refresh rate and 16M colors.<ref name=":gsmarena" /><ref name=":Specs" /> It features a triple camera setup at the rear with a 108 MP main camera with f/1.8 aperture, an 8 MP ultrawide-angle camera with f/2.2 aperture, a 2 MP macro camera with f/2.4 aperture, and a 2 MP depth camera with f/2.4 aperture. There is a 32 MP front-facing camera with f/2.2 aperture located in the circular punch hole of the display. It supports [[4K resolution|4K]] video recording from the main camera and the front facing camera.<ref name=":gsmarena" /><ref name=":Specs" /> It has a 5000 [[Ampere hour|mAh]] non-removable battery with 25W fast charging support. However, there isn't a 25W charger in the box and it needs to be bought separately.<ref name=":gsmarena" /><ref name=":Specs" /> It comes with 6/8 [[Gigabyte|GB]] [[Random-access memory|RAM]] and 128 / 256 GB internal storage and supports memory expansion via the hybrid SIM/microSD card slot up to 1 TB.<ref name=":gsmarena" /><ref name=":Specs" />
+
+=== Software ===
+Samsung Galaxy M53 5G is shipped with [[Android 12]] and Samsung's proprietary user interface [[One UI]] 4.1. It comes with [[Samsung Knox|Knox Security Suite]] and AltZMode.<ref name=":Specs" />
+
+== References ==
+{{reflist}}
+
+{{Samsung phones}}
+{{Samsung Galaxy M}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|M53]]
+[[Category:Samsung Galaxy M series|M53]]

@@ -1,0 +1,181 @@
+{{Short description|2024 Android-based smartphones manufactured by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A16<br>Samsung Galaxy A16 5G
+| logo = Logo Samsung Galaxy A16 (2024).png
+| logo_size = 
+| image = Samsung Galaxy A16 5G 2025.jpg
+| image_size = 
+| also_sold_as = Galaxy M16 5G<br>Galaxy F16 5G<br>Galaxy Buddy 4 (South Korea)<br>Galaxy Wide 8 (South Korea)
+| manufacturer = [[Samsung Electronics]]
+| brand = [[Samsung]]
+| series = [[Samsung Galaxy A series|Galaxy A]]
+| family = [[Samsung Galaxy]]
+| networks = '''A16:''' 2G / 3G / 4G LTE<br>'''A16 5G/M16/F16:''' 2G / 3G / 4G LTE / 5G NR
+| released = {{Start date and age|2024|10|07}}
+| available = 
+| discontinued = <!-- {{End date and age|YYYY|MM|DD}}-->
+| predecessor = [[Samsung Galaxy A15]]
+| successor = [[Samsung Galaxy A17]]
+| related = [[Samsung Galaxy A06]]<br>[[Samsung Galaxy A26 5G]]<br>[[Samsung Galaxy A36 5G]]<br>[[Samsung Galaxy A56 5G]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|164.4|mm|in|abbr=on}} H<br>{{convert|77.9|mm|in|abbr=on}} W<br>{{convert|7.9|mm|in|abbr=on}} D
+| weight = {{convert|200|g|oz|abbr=on}}
+| os = '''''Galaxy A16 (LTE & 5G)''''':<br>'''Original''': [[Android 14]] with [[One UI|One UI 6.1]]<br>'''''Galaxy M16/F16 5G''''':<br>'''Original''': [[Android 15]] with [[One UI|One UI 7.0]]<br><br>'''Current (for A16 LTE/ A16 5G/M16)''': [[Android 17]] with [[One UI|One UI 9.0]]<br>'''(for F16)''': [[Android 16]] with [[One UI|One UI 8.5]]
+| soc = '''A16:''' [[Mediatek]] Helio G99 (6nm)<br>'''A16 5G/M16/F16:''' [[Samsung Exynos|Exynos]] 1330 (5 nm), Mediatek Dimensity 6300 (6 nm)
+| cpu = Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) or Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G68 MP2, Mali-G57 MC2
+| modem = 
+| memory = 4, 6 or 8&nbsp;GB
+| storage = 128, 256&nbsp;GB
+| sim = [[Nano-SIM]]
+| battery = 5000&nbsp;[[mAh]]
+| charging = 25&nbsp;W Super Fast Charging (Charger not included in box)
+| input = [[Multi-touch]] [[Touchscreen|screen]]<br>[[USB-C|USB Type-C 2.0]]<br>[[Fingerprint scanner]]<br>[[Accelerometer]]<br>[[Gyroscope]]<br>[[Compass]]
+| display = {{convert|6.7|in|mm|abbr=on}}<br>1080 x 2340 px resolution, 19.5:9 ratio (~396 ppi density)<br>Super AMOLED, 90Hz, 800 nits (HBM)
+| rear_camera = '''Triple-Camera Setup'''<br>'''Primary:''' [[Samsung]] ISOCELL S5KJN1; 50 [[Megapixel|MP]], [[f-number|f/]]1.8, 26mm, FoV 78.7°, 1/2.76", 0.64[[Micrometre|μm]], AF<br>'''Ultrawide:''' SmartSens SC501; 5 [[Megapixel|MP]], [[f-number|f/]]2.2, 17mm, FoV 104.3°, 1/5.0", 1.12[[Micrometre|μm]]<br>'''Macro:''' GalaxyCore GC02M1;  2 [[Megapixel|MP]], [[f-number|f/]]2.4, 1/5.0", 1.75[[Micrometre|μm]]<br>'''Camera features:''' LED flash, [[Panorama]], [[High dynamic range|HDR]]<br>'''Video recording:''' [[1080p]]@30[[Frame rate|fps]], gyro-EIS
+| front_camera = GalaxyCore GC13A0; 13 [[Megapixel|MP]], [[f-number|f/]]2.0, 27mm (wide), FoV 78.1°, 1/3.1", 1.12[[Micrometre|μm]]<br>'''Video recording:''' [[1080p]]@30[[Frame rate|fps]]
+| sound = Mono speaker
+| connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.3, A2DP, LE
+| water_resistance = [[IP54]]
+| other = 
+| status = Released
+| sar = 
+| hac = 
+| test_mode = 
+| made_in = 
+| subtitle = 
+| codename = 
+| website = 
+| references = 
+}}
+
+The '''Samsung Galaxy A16''' and '''Galaxy A16 5G''' are [[Android (operating system)|Android]] mid-range [[Smartphone|smartphones]] developed and marketed by [[Samsung Electronics]] in 2024.<ref>{{Cite web|title=Samsung Introduces the Galaxy A16 Series, Featuring Two New Devices |url=https://news.samsung.com/uk/samsung-introduces-the-galaxy-a16-series-featuring-two-new-devices|access-date=2025-05-23|website=Samsung Newsroom (UK)|language=en-GB |archive-date=2025-02-15 |archive-url=https://web.archive.org/web/20250215141841/https://news.samsung.com/uk/samsung-introduces-the-galaxy-a16-series-featuring-two-new-devices |url-status=live |date=2024-11-08}}</ref><ref>{{Cite web|last=|first=|last2= |first2= |title=Galaxy A16 and A16 5G are the cheapest phones with this feature|url=https://www.techadvisor.com/article/2455761/samsung-galaxy-a16.html#:~:text=When%20was%20the%20Samsung%20Galaxy,Galaxy%20A14%205G%20%E2%80%93%20March%202023 |access-date=2025-05-23|website=[[Tech Advisor]] |language=en}}</ref> The '''5G model''' was first announced on October 7, 2024,<ref name=":1">{{Cite web |last= |first= |date=2024-10-07 |title=Samsung Galaxy A16 5G announced with record-breaking software support |url=https://www.gsmarena.com/samsung_galaxy_a16_5g_announced_with_6_years_of_software_support_-news-64821.php |access-date=2026-06-09 |website=GSMArena |language=en-US}}</ref> which was followed by the '''LTE model''' on October 17, 2024.<ref name=":3">{{Cite web |last=Peter |date=2024-10-17 |title=Samsung unveils Galaxy A16 (4G), also with 6 years of support |url=https://www.gsmarena.com/samsung_quietly_unveils_galaxy_a16_4g_also_with_6_years_of_support-news-64972.php |access-date=2026-06-09 |website=GSMArena |language=en-US}}</ref> It is the first A1x series device to receive six OS upgrades in a span of six years.<ref>{{Cite web|last=Mishra|first=Abhijeet|date=2024-10-07 |title=Galaxy A16 5G is official with promise of six years of updates!|url=https://www.sammobile.com/news/galaxy-a16-5g-official-samsung-six-years-of-updates/ |access-date=2025-08-31|website=SamMobile |language=en-US}}</ref> The phone is part of the [[Samsung Galaxy A series|Galaxy A series]].
+
+There are also rebranded versions of the device: the '''Galaxy M16 5G''' (announced on February 27, 2025),<ref>{{Cite web |last=Michail |date=2025-02-27 |title=Samsung Galaxy M06 5G and M16 5G announced |url=https://www.gsmarena.com/samsung_galaxy_m06_5g_and_m16_5g_announced-news-66736.php |access-date=2026-06-09 |website=GSMArena |language=en-US}}</ref> the '''Galaxy F16 5G''' (announced on March 12, 2025),<ref>{{Cite web |last=Michail |date=2025-03-12 |title=Samsung Galaxy F16 5G announced as rebadged Galaxy M16 |url=https://www.gsmarena.com/samsung_galaxy_f16_5g_announced_as_rebadged_galaxy_m16-news-66915.php |access-date=2026-06-09 |website=GSMArena |language=en-US}}</ref>  '''Galaxy Buddy 4''' (announced on May 9, 2025<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-05-09 |title=Samsung launches a new Galaxy 'Buddy' phone for businesses |url=https://www.sammobile.com/news/samsung-galaxy-buddy-4-businesses-launched/ |access-date=2026-07-02 |website=SamMobile |language=en-US}}</ref>), and the '''Galaxy Wide 8''' (announced on June 18, 2025<ref>{{Cite web |date=2025-06-18 |title=SKT '갤럭시 와이드8' 전용폰 출시…아직 기기변경만 가능 |trans-title=SKT Launches "Galaxy Wide 8" Exclusive Phone… Only Device Upgrades Available for Now |url=https://news.nate.com/view/20250618n11409 |access-date=2026-07-05 |website=Nate News (네이트 뉴스) |language=ko}}</ref>), with the latter two devices exclusively sold for South Korea.
+
+== Specifications ==
+
+=== Design ===
+Like its predecessor, the [[Galaxy A15]], it inherited the same plastic back (albeit with different design: the LTE model having a matte back, while the 5G models having a glossy back), plastic frame and the glass front.<ref>{{Cite web |date=2024-11-29 |title=Samsung Galaxy A16 4G review |url=https://www.gsmarena.com/samsung_galaxy_a16_4g-review-2770.php |access-date=2026-06-09 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web |title=Samsung Galaxy A16 5G review |url=https://www.gsmarena.com/samsung_galaxy_a16_5g-review-2758.php |access-date=2026-06-09 |website=GSMArena.com |language=en-US}}</ref>
+{| class="wikitable"
+!Galaxy A16 LTE
+!Galaxy A16 5G<br><small>'''''Galaxy Buddy 4'''''</small>
+!Galaxy M16 5G<br><small>'''''Galaxy Wide 8'''''</small>
+!Galaxy F16 5G
+|-
+|{{ubl|{{Color icon|#edeeec|}} Gray|{{Color icon|#c2d5cf|}} Light Green|{{Color icon|#161824|}} Black|}}
+|{{ubl|{{Color icon|#e9e4c5|}} Gold|{{Color icon|#edeeec|}} Light Gray|{{Color icon|#aadcd9|}} Light Green|{{Color icon|#444e5a|}} Blue Black}}
+|{{ubl|{{Color icon|#f0cfc3|}} Light Orange|{{Color icon|#cad9d3|}} Mint Green|{{Color icon|#484754|}} Thunder Black|}}
+|{{ubl|{{Color icon|#3294bb|}} Vibing Blue|{{Color icon|#2f6d70|}} Glam Green|{{Color icon|#2f2f2f|}} Bling Black|}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+All models continue to feature superAMOLED display with 90&nbsp;Hz refresh rate, with the only upgrade being a larger 6.7-inch display (up from the 6.5-inch from the [[Samsung Galaxy A15|Galaxy A15]]).<ref name=":4">{{Cite web |last=Schmitt |first=Florian |date=2025-04-20 |title=Samsung Galaxy A16 4G Review – OLED display smartphone for under 180 Euros |url=https://www.notebookcheck.net/Samsung-Galaxy-A16-4G-Review-OLED-display-smartphone-for-under-180-Euros.1002095.0.html |access-date=2026-06-09 |website=Notebookcheck |language=en}}</ref><ref name=":5">{{Cite web |last=Masiero |first=Manuel |date=2025-01-20 |title=Samsung Galaxy A16 5G smartphone review - The particularly inexpensive Galaxy with 6 years of updates |url=https://www.notebookcheck.net/Samsung-Galaxy-A16-5G-smartphone-review-The-particularly-inexpensive-Galaxy-with-6-years-of-updates.948868.0.html |access-date=2026-06-09 |website=Notebookcheck |language=en}}</ref>
+
+==== Battery ====
+All models also continue to use 5000&nbsp;mAh battery and supports 25W fast charging, just like its predecessor.<ref>{{Cite web |last=Onawole |first=Habeeb |date=2024-10-17 |title=Samsung unveils Galaxy A16 4G: Helio G99 chip, 6 years of updates, and an IP54 rating |url=https://www.notebookcheck.net/Samsung-unveils-Galaxy-A16-4G-Helio-G99-chip-6-years-of-updates-and-an-IP54-rating.903080.0.html |access-date=2026-06-09 |website=Notebookcheck |language=en}}</ref><ref>{{Cite web |last=Smith |first=Chris |date=2024-10-07 |title=Samsung A16 5G promises 6 years of Android updates |url=https://www.trustedreviews.com/news/samsung-a16-5g-promises-6-years-of-android-updates-4562678 |access-date=2026-06-09 |website=Trusted Reviews |language=en-GB}}</ref>
+
+==== Performance ====
+The [[system-on-chip]] on the LTE model uses the [[MediaTek]] Helio G99 [[system-on-chip]] as with the previous model, while the 5G models sport either a [[List of MediaTek systems on chips|MediaTek Dimensity]] 6300 or Samsung's own [[Exynos]] 1330 system-on-chip depending on the region.<ref name=":3" /><ref name=":1" />
+
+RAM and storage options continue to be the same as its predecessor: 128&nbsp;GB or 256&nbsp;GB ([[Universal Flash Storage|UFS]] 2.2) of storage and 4&nbsp;GB, 6&nbsp;GB, 8&nbsp;GB of RAM. It also continues to have a [[MicroSDXC|microSDXC SD]] card slot.<ref name=":4" /><ref name=":5" />
+
+==== Camera ====
+All models continue to have a camera setup exactly the same with its predecessor: 50MP wide, 5MP ultrawide, 2MP macro, and 13MP [[front camera]].<ref>{{Cite web |date=2025-02-26 |title=Samsung Galaxy A16 5G Review |url=https://www.pcmag.com/reviews/samsung-galaxy-a16-5g?test_uuid=02LlF0iWKsilxYTJVF8uH5y&test_variant=B#:~:text=The%20Galaxy%20A16%20features%20a%2050MP%20f/1.8%20main%20shooter,camera%20is%20on%20the%20front. |access-date=2025-05-23 |website=PCMAG |language=en}}</ref>
+{| class="wikitable"
+! colspan="2" |Camera
+!Resolution
+!Aperture
+!Video recording resolution
+|-
+! rowspan="3" |'''Rear'''
+|''Wide (main)''
+|50&#x20;MP
+|f/1.8
+| rowspan="2" |[[1080p]]@30fps
+|-
+|''Ultra-wide''
+|5&#x20;MP
+|f/2.2
+|-
+|''Macro''
+|2&#x20;MP
+|f/2.4
+|—
+|-
+! colspan="2" |'''Front camera'''
+|13&#x20;MP
+|f/2.0
+|[[1080p]]@30fps
+|-
+| colspan="5" |References:<ref>{{Cite web |date=2024-11-29 |title=Samsung Galaxy A16 4G review (Camera, photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a16_4g-review-2770p5.php |access-date=2026-07-05 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web |date=2024-10-24 |title=Samsung Galaxy A16 5G review (Camera, photo and video quality) |url=https://www.gsmarena.com/samsung_galaxy_a16_5g-review-2758p5.php |access-date=2026-07-05 |website=GSMArena.com |language=en-US}}</ref>
+|}
+
+=== Software ===
+The A16 (both LTE and 5G models) came with [[Android 14]] and [[One UI 6|One UI 6.1]] pre-installed, while the M16 and F16 came with [[Android 15]] and One UI 7 pre-installed. These are the first devices in the A1x/M1x/F1x series and overall in the Galaxy A/M/F series that will receive six OS upgrades and six years of security updates, lasting until October 2030.<ref name=":2">{{Cite web |date=2024-10-07 |title=The first cheap Samsung phone to get 6 years of Android updates is here |url=https://www.androidauthority.com/samsung-galaxy-a16-5g-release-date-specs-price-updates-availability-3488271/ |access-date=May 23, 2025 |website=Android Authority |language=en |archive-date=August 4, 2025 |archive-url=https://web.archive.org/web/20250804232835/https://www.androidauthority.com/samsung-galaxy-a16-5g-release-date-specs-price-updates-availability-3488271/ |url-status=live}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A16 LTE'''
+| rowspan="2" |[[Android 14]]<br><small>(One UI</small> <small>6.1)</small>
+| rowspan="2" |Android 15<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Matei |first=Mihai |date=2025-05-19 |title=Galaxy A15 and A16 have started getting the One UI 7 update |url=https://www.sammobile.com/news/galaxy-a15-and-a16-have-started-getting-the-one-ui-7-update/ |access-date=2025-12-24 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-05-29 |title=Galaxy A16 5G gets One UI 7 (Android 15) update in India |url=https://www.sammobile.com/news/galaxy-a16-5g-one-ui-7-android-15-update-india/ |access-date=2025-12-24 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |Android 16<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-10-01 |title=Galaxy Tab S9, A15, and A16 get the One UI 8 update! |url=https://www.sammobile.com/news/samsung-galaxy-tab-s9-a15-a16-one-ui-8-update/ |access-date=2025-12-24 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May/June 2026''</small><ref name=":0">{{Cite web |last=Mishra |first=Abhijeet |date=2026-06-01 |title=Galaxy A16 4G and Galaxy M16 get One UI 8.5 update |url=https://www.sammobile.com/news/galaxy-a16-4g-and-galaxy-m16-get-one-ui-8-5-update/ |access-date=2026-06-09 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2026-05-29 |title=One UI 8.5 update brings new features to the Galaxy A16 5G |url=https://www.sammobile.com/news/galaxy-a16-5g-one-ui-8-5-update-new-features/ |access-date=2026-05-30 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-21 |title=Samsung releases Galaxy A16 One UI 9.0 (Android 17) stable update |url=https://www.sammobile.com/news/samsung-releases-galaxy-a16-one-ui-9-0-android-17-stable-update/ |access-date=2026-10-21 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |
+| rowspan="2" |
+| rowspan="2" |
+| rowspan="4" |October 2030<ref name=":2" />
+|-
+|'''A16 5G'''<br><small>'''''Galaxy Buddy 4'''''</small>
+|-
+|'''M16 5G'''<br><small>'''''Galaxy Wide 8'''''</small>
+| rowspan="2" |[[Android 15]]<br><small>(One UI 7.0)</small>
+| rowspan="2" |[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |title=Update History (Galaxy M16 5G) |url=https://doc.samsungmobile.com/SM-M166P/INS/doc.html |access-date=2026-06-09 |website=Samsung Mobile Docs}}</ref><ref>{{Cite web |title=Update History (Galaxy F16 5G) |url=https://doc.samsungmobile.com/SM-E166P/INS/doc.html |access-date=2026-06-09 |website=Samsung Mobile Docs}}</ref><br><small>(One UI 8.5)</small><br><small>''June 2026''</small><ref name=":0" /><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-06-03 |title=New Galaxy F17, F16 updates bring One UI 8.5 |url=https://www.sammobile.com/news/new-galaxy-f17-f16-updates-bring-one-ui-8-5/ |access-date=2026-06-09 |website=SamMobile |language=en-US}}</ref>
+|Android 17<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-21 |title=Samsung updates Galaxy M16 with One UI 9.0 (Android 17) |url=https://www.sammobile.com/news/samsung-updates-galaxy-m16-with-one-ui-9-0-android-17/ |access-date=2026-10-22 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|-
+|'''F16 5G'''
+|
+|
+|
+|
+|
+|}
+== Reception ==
+=== Sales ===
+According to Counterpoint Research, the Samsung Galaxy A16 5G was the world's best selling Android smartphone in Q1 2025.<ref>{{Cite web |title=iPhone 16 Leads Global Smartphone Sales in Q1 2025 |url=https://www.counterpointresearch.com/insight/top-10-bestselling-smartphones-q1-2025/ |access-date=2025-05-31 |website=www.counterpointresearch.com |archive-date=August 9, 2025 |archive-url=https://web.archive.org/web/20250809130334/https://www.counterpointresearch.com/insight/top-10-bestselling-smartphones-q1-2025/ |url-status=live }}</ref> Counterpoint says it saw a 17% increase in sales over the Galaxy A15 5G from the year before. 
+
+== References ==
+{{Reflist}}
+
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A16 / A16 5G
+ | years  = 2024
+ | before = [[Samsung Galaxy A15]]
+ | after  = [[Samsung Galaxy A17]]
+}}
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+
+[[Category:Samsung Galaxy A series|A16]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Android (operating system) devices]]
+[[Category:Samsung smartphones|Galaxy A16]]
+[[Category:Mobile phones with multiple rear cameras]]

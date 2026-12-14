@@ -1,0 +1,142 @@
+{{Short description|2022 Android smartphone manufactured by Samsung}}
+{{Redirect|Galaxy A23||Galaxy 23}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A23<br>Samsung Galaxy A23 5G
+| codename = "a23" for 4G "a23xq" for 5G
+| logo = Galaxy A23 Logo.svg{{!}}class=skin-invert
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Samsung Galaxy A23.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Samsung Galaxy A23 on display in South Korea
+| brand = [[Samsung Galaxy]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Black, White, Peach, Blue
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = SM-A235x ([[4G]])<br>SM-A236x ([[5G]])<br>(last letter varies by carrier and international models)
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]]
+| released = '''A23:''' {{Start date and age|2022|03|04}}<br>'''A23 5G:''' {{Start date and age|2022|08|05}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = {{End date and age|2023|04|19}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A22]]<br>[[Samsung Galaxy A22 5G]]
+| successor = [[Samsung Galaxy A24]]
+| related = [[Samsung Galaxy A13]]<br>[[Samsung Galaxy A33 5G]]<br>[[Samsung Galaxy A53 5G]]<br>[[Samsung Galaxy A73 5G]]
+| type = [[Smartphone|Phone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|165.4|mm|in|abbr=on}} H<br>{{convert|76.9|mm|in|abbr=on}} W<br>{{convert|8.4|mm|in|abbr=on}} D
+| weight = '''A23:''' {{convert|195|g|oz|abbr=on}}<br>'''A23 5G:''' {{convert|197|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 12]] with [[One UI|One UI 4.1]]<br>'''Current:''' [[Android 14]] with [[One UI|One UI 6.1]]
+| soc = '''A23:''' [[Qualcomm Snapdragon]] 680 4G (6 nm)<br>'''A23 5G:''' Qualcomm Snapdragon 695 5G (6 nm)
+| cpu = '''A23:''' Octa-core (4x2.4 GHz Kryo 265 Gold & 4x1.9 GHz Kryo 265 Silver)<br>'''A23 5G:''' Octa-core (2x2.2 GHz Kryo 660 Gold & 6x1.7 GHz Kryo 660 Silver)
+| gpu = '''A23:''' [[Adreno]] 610<br>'''A23 5G:''' [[Adreno]] 619
+| modem = 
+| memory = 4{{Nbsp}}GB, 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 64{{Nbsp}}GB, 128{{Nbsp}}GB, [[MultiMediaCard|eMMC]] 5.1
+| memory_card = [[SD card|microsdxc]]
+| sim = Single SIM (Nano-SIM) or Dual SIM (Nano-SIM, dual stand-by)
+| battery = 5000{{Nbsp}}mAh
+| charging = Fast Charging 15W and Super Fast Charging 25W
+| input = [[Multi-touch]] [[Touchscreen|screen]]<br>[[USB-C|USB Type-C 2.0]]
+| display = {{convert|6.6|in|mm|abbr=on}}, 104.9 cm2 (~83.0% screen-to-body ratio)<br>1080 x 2408 pixels, 20:9 ratio (~400 ppi density)<br>[[Gorilla Glass|Corning Gorilla Glass]] 5
+| external_display = 
+| rear_camera = {{ubl
+| '''Quad-Camera Setup'''
+| '''All:'''
+| '''Primary:''' [[Samsung]] ISOCELL (S5K)JN1; 50{{Nbsp}}[[Megapixel|MP]], {{F/|1.8}}, 26mm, FoV 78.4°, 1/2.76", 0.64&nbsp;[[Micrometre|µm]], [[Phase detection autofocus|PDAF]], [[Optical image stabilization|OIS]]
+| '''[[Ultra wide angle lens|Ultrawide]]:''' GalaxyCore GC5035; 5{{Nbsp}}[[Megapixel|MP]], {{F/|2.2}}, 13mm, FoV 116.4°, 1/5.0", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''Macro:''' GalaxyCore GC02M1; 2{{Nbsp}}[[Megapixel|MP]], {{F/|2.4}}, 26mm, 1/5.0", 1.75&nbsp;[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC02M1B; 2{{Nbsp}}[[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.75&nbsp;[[Micrometre|µm]]
+| '''Camera features:''' LED flash, [[Panorama]], [[High dynamic range|HDR]]
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]], [[720p]]@30fps
+}}
+| front_camera = {{ubl
+| '''A23:'''
+| GalaxyCore GC08A3; 8{{Nbsp}}[[Megapixel|MP]], {{F/|2.2}}, 25mm (wide), FoV 81.1°, 1/4.0", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''A23 5G:'''
+| GalaxyCore GC08A3; 8{{Nbsp}}[[Megapixel|MP]], {{F/|2.0}}, 25mm (wide), FoV 81.1°, 1/4.0", 1.12&nbsp;[[Micrometre|µm]], FF - USA<br>or<br>GalaxyCore GC08A3; 8{{Nbsp}}[[Megapixel|MP]], {{F/|2.2}}, 25mm (wide), FoV 81.1°, 1/4.0", 1.12&nbsp;[[Micrometre|µm]], FF - International
+| '''Video recording:'''
+| '''All:'''
+| [[1080p]]@30[[Frame rate|fps]], [[720p]]@30fps
+}}
+| sound = 3.5mm jack
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br>[[Bluetooth#Bluetooth 5|Bluetooth 5.0]], A2DP, LE<br>A-GPS, GLONASS, GALILEO, BDS
+| water_resistance = 
+| other = 
+| sar = 
+| hac = 
+| website = <!-- {{URL|www.example.com}} -->
+| references = <ref name=":0">{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a23-11373.php|title= Samsung Galaxy A23|author= GSMArena|date= 2022-03-04|website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a23_5g-11736.php|title= Samsung Galaxy A23 5G|author= GSMArena|date= 2022-08-05|website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gadgetsnow.com/mobile-phones/Samsung-Galaxy-A23-5G|title= Samsung Galaxy A23 5G, Overview, Specs, User Review
+|author= Gadgets Now|date= |website= www.gadetsnow.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://phoneaqua.com/samsung-galaxy-a23-3411.php|title= Samsung Galaxy A23 Price, Specifications|author= PhoneAQUA|date= 2022-03-04|website= www.phoneaqua.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://m.whatmobile.com.pk/Samsung_Galaxy-A23|title= Samsung Galaxy A23 price in Pakistan, Specifications|author= What Mobile|date= 2022-03-04|website= www.whatmobile.com.pk|publisher= |access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy A23''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed and marketed by [[Samsung Electronics]] as a part of its [[Samsung Galaxy A series|Galaxy A series]]. The phone was announced on March 4, 2022, alongside the [[Samsung Galaxy A13|Galaxy A13]].<ref name=":0" /><ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a23_passes_through_geekbench_just_as_a23_5g_renders_leak-news-53149.php|title= Samsung Galaxy A23 passes through Geekbench just as A23 5G renders leak|author= GSMArena|date= |website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref><ref>{{Cite web |title=[Infographic] Galaxy A23 Brings Users All the Galaxy Innovations They Need in a Mobile-First World |url=https://www.samsungmobilepress.com/feature-stories/infographic-galaxy-a23-brings-users-all-the-galaxy-innovations-they-need-in-a-mobile-first-world/ |access-date=2022-03-04 |website=Samsung Mobile Press |language=en}}</ref>
+
+== Specifications ==
+
+=== Design ===
+[[File:Back of the Samsung Galaxy A23.jpg|thumb|Back of the Samsung Galaxy A23 (LTE)|left]]
+The screen features [[Gorilla Glass|Corning Gorilla Glass]] 5 protection, while the back panel and sides are made of plastic. Both models share a plastic back design but differ in finish: the LTE model sports a glossy finish,<ref>{{Cite web |title=Samsung Galaxy A23 review (Design and handling) |url=https://www.gsmarena.com/samsung_galaxy_a23-review-2420p2.php |access-date=2026-01-11 |website=GSMArena |language=en-US |quote=We have the Black color with us, which looks more like a dark, graphite gray, probably due to the glossy finish.}}</ref> whereas the 5G model features a matte finish.<ref>{{Cite web |last=Schmitt |first=Florian |date=2022-10-09 |title=Samsung Galaxy A23 5G smartphone review: Powerful mid-range phone with OIS camera |url=https://www.notebookcheck.net/Samsung-Galaxy-A23-5G-smartphone-review-Powerful-mid-range-phone-with-OIS-camera.660572.0.html |access-date=2026-01-11 |website=Notebookcheck |language=en |quote=However, the glossy bezel of the smartphone does not quite match the matte back; a matte frame would have been better here.}}</ref>
+
+The smartphone's design closely resembles the [[Samsung Galaxy A33 5G|Galaxy A33 5G]].
+
+Below are the USB-C connector, speaker, microphone and 3.5&nbsp;mm audio jack.  The second microphone is located on top.  Depending on the version, there is a slot for 1 SIM card and a microSD memory card up to 1 TB or a slot for 2 SIM cards and a microSD memory card up to 1 TB.  On the right are the volume buttons and the smartphone lock button, which has a built-in fingerprint scanner.
+{| class="wikitable"
+!Galaxy A23 LTE
+!Galaxy A23 5G
+|-
+| colspan="2" |{{ubl|{{Color icon|#161824|}} Black|{{Color icon|#edeeec|}} White|{{Color icon|#c1ddec|}} Blue|{{Color icon|#febe90|}} Peach}}
+|}
+
+=== Hardware ===
+Galaxy A23 is a smartphone with a slate-type factor form, the size of which is 164.5 × 76.9 × 8.4&nbsp;mm and weighs 195 grams.<ref name=":0" />
+
+The device is equipped with GSM, HSPA and LTE connectivity and Wi-Fi 802.A/b/g/n/ac dual-band with Bluetooth 5.0 Wi-Fi Direct support and hotspot support with A2DP and LE, GPS with A-GPS, BeiDou, Galileo and GLONASS. It has a USB-C port 2.0 and 3.5&nbsp;mm audio jack input.
+
+==== Display ====
+Both variants have a 6.6 inch diagonal touchscreen, TFT LCD Infinity-V-type, rounded corners and 1080 × 2408 pixel FHD+ resolution.<ref name=":1">{{cite web |author= |date=25 March 2022 |title=Samsung Galaxy A13 4G, Galaxy A23 4G with a 6.6-inch display and quad cameras launched in India |url=https://www.gizmochina.com/2022/03/25/samsung-galaxy-a13-4g-galaxy-a23-4g-with-a-6-6-inch-display-and-quad-cameras-launched-in-india/ |access-date= |website=GizmoChina |publisher= |quote=}}</ref> The key difference between the devices is their refresh rate: the LTE variant features 90Hz, while the 5G variant offers 120Hz.<ref>{{Cite web |date=2022-09-01 |title=Samsung Welcomes Two New Additions to the A Series, the A04s and the A23 5G |url=https://news.samsung.com/uk/samsung-welcomes-two-new-additions-to-the-a-series-the-a04s-and-the-a23-5g |access-date=2026-01-11 |website=Samsung Newsroom (UK) |language=en-GB}}</ref>
+
+==== Battery ====
+Both variants have a 5000 mAh non-removable battery and supports fast charging at 25 W.
+
+==== Processor and memory ====
+The LTE variant uses the Qualcomm Snapdragon 680, while the 5G variant uses the Qualcomm Snapdragon 695 chipsets.<ref>{{Cite web |title=Compare Samsung Galaxy A23 vs. Samsung Galaxy A23 5G - GSMArena.com |url=https://www.gsmarena.com/compare.php3?idPhone1=11373&idPhone2=11736#diff- |access-date=2026-01-11 |website=GSMArena}}</ref> The internal storage options are available in 64/128 GB (eMMC for the LTE version, UFS 2.2 for the 5G version,<ref>{{Cite web |last=Schmitt |first=Florian |date=2022-10-09 |title=Samsung Galaxy A23 5G smartphone review: Powerful mid-range phone with OIS camera |url=https://www.notebookcheck.net/Samsung-Galaxy-A23-5G-smartphone-review-Powerful-mid-range-phone-with-OIS-camera.660572.0.html |access-date=2026-01-11 |website=Notebookcheck |language=en |quote=Samsung installs a fast UFS 2.2 storage in the Galaxy A23 5G, which enables much faster transfer rates than the old-fashioned eMMC storage medium in the predecessor.}}</ref> with the latter being a first in the A2x series) expandable with microSD up to 1 TB, while RAM ranges from 4 to 8 GB.
+
+==== Camera ====
+The back camera has a quad camera layout: a 50 megapixel main sensor, 8MP ultrawide camera, a 2MP Macro camera and a 2 MP depth sensor.<ref name=":1" /> The main camera is equipped with a phase detect auto focus, HDR mode and flash LED mode, capable of recording up to 1080p to 30 frames per second, while the front camera is single 8MP.<ref>{{cite web |url= https://www.gsmarena.com/samsung_galaxy_a23_4g_5g_specs_camera-news-52062.php|title= Samsung Galaxy A23 to feature a 50MP camera|author= GSMArena|date= 30 November 2021|website= www.gsmarena.com|publisher= |access-date= |quote=}}</ref>
+
+=== Software ===
+The phone was shipped with [[Android 12]] and [[One UI]] 4.1. Unlike its A3x and A5x counterparts, it is only slated to receive 2 OS upgrades and 4 years of security updates.<ref>{{Cite web |last=Ganti |first=Anil |date=2022-03-04 |title=Galaxy A13 and Galaxy A23 launched with quad-rear cameras, large batteries, and more |url=https://www.sammobile.com/news/galaxy-a13-and-galaxy-a23-launched-with-quad-rear-cameras-large-batteries-and-more/ |access-date=2026-01-11 |website=SamMobile |language=en-US}}</ref> It also marks the last time these devices under the Galaxy A2x series will receive this limited support, as [[Samsung Galaxy A24|its successor]] would have an extended software support.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2026-10-06 |title=Affordable Samsung Galaxy A-series phone will no longer get software updates |url=https://www.sammobile.com/news/samsung-ends-software-update-support-galaxy-a23-5g/ |access-date=2026-10-06 |website=SamMobile |language=en-US |quote=The Galaxy A23 5G was the last phone in the Galaxy A2x lineup with such a short update promise, at least when it came to major OS upgrades. The Galaxy A24 launched with a promise of four major OS upgrades and five years of security updates.}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A23 LTE'''
+| rowspan="2" |[[Android 12]]<br><small>(One UI 4.1)</small>
+| rowspan="2" |[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2022-12-06 |title=Galaxy A23 LTE and 5G One UI 5.0 (Android 13) update released! |url=https://www.sammobile.com/news/samsung-galaxy-a23-lte-5g-android-13-one-ui-5-update-rollout-started/ |access-date=2026-01-11 |website=SamMobile |language=en-US}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''January 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-01-05 |title=Android 14 update reaches the Galaxy A23 (LTE) |url=https://www.sammobile.com/news/android-14-update-reaches-the-galaxy-a23-lte/ |access-date=2026-01-11 |website=SamMobile |language=en-US}}</ref>
+|May 2026<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2026-05-06 |title=May 2026 marks the end of software updates for three Galaxy smartphones |url=https://www.sammobile.com/news/samsung-galaxy-a13-a23-m33-5g-update-support-ends/ |access-date=2026-05-06 |website=SamMobile |language=en-US |quote=The devices in question are the Galaxy A13, Galaxy A23 [LTE], and Galaxy M33 5G. All three launched in April 2022 running One UI 4.0 (Android 12)... The Galaxy A13 and Galaxy A23 [LTE] received two major OS upgrades, with One UI 6 (Android 14) serving as their final major update.}}</ref>
+|-
+|'''A23 5G'''
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''December 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-12-22 |title=Galaxy A23 5G is latest recipient of One UI 6 (Android 14) update |url=https://www.sammobile.com/news/galaxy-a23-5g-one-ui-6-android-14-update/ |access-date=2026-01-11 |website=SamMobile |language=en-US}}</ref>
+|October 2026<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2026-10-06 |title=Affordable Samsung Galaxy A-series phone will no longer get software updates |url=https://www.sammobile.com/news/samsung-ends-software-update-support-galaxy-a23-5g/ |access-date=2026-10-06 |website=SamMobile |language=en-US |quote=Samsung has ended support for one of its affordable mid-range Galaxy A-series phones. The Galaxy A23 5G will no longer receive any software updates. The Galaxy A23's LTE model stopped getting updates in April 2026, as it hit retail shelves a few months before the 5G variant. But the 5G variant is now joining the LTE model and will watch from the sidelines as newer devices continue receiving software updates.}}</ref>
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A23]]
+[[Category:Samsung Galaxy A series|A23]]

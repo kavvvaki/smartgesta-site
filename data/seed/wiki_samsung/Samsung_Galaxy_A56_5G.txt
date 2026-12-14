@@ -1,0 +1,132 @@
+{{Short description|2025 mid-range smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A56 5G
+| logo = 
+| image = Samsung Galaxy A56 5G 2025.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| brand = [[Samsung]]
+| also_sold_as = Galaxy Quantum 6 (in South Korea)
+| manufacturer = [[Samsung Electronics]]
+| family = [[Samsung Galaxy]]
+| colors = {{ubl
+  | {{Color icon|#eddee5|}} Awesome Pink
+  | {{Color icon|#cfd1d1|}} Awesome Light Gray
+  | {{Color icon|#9eada4|}} Awesome Olive
+  | {{Color icon|#555557|}} Awesome Graphite
+  }}
+| series = [[Samsung Galaxy A series|Galaxy A]]
+| released = {{Start date and age|2025|03|02}}
+| available = {{Start date and age|2025|03|19}}
+| discontinued = <!--{{End date and age|YYYY|MM|DD}}-->
+| predecessor = [[Samsung Galaxy A55 5G]]
+| successor = [[Samsung Galaxy A57 5G]]
+| related = [[Samsung Galaxy A06]]<br>[[Samsung Galaxy A16]]<br>[[Samsung Galaxy A26 5G]]<br>[[Samsung Galaxy A36 5G]]
+| type = [[Smartphone]]
+| dimensions = {{convert|162.2|mm|in|abbr=on}} H <br/> {{convert|77.5|mm|in|abbr=on}} W <br/> {{convert|7.4|mm|in|abbr=on}} D
+| weight = {{convert|198|g|oz|abbr=on}}
+| os = '''Original''': [[Android 15]] with [[One UI#One UI 7|One UI 7.0]]<br>'''Current''': [[Android 17]] with [[One UI#One UI 9|One UI 9.0]]
+| storage = 128 GB / 256 GB; no SD slot
+| sim = [[eSIM]], [[nanoSIM]]
+| battery = 5,000 [[mAh]]
+| charging = Fast Charging up to 45W
+| display = 6.7-inch Full HD+ Super AMOLED (1080 x 2340 pixels)
+| rear_camera = {{ubl|'''Triple-Camera Setup'''
+|'''Primary:''' Sony IMX 906; 50 [[Megapixel|MP]], [[f-number|f/]]1.8, 23mm, FoV 85.3°, 1/1.56", 1.0&nbsp;[[Micrometre|μm]], [[Phase detection autofocus|PDAF]], OIS
+|'''Ultrawide:''' Sony IMX 258; 12 [[Megapixel|MP]], [[f-number|f/]]2.2, 13mm, FoV 116.3°, 1/3.06", 1.12&nbsp;[[Micrometre|μm]]
+|'''Macro:''' 5 [[Megapixel|MP]], [[f-number|f/]]2.4, fixed focus
+|'''Camera features:''' Best Face, LED flash, [[Panorama]], [[High dynamic range|HDR]]
+|'''Video recording:''' [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30/60[[Frame rate|fps]], gyro-EIS
+}}
+| front_camera = Samsung S5K3LC; 12 [[Megapixel|MP]], [[f-number|f/]]2.2, 25mm (wide), FoV 82.7°, 1/3.2", 1.12&nbsp;[[Micrometre|μm]]<br>'''Video recording:''' [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30[[Frame rate|fps]], [[1080p]]@60[[Frame rate|fps]] (regional availability), 10-bit [[High dynamic range|HDR]]
+| soc = [[Exynos]] 1580
+| cpu = [[Octa-core]] (1x 2.9 GHz - Cortex-A720,3x 2.6 GHz - Cortex-A720, 4x 1.95 GHz - Cortex-A520)
+| gpu = Xclipse 540
+| memory = 8 GB / 12 GB [[RAM]]
+| sound = Stereo Speakers
+| connectivity = 5G, [[Wi-Fi]] 6, [[Bluetooth]] 5.3, [[Near Field Communication|NFC]], GNSS
+| water_resistance = [[IP67]] dust/water-resistant (up to 1m for 30 min)
+}}
+The '''Samsung Galaxy A56 5G''' (sold in South Korea as the '''''Galaxy Quantum6''''') is an upper mid-range [[Android (operating system)|Android]]-based [[smartphone]] manufactured and developed by [[Samsung Electronics]], as part of the mid-range [[Samsung Galaxy A series|Galaxy A series]], announced on March 2, 2025,<ref>{{Cite web |last=Yordan |date=2025-03-01 |title=Samsung Galaxy A56 arrives with new design, six years of software updates |url=https://www.gsmarena.com/samsung_galaxy_a56_arrives_with_six_years_of_software_updates-news-66763.php |access-date=2026-07-30 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web |last=Matei |first=Mihai |date=2025-03-01 |title=Galaxy A56 announced with many upgrades and refreshed design |url=https://www.sammobile.com/news/galaxy-a56-announced-with-many-upgrades-refreshed-design/ |access-date=2026-07-30 |website=SamMobile |language=en-US}}</ref> alongside the [[Samsung Galaxy A26 5G|Galaxy A26 5G]] and the [[Samsung Galaxy A36 5G|Galaxy A36 5G]]. It is the successor to the [[Samsung Galaxy A55 5G|Galaxy A55 5G]], and it brings a range of upgrades in terms of design, performance, and camera capabilities.
+
+== Specifications ==
+
+=== Design ===
+The Galaxy A56 5G has an aluminum frame with [[Gorilla Glass|Corning Gorilla Glass]] Victus+<ref>{{Cite web |title=Samsung Galaxy A56 - Full phone specifications|url=https://www.gsmarena.com/samsung_galaxy_a56-13603.php|access-date=2025-03-05|website=www.gsmarena.com}}</ref> on both the front and back. The device is [[IP code|IP67]] rated, meaning it is water and dust resistant for up to 1 metre for 30 minutes in lab conditions. 
+{| class="wikitable"
+!Galaxy A56 5G
+|-
+|{{ubl|
+{{Color icon|#eddee5|}} Awesome Pink
+| {{Color icon|#cfd1d1|}} Awesome Light Gray
+| {{Color icon|#9eada4|}} Awesome Olive
+| {{Color icon|#555557|}} Awesome Graphite
+}}
+|}
+
+=== Hardware ===
+
+==== Display ====
+The phone features a 6.7-inch FHD+ Super AMOLED display with a 120&nbsp;Hz refresh rate with HDR10+ support. The screen has a peak brightness of 1200 nits (HBM) and 1900 nits (peak). It is protected by Gorilla Glass Victus+.<ref>{{Cite web |last=Romero |first=Johanna |date=2025-03-02 |title=Samsung introduces the new Galaxy A56 5G, Galaxy A36 5G, and Galaxy A26 5G mid-rangers |url=https://www.phonearena.com/news/samsung-introduces-the-new-galaxy-a56-5g-galaxy-a36-5g-and-galaxy-a26-5g-mid-rangers_id168093 |access-date=2025-12-26 |website=PhoneArena |language=en-US}}</ref>
+
+==== Battery ====
+The Galaxy A56 5G is equipped with a 5000 mAh battery, like its predecessors. The device is one of the first in the [[Samsung Galaxy A series|Galaxy A series]] that supports 45W fast charging along with [[Samsung Galaxy A36 5G|Galaxy A36 5G]].<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-03-01 |title=Galaxy A56 and A36 support same charging speed as Samsung's best flagship |url=https://www.sammobile.com/news/samsung-galaxy-a56-a36-45w-charging/ |access-date=2026-07-30 |website=SamMobile |language=en-US}}</ref>
+
+==== Processor and memory ====
+The Galaxy A56 5G is powered by the 4 nm [[Exynos]] 1580 chipset, which features the Xclipse 540 graphics processing unit, co-developed with AMD and based on the RDNA 3 architecture. It is paired with 8 GB or 12 GB of RAM and 128 GB or 256 GB of internal storage (both with UFS 3.1)<ref>{{Cite web |last=Schmidt |first=Daniel |date=2025-05-21 |title=Loads of innovations in the premium mid-range - Samsung Galaxy A56 5G review |url=https://www.notebookcheck.net/Loads-of-innovations-in-the-premium-mid-range-Samsung-Galaxy-A56-5G-review.1020512.0.html |access-date=2025-12-26 |website=Notebookcheck |language=en |quote=Samsung has improved the write rates of its UFS 3.1 storage compared to the predecessor model, even if the Galaxy A56 still can't fully exploit the possibilities of this fast storage.}}</ref>. However, it is the first A5x device that no longer supports expandable storage via microSD.<ref name=":0">{{Cite web |title=Samsung Galaxy A56 review |url=https://www.gsmarena.com/samsung_galaxy_a56-review-2812.php |access-date=2025-10-12 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web |last=Matei |first=Mihai |date=2025-03-01 |title=Galaxy A56 and Galaxy A36 got a premium phone downgrade |url=https://www.sammobile.com/news/galaxy-a56-and-galaxy-a36-got-a-premium-phone-downgrade/ |access-date=2026-07-30 |website=SamMobile |language=en-US |quote=The Galaxy A36 and the Galaxy A56 are the first in their respective lines to ditch the microSD card slot.}}</ref>
+
+==== Camera ====
+The device features the same rear triple-camera setup from [[Samsung Galaxy A55 5G|its predecessor]]: 50 MP main with OIS, 12 MP ultrawide, 5 MP [[Macro photography|macro]]. Its front camera now has a 12 MP sensor, a fewer megapixel difference from its predecessor but an upgrade on quality.<ref>{{Cite web |title=Samsung Galaxy A56 review: Smooth operator |url=https://www.sammobile.com/samsung/galaxy-a56/review/ |access-date=2025-12-26 |website=SamMobile |language=en-US}}</ref> Like its predecessor, It can record videos up to [[4K resolution|4K]]@30fps and [[1080p]]@60fps at both rear and front. The device is the first in the Galaxy A series to support 10-bit [[High dynamic range|HDR]] video recording.<ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2025-03-01 |title=Galaxy A36 and A56 support 10-bit HDR video recording |url=https://www.sammobile.com/news/galaxy-a36-a56-camera-10-bit-hdr-video-recording/ |access-date=2026-07-30 |website=SamMobile |language=en-US}}</ref>
+
+The camera system on the Samsung Galaxy A56 has AI capabilities including enhanced subject detection in portrait mode, that can result in a [[bokeh]] effect in images. The AI features also support functions like Object Eraser, letting users edit photos with more flexibility from the device.<ref>{{Cite web |date=2025-03-01 |title=Samsung's midrange Galaxy A56 has AI photo editing and a bump for its buttons |url=https://www.engadget.com/mobile/smartphones/samsungs-midrange-galaxy-a56-has-ai-photo-editing-and-a-bump-for-its-buttons-230018254.html |access-date=2025-03-08 |website=Engadget |language=en-US}}</ref>
+
+=== Software ===
+The Galaxy A56 5G has [[Android 15]] with [[One UI 7|One UI 7.0]] pre-installed. At the [[Mobile World Congress]] 2025 in [[Barcelona]], the new A56 alongside the [[Samsung Galaxy A36 5G|A36]], [[Samsung Galaxy A26 5G|A26]] and [[Samsung Galaxy A16 5G|A16]], were announced to receive 6 Android OS upgrades and 6 years of security updates.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-03-02 |title=Galaxy A56 and A36 get a mighty six years of software updates |url=https://www.sammobile.com/news/galaxy-a56-a36-six-major-android-updates/ |access-date=2026-03-26 |website=SamMobile |language=en-US}}</ref> Initially, security updates were set to end by 2031, but was quietly extended by 1 year (until March 2032).<ref name=":1">{{Cite web |last=Yash |date=2025-11-14 |title=Samsung extends 7-year updates to many devices |url=https://www.sammyfans.com/2025/11/13/samsung-extends-7-year-updates-to-many-devices/ |access-date=2026-03-26 |website=Sammy Fans |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="6" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+|-
+|'''A56 5G'''
+|[[Android 15]]<br><small>(One UI 7.0)</small>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''September 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-09-22 |title=Samsung releases the One UI 8 stable update to Galaxy A56 |url=https://www.sammobile.com/news/samsung-releases-one-ui-8-stable-update-galaxy-a56/ |access-date=2025-12-26 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-05-18 |title=New Galaxy A56 update brings One UI 8.5 |url=https://www.sammobile.com/news/new-galaxy-a56-update-brings-one-ui-8-5/ |access-date=2026-05-18 |website=SamMobile |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''October 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-10-15 |title=New Galaxy A56 update brings stable One UI 9.0 (Android 17) |url=https://www.sammobile.com/news/new-galaxy-a56-update-brings-stable-one-ui-9-0-android-17/ |access-date=2026-10-15 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|March 2032<ref name=":1" />
+|}
+
+== References ==
+<references />
+
+== External links  ==
+* [https://samsungmobilepress.com/media-assets/galaxy-a56-5g?tab=specs Official Galaxy A56 5G specifications from Samsung Mobile Press]
+* [https://www.gsmarena.com/samsung_galaxy_a36_and_a56_hands_on-review-2804.php GSMArena - Samsung Galaxy A36 and A56 hands-on review]
+* [https://www.gsmarena.com/samsung_galaxy_a56_arrives_with_six_years_of_software_updates-news-66763.php GSMArena - Samsung Galaxy A56 arrives with six years of software updates]
+
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A56 5G
+ | years  = 2025
+ | before = [[Samsung Galaxy A55 5G]]
+ | after  = [[Samsung Galaxy A57 5G]]
+}}
+{{S-end}}
+{{Samsung Galaxy A}}
+{{Samsung smartphones}}
+{{Samsung phones}}
+
+[[Category:Samsung Galaxy A series|A56]]
+[[Category:Samsung smartphones|Galaxy A56]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

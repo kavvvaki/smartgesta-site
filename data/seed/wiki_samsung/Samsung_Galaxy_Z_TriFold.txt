@@ -1,0 +1,155 @@
+{{Short description|2025 tri-folding smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+| name = Samsung Galaxy Z TriFold
+| logo = [[File:Galaxy Z Trifold logo.svg|frameless|class=skin-invert]]
+| image = 20251209 삼성 갤럭시 Z 트라이폴드.jpg
+| caption = Samsung Galaxy Z TriFold at a Samsung Store, showing the main screen
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| series = [[Samsung Galaxy Z series|Galaxy Z]]
+| family = [[Samsung Galaxy]]
+| networks = [[2G]] / [[3G]] / [[4G]] / [[5G]]
+| released = {{Start date and age|2025|12|01}}
+| available = {{Start date and age|2025|12|12}} ([[South Korea]])<br>{{Start date and age|2025|12|19}} ([[Singapore]] & [[United Arab Emirates|U.A.E.]])<br>{{Start date and age|2025|12|22}} ([[Taiwan]])<br>{{Start date and age|2026|01|30}} ([[United States]])
+| discontinued = {{End date and age|2026|03|}} (U.A.E. & Taiwan)<br>{{End date and age|2026|03|17}} (South Korea & Singapore)<br>{{End date and age|2026|04|10}} (United States)
+| related = [[Samsung Galaxy S25]]<br>[[Samsung Galaxy Z Fold 7]]<br>[[Samsung Galaxy Z Flip 7]]<br>[[Samsung Galaxy Z Flip 7 FE]]
+| type = Tri-[[foldable smartphone]]
+| form_factor = Foldable (tri-fold)
+| dimensions = '''Unfolded:''' 159.2 x 214.1 x 3.9-4.2 mm<br>'''Folded:''' 159.2 x 75 x 12.9 mm
+| weight = 309 g (10.90 oz)
+| os = '''Original:''' [[Android 16]] with [[One UI#One UI 8|One UI 8]]<br>'''Current:''' [[Android 17]] with [[One UI#One UI 9|One UI 9]]
+| soc = [[Qualcomm]] SM8750-AC [[Qualcomm Snapdragon|Snapdragon 8 Elite]] (3 nm)
+| cpu = Octa-core (2x4.47 GHz Oryon V2 Phoenix L + 6x3.53 GHz Oryon V2 Phoenix M)
+| gpu = Adreno 830 (1200 MHz)
+| memory = 16GB
+| storage = 512GB
+| sim = [[Nano-SIM]] + Nano-SIM + multiple [[eSIM]] (max 2 at a time)
+| battery = 5600 [[mAh]]
+| charging = 45W wired, QC2.0, 50% in 30 min<br>15W wireless<br>4.5W reverse wireless
+| display = Tri-foldable Dynamic LTPO AMOLED 2X, 120Hz, HDR, 1600 nits (peak), 10.0 inches, 305.4 cm2 (~89.6% screen-to-body ratio),1584 x 2160 pixels, 4:3 ratio (~269 ppi density)
+| external_display = Dynamic LTPO AMOLED 2X, 120Hz, HDR, 2600 nits (peak), Corning Gorilla Glass Ceramic 2, 6.5 inches, 1080 x 2520 pixels, 422 ppi
+| rear_camera = 200 MP, f/1.7, 24mm (wide), 1/1.3", 0.6μm, multi-directional PDAF, OIS<br>10 MP, f/2.4, 67mm (telephoto), 1/3.94", 1.0μm, PDAF, OIS, 3x optical zoom<br>12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55", 1.4μm, dual pixel PDAF
+| front_camera = 10 MP, f/2.2, 18mm (ultrawide), 1/3.0", 1.12μm<br>Cover camera: 10 MP, f/2.2, 24mm (wide), 1/3.0", 1.12μm
+| sound = Stereo speakers
+| connectivity = WLAN: [[Wi-Fi]] 802.11 a/b/g/n/ac/6e/7, [[tri-band]], [[Wi-Fi Direct]]<br>[[Bluetooth]] 5.4, A2DP, LE, aptX HD<br>[[Mobile phone tracking|Positioning]]: [[GPS]], GALILEO, GLONASS, BDS, QZSS
+| water_resistance = [[IP code|IP48]] (up to 1.5m for 30 min)
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-z-trifold/|Galaxy Z TriFold}}
+| references = <ref>{{Cite web|url=https://www.gsmarena.com/samsung_galaxy_z_trifold_5g-14292.php|title=Samsung Galaxy Z TriFold - Full phone specifications|website=www.gsmarena.com}}</ref><ref>{{Cite web|url=https://www.samsungmobilepress.com/media-assets/galaxy-z-trifold/specs|title=Galaxy Z TriFold|first=Samsung Mobile|last=Press|website=Samsung Mobile Press}}</ref>
+}}
+The '''Samsung Galaxy Z TriFold''' is an [[Android (operating system)|Android]]-based [[Foldable smartphone|tri-fold foldable smartphone]] manufactured, developed, and marketed by [[Samsung Electronics]], as part of its [[Samsung Galaxy Z series|Galaxy Z series]]. It was previewed by the S Flex and G Flex folding concept phones from 2022.<ref>{{Cite web |last=Petrov |first=Daniel |date=2026-04-08 |title=Quirky Samsung Flex S and Flex G foldable device prototypes display the Fold and Flip's future |url=https://www.phonearena.com/news/samsung-foldable-flex-note-s-g-rollable-display-prototypes_id137597 |access-date=2026-04-10 |website=PhoneArena |language=en-US}}</ref><ref>{{Cite web |last=published |first=Alan Martin |date=2022-01-07 |title=Samsung just teased the future of foldable phones and tablets — check out these designs |url=https://www.tomsguide.com/news/samsung-just-teased-the-future-of-foldable-phones-and-tablets-check-out-these-designs |access-date=2026-04-10 |website=Tom's Guide |language=en}}</ref> The phone was announced on December 1, 2025 in the form of a press release,<ref name=":3">{{Cite web|date=2025-12-02|title=Introducing Galaxy Z TriFold: The Shape of What's Next in Mobile Innovation|url=https://news.samsung.com/global/introducing-galaxy-z-trifold-the-shape-of-whats-next-in-mobile-innovation|access-date=2025-12-10|website=Samsung Newsroom}}</ref> and was released in select countries on varying dates: first on December 12, 2025 in South Korea,<ref name=":4">{{Cite web |date=2025-12-12 |title=Samsung Electronics launches Galaxy Z TriFold in Korea - The Korea Times |url=https://www.koreatimes.co.kr/business/companies/20251212/samsung-electronics-launches-galaxy-z-trifold-in-korea |access-date=2026-07-07 |website=Korea Times |language=en}}</ref> on December 19, 2025 in Singapore and the U.A.E,<ref name=":5">{{Cite news |date=2025-12-03 |title=Singapore debuts Samsung’s Galaxy Z TriFold that opens up from a smartphone to a tablet |url=https://www.straitstimes.com/life/singapore-debuts-samsungs-galaxy-z-trifold-that-opens-up-from-a-smartphone-to-a-tablet |access-date=2026-07-07 |work=The Straits Times |language=en |issn=0585-3923}}</ref><ref name=":6">{{Cite web |date=2025-12-19 |title=Samsung launches Galaxy Z TriFold in the UAE today |url=https://www.khaleejtimes.com/business/tech/samsung-launches-galaxy-z-trifold-in-the-uae-today |access-date=2026-07-07 |website=Khaleej Times |language=en}}</ref> on December 22, 2025 in Taiwan,<ref>{{Cite web |last=published |first=Brady Snyder |date=2025-12-08 |title=When is the Samsung Galaxy Z TriFold release date? |url=https://www.androidcentral.com/phones/samsung-galaxy/samsung-galaxy-z-trifold-release-date |access-date=2026-04-10 |website=Android Central |language=en}}</ref><ref>{{Cite web |date=2025-12-22 |title=Samsung launches triple-fold smartphone in Taiwan at NT$89,900 |url=https://taiwannews.com.tw/en/news/6269815 |access-date=2026-11-04 |website=Taiwan News |language=en}}</ref> and on January 30, 2026 in the United States.<ref name="auto">https://news.samsung.com/us/highly-anticipated-samsung-galaxy-z-trifold-available-u-s-jan-30/</ref> It primarily competes with [[Huawei Mate XT|Huawei Mate XT/XTs Ultimate Design]].
+
+== History ==
+
+=== Prototype preview ===
+In January 2022 at the 2022 [[Consumer Electronics Show|CES]] event, Samsung displayed 2 tri folding concept phones, the Samsung Flex S, and Flex G as both S shape and G Shape style foldables as a preview of a possible tri folding phone.<ref>{{Cite web|url=https://r1.community.samsung.com/t5/others/samsung-flex-s-and-flex-g-concepts/td-p/14720775|title=Samsung Flex S and Flex G concepts|date=January 7, 2022|website=r1.community.samsung.com}}</ref> They made their appearances in CES (2023, 2024, and 2025)<ref name="auto1">{{Cite web |last=Spoonauer |first=Mark |date=2025-01-07 |title=Forget Galaxy S25 — I just saw Samsung Display's wild new slidables and foldables and this is my favorite |url=https://www.tomsguide.com/phones/samsung-phones/forget-galaxy-s25-i-just-saw-samsung-displays-wild-new-slidables-and-foldables-and-this-is-my-favorite |access-date=2026-04-10 |website=Tom's Guide |language=en}}</ref> and MWC (2023, 2024,<ref>{{Cite web |last=Khan |first=Kaleem |date=2025-03-06 |title=The Rise of Trifold Smartphones: A New Era in Mobile Innovation |url=https://impactwealth.org/the-rise-of-trifold-smartphones-a-new-era-in-mobile-innovation/ |access-date=2026-04-10 |website=Impact Wealth |language=en-US}}</ref> and 2025<ref name="auto1"/>).
+
+In the January 2025 [[Galaxy Unpacked]] event, Samsung teased a tri-folding phone during their product roadmap presentation,<ref>{{Cite web |last=published |first=Roland Moore-Colyer |date=2025-01-22 |title=Samsung just teased a tri-fold folding phone at Galaxy Unpacked 2025.|url=https://www.techradar.com/phones/samsung-galaxy-phones/samsung-just-teased-a-tri-fold-folding-phone |access-date=2026-04-10 |website=TechRadar |language=en}}</ref> confirming the development and release date planned for the year.<ref>{{Cite web|url=https://www.sammobile.com/news/samsungs-tri-folding-phone-may-disappoint-in-this-one-key-area/|title=Samsung's tri-folding phone may disappoint in this one key area|first=Adnan|last=Farooqui|date=April 22, 2025|publisher=SamMobile}}</ref><ref>{{Cite web |date=2025-07-10 |title=A Samsung exec says you'll have to wait until late 2025 for its tri-fold |url=https://www.androidcentral.com/phones/samsung-galaxy/samsung-exec-tri-fold-launch-comments-unpacked |access-date=2026-11-04 |website=Android Central |language=en}}</ref>
+
+In July 2025, Samsung leaked the Z TriFold's animation files in [[One UI]] 8 ahead of its unveiling.<ref>{{Cite web|url=https://www.theverge.com/news/697395/samsung-galaxy-trifold-foldable-leaks-one-ui-8|title=Samsung seems to have leaked its own trifold phone design|first=Jess|last=Weatherbed|date=July 3, 2025|website=The Verge}}</ref><ref>{{Cite web |date=2025-07-03 |title=Exclusive: One UI 8 gives us our first look at Samsung's upcoming tri-fold phone |url=https://www.androidauthority.com/samsung-galaxy-g-fold-exclusive-animation-leak-3573652/ |access-date=2026-06-27 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Schoon |first=Ben |date=2026-07-03 |title=Samsung teases ‘tri-fold’ device through One UI 8, and it doesn’t unfold like you expect [Gallery] |url=https://9to5google.com/2025/07/03/samsung-tri-fold-one-ui-8-leak/ |access-date=June 27, 2026 |website=9to5Google}}</ref> In October 2025, Samsung fully unveiled the Z TriFold's design at the 2025 Asia-Pacific Economic Cooperation (APEC) summit without the name being used.<ref>{{Cite web|url=https://www.theverge.com/news/807868/samsung-trifold-phone-apec-summit|title=Samsung shows off its trifold phone in person|first=Dominic|last=Preston|date=October 28, 2025|website=The Verge}}</ref><ref>{{Cite web |last=Ermenkova |first=Tsveta |date=2025-10-01 |title=The tri-fold phone Samsung's been hiding might finally appear this month |url=https://www.phonearena.com/news/tri-fold-phone-samsung-been-hiding-might-finally-appear-this-month_id174546 |access-date=2026-06-27 |website=PhoneArena |language=en-US}}</ref>
+
+=== Release ===
+In December 2025, after months of rumors and speculation, Samsung officially announced the Galaxy Z TriFold in a press release. Sales began in South Korea on December 12, in Singapore on December 19, and in the U.A.E. on December 20., with a U.S. release on January 30, 2026.<ref>{{Cite web |date=2025-01-27 |title=The Highly Anticipated Samsung Galaxy Z TriFold is Available in U.S. |url=https://news.samsung.com/us/highly-anticipated-samsung-galaxy-z-trifold-available-u-s-jan-30/ |access-date=2026-11-04 |website=Samsung Newsroom (U.S.)}}</ref>
+
+On January 31st, 2026, a day after the Z TriFold was released in the U.S., the phone sold out immediately.<ref>{{Cite web|url=https://www.cnet.com/tech/mobile/the-2900-samsung-galaxy-z-trifold-phone-sells-out-online-in-minutes/|title=The $2,900 Samsung Galaxy Z TriFold Phone Sells Out Online in Minutes|website=CNET}}</ref>
+
+=== Discontinuation and possible successor ===
+In March 2026, Samsung announced that the Z TriFold sales would end in South Korea and the U.S after just three months of its launch.<ref>{{Cite web|url=https://9to5google.com/2026/03/16/samsung-is-reportedly-ending-galaxy-z-trifold-sales-after-just-three-months/|title=Samsung to end Galaxy Z TriFold sales after just three months|date=2026-03-16|access-date=2026-07-06|website=9to5Google|last=Schoon|first=Ben}}</ref><ref>{{Cite news |title=Samsung to Stop Selling $2,899 TriFold Phone After Three Months |url=https://www.bloomberg.com/news/articles/2026-03-17/samsung-to-stop-selling-2-899-trifold-phone-after-three-months |archive-url=https://web.archive.org/web/20260417182152/https://www.bloomberg.com/news/articles/2026-03-17/samsung-to-stop-selling-2-899-trifold-phone-after-three-months |archive-date=2026-04-17 |access-date=2026-07-07 |work=Bloomberg.com |language=en}}</ref><ref>{{Cite web|url=https://www.cnet.com/tech/mobile/samsung-ends-sales-galaxy-z-trifold/|title=Samsung Halts Sale of Galaxy Z TriFold After Just 3 Months|website=CNET}}</ref> Despite being the first iteration already discontinued earlier, a successor is currently being developed (rumored to launch in 2027) and is expected to be thinner and lighter.<ref>{{Cite web|url=https://www.androidcentral.com/phones/samsung-galaxy/galaxy-z-trifold-might-be-dead-but-samsung-is-already-working-on-a-successor|title=Galaxy Z TriFold might be dead, but a successor is already in the works|first=Sanuj|last=Bhatia|date=2026-03-19|website=Android Central}}</ref>
+
+Samsung describes new features of a second-generation tri-folding phone and explores several modes of use in a lengthy patent filing. The [[S Pen]] is also mentioned, along with an explanation of how it might magnetically attach to the frame.<ref>{{Cite web|url=https://www.t3.com/tech/android-phones/samsung-galaxy-z-trifold-2-could-be-shorter-and-wider-with-brand-unlikely-to-give-up-on-the-concept|title=Samsung Galaxy Z TriFold 2 could be shorter and wider, with brand unlikely to give up on the concept|first=Chris|last=Hall|date=April 16, 2026|website=T3|access-date=May 11, 2026}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The Galaxy Z TriFold features an aluminum frame, similar to the [[Samsung Galaxy Z Fold 7|Galaxy Z Fold 7]].<ref>{{Cite web |date=2026-01-12 |title=Samsung's Galaxy Z TriFold Is a Phone-Tablet Hybrid With a Clear Purpose |url=https://www.cnet.com/tech/mobile/samsung-galaxy-z-trifold-hands-on-ces-2026/ |access-date=2026-07-07 |website=CNET |language=en}}</ref> It was only sold in a single color option, Crafted Black (just like the [[Samsung Galaxy Z Fold 6|Galaxy Z Fold SE]]).<ref>{{Cite web |last=O'Rourke |first=Patrick |date=2025-12-19 |title=Samsung’s wild-looking Galaxy Z TriFold is brilliant, baffling, and hard to ignore |url=https://www.xda-developers.com/samsung-galaxy-z-trifold-hands-on/ |access-date=2026-11-04 |website=XDA |language=en}}</ref>
+
+=== Performance ===
+It comes in a sole 16 GB RAM option, with internal storage options having either 512 GB or 1 TB.<ref name=":1">{{Cite web |title=Galaxy Z TriFold |url=https://www.samsungmobilepress.com/media-assets/galaxy-z-trifold?tab=specs |access-date=2025-12-02 |website=Samsung Mobile Press |language=en}}</ref> Just like the [[Samsung Galaxy Z Fold 7|Galaxy Z Fold 7]], it is also powered by the [[Qualcomm Snapdragon|Snapdragon 8 Elite chipset]].<ref name=":7">{{Cite web |date=2026-02-19 |title=Samsung Galaxy Z TriFold Review: A Foldable Powerhouse |url=https://www.cnet.com/tech/mobile/samsung-galaxy-z-trifold-review/ |access-date=2026-07-07 |website=CNET |language=en}}</ref>
+
+=== Displays ===
+The Galaxy Z TriFold features two Dynamic AMOLED 2X 120Hz displays, one of which is tri-foldable, and adopts a 4:3 aspect ratio when unfolded.<ref>{{Cite web |date=2025-12-12 |title=We went hands-on with the Galaxy Z TriFold. Here’s the good (and the bad) |url=https://www.androidauthority.com/samsung-galaxy-z-trifold-hands-on-3624467/ |access-date=2026-11-04 |website=Android Authority |language=en}}</ref> When unfolded, the phone is 10.0 inches with a screen resolution of 1584×2160, and measures approximately 159.2 × 214.1 × 3.9-4.2 mm.<ref>{{Cite web |last=Matei |first=Mihai |date=2025-12-02 |title=All you need to know about the Galaxy Z TriFold's displays |url=https://www.sammobile.com/news/samsung-galaxy-z-trifold-display-specs-features/ |access-date=2026-11-04 |website=SamMobile |language=en-US}}</ref> When folded, the phone is 6.5 inches with a screen resolution of 1080×2520, measuring approximately 159.2 × 75 × 12.9 mm.<ref>{{Cite web |last=Pier |first=Sebastian |date=2026-11-03 |title=Galaxy Z TriFold is official: insane 10” screen, and the largest battery on a Galaxy |url=https://www.phonearena.com/news/samsung-galaxy-z-trifold-is-official_id176245 |access-date=2026-11-04 |website=PhoneArena |language=en-US}}</ref>
+
+=== Battery ===
+The battery of the Galaxy Z TriFold is 5600 [[Ampere-hour|mAh]], the largest battery capacity seen on a foldable Samsung phone.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-12-02 |title=Galaxy Z TriFold has the best battery specs of any Galaxy Fold yet |url=https://www.sammobile.com/news/galaxy-z-trifold-battery-capacity-charging-speed/ |access-date=2026-11-04 |website=SamMobile |language=en-US}}</ref> The phone has 45W wired charging, which is the highest charging speed in the Galaxy Z series.<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-12-02 |title=Galaxy Z TriFold has the best battery specs of any Galaxy Fold yet |url=https://www.sammobile.com/news/galaxy-z-trifold-battery-capacity-charging-speed/ |access-date=2026-11-04 |website=SamMobile |language=en-US}}</ref><ref name=":2">{{Cite web|date=2025-12-01|title=Introducing Galaxy Z TriFold: The Shape of What's Next in Mobile Innovation|url=https://news.samsung.com/us/samsung-introducing-galaxy-z-trifold-shape-whats-next-mobile-innovation/|access-date=2026-11-04|website=Samsung Newsroom (U.S.)}}</ref> The phone also supports 15W wireless charging and 4.5W reverse wireless charging.<ref>{{Cite web |last=Cerejo |first=Roydon |last2= |first2= |date=2025-12-15 |title=How fast is the Samsung Galaxy Z TriFold charging speed? |url=https://www.androidcentral.com/phones/samsung-galaxy/how-fast-is-the-samsung-galaxy-z-trifold-charging-speed |access-date=2026-11-04 |website=Android Central |language=en}}</ref>
+=== Camera ===
+The camera setup of the Samsung Galaxy Z TriFold is the same as the [[Samsung Galaxy Z Fold 7|Galaxy Z Fold 7]].<ref>{{Cite web |last=Velasco |first=John |date=2025-12-03 |title=Galaxy Z TriFold vs Galaxy Z Fold 7: Here’s how Samsung’s foldable phones stack up |url=https://www.tomsguide.com/phones/samsung-phones/galaxy-z-trifold-vs-galaxy-z-fold-7-heres-how-samsungs-foldable-phones-stack-up |access-date=2026-11-04 |website=Tom's Guide |language=en}}</ref>
+{| class="wikitable"
+! colspan="2" |Camera
+!Detail
+|-
+! rowspan="3" |Rear
+|''Wide''
+|200 MP, f/1.7, 24mm (wide), 1/1.3", 0.6μm, multi-directional PDAF, OIS
+|-
+|''Telephoto''
+|10 MP, f/2.4, 67mm (telephoto), 1/3.94", 1.0μm, PDAF, OIS, 3x optical zoom
+|-
+|''Ultrawide''
+|12 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55", 1.4μm, dual pixel PDAF
+|-
+! colspan="2" |Front
+|''Inner camera'': 10 MP, f/2.2, 18mm (ultrawide), 1/3.0", 1.12μm<br>''Cover camera'': 10 MP, f/2.2, 24mm (wide), 1/3.0", 1.12μm
+|}
+
+=== Software ===
+The Galaxy Z TriFold comes pre-installed with [[Android 16]] and [[One UI#One UI 8|One UI 8]]. Similar to flagship Galaxy devices released since 2024, Samsung has promised 7 years of OS and security updates to this device (with support ending on December 2032).<ref name=":8">{{Cite web |last=Farooqui |first=Adnan |date=2025-12-02 |title=Galaxy Z TriFold will get seven years of Android OS upgrades |url=https://www.sammobile.com/news/galaxy-z-trifold-will-get-seven-years-of-android-os-upgrades/ |access-date=2026-09-28 |website=SamMobile |language=en-US}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="7" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+!5th
+!6th
+!7th
+|-
+|'''Z TriFold'''
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><br>''Minor One UI update:''<br><small>(One UI 8.5)</small><br><small>''May 2026''</small><ref>{{Cite web |last=Leon |first=Jean |date=2026-05-13 |title=One UI 8.5 Now Reaching More Samsung Galaxy Z TriFold Users Around the World |url=https://www.androidheadlines.com/2026/05/galaxy-z-trifold-one-ui-8-5-global-rollout-features.html |access-date=2026-07-12 |website=Android Headlines |language=en-US}}</ref>
+|[[Android 17]]<br><small>(One UI 9.0)</small><br><small>''September 2026''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2026-09-28 |title=Samsung updates Galaxy Z TriFold with One UI 9.0 (Android 17) |url=https://www.sammobile.com/news/samsung-updates-galaxy-z-trifold-with-one-ui-9-0-android-17/ |access-date=2026-09-28 |website=SamMobile |language=en-US}}</ref>
+|
+|
+|
+|
+|
+|
+|December 2032<ref name=":8" />
+|}
+
+== Gallery ==
+<Gallery perrow=2>
+File:Samsung Galaxy Z TriFold.jpg
+File:Galaxy Z TriFold.jpg
+File:Foldable Phone.jpg
+File:Android foldable.jpg
+File:Folding phone.jpg
+File:Tri-folding phone.jpg
+</Gallery>
+
+== See also ==
+* [[Samsung Galaxy Z series]]
+* [[Samsung Galaxy Z Fold 7]]
+* [[Samsung Galaxy Z Flip 7]]
+* [[Samsung Galaxy Z Flip 7 FE]]
+
+== References ==
+{{Reflist}}
+== External links ==
+{{commons category|Samsung Galaxy Z TriFold}}
+* [https://www.samsung.com/us/smartphones/galaxy-z-trifold/ Galaxy Z TriFold] – official website
+
+{{Samsung Galaxy Z}}
+{{Samsung phones}}
+{{Samsung smartphones|android=yes|symbian=yes|wm=yes|wp=yes|tizen=yes|bada=yes|limo=yes|palm=yes}}
+
+[[Category:Foldable smartphones]]
+[[Category:Samsung smartphones|Galaxy Z TriFold]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Samsung Galaxy Z series]]
+[[Category:Discontinued Samsung Galaxy smartphones|Z TriFold]]
+[[Category:Discontinued flagship smartphones]]

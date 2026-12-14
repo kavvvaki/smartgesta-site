@@ -1,0 +1,179 @@
+{{Short description|2021 budget smartphone by Samsung Electronics}}
+{{Distinguish|Samsung Galaxy M13|Samsung Galaxy F13}}
+{{Infobox mobile phone
+|name = Samsung Galaxy A13<br>Samsung Galaxy A13 5G
+|logo = 
+|logo_size = <!-- include "px" - Uses users default image size if omitted -->
+|image = Samsung Galaxy A13 (cropped).jpg
+|alt = 
+|caption = Front of the Samsung Galaxy A13
+|aka='''5G:''' Galaxy Wide6 (in South Korea)
+|brand = [[Samsung]]
+|family = [[Samsung Galaxy]]
+|manufacturer = [[Samsung Electronics]]
+|slogan = <!-- Phone-specific slogan; must cite source -->
+|colors = '''4G:''' Black, Blue, Pink, White<br>'''5G:''' Black, Green, Pink, Blue, Orange
+|series = [[Samsung Galaxy A series|Galaxy A]]
+|model_number = '''4G:''' SM-A135F, SM-A135F/DS, SM-A135M, SM-A135U, SM-A135U1, SM-A137F, SM-A137F/DSN, SM-A137F/DS<br>'''5G:''' SM-A136U, SM-A136U1, SM-A136W, SM-A136B, SM-S136DL
+|networks = '''LTE:''' 2G, 3G, 4G LTE<br>'''5G:''' 2G, 3G, 4G LTE, 5G
+|released = '''LTE:''' {{Start date and age|2022|03|04}}<br>'''5G:''' {{Start date and age|2021|12|03}}
+|available = <!-- {{Start date and age|YYYY|MM|DD}} -->
+|discontinued = <!-- {{End date and age|YYYY|MM|DD}} -->
+|units_sold = 
+|units_shipped = 
+|predecessor = [[Samsung Galaxy A12]]
+|successor = [[Samsung Galaxy A14]]
+|related = [[Samsung Galaxy A23]]<br>[[Samsung Galaxy A33 5G]]<br>[[Samsung Galaxy A53 5G]]<br>[[Samsung Galaxy A73 5G]]<br>[[Samsung Galaxy M13]]
+|type = [[Smartphone]]
+|form_factor = [[Slate phone|Slate]]
+|dimensions = '''LTE:''' {{convert|165.1|mm|in|abbr=on}} H<br>{{convert|76.5|mm|in|abbr=on}} W<br>{{convert|8.8|mm|in|abbr=on}} D<br>'''5G:''' {{convert|164.5|mm|in|abbr=on}} H<br>{{convert|76.5|mm|in|abbr=on}} W<br>{{convert|8.8|mm|in|abbr=on}} D
+|weight = {{convert|195|g|oz|abbr=on}}
+|os = '''A13 5G:'''<br>'''Original:''' [[Android 11]] with [[One UI]] 3.1<br>'''Current:''' [[Android 13]] with [[One UI]] 5.1<br>'''A13 4G:'''<br>'''Original:''' [[Android 12]] with One UI 4.1<br>'''Current:''' [[Android 14]] with One UI 6.1
+|soc = '''LTE:'''<br>'''SM-A135x:''' [[Samsung Exynos]] 850 (8 nm)<br>'''SM-A137:''' [[MediaTek]] MT6769V/CU Helio G80 (12 nm)<br>'''5G:''' [[MediaTek]] [[List of MediaTek systems on chips|MT6833 Dimensity 700 5G]] (7 nm)
+|cpu = '''LTE:'''<br>'''SM-A135x:''' Octa-core (4x2.0 GHz [[ARM Cortex-A55|Cortex-A55]] & 4x2.0 GHz [[ARM Cortex-A55|Cortex-A55]])<br>'''SM-A137:''' Octa-core (2x2.0 GHz [[ARM Cortex-A75|Cortex-A75]] & 6x1.8 GHz [[ARM Cortex-A55|Cortex-A55]])<br>'''5G:''' Octa-core (2x2.2 GHz [[ARM Cortex-A76|Cortex-A76]] & 6x2.0 GHz [[ARM Cortex-A55|Cortex-A55]])
+|gpu = '''LTE:''' [[Mali (GPU)|Mali]]-G52 MC2<br>'''5G:''' [[Mali (GPU)|Mali]]-G57 MC2
+|modem = 
+|memory = '''LTE:''' 3{{Nbsp}}GB, 4{{Nbsp}}GB, 6{{Nbsp}}GB [[Random Access Memory|RAM]]<br>'''5G:''' 4{{Nbsp}}GB [[Random Access Memory|RAM]], 6{{Nbsp}}GB [[Random Access Memory|RAM]]
+|storage = '''LTE:'''  32{{Nbsp}}GB, 64{{Nbsp}}GB, 128{{Nbsp}}GB<br>'''5G:''' 64{{Nbsp}}GB, 128{{Nbsp}}GB
+|memory_card = microSD
+|sim = [[Nano-SIM]]
+|battery = 5000 [[mAh]]
+|charging = 15W Fast Charging
+|input = {{Plainlist|
+*[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C|USB Type-C 2.0]]
+*[[Fingerprint scanner]] (side-mounted)
+*[[Accelerometer]]
+*[[Gyroscope]]
+*[[Compass]]
+*[[Barometer]]
+}}
+|display = '''LTE:''' {{convert |6.6|in|mm|abbr=on}}, FHD+<br>PLS IPS<br>V-Cut Display (1080 x 2408 pixels)<br>'''5G:''' {{convert|6.5|in|mm|abbr=on}}, HD+<br>90 Hz PLS IPS<br>Infinity-V Display (720 x 1600 pixels)
+|external_display = 
+|rear_camera = {{ubl
+| '''Quad-Camera Setup'''
+| '''LTE:'''
+| '''Primary:''' [[Samsung]] ISOCELL S5KJN1; 50 [[Megapixel|MP]], [[f-number|f/]]1.8, 27mm, FoV 78.5°, 1/2.76", 0.64[[Micrometre|µm]], [[Phase detection autofocus|PDAF]]
+| '''Ultrawide:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], [[f-number|f/]]2.2, 13mm, FoV 115.9°, 1/5.0", 1.12[[Micrometre|µm]], FF
+| '''Macro:''' GalaxyCore GC02M1; 2 [[Megapixel|MP]], [[f-number|f/]]2.4, 1/5.0", 1.75[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC02M1B; 2 [[Megapixel|MP]], [[f-number|f/]]2.4, 1/5.0", 1.75[[Micrometre|µm]]
+| '''Triple-Camera Setup'''
+| '''5G:'''
+| '''Primary:''' [[Samsung]] ISOCELL S5KJN1; 50 [[Megapixel|MP]], [[f-number|f/]]1.8, 27mm, FoV 78.5°, 1/2.76", 0.64[[Micrometre|µm]], [[Phase detection autofocus|PDAF]]
+| '''Macro:''' GalaxyCore GC02M1; 2 [[Megapixel|MP]], [[f-number|f/]]2.4, 26mm, 1/5.0", 1.75[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC02M1B; 2 [[Megapixel|MP]], [[f-number|f/]]2.4, 1/5.0", 1.75[[Micrometre|µm]]
+| '''Camera features:''' LED flash, [[Panorama]], [[High dynamic range|HDR]]
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]]
+}}
+|front_camera = {{ubl
+| '''LTE:''' GalaxyCore GC08A3; 8 [[Megapixel|MP]], [[f-number|f/]]2.2, 25mm (wide), FoV 81.1°, 1/4.0", 1.12[[Micrometre|µm]], FF
+| '''5G:''' GalaxyCore GC5035F; 5 [[Megapixel|MP]], [[f-number|f/]]2.0, 25mm (wide), 1/5.0", 1.12[[Micrometre|µm]], FF
+| '''Video recording:''' [[1080p]]@30[[Frame rate|fps]]
+}}
+|sound = Loudspeaker<br>3.5mm jack<br>[[Dolby Atmos]]
+|connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br>[[Bluetooth#Bluetooth 5|Bluetooth 5.0]], A2DP, LE<br>A-GPS, GLONASS, GALILEO, BDS
+|sar = 1.27 W/kg (head)<br>0.58 W/kg (body)
+|water_resistance = None
+|other = 
+|website = [https://www.samsung.com/us/mobile/phones/galaxy-a/galaxy-a13-5g-att-sm-a136uzkaatt/ Samsung Galaxy A13 5G]
+|references = <!--
+    GSMArena
+--><ref name="gsmarena4g">{{Cite web |url= https://www.gsmarena.com/samsung_galaxy_a13-11402.php|title= Samsung Galaxy A13 |author= GSMArena|date= 2022-03-04|website=www.gsmarena.com |publisher=GSMArena }}</ref><ref name="gsmarena5g">{{Cite web |url=https://www.gsmarena.com/samsung_galaxy_a13_5g-11149.php |title=Samsung Galaxy A13 5G Full phone specifications |author=GSMArena |website=www.gsmarena.com |publisher=GSMArena }}</ref><ref name="gsmarena_sm_a137">{{Cite web |url= https://www.gsmarena.com/samsung_galaxy_a13_(sm_a137)-11665.php|title= Samsung Galaxy A13 (SM-A137)|author= GSMArena |date= |website= www.gsmarena.com|publisher=GSMArena }}</ref><!--
+    PhoneArena
+--><ref name="phonearena4g">{{cite web |url= https://www.phonearena.com/phones/Samsung-Galaxy-A13_id11886|title=Samsung Galaxy A13 Specs |author=PhoneArena |date= 4 March 2022|website=www.phonearena.com |publisher=PhoneArena }}</ref><ref name="phonearena5g">{{cite web |url= https://www.phonearena.com/phones/Samsung-Galaxy-A13-5G_id11849|title=Samsung Galaxy A13 5G Specs |author=PhoneArena |date= 3 December 2021|website=phonearena.com |publisher=PhoneArena }}</ref><!--
+    Other references
+--><ref name="smartdekho">{{Cite web |author=Smartdekho |date=2024-12-19 |title=Samsung Galaxy A13 and Galaxy A23 launched in India |url=https://smartdekho.com/mobiles/samsung-galaxy-a13-and-galaxy-a23-launched-in-india/ |access-date=2024-12-20 |website=smartdekho.com |language=en-US |archive-date=2024-12-20 |archive-url=https://web.archive.org/web/20241220120631/https://smartdekho.com/mobiles/samsung-galaxy-a13-and-galaxy-a23-launched-in-india/ |url-status=dead }}</ref>
+}}
+The '''Samsung Galaxy A13''' and '''Samsung Galaxy A13 5G''' are budget [[Android (operating system)|Android]]-based [[smartphone]]s manufactured and designed by [[Samsung Electronics]]. The 4G LTE model was announced on March 4, 2022,<ref name=":0">{{Cite web |title=[Infographic] Galaxy A13 Delivers All the Essential Galaxy Features to Help Users Stay Connected |url=https://www.samsungmobilepress.com/feature-stories/infographic-galaxy-a13-delivers-all-the-essential-galaxy-features-to-help-users-stay-connected/ |access-date=2022-03-04 |website=Samsung Mobile Press}}</ref> while the [[5G]] model was first announced on December 1, 2021, in the US<ref>{{Cite web |last=Vlad |date=2021-12-01 |title=Samsung Galaxy A13 5G goes official in the US, the A03s joins it stateside in January |url=https://www.gsmarena.com/samsung_galaxy_a13_5g_goes_official_in_the_us_the_a03s_joins_it_stateside_in_january-news-52099.php |access-date=2026-01-12 |website=GSMArena.com |language=en-US}}</ref> and on August 23, 2022, around the world,<ref>{{Cite web |last=Yash |date=2022-08-23 |title=Samsung unveils Galaxy A13 and Galaxy A23 5G |url=https://www.sammyfans.com/2022/08/23/samsung-unveils-galaxy-a13-and-galaxy-a23-5g/ |access-date=2026-01-14 |website=Sammy Fans |language=en-US}}</ref> making them successors to the [[Samsung Galaxy A12|Galaxy A12]]. It is also the first A1x series to have a 5G version of the device. A refreshed variant of the LTE version was made available in July 2022.<ref name=":1">{{Cite web |last=Schmitt |first=Florian |date=2022-11-07 |title=Samsung Galaxy A13 4G A137F smartphone review - Better with MediaTek |url=https://www.notebookcheck.net/Samsung-Galaxy-A13-4G-A137F-smartphone-review-Better-with-MediaTek.667005.0.html |access-date=2026-01-14 |website=Notebookcheck |language=en}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The screen of the Galaxy A13 is made of [[Gorilla Glass|Corning Gorilla Glass 5]] in both 4G and 5G models. The body of the 4G model is made of glossy plastic,<ref name=":2">{{Cite web |last=Schmitt |first=Florian |date=2022-05-11 |title=Samsung Galaxy A13 4G Smartphone review – Generous upgrades for Samsung's budget phone |url=https://www.notebookcheck.net/Samsung-Galaxy-A13-4G-Smartphone-review-Generous-upgrades-for-Samsung-s-budget-phone.619007.0.html |access-date=2026-01-13 |website=Notebookcheck |language=en}}</ref> while the 5G model is made of matte plastic.<ref name=":3">{{Cite web |last=Schmitt |first=Florian |date=2022-10-12 |title=Samsung Galaxy A13 5G smartphone review – Modern cellular technology in an otherwise simple package |url=https://www.notebookcheck.net/Samsung-Galaxy-A13-5G-smartphone-review-Modern-cellular-technology-in-an-otherwise-simple-package.661466.0.html |access-date=2026-01-13 |website=Notebookcheck |language=en}}</ref>
+
+At the bottom are the [[USB-C]] connector, speaker, microphone and 3.5&nbsp;mm audio jack. The Galaxy A13 5G has a second microphone on top. On the left side, depending on the version, there is a slot for 1 SIM card and a microSD memory card up to 1 TB or for 2 SIM cards and a microSD memory card up to 1 TB or only for 1 SIM card and microSD memory card up to 1 TB in Galaxy A13 5G. On the right side are the volume buttons and the power button, which has a built-in [[fingerprint scanner]].<ref name=":0" />
+{| class="wikitable"
+!Galaxy A13 LTE
+!Galaxy A13 5G
+|-
+| colspan="2" |{{ubl|{{Color icon|#161824|}} Black|{{Color icon|#edeeec|}} White|{{Color icon|#c1ddec|}} Blue|{{Color icon|#febe90|}} Peach}}
+|}
+
+=== Hardware ===
+==== Display ====
+The screen in the LTE variant has a PLS TFT LCD, 6.6" FullHD+ (2408 × 1080) with a pixel density of 400 ppi, an aspect ratio of 20:9 and an Infinity-V (drop-shaped) cutout for the front camera.<ref name="gsmarena4g" />
+
+The 5G variant's screen has a PLS TFT LCD, 6.5", HD+ (1600 × 720), with a pixel density of 270 ppi, an aspect ratio of 20:9, a display [[refresh rate]] of 90&nbsp;Hz, and an Infinity-V (drop-shaped) cutout for the front camera.<ref name="gsmarena5g" /><ref name="phonearena5g" />
+
+==== Battery ====
+All models have a 5000 mAh battery and support for fast charging at 15W.<ref name="gsmarena4g" />
+
+==== Processor and memory ====
+The LTE model has an [[Exynos]] 850 processor and a Mali-G52 graphics processor.<ref>{{cite web |title=Exynos 850 |url=https://semiconductor.samsung.com/processor/mobile-processor/exynos-850/ |website=semiconductor.samsung.com |publisher=Samsung}}</ref> Later, the refreshed variant (bearing the model number SM-A137F) uses the Mediatek Helio G80 processor.<ref name="gsmarena_sm_a137" /> The 5G model has a [[MediaTek]] Dimensity 700 processor with 5G support and a [[Mali (processor)|Mali]]-G57 MC2 graphics processor.<ref>{{cite web |title=Samsung Galaxy A13 5G specs and features |url=https://phonesdata.com/en/smartphones/samsung/galaxy-a13-5g-5461704/ |website=phonesdata.com}}</ref>
+
+The LTE variants have RAM options ranging from 3 to 6 GB, while storage options range from 32 to 128 GB (all variants use eMMC 5.1).<ref name=":1" /><ref name=":2" /> The 5G variants have RAM options ranging from 4 to 6 GB, while storage options range from 64 to 128 GB (all variants also use eMMC 5.1).<ref name=":3" />
+
+==== Camera ====
+The LTE variant has a quad camera setup consisting of 50 MP wide-angle, 5 MP ultra-wide-angle, 2 MP macro, 2 MP depth sensor. Main camera uses four-way [[pixel binning]] and true resolution is 12.5 MP.<ref>{{Cite web |title=Samsung Galaxy A13 review |url=https://www.gsmarena.com/samsung_galaxy_a13-review-2403.php |access-date=2023-02-25 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web |title=Technical camera details of Samsung Galaxy A13 (camera 1 of 4) - Camera FV-5 |url=https://www.camerafv5.com/devices/manufacturers/samsung/sm-a135f_a13_0/ |access-date=2023-02-25 |website=www.camerafv5.com}}</ref> The front camera has a resolution of 8 MP and an aperture of f/2.2 (wide). The main and front cameras are capable of recording videos in 1080p@30fps resolution.<ref name="gsmarena4g" />
+
+The 5G variant has a triple camera setup consisting of 50 MP wide-angle, 2 MP macro, 2 MP depth sensor. The front camera has a resolution of 5 MP and an aperture of f/2.0 (wide-angle). The main and front cameras are capable of recording videos in 1080p@30fps resolution.<ref name="gsmarena5g" /><ref name="phonearena5g" />
+
+==== Connectivity ====
+The 4G model supports data up to 4G/LTE. The 5G model supports 5G as well. Unlike [[Samsung Galaxy A12|its predecessor]], both the 4G and 5G models support NFC. They also support Bluetooth.<ref name="gsmarena5g" /><ref name="gsmarena4g" /><ref name="phonearena4g" /><ref name="phonearena5g" />
+
+=== Software ===
+The LTE variants and the global version of the 5G variant have [[Android 12]] and [[One UI|One UI 4.1]] pre-installed,<ref>{{Cite web |date=2022-08-29 |title=New Awesome Addition: Samsung Expands its 5G Standalone Line-up with Galaxy A13 5G and A23 5G Content: starts with Samsung Electronics Singapore |url=https://news.samsung.com/sg/new-awesome-addition-samsung-expands-its-5g-standalone-line-up-with-galaxy-a13-5g-and-a23-5g-content-starts-with-samsung-electronics-singpaore |access-date=2026-01-14 |website=Samsung Newsroom (Singapore)}}</ref> while the US and Canada 5G variants of the device have [[Android 11]] and One UI 3.1 pre-installed.<ref>{{Cite web |date=2021-12-01 |title=Samsung Introduces Galaxy A13 5G in the US |url=https://news.samsung.com/us/samsung-introduces-galaxy-a13-5g-us/ |access-date=2026-01-14 |website=Samsung Newsroom (US)}}</ref> Like its predecessor, it is slated to receive 2 OS upgrades and 4 years of security updates.
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="2" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+|-
+|'''A13 LTE'''
+| rowspan="2" |[[Android 12]]<br><small>(One UI 4.1)</small>
+| rowspan="2" |[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-27 |title=Galaxy A13 gets its first major software update with Android 13 (One UI 5.0) |url=https://www.sammobile.com/2022/12/27/galaxy-a13-gets-its-first-major-software-update-with-android-13-one-ui-5-0/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-27 |title=MediaTek version of Galaxy A13 gets Android 13 update |url=https://www.sammobile.com/news/mediatek-galaxy-a13-android-13-update-released-europe/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref>
+| rowspan="2" |[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''January 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2024-01-18 |title=Galaxy A13 4G gets the Android 14 One UI 6 update |url=https://www.sammobile.com/news/galaxy-a13-4g-android-14-one-ui-6-update/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref>
+| rowspan="4" |May 2026<ref>{{Cite web |last=Mishra |first=Abhijeet |date=2026-05-06 |title=May 2026 marks the end of software updates for three Galaxy smartphones |url=https://www.sammobile.com/news/samsung-galaxy-a13-a23-m33-5g-update-support-ends/ |access-date=2026-05-06 |website=SamMobile |language=en-US|quote=The devices in question are the Galaxy A13, Galaxy A23, and Galaxy M33 5G. All three launched in April 2022 running One UI 4.0 (Android 12)... The Galaxy A13 and Galaxy A23 received two major OS upgrades, with One UI 6 (Android 14) serving as their final major update.}}</ref>
+|-
+|'''A13 LTE'''<br><small>(SM-A137F)</small>
+|-
+|'''A13 5G'''<br><small>''US/Canada variant''</small>
+|[[Android 11]]<br><small>(One UI 3.1)</small>
+|Android 12<br><small>(One UI 4.0)</small><br><small>''June 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-06-13 |title=Galaxy A13 5G gets Android 12 update in the US |url=https://www.sammobile.com/news/galaxy-a13-5g-android-12-update-released-usa/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref>
+|Android 13<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Sean |date=2022-12-23 |title=Samsung rolls out Android 13 update for Galaxy M12 & US variant of Galaxy A13 |url=https://www.gizmochina.com/2022/12/23/samsung-galaxy-m12-a13-android-13/ |access-date=2026-01-14 |website=Gizmochina |language=en-US}}</ref>
+|-
+|'''A13 5G'''<br><small>''Global variant''</small>
+|Android 12<br><small>(One UI 4.1)</small>
+|Android 13<br><small>(One UI 5.0)</small><br><small>''December 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-12-05 |title=Galaxy A13 5G gets the taste of Android 13 (One UI 5.0) update |url=https://www.sammobile.com/news/galaxy-a13-5g-android-13-one-ui-5-0-update/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref>
+|Android 14<br><small>(One UI 6.0)</small><br><small>''December 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-12-27 |title=Galaxy A13 5G One UI 6.0 (Android 14) update starts rolling out |url=https://www.sammobile.com/news/galaxy-a13-5g-android-14-one-ui-6-update/ |access-date=2026-01-14 |website=SamMobile |language=en-US}}</ref>
+|}
+
+== Reception ==
+''[[The Verge]]'' noted that the device was a good budget option and stated that it had good battery life and performance but a weaker screen and camera.<ref>{{Cite web|last=Johnson|first=Allison|date=2022-02-02|title=Samsung Galaxy A13 5G review: functional, no-frills 5G|url=https://www.theverge.com/22907086/samsung-galaxy-a13-5g-review-price-screen-specs|access-date=2022-02-03|website=The Verge}}</ref>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{commons category}}
+* {{Official website|https://www.samsung.com/sec/support/model/SM-A135NZKEKOO}}
+
+{{S-start}}
+{{Succession box
+ | title  = Samsung Galaxy A13 / A13 5G
+ | years  = 2021 / 2022
+ | before = [[Samsung Galaxy A12]]
+ | after  = [[Samsung Galaxy A14]]
+}}
+{{S-end}}
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued Samsung Galaxy smartphones|A13]]
+[[Category:Samsung Galaxy A series|A13]]

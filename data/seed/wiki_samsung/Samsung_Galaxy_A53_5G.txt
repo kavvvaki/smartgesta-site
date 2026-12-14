@@ -1,0 +1,148 @@
+{{Short description|2022 Android smartphone by Samsung}}
+{{Distinguish|}}
+{{Infobox mobile phone
+| name = Samsung Galaxy A53 5G
+| codename = Galaxy A
+| logo = Galaxy A53 5G Logo.svg{{!}}class=skin-invert
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = SamsungGalaxyA535G.png
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = Front of the Samsung Galaxy A53 5G
+| brand = [[Samsung]]
+| manufacturer = [[Samsung Electronics]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Awesome Black, Awesome White, Awesome Blue, Awesome Peach
+| series = [[Samsung Galaxy A series|Galaxy A series]]
+| model_number = '''International models''':<br>SM-A536x<br>(last letter varies by carrier and international models)<br>'''Japanese models''':<br>SCG15 ([[au (mobile phone company)|au]])<br>SC-53C ([[NTT Docomo]])
+| networks = [[GSM]] / [[High Speed Packet Access|HSPA]] / [[LTE (telecommunication)|LTE]] / [[5G NR]]
+| released = {{Start date and age|2022|03|17}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Samsung Galaxy A52]]
+| successor = [[Samsung Galaxy A54 5G]]
+| related = [[Samsung Galaxy A13]]<br />[[Samsung Galaxy A23]]<br />[[Samsung Galaxy A33 5G]]<br />[[Samsung Galaxy A73 5G]]<br />[[Samsung Galaxy A54]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{convert|159.6|mm|in|abbr=on}} H <br /> {{convert|74.8|mm|in|abbr=on}} W <br /> {{convert|8.1|mm|in|abbr=on}} D
+| weight = {{convert|189|g|oz|abbr=on}}
+| os = {{ubl|'''Original: '''[[Android 12]] with [[One UI]] 4.1|'''Current:''' [[Android 16]] with One UI 8}}
+| soc = [[Exynos]] 1280 (5 nm)
+| cpu = Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)
+| gpu = Mali-G68
+| modem = 
+| memory = 6{{Nbsp}}GB, 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB, 256{{Nbsp}}GB
+| memory_card = 
+| sim = Nano-SIM
+| battery = 5000 mAh
+| charging = 25W Super Fast Charging
+| input = {{Plainlist|
+* [[Multi-touch]] [[Touchscreen|screen]]
+* [[USB-C|USB Type-C 2.0]]
+* [[Fingerprint scanner]] (optical under display)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Compass]]
+}}
+| display = {{convert|6.5|in|mm|abbr =on}}<br />Infinity-O display, [[Super AMOLED]], 120Hz [[refresh rate]], 800 nits<br />1080 x 2400 px resolution, 20:9 [[aspect ratio]] (~405 ppi density)<br />[[Gorilla Glass|Corning Gorilla Glass 5]]
+| external_display = [[Always on Display|Always on]]
+| rear_camera = {{ubl
+| '''Quad-Camera Setup'''
+| '''Primary:''' [[Sony]] IMX 682; 64 [[Megapixel|MP]], {{F/|1.8}}, 24mm, FoV 83.1°, 1/1.73", 0.8&nbsp;[[Micrometre|µm]], [[Phase detection autofocus|PDAF]], [[Optical image stabilization|OIS]]
+| '''[[Ultra wide angle lens|Ultrawide]]:''' [[Sony]] IMX 258; 12 [[Megapixel|MP]], {{F/|2.2}}, 13mm, FoV 116.3°, 1/3.06", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''Macro:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], {{F/|2.4}}, 25mm, 1/5.0", 1.12&nbsp;[[Micrometre|µm]], FF
+| '''Depth:''' GalaxyCore GC5035; 5 [[Megapixel|MP]], {{F/|2.4}}, 1/5.0", 1.12&nbsp;[[Micrometre|µm]]
+| '''Camera features:''' LED flash, [[Panorama]], [[High dynamic range|HDR]]
+| '''Video recording:''' [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30/60[[Frame rate|fps]], [[720p]]@30[[Frame rate|fps]]; [[Electronic image stabilization|gyro-EIS]]
+}}
+| front_camera = {{ubl
+| [[Sony]] IMX 616; 32 [[Megapixel|MP]], {{F/|2.2}}, 25mm (wide), FoV 82.5°, 1/2.76", 0.8&nbsp;[[Micrometre|µm]], FF
+| '''Camera features:''' [[High dynamic range|HDR]]
+| '''Video recording:''' [[4K resolution|4K]]@30[[Frame rate|fps]], [[1080p]]@30/60[[Frame rate|fps]], [[720p]]@30[[Frame rate|fps]]
+}}
+| sound = Stereo speakers
+| connectivity = [[Wi-Fi]] [[IEEE 802.11|802.11 a/b/g/n/ac/ax - A536N Model only]], [[dual-band]], [[Wi-Fi Direct]], [[Hotspot (Wi-Fi)|hotspot]]<br />[[Bluetooth#Bluetooth 5|Bluetooth 5.1]], A2DP, LE<br />A-GPS, GLONASS, GALILEO, BDS
+| water_resistance = IP67 dust/water resistant (up to 1m for 30 mins)
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.samsung.com/us/smartphones/galaxy-a53-5g/}}
+| references = <ref name=":0">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a53_5g-11268.php|title=Samsung Galaxy A53 5G|author=GSMArena|date=2022-03-17|website=www.gsmarena.com}}</ref><ref>{{cite web |url= https://www.pocket-lint.com/phones/reviews/samsung/160409-samsung-galaxy-a53-5g-review|title= Samsung Galaxy A53 5G initial review: A mid-range winner?|author= Pocket Lint|date= 2022-03-17|website= www.pocket-lint.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.phonearena.com/phones/Samsung-Galaxy-A53-5G_id11840|title= Samsung Galaxy A53 5G Specifications|author= PhoneArena|date= 2022-03-17|website= www.phonearena.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gizmochina.com/product/samsung-galaxy-a53-5g/|title= Samsung Galaxy A53 5G|author= GIZMOCHINA|date= 2022-03-17|website= www.gizmochina.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.sammobile.com/samsung/galaxy-a53-5g/specs/|title= Samsung Galaxy A53 5G - Full device specifications|author= SAMMOBILE|date= 17 March 2022|website= www.sammobile.com|publisher= |access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy A53 5G''' is a mid-range [[Android (operating system)|Android]]-based [[smartphone]] developed and manufactured by Samsung Electronics as a part of its [[Samsung Galaxy A series|Galaxy A series]]. The phone was announced on 17 March 2022 at the Samsung Galaxy Unpacked event alongside the [[Samsung Galaxy A33 5G|Galaxy A33 5G]] and [[Samsung Galaxy A73 5G|Galaxy A73 5G]].<ref>{{cite web |url= https://news.samsung.com/global/galaxy-a53-5g-and-galaxy-a33-5g-awesome-mobile-experiences-open-to-everyone|title= Galaxy A53 5G and Galaxy A33 5G: Awesome Mobile Experiences Open to Everyone|author= <!--Not stated-->|date= 2022-03-17|website= news.samsung.com|publisher= |access-date= |quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_a73_a53_and_a33_announced-news-53608.php|title=Samsung Galaxy A73, A53 and A33 announced|date=17 March 2022|website=GSMArena|access-date=17 March 2022}}</ref><ref>{{cite web |url= https://www.engadget.com/samsung-galaxy-a53-release-date-price-hands-on-140013095.html|title= Samsung's Galaxy A53 offers 5G and a 120Hz screen for $450|author= Engadget|date= 17 March 2022|website= www.engadget.com|publisher= |access-date= |quote=}}</ref>
+
+The A53 runs on [[Samsung]]'s [[Exynos]] 1280 [[Processor (computing)|processor]] and has a quad-camera system featuring a 64 MP main camera with a 32 MP front camera.<ref>{{Cite web |author=Samantha Murphy Kelly |title=Samsung's latest budget 5G smartphone takes on the iPhone SE |url=https://www.cnn.com/2022/03/17/tech/samsung-galaxy-a53-5g/index.html |access-date=2022-03-20 |website=CNN|date=17 March 2022 }}</ref> The Galaxy A53 is the first device in Samsung's A series to receive 4 OS upgrades and 5 years of software updates.
+
+== Specifications ==
+
+=== Design ===
+[[File:Galaxy-A53-5G 03.jpg|left|thumb|Back of the Samsung Galaxy A53 5G]]
+The display is made of [[Corning Inc.|Corning]] [[Gorilla Glass]] 5. The back panel and side are made of frosted plastic. It was also the last A5x device to have a plastic back, as [[Samsung Galaxy A54 5G|its successor]] began to use a glass back.
+
+The design of the Galaxy A53 looks almost similar to its predecessor, but the rear panel is now completely flat, and the transition between the rear panel and the camera unit is smoother.
+
+Below is a USB-C connector, speaker, and microphone. Depending on the version, the phone has either a slot for 1 SIM card and microSD memory card up to 1 TB or a hybrid slot for 2 SIM cards. The second microphone is located on top. On the right side are the volume buttons and the smartphone lock button. It is the first A5x device to drop the 3.5mm headset jack.<ref>{{Cite web |title=Samsung Galaxy A53 5G review |url=https://www.gsmarena.com/samsung_galaxy_a53_5g-review-2406.php |access-date=2025-10-15 |website=GSMArena.com |language=en-US}}</ref> Devices that were released prior to the Galaxy A53 as well as devices positioned below the A5x line continued to have the headset jack.
+{| class="wikitable"
+!Galaxy A53 5G
+|-
+|{{ubl|{{Color icon|#161824|}} Awesome Black|{{Color icon|#edeeec|}} Awesome White|{{Color icon|#c1ddec|}} Awesome Blue|{{Color icon|#febe90|}} Awesome Peach}}
+|-
+|References:<ref>{{cite web |author=Iskra Petrova |date=28 April 2022 |title=Galaxy A33 and Galaxy A53: all the official colors |url=https://www.phonearena.com/news/galaxy-a53-a33-colors_id139093 |access-date= |website=PhoneArena |publisher= |quote=}}</ref>
+|}
+
+=== Hardware ===
+The Galaxy A53 5G is a smartphone with a slate-type factor form, which is 159.6 × 74.8 × 8.1&nbsp;mm in size and weighs {{convert|189|g}}.<ref name=":0" />
+
+The device is equipped with GSM, HSPA, LTE and 5G connectivity, Wi-Fi 802.11 a/b/g/n/ac dual-band with Bluetooth 5.1, Wi-Fi Direct support and hotspot support with A2DP and LE, GPS with BeiDou, Galileo, GLONASS and QZSS and NFC. It has a USB Type-C 2.0 port. It is dust and water-resistant with IP67 certification.
+
+==== Display ====
+The device has a 6.5-inch diagonal [[Super AMOLED]] display with Infinity-O-type punch-hole camera, rounded corners, FHD+ resolution of 1080×2400 pixels, with an adaptive refresh rate up to 120&nbsp;Hz protected by Gorilla Glass 5.<ref>{{cite web|url= https://techclanz.com/samsung-galaxy-a53-5g-with-6-46-fhd-infinity-o-120hz-amoled-display-gets-certified/|title= Samsung Galaxy A53 5G With 6.46" FHD+ Infinity-O 120Hz AMOLED Display Gets Certified|author= Techclanz|date= |website= www.techclanz.com|publisher= |access-date= |quote= |archive-date= 2022-05-25|archive-url= https://web.archive.org/web/20220525191249/https://techclanz.com/samsung-galaxy-a53-5g-with-6-46%E2%80%B3-fhd-infinity-o-120hz-amoled-display-gets-certified/|url-status= live}}</ref>
+
+==== Battery ====
+Similar to its predecessor, it has a 5000mAh non-removable battery, supporting fast charging at 25W.
+
+==== Processor ====
+The device uses the Samsung Exynos 1280 chipset with an octa-core CPU (2 cores at 2.4&nbsp;GHz + 6 cores at 2&nbsp;GHz). It has UFS 2.2 internal memory with 128/256 GB storage and microSD expandable up to 1 TB.<ref>{{Cite web |date=2022-06-05 |title=Samsung Galaxy A53 5G: specs, benchmarks, and user reviews |url=https://nanoreview.net/en/phone/samsung-galaxy-a53-5g |access-date=2025-08-17 |website=NanoReview.net |language=en}}</ref> RAM options are either 6 or 8 GB.
+
+==== Camera ====
+The Galaxy A53's rear camera array features four cameras, also similar to its predecessor, consisting of a 64 MP main camera, a 12 MP ultrawide camera, a 5 MP macro camera, and a 5 MP depth camera. The front camera uses the same 32 MP sensor.<ref>{{cite web |author= |date=21 March 2022 |title=Samsung Launches Galaxy A53 5G with 64MP OIS Camera and 5nm Processor; Announces Exciting Pre-book Offers |url=https://news.samsung.com/in/samsung-launches-galaxy-a53-5g-with-64mp-ois-camera-and-5nm-processor-announces-exciting-pre-book-offers |access-date= |website=Samsung Newsroom (India) |publisher= |quote=}}</ref>
+
+=== Software ===
+The phone was shipped with [[Android 12]] and [[One UI#One UI 4|One UI 4.1]].<ref>{{Cite web |last=Johnson |first=Allison |date=2022-04-08 |title=Samsung Galaxy A53 5G review: a good deal gets better |url=https://www.theverge.com/23015400/samsung-galaxy-a53-5g-review-specs-price-screen-camera |access-date=2022-09-10 |website=The Verge |language=en}}</ref> The device, alongside the A33, A73 and a selection of other [[Samsung Galaxy]] devices, were announced to receive four Android OS upgrades and five years of security updates.<ref name="raising-the-bar">{{Cite web |date=February 10, 2022 |title=Samsung Sets the New Standard With Four Generations of OS Upgrades To Ensure the Most Up-to-Date and More Secure Galaxy Experience |url=https://news.samsung.com/global/samsung-sets-the-new-standard-with-four-generations-of-os-upgrades-to-ensure-the-most-up-to-date-and-more-secure-galaxy-experience |access-date=February 9, 2024 |website=news.samsung.com |language=en}}</ref>
+{| class="wikitable" style="text-align:center;"
+! rowspan="2" |
+! rowspan="2" |Pre-installed OS
+! colspan="4" |OS Upgrades history
+! rowspan="2" |End of support
+|-
+!1st
+!2nd
+!3rd
+!4th
+|-
+|'''A53 5G'''
+|[[Android 12]]<br><small>(One UI 4.1)</small>
+|[[Android 13]]<br><small>(One UI 5.0)</small><br><small>''November 2022''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2022-11-09 |title=Galaxy A53 5G starts getting stable Android 13 (One UI 5.0) update |url=https://www.sammobile.com/news/galaxy-a53-5g-android-13-one-ui-5-0-update-released/ |access-date=2026-01-09 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 5.1)</small><br><small>''February 2023''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2023-03-02 |title=Galaxy A53 gains One UI 5.1 with the latest software update |url=https://www.sammobile.com/news/galaxy-a53-one-ui-5-1-update/ |access-date=2026-01-09 |website=SamMobile |language=en-US}}</ref>
+|[[Android 14]]<br><small>(One UI 6.0)</small><br><small>''November 2023''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2023-11-28 |title=Galaxy A53 joins the official One UI 6 (Android 14) club |url=https://www.sammobile.com/news/galaxy-a53-stable-android-14-one-ui-6-update/ |access-date=2026-01-10 |website=SamMobile |language=en-US}}</ref><br><small>(One UI 6.1)</small><br><small>''May 2024''</small><ref>{{Cite web |last=Shaik |first=Asif Iqbal |date=2024-05-19 |title=Galaxy A53 starts getting One UI 6.1 update |url=https://www.sammobile.com/news/galaxy-a53-one-ui-6-1-update-released-asia/ |access-date=2026-01-10 |website=SamMobile |language=en-US}}</ref>
+|[[Android 15]]<br><small>(One UI 7.0)</small><br><small>''May 2025''</small><ref>{{Cite web |last=Mishra |first=Abhijeet |date=2025-05-26 |title=Galaxy A53 One UI 7 update starts rolling out |url=https://www.sammobile.com/news/samsung-galaxy-a53-one-ui-7-android-15-update/ |access-date=2026-01-10 |website=SamMobile |language=en-US}}</ref>
+|[[Android 16]]<br><small>(One UI 8.0)</small><br><small>''October 2025''</small><ref>{{Cite web |last=Shaik |first=Abid Iqbal |date=2025-10-13 |title=Galaxy A53 and Galaxy A33 get One UI 8 (Android 16) update |url=https://www.sammobile.com/news/galaxy-a53-galaxy-a33-get-one-ui-8-android-16-update/ |access-date=2026-01-10 |website=SamMobile |language=en-US}}</ref>
+|''Expected within 2027''
+|}
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy A|smartphones=yes|tablets=yes}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Android (operating system) devices]]
+[[Category:Phablets]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued Samsung Galaxy smartphones|A53]]
+[[Category:Samsung Galaxy A series|A53]]

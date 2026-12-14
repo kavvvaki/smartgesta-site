@@ -1,0 +1,102 @@
+{{Short description|2022 mid-range smartphone by Samsung Electronics}}
+{{Infobox mobile phone
+|name = Samsung Galaxy M23 5G<br><small>Samsung Galaxy F23 5G (in India)</small><small>Samsung Galaxy Buddy 2 (in South Korea)</small>
+|logo = 
+|logo_size = <!-- include "px" - Uses users default image size if omitted -->
+|image = 
+|brand = [[Samsung]]
+|alt = 
+|caption = 
+|aka = Samsung Galaxy Buddy 2 (in South Korea)
+|manufacturer = [[Samsung Electronics]]
+|family = [[Samsung Galaxy]]
+|colors = Deep Green, Light Blue, Orange Copper
+|series = [[Samsung Galaxy M series|Galaxy M]]/[[Samsung Galaxy F series|Galaxy F]]
+|model_number = '''M23:''' SM-M236B/DS, SM-M236B/DS, SM-M236L (Buddy 2)<br>'''F23''' SM-E236B, SM-E236B/DS
+|released = '''M23:''' {{Start date and age|2022|03|04}}<br>'''F23:''' {{Start date and age|2022|03|08}}
+|available = '''M23:''' {{Start date and age|2022|04|08}}
+|discontinued = <!--{{End date and age|YYYY|MM|DD}}-->
+|units_sold = 
+|units_shipped = 
+|networks = [[2G]] / [[3G]] / [[4G LTE]] / [[5G NR]]
+|predecessor = [[Samsung Galaxy M22]]<br>[[Samsung Galaxy F22]]<br>[[Samsung Galaxy A22|Samsung Galaxy A22 5G]] (Samsung Galaxy Buddy)
+|successor = [[Samsung Galaxy A15|Samsung Galaxy A15 5G]] (Galaxy Buddy 3)
+|related = [[Samsung Galaxy A23]]<br>[[Samsung Galaxy M13]]<br>[[Samsung Galaxy M33 5G]]<br>[[Samsung Galaxy M53 5G]]<br>[[Samsung Galaxy F13]]
+|type = [[Phablet]]
+|form_factor = [[Slate phone|Slate]]
+|dimensions = {{convert|165.5|mm|in|abbr=on}} H<br>{{convert|77|mm|in|abbr=on}} W<br>{{convert|8.4|mm|in|abbr=on}} D
+|weight = {{convert|198|g|oz|abbr=on}}
+|os = '''Original:''' [[Android 12]] with [[One UI]] 4.1<br>'''Current:''' [[Android 14]] with One UI 6.1
+|soc = [[Qualcomm]] SM7225 Snapdragon 750G
+|cpu = [[Octa-core]] (2.2 GHz & 1.8 GHz)
+|gpu = [[Adreno]] 619
+|modem = [[Qualcomm Snapdragon]] X52 5G
+|memory = 4GB, 6GB [[Random Access Memory|RAM]]
+|storage = 128GB eMMC 5.1
+|memory_card = [[microSDXC]] (supports up to 1TB)
+|sim = '''M23:''' Single SIM ([[Nano-SIM]]) or Dual SIM (Nano-SIM, dual stand-by)<br>'''F23:''' Dual SIM (Nano-SIM, dual stand-by)
+|battery = [[Li-Po]] 5000{{Nbsp}}[[mAh]]
+|charging = Fast charging up to 25&nbsp;W (charger not included)
+|display = {{convert|6.6|in|mm|abbr=on}}, PLS<br>1080 x 2408 pixels, 20:9 [[aspect ratio]] (~400 ppi density)
+|rear_camera = 50 MP, f/1.8 (wide), PDAF<br>8 MP, f/2.2, 123˚ (ultrawide), 1/4", 1.12&nbsp;μm<br>2 MP, f/2.4 (macro)<br>LED flash, panorama, HDR<br>4K@30fps, 1080p@30fps, 720p@480fps
+|front_camera = 8 MP, f/2.2, (wide)<br>1080p@30fps
+|sound = Loudspeaker<br>3.5mm jack
+|connectivity = [[Wi-Fi]] 802.11 a/b/g/n/ac, [[dual-band]], [[Wi-Fi Direct]], [[Wi-Fi hotspot|hotspot]] <br>[[Bluetooth]] 5.0, A2DP, LE<br>A-GPS, BEIDOU, BDS, GLONASS, GALILEO, [[Near-field communication|NFC]], QZSS
+|input = {{Plainlist|
+*[[Multi-touch]] [[Touchscreen|screen]]
+*[[USB-C]] 2.0
+}}
+|water_resistance = none
+|other = 
+|sar = 
+|hac = 
+|website = <!-- {{URL|www.example.com}} -->
+|references = <ref name=":0">{{cite web|url=https://www.gsmarena.com/samsung_galaxy_m23-11403.php|title=Samsung Galaxy M23|author=GSMArena|date=2022-03-04|website=www.gsmarena.com|publisher=|access-date=|quote=}}</ref><ref>{{cite web|url=https://gadgets360.com/samsung-galaxy-m23-price-in-india-105852|title= Samsung Galaxy M23 Specifications, Release date, latest news|author=Gadgets360|date=|website=www.gadgets360.com|publisher=|access-date= |quote=}}</ref><ref>{{cite web|url=https://phoneaqua.com/samsung-galaxy-m23-3423.php|title=Samsung Galaxy M23 Price and Specifications|author=PhoneAqua|date= 2022-03-04|website=www.phoneaqua.com|publisher= |access-date=|quote=}}</ref><ref>{{cite web|url=https://www.gsmarena.com/samsung_galaxy_f23-11406.php|title=Samsung Galaxy F23 5G|author= GSMArena|date=8 March 2022|website= GSMArena|publisher= |access-date=|quote=}}</ref><ref>{{cite web|url=https://gadgets360.com/samsung-galaxy-f23-5g-price-in-india-105407|title= Samsung Galaxy F23 5G Specifications|author=|date=|website=Gadgets360|publisher=|access-date= |quote=}}</ref><ref>{{cite web|url=https://phoneaqua.com/samsung-galaxy-f23-5g-7549.php|title=Samsung Galaxy F23 5G|author=|date= 8 March 2022|website=PhoneAqua|publisher=|access-date= |quote=}}</ref>
+}}
+The '''Samsung Galaxy M23 5G''' is an [[Android (operating system)|Android]]-based [[smartphone]] manufactured, designed, developed and marketed by [[Samsung Electronics]]. This phone was announced on March 4, 2022.<ref name=":0" /><ref>{{cite web|url=https://www.gsmarena.com/samsungs_galaxy_m33_and_m23_are_official-news-53427.php|title= Samsung's Galaxy M33 and M23 are official|author= GSMArena|date= 2022-03-04|website=www.gsmarena.com|publisher= |access-date=|quote=}}</ref> In [[India]], the Galaxy M23 5G was released as the '''Samsung Galaxy F23 5G'''.<ref>{{Cite web |date=8 March 2022|title=Samsung Galaxy F23 5G brings 120Hz screen, Snapdragon 750G chipset|url=https://www.gsmarena.com/samsung_galaxy_f23_5g_brings_120hz_screen_snapdragon_750g_chipset-news-53462.php|website=gsmArena}}</ref> In [[South Korea]], the smartphone was released as the '''Samsung Galaxy Buddy 2''' ({{Korean|hangul=삼성 갤럭시 버디2}}) and was sold by [[LG Uplus]] [[Mobile network operator|mobile operator]].<ref>{{Cite web |last= |first= |title=Samsung Galaxy Buddy 2 SM-M236L, Samsung Buddy 2 technical specifications :: GSMchoice.com|url=https://www.gsmchoice.com/en/catalogue/samsung/galaxybuddy2/ |access-date=2025-02-24|website=www.gsmchoice.com|language=en}}</ref>
+
+== Design ==
+The front is made of Corning [[Gorilla Glass|Gorilla Glass 5]], while the back and frame are made of matte plastic.
+
+From the back, the smartphone looks like the [[Samsung Galaxy M13]].
+
+At the bottom, is the [[USB-C]] port, speaker, microphone, and [[Phone connector (audio)|3.5&nbsp;mm audio jack]]. On the top, there is an additional microphone. On the left side, there is a [[Dual SIM]] tray with a [[Secure Digital|microSD]] slot . On the right side are the volume control buttons and the smartphone lock button, which has a built-in fingerprint scanner.
+
+The Samsung Galaxy M23 5G was sold in 3 colors: [[Rose Gold]], [[Green]] and [[Blue]].
+
+== Specifications ==
+
+=== Hardware ===
+
+==== Platform ====
+The device received a [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon 750G]] processor and an [[Adreno]] 619 GPU.
+
+==== Battery ====
+The battery has a capacity of 5000 mAh. There is also support for 25&nbsp;W fast charging.<ref>{{Cite web|title=Galaxy F23 5G is an unusual smartphone from Samsung|url=https://www.gizmochina.com/2022/03/08/samsung-galaxy-f23-5g-unusual-smartphone/|website=Gizmochina|date=2022-03-08|accessdate=2022-11-04|language=en-US|last=Sudarshan}}</ref>
+
+==== Camera ====
+The smartphone features a rear triple-camera setup, which consists of a 50&nbsp;MP ({{F/|1.8}}) [[wide-angle lens]] with phase autofocus, a 8&nbsp;MP ({{F/|2.2}}) ultrawide-angle lens with a 123° [[field of view]] and 2&nbsp;MP ({{F/|2.4}}) macro lens.<ref>{{cite web |author=Cosmin Vasile |date=28 May 2022 |title=Samsung quietly launches its mid-range Galaxy M23 5G |url=https://www.phonearena.com/news/samsung-galaxy-m23-5g-price-availability_id140424 |access-date= |website=PhoneArena |publisher= |quote=}}</ref> The main camera is capable of recording video in resolution [[4K resolution|4K]]@30fps. The wide-angle [[front-facing camera]] has a resolution of 8 MP, an aperture of {{F/|2.2}} and the ability to record video in a resolution of [[1080p]]@30fps.
+
+==== Screen ====
+The Samsung Galaxy M23 5G features the [[Thin film transistor|TFT]] [[Liquid crystal display|LCD]], Infinity-V (with V-shaped notch) display with a 6.6[[inch|"]] diagonal, a [[1080p|Full HD+]] (2408 × 1080 [[pixel]]s) resolution, 400&nbsp;ppi pixel density, 20:9 aspect ratio, and a 120&nbsp;Hz refresh rate.
+
+==== Memory ====
+Samsung Galaxy M23 5G was sold in 4/64, 4/128 and 6/128 GB configurations. The storage can be expanded by [[SD card#microSD|microSD]] card up to 1&nbsp;TB
+
+=== Software ===
+The smartphone was released on One UI 4.1 based on [[Android 12]].<ref>{{Cite web|title=Samsung Galaxy F23 5G brings 120Hz screen, Snapdragon 750G chipset|url=https://www.gsmarena.com/samsung_galaxy_f23_5g_brings_120hz_screen_snapdragon_750g_chipset-news-53462.php|website=GSMArena.com|accessdate=2022-11-04|language=en-US}}</ref> Later, it was updated to One UI 6.1 based on [[Android 14]]
+
+== References ==
+{{reflist}}
+
+{{Samsung Galaxy M}}
+{{Samsung Galaxy F}}
+{{Samsung phones}}
+{{Samsung smartphones}}
+
+[[Category:Discontinued Samsung Galaxy smartphones|M23]]
+[[Category:Samsung Galaxy M series|M23]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Phablets]]
