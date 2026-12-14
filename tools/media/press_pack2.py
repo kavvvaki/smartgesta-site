@@ -301,6 +301,8 @@ for root in roots:
         out[k] = {"b": v.get("brand", ""), "p": v.get("page", ""), "f": F, "per": PER, "s": ns, "c": cs, "g": g, "src": srcs, "fs": fs}
         done.add(k)
         print(k, v.get("name"), {c: len(x["i"]) for c, x in cs.items()}, "press:", len(g), flush=True)
+        if os.environ.get("INCR"):          # промежуточное сохранение после каждой модели (чтобы выкладывать частями)
+            open(f"{site}/data/press.txt", "w").write(base64.b64encode(gzip.compress(json.dumps(out, separators=(",", ":")).encode(), 9)).decode())
 raw = json.dumps(out, separators=(",", ":")).encode()
 open(f"{site}/data/press.txt", "w").write(base64.b64encode(gzip.compress(raw, 9)).decode())
 print(len(out), "models", sum(len(c["i"]) for v in out.values() for c in v["c"].values()) + sum(len(v.get("g", [])) for v in out.values()), "frames")
