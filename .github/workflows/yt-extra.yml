@@ -1,0 +1,14 @@
+name: yt-extra
+on: { workflow_dispatch: {}, schedule: [{ cron: '23 5 * * *' }] }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}" }
+        run: |
+          mkdir -p prev && (git fetch -q --depth 1 origin videos && git --work-tree=prev checkout FETCH_HEAD -- . && git reset -q) || true
+          python tools/media/yt_extra.py media/video_wanted.json prev
+          cd out && git init -q -b videos && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "videos extra $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" videos

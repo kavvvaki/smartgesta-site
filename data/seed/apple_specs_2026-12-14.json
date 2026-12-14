@@ -1,0 +1,145 @@
+{
+ "models": [
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 18 Pro",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone-18-pro/specs/",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "width_mm": 71.9,
+    "height_mm": 150.0,
+    "weight_g": 211.0,
+    "display_size_in": 6.3,
+    "display_type": "OLED",
+    "display_resolution": "2622x1206",
+    "display_ppi": 460,
+    "soc": "Apple A20 Pro",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 18 Pro Max",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone-18-pro/specs/",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "width_mm": 78.0,
+    "height_mm": 163.4,
+    "weight_g": 249.0,
+    "display_size_in": 6.9,
+    "display_type": "OLED",
+    "display_resolution": "2868x1320",
+    "display_ppi": 460,
+    "soc": "Apple A20 Pro",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone Duo",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone-duo/specs/",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "weight_g": 254.0,
+    "width_mm": 84.1,
+    "height_mm": 117.8,
+    "soc": "Apple A20 Pro",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17",
+   "year": 2025,
+   "url": "https://www.apple.com/iphone-17/specs/",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "weight_g": 177.0,
+    "width_mm": 71.5,
+    "height_mm": 149.6,
+    "display_size_in": 6.3,
+    "display_type": "OLED",
+    "display_resolution": "2622x1206",
+    "display_ppi": 460,
+    "soc": "Apple A19",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone Air",
+   "year": 2025,
+   "url": "https://www.apple.com/iphone-air/specs/",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "weight_g": 165.0,
+    "width_mm": 74.7,
+    "height_mm": 156.2,
+    "display_size_in": 6.5,
+    "display_type": "OLED",
+    "display_resolution": "2736x1260",
+    "display_ppi": 460,
+    "soc": "Apple A19 Pro",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17e",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone-17e/specs/",
+   "specs": {
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "weight_g": 169.0,
+    "width_mm": 71.5,
+    "height_mm": 146.7,
+    "display_size_in": 6.1,
+    "display_type": "OLED",
+    "display_resolution": "2532x1170",
+    "display_ppi": 460,
+    "soc": "Apple A19",
+    "ip_rating": "IP68",
+    "os": "iOS"
+   }
+  }
+ ]
+}
