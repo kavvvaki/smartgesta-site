@@ -1,0 +1,26 @@
+name: sketchfab
+on:
+  workflow_dispatch:
+    inputs:
+      models: { description: "JSON [{id,name}]", default: "data/seed/samsung_models_yt.json" }
+      shards: { description: "число частей", default: "6" }
+permissions: { contents: read }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.p.outputs.m }}" }
+    steps:
+      - id: p
+        run: python3 -c "import json;n=int('${{ inputs.shards }}');print('m='+json.dumps([f'{i}/{n}' for i in range(n)]))" >> $GITHUB_OUTPUT
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { s: "${{ fromJson(needs.plan.outputs.m) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - env: { SKETCHFAB_API_TOKEN: "${{ secrets.SKETCHFAB_API_TOKEN }}" }
+        run: python tools/media/sketchfab_fetch.py "${{ inputs.models }}" out --shard "${{ matrix.s }}"
+      - id: n
+        run: echo "n=$(echo '${{ matrix.s }}' | tr / _)" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: "sf-${{ steps.n.outputs.n }}", path: out, retention-days: 7 }
