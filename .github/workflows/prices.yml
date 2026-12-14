@@ -5,6 +5,7 @@ on:
     inputs: { stores: { default: '' } }
   schedule: [{ cron: '17 1 * * *' }]
 permissions: { contents: write }
+concurrency: { group: prices, cancel-in-progress: false }
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -19,3 +20,10 @@ jobs:
           mkdir -p out/history && d=$(date -u +%F) && cp out/apple.json out/history/apple-$d.json 2>/dev/null; cp out/retail.json out/history/retail-$d.json 2>/dev/null; true
           cd out && rm -rf .git && git init -q -b prices && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm "prices $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" prices
+      - name: цены на сайт (main)
+        run: |
+          git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git fetch -q origin prices && mkdir -p /tmp/pr && git --work-tree=/tmp/pr checkout FETCH_HEAD -- . && git reset -q
+          python tools/prices/build_site_prices.py /tmp/pr web/prototype/v5/data
+          git add web/prototype/v5/data/prices.txt web/prototype/v5/data/rates.txt
+          git diff --cached --quiet || (git commit -qm "prices: daily update" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done)

@@ -204,7 +204,7 @@ def srcid(srcs, i):
     u = i.get("src", "")
     who = ("Wikimedia Commons" if "wikimedia" in u else "Apple Newsroom" if "/newsroom/" in u else
            "Apple Store" if "storeimages" in u else "Apple" if "apple.com" in u else (i.get("who") or u.split("/")[2] if "//" in u else u))
-    rec = [who, u, i.get("author", ""), i.get("lic", "© производитель, пресс-материалы" if "Apple" in who else "")]
+    rec = [who, i.get("page") or u, i.get("author", ""), i.get("lic", "© производитель, пресс-материалы" if "Apple" in who else "")]
     if rec not in srcs: srcs.append(rec)
     return srcs.index(rec)
 MERGED = json.load(open(os.environ["MERGED"])) if os.environ.get("MERGED") else {}
