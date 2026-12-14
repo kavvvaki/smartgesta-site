@@ -10,14 +10,11 @@ jobs:
           mkdir out && cd out
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36 SmartgestaPressBot"
           get(){ curl -sL --max-time 40 -A "$UA" -o "$1" -w "%{http_code} $1 %{size_download}\n" "$2" >> codes.txt || echo "ERR $1" >> codes.txt; }
-          get apple_buy.html "https://www.apple.com/shop/buy-iphone/iphone-17-pro"
-          get apple_buy2.html "https://www.apple.com/shop/buy-iphone/iphone-17"
-          get apple_prod.html "https://www.apple.com/iphone-17-pro/"
-          get pixel_store.html "https://store.google.com/us/product/pixel_10_pro?hl=en-US"
-          get oneplus.html "https://www.oneplus.com/global/15"
-          get moto.html "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhqh3p7"
-          get xiaomi_p.html "https://www.mi.com/global/product/xiaomi-15t-pro/"
-          get honor.html "https://www.honor.com/global/phones/honor-magic8-pro/"
+          get in_m36.html "https://www.samsung.com/in/smartphones/galaxy-m36-5g/buy/"
+          get in_a56.html "https://www.samsung.com/in/smartphones/galaxy-a56-5g/buy/"
+          get in_f36.html "https://www.samsung.com/in/smartphones/galaxy-f36-5g/buy/"
+          get uk_a26.html "https://www.samsung.com/uk/smartphones/galaxy-a26-5g/buy/"
+          get in_list.html "https://www.samsung.com/in/smartphones/all-smartphones/"
           cat codes.txt
           git init -q -b presskit-probe && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm probe && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-probe
