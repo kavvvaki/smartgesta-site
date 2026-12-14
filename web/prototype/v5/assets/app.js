@@ -641,14 +641,15 @@ async function modelView(cat,id){
    ${line.length>1?`<div class="gennav">${prev?`<a href="${href(cat,prev[R.id])}">‹ ${esc(prev[R.n])}</a>`:'<span></span>'}<span>${li+1} из ${line.length} в линейке</span>${next?`<a href="${href(cat,next[R.id])}">${esc(next[R.n])} ›</a>`:'<span></span>'}</div>`:''}
    ${big.length?`<div class="big4">${big.map(x=>`<div><small>${esc(sname(x.d))}</small><b>${esc(fmtVal(x.d,x.v))}</b><small>${esc(word(x,true))} ${gen(cat)} ${eraL}</small><div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(3,x.p)}%"></i></div></div>`).join('')}</div>`:''}
    ${vu.length>1?`<div class="vchips">${vu.slice(0,6).map(v=>`<span>${esc(v)}</span>`).join('')}${D.nv>6?`<span>ещё ${D.nv-6}</span>`:''}</div>`:''}
-   <div class="chips">${row[R.ok]?`<button class="btn c" data-cmp="${cat}|${id}">${inC?'✓ В сравнении':'+ Сравнить'}</button>`:''}${prev&&row[R.ok]&&prev[R.ok]?`<button class="btn ghost" id="vsprev">Сравнить с ${esc(prev[R.n])}</button>`:''}<button class="btn ghost${inS?' on':''}" data-save="${cat}|${id}">♥ В мой список</button><button class="btn ghost" id="watch">Следить за ценой · Pro</button></div>
+   <div class="chips">${row[R.ok]?`<button class="btn c" data-cmp="${cat}|${id}">${inC?'✓ В сравнении':'+ Сравнить'}</button>`:''}${prev&&row[R.ok]&&prev[R.ok]?`<button class="btn ghost" id="vsprev">Сравнить с ${esc(prev[R.n])}</button>`:''}<button class="btn ghost${inS?' on':''}" data-save="${cat}|${id}">♥ В мой список</button><button class="btn p" id="price8">◈ Цены</button><button class="btn ghost" id="watch">Следить за ценой · Pro</button></div>
   </div></div></div></section>
-  <nav class="subnav" aria-label="Разделы паспорта"><div class="in"><a href="#" data-go="ov">Обзор</a><a href="#" data-go="sp">Характеристики</a>${line.length>=3?'<a href="#" data-go="ln">Линейка</a>':''}${riv.length?'<a href="#" data-go="rv">Соперники</a>':''}<a href="#" data-go="buy">Где купить</a><a href="#" data-go="src">Источники</a></div></nav>
+  <nav class="subnav" aria-label="Разделы паспорта"><div class="in"><a href="#" data-go="ov">Обзор</a>${prev&&row[R.ok]&&prev[R.ok]?'<a href="#" data-go="nw">Что нового</a>':''}<a href="#" data-go="sp">Характеристики</a>${line.length>=3?'<a href="#" data-go="ln">Линейка</a>':''}${riv.length?'<a href="#" data-go="rv">Соперники</a>':''}<a href="#" data-go="buy">Где купить</a><a href="#" data-go="src">Источники</a></div></nav>
   <div class="in">
   <section class="sec" id="ov"><h2>Коротко о модели</h2><p class="lead">Сравниваем с ${gen(cat)} ${eraL} в нашей базе (${fmtN(era.length)} моделей).</p>
   ${ranked.length?`<div class="sw2"><div class="pc plus"><h3>Сильные стороны</h3><ul>${strong.map(x=>`<li><i>+</i><span><b>${esc(sname(x.d))}: ${esc(fmtVal(x.d,x.v))}</b> — ${esc(word(x,true))} ${gen(cat)}</span></li>`).join('')||'<li class="mute">Явных преимуществ среди ровесников нет: модель в середине по всем показателям.</li>'}</ul></div>
   <div class="pc minus"><h3>Слабые места</h3><ul>${weak.map(x=>`<li><i>−</i><span><b>${esc(sname(x.d))}: ${esc(fmtVal(x.d,x.v))}</b> — ${esc(word(x,false))} ${gen(cat)}</span></li>`).join('')||'<li class="mute">Заметных слабых мест среди ровесников нет.</li>'}</ul></div></div>`:`<div class="note">${row[R.ok]?'Для сравнения с ровесниками пока мало числовых данных.':'Пока есть название и год. Характеристики появятся после сверки с официальными источниками — непроверенные цифры мы не показываем.'}</div>`}
   </section>
+  ${prev&&row[R.ok]&&prev[R.ok]?`<section class="sec" id="nw"><h2>Что нового по сравнению с ${esc(prev[R.n])}</h2><div class="nw8">${whatsNew(cat,C,row,prev)}</div></section>`:''}
   ${have.length?`<section class="sec" id="sp"></section>`:''}
   ${line.length>=3?`<section class="sec" id="ln"><h2>Линейка ${esc(brand)} ${esc(C.stems[row[R.st]].replace('#','…'))}</h2><p class="lead">Все поколения подряд. Зелёным — что стало лучше, оранжевым — что ухудшилось. Нажми на модель, чтобы перейти.</p><div class="pc">${lineHTML(cat,C,line,id)}</div></section>`:''}
   ${riv.length?`<section class="sec" id="rv"><h2>Соперники</h2><p class="lead">Модели других брендов тех же лет с самыми похожими характеристиками.</p><div class="rail cards">${riv.map(r=>mcard(cat,r,C)).join('')}</div></section>`:''}
@@ -657,6 +658,7 @@ async function modelView(cat,id){
   <section class="sec" id="src"><h2>Источники и лицензии</h2><div class="pc"><p style="margin:0">Характеристики: ${esc((D.src||[]).map(x=>srcN[x]||x).join(', ')||'—')} (${esc((D.lic||[]).join(', ')||'—')}). Каждое значение хранит ссылку, дату получения и уровень доверия от A (производитель) до E (подсказка). ${hasPh(id)?`Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.`:'Фото этой модели пока нет: мы ставим только снимки со свободной лицензией или из пресс-китов.'}</p></div></section>
   </div>`;
   const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)&&!['manufacturer','country','brand'].includes(d.key)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
+  document.getElementById('price8')?.addEventListener('click',()=>priceSheet(cat,id,brand+' '+row[R.n],vu,imgs[0]));setTimeout(()=>geoHint(),2500);
   showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
   $('#watch')&&($('#watch').disabled=true,$('#watch').title='Скоро: уведомления появятся вместе с магазинами');
@@ -927,10 +929,36 @@ function initMode(){
   m.onclick=e=>{const x=e.target.closest('button');if(!x)return;if(x.dataset.themeSet){d.dataset.theme=x.dataset.themeSet;store.set('sg-theme',d.dataset.theme)}if(x.dataset.fxSet){d.dataset.fx=x.dataset.fxSet;store.set('sg-fx',d.dataset.fx)}mark()};
   document.addEventListener('click',e=>{if(!m.hidden&&!e.target.closest('.mode')){m.hidden=true;b.setAttribute('aria-expanded',false)}});
 }
-(async()=>{
-  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));getJSON('data/videos.json').then(v=>VIDS=v).catch(()=>{})}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
-  initLang();initMode();upd();try{OWN=await ownLoad()}catch(e){}route();window.addEventListener('hashchange',route);
-  setTimeout(()=>getSearch(),2500);
+/* ===================== Цены, страна/валюта, «что нового» ===================== */
+const GEO=[['KZ','Казахстан','KZT','₸'],['US','США','USD','$'],['RU','Россия','RUB','₽'],['DE','Германия','EUR','€'],['GB','Великобритания','GBP','£'],['FR','Франция','EUR','€'],['ES','Испания','EUR','€'],['IT','Италия','EUR','€'],['PL','Польша','PLN','zł'],['UA','Украина','UAH','₴'],['UZ','Узбекистан','UZS','сўм'],['TR','Турция','TRY','₺'],['AE','ОАЭ','AED','د.إ'],['IN','Индия','INR','₹'],['CN','Китай','CNY','¥'],['JP','Япония','JPY','¥'],['KR','Южная Корея','KRW','₩'],['BR','Бразилия','BRL','R$'],['CA','Канада','CAD','$'],['VN','Вьетнам','VND','₫']];
+const geoGuess=()=>{const tz=(Intl.DateTimeFormat().resolvedOptions().timeZone||'');const m={'Asia/Almaty':'KZ','Asia/Qostanay':'KZ','Asia/Aqtobe':'KZ','Asia/Oral':'KZ','Europe/Moscow':'RU','Europe/Berlin':'DE','Europe/London':'GB','Europe/Paris':'FR','Europe/Madrid':'ES','Europe/Rome':'IT','Europe/Warsaw':'PL','Europe/Kyiv':'UA','Europe/Kiev':'UA','Asia/Tashkent':'UZ','Europe/Istanbul':'TR','Asia/Dubai':'AE','Asia/Kolkata':'IN','Asia/Shanghai':'CN','Asia/Tokyo':'JP','Asia/Seoul':'KR','America/Sao_Paulo':'BR','America/Toronto':'CA','Asia/Ho_Chi_Minh':'VN','Asia/Saigon':'VN'};if(m[tz])return m[tz];if(tz.startsWith('America/'))return 'US';return 'US'};
+let geo=store.get('sg-geo',null)||{c:geoGuess(),cur:null,auto:1};
+const gN=g=>lang==='ru'?g[1]:((I18.ui||{})[g[1]]||g[1]);const geoRow=()=>GEO.find(g=>g[0]===geo.c)||GEO[1];const curOf=()=>geo.cur||geoRow()[2];
+function geoPaint(){const b=document.querySelector('#geo8 b');if(b)b.textContent=geo.c+' · '+curOf();}
+function sheet(html,cls=''){document.querySelector('.sh8')?.remove();const d=document.createElement('div');d.className='sh8 '+cls;d.innerHTML=`<div class="sh8w" role="dialog">${html}</div>`;document.body.appendChild(d);requestAnimationFrame(()=>d.classList.add('on'));d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x8]')){d.classList.remove('on');setTimeout(()=>d.remove(),200)}});if(lang!=='ru')trNode(d);return d}
+function geoSheet(){const curs=[...new Set(GEO.map(g=>g[2]))];const d=sheet(`<div class="sh8h"><b>Страна и валюта</b><button class="x8" data-x8>×</button></div>
+ <p class="mute" style="margin:0 0 12px">Страна решает, какие магазины, версии и сети связи показывать. Валюта — в какой пересчитывать цены всех стран.</p>
+ <label class="f8">Страна<select data-g="c">${GEO.map(g=>`<option value="${g[0]}"${g[0]===geo.c?' selected':''}>${esc(gN(g))}</option>`).join('')}</select></label>
+ <label class="f8">Валюта<select data-g="cur"><option value="">По стране (${esc(geoRow()[2])})</option>${curs.map(c=>`<option${geo.cur===c?' selected':''}>${c}</option>`).join('')}</select></label>
+ <button class="btn p" data-x8 style="width:100%;margin-top:8px">Готово</button>`);
+ d.addEventListener('change',e=>{const k=e.target.dataset.g;if(!k)return;geo[k]=e.target.value||null;geo.auto=0;store.set('sg-geo',geo);geoPaint()})}
+function geoHint(){if(!geo.auto||sessionStorage.getItem('sg-geoh'))return;sessionStorage.setItem('sg-geoh','1');const t=document.createElement('div');t.className='gh8';t.innerHTML=`<span>Показываем для: <b>${esc(gN(geoRow()))} · ${esc(curOf())}</b></span><button class="btn ghost" data-gh="ch">Изменить</button><button class="x8" data-gh="x">×</button>`;document.body.appendChild(t);if(lang!=='ru')trNode(t);t.addEventListener('click',e=>{const a=e.target.dataset.gh;if(a==='ch')geoSheet();if(a){t.remove();if(a==='x'){geo.auto=0;store.set('sg-geo',geo)}}});setTimeout(()=>t.remove(),12000)}
+document.addEventListener('click',e=>{if(e.target.closest('#geo8'))geoSheet()});setTimeout(geoPaint,0);
+function priceSheet(cat,id,title,vars,img){let sel=vars[0]||'Базовая версия',cond='new';
+ const draw=()=>{const d=sheet(`<div class="sh8h"><b>◈ Цены</b><button class="x8" data-x8>×</button></div>
+  <div class="pv8">${img?`<img src="${img}" alt="">`:''}<div><b>${esc(title)}</b><small>${esc(sel)}</small></div>${vars.length>1?'<button class="btn ghost" data-p="ver">Изменить ⇅</button>':''}</div>
+  <div class="seg8 pc8"><button data-p="new" class="${cond==='new'?'on':''}">✦ Новый<small>Нет цены</small></button><button data-p="used" class="${cond==='used'?'on':''}">♻ Б/у<small>Нет цены</small></button></div>
+  <div class="pl8"><b>Все цены · ${esc(gN(geoRow()))} · ${esc(curOf())}</b><p class="mute">Проверенных предложений пока нет. Магазины подключаются по одному — цену показываем, только когда она реальная, с датой проверки. Выдумывать не будем.</p></div>
+  <div class="pa8"><span>🔔 Оповещение о снижении цены</span><small>скоро · Pro</small></div>
+  <div class="pa8"><span>📈 История цены и лучший месяц для покупки</span><small>после подключения магазинов</small></div>
+  <p class="mute" style="font-size:12px;margin:10px 0 0"><a href="#" data-p="geo">Страна и валюта: ${esc(gN(geoRow()))} · ${esc(curOf())} — изменить</a></p>`,'price');
+  d.addEventListener('click',e=>{const a=e.target.closest('[data-p]')?.dataset.p;if(!a)return;e.preventDefault();if(a==='new'||a==='used'){cond=a;draw()}if(a==='geo')geoSheet();if(a==='ver')verSheet()})};
+ const verSheet=()=>{const d=sheet(`<div class="sh8h"><b>Выберите версию</b><button class="x8" data-x8>×</button></div><div class="vl8">${vars.map(v=>`<button data-v8="${esc(v)}" class="${v===sel?'on':''}"><b>${esc(v)}</b><small>Нет цены</small></button>`).join('')}</div>`);
+  d.addEventListener('click',e=>{const b=e.target.closest('[data-v8]');if(b){sel=b.dataset.v8;draw()}})};
+ draw()}
+function whatsNew(cat,C,row,prev){const defs=M.specs[cat]||[];const out=[];C.nums.forEach((k,j)=>{const a=row[R.N+j],b=prev[R.N+j];if(typeof a!=='number'||typeof b!=='number'||a===b)return;const d=defs.find(x=>x.key===k);if(!d)return;const good=LOWER.has(k)?a<b:a>b,neu=NEUTRAL.has(k);const rel=b?Math.abs(a-b)/Math.abs(b):1;out.push({d,a,b,good,neu,rel})});
+ out.sort((x,y)=>(y.neu?0:1)-(x.neu?0:1)||y.rel-x.rel);if(!out.length)return '<p class="mute">По проверенным характеристикам отличий нет.</p>';
+ return out.slice(0,8).map(x=>`<div class="${x.neu?'nt':x.good?'up':'dn'}"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.b))} → ${esc(fmtVal(x.d,x.a))}</b><i>${x.neu?'изменилось':x.good?'лучше':'хуже'}${x.rel>=.01&&x.rel<10?' · '+(x.a>x.b?'+':'−')+Math.round(x.rel*100)+'%':''}</i></div>`).join('')}
 /* ===================== Режим редактора (для владельца) =====================
    Включается: Подвал → «Режим редактора» или адрес #edit-on. Фото хранятся в этом браузере (IndexedDB);
    «Экспорт правок» скачивает файл — его можно передать, чтобы правки попали на сайт для всех. */
@@ -981,6 +1009,10 @@ async function edOpen(cat,id){let list=await ownGet(id);const box=document.creat
  let tm;box.addEventListener('input',e=>{const t=e.target;const it=t.closest('[data-i]');if(!it||t.type!=='range')return;const i=+it.dataset.i;list[i][t.dataset.act]=+t.value;clearTimeout(tm);tm=setTimeout(()=>redo(i),250)});
  render()}
 
+(async()=>{
+  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));getJSON('data/videos.json').then(v=>VIDS=v).catch(()=>{})}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
+  initLang();initMode();upd();try{OWN=await ownLoad()}catch(e){}route();window.addEventListener('hashchange',route);
+  setTimeout(()=>getSearch(),2500);
 })();
 }
 
