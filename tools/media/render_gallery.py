@@ -46,12 +46,25 @@ async def one(br, w):
         if(!re.test(name)||name.split(/\\s+/).length>3) continue; const r=el.getBoundingClientRect(); if(r.width<8||r.width>220||r.height>120) continue;
         const k=name.toLowerCase(); if(seen.has(k)) continue; seen.add(k); el.setAttribute('data-sgc',out.length); out.push(name);
       }} return out.slice(0,12) }}""")
+    DOMIMG = """() => [...document.querySelectorAll('img')].filter(i=>{const r=i.getBoundingClientRect();return i.naturalWidth>=500&&r.width>=160&&r.height>=160&&r.bottom>0&&r.top<innerHeight*2.5&&getComputedStyle(i).visibility!=='hidden'&&getComputedStyle(i).opacity!=='0'}).map(i=>i.currentSrc||i.src)"""
+    async def grab(cname):
+        urls = list(dict.fromkeys(await pg.evaluate(DOMIMG)))[:12]
+        for u in urls:
+            if any(x in u.lower() for x in ("icon", "logo", "banner", "badge")): continue
+            try:
+                r = await pg.request.get(u, timeout=30000)
+                b = await r.body(); im = good(b)
+                if im is not None: got.setdefault(cname, {})[hashlib.md5(b).hexdigest()] = (u, im)
+            except Exception: pass
+    got.clear()
     for i, name in enumerate(cands):
-        cur[0] = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:24]
+        cname = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:24]
         try:
             await pg.evaluate("window.scrollTo(0,0)"); await pg.click(f"[data-sgc='{i}']", timeout=3000, force=True)
-            await pg.wait_for_timeout(3000); await pg.mouse.wheel(0, 600); await pg.wait_for_timeout(1500)
-        except Exception: pass
+            await pg.wait_for_timeout(3500)
+        except Exception: continue
+        await grab(cname)
+    if not cands: await grab("default")
     await pg.close()
     return cands, got
 async def main():
