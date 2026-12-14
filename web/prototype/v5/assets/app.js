@@ -190,7 +190,6 @@ function mcard(cat,row,C,from){
   <div class="c3ph${hasPh(id)?' hasph':''}" data-scrub="${id}">${ph}
    <div class="tags">${tags.slice(0,2).join('')}</div>
    <div class="acts2"><button class="ib${inS?' on':''}" data-save="${cat}|${id}" aria-label="В мой список" title="В мой список">♥</button>${row[R.ok]?`<button class="ib${inC?' on':''}" data-cmp="${cat}|${id}" aria-label="К сравнению" title="К сравнению">${inC?'✓':'⇄'}</button>`:''}</div>
-   <button class="qv" data-qv="${cat}|${id}">Быстрый просмотр</button>
   </div>
   <div class="c3bd">
    <div class="meta">${esc(brand)}${row[R.y]?' · '+row[R.y]:''}</div>
@@ -211,7 +210,7 @@ let scrubLoaded={};
 document.addEventListener('pointerover',async e=>{const p=e.target.closest('.c3ph.hasph');if(!p)return;const id=+p.dataset.scrub;if(scrubLoaded[id])return;scrubLoaded[id]=1;const s=await fullSrcs(id);p._imgs=s;const sg=p.querySelector('.segs');if(sg&&s.length>1)sg.innerHTML=s.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('')});
 function scrubTo(p,i){const s=p._imgs;if(!s||s.length<2)return;i=(i+s.length)%s.length;if(p._i===i)return;p._i=i;p.querySelector('.fg').src=s[i];p.querySelectorAll('.segs i').forEach((x,k)=>x.classList.toggle('on',k===i));const id=+p.dataset.scrub,cr=p.querySelector('.cr');if(cr){const t=document.createElement('div');t.innerHTML=credit(id,i);cr.replaceWith(t.firstChild)}}
 document.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const p=e.target.closest('.c3ph.hasph');if(!p||!p._imgs)return;const r=p.getBoundingClientRect();scrubTo(p,Math.min(p._imgs.length-1,Math.floor((e.clientX-r.left)/r.width*p._imgs.length)))});
-document.addEventListener('click',e=>{const p=e.target.closest('.c3ph.hasph');if(!p||e.target.closest('button,a'))return;if(p._imgs&&p._imgs.length>1)scrubTo(p,(p._i||0)+1);else{const a=p.closest('.c3');quickView(a.dataset.cat,+a.dataset.id)}});
+document.addEventListener('click',e=>{const p=e.target.closest('.c3ph');if(!p||e.target.closest('button,a'))return;{const a=p.closest('.c3');location.hash=href(a.dataset.cat,+a.dataset.id).replace(/^#/,'')}});
 
 /* ---------- быстрый просмотр и лайтбокс ---------- */
 async function quickView(cat,id){
@@ -220,7 +219,7 @@ async function quickView(cat,id){
   const st=cardStats(cat,C,row).slice(0,6);const imgs=await fullSrcs(id);
   const box=document.createElement('div');box.className='qvw';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');
   const line=lineOf(C,row);
-  box.innerHTML=`<div class="qvb"><button class="x" aria-label="Закрыть">✕</button>
+  box.innerHTML=`<div class="qvb"><button class="x" aria-label="Закрыть">✕</button><a class="btn c qgo8" href="${href(cat,id)}">Открыть паспорт →</a>
    <div class="qvg">${imgs.length?`<div class="qmain" data-zoom="${id}|0"><img src="${imgs[0]}" alt="${esc(brand+' '+row[R.n])}"></div><div class="qth">${imgs.map((s,i)=>`<button data-qi="${i}" class="${i?'':'on'}"><img src="${s}" alt=""></button>`).join('')}</div><div class="qcr">${credit(id)}</div>`:`<div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(row[R.n])}</b><em>Фото готовится</em></div>`}</div>
    <div class="qvi"><div class="meta">${esc(brand)} · ${esc(cname(cat))}${row[R.y]?' · '+row[R.y]:''}</div><h2>${esc(row[R.n])}</h2>
    <div class="cst">${st.map(x=>`<div class="st" data-k="${x.k}"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.v))}</b>${x.p!==null?`<div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(4,x.p)}%"></i></div><small class="mute">${LOWER.has(x.k)?(BETTER[x.k]||['лучше'])[0]:'больше'}, чем у ${x.p}% ровесников</small>`:''}</div>`).join('')||'<p class="mute">Характеристики проверяются.</p>'}</div>
@@ -646,13 +645,12 @@ async function modelView(cat,id){
   const srcN={techapi:'TechAPI',vehiclesdb:'VehiclesDB','excel-gpt':'Подсказки (не публикуются)'};
   const imgs=await fullSrcs(id);
   app.innerHTML=`<section class="hero"><div class="in"><div class="crumbs"><a href="#home">Главная</a> / <a href="#w-${catM(cat).parent}">${esc(cname(catM(cat).parent))}</a> / <a href="#c-${cat}">${esc(cname(cat))}</a> / <a href="#b-${row[R.b]}">${esc(brand)}</a></div>
-  <div class="mhero"><div><div class="show3" id="show3"></div></div><div class="mtitle">
+  <div class="mhero"><div><div class="show3" id="show3"></div>${PRESS[id]&&Object.keys(PRESS[id].c).length>1?`<div class="sw8" aria-label="Цвета"><small>Цвета · ${Object.keys(PRESS[id].c).length}</small>${Object.entries(PRESS[id].c).map(([k,v])=>`<button data-col="${k}" class="${(PCOL[id]||Object.keys(PRESS[id].c)[0])===k?'on':''}" style="--sw:${v.h}" title="${esc(v.n||'')}" aria-label="Цвет ${esc(v.n||k)}"></button>`).join('')}</div>`:''}</div><div class="mtitle">
    <a href="#b-${row[R.b]}" style="color:var(--cy);text-decoration:none;font-weight:600">${esc(brand)}</a>
    <h1>${esc(row[R.n])}</h1><div class="sub">${esc(cname(cat))}${y?' · '+y:''}${D.nv>1?` · ${D.nv} модификаций`:''}</div>
    <div class="badges">${have.length?`<span class="badge">${have.length} характеристик</span>`:''}${hasPh(id)?`<span class="badge">${((OWN[id]||[]).length+(PRESS[id]?Object.values(PRESS[id].c).reduce((a,c)=>a+c.i.length,0):((MD.ids[id]||[])[2]||0)))||1} фото</span>`:''}${D.nv>1?`<span class="badge">${D.nv} модификаций</span>`:''}</div>
    ${line.length>1?`<div class="gennav">${prev?`<a href="${href(cat,prev[R.id])}">‹ ${esc(prev[R.n])}</a>`:'<span></span>'}<span>${li+1} из ${line.length} в линейке</span>${next?`<a href="${href(cat,next[R.id])}">${esc(next[R.n])} ›</a>`:'<span></span>'}</div>`:''}
    ${big.length?`<div class="big4">${big.map(x=>`<div><small>${esc(sname(x.d))}</small><b>${esc(fmtVal(x.d,x.v))}</b><small>${esc(word(x,true))} ${gen(cat)} ${eraL}</small><div class="meter${x.p>=80?' hi':''}"><i style="width:${Math.max(3,x.p)}%"></i></div></div>`).join('')}</div>`:''}
-   ${PRESS[id]&&Object.keys(PRESS[id].c).length>1?`<div class="sw8" aria-label="Цвета"><small>Цвета · ${Object.keys(PRESS[id].c).length}</small>${Object.entries(PRESS[id].c).map(([k,v])=>`<button data-col="${k}" class="${(PCOL[id]||Object.keys(PRESS[id].c)[0])===k?'on':''}" style="--sw:${v.h}" title="${esc(v.n||'')}" aria-label="Цвет ${esc(v.n||k)}"></button>`).join('')}</div>`:''}
    ${vu.length>1?`<div class="vchips">${vu.slice(0,6).map(v=>`<span>${esc(v)}</span>`).join('')}${D.nv>6?`<span>ещё ${D.nv-6}</span>`:''}</div>`:''}
    <div class="chips">${row[R.ok]?`<button class="btn c" data-cmp="${cat}|${id}">${inC?'✓ В сравнении':'+ Сравнить'}</button>`:''}${prev&&row[R.ok]&&prev[R.ok]?`<button class="btn ghost" id="vsprev">Сравнить с ${esc(prev[R.n])}</button>`:''}<button class="btn ghost${inS?' on':''}" data-save="${cat}|${id}">♥ В мой список</button><button class="btn p" id="price8">◈ Цены</button><button class="btn ghost" id="watch">Следить за ценой · Pro</button></div>
   </div></div></div></section>
