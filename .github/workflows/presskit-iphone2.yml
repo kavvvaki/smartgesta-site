@@ -1,0 +1,15 @@
+name: presskit-iphone2
+# iPhone 2020+: все цвета и ракурсы из магазина Apple + пресс-фото устройств Apple Newsroom → ветка presskit-iphone2
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p out && python tools/media/iphone_full.py out && python tools/media/sheet_models.py out
+          cd out && git init -q -b presskit-iphone2 && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "iphone2 $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-iphone2
