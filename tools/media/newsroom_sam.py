@@ -5,7 +5,7 @@ python tools/media/newsroom_sam.py MODELS.json OUTDIR  → OUTDIR/manifest.json 
 import io, json, os, re, sys, time, urllib.request
 from PIL import Image
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36"
-REG = ["uk", "in", "global", "africa_en", "my", "sg", "ph", "au", "ca", "za", "ie", "nz", "levant", "id", "vn", "th", "us"]
+REG = ["in", "uk", "global", "africa_en", "ph", "my"]
 COL = ["black", "white", "blue", "red", "green", "violet", "purple", "pink", "gold", "silver", "gray", "grey", "orange", "yellow",
        "mint", "lavender", "navy", "graphite", "cream", "brown", "bronze", "copper", "peach", "lime", "lilac", "beige", "teal", "olive"]
 VAR = {"plus", "ultra", "fe", "lite", "pro", "prime", "core", "s", "e", "edge", "5g", "4g", "neo", "max", "edition"}
@@ -80,7 +80,7 @@ def main():
                     if t and l and title_match(mt, re.sub(r"&#\d+;|&amp;", " ", t.group(1))):
                         link = l.group(1).split("?")[0]
                         if link not in arts: arts.append(link)
-            if len(arts) >= 6: break
+            if len(arts) >= 3: break
         imgs = []
         for a in arts[:8]:
             if a not in seen_art:
