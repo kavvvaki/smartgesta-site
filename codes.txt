@@ -1,0 +1,3 @@
+200 duo_buy.html 1049365
+200 sup_list.html 195712
+200 sup_16.html 178662
