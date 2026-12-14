@@ -402,7 +402,7 @@ function home(){
   const QI={car:'<path d="M3 13l2-5h14l2 5v5H3z"/><circle cx="7.5" cy="18" r="1.5"/><circle cx="16.5" cy="18" r="1.5"/>',ph:'<rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/>',chip:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>',pl:'<path d="M2 13l8-2 5-8h2l-2 8 5 1 2-2h1l-1 4 1 4h-1l-2-2-5 1 2 8h-2l-5-8-8-2z"/>'};
   const qi=(k,c)=>`<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="${c}" stroke-width="2" aria-hidden="true">${QI[k]}</svg>`;
   app.innerHTML=`<section class="hero5"><div class="in"><div class="h5g"><div>
-   <a class="newtag" href="#m-phones-18235"><b>NEW</b><span>iPhone Duo — первый складной iPhone · экран 7,6″ · A20 Pro</span><span style="color:var(--cy)">→</span></a>
+   <a class="newtag" href="#m-phones-18235"><b>НОВИНКА</b><span>iPhone Duo — первый складной iPhone · экран 7,6″ · A20 Pro</span><span style="color:var(--cy)">→</span></a>
    <h1><span class="chrome">Вся техника с 2020 года.</span><br><span class="neon">От смартфонов до авиалайнеров</span></h1>
    <p class="sub">Каждая модель, вышедшая с 2020 года, — с характеристиками из проверенных источников. ${fmtN(nModels)} моделей от ${fmtN(tt.brands)} брендов, новинки добавляем по мере выхода.</p>
    <div class="ask5"><form id="askf"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2EE6FF" stroke-width="1.8" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M19 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><input id="askq" type="search" placeholder="Спросите о любой технике" aria-label="Спросить"><button>Найти</button></form></div>
@@ -566,6 +566,7 @@ async function catView(cat){
   </aside><div>
    <div class="tb"><select id="fsort" aria-label="Сортировка"><option value="photo">Сначала с фото</option><option value="new">Сначала новые</option><option value="old">Сначала старые</option><option value="name">По названию</option>${rngInfo.map(r=>`<option value="spec:${r.d.key}">${esc(sname(r.d))}: ${LOWER.has(r.d.key)?'меньше':'больше'}</option>`).join('')}</select>
    <div class="seg"><button id="vg" class="${F.view==='grid'?'on':''}">Плитки</button><button id="vl" class="${F.view==='list'?'on':''}">Список</button></div><b id="fcnt"></b></div>
+   <div class="bch8" id="bch8" aria-label="Бренды"></div>
    <div class="chips" id="factive" style="margin-bottom:14px"></div>
    <div id="fres"></div><div class="more"><button class="btn" id="fmore">Показать ещё</button></div>
   </div></div></div>`;
@@ -582,7 +583,7 @@ async function catView(cat){
     $('#fres').className=F.view==='list'?'rows':'mgrid';
     $('#fres').innerHTML=list.slice(0,F.lim).map(r=>mcard(cat,r,C)).join('')||`<div class="note">Ничего не подходит. Ослабь фильтры${F.ok?' или выключи «Только проверенные»':''}.</div>`;
     $('#fmore').style.display=list.length>F.lim?'':'none';
-    const act=[];F.brands.forEach(b=>act.push([`${bname(b)}`,()=>F.brands.delete(b)]));
+    const act=[];F.brands.forEach(b=>act.push([`${bname(b)}`,()=>F.brands.delete(b)]));try{drawBch()}catch(e){}
     if(F.facet)act.push([F.facet,()=>F.facet=null]);
     if(F.year[0]||F.year[1])act.push([`годы ${F.year[0]||'…'}–${F.year[1]||'…'}`,()=>F.year=[null,null]]);
     for(const k in F.rng){const[a,b]=F.rng[k];if(a==null&&b==null)continue;const d=defs.find(x=>x.key===k);if(d)act.push([`${sname(d)} ${a!=null?'от '+fmtVal(d,a):''} ${b!=null?'до '+fmtVal(d,b):''}`,()=>delete F.rng[k]])}
@@ -590,7 +591,9 @@ async function catView(cat){
     $('#factive').innerHTML=act.map((a,i)=>`<button class="chip on" data-x="${i}">${esc(a[0])} ✕</button>`).join('');
     $('#factive').querySelectorAll('[data-x]').forEach(b=>b.onclick=()=>{act[+b.dataset.x][1]();catView(cat)});
   };
-  drawBrands();$('#fbq').oninput=drawBrands;
+  const drawBch=()=>{const PRI=['Apple','Samsung','Google','Xiaomi','HONOR','OnePlus','Huawei','vivo','OPPO','realme','Motorola','Nothing','Sony','Lenovo','ASUS','Dell','HP','Toyota','BMW','Mercedes-Benz','Tesla'];const pr=b=>{const i=PRI.findIndex(x=>x.toLowerCase()===bname(b).toLowerCase());return i<0?99:i};const top=[...brands].sort((a,b)=>pr(a[0])-pr(b[0])||b[1]-a[1]).slice(0,16);$('#bch8').innerHTML=`<button class="${F.brands.size?'':'on'}" data-bc="all">Все бренды</button>`+top.map(([b,n])=>`<button class="${F.brands.has(b)?'on':''}" data-bc="${b}">${esc(bname(b))}<small>${fmtN(n)}</small></button>`).join('')+`<button data-bc="more">Ещё ${fmtN(Math.max(0,brands.length-16))} →</button>`;
+   $('#bch8').querySelectorAll('[data-bc]').forEach(x=>x.onclick=()=>{const v=x.dataset.bc;if(v==='all')F.brands.clear();else if(v==='more'){const f=app.querySelector('.flt');f.classList.remove('fold');f.querySelector('.ftg').textContent='Скрыть фильтры ▴';$('#fbq').focus();f.scrollIntoView({behavior:'smooth',block:'start'});return}else{const b=+v;F.brands.has(b)?F.brands.delete(b):F.brands.add(b)}F.lim=48;drawBch();drawBrands();draw()})};
+  drawBrands();drawBch();$('#fbq').oninput=drawBrands;
   $('#fsort').value=F.sort;$('#fsort').onchange=e=>{F.sort=e.target.value;draw()};
   $('#fq').oninput=e=>{F.q=e.target.value;F.lim=48;draw()};
   if($('#fok'))$('#fok').onchange=e=>{F.ok=e.target.checked;draw()};$('#fph').onchange=e=>{F.ph=e.target.checked;F.lim=48;draw()};
@@ -929,7 +932,7 @@ function trNode(root){if(lang==='ru'||!I18.ui)return;const w=document.createTree
 const trObs=new MutationObserver(ms=>{if(lang==='ru')return;for(const m of ms)m.addedNodes.forEach(x=>{if(x.nodeType===1)trNode(x)})});
 async function loadI18(){I18={};if(lang==='ru')return;if(lang!=='en'){try{I18=await getJSON(`data/i18n/${lang}.json`)}catch(e){I18={}}}if(!I18.ui&&window.I18_EN)I18=window.I18_EN}
 function initLang(){
-  const s=$('#lang');s.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${n}</option>`).join('');s.value=lang;
+  const s=$('#lang');const sh=matchMedia('(max-width:900px)').matches;s.innerHTML=LANGS.map(([c,n])=>`<option value="${c}">${sh?c.toUpperCase()+' · '+n:n}</option>`).join('');s.value=lang;if(sh){const o=s.options[s.selectedIndex];if(o)o.textContent=lang.toUpperCase()}s.addEventListener('focus',()=>{if(sh)[...s.options].forEach((o,i)=>o.textContent=LANGS[i][0].toUpperCase()+' · '+LANGS[i][1])});s.addEventListener('blur',()=>{if(sh){const o=s.options[s.selectedIndex];if(o)o.textContent=s.value.toUpperCase()}});
   const apply=()=>{document.documentElement.lang=lang;document.documentElement.dir=RTL.includes(lang)?'rtl':'ltr';document.querySelectorAll('[data-t]').forEach(e=>{e.dataset.ru=e.dataset.ru||e.textContent;e.textContent=t(e.dataset.t,e.dataset.ru)})};
   s.onchange=async()=>{lang=s.value;store.set('sg-lang',lang);await loadI18();apply();await route();trNode(document.body);if(!['ru','en'].includes(lang))toast(`${LANGS.find(l=>l[0]===lang)[1]}: translation in progress — showing English for now`)};
   apply();loadI18().then(()=>trNode(document.body));trObs.observe(document.body,{childList:true,subtree:true});

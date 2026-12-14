@@ -38,10 +38,13 @@ def frame(path):
     if solid and sum([bb[0] <= 2, bb[1] <= 2, bb[2] >= W - 2, bb[3] >= H - 2]) >= 1: return None   # товар упирается в край фото                                          # обрезан краями кадра — «кусочек», не берём
     im = im.crop(bb); s = int(max(im.size) * 1.04); c = Image.new("RGBA", (s, s), (0, 0, 0, 0))
     c.paste(im, ((s - im.size[0]) // 2, (s - im.size[1]) // 2)); return c.resize((F, F), Image.LANCZOS)
+MERGED = json.load(open(os.environ["MERGED"])) if os.environ.get("MERGED") else {}
 out = {}
 for root in roots:
     man = json.load(open(f"{root}/manifest.json"))
-    for k, v in man.items():
+    for k0, v in man.items():
+        k = MERGED.get(k0, k0)
+        if k in out: continue
         if not v.get("found") or not v.get("colors"): continue
         cols = sorted(v["colors"].items(), key=lambda kv: -len(kv[1]["imgs"]))
         frames, cs = [], {}
