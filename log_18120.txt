@@ -1,0 +1,3 @@
+page fail https://web.archive.org/web/20210115id_/https://www.apple.com/iphone-12-pro/ <urlopen error _ssl.c:1063: The handshake operation timed out>
+https://www.apple.com/newsroom/2020/10/apple-introduces-iphone-12-pro-and-iphone-12-pro-max-with-5g/ 6 images
+18120 kept 0

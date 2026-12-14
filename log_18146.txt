@@ -1,0 +1,11 @@
+https://web.archive.org/web/20220115id_/https://www.apple.com/iphone-13-pro/ 0 images
+https://www.apple.com/newsroom/2021/09/apple-unveils-iphone-13-pro-and-iphone-13-pro-max-more-pro-than-ever-before/ 2 images
+Traceback (most recent call last):
+  File "/home/runner/work/smartgesta-site/smartgesta-site/tools/media/apple_pages.py", line 78, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/smartgesta-site/smartgesta-site/tools/media/apple_pages.py", line 67, in main
+    a = cut(np.array(im))
+  File "<string>", line 59, in cut
+  File "<string>", line 65, in ai_alpha
+ModuleNotFoundError: No module named 'rembg'

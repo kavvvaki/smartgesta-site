@@ -1,0 +1,10 @@
+https://web.archive.org/web/20240115id_/https://www.apple.com/iphone-15/ 121 images
+Traceback (most recent call last):
+  File "/home/runner/work/smartgesta-site/smartgesta-site/tools/media/apple_pages.py", line 78, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/smartgesta-site/smartgesta-site/tools/media/apple_pages.py", line 67, in main
+    a = cut(np.array(im))
+  File "<string>", line 59, in cut
+  File "<string>", line 65, in ai_alpha
+ModuleNotFoundError: No module named 'rembg'
