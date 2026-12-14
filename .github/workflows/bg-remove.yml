@@ -1,0 +1,31 @@
+name: bg-remove
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: "release tag with input.zip", required: true }
+      model: { default: birefnet-general }
+      shards: { default: "4" }
+permissions: { contents: write }
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { m: "${{ steps.m.outputs.m }}" }
+    steps:
+      - id: m
+        run: python3 -c "import json;n=int('${{ inputs.shards }}');print('m='+json.dumps([f'{i}/{n}' for i in range(n)]))" >> $GITHUB_OUTPUT
+  run:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy: { fail-fast: false, matrix: { shard: "${{ fromJson(needs.plan.outputs.m) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with: { path: ~/.rembg, key: "rembg-${{ inputs.model }}" }
+      - run: pip install "rembg[cpu]==2.0.92" pillow
+      - run: gh release download "${{ inputs.tag }}" -p input.zip -R ${{ github.repository }} && unzip -q input.zip -d in
+        env: { GH_TOKEN: "${{ github.token }}" }
+      - run: python tools/media/bg_birefnet.py in out --shard "${{ matrix.shard }}" --model "${{ inputs.model }}"
+      - id: n
+        run: echo "n=$(echo '${{ matrix.shard }}' | tr '/' '_')" >> $GITHUB_OUTPUT
+      - uses: actions/upload-artifact@v4
+        with: { name: "out-${{ steps.n.outputs.n }}", path: out, retention-days: 7 }
