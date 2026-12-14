@@ -8,7 +8,7 @@ T0 = time.time()
 REPO = os.environ.get("REPO", "kavvvaki/smartgesta-site"); START = int(os.environ.get("START", "0")); COUNT = int(os.environ.get("COUNT", "200"))
 MAX_MIN = float(os.environ.get("MAX_MIN", "690"))
 RAW = f"https://raw.githubusercontent.com/{REPO}/main/"
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "git+https://github.com/huggingface/diffusers", "transformers>=4.51,<5", "accelerate", "bitsandbytes", "peft"], check=False)
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "diffusers>=0.36", "transformers>=4.51,<5", "accelerate", "bitsandbytes", "peft"], check=False)
 import torch
 from PIL import Image
 from diffusers import QwenImageEditPlusPipeline
