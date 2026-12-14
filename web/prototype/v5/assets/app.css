@@ -1013,3 +1013,8 @@ i.nt,span.nt{color:var(--mute);font-style:normal}
 .sw8{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}.sw8 small{color:var(--mute);margin-right:4px}
 .sw8 button{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.18);background:var(--sw);cursor:pointer;box-shadow:inset 0 0 0 3px #11132a;transition:transform .15s}
 .sw8 button:hover{transform:scale(1.1)}.sw8 button.on{border-color:#9aa4ff;box-shadow:inset 0 0 0 3px #11132a,0 0 0 3px rgba(154,164,255,.35)}
+.acc8{height:40px;padding:0 14px;border-radius:12px;border:1px solid rgba(140,150,255,.3);background:rgba(123,92,255,.16);color:#fff;font:inherit;font-weight:700;font-size:14px;cursor:pointer;white-space:nowrap}.acc8.in{background:rgba(62,224,143,.14);border-color:rgba(62,224,143,.4)}
+.or8{text-align:center;color:var(--mute);font-size:13px;margin:14px 0 10px}
+.ml8{display:flex;gap:8px}.ml8 input{flex:1;height:44px;border-radius:12px;border:1px solid rgba(140,150,255,.25);background:#0c0e1f;color:#fff;padding:0 12px;font:inherit;font-size:16px}
+@media(max-width:600px){.acc8{padding:0 10px}}
+.c3ph img.press{object-fit:contain!important;padding:16px 12px 34px!important;transform:none!important}.c3ph img.bg.press{filter:blur(40px) saturate(1.4);opacity:.35;padding:0!important}

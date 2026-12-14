@@ -149,7 +149,7 @@ async function fullSrcs0(id){const m=MD.ids[id];if(!m)return[];if(FULL[id])retur
   if(m[2]>0&&m[4]>=0){const im=await strip(m[4]),W=MD.fw,H=MD.fh;return FULL[id]=Array.from({length:m[2]},(_,i)=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,(m[5]+i)*H,W,H,0,0,W,H);return cv.toDataURL('image/webp',0.9)})}
   const c=await cardSrc(id);return c?[c]:[]}
 const credit=(id,i=0)=>{if(PRESS[id]&&!(OWN[id]&&OWN[id].length))return`<a class="cr" href="${esc(PRESS[id].p)}" target="_blank" rel="noopener">Официальное фото · ${esc(PRESS[id].b)}</a>`;if(OWN[id]&&OWN[id].length&&i<OWN[id].length)return'<span class="cr">Фото владельца сайта</span>';const m=MD.ids[id];if(!m)return'';i-=(OWN[id]||[]).length;const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
-const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok');if(MD.ids[+el.dataset.ci]?.[7])el.classList.add('cutimg')}})}),{rootMargin:'400px'});
+const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok');if(PRESS[+el.dataset.ci])el.classList.add('press');if(MD.ids[+el.dataset.ci]?.[7])el.classList.add('cutimg')}})}),{rootMargin:'400px'});
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;(n.matches?.('[data-ci]')?[n]:[]).concat([...n.querySelectorAll('[data-ci]')]).forEach(el=>{if(!el.src)lazy.observe(el)})}))).observe(document.body,{childList:true,subtree:true});
 // маленькая картинка для поиска, подбора, сравнения
 const thumb=(cat,id,brand,name)=>hasPh(id)?`<img class="th" data-ci="${id}" alt="${esc(brand+' '+name)}">`:`<span class="th poster neoph">${neo(cat)}</span>`;
@@ -666,7 +666,7 @@ async function modelView(cat,id){
   <section class="sec" id="src"><h2>Источники и лицензии</h2><div class="pc"><p style="margin:0">Характеристики: ${esc((D.src||[]).map(x=>srcN[x]||x).join(', ')||'—')} (${esc((D.lic||[]).join(', ')||'—')}). Каждое значение хранит ссылку, дату получения и уровень доверия от A (производитель) до E (подсказка). ${hasPh(id)?`Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.`:'Фото этой модели пока нет: мы ставим только снимки со свободной лицензией или из пресс-китов.'}</p></div></section>
   </div>`;
   const pspec=[...big.map(x=>[sname(x.d),fmtVal(x.d,x.v),x.d.grp||'general']),...have.filter(d=>!big.some(x=>x.d.key===d.key)&&['text','string'].includes(d.type)&&!['manufacturer','country','brand'].includes(d.key)).slice(0,2).map(d=>[sname(d),String((D.s[d.key]||[])[0]??'').slice(0,28),d.grp])].filter(x=>x[1]).slice(0,4);
-  document.querySelectorAll('[data-col]').forEach(b=>b.addEventListener('click',async()=>{PCOL[id]=b.dataset.col;document.querySelectorAll('[data-col]').forEach(x=>x.classList.toggle('on',x===b));const im=await fullSrcs(id);showroom(cat,id,brand,row[R.n],im,{specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile})}));
+  document.querySelectorAll('[data-col]').forEach(b=>b.addEventListener('click',async()=>{PCOL[id]=b.dataset.col;document.querySelectorAll('[data-col]').forEach(x=>x.classList.toggle('on',x===b));const im=await fullSrcs(id);showroom(cat,id,brand,row[R.n],im,{specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile,photos:1})}));
   document.getElementById('price8')?.addEventListener('click',()=>priceSheet(cat,id,brand+' '+row[R.n],vu,imgs[0]));setTimeout(()=>geoHint(),2500);
   showroom(cat,id,brand,row[R.n],imgs,{cut:CUTM[id],specs:pspec,y,w:WORLD[catM(cat).parent]||WORLD.mobile});if(have.length)specsUI(cat,C,row,D,groups,eraL);
   app.querySelectorAll('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();document.getElementById(a.dataset.go)?.scrollIntoView({behavior:'smooth'})});
@@ -692,7 +692,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
     el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(hasP?1:0)});
     el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(hasP?1:0)});
-  };draw((VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:0);  /* есть официальное видео — открываем его первым */
+  };draw((!P.photos&&VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:0);  /* есть официальное видео — открываем его первым */
 }
 
 /* ---------- характеристики: вкладки и плитки вместо длинного списка ---------- */
@@ -968,6 +968,26 @@ function priceSheet(cat,id,title,vars,img){let sel=vars[0]||'Базовая ве
 function whatsNew(cat,C,row,prev){const defs=M.specs[cat]||[];const out=[];C.nums.forEach((k,j)=>{const a=row[R.N+j],b=prev[R.N+j];if(typeof a!=='number'||typeof b!=='number'||a===b)return;const d=defs.find(x=>x.key===k);if(!d)return;const good=LOWER.has(k)?a<b:a>b,neu=NEUTRAL.has(k);const rel=b?Math.abs(a-b)/Math.abs(b):1;out.push({d,a,b,good,neu,rel})});
  out.sort((x,y)=>(y.neu?0:1)-(x.neu?0:1)||y.rel-x.rel);if(!out.length)return '<p class="mute">По проверенным характеристикам отличий нет.</p>';
  return out.slice(0,8).map(x=>`<div class="${x.neu?'nt':x.good?'up':'dn'}"><span>${esc(sname(x.d))}</span><b>${esc(fmtVal(x.d,x.b))} → ${esc(fmtVal(x.d,x.a))}</b><i>${x.neu?'изменилось':x.good?'лучше':'хуже'}${x.rel>=.01&&x.rel<10?' · '+(x.a>x.b?'+':'−')+Math.round(x.rel*100)+'%':''}</i></div>`).join('')}
+/* ===================== Аккаунт (Supabase Auth: Google + ссылка на почту) ===================== */
+const SB_URL='https://vjzfwljkdsrbcvpxpyzg.supabase.co',SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZqemZ3bGprZHNyYmN2cHhweXpnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcxOTk0MzksImV4cCI6MjExMjc3NTQzOX0.N2PBAbd8tgY7A_joeUqE_EiCPFoGZol0IXfcxGHb2tc'; /* публичный anon-ключ */
+let SB=null,USER=null;
+async function sb(){if(SB)return SB;if(!window.supabase)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js';s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+ SB=window.supabase.createClient(SB_URL,SB_KEY,{auth:{persistSession:true,detectSessionInUrl:true}});SB.auth.onAuthStateChange((_e,ses)=>{USER=ses?.user||null;accPaint()});return SB}
+function accPaint(){const b=document.getElementById('acc8');if(!b)return;b.textContent=USER?(USER.user_metadata?.name||USER.email||'Профиль').split(' ')[0]:(lang==='ru'?'Войти':'Sign in');b.classList.toggle('in',!!USER)}
+function accSheet(){if(USER){const d=sheet(`<div class="sh8h"><b>Профиль</b><button class="x8" data-x8>×</button></div><p>${esc(USER.email||'')}</p>
+  <div class="pa8"><span>♥ Избранное и сравнения синхронизируются</span><small>скоро</small></div><div class="pa8"><span>🔔 Оповещения о ценах и новинках</span><small>Pro</small></div><div class="pa8"><span>💬 Профиль на форуме</span><small>скоро</small></div>
+  <button class="btn ghost" data-a="out" style="width:100%;margin-top:12px">Выйти</button>`);d.addEventListener('click',async e=>{if(e.target.dataset.a==='out'){await (await sb()).auth.signOut();d.remove()}});return}
+ const d=sheet(`<div class="sh8h"><b>Вход в Smartgesta</b><button class="x8" data-x8>×</button></div>
+  <p class="mute" style="margin:0 0 14px">Избранное и сравнения на всех устройствах, оповещения о ценах, форум и подписка Pro.</p>
+  <button class="btn p" data-a="google" style="width:100%">Продолжить с Google</button>
+  <div class="or8">или по ссылке на почту</div>
+  <form data-a="mail" class="ml8"><input type="email" required placeholder="you@example.com" autocomplete="email"><button class="btn ghost">Получить ссылку</button></form>
+  <p class="mute" data-a="msg" style="font-size:13px;margin:10px 0 0"></p>`);
+ const msg=t=>{const m=d.querySelector('[data-a=msg]');m.textContent=t};
+ const fail=()=>msg(lang==='ru'?'Вход работает на сайте smartgesta, в этом предпросмотре браузер не пускает к серверу входа.':'Sign-in works on the live site; this preview blocks the sign-in server.');
+ d.addEventListener('click',async e=>{if(e.target.dataset.a!=='google')return;try{const c=await sb();const r=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});if(r.error)throw r.error}catch(err){console.warn(err);fail()}});
+ d.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const em=e.target.querySelector('input').value.trim();try{const c=await sb();const r=await c.auth.signInWithOtp({email:em,options:{emailRedirectTo:location.origin+location.pathname}});if(r.error)throw r.error;msg(lang==='ru'?'Ссылка отправлена — откройте письмо.':'Link sent — check your email.')}catch(err){console.warn(err);fail()}})}
+document.addEventListener('click',e=>{if(e.target.closest('#acc8'))accSheet()});setTimeout(()=>{accPaint();if(/access_token|code=/.test(location.href))sb().catch(()=>{});else try{if(Object.keys(localStorage).some(k=>k.startsWith('sb-')))sb().then(c=>c.auth.getSession()).then(r=>{USER=r?.data?.session?.user||null;accPaint()}).catch(()=>{})}catch(e){}},0);
 /* ===================== Режим редактора (для владельца) =====================
    Включается: Подвал → «Режим редактора» или адрес #edit-on. Фото хранятся в этом браузере (IndexedDB);
    «Экспорт правок» скачивает файл — его можно передать, чтобы правки попали на сайт для всех. */
@@ -1019,7 +1039,7 @@ async function edOpen(cat,id){let list=await ownGet(id);const box=document.creat
  render()}
 
 (async()=>{
-  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));getJSON('data/videos.json').then(v=>VIDS=v).catch(()=>{});try{PRESS=await getJSON('data/press.json')}catch(e){PRESS={}}}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
+  try{M=await getJSON('data/meta.json');M.categories=M.categories.filter(c=>c.slug!=='appliances'&&c.parent!=='appliances');MD=await getJSON('data/media.json').catch(()=>({ids:{},top:{}}));[VIDS,PRESS]=await Promise.all([getJSON('data/videos.json').catch(()=>({})),getJSON('data/press.json').catch(()=>({}))]);}catch(e){app.innerHTML='<section class="load"><div class="in">Не удалось загрузить данные. Обнови страницу.</div></section>';return}
   initLang();initMode();upd();try{OWN=await ownLoad()}catch(e){}route();window.addEventListener('hashchange',route);
   setTimeout(()=>getSearch(),2500);
 })();
