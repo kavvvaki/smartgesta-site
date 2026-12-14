@@ -1,0 +1,16 @@
+name: veh-yt
+# Транспорт: официальные ролики YouTube (все загрузки каналов брендов) → ветка videos-vehicles
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - env: { YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}" }
+        run: |
+          mkdir -p prev && (git fetch -q --depth 1 origin videos-vehicles && git --work-tree=prev checkout FETCH_HEAD -- . && git reset -q) || true
+          python tools/vehicles/yt_veh.py prev
+          cd out && git init -q -b videos-vehicles && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "videos-vehicles $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" videos-vehicles
