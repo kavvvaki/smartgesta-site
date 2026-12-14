@@ -1,0 +1,489 @@
+{
+ "18232": {
+  "name": "iPhone 17e",
+  "found": true,
+  "brand": "Apple",
+  "page": "https://www.apple.com/shop/buy-iphone/iphone-17e",
+  "colors": {
+   "softpink": {
+    "name": "softpink",
+    "imgs": [
+     {
+      "f": "apple/18232/softpink-0.webp",
+      "src": "iphone-17e-finish-select-softpink-202603",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18232/softpink-1.webp",
+      "src": "iphone-17e-finish-select-softpink-202603_AV2",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "white": {
+    "name": "white",
+    "imgs": [
+     {
+      "f": "apple/18232/white-0.webp",
+      "src": "iphone-17e-finish-select-white-202603",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18232/white-1.webp",
+      "src": "iphone-17e-finish-select-white-202603_AV2",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "black": {
+    "name": "black",
+    "imgs": [
+     {
+      "f": "apple/18232/black-0.webp",
+      "src": "iphone-17e-finish-select-black-202603",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18232/black-1.webp",
+      "src": "iphone-17e-finish-select-black-202603_AV2",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   }
+  },
+  "rights": "Official Apple product image, apple.com"
+ },
+ "18234": {
+  "name": "iPhone 18 Pro",
+  "found": true,
+  "brand": "Apple",
+  "page": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+  "colors": {
+   "burgundy": {
+    "name": "burgundy",
+    "imgs": [
+     {
+      "f": "apple/18234/burgundy-0.webp",
+      "src": "iphone-18-pro-finish-select-burgundy-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/burgundy-1.webp",
+      "src": "iphone-18-pro-finish-select-burgundy-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/burgundy-2.webp",
+      "src": "iphone-18-pro-finish-select-burgundy-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "silver": {
+    "name": "silver",
+    "imgs": [
+     {
+      "f": "apple/18234/silver-0.webp",
+      "src": "iphone-18-pro-finish-select-silver-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/silver-1.webp",
+      "src": "iphone-18-pro-finish-select-silver-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/silver-2.webp",
+      "src": "iphone-18-pro-finish-select-silver-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "glacier": {
+    "name": "glacier",
+    "imgs": [
+     {
+      "f": "apple/18234/glacier-0.webp",
+      "src": "iphone-18-pro-finish-select-glacier-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/glacier-1.webp",
+      "src": "iphone-18-pro-finish-select-glacier-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/glacier-2.webp",
+      "src": "iphone-18-pro-finish-select-glacier-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "black": {
+    "name": "black",
+    "imgs": [
+     {
+      "f": "apple/18234/black-0.webp",
+      "src": "iphone-18-pro-finish-select-black-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/black-1.webp",
+      "src": "iphone-18-pro-finish-select-black-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18234/black-2.webp",
+      "src": "iphone-18-pro-finish-select-black-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   }
+  },
+  "rights": "Official Apple product image, apple.com"
+ },
+ "18233": {
+  "name": "iPhone 18 Pro Max",
+  "found": true,
+  "brand": "Apple",
+  "page": "https://www.apple.com/shop/buy-iphone/iphone-18-pro",
+  "colors": {
+   "silver": {
+    "name": "silver",
+    "imgs": [
+     {
+      "f": "apple/18233/silver-0.webp",
+      "src": "iphone-18-pro-max-finish-select-silver-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/silver-1.webp",
+      "src": "iphone-18-pro-max-finish-select-silver-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/silver-2.webp",
+      "src": "iphone-18-pro-max-finish-select-silver-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "burgundy": {
+    "name": "burgundy",
+    "imgs": [
+     {
+      "f": "apple/18233/burgundy-0.webp",
+      "src": "iphone-18-pro-max-finish-select-burgundy-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/burgundy-1.webp",
+      "src": "iphone-18-pro-max-finish-select-burgundy-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/burgundy-2.webp",
+      "src": "iphone-18-pro-max-finish-select-burgundy-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "glacier": {
+    "name": "glacier",
+    "imgs": [
+     {
+      "f": "apple/18233/glacier-0.webp",
+      "src": "iphone-18-pro-max-finish-select-glacier-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/glacier-1.webp",
+      "src": "iphone-18-pro-max-finish-select-glacier-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/glacier-2.webp",
+      "src": "iphone-18-pro-max-finish-select-glacier-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "black": {
+    "name": "black",
+    "imgs": [
+     {
+      "f": "apple/18233/black-0.webp",
+      "src": "iphone-18-pro-max-finish-select-black-202609",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/black-1.webp",
+      "src": "iphone-18-pro-max-finish-select-black-202609_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18233/black-2.webp",
+      "src": "iphone-18-pro-max-finish-select-black-202609_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   }
+  },
+  "rights": "Official Apple product image, apple.com"
+ },
+ "18230": {
+  "name": "iPhone 17",
+  "found": true,
+  "brand": "Apple",
+  "page": "https://www.apple.com/shop/buy-iphone/iphone-17",
+  "colors": {
+   "lavender": {
+    "name": "lavender",
+    "imgs": [
+     {
+      "f": "apple/18230/lavender-0.webp",
+      "src": "iphone-17-finish-select-lavender-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/lavender-1.webp",
+      "src": "iphone-17-finish-select-lavender-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/lavender-2.webp",
+      "src": "iphone-17-finish-select-lavender-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "sage": {
+    "name": "sage",
+    "imgs": [
+     {
+      "f": "apple/18230/sage-0.webp",
+      "src": "iphone-17-finish-select-sage-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/sage-1.webp",
+      "src": "iphone-17-finish-select-sage-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/sage-2.webp",
+      "src": "iphone-17-finish-select-sage-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "mistblue": {
+    "name": "mistblue",
+    "imgs": [
+     {
+      "f": "apple/18230/mistblue-0.webp",
+      "src": "iphone-17-finish-select-mistblue-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/mistblue-1.webp",
+      "src": "iphone-17-finish-select-mistblue-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/mistblue-2.webp",
+      "src": "iphone-17-finish-select-mistblue-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "white": {
+    "name": "white",
+    "imgs": [
+     {
+      "f": "apple/18230/white-0.webp",
+      "src": "iphone-17-finish-select-white-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/white-1.webp",
+      "src": "iphone-17-finish-select-white-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/white-2.webp",
+      "src": "iphone-17-finish-select-white-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "black": {
+    "name": "black",
+    "imgs": [
+     {
+      "f": "apple/18230/black-0.webp",
+      "src": "iphone-17-finish-select-black-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/black-1.webp",
+      "src": "iphone-17-finish-select-black-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18230/black-2.webp",
+      "src": "iphone-17-finish-select-black-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   }
+  },
+  "rights": "Official Apple product image, apple.com"
+ },
+ "18231": {
+  "name": "iPhone Air",
+  "found": true,
+  "brand": "Apple",
+  "page": "https://www.apple.com/shop/buy-iphone/iphone-air",
+  "colors": {
+   "skyblue": {
+    "name": "skyblue",
+    "imgs": [
+     {
+      "f": "apple/18231/skyblue-0.webp",
+      "src": "iphone-air-finish-select-skyblue-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/skyblue-1.webp",
+      "src": "iphone-air-finish-select-skyblue-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/skyblue-2.webp",
+      "src": "iphone-air-finish-select-skyblue-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "lightgold": {
+    "name": "lightgold",
+    "imgs": [
+     {
+      "f": "apple/18231/lightgold-0.webp",
+      "src": "iphone-air-finish-select-lightgold-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/lightgold-1.webp",
+      "src": "iphone-air-finish-select-lightgold-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/lightgold-2.webp",
+      "src": "iphone-air-finish-select-lightgold-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "cloudwhite": {
+    "name": "cloudwhite",
+    "imgs": [
+     {
+      "f": "apple/18231/cloudwhite-0.webp",
+      "src": "iphone-air-finish-select-cloudwhite-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/cloudwhite-1.webp",
+      "src": "iphone-air-finish-select-cloudwhite-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/cloudwhite-2.webp",
+      "src": "iphone-air-finish-select-cloudwhite-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   },
+   "spaceblack": {
+    "name": "spaceblack",
+    "imgs": [
+     {
+      "f": "apple/18231/spaceblack-0.webp",
+      "src": "iphone-air-finish-select-spaceblack-202509",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/spaceblack-1.webp",
+      "src": "iphone-air-finish-select-spaceblack-202509_AV2",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "apple/18231/spaceblack-2.webp",
+      "src": "iphone-air-finish-select-spaceblack-202509_AV3",
+      "w": 1400,
+      "h": 1400
+     }
+    ]
+   }
+  },
+  "rights": "Official Apple product image, apple.com"
+ }
+}
