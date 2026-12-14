@@ -138,11 +138,14 @@ async function pressAll(id){if(PFR[id])return PFR[id];const p=PRESS[id];if(!p)re
   const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});const n=Math.round(im.naturalWidth/F);
   for(let j=0;j<n;j++){g.clearRect(0,0,F,F);g.drawImage(im,j*F,0,F,F,0,0,F,F);out.push(await new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.92)))}}
  return PFR[id]=out}
-async function pressFirst(id){const p=PRESS[id];if(!p)return null;if(PFR[id])return PFR[id][Object.values(p.c)[0].i[0]];
- const F=p.f,first=Object.values(p.c)[0].i[0],k=Math.floor(first/(p.per||99)),j=first%(p.per||99);
+async function pressFirst(id){const p=PRESS[id];if(!p)return null;const first=(Object.values(p.c)[0]||{i:p.g||[0]}).i[0]??0;if(PFR[id])return PFR[id][first];
+ const F=p.f,k=Math.floor(first/(p.per||99)),j=first%(p.per||99);
  const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=p.s?`data/press/${id}-${k}.webp`:`data/press/${id}.webp`});
  const cv=document.createElement('canvas');cv.width=F;cv.height=F;cv.getContext('2d').drawImage(im,j*F,0,F,F,0,0,F,F);return new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.9))}
-async function pressImgs(id){const p=PRESS[id];if(!p)return[];const all=await pressAll(id).catch(()=>[]);const cs=Object.keys(p.c);const c=PCOL[id]&&p.c[PCOL[id]]?PCOL[id]:cs[0];return p.c[c].i.map(i=>all[i]).filter(Boolean)}
+const ROTN={};  /* сколько первых кадров галереи — ракурсы выбранного цвета (для «Поворота») */
+async function pressImgs(id){const p=PRESS[id];if(!p)return[];const all=await pressAll(id).catch(()=>[]);const cs=Object.keys(p.c);const c=PCOL[id]&&p.c[PCOL[id]]?PCOL[id]:cs[0];
+ const own=c?p.c[c].i:[],rest=cs.filter(x=>x!==c).flatMap(x=>p.c[x].i),g=p.g||[];ROTN[id]=own.length;
+ return [...own,...rest,...g].map(i=>all[i]).filter(Boolean)}
 const hasPh=id=>!!(OWN[id]&&OWN[id].length)||!!PRESS[id]||!!MD.ids[id];
 const goodPh=c=>{const t=MD.top[c]||[];return t.filter(id=>MD.ids[id][2]>=3).concat(t.filter(id=>MD.ids[id][2]<3))};
 const atlas=n=>ATL[n]||(ATL[n]=new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=`data/img/a${n}.webp`}));
@@ -687,7 +690,7 @@ function posterHTML(brand,name,cat,P){const W=P.w;return `<div class="poster5" s
 <ul class="p5s">${P.specs.map(([l,v,g])=>`<li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">${PIC[g]||PIC.general}</svg></i><span><b>${esc(v)}</b><small>${esc(l)}</small></span></li>`).join('')}</ul>
 <div class="p5st"><div class="pod"></div><img src="assets/cut/${P.cut}.webp" alt="${esc(brand+' '+name)}"></div><span class="p5n">Снимок: Wikimedia Commons · фон и оформление Smartgesta</span></div>`}
 function showroom(cat,id,brand,name,imgs,P={}){
-  const el=$('#show3');const hasP=!!P.cut;const tabs=[...(hasP?['Постер']:[]),'Фото','Поворот','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
+  const el=$('#show3');const hasP=!!P.cut;const RI=(ROTN[id]>=2?imgs.slice(0,ROTN[id]):imgs);const tabs=[...(hasP?['Постер']:[]),'Фото','Поворот','Видео'];const yq=encodeURIComponent(brand+' '+name+' review');let k=0;
   const draw=t0=>{
     let body='';let t=hasP?t0-1:t0;if(t===2)t=3;
     if(t===-1)body=posterHTML(brand,name,cat,P);
@@ -695,11 +698,11 @@ function showroom(cat,id,brand,name,imgs,P={}){
       :`<div class="sm"><div class="poster big neobig"><span class="pgl">${neo(cat)}</span><b class="nm">${esc(name)}</b><em>Фото готовится — ставим только снимки со свободной лицензией</em></div></div>`;
     else if(t===3){const V=(VIDS&&VIDS[id])||[];body=V.length?`<div class="sm vid9" id="vid9"><button class="vp9" data-v="${esc(V[0].video_id)}" aria-label="Смотреть: ${esc(V[0].title)}"><img src="https://i.ytimg.com/vi/${esc(V[0].video_id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span>▶</span></button></div><div class="vl9">${V.map((v,i)=>`<button class="${i?'':'on'}" data-v="${esc(v.video_id)}"><b>${esc(v.title)}</b><small>${esc(v.channel)} · официальный канал · ${esc(v.published_at.slice(0,10))}</small></button>`).join('')}</div>`
       :`<div class="sm">${imgs[0]?`<img class="bg" src="${imgs[0]}" alt=""><img class="fg" src="${imgs[0]}" alt="" style="opacity:.35">`:''}<div class="lockv" style="background:#07090ecc"><div><h3>Подтверждённого видео пока нет</h3><p>Показываем только официальные ролики производителя для этой модели. Как только найдём — появится здесь.</p><a class="btn ghost" href="https://www.youtube.com/results?search_query=${yq}" target="_blank" rel="noopener">Поискать самому на YouTube ↗</a></div></div></div>`}
-    else if(t===1&&imgs.length>=3)body=`<div class="sm rot8" id="rot8"><img class="bg" src="${imgs[0]}" alt=""><img class="fg" id="rot8i" src="${imgs[0]}" alt="${esc(brand+' '+name)}" draggable="false"><span class="rh8">⟷ Тяните, чтобы повернуть · ${imgs.length} официальных ракурсов</span><input type="range" min="0" max="${imgs.length-1}" value="0" id="rot8r" aria-label="Ракурс">${PRESS[id]&&PRESS[id].p?`<a class="r3d8" href="${esc(PRESS[id].p)}" target="_blank" rel="noopener">Анимация на сайте ${esc(PRESS[id].b)} ↗</a>`:''}</div>`;
+    else if(t===1&&RI.length>=2)body=`<div class="sm rot8" id="rot8"><img class="bg" src="${RI[0]}" alt=""><img class="fg" id="rot8i" src="${RI[0]}" alt="${esc(brand+' '+name)}" draggable="false"><span class="rh8">⟷ Тяните, чтобы повернуть · ${RI.length} официальных ракурсов</span><input type="range" min="0" max="${RI.length-1}" value="0" id="rot8r" aria-label="Ракурс">${PRESS[id]&&PRESS[id].p?`<a class="r3d8" href="${esc(PRESS[id].p)}" target="_blank" rel="noopener">Анимация на сайте ${esc(PRESS[id].b)} ↗</a>`:''}</div>`;
     else body=`<div class="sm">${imgs.length?`<img class="fg" src="${imgs[0]}" alt="" style="filter:blur(6px)">`:''}<div class="lockv"><div><h3>${t===1?'Поворот модели — в разработке':'Было и стало'}</h3><p>${t===1?'Серия настоящих кадров по кругу: тянешь — модель поворачивается. Без 3D-подделок. Пока функция не готова, и мы её не продаём.':'Архивное фото рядом с нашей реставрацией, с меткой «Восстановлено».'}</p></div></div></div>`;
     el.innerHTML=`<div class="stabs">${tabs.map((n,i)=>`<button data-st="${i}" class="${i===t0?'on':''}">${n}</button>`).join('')}</div>${body}`;
     el.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>draw(+b.dataset.st));
-    const rot=el.querySelector('#rot8');if(rot){let i=0,x0=null,i0=0;const im=rot.querySelector('#rot8i'),rg=rot.querySelector('#rot8r');const set=n=>{i=((n%imgs.length)+imgs.length)%imgs.length;im.src=imgs[i];rg.value=i};
+    const rot=el.querySelector('#rot8');if(rot){let i=0,x0=null,i0=0;const imgs=RI;const im=rot.querySelector('#rot8i'),rg=rot.querySelector('#rot8r');const set=n=>{i=((n%imgs.length)+imgs.length)%imgs.length;im.src=imgs[i];rg.value=i};
      imgs.forEach(u=>{const p=new Image();p.src=u});
      rot.addEventListener('pointerdown',e=>{if(e.target===rg)return;x0=e.clientX;i0=i;rot.setPointerCapture(e.pointerId)});
      rot.addEventListener('pointermove',e=>{if(x0===null)return;set(i0+Math.round((e.clientX-x0)/Math.max(30,rot.clientWidth/imgs.length/1.2)))});
