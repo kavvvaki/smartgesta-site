@@ -48,7 +48,7 @@ ALT = {"red": ["red", "productred", "product-red"], "pacificblue": ["pacificblue
 DEV = re.compile(r"hero|lineup|line-up|colou?r|finish|design|back|front|titanium|silver|gold|black|white|blue|green|purple|pink|red|yellow|midnight|starlight|"
                  r"graphite|teal|ultramarine|orange|sage|lavender|burgundy|glacier|night-sky|star-white|sky-blue|cloud-white|light-gold|family|group|"
                  r"camera-control|action-button|ceramic-shield|aluminum|aluminium|fold", re.I)
-NOT = re.compile(r"photograph|photo-|SOiP|shot-on|app|iOS|Apple-Intelligence|Siri|Genmoji|Fitness|SOS|Crash|Find-My|screen|Lock-Screen|Live-Text|"
+NOT = re.compile(r"photograph|photo-|SOiP|shot-on|App-Store|-apps|iOS|Apple-Intelligence|Siri|Genmoji|Fitness|SOS|Crash|Find-My|screen|Lock-Screen|Live-Text|"
                  r"Visual-Look|Maps|Messages|Wallet|game|gaming|Camera-app|Cinematic|video|chart|perf|chip|A1\d|battery|environment|recycl|packag|"
                  r"carbon|Mail|Notes|Safari|Photos|Music|Health|Weather|CarPlay|satellite|Roadside|StandBy|portrait-mode|macro|lowlight|ProRAW|bw-|"
                  r"telephoto|ultra-wide|Fusion|Vibrant|Ethereal|Stark|Darkroom|Writing-Tools|personal-context|ChatGPT|ProRes|Dolby|spatial", re.I)
@@ -71,7 +71,9 @@ ART = {  # статьи Newsroom о выходе моделей и новых ц
  18206: ["2024/09/apple-introduces-iphone-16-and-iphone-16-plus/"], 18197: ["2024/09/apple-introduces-iphone-16-and-iphone-16-plus/"],
  18227: ["2025/02/apple-debuts-iphone-16e-a-powerful-new-member-of-the-iphone-16-family/"],
  18228: ["2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"], 18229: ["2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"],
- 18230: ["2025/09/apple-debuts-iphone-17/"], 18231: ["2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/"],
+ 18230: ["2025/09/apple-debuts-iphone-17/"], 18235: ["2026/09/apple-unveils-iphone-duo/"],
+ 18234: ["2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"], 18233: ["2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"],
+ 18232: ["2026/03/apple-introduces-iphone-17e/"], 18231: ["2025/09/introducing-iphone-air-a-powerful-new-iphone-with-a-breakthrough-design/"],
 }
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
 log = {}

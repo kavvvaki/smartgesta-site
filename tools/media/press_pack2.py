@@ -31,6 +31,19 @@ def cut(a):
             a = np.dstack([a, np.full(a.shape[:2], 255, np.uint8)])
         else:
             return a                     # настоящий вырез с прозрачным фоном
+    for _ in range(2):   # подложка в подложке (белый холст + светло-серый прямоугольник Apple): обрезаем до внутренней
+        rgb = a[..., :3].astype(np.int16)
+        b0 = np.concatenate([rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]]); c0 = np.median(b0, axis=0)
+        ys, xs = np.where(np.abs(rgb - c0).max(axis=2) > 3)
+        if not len(ys): return None
+        y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max()
+        if y0 <= 1 and x0 <= 1 and y1 >= a.shape[0] - 2 and x1 >= a.shape[1] - 2: break
+        sub = rgb[y0:y1 + 1, x0:x1 + 1]
+        bd = np.concatenate([sub[0], sub[-1], sub[:, 0], sub[:, -1]])
+        if (y1 - y0) > 50 and (x1 - x0) > 50 and np.abs(np.median(bd, axis=0) - c0).max() > 3 and np.mean(np.abs(bd - np.median(bd, axis=0)).max(axis=1) < 8) > 0.9:
+            a = a[y0:y1 + 1, x0:x1 + 1]
+        else:
+            break
     H, W = a.shape[:2]
     rgb = a[..., :3].astype(np.int16)
     border = np.concatenate([rgb[0], rgb[-1], rgb[:, 0], rgb[:, -1]])
@@ -64,7 +77,8 @@ def pieces(a):
     for area, i in sorted(comps, key=lambda c: st[c[1], cv2.CC_STAT_LEFT]):
         if area < big * 0.22: continue
         x, y, w, h = st[i, 0], st[i, 1], st[i, 2], st[i, 3]
-        if x <= 1 or y <= 1 or x + w >= W - 1 or y + h >= H - 1:   # упирается в край — крупный план
+        mx, my = max(3, W * 0.015), max(3, H * 0.015)
+        if x <= mx or y <= my or x + w >= W - mx or y + h >= H - my:   # упирается в край (или почти) — крупный план/кусок
             continue
         cm = (lab[y:y + h, x:x + w] == i) & (a[y:y + h, x:x + w, 3] > 200)
         if max(cm[0].mean(), cm[-1].mean(), cm[:, 0].mean(), cm[:, -1].mean()) > 0.95:   # срез ровной линией — кусок устройства
