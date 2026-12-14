@@ -156,9 +156,13 @@ def pieces(a):
             semi = hull & (sub[..., 3] > 20) & (sub[..., 3] < 215)
             sr = semi.sum() / max(1, solid.sum())
             if os.environ.get("DBG"): print("  semi", round(sr, 4), sub.shape[:2])
-            hole = (hull & (sub[..., 3] <= 20)).sum() / max(1, solid.sum())
+            hm = (hull & (sub[..., 3] <= 20)).astype(np.uint8)          # прозрачное внутри оболочки
+            nl, hl = cv2.connectedComponents(hm, connectivity=8)
+            rim = cv2.dilate((~hull).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+            touch = set(np.unique(hl[rim & (hm > 0)])) - {0}                 # вогнутости силуэта (кнопки, блок камер) — не дыры
+            hole = (np.isin(hl, list(touch), invert=True) & (hm > 0)).sum() / max(1, solid.sum())
             if os.environ.get("DBG"): print("  hole", round(hole, 4))
-            if sr > 0.006 or hole > float(os.environ.get("HOLE", "0.015")): continue          # полупрозрачные пятна внутри устройства = недорезанный фон или «съеденный» корпус
+            if sr > 0.006 or hole > (0.05 if FOLD else float(os.environ.get("HOLE", "0.015"))): continue          # полупрозрачные пятна внутри устройства = недорезанный фон или «съеденный» корпус
         res.append(sub)
     return res
 
