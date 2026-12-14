@@ -145,7 +145,8 @@ async function pressFirst(id){const p=PRESS[id];if(!p)return null;const first=(O
 const ROTN={};  /* сколько первых кадров галереи — ракурсы выбранного цвета (для «Поворота») */
 async function pressImgs(id){const p=PRESS[id];if(!p)return[];const all=await pressAll(id).catch(()=>[]);const cs=Object.keys(p.c);const c=PCOL[id]&&p.c[PCOL[id]]?PCOL[id]:cs[0];
  const own=c?p.c[c].i:[],rest=cs.filter(x=>x!==c).flatMap(x=>p.c[x].i),g=p.g||[];ROTN[id]=own.length;
- return [...own,...rest,...g].map(i=>all[i]).filter(Boolean)}
+ const ord=[...own,...rest,...g];PIDX[id]=ord.filter(i=>all[i]);return ord.map(i=>all[i]).filter(Boolean)}
+const PIDX={};  /* порядок показа → номер кадра (для подписи источника у каждого фото) */
 const phSrc=id=>{const p=PRESS[id];if(!p||!p.src||!p.src.length)return 'Фото: Wikimedia Commons, авторы и лицензии указаны на каждом снимке.';const fs=p.fs||[],cnt={};fs.forEach(i=>cnt[i]=(cnt[i]||0)+1);
  return 'Фото ('+fs.length+'): '+p.src.map((r,i)=>[r,cnt[i]||0]).filter(x=>x[1]).map(([r,n])=>`<a href="${esc(r[1])}" target="_blank" rel="noopener">${esc(r[0])}</a>${r[2]?', автор: '+esc(r[2]):''}${r[3]?', '+esc(r[3]):''} — ${n}`).join('; ')+'. Фон убран автоматически, устройство не дорисовывалось.'};
 const hasPh=id=>!!(OWN[id]&&OWN[id].length)||!!PRESS[id]||!!MD.ids[id];
@@ -160,7 +161,7 @@ async function fullSrcs(id){const own=[...(OWN[id]||[]),...(await pressImgs(id))
 async function fullSrcs0(id){const m=MD.ids[id];if(!m)return[];if(FULL[id])return FULL[id];
   if(m[2]>0&&m[4]>=0){const im=await strip(m[4]),W=MD.fw,H=MD.fh;return FULL[id]=Array.from({length:m[2]},(_,i)=>{const cv=document.createElement('canvas');cv.width=W;cv.height=H;cv.getContext('2d').drawImage(im,0,(m[5]+i)*H,W,H,0,0,W,H);return cv.toDataURL('image/webp',0.9)})}
   const c=await cardSrc(id);return c?[c]:[]}
-const credit=(id,i=0)=>{if(PRESS[id]&&!(OWN[id]&&OWN[id].length))return`<a class="cr" href="${esc(PRESS[id].p)}" target="_blank" rel="noopener">Официальное фото · ${esc(PRESS[id].b)}</a>`;if(OWN[id]&&OWN[id].length&&i<OWN[id].length)return'<span class="cr">Фото владельца сайта</span>';const m=MD.ids[id];if(!m)return'';i-=(OWN[id]||[]).length;const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
+const credit=(id,i=0)=>{if(PRESS[id]&&!(OWN[id]&&OWN[id].length)){const p=PRESS[id],f=PIDX[id]&&PIDX[id][i],r=p.fs&&p.src&&f!=null?p.src[p.fs[f]]:null;return r?`<a class="cr" href="${esc(r[1])}" target="_blank" rel="noopener">Официальное фото · ${esc(r[0])}</a>`:`<a class="cr" href="${esc(p.p)}" target="_blank" rel="noopener">Официальное фото · ${esc(p.b)}</a>`}if(OWN[id]&&OWN[id].length&&i<OWN[id].length)return'<span class="cr">Фото владельца сайта</span>';const m=MD.ids[id];if(!m)return'';i-=(OWN[id]||[]).length;const c=m[3][Math.min(i,m[3].length-1)];return c?`<a class="cr" href="${esc(c[2])}" target="_blank" rel="noopener" title="Wikimedia Commons">Фото: ${esc(c[0].slice(0,40))} · ${esc(c[1])}</a>`:''};
 const lazy=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;lazy.unobserve(e.target);const el=e.target;cardSrc(+el.dataset.ci).then(s=>{if(s){el.src=s;el.classList.add('ok');if(PRESS[+el.dataset.ci])el.classList.add('press');if(MD.ids[+el.dataset.ci]?.[7])el.classList.add('cutimg')}})}),{rootMargin:'400px'});
 new MutationObserver(ms=>ms.forEach(m=>m.addedNodes.forEach(n=>{if(n.nodeType!==1)return;(n.matches?.('[data-ci]')?[n]:[]).concat([...n.querySelectorAll('[data-ci]')]).forEach(el=>{if(!el.src)lazy.observe(el)})}))).observe(document.body,{childList:true,subtree:true});
 // маленькая картинка для поиска, подбора, сравнения
@@ -749,7 +750,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
      rot.addEventListener('pointerup',()=>x0=null);rot.addEventListener('pointercancel',()=>x0=null);rg.oninput=()=>set(+rg.value)}
     el.querySelectorAll('[data-si]').forEach(b=>b.onclick=()=>{k=+b.dataset.si;draw(hasP?1:0)});
     el.querySelectorAll('[data-sk]').forEach(b=>b.onclick=e=>{e.stopPropagation();k=(k+ +b.dataset.sk+imgs.length)%imgs.length;draw(hasP?1:0)});
-  };draw((!P.photos&&VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:0);  /* есть официальное видео — открываем его первым */
+  };draw((!imgs.length&&VIDS&&VIDS[id]&&VIDS[id].length)?tabs.length-1:(hasP?1:0));  /* есть фото — открываем фото; иначе видео */
 }
 
 /* ---------- характеристики: вкладки и плитки вместо длинного списка ---------- */
