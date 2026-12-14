@@ -79,6 +79,11 @@ def blobs(fr):
     return [(fr.crop((st[i, 0], st[i, 1], st[i, 0] + st[i, 2], st[i, 1] + st[i, 3]))) for i in big]
 
 
+GLASS = set()
+_gl = os.path.join(os.path.dirname(os.path.abspath(__file__)), "owner_photos_glass_iphone.txt")
+if os.path.exists(_gl): GLASS = {l.strip() for l in open(_gl) if l.strip()}
+
+
 def build(site, k, folder, hidden, fix, sheet=None):
     P = L(f"{site}/data/press.txt"); v = P[k]; cols = v["c"]
     hid = set(hidden.get(k, [])); fx = fix.get(k, {})
@@ -100,7 +105,11 @@ def build(site, k, folder, hidden, fix, sheet=None):
         im = Image.open(fn)
         if im.mode not in ("RGBA", "LA", "P") or not has_alpha(im.convert("RGBA")):
             print("пропуск (есть фон, а фон не трогаем):", os.path.basename(fn)); continue
-        fr = to_frame(im.convert("RGBA"))          # снимок владельца как есть: без удаления фона, без правки краёв
+        im = im.convert("RGBA")
+        if os.path.basename(fn) in GLASS:          # матовая спинка в файле полупрозрачная: делаем её непрозрачной только внутри силуэта
+            from glass_fix import fix_glass
+            im = Image.fromarray(fix_glass(np.array(im)))
+        fr = to_frame(im)                          # снимок владельца: без удаления фона, без правки краёв
         base = norm(os.path.basename(fn)); c = None
         for nm, code in sorted(names.items(), key=lambda x: -len(x[0])):
             if nm and nm in base: c = code; break
