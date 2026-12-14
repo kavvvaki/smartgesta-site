@@ -1,0 +1,1915 @@
+{
+ "note": "Характеристики со страницы сравнения Apple (apple.com/iphone/compare), перевод формулировок на русский.",
+ "categories": [],
+ "specs": {
+  "phones": [
+   [
+    "display_main",
+    "text",
+    null,
+    "Display",
+    "Экран",
+    "display"
+   ],
+   [
+    "display_outer",
+    "text",
+    null,
+    "Outer display",
+    "Внешний экран",
+    "display"
+   ],
+   [
+    "refresh_promotion",
+    "text",
+    null,
+    "ProMotion",
+    "ProMotion (до 120 Гц)",
+    "display"
+   ],
+   [
+    "always_on",
+    "text",
+    null,
+    "Always-On",
+    "Всегда включённый экран",
+    "display"
+   ],
+   [
+    "dynamic_island",
+    "text",
+    null,
+    "Dynamic Island",
+    "Dynamic Island",
+    "display"
+   ],
+   [
+    "frame_material",
+    "text",
+    null,
+    "Material",
+    "Материал корпуса",
+    "body"
+   ],
+   [
+    "side_buttons",
+    "text",
+    null,
+    "Buttons",
+    "Кнопки",
+    "body"
+   ],
+   [
+    "camera_control",
+    "text",
+    null,
+    "Camera Control",
+    "Кнопка «Управление камерой»",
+    "camera"
+   ],
+   [
+    "glass",
+    "text",
+    null,
+    "Glass",
+    "Стекло",
+    "body"
+   ],
+   [
+    "water_resistance",
+    "text",
+    null,
+    "Water resistance",
+    "Водозащита",
+    "body"
+   ],
+   [
+    "soc",
+    "text",
+    null,
+    "Chipset",
+    "Чипсет",
+    "performance"
+   ],
+   [
+    "cpu",
+    "text",
+    null,
+    "CPU",
+    "Процессор",
+    "performance"
+   ],
+   [
+    "gpu",
+    "text",
+    null,
+    "GPU",
+    "Графика",
+    "performance"
+   ],
+   [
+    "npu",
+    "text",
+    null,
+    "Neural Engine",
+    "Нейропроцессор",
+    "performance"
+   ],
+   [
+    "ray_tracing",
+    "text",
+    null,
+    "Ray tracing",
+    "Трассировка лучей",
+    "performance"
+   ],
+   [
+    "front_camera",
+    "text",
+    null,
+    "Front camera",
+    "Фронтальная камера",
+    "camera"
+   ],
+   [
+    "front_camera_features",
+    "list",
+    null,
+    "Front camera features",
+    "Возможности фронтальной камеры",
+    "camera"
+   ],
+   [
+    "rear_cameras",
+    "text",
+    null,
+    "Rear cameras",
+    "Основные камеры",
+    "camera"
+   ],
+   [
+    "camera_features",
+    "list",
+    null,
+    "Camera features",
+    "Возможности камеры",
+    "camera"
+   ],
+   [
+    "optical_zoom",
+    "text",
+    null,
+    "Optical zoom",
+    "Оптический зум",
+    "camera"
+   ],
+   [
+    "variable_aperture",
+    "text",
+    null,
+    "Variable aperture",
+    "Переменная диафрагма",
+    "camera"
+   ],
+   [
+    "ai",
+    "list",
+    null,
+    "AI",
+    "Искусственный интеллект",
+    "software"
+   ],
+   [
+    "safety",
+    "list",
+    null,
+    "Safety",
+    "Безопасность",
+    "software"
+   ],
+   [
+    "port",
+    "text",
+    null,
+    "Port",
+    "Разъём",
+    "battery"
+   ],
+   [
+    "wireless_charging",
+    "list",
+    null,
+    "Wireless charging",
+    "Беспроводная зарядка",
+    "battery"
+   ],
+   [
+    "stylus",
+    "text",
+    null,
+    "Stylus",
+    "Стилус",
+    "general"
+   ],
+   [
+    "video_streamed_text",
+    "text",
+    null,
+    "Streamed video playback",
+    "Видео онлайн без подзарядки",
+    "battery"
+   ],
+   [
+    "fast_charge",
+    "text",
+    null,
+    "Fast charging",
+    "Быстрая зарядка",
+    "battery"
+   ],
+   [
+    "depth_mm",
+    "number",
+    "mm",
+    "Thickness",
+    "Толщина",
+    "body"
+   ]
+  ]
+ },
+ "models": [
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone Duo",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Складной 7.6″ Super Retina XDR с нанотекстурой",
+    "display_outer": "Внешний 5.4″ Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Титановая рамка и крышка шарнира",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам; Ceramic Shield сзади",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A20 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "7-ядерная с нейроускорителями",
+    "npu": "Два 16-ядерных Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп, Center Stage; Камера FaceTime под экраном",
+    "front_camera_features": [
+     "Увеличение и поворот касанием",
+     "Center Stage для фото",
+     "Сверхстабилизированное видео",
+     "Съёмка двумя камерами сразу",
+     "Center Stage в видеозвонках",
+     "Подсветка Edge Light в видеозвонках"
+    ],
+    "rear_cameras": "48 Мп двойная система Fusion, 48 Мп Fusion основная, 48 Мп Fusion, сверхширокоугольная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Smart Take",
+     "Duo Preview",
+     "Фотографические стили 3",
+     "Dolby Vision до 4K, 120 кадров/с",
+     "Эффекты киноэффекта из видео (основная камера)",
+     "Улучшенное видео при слабом свете",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "stylus": "Apple Pencil (USB-C)",
+    "video_streamed_text": "До 26 ч (внутренний экран), до 37 ч (внешний)",
+    "fast_charge": "До 50% за 20 мин (адаптер от 60 Вт)",
+    "height_mm": 117.8,
+    "width_mm": 84.1,
+    "depth_mm": 11.3,
+    "weight_g": 254.0,
+    "video_playback_h": 31,
+    "display_size_in": 7.6
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 18 Pro Max",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Цельный алюминиевый корпус",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам; Ceramic Shield сзади",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A20 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "7-ядерная с нейроускорителями",
+    "npu": "Два 16-ядерных Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "18 Мп, Center Stage",
+    "front_camera_features": [
+     "Увеличение и поворот касанием",
+     "Center Stage для фото",
+     "Сверхстабилизированное видео",
+     "Съёмка двумя камерами сразу",
+     "Center Stage в видеозвонках"
+    ],
+    "rear_cameras": "48 Мп система Pro Fusion, 48 Мп Fusion основная с переменной диафрагмой, 48 Мп Fusion, сверхширокоугольная, 48 Мп Fusion телефото",
+    "camera_features": [
+     "Профессиональные настройки",
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 3",
+     "Dolby Vision до 4K, 120 кадров/с",
+     "Эффекты киноэффекта из видео (основная камера)",
+     "Улучшенное видео при слабом свете",
+     "Apple Reference Image — подтверждение подлинности фото (основная камера)",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "variable_aperture": "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 (основная камера)",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 40 ч",
+    "fast_charge": "До 50% за 15 мин (адаптер от 60 Вт)",
+    "height_mm": 163.4,
+    "width_mm": 78.0,
+    "depth_mm": 8.75,
+    "weight_g": 249.0,
+    "video_playback_h": 45,
+    "display_size_in": 6.9
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 18 Pro",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Цельный алюминиевый корпус",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам; Ceramic Shield сзади",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A20 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "7-ядерная с нейроускорителями",
+    "npu": "Два 16-ядерных Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "18 Мп, Center Stage",
+    "front_camera_features": [
+     "Увеличение и поворот касанием",
+     "Center Stage для фото",
+     "Сверхстабилизированное видео",
+     "Съёмка двумя камерами сразу",
+     "Center Stage в видеозвонках"
+    ],
+    "rear_cameras": "48 Мп система Pro Fusion, 48 Мп Fusion основная с переменной диафрагмой, 48 Мп Fusion, сверхширокоугольная, 48 Мп Fusion телефото",
+    "camera_features": [
+     "Профессиональные настройки",
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 3",
+     "Dolby Vision до 4K, 120 кадров/с",
+     "Эффекты киноэффекта из видео (основная камера)",
+     "Улучшенное видео при слабом свете",
+     "Apple Reference Image — подтверждение подлинности фото (основная камера)",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "variable_aperture": "ƒ/1.48, ƒ/1.8, ƒ/2.8, ƒ/4.0 (основная камера)",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 33 ч",
+    "fast_charge": "До 50% за 15 мин (адаптер от 60 Вт)",
+    "height_mm": 150.0,
+    "width_mm": 71.9,
+    "depth_mm": 8.75,
+    "weight_g": 211.0,
+    "video_playback_h": 36,
+    "display_size_in": 6.3
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17 Pro",
+   "year": 2025,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Цельный алюминиевый корпус",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам; Ceramic Shield сзади",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A19 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "6-ядерная с нейроускорителями",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "18 Мп, Center Stage",
+    "front_camera_features": [
+     "Увеличение и поворот касанием",
+     "Center Stage для фото",
+     "Сверхстабилизированное видео",
+     "Съёмка двумя камерами сразу",
+     "Center Stage в видеозвонках"
+    ],
+    "rear_cameras": "48 Мп система Pro Fusion, 48 Мп Fusion основная, 48 Мп Fusion, сверхширокоугольная, 48 Мп Fusion телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 120 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 30 ч",
+    "fast_charge": "До 50% за 20 мин (адаптер от 40 Вт)",
+    "height_mm": 150.0,
+    "width_mm": 71.9,
+    "depth_mm": 8.75,
+    "weight_g": 206.0,
+    "video_playback_h": 33,
+    "display_size_in": 6.3
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17 Pro Max",
+   "year": 2025,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Цельный алюминиевый корпус",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам; Ceramic Shield сзади",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A19 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "6-ядерная с нейроускорителями",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "18 Мп, Center Stage",
+    "front_camera_features": [
+     "Увеличение и поворот касанием",
+     "Center Stage для фото",
+     "Сверхстабилизированное видео",
+     "Съёмка двумя камерами сразу",
+     "Center Stage в видеозвонках"
+    ],
+    "rear_cameras": "48 Мп система Pro Fusion, 48 Мп Fusion основная, 48 Мп Fusion, сверхширокоугольная, 48 Мп Fusion телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 120 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 35 ч",
+    "fast_charge": "До 50% за 20 мин (адаптер от 40 Вт)",
+    "height_mm": 163.4,
+    "width_mm": 78.0,
+    "depth_mm": 8.75,
+    "weight_g": 233.0,
+    "video_playback_h": 39,
+    "display_size_in": 6.9
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone Air",
+   "year": 2025,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Титановая рамка",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам; Ceramic Shield сзади",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A19 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная с нейроускорителями",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "18 Мп, Center Stage",
+    "front_camera_features": [
+     "Увеличение и поворот касанием",
+     "Center Stage для фото",
+     "Сверхстабилизированное видео",
+     "Съёмка двумя камерами сразу",
+     "Center Stage в видеозвонках"
+    ],
+    "rear_cameras": "48 Мп система Fusion, 48 Мп Fusion основная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "MagSafe до 20 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 22 ч (с аккумулятором MagSafe — до 35 ч)",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 156.2,
+    "width_mm": 74.7,
+    "depth_mm": 5.64,
+    "weight_g": 165.0,
+    "video_playback_h": 27,
+    "display_size_in": 6.5
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17",
+   "year": 2025,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A19",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная с нейроускорителями",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "18 Мп, Center Stage",
+    "front_camera_features": [
+     "Увеличение и поворот касанием",
+     "Center Stage для фото",
+     "Сверхстабилизированное видео",
+     "Съёмка двумя камерами сразу",
+     "Center Stage в видеозвонках"
+    ],
+    "rear_cameras": "48 Мп двойная система Fusion, 48 Мп Fusion основная, 48 Мп Fusion, сверхширокоугольная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 27 ч",
+    "fast_charge": "До 50% за 20 мин (адаптер от 40 Вт)",
+    "height_mm": 149.6,
+    "width_mm": 71.5,
+    "depth_mm": 7.95,
+    "weight_g": 177.0,
+    "video_playback_h": 30,
+    "display_size_in": 6.3
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17e",
+   "year": 2026,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Кнопка действия",
+    "glass": "Ceramic Shield 2 спереди, в 3 раза устойчивее к царапинам",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A19",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная с нейроускорителями",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "48 Мп система Fusion, 48 Мп Fusion основная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 21 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.7,
+    "width_mm": 71.5,
+    "depth_mm": 7.8,
+    "weight_g": 169.0,
+    "video_playback_h": 26,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Pro",
+   "year": 2024,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Титановая рамка",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A18 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "6-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 48 Мп Fusion основная, 48 Мп сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 120 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 22 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 22 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 149.6,
+    "width_mm": 71.5,
+    "depth_mm": 8.25,
+    "weight_g": 199.0,
+    "video_playback_h": 27,
+    "display_size_in": 6.3
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Pro Max",
+   "year": 2024,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Титановая рамка",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A18 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "6-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 48 Мп Fusion основная, 48 Мп сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 120 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 29 ч",
+    "fast_charge": "До 50% за 35 мин (адаптер от 20 Вт)",
+    "height_mm": 163.0,
+    "width_mm": 77.6,
+    "depth_mm": 8.25,
+    "weight_g": 227.0,
+    "video_playback_h": 33,
+    "display_size_in": 6.9
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16",
+   "year": 2024,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "dynamic_island": "Есть",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A18",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Улучшенная двойная система, 48 Мп Fusion основная, 12 Мп сверхширокоугольная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "MagSafe до 22 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 18 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 147.6,
+    "width_mm": 71.6,
+    "depth_mm": 7.8,
+    "weight_g": 170.0,
+    "video_playback_h": 22,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Plus",
+   "year": 2024,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "dynamic_island": "Есть",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Кнопка действия",
+    "camera_control": "Есть — быстрый доступ к фото и видео",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A18",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Улучшенная двойная система, 48 Мп Fusion основная, 12 Мп сверхширокоугольная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили 2",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "MagSafe до 25 Вт (с адаптером от 30 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 24 ч",
+    "fast_charge": "До 50% за 35 мин (адаптер от 20 Вт)",
+    "height_mm": 160.9,
+    "width_mm": 77.8,
+    "depth_mm": 7.8,
+    "weight_g": 199.0,
+    "video_playback_h": 27,
+    "display_size_in": 6.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16e",
+   "year": 2025,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Кнопка действия",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A18",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система «2 в 1», 48 Мп Fusion основная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "Qi до 7.5 Вт"
+    ],
+    "video_streamed_text": "До 21 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.7,
+    "width_mm": 71.5,
+    "depth_mm": 7.8,
+    "weight_g": 167.0,
+    "video_playback_h": 26,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Pro",
+   "year": 2023,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Титановая рамка",
+    "side_buttons": "Кнопка действия",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A17 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "6-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 48 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 20 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.6,
+    "width_mm": 70.6,
+    "depth_mm": 8.25,
+    "weight_g": 187.0,
+    "video_playback_h": 23,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Pro Max",
+   "year": 2023,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Титановая рамка",
+    "side_buttons": "Кнопка действия",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A17 Pro",
+    "cpu": "6-ядерный",
+    "gpu": "6-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "ray_tracing": "Аппаратная",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 48 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "ai": [
+     "Apple Intelligence",
+     "Siri AI"
+    ],
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 3 (передача до 20 раз быстрее)",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 25 ч",
+    "fast_charge": "До 50% за 35 мин (адаптер от 20 Вт)",
+    "height_mm": 159.9,
+    "width_mm": 76.7,
+    "depth_mm": 8.25,
+    "weight_g": 221.0,
+    "video_playback_h": 29,
+    "display_size_in": 6.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15",
+   "year": 2023,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "dynamic_island": "Есть",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A16 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 48 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 16 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 147.6,
+    "width_mm": 71.6,
+    "depth_mm": 7.8,
+    "weight_g": 171.0,
+    "video_playback_h": 20,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Plus",
+   "year": 2023,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "dynamic_island": "Есть",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A16 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 48 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (24 и 48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портреты нового поколения с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "USB-C, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 20 ч",
+    "fast_charge": "До 50% за 35 мин (адаптер от 20 Вт)",
+    "height_mm": 160.9,
+    "width_mm": 77.8,
+    "depth_mm": 7.8,
+    "weight_g": 201.0,
+    "video_playback_h": 26,
+    "display_size_in": 6.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Pro",
+   "year": 2022,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Рамка из нержавеющей стали",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A16 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 48 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 20 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 147.5,
+    "width_mm": 71.5,
+    "depth_mm": 7.85,
+    "weight_g": 206.0,
+    "video_playback_h": 23,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Pro Max",
+   "year": 2022,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "always_on": "Есть",
+    "dynamic_island": "Есть",
+    "frame_material": "Рамка из нержавеющей стали",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A16 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 48 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фото сверхвысокого разрешения (48 Мп)",
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 25 ч",
+    "fast_charge": "До 50% за 35 мин (адаптер от 20 Вт)",
+    "height_mm": 160.7,
+    "width_mm": 77.6,
+    "depth_mm": 7.85,
+    "weight_g": 240.0,
+    "video_playback_h": 29,
+    "display_size_in": 6.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14",
+   "year": 2022,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A15 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 12 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 16 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.7,
+    "width_mm": 71.5,
+    "depth_mm": 7.8,
+    "weight_g": 172.0,
+    "video_playback_h": 20,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Plus",
+   "year": 2022,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A15 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 12 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS",
+     "SOS через спутник",
+     "Распознавание аварии",
+     "Помощь на дороге через спутник",
+     "Сообщения через спутник"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 20 ч",
+    "fast_charge": "До 50% за 35 мин (адаптер от 20 Вт)",
+    "height_mm": 160.8,
+    "width_mm": 78.1,
+    "depth_mm": 7.8,
+    "weight_g": 203.0,
+    "video_playback_h": 26,
+    "display_size_in": 6.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 Pro",
+   "year": 2021,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "frame_material": "Рамка из нержавеющей стали",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A15 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 12 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 20 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.7,
+    "width_mm": 71.5,
+    "depth_mm": 7.65,
+    "weight_g": 204.0,
+    "video_playback_h": 22,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 Pro Max",
+   "year": 2021,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "refresh_promotion": "Есть",
+    "frame_material": "Рамка из нержавеющей стали",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A15 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "5-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 12 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной",
+     "Макросъёмка"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 25 ч",
+    "fast_charge": "До 50% за 35 мин (адаптер от 20 Вт)",
+    "height_mm": 160.8,
+    "width_mm": 78.1,
+    "depth_mm": 7.65,
+    "weight_g": 240.0,
+    "video_playback_h": 28,
+    "display_size_in": 6.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 mini",
+   "year": 2021,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A15 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 12 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 12 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 13 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 131.5,
+    "width_mm": 64.2,
+    "depth_mm": 7.65,
+    "weight_g": 141.0,
+    "video_playback_h": 17,
+    "display_size_in": 5.4
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13",
+   "year": 2021,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A15 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 12 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Фотографические стили",
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением фокусом и глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 15 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.7,
+    "width_mm": 71.5,
+    "depth_mm": 7.65,
+    "weight_g": 174.0,
+    "video_playback_h": 19,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone SE (3rd generation)",
+   "year": 2022,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Retina HD",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Стекло спереди и сзади",
+    "water_resistance": "До 1 м на глубине до 30 минут",
+    "soc": "Apple A15 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "7 Мп FaceTime HD",
+    "rear_cameras": "Одна камера, 12 Мп основная",
+    "camera_features": [
+     "Фотографические стили",
+     "Портретный режим с управлением глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "Qi до 7.5 Вт"
+    ],
+    "video_streamed_text": "До 10 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 138.4,
+    "width_mm": 67.3,
+    "depth_mm": 7.3,
+    "weight_g": 144.0,
+    "video_playback_h": 15,
+    "display_size_in": 4.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 Pro",
+   "year": 2020,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Рамка из нержавеющей стали",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A14 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 12 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 11 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.7,
+    "width_mm": 71.5,
+    "depth_mm": 7.4,
+    "weight_g": 189.0,
+    "video_playback_h": 17,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 Pro Max",
+   "year": 2020,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Рамка из нержавеющей стали",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A14 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Система Pro, 12 Мп основная, сверхширокоугольная, телефото",
+    "camera_features": [
+     "Dolby Vision до 4K, 60 кадров/с",
+     "Портретный режим с управлением глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 12 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 160.8,
+    "width_mm": 78.1,
+    "depth_mm": 7.4,
+    "weight_g": 228.0,
+    "video_playback_h": 20,
+    "display_size_in": 6.7
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 mini",
+   "year": 2020,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A14 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 12 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Dolby Vision до 4K, 30 кадров/с",
+     "Портретный режим с управлением глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 12 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 10 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 131.5,
+    "width_mm": 64.2,
+    "depth_mm": 7.4,
+    "weight_g": 135.0,
+    "video_playback_h": 15,
+    "display_size_in": 5.4
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12",
+   "year": 2020,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Super Retina XDR",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Ceramic Shield спереди",
+    "water_resistance": "До 6 м на глубине до 30 минут",
+    "soc": "Apple A14 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "16-ядерный Neural Engine",
+    "front_camera": "12 Мп TrueDepth",
+    "front_camera_features": [
+     "Увеличение касанием"
+    ],
+    "rear_cameras": "Двойная система, 12 Мп основная, сверхширокоугольная",
+    "camera_features": [
+     "Dolby Vision до 4K, 30 кадров/с",
+     "Портретный режим с управлением глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "MagSafe до 15 Вт (с адаптером от 20 Вт)",
+     "Совместим с аксессуарами MagSafe"
+    ],
+    "video_streamed_text": "До 11 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 146.7,
+    "width_mm": 71.5,
+    "depth_mm": 7.4,
+    "weight_g": 164.0,
+    "video_playback_h": 17,
+    "display_size_in": 6.1
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone SE (2nd generation)",
+   "year": 2020,
+   "url": "https://www.apple.com/iphone/compare/",
+   "specs": {
+    "display_main": "Retina HD",
+    "frame_material": "Алюминиевая рамка",
+    "side_buttons": "Переключатель «Звонок/Бесшумно»",
+    "glass": "Стекло спереди и сзади",
+    "water_resistance": "До 1 м на глубине до 30 минут",
+    "soc": "Apple A13 Bionic",
+    "cpu": "6-ядерный",
+    "gpu": "4-ядерная",
+    "npu": "8-ядерный Neural Engine",
+    "front_camera": "7 Мп FaceTime HD",
+    "rear_cameras": "Одна камера, 12 Мп основная",
+    "camera_features": [
+     "Портретный режим с управлением глубиной"
+    ],
+    "optical_zoom": "Есть",
+    "safety": [
+     "Экстренный вызов SOS"
+    ],
+    "port": "Lightning, USB 2",
+    "wireless_charging": [
+     "Qi до 7.5 Вт"
+    ],
+    "video_streamed_text": "До 8 ч",
+    "fast_charge": "До 50% за 30 мин (адаптер от 20 Вт)",
+    "height_mm": 138.4,
+    "width_mm": 67.3,
+    "depth_mm": 7.3,
+    "weight_g": 148.0,
+    "video_playback_h": 13,
+    "display_size_in": 4.7
+   }
+  }
+ ]
+}

@@ -78,7 +78,7 @@ function fmtVal(def,v){
     if(u==='g'&&x>=1000)return fmtN(+(x/1000).toFixed(2))+' кг';
     if(u==='in')return fmtN(+x.toFixed(2))+'″';
     if(u==='kg'&&x>=10000)return fmtN(+(x/1000).toFixed(1))+' т';if(u==='mm'&&x>=10000)return fmtN(+(x/1000).toFixed(2))+' м';
-    const U={g:'г',mAh:'mAh',W:'Вт',GHz:'ГГц',MHz:'МГц',MB:'МБ',Hz:'Гц',nm:'нм',kW:'кВт','km/h':'км/ч',kg:'кг',mm:'мм',m:'м',km:'км'}[u]??u;
+    const U={g:'г',mAh:'мА·ч',h:'ч',MP:'Мп',ppi:'ppi',W:'Вт',GHz:'ГГц',MHz:'МГц',MB:'МБ',Hz:'Гц',nm:'нм',kW:'кВт','km/h':'км/ч',kg:'кг',mm:'мм',m:'м',km:'км'}[u]??u;
     if(u==='kW')return fmtN(+x.toFixed(0))+' кВт ('+fmtN(Math.round(x*1.36))+' л.с.)';
     return fmtN(+x.toFixed(2))+(U?' '+U:'')};
   if(Array.isArray(v))return v.map(one).join(' / ');

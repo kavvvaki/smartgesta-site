@@ -1,0 +1,2163 @@
+{
+ "note": "Технические характеристики iPhone со страниц Apple Support (Tech Specs), значения переведены на русский.",
+ "categories": [],
+ "specs": {
+  "phones": [
+   [
+    "colors",
+    "list",
+    null,
+    "Colors",
+    "Цвета",
+    "general"
+   ],
+   [
+    "storage_options_gb",
+    "list",
+    "GB",
+    "Storage options",
+    "Варианты памяти",
+    "performance"
+   ],
+   [
+    "display_resolution",
+    "text",
+    null,
+    "Display resolution",
+    "Разрешение экрана",
+    "display"
+   ],
+   [
+    "display_ppi",
+    "integer",
+    "ppi",
+    "Pixel density",
+    "Плотность пикселей",
+    "display"
+   ],
+   [
+    "refresh_hz",
+    "integer",
+    "Hz",
+    "Max refresh rate",
+    "Частота обновления до",
+    "display"
+   ],
+   [
+    "brightness_nits",
+    "integer",
+    "нит",
+    "Peak brightness",
+    "Пиковая яркость",
+    "display"
+   ],
+   [
+    "display_features",
+    "list",
+    null,
+    "Display features",
+    "Возможности экрана",
+    "display"
+   ],
+   [
+    "cpu_cores",
+    "text",
+    null,
+    "CPU cores",
+    "Ядра процессора",
+    "performance"
+   ],
+   [
+    "camera_main_mp",
+    "number",
+    "MP",
+    "Main camera",
+    "Основная камера",
+    "camera"
+   ],
+   [
+    "camera_lenses",
+    "list",
+    null,
+    "Lenses",
+    "Объективы",
+    "camera"
+   ],
+   [
+    "optical_zoom_x",
+    "number",
+    "x",
+    "Optical zoom",
+    "Оптический зум, до",
+    "camera"
+   ],
+   [
+    "video_max",
+    "text",
+    null,
+    "Max video",
+    "Видео, максимум",
+    "camera"
+   ],
+   [
+    "front_camera_mp",
+    "number",
+    "MP",
+    "Front camera",
+    "Фронтальная камера",
+    "camera"
+   ],
+   [
+    "front_aperture",
+    "text",
+    null,
+    "Front camera aperture",
+    "Диафрагма фронтальной камеры",
+    "camera"
+   ],
+   [
+    "network_5g",
+    "text",
+    null,
+    "5G",
+    "5G",
+    "general"
+   ],
+   [
+    "wifi",
+    "text",
+    null,
+    "Wi-Fi",
+    "Wi-Fi",
+    "general"
+   ],
+   [
+    "bluetooth",
+    "text",
+    null,
+    "Bluetooth",
+    "Bluetooth",
+    "general"
+   ],
+   [
+    "uwb",
+    "text",
+    null,
+    "Ultra Wideband",
+    "Сверхширокополосный чип (UWB)",
+    "general"
+   ],
+   [
+    "nfc",
+    "text",
+    null,
+    "NFC",
+    "NFC",
+    "general"
+   ],
+   [
+    "sim",
+    "text",
+    null,
+    "SIM",
+    "SIM-карта",
+    "general"
+   ],
+   [
+    "gnss",
+    "text",
+    null,
+    "Navigation",
+    "Навигация",
+    "general"
+   ],
+   [
+    "usb_speed",
+    "text",
+    null,
+    "USB speed",
+    "Скорость USB",
+    "battery"
+   ],
+   [
+    "audio_playback_h",
+    "integer",
+    "h",
+    "Audio playback",
+    "Музыка без подзарядки",
+    "battery"
+   ],
+   [
+    "wireless_qi2_w",
+    "number",
+    "W",
+    "Qi2 wireless",
+    "Беспроводная Qi2, до",
+    "battery"
+   ],
+   [
+    "sensors",
+    "list",
+    null,
+    "Sensors",
+    "Датчики",
+    "general"
+   ],
+   [
+    "biometrics",
+    "text",
+    null,
+    "Biometrics",
+    "Разблокировка",
+    "general"
+   ],
+   [
+    "ip_rating",
+    "text",
+    null,
+    "Ingress protection",
+    "Защита от воды и пыли",
+    "body"
+   ],
+   [
+    "in_box",
+    "list",
+    null,
+    "In the box",
+    "В комплекте",
+    "general"
+   ]
+  ]
+ },
+ "models": [
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17e",
+   "year": 2026,
+   "url": "https://support.apple.com/en-us/126470",
+   "specs": {
+    "colors": [
+     "Black",
+     "White",
+     "Soft Pink"
+    ],
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "display_resolution": "2532×1170",
+    "display_ppi": 460,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 26 мм, ƒ/1.6"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.3",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 2",
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 17e",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 18 Pro",
+   "year": 2026,
+   "url": "https://support.apple.com/en-us/148590",
+   "specs": {
+    "colors": [
+     "Black",
+     "Silver",
+     "Glacier",
+     "Burgundy"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "display_resolution": "2622×1206",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 3000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "camera_lenses": [
+     "48 Мп Fusion сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 120 кадров/с",
+    "front_camera_mp": 18,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "6",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 18 Pro",
+     "Кабель USB-C (1 м)"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 18 Pro Max",
+   "year": 2026,
+   "url": "https://support.apple.com/en-us/148591",
+   "specs": {
+    "colors": [
+     "Black",
+     "Silver",
+     "Glacier",
+     "Burgundy"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "display_resolution": "2868×1320",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 3000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "camera_lenses": [
+     "48 Мп Fusion сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 120 кадров/с",
+    "front_camera_mp": 18,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "6",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 18 Pro Max",
+     "Кабель USB-C (1 м)"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone Duo",
+   "year": 2026,
+   "url": "https://support.apple.com/en-us/148588",
+   "specs": {
+    "colors": [
+     "Night Sky",
+     "Star White"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "camera_lenses": [
+     "48 Мп Fusion основная: 26 мм, ƒ/1.6",
+     "48 Мп Fusion сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 120 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "6",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "sensors": [
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone Duo",
+     "Кабель USB-C (1 м)"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16e",
+   "year": 2025,
+   "url": "https://support.apple.com/en-us/122208",
+   "specs": {
+    "colors": [
+     "Black",
+     "White"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2532×1170",
+    "display_ppi": 460,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 26 мм, ƒ/1.6"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "bluetooth": "5.3",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 2",
+    "audio_playback_h": 90,
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 16e",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17",
+   "year": 2025,
+   "url": "https://support.apple.com/en-us/125089",
+   "specs": {
+    "colors": [
+     "Black",
+     "White",
+     "Mist Blue",
+     "Sage",
+     "Lavender"
+    ],
+    "storage_options_gb": [
+     256,
+     512
+    ],
+    "display_resolution": "2622×1206",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 3000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 26 мм, ƒ/1.6",
+     "48 Мп Fusion сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 2.0,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 18,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "6",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 2",
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 17",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17 Pro",
+   "year": 2025,
+   "url": "https://support.apple.com/en-us/125090",
+   "specs": {
+    "colors": [
+     "Silver",
+     "Cosmic Orange",
+     "Deep Blue"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2622×1206",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 3000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 24 мм, ƒ/1.78",
+     "48 Мп Fusion сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 120 кадров/с",
+    "front_camera_mp": 18,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "6",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 17 Pro",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 17 Pro Max",
+   "year": 2025,
+   "url": "https://support.apple.com/en-us/125091",
+   "specs": {
+    "colors": [
+     "Silver",
+     "Cosmic Orange",
+     "Deep Blue"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024,
+     2048
+    ],
+    "display_resolution": "2868×1320",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 3000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 24 мм, ƒ/1.78",
+     "48 Мп Fusion сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 120 кадров/с",
+    "front_camera_mp": 18,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "6",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 17 Pro Max",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone Air",
+   "year": 2025,
+   "url": "https://support.apple.com/en-us/125092",
+   "specs": {
+    "colors": [
+     "Space Black",
+     "Cloud White",
+     "Light Gold",
+     "Sky Blue"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2736×1260",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 3000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 26 мм, ƒ/1.6"
+    ],
+    "camera_main_mp": 48,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 18,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "6",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 2",
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone Air",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16",
+   "year": 2024,
+   "url": "https://support.apple.com/en-us/121029",
+   "specs": {
+    "colors": [
+     "Black",
+     "White",
+     "Pink",
+     "Teal",
+     "Ultramarine"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2556×1179",
+    "display_ppi": 460,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 26 мм, ƒ/1.6",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 2.0,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "5.3",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "usb_speed": "USB 2",
+    "audio_playback_h": 80,
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Plus",
+   "year": 2024,
+   "url": "https://support.apple.com/en-us/121030",
+   "specs": {
+    "colors": [
+     "Black",
+     "White",
+     "Pink",
+     "Teal",
+     "Ultramarine"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2796×1290",
+    "display_ppi": 460,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion основная: 26 мм, ƒ/1.6",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.2"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 2.0,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "5.3",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "usb_speed": "USB 2",
+    "audio_playback_h": 100,
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 16",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Pro",
+   "year": 2024,
+   "url": "https://support.apple.com/en-us/121031",
+   "specs": {
+    "colors": [
+     "Black Titanium",
+     "White Titanium",
+     "Natural Titanium",
+     "Desert Titanium"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2622×1206",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion: 24 мм, ƒ/1.78",
+     "48 Мп сверхширокоугольная: 13 мм, ƒ/2.2",
+     "12 Мп телефото 5x: 120 мм, ƒ/2.8"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 5.0,
+    "video_max": "4K Dolby Vision, до 120 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "5.3",
+    "uwb": "Есть (2-го поколения)",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "audio_playback_h": 85,
+    "wireless_qi2_w": 15,
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 16 Pro",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 16 Pro Max",
+   "year": 2024,
+   "url": "https://support.apple.com/en-us/121032",
+   "specs": {
+    "colors": [
+     "Black Titanium",
+     "White Titanium",
+     "Natural Titanium",
+     "Desert Titanium"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2868×1320",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп Fusion: 24 мм, ƒ/1.78",
+     "48 Мп сверхширокоугольная: 13 мм, ƒ/2.2",
+     "12 Мп телефото 5x: 120 мм, ƒ/2.8"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 5.0,
+    "video_max": "4K Dolby Vision, до 120 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 7 (802.11be)",
+    "bluetooth": "5.3",
+    "uwb": "Есть (2-го поколения)",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "audio_playback_h": 105,
+    "wireless_qi2_w": 15,
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 16 Pro Max",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111831",
+   "specs": {
+    "colors": [
+     "Black",
+     "Blue",
+     "Green",
+     "Yellow",
+     "Pink"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2556×1179",
+    "display_ppi": 460,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп основная: 26 мм, ƒ/1.6",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.4"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 2.0,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть (2-го поколения)",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "usb_speed": "USB 2",
+    "audio_playback_h": 80,
+    "wireless_qi2_w": 15,
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 15",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Plus",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111830",
+   "specs": {
+    "colors": [
+     "Black",
+     "Blue",
+     "Green",
+     "Yellow",
+     "Pink"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2796×1290",
+    "display_ppi": 460,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп основная: 26 мм, ƒ/1.6",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.4"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 2.0,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть (2-го поколения)",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "usb_speed": "USB 2",
+    "audio_playback_h": 100,
+    "wireless_qi2_w": 15,
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 15 Plus",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Pro",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111829",
+   "specs": {
+    "colors": [
+     "Black Titanium",
+     "White Titanium",
+     "Blue Titanium",
+     "Natural Titanium"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2556×1179",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп основная: 24 мм, ƒ/1.78",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.2",
+     "12 Мп телефото 3x: 77 мм, ƒ/2.8"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 3.0,
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6E (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть (2-го поколения)",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "audio_playback_h": 75,
+    "wireless_qi2_w": 15,
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 15 Pro",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 15 Pro Max",
+   "year": 2023,
+   "url": "https://support.apple.com/en-us/111828",
+   "specs": {
+    "colors": [
+     "Black Titanium",
+     "White Titanium",
+     "Blue Titanium",
+     "Natural Titanium"
+    ],
+    "storage_options_gb": [
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2796×1290",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп основная: 24 мм, ƒ/1.78",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.2",
+     "12 Мп телефото 5x: 120 мм, ƒ/2.8"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 5.0,
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6E (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть (2-го поколения)",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou, NavIC",
+    "usb_speed": "USB 3, до 10 Гбит/с",
+    "audio_playback_h": 95,
+    "wireless_qi2_w": 15,
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 15 Pro Max",
+     "Кабель USB-C (1 м)",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111850",
+   "specs": {
+    "colors": [
+     "Midnight",
+     "Purple",
+     "Starlight",
+     "(PRODUCT)RED",
+     "Blue",
+     "Yellow"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2532×1170",
+    "display_ppi": 460,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "12 Мп основная: 26 мм, ƒ/1.5",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.4"
+    ],
+    "camera_main_mp": 12,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "audio_playback_h": 80,
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 14",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Plus",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111854",
+   "specs": {
+    "colors": [
+     "Midnight",
+     "Purple",
+     "Starlight",
+     "(PRODUCT)RED",
+     "Blue",
+     "Yellow"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2778×1284",
+    "display_ppi": 458,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "12 Мп основная: 26 мм, ƒ/1.5",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.4"
+    ],
+    "camera_main_mp": 12,
+    "video_max": "4K Dolby Vision, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 14 Plus",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Pro",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111849",
+   "specs": {
+    "colors": [
+     "Space Black",
+     "Silver",
+     "Gold",
+     "Deep Purple"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2556×1179",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп основная: 24 мм, ƒ/1.78",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.2",
+     "12 Мп телефото 3x: 77 мм, ƒ/2.8"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 3.0,
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 14 Pro",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 14 Pro Max",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111846",
+   "specs": {
+    "colors": [
+     "Space Black",
+     "Silver",
+     "Gold",
+     "Deep Purple"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2796×1290",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 2000,
+    "display_features": [
+     "Dynamic Island",
+     "Всегда включённый экран",
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "camera_lenses": [
+     "48 Мп основная: 24 мм, ƒ/1.78",
+     "12 Мп сверхширокоугольная: 13 мм, ƒ/2.2",
+     "12 Мп телефото 3x: 77 мм, ƒ/2.8"
+    ],
+    "camera_main_mp": 48,
+    "optical_zoom_x": 3.0,
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/1.9",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.3",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "Только eSIM (две активные)",
+    "gnss": "Двухчастотный GPS: GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Гироскоп с широким диапазоном",
+     "Акселерометр для больших перегрузок",
+     "Датчик приближения",
+     "Два датчика освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 14 Pro Max",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone SE (3rd generation)",
+   "year": 2022,
+   "url": "https://support.apple.com/en-us/111866",
+   "specs": {
+    "colors": [
+     "(PRODUCT)RED",
+     "Starlight",
+     "Midnight"
+    ],
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "display_resolution": "1334×750",
+    "display_ppi": 326,
+    "brightness_nits": 625,
+    "display_features": [
+     "True Tone",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 7,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Touch ID",
+    "ip_rating": "IP67 (до 1 м, до 30 мин)",
+    "in_box": [
+     "iPhone SE",
+     "Кабель USB-C — Lightning",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111872",
+   "specs": {
+    "colors": [
+     "(PRODUCT)RED",
+     "Starlight",
+     "Midnight",
+     "Blue",
+     "Pink",
+     "Green"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2532×1170",
+    "display_ppi": 460,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "video_max": "4K, до 30 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "audio_playback_h": 75,
+    "wireless_qi2_w": 15,
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 13",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 mini",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111873",
+   "specs": {
+    "colors": [
+     "(PRODUCT)RED",
+     "Starlight",
+     "Midnight",
+     "Blue",
+     "Pink",
+     "Green"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2340×1080",
+    "display_ppi": 476,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "video_max": "4K, до 30 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 13 mini",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 Pro",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111871",
+   "specs": {
+    "colors": [
+     "Graphite",
+     "Gold",
+     "Silver",
+     "Sierra Blue",
+     "Alpine Green"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2532×1170",
+    "display_ppi": 460,
+    "refresh_hz": 120,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "optical_zoom_x": 3.0,
+    "video_max": "4K, до 30 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 13 Pro",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 13 Pro Max",
+   "year": 2021,
+   "url": "https://support.apple.com/en-us/111870",
+   "specs": {
+    "colors": [
+     "Graphite",
+     "Gold",
+     "Silver",
+     "Sierra Blue",
+     "Alpine Green"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512,
+     1024
+    ],
+    "display_resolution": "2778×1284",
+    "display_ppi": 458,
+    "refresh_hz": 120,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "optical_zoom_x": 3.0,
+    "video_max": "4K, до 30 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 13 Pro Max",
+     "Кабель USB-C — Lightning",
+     "Документация",
+     "Кабель USB-C — Lightning"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111876",
+   "specs": {
+    "colors": [
+     "Black",
+     "White",
+     "(PRODUCT)RED",
+     "Green",
+     "Blue",
+     "Purple"
+    ],
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "display_resolution": "2532×1170",
+    "display_ppi": 460,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "video_max": "4K, до 30 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 12",
+     "Кабель USB-C — Lightning",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 mini",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111877",
+   "specs": {
+    "colors": [
+     "Black",
+     "White",
+     "(PRODUCT)RED",
+     "Green",
+     "Blue",
+     "Purple"
+    ],
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "display_resolution": "2340×1080",
+    "display_ppi": 476,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "video_max": "4K, до 30 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone 12 mini",
+     "Кабель USB-C — Lightning",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 Pro",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111875",
+   "specs": {
+    "colors": [
+     "Silver",
+     "Graphite",
+     "Gold",
+     "Pacific Blue"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2532×1170",
+    "display_ppi": 460,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "optical_zoom_x": 2.0,
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone with iOS 14",
+     "Кабель USB-C — Lightning",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone 12 Pro Max",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111874",
+   "specs": {
+    "colors": [
+     "Silver",
+     "Graphite",
+     "Gold",
+     "Pacific Blue"
+    ],
+    "storage_options_gb": [
+     128,
+     256,
+     512
+    ],
+    "display_resolution": "2778×1284",
+    "display_ppi": 458,
+    "brightness_nits": 1200,
+    "display_features": [
+     "HDR",
+     "True Tone",
+     "Широкий цветовой охват (P3)",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "optical_zoom_x": 2.5,
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 12,
+    "front_aperture": "ƒ/2.2",
+    "network_5g": "Есть",
+    "wifi": "Wi-Fi 6 (802.11ax)",
+    "bluetooth": "5.0",
+    "uwb": "Есть",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS, GLONASS, Galileo, QZSS, BeiDou",
+    "sensors": [
+     "Face ID",
+     "Сканер LiDAR",
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Face ID",
+    "ip_rating": "IP68 (до 6 м, до 30 мин)",
+    "in_box": [
+     "iPhone with iOS 14",
+     "Кабель USB-C — Lightning",
+     "Документация"
+    ]
+   }
+  },
+  {
+   "cat": "phones",
+   "brand": "Apple",
+   "name": "iPhone SE (2nd generation)",
+   "year": 2020,
+   "url": "https://support.apple.com/en-us/111882",
+   "specs": {
+    "colors": [
+     "Black",
+     "White",
+     "(PRODUCT)RED"
+    ],
+    "storage_options_gb": [
+     64,
+     128,
+     256
+    ],
+    "display_resolution": "1334×750",
+    "display_ppi": 326,
+    "brightness_nits": 625,
+    "display_features": [
+     "True Tone",
+     "Haptic Touch",
+     "Олеофобное покрытие"
+    ],
+    "cpu_cores": "6: 2 производительных + 4 энергоэффективных",
+    "video_max": "4K, до 60 кадров/с",
+    "front_camera_mp": 7,
+    "front_aperture": "ƒ/2.2",
+    "wifi": "802.11ax",
+    "bluetooth": "5.0",
+    "nfc": "Есть (с режимом чтения)",
+    "sim": "nano-SIM + eSIM",
+    "gnss": "GPS",
+    "audio_playback_h": 40,
+    "sensors": [
+     "Барометр",
+     "Трёхосевой гироскоп",
+     "Акселерометр",
+     "Датчик приближения",
+     "Датчик освещённости"
+    ],
+    "biometrics": "Touch ID",
+    "ip_rating": "IP67 (до 1 м, до 30 мин)",
+    "in_box": [
+     "iPhone SE",
+     "Кабель USB-C — Lightning",
+     "Документация"
+    ]
+   }
+  }
+ ]
+}
