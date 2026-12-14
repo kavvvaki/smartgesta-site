@@ -1,0 +1,18 @@
+name: presskit
+# Официальные фото Samsung (все цвета, ракурсы галереи) → ветка presskit
+on:
+  workflow_dispatch:
+    inputs: { limit: { default: '60' }, angles: { default: '8' } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p out && (git fetch -q --depth 1 origin presskit && git --work-tree=out checkout FETCH_HEAD -- . && git reset -q) || true
+          LIMIT=${{ inputs.limit }} ANGLES=${{ inputs.angles }} python tools/media/presskit.py media/presskit_wanted.json out
+          cd out && rm -rf .git && git init -q -b presskit && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "presskit $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit

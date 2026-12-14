@@ -1,0 +1,1472 @@
+[
+{
+"id": 38965,
+"name": "Galaxy A83 5G",
+"cat": "smartphones",
+"slug": "galaxy-a83",
+"year": 2026
+},
+{
+"id": 47174,
+"name": "Galaxy Watch9 40mm",
+"cat": "watches",
+"slug": "galaxy-watch9-40mm",
+"year": 2026
+},
+{
+"id": 38967,
+"name": "Galaxy M17e 5G",
+"cat": "smartphones",
+"slug": "galaxy-m17e",
+"year": 2026
+},
+{
+"id": 38974,
+"name": "Galaxy Z Fold 8",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-8",
+"year": 2026
+},
+{
+"id": 38973,
+"name": "Galaxy Z Fold 8 Ultra",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-8-ultra",
+"year": 2026
+},
+{
+"id": 47175,
+"name": "Galaxy Watch9 44mm",
+"cat": "watches",
+"slug": "galaxy-watch9-44mm",
+"year": 2026
+},
+{
+"id": 38972,
+"name": "Galaxy Z Flip 7 Olympic Edition",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-7-olympic-edition",
+"year": 2026
+},
+{
+"id": 38978,
+"name": "Galaxy F70e",
+"cat": "smartphones",
+"slug": "galaxy-f70e",
+"year": 2026
+},
+{
+"id": 38968,
+"name": "Galaxy M44 5G",
+"cat": "smartphones",
+"slug": "galaxy-m44",
+"year": 2026
+},
+{
+"id": 47173,
+"name": "Galaxy Watch Ultra 2",
+"cat": "watches",
+"slug": "galaxy-watch-ultra-2",
+"year": 2026
+},
+{
+"id": 38977,
+"name": "Galaxy A18",
+"cat": "smartphones",
+"slug": "galaxy-a18",
+"year": 2026
+},
+{
+"id": 38991,
+"name": "Galaxy M70e 5G 2026",
+"cat": "smartphones",
+"slug": "galaxy-m70e-2026",
+"year": 2026
+},
+{
+"id": 38980,
+"name": "Galaxy Z Flip 8",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-8",
+"year": 2026
+},
+{
+"id": 38981,
+"name": "Galaxy A07 5G 2026",
+"cat": "smartphones",
+"slug": "galaxy-a07-2026",
+"year": 2026
+},
+{
+"id": 38975,
+"name": "Galaxy Z Fold Wide",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-wide",
+"year": 2026
+},
+{
+"id": 38963,
+"name": "Galaxy A57",
+"cat": "smartphones",
+"slug": "galaxy-a57",
+"year": 2026
+},
+{
+"id": 38976,
+"name": "Galaxy A08",
+"cat": "smartphones",
+"slug": "galaxy-a08",
+"year": 2026
+},
+{
+"id": 38971,
+"name": "Galaxy S26 Ultra",
+"cat": "smartphones",
+"slug": "galaxy-s26-ultra",
+"year": 2026
+},
+{
+"id": 46621,
+"name": "Galaxy Tab S12+",
+"cat": "tablets",
+"slug": "galaxy-tab-s12-plus",
+"year": 2026
+},
+{
+"id": 38969,
+"name": "Galaxy S26",
+"cat": "smartphones",
+"slug": "galaxy-s26",
+"year": 2026
+},
+{
+"id": 38962,
+"name": "Galaxy A37 5G",
+"cat": "smartphones",
+"slug": "galaxy-a37",
+"year": 2026
+},
+{
+"id": 38979,
+"name": "Galaxy s26 fe",
+"cat": "smartphones",
+"slug": "galaxy-s26-fe",
+"year": 2026
+},
+{
+"id": 38970,
+"name": "Galaxy S26+",
+"cat": "smartphones",
+"slug": "galaxy-s26-plus",
+"year": 2026
+},
+{
+"id": 38986,
+"name": "Galaxy F70e 5G 2026",
+"cat": "smartphones",
+"slug": "galaxy-f70e-2026",
+"year": 2026
+},
+{
+"id": 38824,
+"name": "Galaxy A07",
+"cat": "smartphones",
+"slug": "galaxy-a07",
+"year": 2025
+},
+{
+"id": 38786,
+"name": "Galaxy A56",
+"cat": "smartphones",
+"slug": "galaxy-a56",
+"year": 2025
+},
+{
+"id": 47167,
+"name": "Galaxy Watch 8 Classic",
+"cat": "watches",
+"slug": "galaxy-watch-8-classic",
+"year": 2025
+},
+{
+"id": 38828,
+"name": "Galaxy A06 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a06-2025",
+"year": 2025
+},
+{
+"id": 38833,
+"name": "Galaxy A07 4G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a07-4g-2025",
+"year": 2025
+},
+{
+"id": 38787,
+"name": "Galaxy A75 5G",
+"cat": "smartphones",
+"slug": "galaxy-a75",
+"year": 2025
+},
+{
+"id": 38791,
+"name": "Galaxy F16",
+"cat": "smartphones",
+"slug": "galaxy-f16",
+"year": 2025
+},
+{
+"id": 38788,
+"name": "Galaxy F06 5G",
+"cat": "smartphones",
+"slug": "galaxy-f06",
+"year": 2025
+},
+{
+"id": 38840,
+"name": "Galaxy A17 4G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a17-4g-2025",
+"year": 2025
+},
+{
+"id": 38844,
+"name": "Galaxy A17 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a17-2025",
+"year": 2025
+},
+{
+"id": 38848,
+"name": "Galaxy A25 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a25-2025",
+"year": 2025
+},
+{
+"id": 38907,
+"name": "Galaxy XCover7 Pro 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-xcover7-pro-2025",
+"year": 2025
+},
+{
+"id": 38853,
+"name": "Galaxy A26 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a26-2025",
+"year": 2025
+},
+{
+"id": 47169,
+"name": "Galaxy Watch Ultra (2025)",
+"cat": "watches",
+"slug": "galaxy-watch-ultra-2025",
+"year": 2025
+},
+{
+"id": 38858,
+"name": "Galaxy A36 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a36-2025",
+"year": 2025
+},
+{
+"id": 38797,
+"name": "Galaxy F56",
+"cat": "smartphones",
+"slug": "galaxy-f56",
+"year": 2025
+},
+{
+"id": 38798,
+"name": "Galaxy F63",
+"cat": "smartphones",
+"slug": "galaxy-f63",
+"year": 2025
+},
+{
+"id": 38870,
+"name": "Galaxy A56 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-a56-2025",
+"year": 2025
+},
+{
+"id": 38825,
+"name": "Galaxy A17",
+"cat": "smartphones",
+"slug": "galaxy-a17",
+"year": 2025
+},
+{
+"id": 47170,
+"name": "Galaxy Watch8 40mm",
+"cat": "watches",
+"slug": "galaxy-watch8-40mm",
+"year": 2025
+},
+{
+"id": 47171,
+"name": "Galaxy Watch8 44mm",
+"cat": "watches",
+"slug": "galaxy-watch8-44mm",
+"year": 2025
+},
+{
+"id": 38876,
+"name": "Galaxy F06 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-f06-2025",
+"year": 2025
+},
+{
+"id": 38877,
+"name": "Galaxy F07 4G 2025",
+"cat": "smartphones",
+"slug": "galaxy-f07-4g-2025",
+"year": 2025
+},
+{
+"id": 47172,
+"name": "Galaxy Watch8 Classic 46mm",
+"cat": "watches",
+"slug": "galaxy-watch8-classic-46mm",
+"year": 2025
+},
+{
+"id": 38878,
+"name": "Galaxy F16 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-f16-2025",
+"year": 2025
+},
+{
+"id": 38879,
+"name": "Galaxy F17 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-f17-2025",
+"year": 2025
+},
+{
+"id": 38799,
+"name": "Galaxy F64 5G",
+"cat": "smartphones",
+"slug": "galaxy-f64",
+"year": 2025
+},
+{
+"id": 38917,
+"name": "Galaxy M56 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-m56-2025",
+"year": 2025
+},
+{
+"id": 38800,
+"name": "Galaxy M06",
+"cat": "smartphones",
+"slug": "galaxy-m06",
+"year": 2025
+},
+{
+"id": 38827,
+"name": "Galaxy M07",
+"cat": "smartphones",
+"slug": "galaxy-m07",
+"year": 2025
+},
+{
+"id": 38802,
+"name": "Galaxy M07 4G",
+"cat": "smartphones",
+"slug": "galaxy-m07-4g",
+"year": 2025
+},
+{
+"id": 38792,
+"name": "Galaxy F17 5G",
+"cat": "smartphones",
+"slug": "galaxy-f17",
+"year": 2025
+},
+{
+"id": 38793,
+"name": "Galaxy F24 5G",
+"cat": "smartphones",
+"slug": "galaxy-f24",
+"year": 2025
+},
+{
+"id": 38912,
+"name": "Galaxy M06 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-m06-2025",
+"year": 2025
+},
+{
+"id": 38804,
+"name": "Galaxy M16",
+"cat": "smartphones",
+"slug": "galaxy-m16",
+"year": 2025
+},
+{
+"id": 38805,
+"name": "Galaxy M17 5G",
+"cat": "smartphones",
+"slug": "galaxy-m17",
+"year": 2025
+},
+{
+"id": 38778,
+"name": "Galaxy A07 4G",
+"cat": "smartphones",
+"slug": "galaxy-a07-4g",
+"year": 2025
+},
+{
+"id": 38782,
+"name": "Galaxy A26",
+"cat": "smartphones",
+"slug": "galaxy-a26",
+"year": 2025
+},
+{
+"id": 38913,
+"name": "Galaxy M07 4G 2025",
+"cat": "smartphones",
+"slug": "galaxy-m07-4g-2025",
+"year": 2025
+},
+{
+"id": 38807,
+"name": "Galaxy M36",
+"cat": "smartphones",
+"slug": "galaxy-m36",
+"year": 2025
+},
+{
+"id": 38880,
+"name": "Galaxy F36 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-f36-2025",
+"year": 2025
+},
+{
+"id": 38809,
+"name": "Galaxy M56",
+"cat": "smartphones",
+"slug": "galaxy-m56",
+"year": 2025
+},
+{
+"id": 46615,
+"name": "Galaxy Tab Active5 Pro",
+"cat": "tablets",
+"slug": "galaxy-tab-active5-pro",
+"year": 2025
+},
+{
+"id": 46617,
+"name": "Galaxy Tab S10 FE",
+"cat": "tablets",
+"slug": "galaxy-tab-s10-fe",
+"year": 2025
+},
+{
+"id": 46616,
+"name": "Galaxy Tab S10 FE+",
+"cat": "tablets",
+"slug": "galaxy-tab-s10-fe-plus",
+"year": 2025
+},
+{
+"id": 38783,
+"name": "Galaxy A36",
+"cat": "smartphones",
+"slug": "galaxy-a36",
+"year": 2025
+},
+{
+"id": 38882,
+"name": "Galaxy Z Flip7 FE",
+"cat": "smartphones",
+"slug": "galaxy-z-flip7-fe",
+"year": 2025
+},
+{
+"id": 38887,
+"name": "Galaxy Z Flip7",
+"cat": "smartphones",
+"slug": "galaxy-z-flip7",
+"year": 2025
+},
+{
+"id": 46619,
+"name": "Galaxy Tab S11 Ultra",
+"cat": "tablets",
+"slug": "galaxy-tab-s11-ultra",
+"year": 2025
+},
+{
+"id": 46620,
+"name": "Galaxy Tab S11",
+"cat": "tablets",
+"slug": "galaxy-tab-s11",
+"year": 2025
+},
+{
+"id": 38814,
+"name": "Galaxy S25",
+"cat": "smartphones",
+"slug": "galaxy-s25",
+"year": 2025
+},
+{
+"id": 38810,
+"name": "Galaxy S25 Edge",
+"cat": "smartphones",
+"slug": "galaxy-s25-edge",
+"year": 2025
+},
+{
+"id": 38811,
+"name": "Galaxy S25 FE",
+"cat": "smartphones",
+"slug": "galaxy-s25-fe",
+"year": 2025
+},
+{
+"id": 38812,
+"name": "Galaxy S25+",
+"cat": "smartphones",
+"slug": "galaxy-s25-plus",
+"year": 2025
+},
+{
+"id": 38813,
+"name": "Galaxy S25 Ultra",
+"cat": "smartphones",
+"slug": "galaxy-s25-ultra",
+"year": 2025
+},
+{
+"id": 38779,
+"name": "Galaxy A17 4G",
+"cat": "smartphones",
+"slug": "galaxy-a17-4g",
+"year": 2025
+},
+{
+"id": 38815,
+"name": "Galaxy Xcover 7 Pro",
+"cat": "smartphones",
+"slug": "galaxy-xcover-7-pro",
+"year": 2025
+},
+{
+"id": 38795,
+"name": "Galaxy F36",
+"cat": "smartphones",
+"slug": "galaxy-f36",
+"year": 2025
+},
+{
+"id": 38816,
+"name": "Galaxy XCover7 Pro",
+"cat": "smartphones",
+"slug": "galaxy-xcover7-pro",
+"year": 2025
+},
+{
+"id": 38784,
+"name": "Galaxy A53s 5G",
+"cat": "smartphones",
+"slug": "galaxy-a53s",
+"year": 2025
+},
+{
+"id": 38820,
+"name": "Galaxy Z Flip 7",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-7",
+"year": 2025
+},
+{
+"id": 38819,
+"name": "Galaxy Z Flip 7 FE",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-7-fe",
+"year": 2025
+},
+{
+"id": 38914,
+"name": "Galaxy M16 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-m16-2025",
+"year": 2025
+},
+{
+"id": 38915,
+"name": "Galaxy M17 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-m17-2025",
+"year": 2025
+},
+{
+"id": 38881,
+"name": "Galaxy F56 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-f56-2025",
+"year": 2025
+},
+{
+"id": 38821,
+"name": "Galaxy Z Fold 7",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-7",
+"year": 2025
+},
+{
+"id": 38789,
+"name": "Galaxy F07",
+"cat": "smartphones",
+"slug": "galaxy-f07",
+"year": 2025
+},
+{
+"id": 38916,
+"name": "Galaxy M36 5G 2025",
+"cat": "smartphones",
+"slug": "galaxy-m36-2025",
+"year": 2025
+},
+{
+"id": 46618,
+"name": "Galaxy Z Fold7",
+"cat": "tablets",
+"slug": "galaxy-z-fold7",
+"year": 2025
+},
+{
+"id": 38822,
+"name": "Galaxy Z Fold7",
+"cat": "smartphones",
+"slug": "galaxy-z-fold7",
+"year": 2025
+},
+{
+"id": 38823,
+"name": "Galaxy Z TriFold",
+"cat": "smartphones",
+"slug": "galaxy-z-trifold",
+"year": 2025
+},
+{
+"id": 47168,
+"name": "Galaxy Watch 8",
+"cat": "watches",
+"slug": "galaxy-watch-8",
+"year": 2025
+},
+{
+"id": 38619,
+"name": "Galaxy A06",
+"cat": "smartphones",
+"slug": "galaxy-a06",
+"year": 2024
+},
+{
+"id": 38678,
+"name": "Galaxy A16 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a16-2024",
+"year": 2024
+},
+{
+"id": 38707,
+"name": "Galaxy F55 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-f55-2024",
+"year": 2024
+},
+{
+"id": 38629,
+"name": "Galaxy F14 4G",
+"cat": "smartphones",
+"slug": "galaxy-f14-4g",
+"year": 2024
+},
+{
+"id": 38726,
+"name": "Galaxy Z Fold 6 Special Edition",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-6-special-edition",
+"year": 2024
+},
+{
+"id": 38727,
+"name": "Galaxy XCover7 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-xcover7-2024",
+"year": 2024
+},
+{
+"id": 38728,
+"name": "Galaxy M05 2024",
+"cat": "smartphones",
+"slug": "galaxy-m05-2024",
+"year": 2024
+},
+{
+"id": 38729,
+"name": "Galaxy M14 4G 2024",
+"cat": "smartphones",
+"slug": "galaxy-m14-4g-2024",
+"year": 2024
+},
+{
+"id": 38631,
+"name": "Galaxy F15",
+"cat": "smartphones",
+"slug": "galaxy-f15",
+"year": 2024
+},
+{
+"id": 38730,
+"name": "Galaxy M15 Prime 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-m15-prime-2024",
+"year": 2024
+},
+{
+"id": 38731,
+"name": "Galaxy M15 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-m15-2024",
+"year": 2024
+},
+{
+"id": 38732,
+"name": "Galaxy M35 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-m35-2024",
+"year": 2024
+},
+{
+"id": 38733,
+"name": "Galaxy M55 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-m55-2024",
+"year": 2024
+},
+{
+"id": 38735,
+"name": "Galaxy M55s 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-m55s-2024",
+"year": 2024
+},
+{
+"id": 46609,
+"name": "Galaxy Tab Active 5",
+"cat": "tablets",
+"slug": "galaxy-tab-active-5",
+"year": 2024
+},
+{
+"id": 46610,
+"name": "Galaxy Tab Active5",
+"cat": "tablets",
+"slug": "galaxy-tab-active5",
+"year": 2024
+},
+{
+"id": 46611,
+"name": "Galaxy Tab S10+",
+"cat": "tablets",
+"slug": "galaxy-tab-s10-plus",
+"year": 2024
+},
+{
+"id": 46612,
+"name": "Galaxy Tab S10 Ultra",
+"cat": "tablets",
+"slug": "galaxy-tab-s10-ultra",
+"year": 2024
+},
+{
+"id": 46584,
+"name": "Galaxy Tab S6 Lite (2024)",
+"cat": "tablets",
+"slug": "galaxy-tab-s6-lite-2024",
+"year": 2024
+},
+{
+"id": 38633,
+"name": "Galaxy F55",
+"cat": "smartphones",
+"slug": "galaxy-f55",
+"year": 2024
+},
+{
+"id": 46613,
+"name": "Galaxy Z Fold Special",
+"cat": "tablets",
+"slug": "galaxy-z-fold-special",
+"year": 2024
+},
+{
+"id": 46614,
+"name": "Galaxy Z Fold6",
+"cat": "tablets",
+"slug": "galaxy-z-fold6",
+"year": 2024
+},
+{
+"id": 47164,
+"name": "Galaxy Watch FE",
+"cat": "watches",
+"slug": "galaxy-watch-fe",
+"year": 2024
+},
+{
+"id": 47165,
+"name": "Galaxy Watch Ultra",
+"cat": "watches",
+"slug": "galaxy-watch-ultra",
+"year": 2024
+},
+{
+"id": 47166,
+"name": "Galaxy Watch7",
+"cat": "watches",
+"slug": "galaxy-watch7",
+"year": 2024
+},
+{
+"id": 38634,
+"name": "Galaxy M05",
+"cat": "smartphones",
+"slug": "galaxy-m05",
+"year": 2024
+},
+{
+"id": 38635,
+"name": "Galaxy M14 4G",
+"cat": "smartphones",
+"slug": "galaxy-m14-4g",
+"year": 2024
+},
+{
+"id": 38638,
+"name": "Galaxy M15",
+"cat": "smartphones",
+"slug": "galaxy-m15",
+"year": 2024
+},
+{
+"id": 38637,
+"name": "Galaxy M15 5G Prime Edition",
+"cat": "smartphones",
+"slug": "galaxy-m15-prime-edition",
+"year": 2024
+},
+{
+"id": 38640,
+"name": "Galaxy M35",
+"cat": "smartphones",
+"slug": "galaxy-m35",
+"year": 2024
+},
+{
+"id": 38641,
+"name": "Galaxy M55",
+"cat": "smartphones",
+"slug": "galaxy-m55",
+"year": 2024
+},
+{
+"id": 38642,
+"name": "Galaxy M55s",
+"cat": "smartphones",
+"slug": "galaxy-m55s",
+"year": 2024
+},
+{
+"id": 38658,
+"name": "Galaxy Ring",
+"cat": "smartphones",
+"slug": "galaxy-ring",
+"year": 2024
+},
+{
+"id": 38624,
+"name": "Galaxy A35",
+"cat": "smartphones",
+"slug": "galaxy-a35",
+"year": 2024
+},
+{
+"id": 38644,
+"name": "Galaxy S24",
+"cat": "smartphones",
+"slug": "galaxy-s24",
+"year": 2024
+},
+{
+"id": 38645,
+"name": "Galaxy S24 FE",
+"cat": "smartphones",
+"slug": "galaxy-s24-fe",
+"year": 2024
+},
+{
+"id": 38646,
+"name": "Galaxy S24+",
+"cat": "smartphones",
+"slug": "galaxy-s24-plus",
+"year": 2024
+},
+{
+"id": 38647,
+"name": "Galaxy S24 Ultra",
+"cat": "smartphones",
+"slug": "galaxy-s24-ultra",
+"year": 2024
+},
+{
+"id": 38648,
+"name": "Galaxy Xcover 7",
+"cat": "smartphones",
+"slug": "galaxy-xcover-7",
+"year": 2024
+},
+{
+"id": 38649,
+"name": "Galaxy XCover7",
+"cat": "smartphones",
+"slug": "galaxy-xcover7",
+"year": 2024
+},
+{
+"id": 38622,
+"name": "Galaxy A16",
+"cat": "smartphones",
+"slug": "galaxy-a16",
+"year": 2024
+},
+{
+"id": 38650,
+"name": "Galaxy Z Flip6",
+"cat": "smartphones",
+"slug": "galaxy-z-flip6",
+"year": 2024
+},
+{
+"id": 38620,
+"name": "Galaxy A16 4G",
+"cat": "smartphones",
+"slug": "galaxy-a16-4g",
+"year": 2024
+},
+{
+"id": 38651,
+"name": "Galaxy Z Fold 6",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-6",
+"year": 2024
+},
+{
+"id": 38654,
+"name": "Galaxy Z Fold Special",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-special",
+"year": 2024
+},
+{
+"id": 38653,
+"name": "Galaxy Z Fold Special Edition",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-special-edition",
+"year": 2024
+},
+{
+"id": 38626,
+"name": "Galaxy A55",
+"cat": "smartphones",
+"slug": "galaxy-a55",
+"year": 2024
+},
+{
+"id": 38652,
+"name": "Galaxy Z Fold6",
+"cat": "smartphones",
+"slug": "galaxy-z-fold6",
+"year": 2024
+},
+{
+"id": 38659,
+"name": "Galaxy A06 4G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a06-4g-2024",
+"year": 2024
+},
+{
+"id": 38673,
+"name": "Galaxy A16 4G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a16-4g-2024",
+"year": 2024
+},
+{
+"id": 38627,
+"name": "Galaxy C55",
+"cat": "smartphones",
+"slug": "galaxy-c55",
+"year": 2024
+},
+{
+"id": 38690,
+"name": "Galaxy A35 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a35-2024",
+"year": 2024
+},
+{
+"id": 38698,
+"name": "Galaxy A55 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a55-2024",
+"year": 2024
+},
+{
+"id": 38704,
+"name": "Galaxy C55 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-c55-2024",
+"year": 2024
+},
+{
+"id": 38628,
+"name": "Galaxy F05",
+"cat": "smartphones",
+"slug": "galaxy-f05",
+"year": 2024
+},
+{
+"id": 38705,
+"name": "Galaxy F05 2024",
+"cat": "smartphones",
+"slug": "galaxy-f05-2024",
+"year": 2024
+},
+{
+"id": 38706,
+"name": "Galaxy F15 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-f15-2024",
+"year": 2024
+},
+{
+"id": 38570,
+"name": "Galaxy A15 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a15-2024",
+"year": 2023
+},
+{
+"id": 38462,
+"name": "Galaxy A05s",
+"cat": "smartphones",
+"slug": "galaxy-a05s",
+"year": 2023
+},
+{
+"id": 38465,
+"name": "Galaxy A14",
+"cat": "smartphones",
+"slug": "galaxy-a14",
+"year": 2023
+},
+{
+"id": 38463,
+"name": "Galaxy A14 4G",
+"cat": "smartphones",
+"slug": "galaxy-a14-4g",
+"year": 2023
+},
+{
+"id": 38481,
+"name": "Galaxy A15",
+"cat": "smartphones",
+"slug": "galaxy-a15",
+"year": 2023
+},
+{
+"id": 38479,
+"name": "Galaxy A15 4G",
+"cat": "smartphones",
+"slug": "galaxy-a15-4g",
+"year": 2023
+},
+{
+"id": 38483,
+"name": "Galaxy A24",
+"cat": "smartphones",
+"slug": "galaxy-a24",
+"year": 2023
+},
+{
+"id": 38482,
+"name": "Galaxy A24 4G",
+"cat": "smartphones",
+"slug": "galaxy-a24-4g",
+"year": 2023
+},
+{
+"id": 38485,
+"name": "Galaxy A25",
+"cat": "smartphones",
+"slug": "galaxy-a25",
+"year": 2023
+},
+{
+"id": 38487,
+"name": "Galaxy A34",
+"cat": "smartphones",
+"slug": "galaxy-a34",
+"year": 2023
+},
+{
+"id": 38496,
+"name": "Galaxy A54",
+"cat": "smartphones",
+"slug": "galaxy-a54",
+"year": 2023
+},
+{
+"id": 38507,
+"name": "Galaxy F04",
+"cat": "smartphones",
+"slug": "galaxy-f04",
+"year": 2023
+},
+{
+"id": 38509,
+"name": "Galaxy F14",
+"cat": "smartphones",
+"slug": "galaxy-f14",
+"year": 2023
+},
+{
+"id": 38512,
+"name": "Galaxy F34",
+"cat": "smartphones",
+"slug": "galaxy-f34",
+"year": 2023
+},
+{
+"id": 38513,
+"name": "Galaxy F54",
+"cat": "smartphones",
+"slug": "galaxy-f54",
+"year": 2023
+},
+{
+"id": 38515,
+"name": "Galaxy M14",
+"cat": "smartphones",
+"slug": "galaxy-m14",
+"year": 2023
+},
+{
+"id": 38520,
+"name": "Galaxy M34",
+"cat": "smartphones",
+"slug": "galaxy-m34",
+"year": 2023
+},
+{
+"id": 38522,
+"name": "Galaxy M54",
+"cat": "smartphones",
+"slug": "galaxy-m54",
+"year": 2023
+},
+{
+"id": 38525,
+"name": "Galaxy S23",
+"cat": "smartphones",
+"slug": "galaxy-s23",
+"year": 2023
+},
+{
+"id": 38526,
+"name": "Galaxy S23 FE",
+"cat": "smartphones",
+"slug": "galaxy-s23-fe",
+"year": 2023
+},
+{
+"id": 38527,
+"name": "Galaxy S23+",
+"cat": "smartphones",
+"slug": "galaxy-s23-plus",
+"year": 2023
+},
+{
+"id": 38528,
+"name": "Galaxy S23 Ultra",
+"cat": "smartphones",
+"slug": "galaxy-s23-ultra",
+"year": 2023
+},
+{
+"id": 38556,
+"name": "Galaxy Z Flip 5",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-5",
+"year": 2023
+},
+{
+"id": 38557,
+"name": "Galaxy Z Flip5",
+"cat": "smartphones",
+"slug": "galaxy-z-flip5",
+"year": 2023
+},
+{
+"id": 38558,
+"name": "Galaxy Z Fold 5",
+"cat": "smartphones",
+"slug": "galaxy-z-fold-5",
+"year": 2023
+},
+{
+"id": 38559,
+"name": "Galaxy Z Fold5",
+"cat": "smartphones",
+"slug": "galaxy-z-fold5",
+"year": 2023
+},
+{
+"id": 38560,
+"name": "Galaxy A05 2023",
+"cat": "smartphones",
+"slug": "galaxy-a05-2023",
+"year": 2023
+},
+{
+"id": 38563,
+"name": "Galaxy A05s 2023",
+"cat": "smartphones",
+"slug": "galaxy-a05s-2023",
+"year": 2023
+},
+{
+"id": 38466,
+"name": "Galaxy A14 4G 2023",
+"cat": "smartphones",
+"slug": "galaxy-a14-4g-2023",
+"year": 2023
+},
+{
+"id": 38471,
+"name": "Galaxy A14 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-a14-2023",
+"year": 2023
+},
+{
+"id": 38569,
+"name": "Galaxy A15 4G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a15-4g-2024",
+"year": 2023
+},
+{
+"id": 38461,
+"name": "Galaxy A05",
+"cat": "smartphones",
+"slug": "galaxy-a05",
+"year": 2023
+},
+{
+"id": 38573,
+"name": "Galaxy A24 4G 2023",
+"cat": "smartphones",
+"slug": "galaxy-a24-4g-2023",
+"year": 2023
+},
+{
+"id": 38578,
+"name": "Galaxy A25 5G 2024",
+"cat": "smartphones",
+"slug": "galaxy-a25-2024",
+"year": 2023
+},
+{
+"id": 38488,
+"name": "Galaxy A34 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-a34-2023",
+"year": 2023
+},
+{
+"id": 38497,
+"name": "Galaxy A54 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-a54-2023",
+"year": 2023
+},
+{
+"id": 38506,
+"name": "Galaxy F04 2022",
+"cat": "smartphones",
+"slug": "galaxy-f04-2022",
+"year": 2023
+},
+{
+"id": 38510,
+"name": "Galaxy F14 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-f14-2023",
+"year": 2023
+},
+{
+"id": 38581,
+"name": "Galaxy F34 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-f34-2023",
+"year": 2023
+},
+{
+"id": 38582,
+"name": "Galaxy Z Flip 5 5G Maison Margiela Edition",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-5-maison-margiela-edition",
+"year": 2023
+},
+{
+"id": 38585,
+"name": "Galaxy Z Flip 5 5G Retro Limited Edition",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-5-retro-limited-edition",
+"year": 2023
+},
+{
+"id": 38588,
+"name": "Galaxy Z Flip 5 5G Maison Margiela Limited Edition",
+"cat": "smartphones",
+"slug": "galaxy-z-flip-5-maison-margiela-limited-edition",
+"year": 2023
+},
+{
+"id": 38596,
+"name": "Galaxy Z Fold5 5G Thom Browne Edition",
+"cat": "smartphones",
+"slug": "galaxy-z-fold5-thom-browne-edition",
+"year": 2023
+},
+{
+"id": 38516,
+"name": "Galaxy M14 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-m14-2023",
+"year": 2023
+},
+{
+"id": 38606,
+"name": "Galaxy M34 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-m34-2023",
+"year": 2023
+},
+{
+"id": 38523,
+"name": "Galaxy M54 5G 2023",
+"cat": "smartphones",
+"slug": "galaxy-m54-2023",
+"year": 2023
+},
+{
+"id": 38609,
+"name": "Galaxy S23 FE 5G CN HK TW",
+"cat": "smartphones",
+"slug": "galaxy-s23-fe-cn-hk-tw",
+"year": 2023
+},
+{
+"id": 46602,
+"name": "Galaxy Tab A9",
+"cat": "tablets",
+"slug": "galaxy-tab-a9",
+"year": 2023
+},
+{
+"id": 46601,
+"name": "Galaxy Tab A9+",
+"cat": "tablets",
+"slug": "galaxy-tab-a9-plus",
+"year": 2023
+},
+{
+"id": 46607,
+"name": "Galaxy Tab S9",
+"cat": "tablets",
+"slug": "galaxy-tab-s9",
+"year": 2023
+},
+{
+"id": 46604,
+"name": "Galaxy Tab S9 FE",
+"cat": "tablets",
+"slug": "galaxy-tab-s9-fe",
+"year": 2023
+},
+{
+"id": 46603,
+"name": "Galaxy Tab S9 FE+",
+"cat": "tablets",
+"slug": "galaxy-tab-s9-fe-plus",
+"year": 2023
+},
+{
+"id": 46605,
+"name": "Galaxy Tab S9+",
+"cat": "tablets",
+"slug": "galaxy-tab-s9-plus",
+"year": 2023
+},
+{
+"id": 46606,
+"name": "Galaxy Tab S9 Ultra",
+"cat": "tablets",
+"slug": "galaxy-tab-s9-ultra",
+"year": 2023
+},
+{
+"id": 46608,
+"name": "Galaxy Z Fold5",
+"cat": "tablets",
+"slug": "galaxy-z-fold5",
+"year": 2023
+},
+{
+"id": 47163,
+"name": "Galaxy Watch6",
+"cat": "watches",
+"slug": "galaxy-watch6",
+"year": 2023
+},
+{
+"id": 47162,
+"name": "Galaxy Watch6 Classic",
+"cat": "watches",
+"slug": "galaxy-watch6-classic",
+"year": 2023
+}
+]
