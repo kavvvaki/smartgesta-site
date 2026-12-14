@@ -134,3 +134,6 @@
   Дальше: Samsung M/F/A (слаги IN/AE не находятся — разобрать страницы), Google Store (render_gallery.py находит цвета Jade/Porcelain/Obsidian…),
   Motorola, Xiaomi, OnePlus, HONOR, vivo, OPPO, realme, Nothing, Huawei. Каждой партии — контактный лист и ручная проверка.
 Этап 2 — планшеты. Этап 3 — часы. Этап 4 — ноутбуки/ПК/комплектующие. Этап 5 — машины и далее по списку media/brand_sites.json.
+- 14.12 02:15 UTC: v8.7 — Samsung India (A/M/F по страницам цветов) +5 моделей, дубли кадров убираются (press_pack sigs), 45 моделей с офиц. фото.
+  Google Store: render_gallery даёт смесь товаров (бадсы, часы, другие Pixel) — НЕ публиковать; нужен отбор по URL/товару. Kaggle: конфликт diffusers dev ↔ transformers<5 → поставлен diffusers>=0.36, перезапуск.
+  Дубли моделей: слиты 970 (телефоны/планшеты/часы), 89 пар 4G/5G разлиты обратно. Бэкап БД: /home/claude/atlas_after_dedupe2.dump (только в этом чате).
