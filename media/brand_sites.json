@@ -1,0 +1,3026 @@
+[
+{
+"cat": "Смартфоны",
+"brand": "Samsung",
+"site": "https://www.samsung.com",
+"press": "https://news.samsung.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Смартфоны",
+"brand": "Apple",
+"site": "https://www.apple.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новости по всем продуктам"
+},
+{
+"cat": "Смартфоны",
+"brand": "Xiaomi",
+"site": "https://www.mi.com",
+"press": "https://www.mi.com/global/discover/newsroom",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Смартфоны",
+"brand": "Huawei",
+"site": "https://consumer.huawei.com",
+"press": "https://consumer.huawei.com/en/press/",
+"status": "Официальный сайт найден",
+"note": "Потребительский пресс-центр"
+},
+{
+"cat": "Смартфоны",
+"brand": "OPPO",
+"site": "https://www.oppo.com",
+"press": "https://www.oppo.com/en/newsroom/",
+"status": "Официальный сайт найден",
+"note": "Новости на глобальном сайте"
+},
+{
+"cat": "Смартфоны",
+"brand": "vivo",
+"site": "https://www.vivo.com",
+"press": "https://www.vivo.com/en/about-vivo/news",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Смартфоны",
+"brand": "HONOR",
+"site": "https://www.honor.com",
+"press": "https://www.honor.com/global/news/",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Смартфоны",
+"brand": "Motorola",
+"site": "https://www.motorola.com",
+"press": "https://www.motorolanews.com",
+"status": "Официальный сайт найден",
+"note": "Официальный новостной сайт"
+},
+{
+"cat": "Смартфоны",
+"brand": "Nokia (HMD Global)",
+"site": "https://www.hmd.com",
+"press": "https://www.hmd.com/en_int/newsroom",
+"status": "Официальный сайт найден",
+"note": "HMD владеет брендом Nokia"
+},
+{
+"cat": "Смартфоны",
+"brand": "Sony",
+"site": "https://www.sony.com",
+"press": "https://www.sony.eu/presscentre",
+"status": "Официальный сайт найден",
+"note": "Региональные пресс-центры"
+},
+{
+"cat": "Смартфоны",
+"brand": "OnePlus",
+"site": "https://www.oneplus.com",
+"press": "https://www.oneplus.com/global/news",
+"status": "Официальный сайт найден",
+"note": "Новости на глобальном сайте"
+},
+{
+"cat": "Смартфоны",
+"brand": "Google",
+"site": "https://store.google.com",
+"press": "https://blog.google/products/pixel/",
+"status": "Официальный сайт найден",
+"note": "Анонсы Pixel в блоге Google"
+},
+{
+"cat": "Смартфоны",
+"brand": "realme",
+"site": "https://www.realme.com",
+"press": "https://www.realme.com/global/news",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Смартфоны",
+"brand": "ZTE",
+"site": "https://www.zte.com.cn",
+"press": "https://www.zte.com.cn/global/about/news.html",
+"status": "Официальный сайт найден",
+"note": "Новости на глобальном сайте"
+},
+{
+"cat": "Смартфоны",
+"brand": "TCL",
+"site": "https://www.tcl.com",
+"press": "https://www.tcl.com/global/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости мобильного подразделения"
+},
+{
+"cat": "Смартфоны",
+"brand": "Infinix",
+"site": "https://www.infinixmobility.com",
+"press": "https://www.infinixmobility.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Смартфоны",
+"brand": "Tecno",
+"site": "https://www.tecno-mobile.com",
+"press": "https://www.tecno-mobile.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Смартфоны",
+"brand": "itel",
+"site": "https://www.itel-life.com",
+"press": "https://www.itel-life.com/press-room",
+"status": "Официальный сайт найден",
+"note": "Официальный пресс-портал"
+},
+{
+"cat": "Смартфоны",
+"brand": "POCO",
+"site": "https://www.po.co",
+"press": "https://www.po.co/global/news",
+"status": "Официальный сайт найден",
+"note": "Суббренд Xiaomi"
+},
+{
+"cat": "Смартфоны",
+"brand": "Redmi",
+"site": "https://www.mi.com",
+"press": "https://www.mi.com/global/discover/newsroom",
+"status": "Официальный сайт найден",
+"note": "Суббренд Xiaomi"
+},
+{
+"cat": "Смартфоны",
+"brand": "iQOO",
+"site": "https://www.iqoo.com",
+"press": "https://www.iqoo.com/global/news",
+"status": "Официальный сайт найден",
+"note": "Суббренд vivo"
+},
+{
+"cat": "Смартфоны",
+"brand": "Nubia",
+"site": "https://www.nubia.com",
+"press": "https://intl.nubia.com/news",
+"status": "Официальный сайт найден",
+"note": "Международный новостной раздел"
+},
+{
+"cat": "Смартфоны",
+"brand": "REDMAGIC",
+"site": "https://www.redmagic.tech",
+"press": "https://www.redmagic.tech/news",
+"status": "Официальный сайт найден",
+"note": "Игровой суббренд Nubia"
+},
+{
+"cat": "Смартфоны",
+"brand": "Blackview",
+"site": "https://www.blackview.hk",
+"press": "https://www.blackview.hk/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Смартфоны",
+"brand": "Ulefone",
+"site": "https://www.ulefone.com",
+"press": "https://www.ulefone.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Официальный пресс-центр"
+},
+{
+"cat": "Смартфоны",
+"brand": "DOOGEE",
+"site": "https://www.doogee.com",
+"press": "https://www.doogee.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Смартфоны",
+"brand": "Umidigi",
+"site": "https://www.umidigi.com",
+"press": "https://www.umidigi.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Смартфоны",
+"brand": "Unihertz",
+"site": "https://www.unihertz.com",
+"press": "https://www.unihertz.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости и обновления"
+},
+{
+"cat": "Смартфоны",
+"brand": "Fairphone",
+"site": "https://www.fairphone.com",
+"press": "https://www.fairphone.com/en/news/",
+"status": "Официальный сайт найден",
+"note": "Блог и пресс-релизы"
+},
+{
+"cat": "Смартфоны",
+"brand": "Sonim",
+"site": "https://www.sonimtech.com",
+"press": "https://www.sonimtech.com/news",
+"status": "Официальный сайт найден",
+"note": "Защищённые устройства"
+},
+{
+"cat": "Смартфоны",
+"brand": "Sharp",
+"site": "https://global.sharp",
+"press": "https://corporate.jp.sharp/news/",
+"status": "Официальный сайт найден",
+"note": "Новости на японском/глобальном"
+},
+{
+"cat": "Смартфоны",
+"brand": "Kyocera",
+"site": "https://www.kyocera.co.jp",
+"press": "https://www.kyocera.co.jp/news/",
+"status": "Официальный сайт найден",
+"note": "Японский производитель"
+},
+{
+"cat": "Смартфоны",
+"brand": "FCNT",
+"site": "https://www.fcnt.com",
+"press": "https://www.fcnt.com/press/",
+"status": "Официальный сайт найден",
+"note": "Японский производитель"
+},
+{
+"cat": "Смартфоны",
+"brand": "HTC",
+"site": "https://www.htc.com",
+"press": "https://www.htc.com/news/",
+"status": "Официальный сайт найден",
+"note": "Новости и инвесторам"
+},
+{
+"cat": "Смартфоны",
+"brand": "Meizu",
+"site": "https://www.meizu.com",
+"press": "https://www.meizu.com/en/news",
+"status": "Официальный сайт найден",
+"note": "Официальный сайт"
+},
+{
+"cat": "Смартфоны",
+"brand": "Wiko",
+"site": "https://www.wiko.com",
+"press": "https://www.wiko.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Смартфоны",
+"brand": "Alcatel",
+"site": "https://www.alcatel-mobile.com",
+"press": "https://www.alcatel-mobile.com/news",
+"status": "Официальный сайт найден",
+"note": "Региональные версии"
+},
+{
+"cat": "Смартфоны",
+"brand": "Archos",
+"site": "https://www.archos.com",
+"press": "https://www.archos.com/news",
+"status": "Официальный сайт найден",
+"note": "Французский бренд"
+},
+{
+"cat": "Смартфоны",
+"brand": "Lava",
+"site": "https://www.lavamobiles.com",
+"press": "https://www.lavamobiles.com/news",
+"status": "Официальный сайт найден",
+"note": "Индийский бренд"
+},
+{
+"cat": "Смартфоны",
+"brand": "Micromax",
+"site": "https://www.micromaxinfo.com",
+"press": "https://www.micromaxinfo.com/news",
+"status": "Официальный сайт найден",
+"note": "Индийский бренд"
+},
+{
+"cat": "Смартфоны",
+"brand": "BLU",
+"site": "https://www.bluproducts.com",
+"press": "https://www.bluproducts.com/news",
+"status": "Официальный сайт найден",
+"note": "Американский бренд"
+},
+{
+"cat": "Смартфоны",
+"brand": "Vertu",
+"site": "https://www.vertu.com",
+"press": "https://www.vertu.com/news",
+"status": "Официальный сайт найден",
+"note": "Люксовый бренд"
+},
+{
+"cat": "Смартфоны",
+"brand": "Jolla",
+"site": "https://www.jolla.com",
+"press": "https://www.jolla.com/news",
+"status": "Официальный сайт найден",
+"note": "Финский разработчик Sailfish OS"
+},
+{
+"cat": "Смартфоны",
+"brand": "Purism",
+"site": "https://puri.sm",
+"press": "https://puri.sm/press/",
+"status": "Официальный сайт найден",
+"note": "Linux-смартфоны"
+},
+{
+"cat": "Смартфоны",
+"brand": "Pine64",
+"site": "https://www.pine64.org",
+"press": "https://www.pine64.org/news/",
+"status": "Официальный сайт найден",
+"note": "Новости сообщества"
+},
+{
+"cat": "Смартфоны",
+"brand": "Volla",
+"site": "https://www.volla.online",
+"press": "https://www.volla.online/blog/",
+"status": "Официальный сайт найден",
+"note": "Немецкий бренд"
+},
+{
+"cat": "Смартфоны",
+"brand": "Caterpillar (CAT)",
+"site": "https://www.catphones.com",
+"press": "https://www.catphones.com/news/",
+"status": "Официальный сайт найден",
+"note": "Защищённые телефоны"
+},
+{
+"cat": "Смартфоны",
+"brand": "Energizer",
+"site": "https://www.energizeyourdevice.com",
+"press": "https://www.energizeyourdevice.com/press/",
+"status": "Официальный сайт найден",
+"note": "Мобильное подразделение"
+},
+{
+"cat": "Смартфоны",
+"brand": "Thuraya",
+"site": "https://www.thuraya.com",
+"press": "https://www.thuraya.com/news",
+"status": "Официальный сайт найден",
+"note": "Спутниковая связь"
+},
+{
+"cat": "Смартфоны",
+"brand": "ZNEN",
+"site": "https://www.znen.com",
+"press": "https://www.znen.com/news",
+"status": "Официальный сайт найден",
+"note": "Zhongneng Vehicle Group (основной профиль — мототехника)"
+},
+{
+"cat": "Смартфоны",
+"brand": "Chite",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальная китайская OEM/ODM-марка без глобального сайта"
+},
+{
+"cat": "Смартфоны",
+"brand": "Fengyuan",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальная китайская OEM/ODM-марка без глобального сайта"
+},
+{
+"cat": "Смартфоны",
+"brand": "Eglmotor",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Экспортная торговая марка (Taizhou), каталоги на B2B-площадках"
+},
+{
+"cat": "Смартфоны",
+"brand": "Horwin",
+"site": "https://www.horwin.eu",
+"press": "https://www.horwin.eu/news/",
+"status": "Официальный сайт найден",
+"note": "Европейский сайт"
+},
+{
+"cat": "Смартфоны",
+"brand": "Taotao",
+"site": "https://www.taotaomotor.com",
+"press": "https://www.taotaomotor.com/news",
+"status": "Официальный сайт найден",
+"note": "Tao Motor (мототехника, ATV, электроскутеры)"
+},
+{
+"cat": "Смартфоны",
+"brand": "JNEN",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Вероятная опечатка от ZNEN (https://www.znen.com)"
+},
+{
+"cat": "Планшеты",
+"brand": "Apple",
+"site": "https://www.apple.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новости по всем продуктам"
+},
+{
+"cat": "Планшеты",
+"brand": "Samsung",
+"site": "https://www.samsung.com",
+"press": "https://news.samsung.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Планшеты",
+"brand": "Huawei",
+"site": "https://consumer.huawei.com",
+"press": "https://consumer.huawei.com/en/press/",
+"status": "Официальный сайт найден",
+"note": "Потребительский пресс-центр"
+},
+{
+"cat": "Планшеты",
+"brand": "Lenovo",
+"site": "https://www.lenovo.com",
+"press": "https://news.lenovo.com",
+"status": "Официальный сайт найден",
+"note": "StoryHub"
+},
+{
+"cat": "Планшеты",
+"brand": "Xiaomi",
+"site": "https://www.mi.com",
+"press": "https://www.mi.com/global/discover/newsroom",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Планшеты",
+"brand": "DOOGEE",
+"site": "https://www.doogee.com",
+"press": "https://www.doogee.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Планшеты",
+"brand": "Amazon",
+"site": "https://www.amazon.com",
+"press": "https://www.aboutamazon.com/news/devices",
+"status": "Официальный сайт найден",
+"note": "Новости устройств"
+},
+{
+"cat": "Планшеты",
+"brand": "Blackview",
+"site": "https://www.blackview.hk",
+"press": "https://www.blackview.hk/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Планшеты",
+"brand": "vivo",
+"site": "https://www.vivo.com",
+"press": "https://www.vivo.com/en/about-vivo/news",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Планшеты",
+"brand": "OPPO",
+"site": "https://www.oppo.com",
+"press": "https://www.oppo.com/en/newsroom/",
+"status": "Официальный сайт найден",
+"note": "Новости на глобальном сайте"
+},
+{
+"cat": "Планшеты",
+"brand": "Coolpad",
+"site": "https://www.coolpad.com",
+"press": "https://www.coolpad.com/news",
+"status": "Официальный сайт найден",
+"note": "Официальный сайт"
+},
+{
+"cat": "Планшеты",
+"brand": "TCL",
+"site": "https://www.tcl.com",
+"press": "https://www.tcl.com/global/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости подразделения"
+},
+{
+"cat": "Планшеты",
+"brand": "Microsoft",
+"site": "https://www.microsoft.com",
+"press": "https://news.microsoft.com",
+"status": "Официальный сайт найден",
+"note": "Новости Surface"
+},
+{
+"cat": "Планшеты",
+"brand": "Kobo",
+"site": "https://www.kobo.com",
+"press": "https://www.kobo.com/news",
+"status": "Официальный сайт найден",
+"note": "Электронные читалки"
+},
+{
+"cat": "Планшеты",
+"brand": "Tecno",
+"site": "https://www.tecno-mobile.com",
+"press": "https://www.tecno-mobile.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Планшеты",
+"brand": "realme",
+"site": "https://www.realme.com",
+"press": "https://www.realme.com/global/news",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Планшеты",
+"brand": "HTC",
+"site": "https://www.htc.com",
+"press": "https://www.htc.com/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Планшеты",
+"brand": "Motorola",
+"site": "https://www.motorola.com",
+"press": "https://www.motorolanews.com",
+"status": "Официальный сайт найден",
+"note": "Официальный новостной сайт"
+},
+{
+"cat": "Планшеты",
+"brand": "OnePlus",
+"site": "https://www.oneplus.com",
+"press": "https://www.oneplus.com/global/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Планшеты",
+"brand": "Ulefone",
+"site": "https://www.ulefone.com",
+"press": "https://www.ulefone.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Планшеты",
+"brand": "Infinix",
+"site": "https://www.infinixmobility.com",
+"press": "https://www.infinixmobility.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Планшеты",
+"brand": "BLU",
+"site": "https://www.bluproducts.com",
+"press": "https://www.bluproducts.com/news",
+"status": "Официальный сайт найден",
+"note": "Американский бренд"
+},
+{
+"cat": "Планшеты",
+"brand": "ZTE",
+"site": "https://www.zte.com.cn",
+"press": "https://www.zte.com.cn/global/about/news.html",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Планшеты",
+"brand": "Google",
+"site": "https://store.google.com",
+"press": "https://blog.google/products/pixel/",
+"status": "Официальный сайт найден",
+"note": "Анонсы Pixel"
+},
+{
+"cat": "Планшеты",
+"brand": "Nokia (HMD)",
+"site": "https://www.hmd.com",
+"press": "https://www.hmd.com/en_int/newsroom",
+"status": "Официальный сайт найден",
+"note": "HMD Global"
+},
+{
+"cat": "Планшеты",
+"brand": "Alcatel",
+"site": "https://www.alcatel-mobile.com",
+"press": "https://www.alcatel-mobile.com/news",
+"status": "Официальный сайт найден",
+"note": "Региональные версии"
+},
+{
+"cat": "Планшеты",
+"brand": "Allview",
+"site": "https://www.allview.ro",
+"press": "https://www.allview.ro/news",
+"status": "Официальный сайт найден",
+"note": "Румынский бренд"
+},
+{
+"cat": "Планшеты",
+"brand": "HMD Global",
+"site": "https://www.hmd.com",
+"press": "https://www.hmd.com/en_int/newsroom",
+"status": "Официальный сайт найден",
+"note": "Финский производитель"
+},
+{
+"cat": "Планшеты",
+"brand": "Kyocera",
+"site": "https://www.kyocera.co.jp",
+"press": "https://www.kyocera.co.jp/news/",
+"status": "Официальный сайт найден",
+"note": "Японский производитель"
+},
+{
+"cat": "Планшеты",
+"brand": "Lava",
+"site": "https://www.lavamobiles.com",
+"press": "https://www.lavamobiles.com/news",
+"status": "Официальный сайт найден",
+"note": "Индийский бренд"
+},
+{
+"cat": "Планшеты",
+"brand": "LG Electronics",
+"site": "https://www.lg.com",
+"press": "https://www.lgnewsroom.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Планшеты",
+"brand": "NEC",
+"site": "https://www.nec.com",
+"press": "https://www.nec.com/en/press/",
+"status": "Официальный сайт найден",
+"note": "Корпоративный пресс-центр"
+},
+{
+"cat": "Планшеты",
+"brand": "Panasonic",
+"site": "https://www.panasonic.com",
+"press": "https://news.panasonic.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Планшеты",
+"brand": "Pine64",
+"site": "https://www.pine64.org",
+"press": "https://www.pine64.org/news/",
+"status": "Официальный сайт найден",
+"note": "Новости сообщества"
+},
+{
+"cat": "Планшеты",
+"brand": "Yezz",
+"site": "https://www.myyezz.com",
+"press": "—",
+"status": "Официальный сайт найден",
+"note": "Официальный сайт ограничен"
+},
+{
+"cat": "Умные часы",
+"brand": "Apple",
+"site": "https://www.apple.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новости по всем продуктам"
+},
+{
+"cat": "Умные часы",
+"brand": "Samsung",
+"site": "https://www.samsung.com",
+"press": "https://news.samsung.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Умные часы",
+"brand": "Fitbit",
+"site": "https://www.fitbit.com",
+"press": "https://www.fitbit.com/global/us/technology/press",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Умные часы",
+"brand": "Huawei",
+"site": "https://consumer.huawei.com",
+"press": "https://consumer.huawei.com/en/press/",
+"status": "Официальный сайт найден",
+"note": "Потребительский пресс-центр"
+},
+{
+"cat": "Умные часы",
+"brand": "OPPO",
+"site": "https://www.oppo.com",
+"press": "https://www.oppo.com/en/newsroom/",
+"status": "Официальный сайт найден",
+"note": "Новости на глобальном сайте"
+},
+{
+"cat": "Умные часы",
+"brand": "Garmin",
+"site": "https://www.garmin.com",
+"press": "https://www.garmin.com/en-US/newsroom/",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Умные часы",
+"brand": "HONOR",
+"site": "https://www.honor.com",
+"press": "https://www.honor.com/global/news/",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Умные часы",
+"brand": "Google",
+"site": "https://store.google.com",
+"press": "https://blog.google/products/wear-os/",
+"status": "Официальный сайт найден",
+"note": "Анонсы Wear OS"
+},
+{
+"cat": "Умные часы",
+"brand": "OnePlus",
+"site": "https://www.oneplus.com",
+"press": "https://www.oneplus.com/global/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Умные часы",
+"brand": "Xiaomi",
+"site": "https://www.mi.com",
+"press": "https://www.mi.com/global/discover/newsroom",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Умные часы",
+"brand": "Mobvoi",
+"site": "https://www.mobvoi.com",
+"press": "https://www.mobvoi.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Умные часы",
+"brand": "vivo",
+"site": "https://www.vivo.com",
+"press": "https://www.vivo.com/en/about-vivo/news",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Умные часы",
+"brand": "Skagen Designs",
+"site": "https://www.skagen.com",
+"press": "—",
+"status": "Официальный сайт найден",
+"note": "Сайт бренда ограничен"
+},
+{
+"cat": "Умные часы",
+"brand": "Fossil",
+"site": "https://www.fossil.com",
+"press": "https://www.fossil.com/en-us/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Умные часы",
+"brand": "Meizu",
+"site": "https://www.meizu.com",
+"press": "https://www.meizu.com/en/news",
+"status": "Официальный сайт найден",
+"note": "Официальный сайт"
+},
+{
+"cat": "Умные часы",
+"brand": "Montblanc",
+"site": "https://www.montblanc.com",
+"press": "https://www.montblanc.com/en-us/discover/news.html",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Умные часы",
+"brand": "Motorola",
+"site": "https://www.motorola.com",
+"press": "https://www.motorolanews.com",
+"status": "Официальный сайт найден",
+"note": "Официальный новостной сайт"
+},
+{
+"cat": "Умные часы",
+"brand": "Suunto",
+"site": "https://www.suunto.com",
+"press": "https://www.suunto.com/en-us/News/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Умные часы",
+"brand": "ZTE",
+"site": "https://www.zte.com.cn",
+"press": "https://www.zte.com.cn/global/about/news.html",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Apple (AirPods)",
+"site": "https://www.apple.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новости по всем продуктам"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Samsung (Galaxy Buds)",
+"site": "https://www.samsung.com",
+"press": "https://news.samsung.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Sony",
+"site": "https://www.sony.com",
+"press": "https://www.sony.eu/presscentre",
+"status": "Официальный сайт найден",
+"note": "Региональные пресс-центры"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Bose",
+"site": "https://www.bose.com",
+"press": "https://www.bose.com/en_us/about_bose/press_room.html",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "JBL",
+"site": "https://www.jbl.com",
+"press": "https://news.jbl.com",
+"status": "Официальный сайт найден",
+"note": "Новости бренда"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Sennheiser",
+"site": "https://www.sennheiser.com",
+"press": "https://www.sennheiser.com/en-us/press",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Audio-Technica",
+"site": "https://www.audio-technica.com",
+"press": "https://www.audio-technica.com/en-us/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Beats",
+"site": "https://www.beatsbydre.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Apple"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Jabra",
+"site": "https://www.jabra.com",
+"press": "https://www.jabra.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Наушники и аксессуары",
+"brand": "Anker (Soundcore)",
+"site": "https://www.anker.com",
+"press": "https://www.anker.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Lenovo",
+"site": "https://www.lenovo.com",
+"press": "https://news.lenovo.com",
+"status": "Официальный сайт найден",
+"note": "StoryHub"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "HP",
+"site": "https://www.hp.com",
+"press": "https://www.hp.com/us-en/newsroom.html",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "VAIO",
+"site": "https://www.vaio.com",
+"press": "https://www.vaio.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "ASUS",
+"site": "https://www.asus.com",
+"press": "https://press.asus.com",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Dell",
+"site": "https://www.dell.com",
+"press": "https://www.dell.com/en-us/dt/corporate/newsroom.htm",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Acer",
+"site": "https://www.acer.com",
+"press": "https://news.acer.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "MSI",
+"site": "https://www.msi.com",
+"press": "https://www.msi.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Apple",
+"site": "https://www.apple.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Microsoft (Surface)",
+"site": "https://www.microsoft.com",
+"press": "https://news.microsoft.com",
+"status": "Официальный сайт найден",
+"note": "Новости Surface"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "System76",
+"site": "https://system76.com",
+"press": "https://system76.com/blog",
+"status": "Официальный сайт найден",
+"note": "Блог"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Huawei",
+"site": "https://consumer.huawei.com",
+"press": "https://consumer.huawei.com/en/press/",
+"status": "Официальный сайт найден",
+"note": "Потребительский пресс-центр"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Infinix",
+"site": "https://www.infinixmobility.com",
+"press": "https://www.infinixmobility.com/news",
+"status": "Официальный сайт найден",
+"note": "Глобальные новости"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Gigabyte",
+"site": "https://www.gigabyte.com",
+"press": "https://www.gigabyte.com/Press/News",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Samsung",
+"site": "https://www.samsung.com",
+"press": "https://news.samsung.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Alienware",
+"site": "https://www.alienware.com",
+"press": "https://www.dell.com/en-us/dt/corporate/newsroom.htm",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Dell"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Thomson",
+"site": "https://www.thomson.net",
+"press": "—",
+"status": "Официальный сайт найден",
+"note": "Сайт ограничен"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Chuwi",
+"site": "https://www.chuwi.com",
+"press": "https://www.chuwi.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Colorful",
+"site": "https://www.colorful.com",
+"press": "https://www.colorful.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Motorola",
+"site": "https://www.motorola.com",
+"press": "https://www.motorolanews.com",
+"status": "Официальный сайт найден",
+"note": "Официальный новостной сайт"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Framework Computer",
+"site": "https://frame.work",
+"press": "https://frame.work/blog",
+"status": "Официальный сайт найден",
+"note": "Блог"
+},
+{
+"cat": "Ноутбуки и ПК",
+"brand": "Panasonic",
+"site": "https://www.panasonic.com",
+"press": "https://news.panasonic.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Мониторы",
+"brand": "LG Electronics",
+"site": "https://www.lg.com",
+"press": "https://www.lgnewsroom.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Мониторы",
+"brand": "Acer",
+"site": "https://www.acer.com",
+"press": "https://news.acer.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Мониторы",
+"brand": "Samsung",
+"site": "https://www.samsung.com",
+"press": "https://news.samsung.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Мониторы",
+"brand": "ASUS",
+"site": "https://www.asus.com",
+"press": "https://press.asus.com",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Мониторы",
+"brand": "Dell",
+"site": "https://www.dell.com",
+"press": "https://www.dell.com/en-us/dt/corporate/newsroom.htm",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Мониторы",
+"brand": "ViewSonic",
+"site": "https://www.viewsonic.com",
+"press": "https://www.viewsonic.com/us/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "MSI",
+"site": "https://www.msi.com",
+"press": "https://www.msi.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "Lenovo",
+"site": "https://www.lenovo.com",
+"press": "https://news.lenovo.com",
+"status": "Официальный сайт найден",
+"note": "StoryHub"
+},
+{
+"cat": "Мониторы",
+"brand": "Sceptre",
+"site": "https://www.sceptre.com",
+"press": "https://www.sceptre.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "Gigabyte",
+"site": "https://www.gigabyte.com",
+"press": "https://www.gigabyte.com/Press/News",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Мониторы",
+"brand": "HP",
+"site": "https://www.hp.com",
+"press": "https://www.hp.com/us-en/newsroom.html",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Мониторы",
+"brand": "KOORUI",
+"site": "https://www.koorui.com",
+"press": "https://www.koorui.com/news",
+"status": "Официальный сайт найден",
+"note": "Дочерний бренд производителя матриц HKC"
+},
+{
+"cat": "Мониторы",
+"brand": "AOC",
+"site": "https://www.aoc.com",
+"press": "https://www.aoc.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "BenQ",
+"site": "https://www.benq.com",
+"press": "https://www.benq.com/en-us/news.html",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "Apple",
+"site": "https://www.apple.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "InnoView",
+"site": "https://www.innoviewofficial.com",
+"press": "—",
+"status": "Официальный сайт найден",
+"note": "Портативные мониторы (блог/магазин)"
+},
+{
+"cat": "Мониторы",
+"brand": "Lilliput",
+"site": "https://www.lilliput.com",
+"press": "https://www.lilliput.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "NEC",
+"site": "https://www.nec.com",
+"press": "https://www.nec.com/en/press/",
+"status": "Официальный сайт найден",
+"note": "Корпоративный пресс-центр"
+},
+{
+"cat": "Мониторы",
+"brand": "Planar Systems",
+"site": "https://www.planar.com",
+"press": "https://www.planar.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "Alienware",
+"site": "https://www.alienware.com",
+"press": "https://www.dell.com/en-us/dt/corporate/newsroom.htm",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Dell"
+},
+{
+"cat": "Мониторы",
+"brand": "Kensington",
+"site": "https://www.kensington.com",
+"press": "https://www.kensington.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "Pixio",
+"site": "https://www.pixiogaming.com",
+"press": "https://pixiogaming.com/blogs/news",
+"status": "Официальный сайт найден",
+"note": "Игровые мониторы"
+},
+{
+"cat": "Мониторы",
+"brand": "Sony",
+"site": "https://www.sony.com",
+"press": "https://www.sony.eu/presscentre",
+"status": "Официальный сайт найден",
+"note": "Региональные пресс-центры"
+},
+{
+"cat": "Мониторы",
+"brand": "AOpen",
+"site": "https://www.aopen.com",
+"press": "https://www.aopen.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "Elo Touch Solutions",
+"site": "https://www.elotouch.com",
+"press": "https://www.elotouch.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мониторы",
+"brand": "INNOCN",
+"site": "https://www.innocn.com",
+"press": "https://innocn.com/blogs/news",
+"status": "Официальный сайт найден",
+"note": "Бренд компании Century Joint Innovation"
+},
+{
+"cat": "Видеокарты",
+"brand": "NVIDIA",
+"site": "https://www.nvidia.com",
+"press": "https://nvidianews.nvidia.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Видеокарты",
+"brand": "AMD",
+"site": "https://www.amd.com",
+"press": "https://www.amd.com/en/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Видеокарты",
+"brand": "Intel",
+"site": "https://www.intel.com",
+"press": "https://newsroom.intel.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Видеокарты",
+"brand": "ASUS",
+"site": "https://www.asus.com",
+"press": "https://press.asus.com",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Видеокарты",
+"brand": "MSI",
+"site": "https://www.msi.com",
+"press": "https://www.msi.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Видеокарты",
+"brand": "Gigabyte",
+"site": "https://www.gigabyte.com",
+"press": "https://www.gigabyte.com/Press/News",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Видеокарты",
+"brand": "EVGA",
+"site": "https://www.evga.com",
+"press": "https://www.evga.com/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Видеокарты",
+"brand": "Sapphire",
+"site": "https://www.sapphiretech.com",
+"press": "https://www.sapphiretech.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Видеокарты",
+"brand": "PowerColor",
+"site": "https://www.powercolor.com",
+"press": "https://www.powercolor.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Видеокарты",
+"brand": "Zotac",
+"site": "https://www.zotac.com",
+"press": "https://www.zotac.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Процессоры",
+"brand": "Intel",
+"site": "https://www.intel.com",
+"press": "https://newsroom.intel.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Процессоры",
+"brand": "AMD",
+"site": "https://www.amd.com",
+"press": "https://www.amd.com/en/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Процессоры",
+"brand": "Loongson",
+"site": "https://www.loongson.cn",
+"press": "https://www.loongson.cn/news",
+"status": "Официальный сайт найден",
+"note": "Китайский производитель"
+},
+{
+"cat": "Процессоры",
+"brand": "Qualcomm",
+"site": "https://www.qualcomm.com",
+"press": "https://www.qualcomm.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Процессоры",
+"brand": "Ampere Computing",
+"site": "https://amperecomputing.com",
+"press": "https://amperecomputing.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Процессоры",
+"brand": "IBM",
+"site": "https://www.ibm.com",
+"press": "https://newsroom.ibm.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Процессоры",
+"brand": "Zhaoxin",
+"site": "https://www.zhaoxin.com",
+"press": "https://www.zhaoxin.com/news.aspx",
+"status": "Официальный сайт найден",
+"note": "Китайский разработчик x86-процессоров"
+},
+{
+"cat": "Процессоры",
+"brand": "Hygon",
+"site": "https://www.hygon.cn",
+"press": "https://www.hygon.cn/news",
+"status": "Официальный сайт найден",
+"note": "Китайский производитель серверных CPU/DCU"
+},
+{
+"cat": "Процессоры",
+"brand": "NVIDIA",
+"site": "https://www.nvidia.com",
+"press": "https://nvidianews.nvidia.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "MediaTek",
+"site": "https://www.mediatek.com",
+"press": "https://www.mediatek.com/press-room",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Qualcomm",
+"site": "https://www.qualcomm.com",
+"press": "https://www.qualcomm.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Apple",
+"site": "https://www.apple.com",
+"press": "https://www.apple.com/newsroom",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "UNISOC",
+"site": "https://www.unisoc.com",
+"press": "https://www.unisoc.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "HiSilicon",
+"site": "https://www.hisilicon.com",
+"press": "https://www.hisilicon.com/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Samsung",
+"site": "https://www.samsung.com",
+"press": "https://news.samsung.com",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной хаб"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Rockchip",
+"site": "https://www.rock-chips.com",
+"press": "https://www.rock-chips.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Huawei",
+"site": "https://consumer.huawei.com",
+"press": "https://consumer.huawei.com/en/press/",
+"status": "Официальный сайт найден",
+"note": "Потребительский пресс-центр"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Google",
+"site": "https://store.google.com",
+"press": "https://blog.google/products/pixel/",
+"status": "Официальный сайт найден",
+"note": "Анонсы Pixel"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Amlogic",
+"site": "https://www.amlogic.com",
+"press": "https://www.amlogic.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Arm",
+"site": "https://www.arm.com",
+"press": "https://www.arm.com/company/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "Xiaomi",
+"site": "https://www.mi.com",
+"press": "https://www.mi.com/global/discover/newsroom",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Мобильные чипы",
+"brand": "TSMC",
+"site": "https://www.tsmc.com",
+"press": "https://pr.tsmc.com",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "BMW",
+"site": "https://www.bmw.com",
+"press": "https://www.press.bmwgroup.com",
+"status": "Официальный сайт найден",
+"note": "PressClub"
+},
+{
+"cat": "Легковые авто",
+"brand": "Audi",
+"site": "https://www.audi.com",
+"press": "https://www.audi-mediacenter.com",
+"status": "Официальный сайт найден",
+"note": "Медиа-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "Ferrari",
+"site": "https://www.ferrari.com",
+"press": "https://www.ferrari.com/en-EN/corporate/press-releases",
+"status": "Официальный сайт найден",
+"note": "Пресс-релизы"
+},
+{
+"cat": "Легковые авто",
+"brand": "Toyota",
+"site": "https://global.toyota",
+"press": "https://global.toyota/en/newsroom/",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Легковые авто",
+"brand": "Volkswagen",
+"site": "https://www.volkswagen.com",
+"press": "https://www.volkswagen-newsroom.com",
+"status": "Официальный сайт найден",
+"note": "Newsroom"
+},
+{
+"cat": "Легковые авто",
+"brand": "Hyundai",
+"site": "https://www.hyundai.com",
+"press": "https://www.hyundainews.com",
+"status": "Официальный сайт найден",
+"note": "Newsroom"
+},
+{
+"cat": "Легковые авто",
+"brand": "McLaren",
+"site": "https://www.mclaren.com",
+"press": "https://www.mclaren.com/racing/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Mercedes-Benz",
+"site": "https://www.mercedes-benz.com",
+"press": "https://media.mercedes-benz.com",
+"status": "Официальный сайт найден",
+"note": "Медиа-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "Cadillac",
+"site": "https://www.cadillac.com",
+"press": "https://pressroom.gm.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит GM"
+},
+{
+"cat": "Легковые авто",
+"brand": "Kia",
+"site": "https://www.kia.com",
+"press": "https://www.kianewscenter.com",
+"status": "Официальный сайт найден",
+"note": "News Center"
+},
+{
+"cat": "Легковые авто",
+"brand": "Jeep",
+"site": "https://www.jeep.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Volvo",
+"site": "https://www.volvocars.com",
+"press": "https://www.media.volvocars.com",
+"status": "Официальный сайт найден",
+"note": "Медиа-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "Ford",
+"site": "https://www.ford.com",
+"press": "https://media.ford.com",
+"status": "Официальный сайт найден",
+"note": "Media Center"
+},
+{
+"cat": "Легковые авто",
+"brand": "Nissan",
+"site": "https://www.nissan-global.com",
+"press": "https://global.nissannews.com",
+"status": "Официальный сайт найден",
+"note": "Новостной раздел"
+},
+{
+"cat": "Легковые авто",
+"brand": "Aston Martin",
+"site": "https://www.astonmartin.com",
+"press": "https://www.astonmartin.com/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Chevrolet",
+"site": "https://www.chevrolet.com",
+"press": "https://pressroom.gm.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит GM"
+},
+{
+"cat": "Легковые авто",
+"brand": "Cupra",
+"site": "https://www.cupraofficial.com",
+"press": "https://www.cupraofficial.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Mazda",
+"site": "https://www.mazda.com",
+"press": "https://newsroom.mazda.com",
+"status": "Официальный сайт найден",
+"note": "Newsroom"
+},
+{
+"cat": "Легковые авто",
+"brand": "Proton",
+"site": "https://www.proton.com",
+"press": "https://www.proton.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Fiat",
+"site": "https://www.fiat.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Genesis",
+"site": "https://www.genesis.com",
+"press": "https://www.genesis.com/worldwide/en/newsroom.html",
+"status": "Официальный сайт найден",
+"note": "Newsroom"
+},
+{
+"cat": "Легковые авто",
+"brand": "Karma",
+"site": "https://www.karmaautomotive.com",
+"press": "https://www.karmaautomotive.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Maserati",
+"site": "https://www.maserati.com",
+"press": "https://www.maserati.com/corporate/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Polestar",
+"site": "https://www.polestar.com",
+"press": "https://www.polestar.com/global/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Vinfast",
+"site": "https://vinfastauto.com",
+"press": "https://vinfastauto.com/global/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Dongfeng",
+"site": "https://www.dongfeng-global.com",
+"press": "https://www.dongfeng-global.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Acura",
+"site": "https://www.acura.com",
+"press": "https://www.hondanews.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Honda"
+},
+{
+"cat": "Легковые авто",
+"brand": "Bugatti",
+"site": "https://www.bugatti.com",
+"press": "https://www.bugatti.com/media",
+"status": "Официальный сайт найден",
+"note": "Медиа"
+},
+{
+"cat": "Легковые авто",
+"brand": "Honda",
+"site": "https://global.honda",
+"press": "https://global.honda/newsroom/",
+"status": "Официальный сайт найден",
+"note": "Newsroom"
+},
+{
+"cat": "Легковые авто",
+"brand": "Lamborghini",
+"site": "https://www.lamborghini.com",
+"press": "https://www.lamborghini.com/en-en/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Lexus",
+"site": "https://www.lexus.com",
+"press": "https://pressroom.toyota.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Toyota"
+},
+{
+"cat": "Легковые авто",
+"brand": "Morgan",
+"site": "https://www.morgan-motor.com",
+"press": "https://www.morgan-motor.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Renault",
+"site": "https://www.renaultgroup.com",
+"press": "https://www.renaultgroup.com/en/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Subaru",
+"site": "https://www.subaru.com",
+"press": "https://media.subaru.com",
+"status": "Официальный сайт найден",
+"note": "Медиа-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "Tesla",
+"site": "https://www.tesla.com",
+"press": "https://www.tesla.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Zeekr",
+"site": "https://www.zeekrglobal.com",
+"press": "https://www.zeekrglobal.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Wuling",
+"site": "https://www.wuling.com",
+"press": "https://www.wuling.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Alfa Romeo",
+"site": "https://www.alfaromeo.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Buick",
+"site": "https://www.buick.com",
+"press": "https://pressroom.gm.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит GM"
+},
+{
+"cat": "Легковые авто",
+"brand": "Chrysler",
+"site": "https://www.chrysler.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Infiniti",
+"site": "https://www.infiniti.com",
+"press": "https://global.nissannews.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Nissan"
+},
+{
+"cat": "Легковые авто",
+"brand": "Land Rover",
+"site": "https://www.landrover.com",
+"press": "https://media.landrover.com",
+"status": "Официальный сайт найден",
+"note": "Медиа-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "Lincoln",
+"site": "https://www.lincoln.com",
+"press": "https://media.lincoln.com",
+"status": "Официальный сайт найден",
+"note": "Медиа-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "Lotus",
+"site": "https://www.lotuscars.com",
+"press": "https://www.lotuscars.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Lucid",
+"site": "https://www.lucidmotors.com",
+"press": "https://www.lucidmotors.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Perodua",
+"site": "https://www.perodua.com.my",
+"press": "https://www.perodua.com.my/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Porsche",
+"site": "https://www.porsche.com",
+"press": "https://newsroom.porsche.com",
+"status": "Официальный сайт найден",
+"note": "Newsroom"
+},
+{
+"cat": "Легковые авто",
+"brand": "Rivian",
+"site": "https://www.rivian.com",
+"press": "https://www.rivian.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Tata",
+"site": "https://www.tatamotors.com",
+"press": "https://www.tatamotors.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Chery",
+"site": "https://www.cheryinternational.com",
+"press": "https://www.cheryinternational.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Li Auto",
+"site": "https://www.lixiang.com",
+"press": "https://www.lixiang.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "BYD",
+"site": "https://www.byd.com",
+"press": "https://www.byd.com/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Geely",
+"site": "https://www.geely.com",
+"press": "https://www.geely.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Koenigsegg",
+"site": "https://www.koenigsegg.com",
+"press": "https://www.koenigsegg.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "GMC",
+"site": "https://www.gmc.com",
+"press": "https://pressroom.gm.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит GM"
+},
+{
+"cat": "Легковые авто",
+"brand": "Dodge",
+"site": "https://www.dodge.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Fisker",
+"site": "https://www.fiskerinc.com",
+"press": "https://www.fiskerinc.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "INEOS",
+"site": "https://www.ineos.com",
+"press": "https://www.ineos.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Leapmotor",
+"site": "https://www.leapmotor.com",
+"press": "https://www.leapmotor.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Mahindra",
+"site": "https://www.mahindra.com",
+"press": "https://www.mahindra.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Peugeot",
+"site": "https://www.peugeot.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Rolls-Royce",
+"site": "https://www.rolls-roycemotorcars.com",
+"press": "https://www.press.rolls-roycemotorcars.com",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Легковые авто",
+"brand": "Smart",
+"site": "https://www.smart.com",
+"press": "https://www.smart.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Xiaomi",
+"site": "https://www.mi.com",
+"press": "https://www.mi.com/global/discover/newsroom",
+"status": "Официальный сайт найден",
+"note": "Глобальный новостной раздел"
+},
+{
+"cat": "Легковые авто",
+"brand": "Opel",
+"site": "https://www.opel.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Voyah",
+"site": "https://www.voyah.com",
+"press": "https://www.voyah.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Kaiyi",
+"site": "https://www.kaiyi.com",
+"press": "https://www.kaiyi.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Yangwang",
+"site": "https://www.yangwang.com",
+"press": "https://www.yangwang.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Citroën",
+"site": "https://www.citroen.com",
+"press": "https://media.stellantisnorthamerica.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Stellantis"
+},
+{
+"cat": "Легковые авто",
+"brand": "Changan",
+"site": "https://www.changan.com",
+"press": "https://www.changan.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Baojun",
+"site": "https://www.baojun.com",
+"press": "https://www.baojun.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Roewe",
+"site": "https://www.roewe.com",
+"press": "https://www.roewe.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Bestune",
+"site": "https://www.bestune.com",
+"press": "https://www.bestune.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "LEVC",
+"site": "https://www.levc.com",
+"press": "https://www.levc.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Kandi Technologies",
+"site": "https://www.kanditechnologies.com",
+"press": "https://www.kanditechnologies.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Pagani",
+"site": "https://www.pagani.com",
+"press": "https://www.pagani.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Zoox",
+"site": "https://zoox.com",
+"press": "https://zoox.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Легковые авто",
+"brand": "Freightliner",
+"site": "https://www.freightliner.com",
+"press": "https://www.freightliner.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Honda",
+"site": "https://global.honda",
+"press": "https://global.honda/newsroom/",
+"status": "Официальный сайт найден",
+"note": "Motorcycle раздел"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Yamaha",
+"site": "https://global.yamaha-motor.com",
+"press": "https://global.yamaha-motor.com/news/",
+"status": "Официальный сайт найден",
+"note": "Newsroom"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Kawasaki",
+"site": "https://www.kawasaki.com",
+"press": "https://www.kawasaki.com/en-us/press-releases",
+"status": "Официальный сайт найден",
+"note": "Press Releases"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Harley-Davidson",
+"site": "https://www.harley-davidson.com",
+"press": "https://h-dmediakit.com",
+"status": "Официальный сайт найден",
+"note": "Медиа-кит"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "BMW Motorrad",
+"site": "https://www.bmw-motorrad.com",
+"press": "https://www.press.bmwgroup.com",
+"status": "Официальный сайт найден",
+"note": "PressClub"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Ducati",
+"site": "https://www.ducati.com",
+"press": "https://www.ducati.com/ww/en/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "KTM",
+"site": "https://www.ktm.com",
+"press": "https://press.ktm.com",
+"status": "Официальный сайт найден",
+"note": "Press Center"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Triumph",
+"site": "https://www.triumphmotorcycles.com",
+"press": "https://www.triumphmotorcycles.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Royal Enfield",
+"site": "https://www.royalenfield.com",
+"press": "https://www.royalenfield.com/media",
+"status": "Официальный сайт найден",
+"note": "Медиа"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Piaggio",
+"site": "https://www.piaggiogroup.com",
+"press": "https://press.piaggiogroup.com",
+"status": "Официальный сайт найден",
+"note": "Пресс-центр"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Vespa",
+"site": "https://www.vespa.com",
+"press": "https://www.piaggiogroup.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Piaggio"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Aprilia",
+"site": "https://www.aprilia.com",
+"press": "https://www.piaggiogroup.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Piaggio"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Moto Guzzi",
+"site": "https://www.motoguzzi.com",
+"press": "https://www.piaggiogroup.com",
+"status": "Официальный сайт найден",
+"note": "Принадлежит Piaggio"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Suzuki",
+"site": "https://www.globalsuzuki.com",
+"press": "https://www.globalsuzuki.com/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "CFMOTO",
+"site": "https://www.cfmoto.com",
+"press": "https://www.cfmoto.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Benelli",
+"site": "https://www.benelli.com",
+"press": "https://www.benelli.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "QJMotor",
+"site": "https://www.qjmotor.com",
+"press": "https://www.qjmotor.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "SYM",
+"site": "https://www.sym-global.com",
+"press": "https://www.sym-global.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Kymco",
+"site": "https://www.kymco.com",
+"press": "https://www.kymco.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Zero Motorcycles",
+"site": "https://www.zeromotorcycles.com",
+"press": "https://www.zeromotorcycles.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "LiveWire",
+"site": "https://www.livewire.com",
+"press": "https://www.livewire.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Niu",
+"site": "https://www.niu.com",
+"press": "https://www.niu.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Yadea",
+"site": "https://www.yadea.com",
+"press": "https://www.yadea.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Segway",
+"site": "https://www.segway.com",
+"press": "https://www.segway.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Surron",
+"site": "https://www.surron.com",
+"press": "https://www.surron.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "ZNEN",
+"site": "https://www.znen.com",
+"press": "https://www.znen.com/news",
+"status": "Официальный сайт найден",
+"note": "Zhongneng Vehicle Group (основной профиль — мототехника)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Chite",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальная китайская OEM/ODM-марка без глобального сайта"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Fengyuan",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальная китайская OEM/ODM-марка без глобального сайта"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Eglmotor",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Экспортная торговая марка (Taizhou), каталоги на B2B-площадках"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Horwin",
+"site": "https://www.horwin.eu",
+"press": "https://www.horwin.eu/news/",
+"status": "Официальный сайт найден",
+"note": "Европейский сайт"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Taotao",
+"site": "https://www.taotaomotor.com",
+"press": "https://www.taotaomotor.com/news",
+"status": "Официальный сайт найден",
+"note": "Tao Motor (мототехника, ATV, электроскутеры)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "JNEN",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Вероятная опечатка от ZNEN (https://www.znen.com)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Jingyingjianshe",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Zhuben",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Fengling",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Dimen",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Xinling",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Modernfox",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Heroway",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Ledow",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Hisunyes",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Bashi",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Caofen",
+"site": "https://caofenbikes.com",
+"press": "https://caofenbikes.com/news",
+"status": "Официальный сайт найден",
+"note": "Китайский производитель электромотоциклов"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Indian Motorcycle",
+"site": "https://www.indianmotorcycle.com",
+"press": "https://www.indianmotorcycle.com/en-us/news/",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Ora",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Palla",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Parray",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Tailg",
+"site": "https://www.tailg.com",
+"press": "https://www.tailg.com/news",
+"status": "Официальный сайт найден",
+"note": "Крупный китайский производитель электроскутеров"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Wusun",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Dongfang",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Yiying",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Apexmotor",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Acemotor",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Vintomoto",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Xgjao",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Jowin",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Bashan",
+"site": "http://www.chinabashan.com",
+"press": "http://www.chinabashan.com/en/",
+"status": "Официальный сайт найден",
+"note": "Chongqing Astronautic Bashan Motorcycle"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Yinjue",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Leimao",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Liefan",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Riya",
+"site": "https://www.riyamotor.com",
+"press": "https://www.riyamotor.com/news",
+"status": "Официальный сайт найден",
+"note": "Zhejiang Riya Motorcycle Co., Ltd."
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Zhanya",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Guomei",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Xuanyao",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Zhilong",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Soversky",
+"site": "https://soversky-us.com",
+"press": "https://soversky-us.com/blogs/news",
+"status": "Официальный сайт найден",
+"note": "Электроскутеры и чопперы"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Move Eco",
+"site": "https://move-eco.ro",
+"press": "—",
+"status": "Официальный сайт найден",
+"note": "Румынский бренд электротранспорта"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Fatbear Scooters",
+"site": "https://fatbearscooters.com",
+"press": "—",
+"status": "Официальный сайт найден",
+"note": "Электроскутеры с широкими шинами (США)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "3PLUSCOCO",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "High-Tech",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Alien Atv",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "City Coco",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Общее название форм-фактора электроскутера (не единый бренд)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Fly E-Bike",
+"site": "https://www.flyebike.com",
+"press": "https://investors.flyebike.com",
+"status": "Официальный сайт найден",
+"note": "Fly-E Group (электробайки и скутеры, США)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Ariic",
+"site": "https://www.ariic-scooter.com",
+"press": "http://en.ariic-scooter.com",
+"status": "Официальный сайт найден",
+"note": "Бренд макси-скутеров от Jinlang Technology"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Teyin",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Zhongxing",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Keeway",
+"site": "https://www.keeway.com",
+"press": "https://www.keeway.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "MBP",
+"site": "https://www.mbpmoto.it",
+"press": "https://www.morbidelli.com",
+"status": "Официальный сайт найден",
+"note": "Moto Bologna Passione (входит в Keeway Group; ребрендинг в Morbidelli)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Fwmoto",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "AMO",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Vseiko",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Cheerdmoto",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Vtron",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Vtron Moto",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Eventure Powersports",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Icon (Xiyao)",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "DAHE",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "RAIN",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Sherco",
+"site": "https://www.sherco.com",
+"press": "https://www.sherco.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Goat Power Bikes",
+"site": "https://www.goatpowerbikes.com",
+"press": "—",
+"status": "Официальный сайт найден",
+"note": "Мощные электровелосипеды и мопеды"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Raiderebikes",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Winmax/Solar",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Gangtiexia",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "TARO",
+"site": "https://www.taromoto.com",
+"press": "https://taromoto.com/news",
+"status": "Официальный сайт найден",
+"note": "Zhejiang Leqi Vehicle / Taro Motorcycle"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Engtian",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Transpro",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Rinnai",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Velocifero",
+"site": "https://www.velocifero.eu",
+"press": "https://www.velocifero.eu/en/news/",
+"status": "Официальный сайт найден",
+"note": "Итальянский бренд электротранспорта (Алессандро Тартарини)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Loncin",
+"site": "https://www.loncinindustries.com",
+"press": "https://www.loncinorv.com",
+"status": "Официальный сайт найден",
+"note": "Крупнейший мотопроизводитель (владеет также брендом VOGE)"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "MV Agusta",
+"site": "https://www.mvagusta.com",
+"press": "https://www.mvagusta.com/news",
+"status": "Официальный сайт найден",
+"note": "Новости"
+},
+{
+"cat": "Мотоциклы и скутеры",
+"brand": "Jinglong",
+"site": "—",
+"press": "—",
+"status": "Без глобального сайта (OEM / локальный бренд)",
+"note": "Локальный завод (КНР) или частная импортная торговая марка (OEM/ODM)"
+}
+]
