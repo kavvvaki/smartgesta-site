@@ -1,0 +1,16 @@
+name: wiki-models
+on:
+  workflow_dispatch:
+    inputs:
+      models: { description: "JSON [{id,name}]", default: "data/seed/samsung_models_yt.json" }
+      out: { description: "папка", default: "data/seed/wiki_samsung" }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python tools/site/wiki_models_fetch.py "${{ inputs.models }}" "${{ inputs.out }}"
+      - run: |
+          git config user.name "Claude B"; git config user.email "claude-b@smartgesta.local"
+          git add "${{ inputs.out }}" && git commit -m "wiki raw model articles" && git pull --rebase && git push || true
