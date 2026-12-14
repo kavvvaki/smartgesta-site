@@ -10,11 +10,9 @@ jobs:
           mkdir out && cd out
           UA="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Safari/537.36 SmartgestaPressBot"
           get(){ curl -sL --max-time 40 -A "$UA" -o "$1" -w "%{http_code} $1 %{size_download}\n" "$2" >> codes.txt || echo "ERR $1" >> codes.txt; }
-          get sp_18pro.html "https://www.apple.com/iphone-18-pro/specs/"
-          get sp_duo.html "https://www.apple.com/iphone-duo/specs/"
-          get sp_17.html "https://www.apple.com/iphone-17/specs/"
-          get sp_air.html "https://www.apple.com/iphone-air/specs/"
-          get sp_17e.html "https://www.apple.com/iphone-17e/specs/"
+          get duo_buy.html "https://www.apple.com/shop/buy-iphone/iphone-duo"
+          get sup_list.html "https://support.apple.com/en-us/docs/iphone"
+          get sup_16.html "https://support.apple.com/en-us/121029"
           cat codes.txt
           git init -q -b presskit-probe && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
           git add -A && git commit -qm probe && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" presskit-probe
