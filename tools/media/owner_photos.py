@@ -1,9 +1,9 @@
 """Фото владельца (фон уже убран им) → лента «Фото» модели.
 Оставляет кадры сайта, которые владелец не удалил, добавляет его снимки, раскладывает по цветам,
-убирает повторы, у обрезанных снимков делает плавно затухающие края, ставит лучший кадр первым.
+убирает повторы, ставит лучший кадр первым. Снимки владельца не меняются: только обрезка пустого поля и размещение в кадре.
 
 python tools/media/owner_photos.py SITE ID FOLDER [--hidden hidden.json] [--fix fix.json] [--sheet out.jpg] [--write]
-fix.json: {"ID": {"drop": [n..], "col": {"n": "code"|"g"}, "main": n, "first": [n..]}}  (n — номер на листе просмотра)
+fix.json: {"ID": {"drop": [имя..], "col": {"имя": "code"|"g"}, "main": имя}}  (имя файла владельца или «сайт:N»)
 """
 import base64, glob, gzip, json, os, re, sys
 import numpy as np
@@ -31,60 +31,6 @@ def has_alpha(im):
     if im.mode != "RGBA": return False
     a = np.array(im)[..., 3]
     return (a < 250).mean() > 0.02
-
-
-def remove_bg(im):
-    from rembg import remove, new_session
-    global _SES
-    try: _SES
-    except NameError: _SES = new_session("isnet-general-use")
-    return remove(im.convert("RGB"), session=_SES).convert("RGBA")
-
-
-def border_cut(a):
-    """Стороны, где снимок упирается в край исходной картинки (устройство обрезано кадром)."""
-    al = a[..., 3]; h, w = al.shape; s = set()
-    if (al[:, :2] > 200).sum() > 0.04 * h: s.add("l")
-    if (al[:, -2:] > 200).sum() > 0.04 * h: s.add("r")
-    if (al[:2, :] > 200).sum() > 0.04 * w: s.add("t")
-    if (al[-2:, :] > 200).sum() > 0.04 * w: s.add("b")
-    return s
-
-
-def hard_sides(a, thr=0.35):
-    al = a[..., 3]; ys, xs = np.where(al > 16)
-    if not len(xs): return set()
-    x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max(); s = set()
-    for k, line, ext in (("l", al[y0:y1 + 1, x0], y1 - y0 + 1), ("r", al[y0:y1 + 1, x1], y1 - y0 + 1),
-                         ("t", al[y0, x0:x1 + 1], x1 - x0 + 1), ("b", al[y1, x0:x1 + 1], x1 - x0 + 1)):
-        if (line >= 245).sum() / ext > thr: s.add(k)
-    return s
-
-
-def feather(a, sides, frac=0.14):
-    """Плавное затухание к обрезанным сторонам (по рамке содержимого)."""
-    if not sides: return a
-    al = a[..., 3].astype(np.float32); ys, xs = np.where(al > 16)
-    x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max(); W, H = x1 - x0 + 1, y1 - y0 + 1
-    h, w = al.shape; X = np.arange(w, dtype=np.float32)[None, :]; Y = np.arange(h, dtype=np.float32)[:, None]
-    m = np.ones((h, w), np.float32)
-    def ramp(d, n): t = np.clip(d / max(n, 1), 0, 1); return t * t * (3 - 2 * t)
-    if "l" in sides: m = m * ramp(X - x0, frac * W)
-    if "r" in sides: m = m * ramp(x1 - X, frac * W)
-    if "t" in sides: m = m * ramp(Y - y0, frac * H)
-    if "b" in sides: m = m * ramp(y1 - Y, frac * H)
-    a = a.copy(); a[..., 3] = np.clip(al * m, 0, 255).astype(np.uint8); return a
-
-
-def solid(a):
-    """Матовое стекло корпуса иногда выходит полупрозрачным после удаления фона: закрашиваем «дыры» внутри силуэта."""
-    import cv2
-    al = a[..., 3]; m = (al > 90).astype(np.uint8)
-    h, w = m.shape; ff = np.pad(m, 1).copy(); mask = np.zeros((h + 4, w + 4), np.uint8)
-    cv2.floodFill(ff, mask, (0, 0), 2)
-    inside = (ff[1:-1, 1:-1] != 2).astype(np.uint8)
-    inside = cv2.erode(inside, np.ones((5, 5), np.uint8))
-    a = a.copy(); a[..., 3] = np.maximum(al, inside * 255); return a
 
 
 def to_frame(im, pad=0.05):
@@ -143,8 +89,6 @@ def build(site, k, folder, hidden, fix, sheet=None):
         if i in hid or i not in col_of: continue
         srcrow = v["src"][v["fs"][i]] if v.get("fs") and v.get("src") else SRC
         if f.size[0] != F: f = f.resize((F, F), Image.LANCZOS)
-        a = np.array(f); hs = hard_sides(a)
-        if hs: f = Image.fromarray(feather(a, hs))
         items.append(dict(fr=f, col=col_of[i], src=srcrow, name=f"сайт:{i}", kind="site"))
     # снимки владельца
     names = {norm(x.get("n") or c): c for c, x in cols.items()}
@@ -154,16 +98,14 @@ def build(site, k, folder, hidden, fix, sheet=None):
     raw = []
     for fn in files:
         im = Image.open(fn)
-        im = im.convert("RGBA") if im.mode in ("RGBA", "LA", "P") else im.convert("RGB")
-        if not has_alpha(im): im = remove_bg(im)
-        a = solid(np.array(im.convert("RGBA"))); sides = border_cut(a) | hard_sides(a)
-        a = feather(a, sides)
-        fr = to_frame(Image.fromarray(a))
+        if im.mode not in ("RGBA", "LA", "P") or not has_alpha(im.convert("RGBA")):
+            print("пропуск (есть фон, а фон не трогаем):", os.path.basename(fn)); continue
+        fr = to_frame(im.convert("RGBA"))          # снимок владельца как есть: без удаления фона, без правки краёв
         base = norm(os.path.basename(fn)); c = None
         for nm, code in sorted(names.items(), key=lambda x: -len(x[0])):
             if nm and nm in base: c = code; break
         if c and "official" in base: refs[c] = hist(fr)
-        raw.append(dict(fr=fr, col=c, src=SRC, name=os.path.basename(fn), kind="own", off="official" in base, cut=bool(sides)))
+        raw.append(dict(fr=fr, col=c, src=SRC, name=os.path.basename(fn), kind="own", off="official" in base))
     # эталоны цвета для остальных: официальные снимки владельца, иначе кадры сайта этого цвета
     for it in items:
         if it["col"] in cols and it["col"] not in refs: refs.setdefault(it["col"] + "#site", []).append(hist(it["fr"]))
@@ -185,8 +127,11 @@ def build(site, k, folder, hidden, fix, sheet=None):
         sigs.append(s); keep.append(it)
     for n, it in enumerate(keep): it["n"] = n
     # правки после просмотра
-    for n in fx.get("drop", []): keep[n]["drop"] = True
-    for n, c in fx.get("col", {}).items(): keep[int(n)]["col"] = c
+    byname = {it["name"]: it for it in keep}
+    for nm in fx.get("drop", []):
+        if nm in byname: byname[nm]["drop"] = True
+    for nm, c in fx.get("col", {}).items():
+        if nm in byname: byname[nm]["col"] = c
     keep = [it for it in keep if not it.get("drop")]
     if sheet: draw_sheet(keep, cols, sheet)
     return P, v, keep, fx
@@ -200,10 +145,10 @@ def vrank(it):
 
 def order(v, keep, fx):
     first = fx.get("first", []); main = fx.get("main")
-    byn = {it["n"]: it for it in keep}
+    byn = {it["name"]: it for it in keep}
     def key(it):
-        pri = first.index(it["n"]) if it["n"] in first else 99
-        return (pri, 0 if it.get("off") else 1, it.get("cut", False), vrank(it))
+        pri = first.index(it["name"]) if it["name"] in first else 99
+        return (pri, 0 if it.get("off") else 1, vrank(it))
     groups = {}
     for it in keep: groups.setdefault(it["col"], []).append(it)
     for g in groups.values(): g.sort(key=key)
