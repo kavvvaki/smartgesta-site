@@ -1073,3 +1073,13 @@ i.nt,span.nt{color:var(--mute);font-style:normal}
 .ed8f small{display:block;font-size:11px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ed8f.off img{opacity:.25;filter:grayscale(1)}
 .ed8f b{position:absolute;inset:40% 0 auto;text-align:center;color:#ff6b6b;font-size:13px}
+
+/* 3D-модель во вкладке «Поворот» */
+.m3d9{position:relative}
+.m3d9 model-viewer{position:absolute;inset:0;width:100%;height:100%;background:transparent;--poster-color:transparent;outline:none}
+.m3d9 .m3dp{display:none}
+.m3dc{position:absolute;left:12px;bottom:12px;display:flex;gap:6px;flex-wrap:wrap;z-index:3}
+.m3dc button{background:#0b0e18cc;border:1px solid #ffffff2e;color:#fff;border-radius:999px;padding:6px 12px;font:500 13px/1 inherit;cursor:pointer}
+.m3dc button.on{background:#fff;color:#0b0e18}
+.m3ds{position:absolute;right:12px;top:58px;max-width:60%;text-align:right;font-size:11px;opacity:.55;z-index:3}
+.m3d9.sm{aspect-ratio:4/5;cursor:grab}
