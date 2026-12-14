@@ -41,14 +41,16 @@ async def one(br, w):
     cands = await pg.evaluate(f"""() => {{
       const re=new RegExp('\\\\b({COLORS})\\\\b','i'); const out=[]; const seen=new Set();
       for (const el of document.querySelectorAll('button,[role=radio],[role=option],label,li,a,input')) {{
-        const t=(el.getAttribute('aria-label')||el.getAttribute('title')||el.getAttribute('data-color')||el.innerText||'').trim();
-        if(!t||t.length>40||!re.test(t)) continue; const r=el.getBoundingClientRect(); if(r.width<8||r.width>220||r.height>120) continue;
-        const k=t.toLowerCase(); if(seen.has(k)) continue; seen.add(k); el.setAttribute('data-sgc',out.length); out.push(t);
-      }} return out.slice(0,10) }}""")
+        let t=(el.getAttribute('aria-label')||el.getAttribute('title')||el.getAttribute('data-color')||el.innerText||'').trim();
+        if(!t||t.length>40) continue; const m=t.match(/^(?:view\\s+)?colou?r\\s*[:\\-]?\\s*(.+)$/i); const name=(m?m[1]:t).trim();
+        if(!re.test(name)||name.split(/\\s+/).length>3) continue; const r=el.getBoundingClientRect(); if(r.width<8||r.width>220||r.height>120) continue;
+        const k=name.toLowerCase(); if(seen.has(k)) continue; seen.add(k); el.setAttribute('data-sgc',out.length); out.push(name);
+      }} return out.slice(0,12) }}""")
     for i, name in enumerate(cands):
         cur[0] = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:24]
         try:
-            await pg.click(f"[data-sgc='{i}']", timeout=3000); await pg.wait_for_timeout(2500)
+            await pg.evaluate("window.scrollTo(0,0)"); await pg.click(f"[data-sgc='{i}']", timeout=3000, force=True)
+            await pg.wait_for_timeout(3000); await pg.mouse.wheel(0, 600); await pg.wait_for_timeout(1500)
         except Exception: pass
     await pg.close()
     return cands, got
@@ -62,7 +64,7 @@ async def main():
             cands, got = r; cols = {}; seenh = set()
             for c, imgs in got.items():
                 lst = [(h, u, im) for h, (u, im) in imgs.items() if h not in seenh]
-                if c == "default" and len(got) > 1: lst = lst[:6]
+                if c == "default" and len(got) > 1: continue
                 d = f"{out}/{w['brand'].lower()}/{w['id']}"; os.makedirs(d, exist_ok=True); saved = []
                 for n, (h, u, im) in enumerate(lst[:10]):
                     seenh.add(h); im = im.convert("RGBA"); im.thumbnail((1400, 1400)); f = f"{w['brand'].lower()}/{w['id']}/{c}-{n}.webp"
