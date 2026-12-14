@@ -2,7 +2,7 @@ name: bg-remove
 on:
   workflow_dispatch:
     inputs:
-      tag: { description: "release tag with input.zip", required: true }
+      branch: { description: "branch with input/ images", required: true }
       model: { default: birefnet-general }
       shards: { default: "4" }
 permissions: { contents: write }
@@ -22,8 +22,9 @@ jobs:
       - uses: actions/cache@v4
         with: { path: ~/.rembg, key: "rembg-${{ inputs.model }}" }
       - run: pip install "rembg[cpu]==2.0.92" pillow
-      - run: gh release download "${{ inputs.tag }}" -p input.zip -R ${{ github.repository }} && unzip -q input.zip -d in
-        env: { GH_TOKEN: "${{ github.token }}" }
+      - uses: actions/checkout@v4
+        with: { ref: "${{ inputs.branch }}", path: src, sparse-checkout: input }
+      - run: mv src/input in
       - run: python tools/media/bg_birefnet.py in out --shard "${{ matrix.shard }}" --model "${{ inputs.model }}"
       - id: n
         run: echo "n=$(echo '${{ matrix.shard }}' | tr '/' '_')" >> $GITHUB_OUTPUT
