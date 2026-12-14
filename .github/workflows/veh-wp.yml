@@ -1,0 +1,19 @@
+name: veh-wp
+# Транспорт: характеристики из инфобоксов Википедии + свободные фото Commons → ветка veh-wp (на проверку, потом в presskit-vehicles)
+on:
+  workflow_dispatch:
+    inputs: { cats: { default: 'cars vans' }, maximg: { default: '6' } }
+permissions: { contents: write }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - run: |
+          mkdir -p out && (git fetch -q --depth 1 origin veh-wp && git --work-tree=out checkout FETCH_HEAD -- . && git reset -q) || true
+          MAXIMG=${{ inputs.maximg }} python tools/vehicles/wp_infobox.py out ${{ inputs.cats }}
+          python tools/vehicles/contact_sheet.py out 25
+          cd out && rm -rf .git && git init -q -b veh-wp && git config user.name smartgesta-bot && git config user.email bot@smartgesta.invalid
+          git add -A && git commit -qm "veh-wp $(date -u +%F)" && git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" veh-wp
