@@ -1,0 +1,276 @@
+{
+ "21197": {
+  "name": "Pixel 10 Pro",
+  "brand": "Google",
+  "found": true,
+  "page": "https://store.google.com/us/product/pixel_10_pro?hl=en-US",
+  "colors": {
+   "view-color-jade": {
+    "name": "view-color-jade",
+    "imgs": [
+     {
+      "f": "google/21197/view-color-jade-0.webp",
+      "src": "https://lh3.googleusercontent.com/qTLyB5zig1WYzCbcsU5Lx1lIsG6yFRdnVJobwzjOoE1_HUQlPCDXEYzvZ4nyCQtZ0pWRc5qu8TYRU82jHDPQiE8m-M-wE72a8w=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-1.webp",
+      "src": "https://lh3.googleusercontent.com/4K04JiFEQI7XjxJi43E5oUuns12OFz7kRtXkbDdcPaiXsADwUKNIQIyyZXVvLigVMbFK1GzNpJysYGK8Tx7BCVjlFac-V-YGwAI=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-2.webp",
+      "src": "https://lh3.googleusercontent.com/FWS1noa83EHZo0ddhSxib_3S4mYe5CL9NVFZZH0BLrPJI15XpCXEXCw7kIE22Wn0ZmIlC5KcrhcGpBjibJRyTOu-0dCmDTheNys=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-3.webp",
+      "src": "https://lh3.googleusercontent.com/B9-soalMMpi57seNz_16pNJqhQ3V0GuL-wPub2SLZG4xHimRMiv0yvp8yfPLqX3yPR-sPqzdTMqEgDwZrZg-y19XThuradgcwG4=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-4.webp",
+      "src": "https://lh3.googleusercontent.com/BEgiRtW-sixKjWJx0cEcvBZH4_OccOGGizfoTaErRMMUPJkE9d_8G97flphghXoLQ9XYYEkBA0Wn09qB1rG7Ca0qj7oINkiLhV0=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-5.webp",
+      "src": "https://lh3.googleusercontent.com/ibcWVwiQB_pZHo3VJ3dSQJ4XxE7WpJTgShqobKAarpbPjxDnuO3mnDs968HjeAasl5bU9s1PEVKHXA5GPCTTzLfc1cW6qYd9P0gP=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-6.webp",
+      "src": "https://lh3.googleusercontent.com/dMZvnIt302u4eSnRzEtUMtIajxN0vkd4NX-OPPw4QNuHZO7-OvDwDOHhqamTveUEN7RiApOUl1ah30UMbGJhpeRUI2F9DtSTGQ=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-7.webp",
+      "src": "https://lh3.googleusercontent.com/ZLmYB8QBums7wyMaAT63TrD8-MFoqlqcZ59xtGOyWNTsB6RwNDfSXH_fUX_U5z_RR2eQ4s8KUiy5JLNVj5XcCjyXW53C61lXhg=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-8.webp",
+      "src": "https://lh3.googleusercontent.com/6-gkW1QYB5R9yuUTHm1ubY9iVzhEM2cgG7wxamaJO_l8998CeGfI827NwYwp2AHg9AgD2IzTrlSPJvJrKw1v_d2DgJpJDiCSiaW8=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     },
+     {
+      "f": "google/21197/view-color-jade-9.webp",
+      "src": "https://lh3.googleusercontent.com/1kI1np67VLpqtS2EaR8se56N3gFf_XTrra8PDdQBlZsaJMxyKMWIX931uezRMAUEfq77vU5qhpYFqM-pp7FDRSYVpeArkBYAO6tS=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1047
+     }
+    ]
+   },
+   "jade": {
+    "name": "jade",
+    "imgs": [
+     {
+      "f": "google/21197/jade-0.webp",
+      "src": "https://lh3.googleusercontent.com/U2BmIY1sZuqNTBG3SaL85au9uYw0-IIrB85INwmu5N0fqHsr1LXmqeKliu1hoK_vJA-4hd95xhlLMHn3NhAJmX4Fa0RuDgxmy6I=s3000-w3000-e365-rw-v0-nu",
+      "w": 1132,
+      "h": 850
+     },
+     {
+      "f": "google/21197/jade-1.webp",
+      "src": "https://lh3.googleusercontent.com/0udrEfNYmIpHmSaNU6fWHp3S0YJ4faYdDghUveqZxK4CfJB54EqAuQhJ9KLzY8q0xtRIBFLAQNKPnongqMjW5ry9p4KMpE6Ay7c=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "google/21197/jade-2.webp",
+      "src": "https://lh3.googleusercontent.com/VyVH514q8lJUCEu3dz2CBOYeXz3GKzBG1_zLeot_6DOLcC9hSMGX9e6KzBQQ4Eg0nsonm3JZs4wS8hawD_OmtsXTr5_Z-FljEu8=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1287
+     },
+     {
+      "f": "google/21197/jade-3.webp",
+      "src": "https://lh3.googleusercontent.com/Bk-0c89qThGdgx75jEyOMs-0fwHpyx--gs8a8dsuwFdxrl9pZXj-2V-0TDOBTdQc9kRYOq9TLojjVddEzzY25MQB3eQEIg3bAOo=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "google/21197/jade-4.webp",
+      "src": "https://lh3.googleusercontent.com/HqRuy1rslirXFrKFRdJ2CAXD8a8RwiuDOaY9f9u3cCBTtUuZeIfjbpE8tnIEBr4vWDl4p1Olmz7rD6XyZHougoF84l8ZQC7CDZ9y=s3000-w3000-e365-rw-v0-nu",
+      "w": 660,
+      "h": 826
+     },
+     {
+      "f": "google/21197/jade-5.webp",
+      "src": "https://lh3.googleusercontent.com/XTgK-O80tJraEklla4uwthNRqG6iGtZp5M6XnHEvdvl5CUcB--juCTCoA8Y5l2CKC1ZtsagK6k6RLltb7luOa59Ho0xad6OZ-Ss=s3000-w3000-e365-rw-v0-nu",
+      "w": 1121,
+      "h": 1400
+     },
+     {
+      "f": "google/21197/jade-6.webp",
+      "src": "https://lh3.googleusercontent.com/21y778B15bEfVv0hbYx74WJT0Iu69HakNcmiw2Y3ARkKiwEaLH8n2JvuBZKDAlPK8v4j5JLWWXFTEZkL3shqpQV1GQHD0jyfKvI=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "google/21197/jade-7.webp",
+      "src": "https://lh3.googleusercontent.com/6PdasmyjVZl_-Rrjq5tDg4DIddX4tdQf_NZVaAanQH9d4ISKBKjPTOZfM1apL6R_pJOrWzlqxPiRm5_AgcH9Nr_-HgDP9th-3xw=s3000-w3000-e365-rw-v0-nu",
+      "w": 1119,
+      "h": 1400
+     },
+     {
+      "f": "google/21197/jade-8.webp",
+      "src": "https://lh3.googleusercontent.com/XZRPR0XsJ4tnydPNykJ1BCRRyTgXTeiWGVjfbOZDUojUNds1BFIy5pqh56ZAfDanwzYFLIjMLqTIM3Qfy2boH2Mlr1kDnRE8DAA=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 1120
+     },
+     {
+      "f": "google/21197/jade-9.webp",
+      "src": "https://lh3.googleusercontent.com/EV8EsnN-6WXv-rlcnHifcYav4E2sSkk8txexkmgUIb_H9mGfsq-bOh9RGr2uKSb4wfsjSR4htPU-siyMbcsAMKPq18ufp0uZVQ=s3000-w3000-e365-rw-v0-nu",
+      "w": 1400,
+      "h": 700
+     }
+    ]
+   }
+  },
+  "swatches": [
+   "View color: Jade",
+   "View color: Porcelain",
+   "View color: Obsidian",
+   "Jade",
+   "Porcelain",
+   "Color: Obsidian",
+   "Color: Indigo",
+   "Color: Frost",
+   "Color: Lemongrass",
+   "Color: Jade"
+  ],
+  "rights": "Official Google product image",
+  "review": "needs-review"
+ },
+ "1": {
+  "name": "Xiaomi 15T Pro",
+  "brand": "Xiaomi",
+  "found": true,
+  "page": "https://www.mi.com/global/product/xiaomi-15t-pro/",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "xiaomi/1/default-0.webp",
+      "src": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15t-pro/pc/43ae224614d1cd4bd3d99d187ef0feca.jpg?f=webp",
+      "w": 1400,
+      "h": 710
+     },
+     {
+      "f": "xiaomi/1/default-1.webp",
+      "src": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15t-pro/pc/0388ff4f911485f809b47ab325bf5afd.png?f=webp",
+      "w": 563,
+      "h": 986
+     },
+     {
+      "f": "xiaomi/1/default-2.webp",
+      "src": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15t-pro/pc/pc_ksp_post_pic.jpg",
+      "w": 1400,
+      "h": 710
+     },
+     {
+      "f": "xiaomi/1/default-3.webp",
+      "src": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15t-pro/pc/pc6_leica_bg.jpg?f=webp",
+      "w": 1400,
+      "h": 957
+     },
+     {
+      "f": "xiaomi/1/default-4.webp",
+      "src": "https://i02.appmifile.com/mi-com-product/fly-birds/xiaomi-15t-pro/pc/pc5_professional_0911.jpg?f=webp",
+      "w": 1400,
+      "h": 649
+     }
+    ]
+   }
+  },
+  "swatches": [],
+  "rights": "Official Xiaomi product image",
+  "review": "needs-review"
+ },
+ "3": {
+  "name": "razr ultra",
+  "brand": "Motorola",
+  "found": true,
+  "page": "https://www.motorola.com/us/en/p/phones/razr/razr-ultra/pmipmhqh3p7",
+  "colors": {
+   "default": {
+    "name": "default",
+    "imgs": [
+     {
+      "f": "motorola/3/default-0.webp",
+      "src": "https://p1-ofp.static.pub//fes/cms/2025/06/04/hl3ic6s4cvfdrqwdfocv7fwkijtvyd113169.png",
+      "w": 1400,
+      "h": 1389
+     },
+     {
+      "f": "motorola/3/default-1.webp",
+      "src": "https://p3-ofp.static.pub//fes/cms/2026/06/15/1t4qe3jbse1qnkkcwz1hmkm8rymogf571315.png",
+      "w": 1000,
+      "h": 1000
+     },
+     {
+      "f": "motorola/3/default-2.webp",
+      "src": "https://p4-ofp.static.pub//fes/cms/2026/03/01/9ernxl3f9r4mjvo18whx1clw2f7v01532895.png",
+      "w": 1000,
+      "h": 1000
+     },
+     {
+      "f": "motorola/3/default-3.webp",
+      "src": "https://p3-ofp.static.pub//fes/cms/2026/11/05/uhftjpeli2ku8s5xcz350zyg8qi6hk528759.png",
+      "w": 1000,
+      "h": 1000
+     },
+     {
+      "f": "motorola/3/default-4.webp",
+      "src": "https://p2-ofp.static.pub//fes/cms/2026/06/02/qam0j2nmsldb03x7mksjsvm7f3djla789039.png",
+      "w": 1000,
+      "h": 1000
+     },
+     {
+      "f": "motorola/3/default-5.webp",
+      "src": "https://p4-ofp.static.pub//fes/cms/2026/04/14/vpvmq0lnt3h4shuzhvmj5g18i6q9ti417131.png",
+      "w": 1000,
+      "h": 1000
+     },
+     {
+      "f": "motorola/3/default-6.webp",
+      "src": "https://p2-ofp.static.pub//fes/cms/2026/01/07/kzm5ffojq9ygljehzst3s0l811qv6u388192.png",
+      "w": 1400,
+      "h": 1400
+     },
+     {
+      "f": "motorola/3/default-7.webp",
+      "src": "https://p2-ofp.static.pub//fes/cms/2026/04/30/fturfezvwlv439376nzqf5fk7shdgu825811.png",
+      "w": 1000,
+      "h": 1000
+     },
+     {
+      "f": "motorola/3/default-8.webp",
+      "src": "https://p2-ofp.static.pub//fes/cms/2026/01/06/7h5k0vweju5um5usasfltrx233bfht892018.png",
+      "w": 1000,
+      "h": 1000
+     },
+     {
+      "f": "motorola/3/default-9.webp",
+      "src": "https://p2-ofp.static.pub//fes/cms/2025/05/27/rqrpreq8jc5z8zbiew6r56u148zmfu435638.png",
+      "w": 1200,
+      "h": 1200
+     }
+    ]
+   }
+  },
+  "swatches": [],
+  "rights": "Official Motorola product image",
+  "review": "needs-review"
+ }
+}
