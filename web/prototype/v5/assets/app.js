@@ -40,8 +40,8 @@ const LOWER=new Set(['weight_g','mass_kg','tdp_w','process_nm','consumption_l100
 /* без «лучше/хуже»: габариты и прочие величины, где больше не значит лучше */
 const NEUTRAL=new Set(['length_mm','width_mm','height_mm','wheelbase_mm','depth_mm','thickness_mm','engine_cc','cylinders','seats','doors','capacity_people','year','display_ppi_x']);
 const BETTER={weight_g:['легче','тяжелее'],tdp_w:['экономнее','прожорливее'],process_nm:['тоньше','толще']};
-const GRP={display:'Экран',performance:'Производительность',memory:'Память',battery:'Батарея и зарядка',power:'Питание',body:'Корпус',software:'Программы',general:'Основное'};
-const GORD=['display','performance','memory','battery','power','body','software','general'];
+const GRP={display:'Экран',performance:'Производительность',camera:'Камера',memory:'Память',battery:'Батарея и зарядка',power:'Питание',body:'Корпус',software:'Программы',general:'Основное'};
+const GORD=['display','performance','camera','memory','battery','power','body','software','general'];
 const GEN={phones:'телефонов',tablets:'планшетов',smartwatches:'часов',laptops:'ноутбуков',cpus:'процессоров',gpus:'видеокарт','mobile-chips':'мобильных чипов',monitors:'мониторов',cars:'автомобилей',motorcycles:'мотоциклов',trucks:'грузовиков'};
 const gen=c=>GEN[c]||'моделей';
 const LANGS=[['en','English'],['ru','Русский'],['es','Español'],['pt','Português'],['fr','Français'],['de','Deutsch'],['it','Italiano'],['nl','Nederlands'],['pl','Polski'],['uk','Українська'],['kk','Қазақша'],['uz','Oʻzbekcha'],['az','Azərbaycan'],['ky','Кыргызча'],['tr','Türkçe'],['ar','العربية'],['he','עברית'],['fa','فارسی'],['ur','اردو'],['hi','हिन्दी'],['bn','বাংলা'],['ta','தமிழ்'],['te','తెలుగు'],['mr','मराठी'],['zh','中文(简体)'],['zh-TW','中文(繁體)'],['ja','日本語'],['ko','한국어'],['vi','Tiếng Việt'],['th','ไทย'],['id','Bahasa Indonesia'],['ms','Bahasa Melayu'],['fil','Filipino'],['sv','Svenska'],['no','Norsk'],['da','Dansk'],['fi','Suomi'],['cs','Čeština'],['sk','Slovenčina'],['hu','Magyar'],['ro','Română'],['bg','Български'],['sr','Српски'],['hr','Hrvatski'],['el','Ελληνικά'],['lt','Lietuvių'],['lv','Latviešu'],['et','Eesti'],['ka','ქართული'],['hy','Հայերեն'],['sw','Kiswahili']];
@@ -710,7 +710,7 @@ function showroom(cat,id,brand,name,imgs,P={}){
 }
 
 /* ---------- характеристики: вкладки и плитки вместо длинного списка ---------- */
-const GICON={display:'▭',performance:'⚡',memory:'▤',battery:'▮',power:'⏻',body:'◰',software:'⌘',general:'ℹ'};
+const GICON={display:'▭',performance:'⚡',camera:'◉',memory:'▤',battery:'▮',power:'⏻',body:'◰',software:'⌘',general:'ℹ'};
 function specsUI(cat,C,row,D,groups,eraL){
   const el=$('#sp');if(!el)return;const keys=Object.keys(groups);let g=keys[0];
   const tile=d=>{const s=D.s[d.key],j=C.nums.indexOf(d.key),p=j>=0&&typeof s[0]==='number'?pctFast(eraSorted(cat,C,row[R.y],j),s[0],d.key):null;

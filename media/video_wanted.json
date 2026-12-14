@@ -106,34 +106,10 @@
 "name": "iPhone 15 Pro Max"
 },
 {
-"id": 18172,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2785"
-},
-{
-"id": 18171,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2784"
-},
-{
 "id": 18170,
 "cat": "phones",
 "brand": "Apple",
 "name": "iPhone SE (3rd generation)"
-},
-{
-"id": 18169,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2782"
-},
-{
-"id": 18168,
-"cat": "phones",
-"brand": "Apple",
-"name": "iPhone SE 5G 2022 3rd gen A2595"
 },
 {
 "id": 18167,
@@ -158,6 +134,69 @@
 "cat": "phones",
 "brand": "Apple",
 "name": "iPhone 14 Plus"
+},
+{
+"id": 18145,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 13 Pro Max",
+"date": ""
+},
+{
+"id": 18146,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 13 Pro",
+"date": ""
+},
+{
+"id": 18147,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 13",
+"date": ""
+},
+{
+"id": 18136,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 13 mini",
+"date": ""
+},
+{
+"id": 18119,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 12 Pro Max",
+"date": ""
+},
+{
+"id": 18120,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 12 Pro",
+"date": ""
+},
+{
+"id": 18112,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 12 mini",
+"date": ""
+},
+{
+"id": 18121,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone 12",
+"date": ""
+},
+{
+"id": 18127,
+"cat": "phones",
+"brand": "Apple",
+"name": "iPhone SE (2nd generation)",
+"date": ""
 },
 {
 "id": 38979,

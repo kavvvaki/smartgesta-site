@@ -41,7 +41,14 @@ def parse(lines, names):
         if m: out[cur]["display_resolution"] = f"{m.group(1)}x{m.group(2)}"; out[cur]["display_ppi"] = int(m.group(3))
     chip = next((l for l in sect("Chip") if l.endswith("chip")), None)
     ip = next((re.search(r"IP\d\d", l).group(0) for l in lines if re.search(r"Rated IP\d\d", l)), None)
+    cam = sect("Camera") or sect("Camera System")
+    mp = next((int(m.group(1)) for l in cam for m in [re.search(r"(\d+)MP (?:Fusion |Fusion Main|Main|Wide)", l)] if m), None)
+    vp = next((int(m.group(1)) for i, l in enumerate(lines) if l.startswith("Video playback") for m in [re.search(r"Up to (\d+) hours", " ".join(lines[i:i+3]))] if m), None)
+    cw = next((int(m.group(1)) for l in lines for m in [re.search(r"with (?:a )?(\d+)W adapter", l)] if m), None)
     for n in names:
+        if mp: out[n]["camera_main_mp"] = mp
+        if vp: out[n]["video_playback_h"] = vp
+        if cw: out[n]["charging_wired_w"] = cw
         if chip: out[n]["soc"] = "Apple " + chip.replace(" chip", "")
         if ip: out[n]["ip_rating"] = ip
         out[n]["os"] = "iOS"
@@ -49,4 +56,4 @@ def parse(lines, names):
 if __name__ == "__main__":
     p, url, year, names = sys.argv[1], sys.argv[2], int(sys.argv[3]), sys.argv[4:]
     r = parse(text(p), names)
-    print(json.dumps({"models": [{"cat": "phones", "brand": "Apple", "name": n, "year": year, "url": url, "specs": s} for n, s in r.items()]}, ensure_ascii=False, indent=1))
+    print(json.dumps({"specs": {"phones": [["camera_main_mp", "number", "MP", "Main camera", "Основная камера", "camera"], ["video_playback_h", "number", "h", "Video playback", "Видео без подзарядки", "battery"]]}, "models": [{"cat": "phones", "brand": "Apple", "name": n, "year": year, "url": url, "specs": s} for n, s in r.items()]}, ensure_ascii=False, indent=1))
