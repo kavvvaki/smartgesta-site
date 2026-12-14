@@ -60,7 +60,7 @@ ANGW = {"front", "front2", "back", "l30", "r30", "l", "r", "side", "open", "open
         "openback115", "frontl30", "frontr30", "backl30", "backr30", "folded", "fold", "flex", "cover", "unfolded", "half"}
 BAD = {"lifestyle", "combo", "dynamic", "kv", "group", "lineup", "family", "case", "hand", "box", "spen", "pen", "accessories",
        "accessory", "cover-screen", "ui", "screen", "keyvisual", "key", "visual", "colors", "colours", "all", "set", "with", "and"}
-def parse(fn, k):
+def parse(fn, k, g4=False):
     """'012-galaxy-s24-onyxblack-back.jpg' / '003_galaxy_s23_back_cream.jpg' → (цвет, ракурс) для модели с ключом k, иначе None."""
     p = re.sub(r"(\.(jpe?g|png))+$", "", fn.lower())
     t = [x for x in re.split(r"[-_. ]+", p) if x]
@@ -70,6 +70,7 @@ def parse(fn, k):
     while i < len(t) and len(acc) < len(k):
         acc += t[i]; i += 1
     if acc != k: return None
+    if g4 and "5g" in t: return None                      # модель 4G не берёт снимки 5G-версии
     rest = [x for x in t[i:] if x not in ("5g", "4g", "device")]
     if not rest or any(x in BAD for x in rest): return None
     ang = [x for x in rest if x in ANGW]; col = [x for x in rest if x not in ANGW]
@@ -94,7 +95,7 @@ def main():
         for sl in slugs(m["name"]):
             if sl not in cache: cache[sl] = items(sl)
             for fn, dk in cache[sl]:
-                r = parse(fn, k)
+                r = parse(fn, k, bool(re.search(r'\b4G\b|\bLTE\b', m['name'])))
                 if r: got.setdefault(r[0], {})[r[1]] = (fn, dk)
             if got: page = f"{SITE}/media-assets/{sl}"; break
         if not got:
