@@ -1,0 +1,75 @@
+{
+ "note": "Wikipedia (англ.), инфобокс статьи; CC BY-SA 4.0; значения конкретного варианта",
+ "date": "2026-12-15",
+ "models": {
+  "268528": {
+   "name": "Galaxy A52 5G",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A52",
+   "specs": {
+    "release_date": "2021-03",
+    "soc": "Qualcomm Snapdragon 750G 5G",
+    "ram_gb": 8,
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "battery_mah": 4500,
+    "charging_wired_w": 25,
+    "display_size_in": 6.5,
+    "display_type": "Super AMOLED",
+    "display_resolution": "1080 × 2400",
+    "display_ppi": 405,
+    "weight_g": 189,
+    "network_5g": "есть",
+    "refresh_hz": 120
+   }
+  },
+  "268526": {
+   "name": "Galaxy Z Flip 5G",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip",
+   "specs": {
+    "release_date": "2020-06-22",
+    "soc": "Qualcomm Snapdragon 865+",
+    "ram_gb": 8,
+    "storage_options_gb": [
+     256
+    ],
+    "battery_mah": 3300,
+    "weight_g": 183,
+    "network_5g": "есть"
+   }
+  },
+  "268534": {
+   "name": "Galaxy M47 5G",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A27_5G",
+   "specs": {
+    "release_date": "2026-06-29",
+    "soc": "Qualcomm Snapdragon 6 Gen 3",
+    "ram_gb": 8,
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "battery_mah": 6000,
+    "charging_wired_w": 45,
+    "network_5g": "есть"
+   }
+  },
+  "268535": {
+   "name": "Galaxy F70 Pro 5G",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A27_5G",
+   "specs": {
+    "release_date": "2026-08-03",
+    "soc": "Qualcomm Snapdragon 6 Gen 3",
+    "ram_gb": 8,
+    "storage_options_gb": [
+     128,
+     256
+    ],
+    "battery_mah": 6000,
+    "charging_wired_w": 45,
+    "network_5g": "есть"
+   }
+  }
+ }
+}
