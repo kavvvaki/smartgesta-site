@@ -1,0 +1,135 @@
+{
+ "268551": {
+  "soc": "MediaTek Dimensity 7300",
+  "battery_mah": 7000,
+  "display_size_in": 6.57,
+  "display_resolution": "1080x2372"
+ },
+ "268552": {
+  "soc": "Qualcomm Snapdragon 7 Gen 3",
+  "battery_mah": 7000,
+  "display_size_in": 6.8,
+  "display_resolution": "1280x2800"
+ },
+ "268553": {
+  "soc": "Dimensity 6360 Max",
+  "battery_mah": 7000,
+  "display_size_in": 6.57,
+  "display_resolution": "1080x2372"
+ },
+ "268554": {
+  "soc": "Dimensity 6360 Max",
+  "battery_mah": 7000,
+  "display_size_in": 6.57,
+  "display_resolution": "1080x2372",
+  "ram_gb": 8
+ },
+ "268555": {
+  "soc": "MediaTek Dimensity 6360 Max",
+  "battery_mah": 8000,
+  "display_size_in": 6.57,
+  "display_resolution": "1080x2372"
+ },
+ "268556": {
+  "soc": "MediaTek Dimensity 7360 Max",
+  "battery_mah": 8000,
+  "display_size_in": 6.78,
+  "display_resolution": "1272x2772"
+ },
+ "268557": {
+  "soc": "Qualcomm Snapdragon 460",
+  "battery_mah": 5000,
+  "display_size_in": 6.5,
+  "display_resolution": "720x1600"
+ },
+ "268558": {
+  "soc": "MediaTek Dimensity 6020",
+  "battery_mah": 5000,
+  "display_size_in": 6.72,
+  "display_resolution": "1080x2400"
+ },
+ "268559": {
+  "soc": "MediaTek Dimensity 6020",
+  "battery_mah": 5000,
+  "display_size_in": 6.56,
+  "display_resolution": "720x1612"
+ },
+ "268560": {
+  "soc": "MediaTek Dimensity 6020",
+  "battery_mah": 5000,
+  "display_size_in": 6.56,
+  "display_resolution": "720x1612"
+ },
+ "268561": {
+  "soc": "Qualcomm Snapdragon 6s",
+  "battery_mah": 5100,
+  "display_size_in": 6.67,
+  "display_resolution": "720x1604",
+  "ram_gb": 8
+ },
+ "268562": {
+  "soc": "Qualcomm Snapdragon 7 Gen 3",
+  "battery_mah": 7000,
+  "display_size_in": 6.8,
+  "display_resolution": "1280x2800",
+  "ram_gb": 8
+ },
+ "268563": {
+  "soc": "Qualcomm Snapdragon 7 Gen 3",
+  "battery_mah": 7000,
+  "display_size_in": 6.8,
+  "display_resolution": "1280x2800"
+ },
+ "268564": {
+  "soc": "Qualcomm Snapdragon 685",
+  "battery_mah": 7000,
+  "display_size_in": 6.75,
+  "display_resolution": "720x1570",
+  "ram_gb": 8
+ },
+ "268565": {
+  "soc": "MediaTek Helio G100 Max",
+  "battery_mah": 7000,
+  "display_size_in": 6.57,
+  "display_resolution": "1080x2372",
+  "ram_gb": 8
+ },
+ "268566": {
+  "soc": "MediaTek Dimensity 6300",
+  "battery_mah": 7000,
+  "display_size_in": 6.75,
+  "display_resolution": "720x1570"
+ },
+ "268567": {
+  "soc": "MediaTek Dimensity 6360 Max",
+  "battery_mah": 7000,
+  "display_size_in": 6.57,
+  "display_resolution": "1080x2372"
+ },
+ "268568": {
+  "soc": "Qualcomm Snapdragon 4 Gen 5",
+  "battery_mah": 10000,
+  "display_size_in": 6.78,
+  "display_resolution": "1272x2772"
+ },
+ "268569": {
+  "soc": "MediaTek Dimensity 6360 Max",
+  "battery_mah": 8000,
+  "display_size_in": 6.57,
+  "display_resolution": "1080x2372"
+ },
+ "268570": {
+  "soc": "MediaTek Dimensity 6300",
+  "battery_mah": 5000,
+  "display_size_in": 6.67,
+  "display_resolution": "2400x1080",
+  "ram_gb": 12
+ },
+ "268571": {
+  "soc": "MediaTek Dimensity 8450",
+  "battery_mah": 6500,
+  "display_size_in": 6.78,
+  "display_resolution": "2772x1272",
+  "ram_gb": 12
+ }
+}

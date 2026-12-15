@@ -1,0 +1,11 @@
+{"brand":"Motorola","src":"https://en.wikipedia.org/wiki/Motorola_Razr ; https://en.wikipedia.org/wiki/Motorola_Edge_series ; motorola.com (US-названия razr+ = razr Ultra)",
+ "merge":{"Moto Edge 30":"Edge 30","Edge 50 Fusion":"Moto Edge 50 Fusion 5G 2024","Edge 50":"Moto Edge 50 5G 2024","Moto S50":"Moto S50 5G 2024",
+  "Moto X50 Ultra":"Moto X50 Ultra 5G 2024","S50 Neo":"Moto S50 Neo 5G 2024","Razr 50":"RAZR 50 5G 2024","Moto G200 5G":"Moto G200 5G 2021",
+  "Razr 5G":"RAZR 5G 2nd gen 2020","RAZR+ 5G 4th gen 2023":"Razr 40 Ultra","Razr+ 2024":"Razr 50 Ultra","Razr+ 2025":"Razr 60 Ultra",
+  "Razr 2025":"Razr 60","RAZR 5G 2024":"RAZR 50 5G 2024","Edge":"Moto Edge 5G"},
+ "rename":{"Moto Edge 50 Fusion 5G 2024":"Edge 50 Fusion","Moto Edge 50 5G 2024":"Edge 50","Moto S50 5G 2024":"Moto S50","Moto X50 Ultra 5G 2024":"Moto X50 Ultra",
+  "Moto S50 Neo 5G 2024":"Moto S50 Neo","RAZR 50 5G 2024":"Razr 50","Moto G200 5G 2021":"Moto G200 5G","RAZR 5G 2nd gen 2020":"Razr 5G",
+  "Moto Edge 5G":"Edge (2020)","edge 2025":"Edge (2025)","Moto G 5G 2023 2nd gen":"Moto G 5G (2023)","Moto G 5G 2022":"Moto G 5G (2022)",
+  "Moto G Power 2021":"Moto G Power (2021)","Moto G Play 2021":"Moto G Play (2021)","Moto G Stylus 2022":"Moto G Stylus (2022)",
+  "Moto G Stylus 5G 2021":"Moto G Stylus 5G (2021)","Moto G Stylus 5G 2023":"Moto G Stylus 5G (2023)","Moto G Pure 2021":"Moto G Pure",
+  "RAZR 1st gen 2019":"Razr (2019)","Razr 2022":"Razr (2022)"}}

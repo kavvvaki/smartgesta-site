@@ -1,0 +1,42 @@
+{
+ "brand": "Huawei",
+ "src": "https://en.wikipedia.org/wiki/List_of_Huawei_products; https://consumer.huawei.com",
+ "merge": {
+  "Nova 11 Utra": "nova 11 Ultra",
+  "Nova 8 SE Youth Edition": "nova 8 SE Youth",
+  "Nova 7 SE 5G Vitality Edition": "nova 7 SE 5G Youth",
+  "Mate 40 RS 5G PORSCHE DESIGN Collector Edition": "Mate 40 RS 5G PORSCHE DESIGN",
+  "Mate 50 RS PORSCHE DESIGN 4G": "Mate 50 RS",
+  "Mate 60 RS Ultimate Design": "Mate 60 RS Ultimate",
+  "Mate 70 RS Ultimate Design": "Mate 70 RS Ultimate",
+  "Mate X 3 4G Collector Edition": "Mate X3",
+  "Mate X5 4G Collector Edition": "Mate X5",
+  "Mate X6 4G Collector Edition": "Mate X6 4G",
+  "Mate X7 4G Collector Edition": "Mate X7 4G",
+  "Mate XT 4G Ultimate Design": "Mate XT",
+  "Mate XT Ultimate": "Mate XT",
+  "Nova 14 4G Kunlun Glass Edition": "Nova 14 4G",
+  "Nova 14 Pro 4G Kunlun Glass Edition": "Nova 14 Pro 4G",
+  "Nova 15 Pro 4G Kunlun Glass Edition": "Nova 15 Pro 4G",
+  "P50 Pocket 4G Premium Art Edition": "P50 Pocket 4G",
+  "Pocket 2 4G Art Edition": "Pocket 2 4G",
+  "Nova 12 Ultra 4G Star Edition": "nova 12 Ultra"
+ },
+ "rename": {
+  "Mate 40 RS 5G PORSCHE DESIGN": "Mate 40 RS Porsche Design",
+  "Mate 50 RS": "Mate 50 RS Porsche Design",
+  "Mate XT": "Mate XT Ultimate Design",
+  "Mate XTs 4G Ultimate Design": "Mate XTs Ultimate Design",
+  "TD Tech M40 5G": "M40 5G",
+  "TD Tech P50 5G": "P50 5G",
+  "Wiko Hi Changxiang 60 5G": "Hi Changxiang 60 5G",
+  "Hi Nova 9 5G": "Hi nova 9 5G"
+ },
+ "rebrand": {
+  "M40 5G": "TD Tech",
+  "P50 5G": "TD Tech",
+  "Hi Changxiang 60 5G": "Wiko",
+  "Hi nova 9 5G": "Hi nova",
+  "Hi nova 9 Pro 5G": "Hi nova"
+ }
+}

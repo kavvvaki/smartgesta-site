@@ -82,5 +82,173 @@
   "ym": "2026-05",
   "src": "https://www.mi.com/uk/support/faq/details/KA-704973/",
   "id": 268550
+ },
+ {
+  "brand": "OPPO",
+  "name": "F31 Pro",
+  "ym": "2025-09",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268551
+ },
+ {
+  "brand": "OPPO",
+  "name": "F31 Pro+",
+  "ym": "2025-09",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268552
+ },
+ {
+  "brand": "OPPO",
+  "name": "F33",
+  "ym": "2026-04",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268553
+ },
+ {
+  "brand": "OPPO",
+  "name": "F33 Pro",
+  "ym": "2026-04",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268554
+ },
+ {
+  "brand": "OPPO",
+  "name": "F35",
+  "ym": "2026-10",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268555
+ },
+ {
+  "brand": "OPPO",
+  "name": "F35 Pro",
+  "ym": "2026-10",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268556
+ },
+ {
+  "brand": "OPPO",
+  "name": "A33",
+  "ym": "2020-09",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268557
+ },
+ {
+  "brand": "OPPO",
+  "name": "A1s",
+  "ym": "2024-04",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268558
+ },
+ {
+  "brand": "OPPO",
+  "name": "A1i",
+  "ym": "2024-04",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268559
+ },
+ {
+  "brand": "OPPO",
+  "name": "A2m",
+  "ym": "2023-10",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268560
+ },
+ {
+  "brand": "OPPO",
+  "name": "A40m",
+  "ym": "2024-10",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268561
+ },
+ {
+  "brand": "OPPO",
+  "name": "A6 Max",
+  "ym": "2025-09",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268562
+ },
+ {
+  "brand": "OPPO",
+  "name": "A6 GT",
+  "ym": "2025-09",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268563
+ },
+ {
+  "brand": "OPPO",
+  "name": "A6t Pro",
+  "ym": "2026-01",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268564
+ },
+ {
+  "brand": "OPPO",
+  "name": "A6s Pro",
+  "ym": "2026-03",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268565
+ },
+ {
+  "brand": "OPPO",
+  "name": "A6k",
+  "ym": "2026-04",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268566
+ },
+ {
+  "brand": "OPPO",
+  "name": "A6s Pro 5G",
+  "ym": "2026-04",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268567
+ },
+ {
+  "brand": "OPPO",
+  "name": "A7 Pro Max",
+  "ym": "2026-08",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268568
+ },
+ {
+  "brand": "OPPO",
+  "name": "A7 Pro",
+  "ym": "2026-09",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268569
+ },
+ {
+  "brand": "OPPO",
+  "name": "Reno12 FS 5G",
+  "ym": "2024-06",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268570
+ },
+ {
+  "brand": "OPPO",
+  "name": "Reno15 Pro Max",
+  "ym": "2026-01",
+  "src": "https://en.wikipedia.org/wiki/List_of_Oppo_products",
+  "id": 268571
+ },
+ {
+  "brand": "Huawei",
+  "name": "nova lite 3+",
+  "ym": "2020-05",
+  "src": "https://en.wikipedia.org/wiki/List_of_Huawei_products",
+  "id": 268572
+ },
+ {
+  "brand": "Motorola",
+  "name": "Razr 70",
+  "ym": "2026-04",
+  "src": "https://en.wikipedia.org/wiki/Motorola_Razr",
+  "id": 268573
+ },
+ {
+  "brand": "Motorola",
+  "name": "Razr 70 Plus",
+  "ym": "2026-04",
+  "src": "https://en.wikipedia.org/wiki/Motorola_Razr",
+  "id": 268574
  }
 ]
