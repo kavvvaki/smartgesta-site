@@ -57,9 +57,13 @@ for key, mem in grp.items():
     else:
         merged = by.pop("", []) + by.pop("5G", []) + by.pop("4G", []); by = {}
         # разные чипы = разные телефоны (vivo V21e 4G и V21e 5G): делим по чипу, без чипа — к самой большой группе
-        sc = collections.defaultdict(list)
-        for i in merged: sc[re.sub(r"[^a-z0-9]", "", (soc(i) or "").lower())].append(i)
-        nos = sc.pop("", [])
+        sc = collections.defaultdict(list); nos = []
+        def sk(i): return re.sub(r"(mediatek|qualcomm|snapdragon|samsung|exynos|unisoc|hisilicon|kirin|dimensity|helio|5g|4g|[^a-z0-9])", "", (soc(i) or "").lower())
+        for i in merged:
+            k = sk(i)
+            if not k: nos.append(i); continue
+            hit = next((x for x in sc if x in k or k in x), None)
+            sc[hit if hit else k].append(i)
         if sc:
             big = max(sc, key=lambda k: len(sc[k])); sc[big] += nos
             for k, v in sc.items(): by[k] = v

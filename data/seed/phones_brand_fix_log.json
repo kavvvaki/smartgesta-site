@@ -1,0 +1,1238 @@
+{
+ "renamed": {
+  "33928": [
+   "F2 Pro",
+   "POCO F2 Pro"
+  ],
+  "33929": [
+   "M2 Pro",
+   "POCO M2 Pro"
+  ],
+  "33930": [
+   "M3",
+   "POCO M3"
+  ],
+  "33931": [
+   "C3",
+   "POCO C3"
+  ],
+  "33932": [
+   "M2",
+   "POCO M2"
+  ],
+  "33933": [
+   "X3",
+   "POCO X3"
+  ],
+  "33934": [
+   "F3 GT",
+   "POCO F3 GT"
+  ],
+  "33935": [
+   "F3",
+   "POCO F3"
+  ],
+  "33936": [
+   "M3 Pro 5G",
+   "POCO M3 Pro 5G"
+  ],
+  "33938": [
+   "C31",
+   "POCO C31"
+  ],
+  "33939": [
+   "M2 Reloaded",
+   "POCO M2 Reloaded"
+  ],
+  "33941": [
+   "M4 Pro",
+   "POCO M4 Pro"
+  ],
+  "33942": [
+   "X3 GT",
+   "POCO X3 GT"
+  ],
+  "33943": [
+   "X3 Pro",
+   "POCO X3 Pro"
+  ],
+  "33944": [
+   "F4 GT",
+   "POCO F4 GT"
+  ],
+  "33945": [
+   "F4",
+   "POCO F4"
+  ],
+  "33946": [
+   "M5",
+   "POCO M5"
+  ],
+  "33947": [
+   "M5s",
+   "POCO M5s"
+  ],
+  "33948": [
+   "C40",
+   "POCO C40"
+  ],
+  "33949": [
+   "M4",
+   "POCO M4"
+  ],
+  "33950": [
+   "X4 GT",
+   "POCO X4 GT"
+  ],
+  "33951": [
+   "X4 Pro 5G",
+   "POCO X4 Pro 5G"
+  ],
+  "33952": [
+   "F5 Pro",
+   "POCO F5 Pro"
+  ],
+  "33953": [
+   "F5",
+   "POCO F5"
+  ],
+  "33954": [
+   "M6 Pro",
+   "POCO M6 Pro"
+  ],
+  "33955": [
+   "M6",
+   "POCO M6"
+  ],
+  "33956": [
+   "C50",
+   "POCO C50"
+  ],
+  "33957": [
+   "C51",
+   "POCO C51"
+  ],
+  "33958": [
+   "C55",
+   "POCO C55"
+  ],
+  "33959": [
+   "C65",
+   "POCO C65"
+  ],
+  "33961": [
+   "X5",
+   "POCO X5"
+  ],
+  "33962": [
+   "X5 Pro",
+   "POCO X5 Pro"
+  ],
+  "33963": [
+   "F6 Pro",
+   "POCO F6 Pro"
+  ],
+  "33964": [
+   "F6",
+   "POCO F6"
+  ],
+  "33966": [
+   "X6 Neo",
+   "POCO X6 Neo"
+  ],
+  "33967": [
+   "X6 Pro",
+   "POCO X6 Pro"
+  ],
+  "33968": [
+   "X6",
+   "POCO X6"
+  ],
+  "33969": [
+   "C85 5G",
+   "POCO C85 5G"
+  ],
+  "33971": [
+   "F8 Pro",
+   "POCO F8 Pro"
+  ],
+  "33972": [
+   "F8 Ultra",
+   "POCO F8 Ultra"
+  ],
+  "33973": [
+   "M7 Plus",
+   "POCO M7 Plus"
+  ],
+  "33974": [
+   "M7",
+   "POCO M7"
+  ],
+  "33975": [
+   "X7 Pro",
+   "POCO X7 Pro"
+  ],
+  "33976": [
+   "X7",
+   "POCO X7"
+  ],
+  "33977": [
+   "F9 Pro",
+   "POCO F9 Pro"
+  ],
+  "33978": [
+   "F9 Ultra",
+   "POCO F9 Ultra"
+  ],
+  "33979": [
+   "X8s",
+   "POCO X8s"
+  ],
+  "34636": [
+   "Nubia Red Magic 10 Pro Plus 5G",
+   "Red Magic 10 Pro Plus 5G"
+  ],
+  "34637": [
+   "11 Pro Plus",
+   "Red Magic 11 Pro Plus"
+  ],
+  "34640": [
+   "11S Pro Plus",
+   "Red Magic 11S Pro Plus"
+  ],
+  "34655": [
+   "8A Dual",
+   "Redmi 8A Dual"
+  ],
+  "34656": [
+   "8A Pro",
+   "Redmi 8A Pro"
+  ],
+  "34657": [
+   "9 Power",
+   "Redmi 9 Power"
+  ],
+  "34658": [
+   "9A",
+   "Redmi 9A"
+  ],
+  "34659": [
+   "9AT",
+   "Redmi 9AT"
+  ],
+  "34660": [
+   "9C",
+   "Redmi 9C"
+  ],
+  "34661": [
+   "K30 5G Speed",
+   "Redmi K30 5G Speed"
+  ],
+  "34662": [
+   "K30S Ultra",
+   "Redmi K30S Ultra"
+  ],
+  "34663": [
+   "Note 9",
+   "Redmi Note 9"
+  ],
+  "34666": [
+   "Note 9 Pro 5G",
+   "Redmi Note 9 Pro 5G"
+  ],
+  "34667": [
+   "10 Prime",
+   "Redmi 10 Prime"
+  ],
+  "34668": [
+   "9 Activ",
+   "Redmi 9 Activ"
+  ],
+  "34669": [
+   "9T",
+   "Redmi 9T"
+  ],
+  "34670": [
+   "Note 10 Lite",
+   "Redmi Note 10 Lite"
+  ],
+  "34671": [
+   "Note 10 Pro 5G",
+   "Redmi Note 10 Pro 5G"
+  ],
+  "34672": [
+   "Note 10S",
+   "Redmi Note 10S"
+  ],
+  "34675": [
+   "10 2022",
+   "Redmi 10 2022"
+  ],
+  "34676": [
+   "10 Power",
+   "Redmi 10 Power"
+  ],
+  "34677": [
+   "10 Prime 2022",
+   "Redmi 10 Prime 2022"
+  ],
+  "34678": [
+   "10A Sport",
+   "Redmi 10A Sport"
+  ],
+  "34679": [
+   "11 Prime 5G",
+   "Redmi 11 Prime 5G"
+  ],
+  "34680": [
+   "A1",
+   "Redmi A1"
+  ],
+  "34681": [
+   "K40S",
+   "Redmi K40S"
+  ],
+  "34682": [
+   "Note 11 Pro 5G",
+   "Redmi Note 11 Pro 5G"
+  ],
+  "34683": [
+   "Note 11 Pro+",
+   "Redmi Note 11 Pro+"
+  ],
+  "34684": [
+   "Note 11E Pro",
+   "Redmi Note 11E Pro"
+  ],
+  "34685": [
+   "Note 11S 5G",
+   "Redmi Note 11S 5G"
+  ],
+  "34686": [
+   "Note 11T Pro+",
+   "Redmi Note 11T Pro+"
+  ],
+  "34687": [
+   "Note 12 5G Discovery Edition",
+   "Redmi Note 12 5G Discovery Edition"
+  ],
+  "34688": [
+   "Note 12 Pro 5G",
+   "Redmi Note 12 Pro 5G"
+  ],
+  "34689": [
+   "Note 12 Pro Speed Edition",
+   "Redmi Note 12 Pro Speed Edition"
+  ],
+  "34690": [
+   "12R",
+   "Redmi 12R"
+  ],
+  "34691": [
+   "13C 5G",
+   "Redmi 13C 5G"
+  ],
+  "34692": [
+   "13R",
+   "Redmi 13R"
+  ],
+  "34693": [
+   "A2",
+   "Redmi A2"
+  ],
+  "34694": [
+   "K70 Pro",
+   "Redmi K70 Pro"
+  ],
+  "34695": [
+   "Note 12",
+   "Redmi Note 12"
+  ],
+  "34696": [
+   "Note 12S",
+   "Redmi Note 12S"
+  ],
+  "34697": [
+   "K70 Ultra",
+   "Redmi K70 Ultra"
+  ],
+  "34698": [
+   "Turbo 3",
+   "Redmi Turbo 3"
+  ],
+  "34699": [
+   "15 5G",
+   "Redmi 15 5G"
+  ],
+  "34700": [
+   "15C 5G",
+   "Redmi 15C 5G"
+  ],
+  "34701": [
+   "15R",
+   "Redmi 15R"
+  ],
+  "34715": [
+   "Note 11",
+   "Redmi Note 11"
+  ],
+  "43684": [
+   "Mi 10 Lite 5G XIG01",
+   "Mi 10 Lite 5G"
+  ],
+  "43706": [
+   "Poco C3",
+   "POCO C3"
+  ],
+  "43707": [
+   "Poco F2 Pro",
+   "POCO F2 Pro"
+  ],
+  "43708": [
+   "Poco F2",
+   "POCO F2"
+  ],
+  "43709": [
+   "Poco M2",
+   "POCO M2"
+  ],
+  "43711": [
+   "Poco M3",
+   "POCO M3"
+  ],
+  "43712": [
+   "Poco X2",
+   "POCO X2"
+  ],
+  "43713": [
+   "Poco X3",
+   "POCO X3"
+  ],
+  "43714": [
+   "Pocophone Poco C3",
+   "POCO C3"
+  ],
+  "43715": [
+   "Pocophone Poco F2 Pro 5G",
+   "POCO F2 Pro 5G"
+  ],
+  "43717": [
+   "Pocophone Poco M2 Pro",
+   "POCO M2 Pro"
+  ],
+  "43718": [
+   "Pocophone Poco X2",
+   "POCO X2"
+  ],
+  "43758": [
+   "11 Lite 5G NE",
+   "Xiaomi 11 Lite 5G NE"
+  ],
+  "43759": [
+   "11T Pro",
+   "Xiaomi 11T Pro"
+  ],
+  "43760": [
+   "11T",
+   "Xiaomi 11T"
+  ],
+  "43761": [
+   "12 Pro",
+   "Xiaomi 12 Pro"
+  ],
+  "43762": [
+   "12",
+   "Xiaomi 12"
+  ],
+  "43764": [
+   "12X",
+   "Xiaomi 12X"
+  ],
+  "43774": [
+   "Civi 5G",
+   "Xiaomi Civi 5G"
+  ],
+  "43806": [
+   "Mi 12 Pro 5G",
+   "Xiaomi 12 Pro 5G"
+  ],
+  "43807": [
+   "Mi 12 5G",
+   "Xiaomi 12 5G"
+  ],
+  "43812": [
+   "Mi Mix 4 5G",
+   "Xiaomi MIX 4 5G"
+  ],
+  "43814": [
+   "Mi Mix Fold 2021 5G Ceramic Special Edition",
+   "Xiaomi MIX Fold 2021 5G Ceramic Special Edition"
+  ],
+  "43818": [
+   "Mix 4",
+   "Xiaomi MIX 4"
+  ],
+  "43820": [
+   "Poco F3 5G",
+   "POCO F3 5G"
+  ],
+  "43821": [
+   "Poco F3 GT 5G",
+   "POCO F3 GT 5G"
+  ],
+  "43824": [
+   "Poco M2 Reloaded",
+   "POCO M2 Reloaded"
+  ],
+  "43825": [
+   "Poco M3 Pro 5G",
+   "POCO M3 Pro 5G"
+  ],
+  "43827": [
+   "Poco M4 Pro 5G",
+   "POCO M4 Pro 5G"
+  ],
+  "43828": [
+   "Poco X3 GT 5G",
+   "POCO X3 GT 5G"
+  ],
+  "43830": [
+   "Poco X3 Pro",
+   "POCO X3 Pro"
+  ],
+  "43831": [
+   "Pocophone Poco C31",
+   "POCO C31"
+  ],
+  "43856": [
+   "Redmi Note 10 JE XIG02",
+   "Redmi Note 10 JE"
+  ],
+  "43877": [
+   "11i HyperCharge 5G",
+   "Xiaomi 11i HyperCharge 5G"
+  ],
+  "43878": [
+   "11i",
+   "Xiaomi 11i"
+  ],
+  "43880": [
+   "12 Lite",
+   "Xiaomi 12 Lite"
+  ],
+  "43881": [
+   "12 Pro Dimensity Edition",
+   "Xiaomi 12 Pro Dimensity Edition"
+  ],
+  "43882": [
+   "12S Pro",
+   "Xiaomi 12S Pro"
+  ],
+  "43883": [
+   "12S Ultra",
+   "Xiaomi 12S Ultra"
+  ],
+  "43884": [
+   "12S",
+   "Xiaomi 12S"
+  ],
+  "43885": [
+   "12T Pro",
+   "Xiaomi 12T Pro"
+  ],
+  "43886": [
+   "12T",
+   "Xiaomi 12T"
+  ],
+  "43887": [
+   "13 Pro",
+   "Xiaomi 13 Pro"
+  ],
+  "43888": [
+   "13",
+   "Xiaomi 13"
+  ],
+  "43895": [
+   "Civi 1s 5G",
+   "Xiaomi Civi 1s 5G"
+  ],
+  "43897": [
+   "Civi 2 5G",
+   "Xiaomi Civi 2 5G"
+  ],
+  "43898": [
+   "Civi 2 5G Hello Kitty Limited Edition",
+   "Xiaomi Civi 2 5G"
+  ],
+  "43900": [
+   "Mi 12 Lite 5G",
+   "Xiaomi 12 Lite 5G"
+  ],
+  "43901": [
+   "Mi 12 Pro 5G Dimensity Edition",
+   "Xiaomi 12 Pro 5G Dimensity Edition"
+  ],
+  "43903": [
+   "Mi 12S Ultra 5G",
+   "Xiaomi 12S Ultra 5G"
+  ],
+  "43904": [
+   "Mi 12S Pro 5G",
+   "Xiaomi 12S Pro 5G"
+  ],
+  "43905": [
+   "Mi 12S 5G",
+   "Xiaomi 12S 5G"
+  ],
+  "43909": [
+   "Mi 12T 5G",
+   "Xiaomi 12T 5G"
+  ],
+  "43910": [
+   "Mi 12T Pro 5G",
+   "Xiaomi 12T Pro 5G"
+  ],
+  "43911": [
+   "Mi 12T Pro 5G Daniel Arsham Edition",
+   "Xiaomi 12T Pro 5G"
+  ],
+  "43915": [
+   "Mi 13 Pro 5G",
+   "Xiaomi 13 Pro 5G"
+  ],
+  "43916": [
+   "Mi 13 5G",
+   "Xiaomi 13 5G"
+  ],
+  "43919": [
+   "Mix Fold 2",
+   "Xiaomi MIX Fold 2"
+  ],
+  "43920": [
+   "Poco C40",
+   "POCO C40"
+  ],
+  "43922": [
+   "Poco F4 5G",
+   "POCO F4 5G"
+  ],
+  "43923": [
+   "Poco F4 GT 5G",
+   "POCO F4 GT 5G"
+  ],
+  "43925": [
+   "Poco M4 5G",
+   "POCO M4 5G"
+  ],
+  "43928": [
+   "Poco M5",
+   "POCO M5"
+  ],
+  "43929": [
+   "Poco M5s",
+   "POCO M5s"
+  ],
+  "43930": [
+   "Poco X4 Pro 5G",
+   "POCO X4 Pro 5G"
+  ],
+  "44006": [
+   "Mi Mix Fold 2 2022 5G",
+   "Xiaomi MIX Fold 2 2022 5G"
+  ],
+  "44007": [
+   "13 Lite",
+   "Xiaomi 13 Lite"
+  ],
+  "44008": [
+   "13 Ultra",
+   "Xiaomi 13 Ultra"
+  ],
+  "44010": [
+   "13T Pro",
+   "Xiaomi 13T Pro"
+  ],
+  "44011": [
+   "13T",
+   "Xiaomi 13T"
+  ],
+  "44012": [
+   "14 Pro",
+   "Xiaomi 14 Pro"
+  ],
+  "44013": [
+   "14",
+   "Xiaomi 14"
+  ],
+  "44014": [
+   "Civi 3 5G",
+   "Xiaomi Civi 3 5G"
+  ],
+  "44017": [
+   "Mi 13 Lite 5G",
+   "Xiaomi 13 Lite 5G"
+  ],
+  "44019": [
+   "Mix Fold 3",
+   "Xiaomi MIX Fold 3"
+  ],
+  "44020": [
+   "Poco C50",
+   "POCO C50"
+  ],
+  "44022": [
+   "Poco C55",
+   "POCO C55"
+  ],
+  "44023": [
+   "Poco C65",
+   "POCO C65"
+  ],
+  "44024": [
+   "Poco F5 Pro 5G",
+   "POCO F5 Pro 5G"
+  ],
+  "44025": [
+   "Poco F5 5G",
+   "POCO F5 5G"
+  ],
+  "44028": [
+   "Poco M6 5G",
+   "POCO M6 5G"
+  ],
+  "44029": [
+   "Poco M6 Pro 5G",
+   "POCO M6 Pro 5G"
+  ],
+  "44032": [
+   "Poco X5 Pro 5G",
+   "POCO X5 Pro 5G"
+  ],
+  "44033": [
+   "Poco X5 5G",
+   "POCO X5 5G"
+  ],
+  "44075": [
+   "Mi 13 Ultra 5G",
+   "Xiaomi 13 Ultra 5G"
+  ],
+  "44076": [
+   "Mi 13T 5G",
+   "Xiaomi 13T 5G"
+  ],
+  "44077": [
+   "Mi 13T Pro 5G",
+   "Xiaomi 13T Pro 5G"
+  ],
+  "44078": [
+   "Mi 14 5G",
+   "Xiaomi 14 5G"
+  ],
+  "44080": [
+   "Mi 14 Pro 5G",
+   "Xiaomi 14 Pro 5G"
+  ],
+  "44081": [
+   "Mi 14 Pro 5G Titanium Edition",
+   "Xiaomi 14 Pro 5G"
+  ],
+  "44082": [
+   "Mi Mix Fold 3 2023 5G",
+   "Xiaomi MIX Fold 3 2023 5G"
+  ],
+  "44083": [
+   "Poco C51 4G",
+   "POCO C51 4G"
+  ],
+  "44097": [
+   "14 Civi",
+   "Xiaomi 14 Civi"
+  ],
+  "44098": [
+   "14 Ultra",
+   "Xiaomi 14 Ultra"
+  ],
+  "44100": [
+   "14T Pro",
+   "Xiaomi 14T Pro"
+  ],
+  "44101": [
+   "14T",
+   "Xiaomi 14T"
+  ],
+  "44102": [
+   "15 Pro",
+   "Xiaomi 15 Pro"
+  ],
+  "44103": [
+   "15",
+   "Xiaomi 15"
+  ],
+  "44104": [
+   "Civi 4 Pro",
+   "Xiaomi Civi 4 Pro"
+  ],
+  "44105": [
+   "Mix Flip",
+   "Xiaomi MIX Flip"
+  ],
+  "44106": [
+   "Mix Fold 4",
+   "Xiaomi MIX Fold 4"
+  ],
+  "44108": [
+   "Poco C75 5G",
+   "POCO C75 5G"
+  ],
+  "44112": [
+   "Poco M6 4G",
+   "POCO M6 4G"
+  ],
+  "44113": [
+   "Poco M6 Plus",
+   "POCO M6 Plus"
+  ],
+  "44114": [
+   "Poco M6 Pro 4G",
+   "POCO M6 Pro 4G"
+  ],
+  "44115": [
+   "Poco M7 Pro 5G",
+   "POCO M7 Pro 5G"
+  ],
+  "44117": [
+   "Poco X6 5G",
+   "POCO X6 5G"
+  ],
+  "44118": [
+   "poco x6 Neo",
+   "POCO x6 Neo"
+  ],
+  "44149": [
+   "Civi 4 Pro 5G Limited Edition",
+   "Xiaomi Civi 4 Pro"
+  ],
+  "44151": [
+   "Mi 14 Civi 5G",
+   "Xiaomi 14 Civi 5G"
+  ],
+  "44152": [
+   "Mi 14 Civi 5G Limited Edition",
+   "Xiaomi 14 Civi 5G"
+  ],
+  "44153": [
+   "Mi 14 Ultra 5G",
+   "Xiaomi 14 Ultra 5G"
+  ],
+  "44154": [
+   "Mi 14T 5G",
+   "Xiaomi 14T 5G"
+  ],
+  "44155": [
+   "Mi 14T Pro 5G",
+   "Xiaomi 14T Pro 5G"
+  ],
+  "44156": [
+   "Mi 15 5G Diamond Limited Edition",
+   "Xiaomi 15 5G"
+  ],
+  "44157": [
+   "Mi 15 5G",
+   "Xiaomi 15 5G"
+  ],
+  "44158": [
+   "Mi 15 Pro 5G",
+   "Xiaomi 15 Pro 5G"
+  ],
+  "44159": [
+   "Mi Mix Flip 5G",
+   "Xiaomi MIX Flip 5G"
+  ],
+  "44160": [
+   "Mi Mix Fold 4 2024 5G",
+   "Xiaomi MIX Fold 4 2024 5G"
+  ],
+  "44161": [
+   "Poco C61 4G",
+   "POCO C61 4G"
+  ],
+  "44162": [
+   "Poco C75 2024 4G",
+   "POCO C75 2024 4G"
+  ],
+  "44164": [
+   "Poco F6 Pro 5G",
+   "POCO F6 Pro 5G"
+  ],
+  "44166": [
+   "Poco X6 Pro 5G",
+   "POCO X6 Pro 5G"
+  ],
+  "44182": [
+   "15 Ultra",
+   "Xiaomi 15 Ultra"
+  ],
+  "44183": [
+   "15S Pro",
+   "Xiaomi 15S Pro"
+  ],
+  "44184": [
+   "17 Ultra",
+   "Xiaomi 17 Ultra"
+  ],
+  "44185": [
+   "17",
+   "Xiaomi 17"
+  ],
+  "44186": [
+   "Civi 5 Pro",
+   "Xiaomi Civi 5 Pro"
+  ],
+  "44188": [
+   "Mix Flip 2 Diamond Limited Edition",
+   "Xiaomi MIX Flip 2"
+  ],
+  "44189": [
+   "Mix Flip 2",
+   "Xiaomi MIX Flip 2"
+  ],
+  "44192": [
+   "Poco F7 5G",
+   "POCO F7 5G"
+  ],
+  "44194": [
+   "F7 Pro",
+   "POCO F7 Pro"
+  ],
+  "44195": [
+   "Poco F7 Pro",
+   "POCO F7 Pro"
+  ],
+  "44196": [
+   "F7 Ultra",
+   "POCO F7 Ultra"
+  ],
+  "44197": [
+   "Poco F7 Ultra",
+   "POCO F7 Ultra"
+  ],
+  "44199": [
+   "Poco M7",
+   "POCO M7"
+  ],
+  "44216": [
+   "17 Pro Max",
+   "Xiaomi 17 Pro Max"
+  ],
+  "44217": [
+   "17 Pro",
+   "Xiaomi 17 Pro"
+  ],
+  "44219": [
+   "Mi 15 Ultra 5G Dual Satellite Edition",
+   "Xiaomi 15 Ultra 5G"
+  ],
+  "44220": [
+   "Mi 15 Ultra 5G",
+   "Xiaomi 15 Ultra 5G"
+  ],
+  "44221": [
+   "Mi 15S Pro 5G",
+   "Xiaomi 15S Pro 5G"
+  ],
+  "44222": [
+   "Mi 15T 5G",
+   "Xiaomi 15T 5G"
+  ],
+  "44223": [
+   "Mi 15T Pro 5G",
+   "Xiaomi 15T Pro 5G"
+  ],
+  "44224": [
+   "Mi 17 5G",
+   "Xiaomi 17 5G"
+  ],
+  "44225": [
+   "Mi 17 Pro 5G",
+   "Xiaomi 17 Pro 5G"
+  ],
+  "44226": [
+   "Mi Mix Flip 2 5G Customized Edition",
+   "Xiaomi MIX Flip 2 5G"
+  ],
+  "44227": [
+   "Mi Mix Flip 2 5G Diamond Limited Edition",
+   "Xiaomi MIX Flip 2 5G"
+  ],
+  "44228": [
+   "Mi Mix Flip 2 5G",
+   "Xiaomi MIX Flip 2 5G"
+  ],
+  "44230": [
+   "Poco X7 5G",
+   "POCO X7 5G"
+  ],
+  "44231": [
+   "Poco X7 Pro 5G",
+   "POCO X7 Pro 5G"
+  ],
+  "44237": [
+   "17T 5G",
+   "Xiaomi 17T 5G"
+  ],
+  "44238": [
+   "Poco C81 Pro",
+   "POCO C81 Pro"
+  ],
+  "44242": [
+   "Poco C85x",
+   "POCO C85x"
+  ],
+  "44243": [
+   "Poco M8 Pro",
+   "POCO M8 Pro"
+  ],
+  "44244": [
+   "Poco M8",
+   "POCO M8"
+  ],
+  "44245": [
+   "Poco X8 Pro Max 5G",
+   "POCO X8 Pro Max 5G"
+  ],
+  "44251": [
+   "18 Fold",
+   "Xiaomi 18 Fold"
+  ],
+  "45077": [
+   "Nubia Red Magic 5G Lite",
+   "Red Magic 5G Lite"
+  ],
+  "45078": [
+   "Nubia Red Magic 5G",
+   "Red Magic 5G"
+  ],
+  "45079": [
+   "Nubia Red Magic 5G Transparent Edition",
+   "Red Magic 5G Transparent Edition"
+  ],
+  "45080": [
+   "Nubia Red Magic 5S",
+   "Red Magic 5S"
+  ],
+  "45114": [
+   "Nubia Red Magic 6",
+   "Red Magic 6"
+  ],
+  "45115": [
+   "Nubia Red Magic 6 Pro",
+   "Red Magic 6 Pro"
+  ],
+  "45117": [
+   "Nubia Red Magic 6R",
+   "Red Magic 6R"
+  ],
+  "45118": [
+   "Nubia Red Magic 6R 5G Satndard Edition",
+   "Red Magic 6R 5G Satndard Edition"
+  ],
+  "45119": [
+   "Nubia Red Magic 6S Pro 5G Basic Edition",
+   "Red Magic 6S Pro 5G Basic Edition"
+  ],
+  "45120": [
+   "Nubia Red Magic 6S Pro 5G Camouflage Edition",
+   "Red Magic 6S Pro 5G Camouflage Edition"
+  ],
+  "45121": [
+   "Nubia Red Magic 6S Pro 5G",
+   "Red Magic 6S Pro 5G"
+  ],
+  "45127": [
+   "nubia RedMagic 6s",
+   "Red Magic 6s"
+  ],
+  "45168": [
+   "Nubia Red Magic 7 5G",
+   "Red Magic 7 5G"
+  ],
+  "45170": [
+   "Nubia Red Magic 7 Pro 5G",
+   "Red Magic 7 Pro 5G"
+  ],
+  "45172": [
+   "Nubia Red Magic 7S 5G",
+   "Red Magic 7S 5G"
+  ],
+  "45174": [
+   "Nubia Red Magic 7S Pro 5G",
+   "Red Magic 7S Pro 5G"
+  ],
+  "45175": [
+   "Nubia Red Magic 7S Pro 5G Transformers Edition",
+   "Red Magic 7S Pro 5G Transformers Edition"
+  ],
+  "45178": [
+   "Nubia Red Magic 8 Pro 5G",
+   "Red Magic 8 Pro 5G"
+  ],
+  "45179": [
+   "Nubia Red Magic 8 Pro+ 5G",
+   "Red Magic 8 Pro+ 5G"
+  ],
+  "45223": [
+   "Nubia Red Magic 8 Pro+ 5G Transformers Edition",
+   "Red Magic 8 Pro+ 5G Transformers Edition"
+  ],
+  "45224": [
+   "Nubia Red Magic 8S Pro 5G",
+   "Red Magic 8S Pro 5G"
+  ],
+  "45225": [
+   "Nubia Red Magic 8S Pro+ 5G",
+   "Red Magic 8S Pro+ 5G"
+  ],
+  "45246": [
+   "Nubia Red Magic 9 Pro+ 5G",
+   "Red Magic 9 Pro+ 5G"
+  ],
+  "45247": [
+   "Nubia Red Magic 9 Pro 5G",
+   "Red Magic 9 Pro 5G"
+  ],
+  "45268": [
+   "nubia RedMagic 10 Pro+",
+   "Red Magic 10 Pro+"
+  ],
+  "45278": [
+   "Nubia Red Magic 10 Pro 5G",
+   "Red Magic 10 Pro 5G"
+  ],
+  "45279": [
+   "Nubia Red Magic 9 Pro+ 5G Bumblebee Limited Edition",
+   "Red Magic 9 Pro+ 5G"
+  ],
+  "45280": [
+   "Nubia Red Magic 9S Pro+ 5G",
+   "Red Magic 9S Pro+ 5G"
+  ],
+  "45281": [
+   "Nubia Red Magic 9S Pro 5G",
+   "Red Magic 9S Pro 5G"
+  ],
+  "45287": [
+   "nubia Red Magic 10S Pro Plus",
+   "Red Magic 10S Pro Plus"
+  ],
+  "45291": [
+   "Nubia Red Magic 10 Air 5G",
+   "Red Magic 10 Air 5G"
+  ],
+  "45292": [
+   "Nubia Red Magic 10 Pro+ 5G Golden Saga Edition",
+   "Red Magic 10 Pro+ 5G Golden Saga Edition"
+  ],
+  "45293": [
+   "Nubia Red Magic 10 Pro 5G Golden Saga Edition",
+   "Red Magic 10 Pro 5G Golden Saga Edition"
+  ],
+  "45294": [
+   "Nubia Red Magic 10S Pro 5G Fighting Buddha Edition",
+   "Red Magic 10S Pro 5G Fighting Buddha Edition"
+  ],
+  "45295": [
+   "Nubia Red Magic 10S Pro+ 5G",
+   "Red Magic 10S Pro+ 5G"
+  ],
+  "45296": [
+   "Nubia Red Magic 10S Pro 5G",
+   "Red Magic 10S Pro 5G"
+  ],
+  "45297": [
+   "Nubia Red Magic 10S Pro 5G Wuthering Waves Edition",
+   "Red Magic 10S Pro 5G Wuthering Waves Edition"
+  ],
+  "238305": [
+   "Xiaomi Poco M3",
+   "POCO M3"
+  ],
+  "238361": [
+   "K40",
+   "Redmi K40"
+  ],
+  "23975": [
+   "iQOO Z1 Nautical King Limited Edition",
+   "iQOO Z1"
+  ],
+  "28335": [
+   "17 5G Aircraft Carrier Limited Edition",
+   "17 5G"
+  ],
+  "31702": [
+   "XR21 Limited Edition",
+   "XR21"
+  ],
+  "31953": [
+   "Ace Pro 5G Yuanshen Limited Edition",
+   "Ace Pro 5G"
+  ],
+  "31971": [
+   "11 5G Jupiter Rock Limited Edition",
+   "11 5G"
+  ],
+  "31998": [
+   "Ace 2 Pro 5G Genshin Impact Limited Edition",
+   "Ace 2 Pro"
+  ],
+  "32330": [
+   "Ace2 2020 EVA Limited Edition",
+   "Ace2"
+  ],
+  "32558": [
+   "Reno5 Pro+ 5G Artist Limited Edition",
+   "Reno5 Pro+ 5G"
+  ],
+  "34427": [
+   "GT Neo 3 Thor Limited Edition",
+   "GT Neo 3"
+  ],
+  "42427": [
+   "iQOO 3 5G Transformers Limited Edition",
+   "iQOO 3"
+  ],
+  "43769": [
+   "Black Shark 4S 5G Gundam Limited Edition",
+   "Black Shark 4S"
+  ],
+  "44060": [
+   "Redmi Note 12 Turbo 5G Harry Potter Edition",
+   "Redmi Note 12 Turbo 5G"
+  ],
+  "44091": [
+   "Redmi K70 Pro 5G Lamborghini Squadra Corse Edition",
+   "Redmi K70 Pro 5G"
+  ],
+  "44177": [
+   "Redmi K80 Pro 5G Lamborghini Squadra Corse Edition",
+   "Redmi K80 Pro 5G"
+  ],
+  "44179": [
+   "Redmi Note 13 Pro+ 5G World Champions Edition",
+   "Redmi Note 13 Pro+ 5G"
+  ],
+  "44180": [
+   "Redmi Turbo 3 5G 2024 Harry Potter Edition",
+   "Redmi Turbo 3"
+  ],
+  "44235": [
+   "Redmi Turbo 4 Pro 5G Harry Potter Edition",
+   "Redmi Turbo 4 Pro 5G"
+  ]
+ },
+ "removed": {
+  "43757": [
+   "Watch Color",
+   "не телефон"
+  ]
+ }
+}
