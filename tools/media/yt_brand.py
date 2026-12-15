@@ -6,7 +6,7 @@ python tools/media/yt_brand.py MODELS_JSON OUT_JSON   (MODELS_JSON: [{id, name}]
 import json, os, re, sys, time, urllib.parse, urllib.request, datetime
 KEY = os.environ["YOUTUBE_API_KEY"]
 BRAND = os.environ.get("BRAND", "Samsung")
-HANDLES = os.environ.get("HANDLES", "@samsung,@SamsungIndia,@SamsungUS,@SamsungUK,@SamsungMobile,@SamsungAustralia,@SamsungCanada,@SamsungSingapore,@SamsungPhilippines,@SamsungMalaysia,@SamsungKazakhstan,@SamsungRussia").split(",")
+HANDLES = (os.environ.get("HANDLES") or "@samsung,@SamsungIndia,@SamsungUS,@SamsungUK,@SamsungMobile,@SamsungAustralia,@SamsungCanada,@SamsungSingapore,@SamsungPhilippines,@SamsungMalaysia,@SamsungKazakhstan,@SamsungRussia").split(",")
 LIMIT = int(os.environ.get("LIMIT", "60"))
 API = "https://www.googleapis.com/youtube/v3/"
 def get(ep, **p):
