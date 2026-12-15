@@ -40,6 +40,7 @@ for a, b in fx.get("rename", {}).items():
 for a, b in fx.get("rebrand", {}).items():
     i = find(a)
     if b not in B: B.append(b)
+    if b not in meta["brands"]: meta["brands"].append(b)  # список имён брендов сайта должен совпадать с search.brands
     srow[i][2] = crow[i][1] = B.index(b); log["rebrand"][str(i)] = [a, fx["brand"], b]
 for a, ym in fx.get("year", {}).items():
     i = find(a); y = int(ym[:4]); old = srow[i][4]; srow[i][4] = crow[i][3] = y
