@@ -15,8 +15,9 @@ def raw(t):
 idx = {}
 for m in M:
     name = re.sub(r"\s*\(.*\)$", "", m["name"])
-    pre = "" if name.startswith("Google ") else "Samsung "
-    for t in [f"{pre}{name}", f"{pre}{name.replace(' 5G', '')}"]:
+    raw = name.startswith("WIKI:"); name = name[5:] if raw else name
+    pre = "" if raw or name.startswith("Google ") else "Samsung "
+    for t in [f"{pre}{name}", f"{pre}{name if raw else name.replace(' 5G', '')}"]:
         txt = raw(t); hops = 0
         while txt and txt.lstrip().upper().startswith("#REDIRECT") and hops < 2:
             mm = re.search(r"\[\[([^\]|#]+)", txt); t = mm.group(1) if mm else ""; txt = raw(t) if t else ""; hops += 1
