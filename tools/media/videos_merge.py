@@ -24,6 +24,7 @@ for k, lst in yt.items():
         if nm.endswith("5G") and base(nm) in pairs and "5g" not in t: continue
         keep.append(v)
     keep.sort(key=rank)
+    seen = set(); keep = [x for x in keep if not (x['title'].strip().lower() in seen or seen.add(x['title'].strip().lower()))]  # один ролик, залитый дважды
     if keep: V[k] = keep[:5]; n += 1
 S(f"{site}/data/videos.txt", V)
 print("моделей с видео", n)
