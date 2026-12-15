@@ -4,6 +4,7 @@ on:
     inputs:
       models: { description: "JSON [{id,name}]", default: "data/seed/samsung_models_yt.json" }
       shards: { description: "число частей", default: "6" }
+      brand: { description: "бренд для поиска", default: "Samsung" }
 permissions: { contents: read }
 jobs:
   plan:
@@ -18,7 +19,7 @@ jobs:
     strategy: { fail-fast: false, matrix: { s: "${{ fromJson(needs.plan.outputs.m) }}" } }
     steps:
       - uses: actions/checkout@v4
-      - env: { SKETCHFAB_API_TOKEN: "${{ secrets.SKETCHFAB_API_TOKEN }}" }
+      - env: { SKETCHFAB_API_TOKEN: "${{ secrets.SKETCHFAB_API_TOKEN }}", BRAND: "${{ inputs.brand }}" }
         run: python tools/media/sketchfab_fetch.py "${{ inputs.models }}" out --shard "${{ matrix.s }}"
       - id: n
         run: echo "n=$(echo '${{ matrix.s }}' | tr / _)" >> $GITHUB_OUTPUT

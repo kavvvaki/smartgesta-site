@@ -1,0 +1,24 @@
+{
+ "renamed": {
+  "21162": [
+   "Pixel 4a with 5G",
+   "Pixel 4a 5G"
+  ],
+  "21193": [
+   "Pixel 8A",
+   "Pixel 8a"
+  ],
+  "21202": [
+   "Pixel 9A",
+   "Pixel 9a"
+  ]
+ },
+ "added": {
+  "268537": "Pixel 11",
+  "268538": "Pixel 11 Pro Fold"
+ },
+ "removed_dupes": {
+  "45821": "Pixel Fold",
+  "45823": "Pixel 9 Pro Fold"
+ }
+}

@@ -22,7 +22,7 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
 LIC = {"CC Attribution": "by", "CC Attribution-ShareAlike": "by-sa", "CC0 Public Domain": "cc0"}
 BAD = re.compile(r"(?i)\b(and|collection|case|casing|cover|concept|lowpoly|low poly|broken|cracked|stand|charger|buds|watch|tab)\b")
-OTHER = ["ultra", "plus", "fe", "edge", "lite", "core", "5 g", "pro", "mini", "special", "s"]
+OTHER = ["ultra", "plus", "fe", "edge", "lite", "core", "5 g", "pro", "mini", "special", "s", "a", "xl", "fold"]
 def matches(model, title):
     m, t = norm(model.replace("Galaxy ", "")), " " + norm(title) + " "
     if f" {m} " not in t or BAD.search(title): return False
@@ -36,7 +36,7 @@ res = {}
 for m in M:
     name = re.sub(r"\s*\(.*\)", "", m["name"]); q = urllib.parse.quote(f"Samsung {name}")
     rs, seen = [], set()
-    for qq in (f"Samsung {name}", name.replace("Galaxy ", "Samsung ")):
+    for qq in (f"{os.environ.get('BRAND', 'Samsung')} {name}", name.replace("Galaxy ", "Samsung ")):
         r = req(f"{API}/search?type=models&q={urllib.parse.quote(qq)}&downloadable=true&count=24") or {}
         rs += [x for x in r.get("results", []) if x["uid"] not in seen and not seen.add(x["uid"])]
     cands = []
