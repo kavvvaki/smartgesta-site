@@ -1,0 +1,103 @@
+{
+ "ids": {
+  "Google Pixel 4a": 21161,
+  "Google Pixel 4a 5G": 21162,
+  "Google Pixel 5": 21164,
+  "Google Pixel 5a 5G": 21168,
+  "Google Pixel 6": 21170,
+  "Google Pixel 6 Pro": 21169,
+  "Google Pixel 6a": 21174,
+  "Google Pixel 7": 21176,
+  "Pixel 7 Pro": 21175,
+  "Google Pixel 7a": 21181,
+  "Google Pixel Fold": 21184,
+  "Google Pixel 8": 21183,
+  "Google Pixel 8 Pro": 21182,
+  "Google Pixel 8a": 21193,
+  "Pixel 9": 21192,
+  "Google Pixel 9 Pro": 21189,
+  "Pixel 9 Pro XL": 21191,
+  "Pixel 9 Pro Fold": 21188,
+  "Pixel 9a": 21202,
+  "Pixel 10": 21200,
+  "Pixel 10 Pro": 21197,
+  "Pixel 10 Pro XL": 21199,
+  "Pixel 10 Pro Fold": 21196,
+  "Pixel 10a": 21205,
+  "Pixel 11": 268537,
+  "Pixel 11 Pro": 21204,
+  "Google Pixel 11 Pro XL": 21203,
+  "Pixel 11 Pro Fold": 268538
+ },
+ "moved": [
+  [
+   "Google Pixel 5a 5G",
+   "google-pixel-5-5g-moi-99-like-new-quoc-te-2-sim-online-den-Photoroom.png",
+   "Google Pixel 5"
+  ],
+  [
+   "Google Pixel 5a 5G",
+   "google-pixel-5-5g-moi-99-like-new-quoc-te-2-sim-online-xanh-Photoroom.png",
+   "Google Pixel 5"
+  ],
+  [
+   "Google Pixel 6",
+   "image (8).png",
+   "Google Pixel 6 Pro"
+  ],
+  [
+   "Google Pixel 6",
+   "pixel-6-header.png",
+   "Google Pixel 6 Pro"
+  ],
+  [
+   "Google Pixel 8 Pro",
+   "image (16).png",
+   "Google Pixel 8a"
+  ],
+  [
+   "Google Pixel 8 Pro",
+   "image (17).png",
+   "Google Pixel 8a"
+  ],
+  [
+   "Google Pixel 8 Pro",
+   "image (18).png",
+   "Google Pixel 8a"
+  ],
+  [
+   "Google Pixel 8 Pro",
+   "image (19).png",
+   "Google Pixel 8a"
+  ],
+  [
+   "Pixel 9",
+   "google-pixel-9-pro-1-Photoroom.png",
+   "Google Pixel 9 Pro"
+  ]
+ ],
+ "dropped": [
+  [
+   "Google Pixel 5",
+   "pixel-5-1000x1000-iode-Photoroom.png"
+  ]
+ ],
+ "bg": [
+  [
+   "Google Pixel 7",
+   "image (1).png"
+  ],
+  [
+   "Google Pixel 7",
+   "image (10).png"
+  ],
+  [
+   "Google Pixel 7",
+   "image.png"
+  ],
+  [
+   "Google Pixel 9 Pro",
+   "pixel-9pro_proxl.png"
+  ]
+ ]
+}
