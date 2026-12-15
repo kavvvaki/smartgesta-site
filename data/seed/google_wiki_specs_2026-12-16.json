@@ -1,0 +1,79 @@
+{
+ "268537": {
+  "url": "https://en.wikipedia.org/wiki/Pixel_11",
+  "specs": {
+   "release_date": "2026-08-20",
+   "os": "Android 17",
+   "soc": "Google Tensor G6",
+   "ram_gb": 12,
+   "storage_options_gb": [
+    256,
+    512
+   ],
+   "battery_mah": 4985,
+   "charging_wired_w": 30,
+   "wireless_qi2_w": 25,
+   "display_size_in": 6.3,
+   "display_resolution": "2424x1080",
+   "display_type": "OLED",
+   "display_ppi": 422,
+   "refresh_hz": 120,
+   "weight_g": 197,
+   "network_5g": "есть"
+  }
+ },
+ "268538": {
+  "url": "https://en.wikipedia.org/wiki/Pixel_11_Pro_Fold",
+  "specs": {
+   "release_date": "2026-08-20",
+   "os": "Android 17",
+   "soc": "Google Tensor G6",
+   "ram_gb": 16,
+   "storage_options_gb": [
+    256,
+    512,
+    1024
+   ],
+   "battery_mah": 4806,
+   "wireless_qi2_w": 25,
+   "display_outer": "6,4″ OLED LTPO, 2342×1080, 399 ppi, 1–120 Гц",
+   "weight_g": 239,
+   "network_5g": "есть"
+  }
+ },
+ "21162": {
+  "url": "https://en.wikipedia.org/wiki/Pixel_4a",
+  "specs": {
+   "storage_options_gb": [
+    128
+   ],
+   "battery_mah": 3885,
+   "display_size_in": 6.2,
+   "display_resolution": "2340x1080",
+   "display_type": "OLED",
+   "display_ppi": 413,
+   "network_5g": "есть"
+  }
+ },
+ "21203": {
+  "url": "https://en.wikipedia.org/wiki/Pixel_11_Pro",
+  "specs": {
+   "soc": "Google Tensor G6",
+   "storage_options_gb": [
+    256,
+    512,
+    1024
+   ]
+  }
+ },
+ "21204": {
+  "url": "https://en.wikipedia.org/wiki/Pixel_11_Pro",
+  "specs": {
+   "storage_options_gb": [
+    256,
+    512,
+    1024
+   ]
+  }
+ }
+}
