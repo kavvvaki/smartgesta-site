@@ -35,14 +35,17 @@ YR = re.compile(r"\s+\(?(20[2-3]\d)\)?(?=\s|$)")
 def parts(r):
     n = r[3]; m = YR.search(n); y = int(m.group(1)) if m else r[4]; n2 = YR.sub("", n)
     net = (NET.search(n2).group(1).upper() if NET.search(n2) else "")
-    base = re.sub(r"[^a-z0-9+]", "", NET.sub("", n2).lower())
+    base = re.sub(r"[^a-z0-9+]", "", re.sub(r"(?i)\s*plus\b", "+", NET.sub("", n2)).lower())
     return base, y, net
 def soc(i): return (d.get(str(i), {}).get("s", {}).get("soc") or [None])[0]
 def score(i):
     k = str(i); return (k in press) * 10000 + (k in media.get("ids", {})) * 1000 + (k in vids or k in m3d) * 500 + (k in prices) * 200 + len(d.get(k, {}).get("s", {}))
+try: PROTECT = {int(x["id"]) for x in json.load(open("data/seed/added_models.json"))}  # добавлены по источнику как отдельные модели
+except FileNotFoundError: PROTECT = set()
 grp = collections.defaultdict(list)
 for i, r in srow.items():
     if B[r[2]] in SKIP or (only and B[r[2]] != only): continue
+    if i in PROTECT: continue
     base, y, net = parts(r); grp[(r[2], base, y)].append((i, net))
 gone = set(); clusters = []
 for key, mem in grp.items():
