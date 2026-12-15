@@ -1,0 +1,141 @@
+{{Short description|2024 Android smartphone developed by Google}}
+{{Infobox mobile phone
+| name = Pixel 8a
+| image = Google Pixel 8a front.svg
+| image_size = 200
+| developer = [[Google]]
+| series = [[Google Pixel|Pixel]]
+| networks = {{flatlist|
+* [[GSM]]/[[EDGE (telecommunication)|EDGE]]
+* [[UMTS]]/[[HSPA+]]
+* [[LTE (telecommunication)|LTE]], [[LTE Advanced]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{Start date and age|2024|05|14}}
+| available = {{Collapsible list|framestyle=border:none; |title=May 2024
+|[[Australia]]
+|[[Austria]]
+|[[Belgium]]
+|[[Canada]]
+|[[Czech Republic]]
+|[[Denmark]]
+|[[France]]
+|[[Germany]]
+|[[Ireland]]
+|[[Italy]]
+|[[Japan]]
+|[[Netherlands]]
+|[[Norway]]
+|[[Poland]]
+|[[Portugal]]
+|[[Singapore]]
+|[[Spain]]
+|[[Sweden]]
+|[[Switzerland]]
+|[[Taiwan]]
+|[[United Kingdom]]
+|[[United States]]
+}}
+| discontinued = {{End date|2025|03|19}}
+| predecessor = [[Pixel 7a]]
+| successor = [[Pixel 9a]]
+| related = [[Pixel 8|Pixel 8 & 8 Pro]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| colors = {{plainlist|
+* {{Color sample|#3c4043}} Obsidian
+* {{Color sample|#e3ded9}} Porcelain
+* {{Color sample|#a7d1fa}} Bay
+* {{Color sample|#aefdc0}} Aloe
+}}
+| dimensions = {{convert|152.1|mm|in|abbr=on}} H <br /> {{convert|72.7|mm|in|abbr=on}} W <br /> {{convert|8.9|mm|in|abbr=on}} D
+| weight = {{convert|188|g|oz|abbr=on}}
+| os = '''Original:''' [[Android 14]] <br /> '''Current:''' [[Android 17]]
+| soc = [[Google Tensor G3]]
+| modem = [[Exynos]] 5300i
+| memory = 8 GB [[LPDDR5X]]
+| storage = 128 or 256&nbsp;GB [[Universal Flash Storage|UFS]] 3.1
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 4492 [[ampere hour|mAh]]
+| charging = Fast charging up to 18W<br />7.5W [[Qi (standard)|Qi]] wireless charging
+| input = * [[Multi-touch]] [[Touchscreen|screen]]
+* [[Fingerprint scanner]] (under display, optical)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Magnetometer]]
+| display = {{ubl|{{convert|6.1|in|mm|1|abbr=on}} [[1080p]] [[FHD+]] [[OLED]]  |{{resx|2400|1080}} px resolution, 20:9 [[Display aspect ratio|aspect ratio]] (~430 ppi density)  |[[High-dynamic-range|HDR]], 60-120{{nbsp}}Hz [[refresh rate]], [[Gorilla Glass|Corning Gorilla Glass 3]] }}
+| rear_camera = {{ubl
+ |64 [[Megapixel|MP]], {{f/}}1.9, 80° (wide), 1/1.73", 0.8&nbsp;μm, Quad-[[Bayer_filter|Bayer]] dual pixel PDAF, OIS
+ |13 [[Megapixel|MP]], {{f/}}2.2, 120˚ (ultrawide), 1.12&nbsp;μm
+ |Dual-LED flash, Pixel Shift, Auto-HDR, panorama
+ |4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS
+}}
+| front_camera = {{ubl
+ |13 [[Megapixel|MP]], {{f/}}2.2, 20mm (ultrawide), 1.12&nbsp;μm
+ |Auto-HDR, panorama
+ |4K@30fps, 1080p@30fps
+}}
+| sound = {{ubl|[[Stereo speakers]]|2 microphones|Noise suppression}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 6E]] + HE80 + [[MIMO]]
+* [[Bluetooth 5.3]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]] / [[Quasi-Zenith Satellite System|QZSS]])
+* [[USB-C]]: [[USB 10Gbps]]
+}}
+| water_resistance = [[IP code|IP67]]
+| website = {{URL|https://store.google.com/product/pixel_8a|Pixel 8a}}
+| references = <ref>{{cite web |url= https://store.google.com/sg/product/pixel_8a_specs?hl=en-GB|title= Google Pixel 8a - Tech Specs|last= |first= |date= 7 May 2024|website= Google Store|publisher= |access-date= |quote=}}</ref>
+}}
+The '''Pixel 8a''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by Google as part of its [[Google Pixel]] product line. It serves as a mid-range variant within the [[Pixel 8]] series. Pixel 8a shares a similar design with the rest of the Pixel 8s, with the major differences between them being the thinner camera visor. The device has similar features and functionality with the Pixel 8, with the main focus of this phone being the AI tools that come bundled with it.
+
+== History ==
+The Pixel 8a was announced and made available for pre-order in the US on May 7, 2024. Unlike most previous A-series Pixel phones, the Pixel 8a was not announced at the annual [[Google I/O]] event, instead coming a week earlier.<ref>{{Cite web |last=Villas-Boas |first=Antonio |editor-last=Lynch |editor-first=John |date=May 7, 2024 |title=Google reveals the Pixel 8a, an affordable phone with flagship performance and cameras — here's how to order |url=https://www.businessinsider.com/guides/tech/google-pixel-8a-order-release-date-price-features-specs |url-status=live |archive-url=https://web.archive.org/web/20240507163054/https://www.businessinsider.com/guides/tech/google-pixel-8a-order-release-date-price-features-specs |archive-date=May 7, 2024 |access-date=May 14, 2024 |website=[[Business Insider]]}}</ref><ref> {{cite web |url= https://www.tomsguide.com/phones/google-pixel-phones/google-pixel-8a|title= Google Pixel 8a arrives — price, specs and AI features|last= Philip|first= Michaels|date= 7 May 2024|website= Tom's Guide|publisher= |access-date= |quote=}}</ref><ref> {{cite web |url= https://www.phonearena.com/pixel-8a-release-date-price-features-news|title= Google Pixel 8a: release date, pricing, features and specs|last= Mariyan|first= Slavov|date= 7 May 2024|website= Phone Arena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.gsmarena.com/google_announces_pixel_8a_starts_at_499-news-62761.php|title= Google announces Pixel 8a, starts at $499|last= |first= |date= 7 May 2024|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.androidauthority.com/google-pixel-8a-3353772/|title= Google Pixel 8a is here: Release date, specs, price, and everything you need to know|last= Scott|first= Brown|date= 7 May 2024|website= Android Authority|publisher= |access-date= |quote=}}</ref>
+
+== Design ==
+[[File:Rear view of Pixel 8a.jpg|left|thumb|The back of Pixel 8a in Obsidian]]
+The front is made of [[Corning Inc.|Corning]] [[Gorilla Glass|Gorilla Glass 3]], the back is made of plastic, and the frame is made of [[Aluminium|aluminum]]. The Pixel 8a also features an [[IP code|IP67]] dust and water resistance rating.<ref>{{Cite web |last=Li |first=Abner |date=2024-05-07 |title=Google Pixel 8a hands-on: Refined design defined by $499 [Gallery] |url=https://9to5google.com/2024/05/07/pixel-8a-announcement-hands-on/ |access-date=2024-09-11 |website=9to5google.com}}</ref>
+
+Generally, the only design differences between the Pixel 8a and the [[Pixel 7a]] are the matte coating of the back and more rounded corners, similar to the Pixel 8.
+
+On the bottom side of the smartphone there is a [[USB-C]] port supporting [[USB 10Gbps]] and two cutouts for the loudspeaker (to the right from USB-C) and for the microphone. On the top side, there is a [[mmWave]] antenna on the US model and the additional microphone. On the left side, there is a SIM tray for one [[nano-SIM]] card. On the right side, there is the volume rocker and the power button.
+
+The Pixel 8a is sold in the following colors:
+{| class="wikitable"
+! Color
+! Name
+|-
+| class="mw-no-invert" style="background-color: #3c4043;" |
+| Obsidian
+|-
+| class="mw-no-invert" style="background-color: #e3ded9;" |
+| Porcelain
+|-
+| class="mw-no-invert" style="background-color: #a7d1fa;" |
+| Bay
+|-
+| class="mw-no-invert" style="background-color: #aefdc0;" |
+| Aloe
+|}
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{Commons category|Google Pixel 8a|Google Pixel 8a}}
+* {{official website|https://store.google.com/product/pixel_8a}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+
+{{Google-stub}}

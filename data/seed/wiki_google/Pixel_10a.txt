@@ -1,0 +1,143 @@
+{{Short description|2026 Android smartphone by Google}}
+{{Infobox mobile phone
+| name = Pixel 10a
+| codename = 
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Google Pixel 10a (Lavender, front).svg
+| image_size = 212px
+| alt = 
+| caption = The front side of the Pixel 10a, in the Lavender color
+| brand = [[Google]]
+| developer = Google
+| manufacturer = 
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = Berry, Lavender, Fog, Obsidian
+| series = [[Google Pixel|Pixel]]
+| model_number = 
+| networks = 
+| released = {{Start date and age|2026|03|05}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Pixel 9a]]
+| successor = 
+| related = [[Pixel 10]], [[Pixel 10 Pro|Pixel 10 Pro & 10 Pro XL]], [[Pixel 10 Pro Fold]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{ubl|{{abbr|H|Height}}:&nbsp;{{convert|153.9|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|73.0|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|9.0|mm|in|1|abbr=on|order=flip}}}}
+| weight = {{convert|6.5|oz|g|abbr=on}}
+| os = '''Original:''' [[Android 16]] <br/> '''Current:''' [[Android 17]]
+| soc = [[Google Tensor G4]]
+| cpu = 
+| gpu = 
+| modem = [[Exynos]] 5400
+| memory = 8 GB [[LPDDR5X]]
+| storage = 128 (except India) or 256&nbsp;GB [[Universal Flash Storage|UFS]] 3.1
+| memory_card = 
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 5100 [[ampere-hour|mAh]]
+| charging = 30W fast charging<br />10W [[Qi (standard)|Qi]] wireless charging
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{ubl|{{convert|6.3|in|mm|0|abbr=on}} [[1080p]] [[FHD+]] [[OLED|pOLED]]  |{{resx|1080|2424}} px resolution, 20:9 [[Display aspect ratio|aspect ratio]] (~422.2 ppi density)  |[[High-dynamic-range|HDR]], 60-120{{nbsp}}Hz [[refresh rate]] }}
+| external_display = 
+| rear_camera = {{ubl
+ |48 [[Megapixel|MP]], {{f/}}1.7, 82° (wide), 1/2", 0.8&nbsp;μm, Quad-PD Dual Pixel CLAF, [[Optical Image Stabilization|OIS]]
+ |13 [[Megapixel|MP]], {{f/}}2.2, 120˚ (ultrawide), 1/3.1", 1.12&nbsp;μm, [[Electronic image stabilization|EIS]]
+ |Pixel Shift, Auto-HDR, panorama
+ |4K@30/60fps, 1080p@30/60/120fps; gyro-EIS, OIS
+}}
+| front_camera = {{ubl
+ |13 [[Megapixel|MP]], {{f/}}2.2, 96.1° (ultrawide), 1.12&nbsp;μm
+ |Auto-HDR, panorama
+ |4K@30fps, 1080p@30fps
+}}
+| sound = 
+| connectivity = {{flatlist|
+* [[Wi-Fi 6E]] + 2x2 [[MIMO]]
+* [[Bluetooth 6.0]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]])
+* [[USB-C]]: [[USB 10Gbps]]
+}}
+| water_resistance = [[IP code|IP68]]
+| made_in = Vietnam, India
+| other = {{ubl
+|[[Gorilla Glass]] 7i cover
+|[[Composite material|Composite matte]] back
+|[[Titan M|Titan M2]] security module
+}}
+| sar = 
+| hac = 
+| website = {{ubl|{{URL|https://store.google.com/product/pixel_10a|Pixel 10a}}
+}}
+| references = <ref>{{cite web |url= https://store.google.com/us/product/pixel_10a_specs|title= Google Pixel 10a - Tech Specs|last= |first= |date= 18 February 2026|website= Google Store|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://support.google.com/pixelphone/answer/7158570|title= Pixel phone hardware tech specs|last= |first= |date= 18 February 2026|website= Google Support|publisher= |access-date= |quote=}}</ref>
+}}
+
+The '''Pixel 10a''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. It serves as a mid-range variant of the [[Pixel 10]] series, with similarities in design, software, and other features to its more premium counterparts.
+
+== History ==
+The Pixel 10a was teased in a preview posted to the Made By Google [[YouTube]] channel on February 4, 2026, indicating a pre-order date of February 18.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=HIkj4yz2t_E |title=Google Pixel 10a: A phone with more in store, in store soon |date=2026-02-04 |last= |type=Video |access-date=2026-02-04 |via=YouTube}}</ref> This puts its one month earlier in the year than its predecessor the [[Pixel 9a]], and nearly 4 months earlier than the [[Pixel 8a]] the year prior to that. Its release date was on March 5, 2026, making it by far the earliest date for a Pixel smartphone to be released during a calendar year.<ref>{{Cite web |title=Google Pixel 10A Launches Today: New Features, Price Breakdown |url=https://www.cnet.com/news-live/google-pixel-10a/ |access-date=2026-02-18 |website=CNET |language=en}}</ref>
+
+On April 7 of that year, the phone became available for pre-order in Japan, with a release date set for May 20. An exclusive color variant called Isai Blue was added in addition to the other colors; it is only available in a 256&nbsp;GB configuration, comes in a custom box, with a bumper case and stickers additionally. Google partnered with the art lifestyle brand HERALBONY to develop the Japan-exclusive model to select the color and design the stickers, and the software includes a matching wallpaper and themed icon pack designed by their artists.<ref>{{Cite web |last=Schoon |first=Ben |date=2026-04-07 |title=Google Pixel 10a finally launches in Japan with exclusive 'Isai Blue' color [Video] |url=https://9to5google.com/2026/04/06/google-pixel-10a-exclusive-blue-color-launch/ |access-date=2026-04-07 |website=9to5Google |language=en-US}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The Pixel 10a has a nearly identical footprint as the Pixel 9a, with the rear cameras being entirely flush with the body instead of a thin protrusion, eliminating the camera cutout found on the other models in the family.<ref name=":0">{{Cite web |last=Zeman |first=Eric |date=2026-02-18 |title=I Tried the Pixel 10a, and Its Flat Camera Bar Feels Amazing |url=https://www.pcmag.com/news/i-tried-the-pixel-10a-and-its-flat-camera-bar-feels-amazing |access-date=2026-02-20 |website=PCMAG |language=en}}</ref> The body is also squared up with flat rails and rounded edges, matching the rest of the Pixel 10 series.
+
+It comes in four colors primarily, namely Berry, Lavender, Fog, and Obsidian. Upon its announcement, Google also updated the [[Pixel Buds 2a]] [[wireless earbuds]] by adding Fog and Berry color variants to match the phone.<div class="overflowbugx" style="overflow:auto; width:auto">
+<!--Hex codes pulled from Google Store website-->{| class="wikitable" style="text-align: center; width:40em; height:18em;"
+! colspan="4" |Pixel 10a
+|-
+|[[File:Google Pixel 10a (Lavender, back).svg|alt=Diagram of a Pixel 10a smartphone in light purple.|frameless|151x151px]]
+|[[File:Google Pixel 10a (Berry, back).svg|alt=Diagram of a Pixel 10a smartphone in red.|frameless|151x151px]]
+|[[File:Google Pixel 10a (Fog, back).svg|alt=Diagram of a Pixel 10a smartphone in light green.|frameless|151x151px]]
+|[[File:Google Pixel 10a (Obsidian, back).svg|alt=Diagram of a Pixel 10a smartphone in black.|frameless|151x151px]]
+|-
+|{{Color icon|#C9D1F8|}} Lavender
+|{{Color icon|#F34656|}} Berry
+|{{Color icon|#E7EFEE|}} Fog
+|{{Color icon|#2B2B2B|}} Obsidian
+|}
+</div>
+
+=== Hardware ===
+Nearly all hardware specifications remain unchanged from its predecessor. All cameras use identical sensors, with 48&nbsp;MP resolution for the [[Wide-angle lens|wide]], 13&nbsp;MP for the [[Ultra wide angle lens|ultrawide]], and 13&nbsp;MP for the [[Front-facing camera|front-facing selfie]] cameras.
+
+The display has a slightly higher peak brightness at 3000&nbsp;nits, but the same resolution and 120&nbsp;Hz refresh rate. The bezels are nearly 10% thinner, although visually, it looks identical.<ref>{{Cite web |last=Li |first=Abner |date=2026-02-18 |title=Pixel 10a hands-on: Peak design, peaked specs |url=https://9to5google.com/2026/02/18/google-pixel-10a-announcement-hands-on/ |access-date=2026-02-18 |website=9to5Google |language=en-US}}</ref> It upgrades to [[Corning Inc.|Corning]] [[Gorilla Glass]] 7i on the screen, adding additional impact resistance and durability.<ref name=":0" />
+
+A notable similarity is using the previous generation [[Google Tensor G4|Tensor G4]], the same chip found in the Pixel 9 series, to power the phone instead of using the current generation [[Google Tensor G5|Tensor G5]] SoC.<ref>{{Cite web |last=Peter |title=Google Pixel 10a arrives with old Tensor G4, faster charging and the same price |url=https://www.gsmarena.com/google_pixel_10a_arrives_with_old_tensor_g4_faster_charging_and_the_same_price-news-71611.php |access-date=2026-02-20 |website=GSMArena.com |language=en-US}}</ref> This marks an alteration in the precedent established by A-series Pixels starting with the [[Pixel 6a]] onwards, which used the same Tensor processor as the current generation.
+
+Dissimilar from the Pixel 9a is the upgraded [[Exynos|Exynos 5400]] modem, the same found in the Pixel 9 and Pixel 9 Pro phones, as well as the current Pixel 10 series. This gains the Pixel 10a satellite connectivity, enabling the ability to [[Satellite emergency notification device|contact emergency services via satellite]] through a feature dubbed "Satellite SOS".<ref>{{Cite web |date=2026-02-18 |title=The Pixel 10a brings a welcome connectivity upgrade over Pixel 9a |url=https://www.androidauthority.com/google-pixel-10a-modem-3639784/ |access-date=2026-02-20 |website=Android Authority |language=en}}</ref>
+
+=== Software ===
+The Pixel 10a ships with [[Android 16]] and the updated [[Material 3 Expressive]] UI out of the box.<ref>{{Cite web |last=published |first=Sanuj Bhatia |date=2026-02-18 |title=The Pixel 10a is official, and it's one of Google's smallest upgrades yet |url=https://www.androidcentral.com/phones/google-pixel/pixel-10a-official-launch |access-date=2026-02-20 |website=Android Central |language=en}}</ref><ref>{{Cite web |title=Google Pixel 10a Price, Specs & Limited-Time Launch Offers |url=https://store.google.com/intl/en/ideas/articles/meet-google-pixel-10a/ |access-date=2026-02-20 |website=Google Store |language=en-us}}</ref> Based on [[Material You]] UI design language, Material 3 Expressive updates font & icon styles, makes text, time, buttons, and icons expand and scale dynamically. It also makes animations more fluid and haptic feedback more frequent throughout interfaces. It gives the notification bar with a updated look and allows users to resize tiles in the Quick Settings panel, allowing for more customization.
+
+Much akin to the rest of the Pixel 10 Series, it ships with multiple AI-powered features. New ones that were introduced with that generation include Camera Coach, a [[Gemini (chatbot)|Gemini]]-powered guide in the Camera app that provides step-by-step instructions for proper framing and composition when taking photos, and Conversational photo editing in [[Google Photos]], allowing users to dictate changes they wish to make to an image.<ref>{{Cite web |last=published |first=Tom Pritchard |date=2026-02-18 |title=Google Pixel 10a launch — here's all the best AI features you can use |url=https://www.tomsguide.com/phones/google-pixel-phones/google-pixel-10a-launch-heres-all-the-best-ai-features-you-can-use |access-date=2026-02-20 |website=Tom's Guide |language=en}}</ref><ref>{{Cite web |date=2026-02-18 |title=Pixel 10a: Everything you need, at a price you’ll love |url=https://blog.google/products-and-platforms/devices/pixel/google-pixel-10a/ |access-date=2026-02-20 |website=Google |language=en-us}}</ref> Some features like Magic Cue and various AI models that run on-device, appear to be excluded from the Pixel 10a, most likely due to memory constraints and a less-powerful TPU compared to Tensor G5 found in the rest of the Pixel 10 series.<ref>{{Cite web |date=2026-02-18 |title=Pixel 10a vs Pixel 10: Google made this decision easy for me |url=https://www.androidauthority.com/pixel-10a-vs-pixel-10-3641675/ |access-date=2026-02-20 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Barr |first=Kyle |date=2026-02-18 |title=Google Pixel 10a Hands-On: Basically the Same Phone as the Pixel 9a |url=https://gizmodo.com/google-pixel-10a-is-the-same-damn-phone-as-pixel-9a-2000722838 |access-date=2026-02-20 |website=Gizmodo |language=en-US}}</ref>
+
+== References ==
+<!-- Inline citations added to your article will automatically display here. See en.wikipedia.org/wiki/WP:REFB for instructions on how to add citations. -->
+{{reflist}}
+
+== External links ==
+* {{official website|https://store.google.com/product/pixel_10a}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2026]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

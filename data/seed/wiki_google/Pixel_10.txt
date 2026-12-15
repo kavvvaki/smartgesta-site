@@ -1,0 +1,171 @@
+{{Short description|2025 Android smartphone developed by Google}}
+{{for-multi|Pro models|Pixel 10 Pro|the foldable model|Pixel 10 Pro Fold}}{{More citations needed|date=August 2026}}
+{{Infobox mobile phone
+| name = Pixel 10
+| image = [[File:Pixel 10 front (Indigo).svg|frameless|212px]]
+| alt = Diagram of the Pixel 10 smartphone. This image is redrawn from a Google Store (U.S.) raster image with properly-scaled screen and bezel sizes.
+| caption = Diagram of the Pixel 10, in "Indigo"
+| developer = [[Google]]
+| manufacturer = 
+| colors = {{ubl
+  | {{Color icon|#5570CA|}} Indigo
+  | {{Color icon|#D4DAED|}} Frost
+  | {{Color icon|#DDF09E|}} Lemongrass
+  | {{Color icon|#2B2B2B|}} Obsidian
+}}
+| series = [[Google Pixel|Pixel]]
+| networks = {{flatlist|
+* [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+* [[UMTS]] / [[HSPA+]] / [[HSDPA]]
+* [[LTE (telecommunication)|LTE]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{
+Start date and age|2025|08|28
+}}
+| available = 
+| discontinued = {{End date|2026|08|12}}
+| predecessor = {{ubl|[[Pixel 9]]}}
+| successor = {{ubl|[[Pixel 11]]}}
+| related = [[Pixel 10 Pro|Pixel 10 Pro & 10 Pro XL]] <br /> [[Pixel 10 Pro Fold]] <br /> [[Pixel 10a]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{ubl
+|{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|152.8|mm|in|1|abbr = on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|72|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.6|mm|in|1|abbr=on|order=flip}}}}
+}}
+| weight = {{convert|204|g|oz|abbr = on|order=flip}}
+| os = [[Android 16]], upgradable to [[Android 17]]
+| soc = [[Google Tensor]] G5
+| cpu = 1x 3.78&nbsp;GHz [[ARM Cortex-X4|Cortex-X4]] + 5x 3.05&nbsp;GHz [[ARM Cortex-A725|Cortex-A725]] + 2x 2.25&nbsp;GHz [[ARM Cortex-A520|Cortex-A520]]
+| gpu = 2x 1.1&nbsp;GHz PowerVR DXT-48-1536
+| modem = [[Samsung Exynos]] 5400
+| memory = 12&nbsp;GB [[LPDDR5X]]
+| storage = {{ubl
+|128&nbsp;GB [[Universal Flash Storage|UFS]] 3.1,
+|256&nbsp;GB UFS 4.0
+}}
+| sim = {{ubl
+ |Dual [[eSIM]] (US)
+ |[[Nano-SIM]] and eSIM (elsewhere)
+}}
+| battery = 4970&nbsp;[[mAh]]
+| charging = 29&nbsp;W fast charging
+15&nbsp;W [[Qi (standard)|Qi2]] wireless charging
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{convert|161|mm|in|1|abbr = on|order=flip}} [[FHD+]] [[1080p]] [[OLED]]
+{{resx|2424|1080}}&nbsp;px (20:9) [[Display aspect ratio|aspect ratio]] at 422&nbsp;[[Pixels per inch|ppi]]
+[[High-dynamic-range television|HDR]], 60–120&nbsp;[[Hertz|Hz]] [[refresh rate]]
+| rear_camera = {{ubl
+|48 MP, {{f/}}1.7, 82˚ [[field of view]] (wide), 1/2"
+|13 MP, {{f/}}2.2, 120˚ field of view (ultrawide), 1/3.1"
+|10.8 MP, {{f/}}3.1, 23° field of view (telephoto), 5x [[optical zoom]], 1/3.2"
+|[[4K resolution|4K]] video at 24, 30, or 60 FPS
+|[[1080p]] video at 24, 30, or 60 FPS
+}}
+| front_camera = 10.5 MP, {{f/}}2.2, 95˚ field of view (ultrawide)
+4K video at 24, 30, or 60 FPS
+1080p video at 24, 30, or 60 FPS
+| sound = {{ubl|[[Stereo speakers]]|3 microphones|Noise suppression|[[Spatial audio]]}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 6E]] + [[MIMO]]
+* [[Bluetooth 6.0]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]])
+* [[USB-C]] 3.2
+}}
+| other = {{ubl
+|[[Gorilla Glass]] Victus 2 cover
+|Gorilla Glass Victus 2 back
+|[[Titan M|Titan M2]] security module
+}}
+| water_resistance = [[IP68]]
+| made_in = 
+| website = {{ubl|{{URL|https://store.google.com/product/pixel_10|Pixel 10}}
+}}
+| references = <ref>{{Cite web |title=Google Pixel 10 Features & Specs |url=https://store.google.com/product/pixel_10_specs?hl=en-US |access-date=2025-08-25 |website=Google Store |language=en-US}}</ref><ref>{{Cite web |last=Siddharth |title=Google Pixel 10 announced with triple rear cameras, Tensor G5 |url=https://www.gsmarena.com/google_pixel_10_with_triple_rear_cameras_tensor_g5_announced-news-69128.php |access-date=2025-08-27 |website=GSMArena.com |language=en-US}}</ref>
+}}
+
+The '''Pixel''' '''10''' is an [[Android (operating system)|Android]] [[smartphone]] designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. It was announced on August 20, 2025 at the [[Made by Google]] keynote in [[Brooklyn, New York]].<ref name=":0">{{Cite web |last=Li |first=Abner |date=2025-08-20 |title=Everything announced at Made by Google 2025: Pixel 10, Pixel Watch 4, & more |url=https://9to5google.com/2025/08/20/made-by-google-2025-announcements/ |access-date=2026-08-03 |website=9to5Google |language=en-US}}</ref><ref name=":1">{{Cite web |last=Li |first=Abner |date=2025-07-16 |title=Google announces August 20 event for Pixel 10 and Pixel Watch 4 |url=https://9to5google.com/2025/07/16/made-by-google-2025-invite/ |access-date=2026-08-03 |website=9to5Google |language=en-US}}</ref> It is the successor to the [[Pixel 9]], with a modest facelift to the design introduced with that series. It features the [[Google Tensor G5]] [[system-on-chip]], a new [[Qi2]]-ready Pixelsnap magnetic accessory support, and [[Gemini (chatbot)|Gemini]]-powered [[artificial intelligence]] features, and comes pre-installed with [[Android 16]] and newly-added [[Material 3 Expressive]] UI theming.<ref name=":0" />
+
+== History ==
+The Pixel 10 was officially announced on August 20, 2025, with the [[Pixel 10 Pro]], [[Pixel 10 Pro XL]], and [[Pixel 10 Pro Fold]] at the [[Made by Google]] keynote in [[Brooklyn, New York]]. The launch event was hosted by [[Late-night talk show|late-night]] comedian [[Jimmy Fallon]] and featured appearances by [[NBA]] star [[Stephen Curry]], [[Formula One]] driver [[Lando Norris]], and the musical group [[Jonas Brothers]], where they also premiered the music video of "[[I Can't Lose (Jonas Brothers song)|I Can't Lose]]" which was also filmed on the Pixel 10 Pro.<ref name=":1" /><ref name=":0" /><ref>{{Cite web |last=Li |first=Abner |date=2025-08-19 |title=Jimmy Fallon is ‘officially hosting’ Google’s Pixel 10 event |url=https://9to5google.com/2025/08/19/pixel-10-event-host/ |access-date=2026-08-03 |website=9to5Google |language=en-US}}</ref>
+
+Preorders began the same day, and it was eventually released in the United States<!--Do not add other countries, this is an American product--> on August 28. The Pixel 10 Series was also joined by the [[Pixel Watch 4]] and [[Pixel Buds 2a]] as companion accessories for the lineup. The Made By Google '25 event marks the second time Google has released its flagship Pixel products in August, before the [[Apple Inc.|Apple]] September Event for its annual [[iPhone]] release.<ref name=":0" />
+
+=== Marketing ===
+Ahead of the launch event, Google released several teaser videos previewing the phones, including one that poked fun at [[Apple Inc.|Apple]]'s delayed launch of [[Apple Intelligence]].<ref>{{Cite web |last=Li |first=Abner |date=2025-08-04 |title=Google Pixel 10 ‘Soon’ teaser goes hard on iPhone’s AI Siri delays [Video] |url=https://9to5google.com/2025/08/04/pixel-10-soon-teaser/ |access-date=2026-08-03 |website=9to5Google}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The Pixel 10's appearance is very similar to that of the Pixel 9 and Pixel 10 Pro models, with flat sides, rounded corners, and an oval-shaped camera bar. However, there are 3 cameras on the Pixel 10's camera bar as opposed to 2 on the Pixel 9. It shares the same exact dimensions as the Pixel 10 Pro, with a 6.3" even-bezeled display, and introduces a [[Telephoto lens|telephoto]] sensor, making it the first non-Pro Pixel with a rear triple-camera configuration.<ref name=":2">{{Cite web |last=Wilde |first=Damien |date=2025-08-20 |title=Pixel 10 camera adds ‘Camera Coach’, 100x ‘Pro Res Zoom’ 24fps video, plus more new features |url=https://9to5google.com/2025/08/20/pixel-10-camera-features/ |access-date=2026-08-03 |website=9to5Google}}</ref>
+
+It comes in four different colors: Obsidian, Frost, Lemongrass, and Indigo, inspired by the “Really Blue” color from the [[Pixel (1st generation)|first Pixel smartphone]].<ref name=":0" />{{Screen reader-only|Color options for the Pixel 10}}<!-- Hex codes pulled from Google Store website -->
+<div class="overflowbugx" style="overflow:auto; width:auto">
+{| class="wikitable" style="text-align: center; width:70em; height:18em;"
+! colspan="4" |Pixel 10
+|-
+| [[File:Pixel 10 back (Indigo).svg|72px|frameless|alt=Diagram of a Pixel 10 smartphone in indigo.]]
+| [[File:Pixel 10 back (Frost).svg|72px|frameless|alt=Diagram of a Pixel 10 smartphone in frost.]]
+| [[File:Pixel 10 back (Lemongrass).svg|72px|frameless|alt=Diagram of a Pixel 10 smartphone in lemongrass.]]
+| [[File:Pixel 10 back (Obsidian).svg|72px|frameless|alt=Diagram of a Pixel 10 smartphone in obsidian.]]
+|-
+| {{Color icon|#5570CA|}} Indigo
+| {{Color icon|#D4DAED|}} Frost
+| {{Color icon|#DDF09E|}} Lemongrass
+| {{Color icon|#2B2B2B|}} Obsidian<br />
+|}</div>
+
+=== Hardware ===
+Like its predecessor, the Pixel 10 features a 6.3" Actua Display with a [[FHD+]] [[1080p]] resolution and a [[120 Hz]] maximum [[refresh rate]], however the display has a greater peak brightness of 3000 nits.<ref name=":0" />
+
+The camera system adds a 10.8 [[Megapixel|MP]] 5x telephoto lens in addition to the [[Wide-angle lens|wide-angle]] and [[Ultra wide angle lens|ultrawide]] cameras, but this additional camera comes with a slight downgrade of the other two sensors. The 50 MP Wide and 48 MP Ultrawide sensors found in the Pixel 9 (which matched the Pixel 9 Pro models) is replaced by a smaller 50 MP wide sensor, which matches the [[Pixel 9a]], and a 13MP ultrawide respectively. It keeps the same 10.5 MP selfie camera as the Pixel 9. Camera AI feature Auto Best Take Automatically combines multiple group photos to select the best expression for each person. Auto Unblur Uses AI to detect and sharpen blurry photos, working on both faces and other subjects.<ref name=":2" />
+
+The custom Google [[Google Tensor#G5|Tensor G5]] [[System on a chip|System-on-Chip]] (SoC) is a noticeable upgrade over the [[Google Tensor#G4|Tensor G4]] and other previous Tensor processors. Instead of using [[Samsung Exynos]] fabrication, Google switched their chip manufacturer to [[TSMC]], and used their state of the art N3E [[3 nm process#3 nm process nodes|3nm processing node]] that many other smartphone chips use, such as the [[Apple A18 Pro]] and [[List of Qualcomm Snapdragon systems on chips|Snapdragon 8 Elite]]. Compared to Exynos, it provides better efficiency, performance improvements, and runs at lower temperatures, which often plagued older Pixel models.<ref>{{Cite web |date=2023-05-15 |title=Pixel users see severe battery drain, overheating (Update: Google response) |url=https://www.androidauthority.com/pixel-6-pixel-7-battery-drain-overheating-3324594/ |access-date=2025-07-31 |website=Android Authority |language=en}}</ref><ref>{{Cite web |date=2024-11-08 |title=Google Pixel 11's Tensor G6 might be a downgrade, but could also fix some big Pixel phone flaws |url=https://www.androidauthority.com/google-tensor-g6-downgrades-3497725/ |access-date=2025-07-31 |website=Android Authority |language=en}}</ref> Although it uses a similar 8-core configuration as the Tensor G4, it outperforms it in single-core and multicore benchmarks, and outlasts it in terms of battery efficiency. It uses the same Samsung [[Exynos#List of Exynos modems|Exynos 5400 modem]] as the Tensor G4, allowing for [[Communications satellite|satellite connectivity]] for [[Satellite emergency notification device|contacting emergency services]] in dead zones.
+
+The Pixel 10 also adds "Pixelsnap", a Google-branded feature that adds a circular magnet array to the back of the phone to align cases, wallets, phone mounts, stands, wireless charging pucks, and other accessories using the magnetic field. It uses the [[Qi 2|Qi2]], the wireless charging standard, which introduced the [[MagSafe (wireless charger)|MagSafe]] magnetic pattern found in iPhones starting with the [[iPhone 12]] series. It supports the latest Qi2 Standard, which allows for wireless charging speeds up to 15 [[watt]]s with Qi2-compatible chargers, such as the new Google Pixelsnap Charger released alongside the Pixel 10 Series.<ref>{{Cite web |date=2025-08-20 |title=The Pixel 10 phones go all-in on Qi2 with Pixelsnap, but one model's leading the pack |url=https://www.androidauthority.com/google-pixel-10-qi2-pixelsnap-accessories-3586593/ |access-date=2025-08-31 |website=Android Authority |language=en}}</ref> It is the first Android smartphone primarily available in the western market to have magnets built into the phone's back, like iPhones, and one of a few to include it internationally.
+
+=== Software ===
+The Pixel 10 Series comes pre-installed with [[Android 16]], with the recently-announced [[Material 3 Expressive]] UI theming also onboard at launch. It is based on the same [[Material You]] theming introduced with the [[Pixel 6]] series and Android 12. It is the third of the Android smartphone series that offers 7 years of support, after the [[Pixel 8]] and [[Pixel 9]]. It changes font & icon styles, makes text, time, buttons, and icons expand and scale dynamically. Furthermore, it makes animations more fluid and makes haptics more frequent throughout interfaces, and overhauls the notification bar and Quick Settings panel to allow for more customization.<ref name=":0" />
+
+Exclusive to the Pixel 10 Series are multiple AI-powered features. Magic Cue is an agentic suggestion integration that leverages on-device machine learning to provide relevant information to the user during a text conversation or phone call. It scans information in emails, messages, notes, and surfaces relevant suggestions to autofill in a text message or display during a phone call. It is only integrated with Google services at the moment, such as [[Gmail]], Keep Notes, [[Google Messages]], [[Google Calendar]], etc.<ref name=":0" />
+
+Camera Coach is a [[Gemini (chatbot)|Gemini]]-powered virtual guide that assists the user in taking photos in the Camera app by providing step-by-step instructions for proper framing, lighting, composition and more. It does not run on-device, and therefore reliant on an internet connection to function.<ref name=":2" />
+
+Pixel Studio, an AI-powered Image Generator app introduced with the Pixel 9 series, was upgraded to use Google's Imagen 4 model, which can produce higher-quality images with more accurate prompts. It now supports people generation and text rendering within images.
+
+Voice Translate is a toggleable, real-time call translator that runs on-device. The specialized AI voice model uses 2–3 seconds of wordexs to generate a realistic personification of your voice that is then translated into another language to the user on the other line.<ref>{{Cite web |date=2025-09-05 |title=The Pixel 10 lets you translate your voice in real-time during a call. Here's how |url=https://www.androidcentral.com/phones/google-pixel/how-use-voice-translate-during-phone-calls |access-date=2025-09-08 |website=Android Central |language=en}}</ref>
+
+It has been reported that the Battery Health Assistance feature, that slows charging speed and reduces battery capacity over time, is mandatory on all Pixel 10 models.<ref>{{cite web |access-date=August 27, 2025 |title=The Pixel 10 battery is basically programmed to tap out after 200 cycles |url=https://www.androidcentral.com/phones/google-pixel/the-pixel-10s-battery-takes-a-hit-after-200-cycles-courtesy-of-a-feature-you-cant-switch-off |date=August 25, 2025 |website=Android Central |first1=Jay |last1=Bonggolto}}</ref> It begins lowering voltage after 200 charge cycles and keeps adjusting until it reaches 1,000 cycles.
+
+== Reception ==
+The Pixel 10 series has received mixed to positive reviews. Stephen Radochia of ''Android Police'' describes the phone's software as easy to use, and friendly to first-time Android users, especially coming from an iPhone previously.<ref>{{Cite web |last=Radochia |first=Stephen |date=2025-08-27 |title=The Google Pixel 10 is the Android you buy when you're sick of using an iPhone |url=https://www.androidpolice.com/google-pixel-10-review/ |access-date=2025-09-08 |website=Android Police |language=en}}</ref> In the same cadence, Philip Berne from ''[[TechRadar]]'' states how Pixelsnap "steals MagSafe's thunder", and the addition of the telephoto camera "tops whatever a comparable iPhone can shoot."<ref>{{Cite web |date=2025-08-20 |title=iPhone fans, take note: the Google Pixel 10 is the phone you were hoping Apple would make |url=https://www.techradar.com/phones/google-pixel-phones/google-pixel-10-review |access-date=2025-09-08 |website=TechRadar |language=en}}</ref> ''[[The Verge]]''<nowiki/>'s Allison Johnson details the AI features as "still hit-or-miss", with Magic Cue sometimes bearing irrelevant information, but "easy enough to ignore when its suggestions are off the mark."<ref>{{Cite web |last=Johnson |first=Allison |date=2025-09-06 |title=Google Pixel 10 review: perfectly fine |url=https://www.theverge.com/reviews/772813/google-pixel-10-review |access-date=2025-09-08 |website=The Verge |language=en-US}}</ref> [[Marques Brownlee]] called the conversational photo editing feature built into Google Photos a "potential game-changer", doing a surprisingly good job at complex requests, although it is not exclusive to the Pixel 10 Series.<ref>{{Cite AV media |url=https://www.youtube.com/watch?v=i63u-iAnhuk |title=Pixel 10/Pro Review: Good News and Bad News! |date=2025-08-29 |last=Marques Brownlee |access-date=2025-09-08 |via=YouTube}}</ref>
+
+While Google touted the [[Google Tensor|Tensor G5]] as a "game-changer for Pixel",<ref>{{Cite web |date=2025-08-20 |title=5 reasons why Google Tensor G5 is a game-changer for Pixel |url=https://blog.google/products/pixel/tensor-g5-pixel-10/ |access-date=2025-10-01 |website=Google |language=en-us}}</ref> it received criticism for its throttling issues and under-powered performance compared to Apple and Qualcomm's latest chip-sets. ''[[9to5Google]]'' suggest that the G5 "doesn’t feel like a quantum leap", as many supposed would be certain after the switch to TSMC for Tensor's fabrication, but its infamous overheating issue "seems mostly solved in the Pixel 10". Meanwhile, performance tests of the regular Pixel 10 conducted by ''GSMArena'' found that the G5 throttles down to 28% of its max performance,<ref>{{Cite web |title=Google Pixel 10 review |url=https://www.gsmarena.com/google_pixel_10-review-2878.php |access-date=2025-09-08 |website=GSMArena.com |language=en}}</ref> with a similar test conducted on the Pixel 10 Pro and Pro XL resulting in a 42% and 54% sustained performance respectively.<ref>{{Cite web |title=Google Pixel 10 Pro review |url=https://www.gsmarena.com/google_pixel_10_pro-review-2877.php |access-date=2025-09-08 |website=GSMArena.com |language=en}}</ref><ref>{{Cite web |title=Google Pixel 10 Pro XL review |url=https://www.gsmarena.com/google_pixel_10_pro_xl-review-2881.php |access-date=2025-10-01 |website=GSMArena.com |language=en-US}}</ref> ''Android Authority'' reports that "CPU and GPU performance are up by at least 25%", but still "benchmarks well behind similarly priced rivals, including the [[iPhone 16]] and [[Samsung Galaxy S25|Galaxy S25]]."<ref>{{Cite web |date=2025-09-06 |title=Google Pixel 10 review: The best of Pixel without the fuss |url=https://www.androidauthority.com/google-pixel-10-review-3593545/ |access-date=2025-09-08 |website=Android Authority |language=en}}</ref>
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://store.google.com/magazine/google_pixel_10 Made by Google 2025]
+* [https://store.google.com/us/config/pixel_10 Google Pixel 10]
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:flagship smartphones]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:mobile phones introduced in 2025]]
+[[Category:mobile phones with 4K video recording]]
+[[Category:mobile phones with multiple rear cameras]]
+[[Category:Periscope lenses]]

@@ -1,0 +1,466 @@
+{{Short description|2021 Android smartphones developed by Google}}
+{{Good article}}
+{{Use American English|date=October 2021}}
+{{Use list-defined references|date=July 2023}}
+{{Use mdy dates|date=October 2021}}
+{{Infobox mobile phone
+| name = {{ubl|Pixel 6|Pixel 6 Pro}}
+| codename = {{ubl
+ | '''Pixel 6:''' Oriole<ref name="Codenames" />
+ | '''Pixel 6 Pro:''' Raven<ref name="Codenames" />
+}}
+| image = [[File:Google Pixel 6 front.svg|75px|frameless]]{{pad|1em}}[[File:Google Pixel 6 Pro front.svg|76px|frameless]]
+| alt = Diagrams of the Pixel 6 and Pixel 6 Pro smartphones. These images are redrawn from Google Store (U.S.) raster images with scaling applied to show the relative difference in screen and bezel sizes.
+| caption = Diagrams of the Pixel 6 ({{abbr|L|left}}) and Pixel 6 Pro ({{abbr|R|right}})
+| brand = [[Google]]
+| manufacturer = [[Foxconn]]
+| series = [[Google Pixel|Pixel]]
+| model_number = {{ubl
+ | '''Pixel 6:''' GB7N6, G9S9B
+ | '''Pixel 6 Pro:''' GLUOG, G8VOU
+}}
+| networks = {{flatlist|
+* [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+* [[UMTS]] / [[HSPA+]] / [[HSDPA]]
+* [[LTE (telecommunication)|LTE]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{Start date and age|2021|10|28}}
+| available = {{Plainlist|
+{{Collapsible list|framestyle=border:none; |title=October 2021
+|Australia
+|Canada
+|France
+|Germany
+|Ireland
+|Japan
+|Taiwan
+|United Kingdom
+|United States
+}}
+{{Collapsible list|framestyle=border:none; |title=February 2022
+|Italy
+|Singapore
+|Spain
+}}
+}}
+| discontinued = October 6, 2022
+| units_sold = 3.75&nbsp;million ({{as of|2022|10|lc=y}})
+| predecessor = [[Pixel 5]]
+| successor = [[Pixel 7]]
+| related = [[Pixel 6a]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{ubl
+ | '''Pixel 6:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|158.6|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|74.8|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.9|mm|in|1|abbr=on|order=flip}}}}
+ | '''Pixel 6 Pro:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|163.9|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|75.9|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.9|mm|in|1|abbr=on|order=flip}}}}
+ }}
+| weight = {{ubl
+ | '''Pixel 6:''' {{convert|7.30|oz|g|abbr=on}}
+ | '''Pixel 6 Pro:''' {{convert|7.41|oz|g|abbr=on}}
+ }}
+| os = '''Original:''' [[Android 12]]<br/>'''Last''': [[Android 17]]
+| soc = [[Google Tensor]]
+| cpu = Octa-core (2x2.8&nbsp;GHz [[ARM Cortex-X1|Cortex-X1]] & 2x2.25&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] & 4x1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]])<ref name="GoogleSilicon" />
+| gpu = [[Mali (GPU)|Mali]]-G78 MP20<ref name="SmarterLonger" />
+| memory = {{ubl
+ | '''Pixel 6:''' 8&nbsp;GB [[LPDDR5]]
+ | '''Pixel 6 Pro:''' 12&nbsp;GB LPDDR5
+ }}
+| modem = [[Samsung Exynos]] 5123b
+| storage = {{ubl
+ | '''Pixel 6:'''|128 or 256&nbsp;GB [[Universal Flash Storage|UFS]] 3.1
+ | '''Pixel 6 Pro:'''|128, 256, or 512&nbsp;GB UFS 3.1
+}}
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = {{ubl
+ | '''Pixel 6:''' 4614&nbsp;mAh
+ | '''Pixel 6 Pro:''' 5003&nbsp;mAh
+ }}
+| charging = {{ubl
+ | | '''Pixel 6:'''|21&nbsp;W fast charging|21&nbsp;W [[Qi (standard)|Qi]] wireless charging
+ | '''Pixel 6 Pro:'''|23&nbsp;W fast charging|23&nbsp;W Qi wireless charging
+ | '''Both:'''|Reverse wireless charging
+ }}
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{ubl
+ | '''Pixel 6:'''|{{convert|163|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[OLED]] at 411&nbsp;[[Pixels per inch|ppi]]|{{resx|2400|1080}}&nbsp;px (20:9)|90&nbsp;[[Hertz|Hz]] [[refresh rate]]
+ | '''Pixel 6 Pro:'''|{{convert|170|mm|in|1|abbr=on|order=flip}} [[QHD+]] [[1440p]] [[Low-temperature polycrystalline silicon|LTPO]] OLED at 512&nbsp;ppi|{{resx|3120|1440}}&nbsp;px (19.5:9)|120&nbsp;Hz refresh rate
+ | '''Both:'''|[[HDR10+]]
+ }}
+| rear_camera = {{ubl
+ | '''Both:'''|50 MP, {{f/}}1.85, 82˚ [[field of view]] (wide), 1.2&nbsp;μm|12 MP, {{f/}}2.2, 114˚ field of view (ultrawide), 1.25&nbsp;μm|[[4K resolution|4K]] video at 30 or 60 [[Frame rate|FPS]]|1080p video at 30 or 60 FPS
+ | '''Pixel 6 Pro:'''|48 MP, {{f/}}3.5, 23.5˚ field of view (telephoto), 0.8&nbsp;μm, 4× [[optical zoom]]
+ }}
+| front_camera = {{ubl
+ | '''Pixel 6:'''|8 MP, {{f/}}2.0, 84˚ field of view (wide), 1.12&nbsp;μm|1080p video at 30 FPS
+ | '''Pixel 6 Pro:'''|11.1 MP, {{f/}}2.2, 94˚ field of view (ultrawide), 1.22&nbsp;μm|4K video at 30 FPS|1080p video at 30 or 60 FPS
+ }}
+| sound = {{ubl|[[Stereo speakers]]|3 microphones|Noise suppression}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 6E]] + HE160 + 2X2 [[MIMO]]
+* [[Bluetooth 5.2]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]] / [[Quasi-Zenith Satellite System|QZSS]])
+* [[USB-C]]: [[USB 5Gbps]]
+}}
+| other = {{ubl
+| '''Pixel 6:'''
+|[[Gorilla Glass]] 6 back
+| '''Pixel 6 Pro:'''
+| Gorilla Glass Victus back
+|[[Ultra-wideband]] (UWB) chip
+| '''Both:'''
+| Gorilla Glass Victus cover
+|[[Titan M|Titan M2]] security module
+ }}
+| water_resistance = [[IP68]]
+| hac = {{ubl|'''Pixel 6:''' M3, T3|'''Pixel 6 Pro:''' M3, T4}}
+| made_in = China
+| website = {{ubl|{{URL|https://web.archive.org/web/20211028222859/https://store.google.com/product/pixel_6?hl{{=}}en-US|Pixel 6}}|{{URL|https://web.archive.org/web/20211029191411/https://store.google.com/product/pixel_6_pro?hl{{=}}en-US|Pixel 6 Pro}}}}
+| references = <ref name="Specs" /><ref name="ProSpecs" />
+}}
+
+The '''Pixel 6''' and '''Pixel 6 Pro''' are a pair of [[Android (operating system)|Android]]-based [[smartphone]]s designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. They collectively serve as the successor to the [[Pixel 5]]. The phones were first previewed in August 2021, confirming reports that they would be powered by a custom [[system-on-chip]] named [[Google Tensor]]. The cameras are housed in a horizontal bar on the back, while the front features a hole-punch [[Notch (engineering)|display notch]] in the center. They shipped with [[Android 12]], with Google announcing numerous [[artificial intelligence]] and [[ambient computing]] features during the phones' launch event.
+
+The Pixel 6 and Pixel 6 Pro were officially announced on October 19, 2021, at the [[Made by Google|Pixel Fall Launch]] event, and were released in the United States<!-- Do not add other countries, this is an American product --> on October 28, following an extensive marketing campaign. They received generally positive reviews from critics, who praised its Tensor chip, cameras, performance, design, and price, though the fingerprint sensor and battery life received mixed reactions. The phones became Google's fastest-selling Pixel devices, allowing the company to become the fifth-largest smartphone manufacturer in North America and the United Kingdom during the [[Fiscal year#United States|first quarter]] of 2022. They were succeeded by the [[Pixel 7]] and [[Pixel 7 Pro]] which were officially announced at the [[Made by Google|Made By Google]] event on October 7, 2022.
+
+== History ==
+The Pixel 6 and Pixel 6 Pro were previewed by [[Google]] on August 2, 2021, confirming the phones' new designs and the introduction of its custom [[Google Tensor|Tensor]] [[system-on-chip]] (SoC).<ref name="VergePreview" /><ref name="TechRadarPreview" /> Previous Pixel devices had used [[Qualcomm Snapdragon]] chips,<ref name="CNETPreview" /> with Google having begun developing its own chips codenamed Whitechapel as early as April 2016.<ref name="Whitechapel" /><ref name="BreakoutPhone" /> The devices were approved by the [[Federal Communications Commission]] (FCC) in September.<ref name="FCC" /> Google officially announced the phones on October 19, 2021, at the [[Made by Google|Pixel Fall Launch]] event,<ref name="LaunchVerge" /><ref name="LaunchGizmodo" /> and they became available in nine countries on October 28.<ref name="AvailabilityAP" /><ref name="Availability9to5" /> The phones were manufactured by [[Foxconn]],<ref name="Foxconn" /> and were originally intended to be produced in Vietnam before shifting back to China due to the [[Chinese government]]'s stringent border controls imposed [[Chinese government response to COVID-19|in response to the COVID-19 pandemic]].<ref name="VietnamChina" /> Google doubled the production of its phones compared to last year in attempt to boost its [[market share]], manufacturing approximately seven&nbsp;million devices.<ref name="DoubleProduction" /> The phones were not made available in India at launch due to [[2021 global supply chain crisis|supply chain issues]].<ref name="India" />
+
+During the launch event, Google also announced the phones' official cases, which became available for pre-order on the same day with three color options for the Pixel 6 and four color options for the Pixel 6 Pro,<ref name="Cases" /> as well as the second-generation [[Pixel Stand]] wireless charger, which went on sale on November 18 and began shipping on December 13.<ref name="PixelStandEngadget" /><ref name="PixelStand9to5" /> Pre-orders for the phones began on the same day as the announcement,<ref name="HowToBuy" /> with shipping commencing on October 25.<ref name="Shipping" /> The [[Google Store]] did not offer any discounts for the devices on [[Black Friday (shopping)|Black Friday]], a departure from prior years.<ref name="BlackFriday" /> In February 2022, the Pixel 6 and Pixel 6 Pro became available in Italy and Spain in "limited quantities",<ref name="ItalySpain" /> with a limited launch in Singapore two weeks later.<ref name="Singapore" />
+
+== Specifications ==
+
+=== Design ===
+The Pixel 6 and Pixel 6 Pro both feature a unique design that is visually distinct from previous-generation Pixel phones, including a large camera bar and two-tone color scheme on the back.<ref name="UnusualDesign" /> The front of both phones also feature a centered hole-punch [[Notch (engineering)|display notch]].<ref name="VergePreview" /> They are each available in three colors:<ref name="Colors" />
+
+<div style="overflow-x:auto;">
+{| class="wikitable" style="text-align: center; width:60em; height:18em;"
+|+ {{Screen reader-only|Color options for the Pixel 6 series}}<!-- Hex codes pulled from Google Store website -->
+!colspan="3" |'''Pixel 6'''
+|rowspan=3 style="font-size:70%;" | 
+!colspan="3" |'''Pixel 6 Pro'''
+|-
+| [[File:Google Pixel 6 back (Kinda Coral).svg|75px|frameless|alt=Diagram of a Pixel 6 smartphone in orange.]]
+| [[File:Google Pixel 6 back (Stormy Black).svg|75px|frameless|alt=Diagram of a Pixel 6 smartphone in black.]]
+| [[File:Google Pixel 6 back (Sorta Seafoam).svg|75px|frameless|alt=Diagram of a Pixel 6 smartphone in green.]]
+| [[File:Google Pixel 6 Pro back (Cloudy White).svg|76px|frameless|alt=Diagram of a Pixel 6 smartphone in gray.]]
+| [[File:Google Pixel 6 Pro back (Sorta Sunny).svg|76px|frameless|alt=Diagram of a Pixel 6 smartphone in gold.]]
+| [[File:Google Pixel 6 Pro back (Stormy Black).svg|76px|frameless|alt=Diagram of a Pixel 6 smartphone in black.]]
+|-
+| {{Color icon|#FDB3AF|}} Kinda Coral
+| {{Color icon|#4E4F51|}} Stormy Black
+| {{Color icon|#CCE0DE|}} Sorta Seafoam
+| {{Color icon|#E1D6CC|}} Cloudy White
+| {{Color icon|#FFD6AD|}} Sorta Sunny
+| {{Color icon|#323334|}} Stormy Black
+|-
+|}</div>
+
+=== Hardware ===
+The Pixel 6 has a {{convert|163|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[OLED]] display at 411&nbsp;[[Pixels per inch|ppi]] with a {{resx|2400|1080}} pixel resolution and a 20:9 aspect ratio,<ref name="Specs" /> while the Pixel 6 Pro has a {{convert|170|mm|in|1|abbr=on|order=flip}} [[QHD+]] [[1440p]] [[Low-temperature polycrystalline silicon|LTPO]] OLED curved edges display at 512&nbsp;ppi with a {{resx|3120|1440}} pixel resolution and a 19.5:9 aspect ratio.<ref name="ProSpecs" /><ref name="ProCurve" /> Both displays have [[HDR10+]] support; the Pixel 6 has a 90&nbsp;Hz refresh rate and the Pixel 6 Pro has a 120&nbsp;Hz [[variable refresh rate]]. Both phones contain a 50 [[megapixel|MP]] [[Wide-angle lens|wide]] rear camera and a 12 MP [[Ultra wide angle lens|ultrawide]] rear camera, with the Pixel 6 Pro featuring an additional 48 MP with 4× [[optical zoom]] [[telephoto]] rear camera. The front camera on the Pixel 6 contains an 8 MP wide lens, while the one on the Pixel 6 Pro contains an 11.1 MP ultrawide lens.<ref name="VergeCameras" /> The new Tensor chip also brought [[High-dynamic-range video|Live HDR+]] to video as well as enhancements to the Night Sight and Super Res Zoom features on the devices.<ref name="HardwareSoftwareML" />
+
+The Pixel 6 has a 4614&nbsp;mAh battery, while the Pixel 6 Pro has a 5003&nbsp;mAh battery. Both phones support fast charging,<ref name="FastCharging" /> [[Qi (standard)|Qi]] wireless charging, as well as reverse wireless charging.<ref name="Specs" /><ref name="ProSpecs" /> The Pixel 6 is available in 128 or 256 GB of storage and 8 GB of [[RAM]], and the Pixel 6 Pro is available in 128, 256, or 512 GB of storage and 12 GB of RAM. In addition to the Tensor chip, both phones are also equipped with the [[Titan M|Titan M2]] security module, which is based on the [[RISC-V]] [[open standard]], along with an under-display optical [[fingerprint scanner]], [[stereo speakers]], and [[Gorilla Glass]] Victus.<ref name="WiredSpecs" /><ref name="NewStandard" /> In April 2022, ''[[9to5Google]]'' reported that the Pixel 6 Pro was originally planning to be launched with a Face Unlock [[facial recognition system|facial recognition]] feature, similar to that of the [[Pixel 4]] and [[Pixel 4 XL]]'s but solely relying on the phone's front camera rather than on [[Project Soli]] radar technology; the feature was canceled for unknown reasons shortly prior to the launch event.<ref name="FaceUnlock9to5" /><ref name="FaceUnlockXDA" />
+
+=== Software ===
+As with prior generations of the Pixel phone, Google placed heavy emphasis on [[artificial intelligence]] and [[ambient computing]] capabilities during the Pixel Fall Launch event, debuting features such as Magic Eraser, Face Unblur, Motion Mode, Real Tone, Direct My Call, Wait Times, and Live Translate.<ref name="PhoneApp" /><ref name="VergeCameras" /><ref name="LiveTranslate" /> Additionally, [[Google Assistant|Assistant]] [[voice typing]] and [[Autocorrection|grammar correction]] serve as exclusive features on the Pixel 6 series,<ref name="Gboard9to5" /><ref name="GboardAndroidCentral" /> while [[Google Wallet|Google Pay]]'s [[List of digital keys in mobile wallets|digital car key]] feature launched first on the Pixel 6, Pixel 6 Pro, and [[Samsung Galaxy S21]] in November.<ref name="CarKey" /> [[Material You]], a more personalized variant of Google's [[Material Design]] [[design language]], was also a major focus in Google's marketing efforts.<ref name="HowToWatch" />
+
+The Pixel 6 and Pixel 6 Pro shipped with [[Android 12]] at launch,<ref name="Android12AP" /> coinciding with the [[stable release]] of Android 12 on the [[Android Open Source Project]] (AOSP),<ref name="Android12Engadget" /><ref name="Android12AP2" /> along with version 8.4 of the [[Google Camera]] app.<ref name="GoogleCamera" /> It was originally set to receive three years of major OS upgrades and five years of security updates, but the former was later increased to five years, with support extending to December 2026.<ref name="Android12AP" /><ref name="SupportExtend" /><ref>{{Cite web |last=Schoon |first=Ben |date=2026-12-07 |title=Google officially sunsets Pixel 6 and Pixel 6 Pro following final updates |url=https://9to5google.com/2026/12/07/google-pixel-6-updates-end/ |access-date=2026-12-09 |website=9to5Google}}</ref> Continuing the [[Pixel 5a]]'s trend, the Pixel 6 and Pixel 6 Pro did not come with unlimited [[cloud storage|photo storage]] in "high quality" on [[Google Photos]], being the second Pixel phone not to include the offer.<ref name="UnlimitedTomsGuide" /><ref name="UnlimitedAP" /> Concurrently with the Pixel Fall Launch event, Android 12 became available on older Pixel phones, while the Security Hub and Privacy Dashboard were introduced.<ref name="Android12TechCrunch" /><ref name="Android12Yahoo" /> Google also announced Pixel Pass, a subscription bundle similar to [[Apple One]] and [[Xbox All-Access]] which bundles the Pixel 6 series with [[Google One]], [[YouTube Premium]], [[YouTube Music Premium]], [[Google Play Pass]], and an [[extended warranty]];<ref name="PixelPass" /> the service was discontinued two years later, ahead of the launch of the {{nowrap|[[Pixel 8]]}}.<ref name="PixelPassDead" />
+
+== Marketing ==
+Google kickstarted the phones' marketing campaign early, beginning with online commercials,<ref name="WidgetsAd" /> billboards in major cities,<ref name="Billboards9to5" /><ref name="BillboardsAP" /> and magazine advertisements in September 2021.<ref name="MagazineAd" /> Pixel 6-themed potato chips were made available in Japan.<ref name="PotatoChips" /> Additionally, the company partnered with [[Channel 4]],<ref name="Channel4" /> the [[NBA]],<ref name="NBA" /> and [[Snapchat]] to promote the phones.<ref name="Snapchat" /> Models of the phones were also available on display at the [[Google Store Chelsea]] in New York City prior to the launch event.<ref name="Chelsea" /> Google CFO [[Ruth Porat]] had previously revealed during parent company [[Alphabet Inc.|Alphabet]]'s [[Fiscal year#United States|quarterly earnings]] [[investor call]] in August that the company was planning to substantially increase its marketing and sales expenses in anticipation for the phones' launch, while Google hardware chief [[Rick Osterloh]] declared their intention to "invest in marketing".<ref name="VergePreview" />
+
+In November 2021, it was announced that actor [[Simu Liu]], who portrays [[Shang-Chi (Marvel Cinematic Universe)|Shang-Chi]] in the [[Marvel Cinematic Universe]] (MCU) [[media franchise]], would serve as the Pixel 6's [[brand ambassador]] in Canada,<ref name="SimuLiu" /> days after Liu shot a video as part of [[Google TV (interface)|Google TV]]'s "Watch with Me" marketing campaign.<ref name="WatchWithMe" /> NBA athletes [[Giannis Antetokounmpo]] and [[Magic Johnson]] also serve as brand ambassadors for the phones in the U.S.,<ref name="Antetokounmpo" /><ref name="MagicJohnson" /> with tennis player [[Leylah Fernandez]] doing the same in Canada.<ref name="FernandezGoogle" /><ref name="FernandezTennis" /> In February 2022, Google released a commercial titled "Seen on Pixel" which advertised the Pixel 6's Real Tone feature, ahead of its airing during [[Super Bowl LVI]]. It featured a then-unreleased song by [[Lizzo]] entitled "If You Love Me".<ref name="SeenOnPixelBillboard" /> Directed by Joshua Kissi and created in collaboration with [[advertising agency]] Gut Miami,<ref name="SeenOnPixelAdAge" /> the 60-second advertisement marked the company's first Pixel-related [[Super Bowl commercials|Super Bowl spot]],<ref name="SeenOnPixel9to5" /> and was noted by [[GLAAD]] as the only Super Bowl LVI commercial featuring [[LGBTQ]] people.<ref name="SeenOnPixelGLAAD" /> Other promotions include Pixel 6 socks and a Tensor sticker for "Pixel Superfans",<ref name="SocksStickers" /> as well as a Pixel&nbsp;6-themed [[tarot deck]] for #TeamPixel members ahead of Christmas in 2021.<ref name="Tarot" />
+
+== Reception ==
+
+=== Critical response ===
+The Pixel 6 and Pixel 6 Pro received much attention prior to its launch. Ben Schoon of ''9to5Google'' highlighted the potential of the new Tensor chip, finding Google's premature reveal of the devices to be a "show of confidence" in the Pixel 6 series.<ref name="ShowOfConfidence" /> Michael L. Hicks of ''[[Android Central]]'' believed that the Pixel 6 and Pixel 6 Pro could appeal to [[iPhone]] users, urging Google to rethink its marketing strategy,<ref name="DullAsDirt" /> while Sareena Dayaram of ''[[CNET]]'' opined that the phones were "more exciting" than [[Apple Inc.|Apple]]'s [[iPhone 13]].<ref name="MoreExciting" /> Commentators also noted the increased anticipation of the Pixel 6 series in comparison to earlier generations of the Pixel smartphone line, attributing this to its early reveal as well as the announcement of the Tensor chip.<ref name="LookingForward" /><ref name="RightMove" />
+
+Both phones received generally positive reviews following their release. Julian Chokkattu of ''[[Wired (magazine)|Wired]]'' and Dan Seifert of ''[[The Verge]]'' praised their performance, cameras, and battery life, but criticized the speed of the fingerprint scanner and the large sizes of both models.<ref name="WiredReview" /><ref name="VergeReview" /> On the contrary, Patrick Holland and Andrew Laxon of ''CNET'' took issue with the phones' battery life, though they both praised the phones' camera and design.<ref name="CNETReview" /><ref name="CNETReview2" /> Lanxon also highlighted the premium specifications of the Pixel 6 Pro, including the triple-camera setup, and believed it to be on par with the iPhone 13 and [[Samsung Electronics|Samsung]]'s [[Galaxy S21]].<ref name="StandAChance" /> Similarly, Jacon Krol of [[CNN Underscored]] and Sam Rutherford of ''[[Gizmodo]]'' appreciated the phones' design and cameras, with Krol declaring them "the best Android phones you can buy", though Rutherford also noted the slow fingerprint sensor and lack of a [[headphone jack]].<ref name="CNNReview" /><ref name="GizmodoReview" /> Philip Michaels and Jordan Palmer of ''[[Tom's Guide]]'' praised the phones' affordable pricing, the Tensor chip, and the debut of Android 12, but criticized the fingerprint scanner and battery life.<ref name="TomsGuideReview" /><ref name="TomsGuideReview2" /> Writing for ''[[TechRadar]]'', David Lumb and James Peckham commended the phones' design, build, and cameras but found the battery life and storage subpar.<ref name="TechRadarReview" /><ref name="TechRadarReview2" /> [[Marques Brownlee]] praised the phones' competitive pricing, selfie cameras, and software features, but also noted the slow fingerprint sensor and poor battery life.<ref name="MKBHDReview" />
+
+=== Commercial reception ===
+Google accommodated the increased interest for the Pixel 6 and Pixel 6 Pro by signing partnership agreements with more than 45 [[wireless carriers]] and retailers across nine countries.<ref name="CarriersRetailers" /> Shortly after the phones became available for pre-order, both the online Google Store and the [[Google Fi]] store suffered temporary outages.<ref name="Crash" /> Google attributed delayed shipping times for the Pro model to unexpectedly high demand on the Google Store,<ref name="ShippingMovedUp" /><ref name="Scarce" /> with other carriers also facing shipping delays.<ref name="ShippingDelays" />
+
+In December 2021, a report indicated that the Pixel 6 and Pixel 6 Pro experienced greater carrier sales numbers during its first month of availability in comparison to prior models,<ref name="MoreCarrierSales" /> while smartphone accessory manufacturer [[Bellroy]] announced that its phone cases for the Pixel 6 series were its most popular products of all time.<ref name="Bellroy" /> During Alphabet's quarterly earnings investor call in February 2022, Google and Alphabet CEO [[Sundar Pichai]] touted "record" sales numbers for the company's 2021 Pixel phones, especially the Pixel 6 series;<ref name="RecordSales" /> however, a later study conducted by Counterpoint Research revealed that the Pixel line may have only experienced moderate [[wikt:year-over-year|year-over-year]] growth in comparison to the [[Pixel 5]].<ref name="YoY" /> In March, the [[International Data Corporation]] (IDC) analyzed that the introduction of the Tensor chip on the Pixel 6 series had been a factor in allowing [[MediaTek]] to overtake Qualcomm as the most popular Android chip manufacturer in the U.S., though the latter disputed the report.<ref name="MediaTekPCMag" /> Another report published by Counterpoint Research the same month revealed that Tensor made up approximately one to two&nbsp;percent of the high-end system-on-chip market.<ref name="MediaTekCR" />
+
+In April 2022, a report from [[market research]] firm Wave7 claimed that the Pixel 6 and Pixel 6 Pro had experienced low carrier sales, with Google offering unusually high "[[Kickback (bribery)|kickbacks]] to salespeople" and [[Verizon (mobile network)|Verizon]] finding the most success with the phones.<ref name="StruggleBuyers" /> Pichai stated that the Pixel 6 series were the fastest-selling Pixel devices ever,<ref name="FastestSelling" /> with the company further revealing during the 2022 [[Google I/O]] keynote on May 11 that the Pixel 6 and Pixel 6 Pro had been sold more than the Pixel 4 and Pixel 5 combined.<ref name="Combined" /> Data from the IDC in October 2022 revealed that Google had sold approximately 3.75&nbsp;million units of the Pixel 6 series globally by then.<ref name="IDC" /> The Pixel 6 series was instrumental in allowing Google's smartphone market share in North America to increase by 380% during the first quarter of 2022, becoming the fifth-largest smartphone manufacturer in both North America and the United Kingdom for the first time;<ref name="MarketShareAP" /><ref name="MarketShare9to5" /> the next quarter, Pixel sales increased by 230% in North America, acquiring 2% of the smartphone market on the continent.<ref name="SalesGrowth" />
+
+== Future ==
+{{main|Pixel 7|Pixel 6a}}
+The Pixel 6 and Pixel 6 Pro were succeeded by the Pixel 7 and Pixel 7 Pro in October 2022,<ref name="Pixel7Verge" /> with the phones first previewed during the 2022 I/O keynote. They were powered by the second-generation Tensor chip and shipped with [[Android 13]].<ref name="Pixel7CNBC" /><ref name="Pixel7Verge2" /> At I/O, Google also announced the Pixel 6a, a mid-range variant of the Pixel 6 series, which launched in July.<ref name="Pixel6a" />
+
+== References ==
+<references>
+<!-- INFOBOX -->
+
+<ref name="Codenames">{{Cite web |last=Bradshaw |first=Kyle |date=July 31, 2021 |title=Analysis: Android 12 hints at what Google is working on beyond the Pixel 6 |url=https://9to5google.com/2021/07/31/google-after-pixel-6-codenames-android-12/ |url-status=live |archive-url=https://web.archive.org/web/20210731192946/https://9to5google.com/2021/07/31/google-after-pixel-6-codenames-android-12/ |archive-date=July 31, 2021 |access-date=September 16, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="GoogleSilicon">{{Cite web |last=Amadeo |first=Ron |date=October 19, 2021 |title=The "Google Silicon" team gives us a tour of the Pixel 6's Tensor SoC |url=https://arstechnica.com/gadgets/2021/10/the-google-silicon-team-gives-us-a-tour-of-the-pixel-6s-tensor-soc/ |url-status=live |archive-url=https://web.archive.org/web/20211019170500/https://arstechnica.com/gadgets/2021/10/the-google-silicon-team-gives-us-a-tour-of-the-pixel-6s-tensor-soc/ |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[Ars Technica]]}}</ref>
+
+<ref name="SmarterLonger">{{Cite web |last=Tibken |first=Shara |date=October 19, 2021 |title=Google Pixel 6's Tensor Chip Aims to Make the Android 12 Phone Smarter and Last Longer |url=https://www.cnet.com/tech/mobile/google-pixel-6-tensor-chip-aims-to-make-the-android-12-smarter-and-last-longer/ |url-status=live |archive-url=https://web.archive.org/web/20211019201410/https://www.cnet.com/tech/mobile/google-pixel-6-tensor-chip-aims-to-make-the-android-12-smarter-and-last-longer/ |archive-date=October 19, 2021 |access-date=October 24, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="Specs">{{Cite web |title=Pixel 6 Tech Specs |url=https://store.google.com/product/pixel_6_specs |url-status=deviated |archive-url=https://web.archive.org/web/20211019202148/https://store.google.com/product/pixel_6_specs?hl=en-US |archive-date=October 19, 2021 |access-date=October 19, 2021 |publisher=[[Google Store]]}}</ref>
+
+<ref name="ProSpecs">{{Cite web |title=Pixel 6 Pro Tech Specs |url=https://store.google.com/product/pixel_6_pro_specs |url-status=deviated |archive-url=https://web.archive.org/web/20211022045700/https://store.google.com/product/pixel_6_pro_specs?hl=en-US |archive-date=October 22, 2021 |access-date=October 19, 2021 |publisher=[[Google Store]]}}</ref>
+
+<!-- HISTORY -->
+
+<ref name="VergePreview">{{Cite web |last=Bohn |first=Dieter |date=August 2, 2021 |title=This is the Pixel 6, Google's take on an 'ultra high end' phone |url=https://www.theverge.com/2021/8/2/22605094/google-pixel-6-pro-tensor-processor-specs-ai-ml |url-status=live |archive-url=https://web.archive.org/web/20210802160537/https://www.theverge.com/2021/8/2/22605094/google-pixel-6-pro-tensor-processor-specs-ai-ml |archive-date=August 2, 2021 |access-date=September 16, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="TechRadarPreview">{{Cite web |last=Lumb |first=David |date=August 2, 2021 |title=Google Pixel 6 and Pixel 6 Pro are official, and they have a visor-like camera |url=https://www.techradar.com/news/google-pixel-6-and-pixel-6-pro-officially-revealed-by-google |url-status=live |archive-url=https://web.archive.org/web/20210802161739/https://www.techradar.com/news/google-pixel-6-and-pixel-6-pro-officially-revealed-by-google |archive-date=August 2, 2021 |access-date=September 16, 2021 |website=[[TechRadar]]}}</ref>
+
+<ref name="CNETPreview">{{Cite web |last=Nieva |first=Richard |title=Google's Pixel 6 phones are coming with a chip designed in-house |url=https://www.cnet.com/tech/mobile/googles-pixel-6-phones-are-coming-with-a-chip-the-apple-rival-designed-in-house/ |url-status=live |archive-url=https://web.archive.org/web/20210801174817/https://www.cnet.com/tech/mobile/googles-pixel-6-phones-are-coming-with-a-chip-the-apple-rival-designed-in-house/ |archive-date=August 1, 2021 |access-date=September 16, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="Whitechapel">{{Cite web |last=Bradshaw |first=Kyle |date=April 2, 2021 |title=Exclusive: Pixel 6 will be powered by new Google-made 'Whitechapel' chip |url=https://9to5google.com/2021/04/02/pixel-6-google-gs101-whitechapel/ |url-status=live |archive-url=https://web.archive.org/web/20210402154827/https://9to5google.com/2021/04/02/pixel-6-google-gs101-whitechapel/ |archive-date=April 2, 2021 |access-date=September 16, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="BreakoutPhone">{{Cite web |last=Bohn |first=Dieter |date=October 19, 2021 |title=Sundar Pichai and Rick Osterloh Think the Pixel 6 is Google's Breakout Phone |url=https://www.theverge.com/22733159/sundar-pichai-rick-osterloh-google-pixel-6-interview-podcast |url-status=live |archive-url=https://web.archive.org/web/20211019180020/https://www.theverge.com/22733159/sundar-pichai-rick-osterloh-google-pixel-6-interview-podcast |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="FCC">{{Cite web |last=Bradshaw |first=Kyle |date=September 20, 2021 |title=Google Pixel 6 and Pixel 6 Pro get FCC approval, moving one step closer to launch |url=https://9to5google.com/2021/09/20/google-pixel-6-6-pro-fcc-approval/ |url-status=live |archive-url=https://web.archive.org/web/20210920170726/https://9to5google.com/2021/09/20/google-pixel-6-6-pro-fcc-approval/ |archive-date=September 20, 2021 |access-date=September 3, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="LaunchVerge">{{Cite web |last1=Hollister |first1=Sean |last2=Lawler |first2=Richard |date=October 5, 2021 |title=Google just announced its Pixel 6 event on October 19th |url=https://www.theverge.com/2021/10/5/22691850/google-pixel-6-event-2021-fall-announcement |url-status=live |archive-url=https://web.archive.org/web/20211005164546/https://www.theverge.com/2021/10/5/22691850/google-pixel-6-event-2021-fall-announcement |archive-date=October 5, 2021 |access-date=October 6, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="LaunchGizmodo">{{Cite web |last=Rutherford |first=Sam |date=October 19, 2021 |title=The Pixel 6 Is the Google Flagship We've Been Waiting For |url=https://gizmodo.com/the-pixel-6-is-the-google-flagship-weve-been-waiting-fo-1847889979 |url-status=live |archive-url=https://web.archive.org/web/20211019170558/https://gizmodo.com/the-pixel-6-is-the-google-flagship-weve-been-waiting-fo-1847889979 |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[Gizmodo]]}}</ref>
+
+<ref name="AvailabilityAP">{{Cite web |last=Scrivens |first=Scott |date=August 2, 2021 |title=We already know these 8 countries will be getting the Pixel 6 |url=https://www.androidpolice.com/2021/08/02/we-already-know-these-8-countries-will-be-getting-the-pixel-6/ |url-status=live |archive-url=https://web.archive.org/web/20210802173741/https://www.androidpolice.com/2021/08/02/we-already-know-these-8-countries-will-be-getting-the-pixel-6/ |archive-date=August 2, 2021 |access-date=September 16, 2021 |website=Android Police}}</ref>
+
+<ref name="Availability9to5">{{Cite web |last=Wilde |first=Damien |date=October 19, 2021 |title=The Pixel 6 series is now available to buy in these 9 countries with these pre-order bonuses |url=https://9to5google.com/2021/10/19/the-pixel-6-series-is-now-available-to-buy-in-these-9-countries-with-these-pre-order-bonuses/ |url-status=live |archive-url=https://web.archive.org/web/20211020024711/https://9to5google.com/2021/10/19/the-pixel-6-series-is-now-available-to-buy-in-these-9-countries-with-these-pre-order-bonuses/ |archive-date=October 20, 2021 |access-date=October 20, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="Foxconn">{{Cite web |last=Filipov |first=Martin |date=July 18, 2021 |title=After a 10-year wait, Pixel 6 is the Samsung-powered Google flagship of your dreams |url=https://www.phonearena.com/news/google-pixel-6-and-pixel-6-pro-samsung-android-flagship-processor-display-camera_id133704 |url-status=live |archive-url=https://web.archive.org/web/20210718112627/https://www.phonearena.com/news/google-pixel-6-and-pixel-6-pro-samsung-android-flagship-processor-display-camera_id133704 |archive-date=July 18, 2021 |access-date=February 25, 2022 |website=PhoneArena}}</ref>
+
+<ref name="VietnamChina">{{Cite magazine |last1=Cheng |first1=Ting-Fang |last2=Li |first2=auly |date=August 18, 2021 |title=COVID slows Apple and Google production shift away from China |url=https://asia.nikkei.com/Business/China-tech/COVID-slows-Apple-and-Google-production-shift-away-from-China |url-status=live |archive-url=https://web.archive.org/web/20210818031055/https://asia.nikkei.com/Business/China-tech/COVID-slows-Apple-and-Google-production-shift-away-from-China |archive-date=August 18, 2021 |access-date=September 22, 2022 |magazine=[[Nikkei Asia]]}}</ref>
+
+<ref name="DoubleProduction">{{Cite web |last=Byford |first=Sam |date=October 19, 2021 |title=Pixel 6 will reportedly double Google's smartphone production |url=https://www.theverge.com/2021/10/19/22734154/pixel-6-sales-shipments-new-pixelbook-report |url-status=live |archive-url=https://web.archive.org/web/20211019094252/https://www.theverge.com/2021/10/19/22734154/pixel-6-sales-shipments-new-pixelbook-report |archive-date=October 19, 2021 |access-date=October 30, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="India">{{Cite web |last=Singh |first=Jagmeet |date=October 20, 2021 |title=Pixel 6, Pixel 6 Pro India Launch Not in Plans, Google Confirms |url=https://gadgets.ndtv.com/mobiles/news/pixel-6-pro-india-launch-availability-plans-google-2581674 |url-status=live |archive-url=https://web.archive.org/web/20211020082234/https://gadgets.ndtv.com/mobiles/news/pixel-6-pro-india-launch-availability-plans-google-2581674 |archive-date=October 20, 2021 |access-date=October 30, 2021 |website=[[Gadgets360]]}}</ref>
+
+<ref name="Cases">{{Cite web |last=Osborne |first=Paul |date=October 19, 2021 |title=New cases and more for the Pixel 6 and Pixel 6 Pro |url=https://blog.google/products/pixel/pixel-6-accessories/ |url-status=live |archive-url=https://web.archive.org/web/20211019170728/https://blog.google/products/pixel/pixel-6-accessories/ |archive-date=October 19, 2021 |access-date=October 30, 2021 |website=[[The Keyword]]}}</ref>
+
+<ref name="PixelStandEngadget">{{Cite web |last=Fingas |first=Jon |date=November 18, 2021 |title=Google's second-gen Pixel Stand is available for pre-order |url=https://www.engadget.com/google-pixel-stand-2nd-gen-pre-order-172720920.html |url-status=live |archive-url=https://web.archive.org/web/20211119001821/https://www.engadget.com/google-pixel-stand-2nd-gen-pre-order-172720920.html |archive-date=November 19, 2021 |access-date=November 19, 2021 |website=[[Engadget]]}}</ref>
+
+<ref name="PixelStand9to5">{{Cite web |last=Li |first=Abner |date=December 13, 2021 |title=Pixel Stand (2nd gen) starts shipping with first orders arriving this week |url=https://9to5google.com/2021/12/13/pixel-stand-shipping/ |url-status=live |archive-url=https://web.archive.org/web/20211213161915/https://9to5google.com/2021/12/13/pixel-stand-shipping/ |archive-date=December 13, 2021 |access-date=December 21, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="HowToBuy">{{Cite web |last=Di Benedetto |first=Antonio G. |date=October 19, 2021 |title=How to buy the Pixel 6 and 6 Pro |url=https://www.theverge.com/22734748/google-pixel-6-pro-preorder-buy-how-to-price-availability-release-date |url-status=live |archive-url=https://web.archive.org/web/20211019170328/https://www.theverge.com/22734748/google-pixel-6-pro-preorder-buy-how-to-price-availability-release-date |archive-date=October 19, 2021 |access-date=October 30, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="Shipping">{{Cite web |last=Schoon |first=Ben |date=October 25, 2021 |title=Pixel 6 orders have started shipping from the Google Store, Pro is back in stock |url=https://9to5google.com/2021/10/25/pixel-6-shipping-google-store/ |url-status=live |archive-url=https://web.archive.org/web/20211025220613/https://9to5google.com/2021/10/25/pixel-6-shipping-google-store/ |archive-date=October 25, 2021 |access-date=October 30, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="BlackFriday">{{Cite web |last=Marlow |first=Adrian |date=November 16, 2021 |title=Target's Pixel 6 Black Friday deal is the one you won't want to miss |url=https://www.cnet.com/tech/mobile/targets-pixel-6-black-friday-deal-is-the-one-you-wont-want-to-miss/ |url-status=live |archive-url=https://web.archive.org/web/20211116140931/https://www.cnet.com/tech/mobile/targets-pixel-6-black-friday-deal-is-the-one-you-wont-want-to-miss/ |archive-date=November 16, 2021 |access-date=November 19, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="ItalySpain">{{Cite web |last=Pandey |first=Rajesh |date=February 3, 2022 |title=Google silently launches the Pixel 6 and 6 Pro in Italy and Spain in limited quantities |url=https://www.androidpolice.com/google-silently-launches-the-pixel-6-and-6-pro-in-italy-and-spain/ |url-status=live |archive-url=https://web.archive.org/web/20220203172306/https://www.androidpolice.com/google-silently-launches-the-pixel-6-and-6-pro-in-italy-and-spain/ |archive-date=February 3, 2022 |access-date=February 6, 2022 |website=Android Police}}</ref>
+
+<ref name="Singapore">{{Cite web |last=Bonggolto |first=Jay |date=February 15, 2022 |title=Google starts selling the Pixel 6 series in Singapore, but there's a catch |url=https://www.androidcentral.com/google-pixel-6-series-singapore-availability |url-status=live |archive-url=https://web.archive.org/web/20220215232132/https://www.androidcentral.com/google-pixel-6-series-singapore-availability |archive-date=February 15, 2022 |access-date=February 17, 2022 |website=[[Android Central]]}}</ref>
+
+<!-- DESIGN -->
+
+<ref name="UnusualDesign">{{Cite web |last=Peters |first=Jay |date=October 15, 2021 |title=After seeing new leaked photos of the Pixel 6, I think I finally get the phone's unusual design |url=https://www.theverge.com/2021/10/15/22729135/google-pixel-6-pro-leaked-photos-images-renders-evan-blass |url-status=live |archive-url=https://web.archive.org/web/20211015234003/https://www.theverge.com/2021/10/15/22729135/google-pixel-6-pro-leaked-photos-images-renders-evan-blass |archive-date=October 15, 2021 |access-date=October 20, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="Colors">{{Cite web |last=Rogerson |first=James |date=October 19, 2021 |title=Google Pixel 6 colors: every new shade, including those for the Pixel 6 Pro |url=https://www.techradar.com/news/every-google-pixel-6-color |url-status=live |archive-url=https://web.archive.org/web/20211020043636/https://www.techradar.com/news/every-google-pixel-6-color |archive-date=October 20, 2021 |access-date=October 20, 2021 |website=[[TechRadar]]}}</ref>
+
+<!-- HARDWARE -->
+
+<ref name="ProCurve">{{Cite magazine |last=Raphael |first=JR |date=October 26, 2021 |title=Pixel 6 or Pixel 6 Pro? Some real-world guidance that might surprise you |url=https://www.computerworld.com/article/3637971/pixel-6-vs-pixel-6-pro.html |url-status=live |archive-url=https://web.archive.org/web/20211026144331/https://www.computerworld.com/article/3637971/pixel-6-vs-pixel-6-pro.html |archive-date=October 26, 2021 |access-date=July 17, 2023 |magazine=[[Computerworld]]}}</ref>
+
+<ref name="VergeCameras">{{Cite web |last=Di Benedetto |first=Antonio G. |date=October 19, 2021 |title=Google's Pixel 6 and Pixel 6 Pro finally bring new camera hardware in addition to software |url=https://www.theverge.com/2021/10/19/22727944/google-pixel-6-pro-cameras-computational-photography-features |url-status=live |archive-url=https://web.archive.org/web/20211019170240/https://www.theverge.com/2021/10/19/22727944/google-pixel-6-pro-cameras-computational-photography-features |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="HardwareSoftwareML">{{Cite web |last1=Reynolds |first1=Isaac |last2=Schiffhauer |first2=Alexander |date=October 27, 2021 |title=Pixel 6's camera combines hardware, software and ML |url=https://blog.google/products/pixel/pixel-6s-camera-combines-hardware-software-and-ml/ |url-status=live |archive-url=https://web.archive.org/web/20211027145543/https://blog.google/products/pixel/pixel-6s-camera-combines-hardware-software-and-ml/ |archive-date=October 27, 2021 |access-date=November 11, 2021 |website=[[The Keyword]]}}</ref>
+
+<ref name="FastCharging">{{Cite web |last=Li |first=Abner |date=November 17, 2021 |title=Google explains how Pixel 6 charging works, reveals peak wired power draw & variable charge rates |url=https://9to5google.com/2021/11/17/pixel-6-pro-charging/ |url-status=live |archive-url=https://web.archive.org/web/20211120000507/https://9to5google.com/2021/11/17/pixel-6-pro-charging/ |archive-date=November 20, 2021 |access-date=November 20, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="WiredSpecs">{{Cite magazine |last=Chokkattu |first=Julian |date=October 19, 2021 |title=Google's Much-Hyped Pixel 6 Undercuts Its Peers at Just $599 |url=https://www.wired.com/story/google-pixel-6-price-specs-release-date/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20211019170414/https://www.wired.com/story/google-pixel-6-price-specs-release-date/ |archive-date=October 19, 2021 |access-date=October 20, 2021 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+<ref name="NewStandard">{{Cite web |last1=Kleidermacher |first1=Dave |last2=Seed |first2=Jesse |last3=Barbello |first3=Brandon |last4=Somogyi |first4=Stephan |date=October 27, 2021 |title=Pixel 6: Setting a new standard for mobile security |url=https://security.googleblog.com/2021/10/pixel-6-setting-new-standard-for-mobile.html |url-status=live |archive-url=https://web.archive.org/web/20211028163511/https://security.googleblog.com/2021/10/pixel-6-setting-new-standard-for-mobile.html |archive-date=October 28, 2021 |access-date=October 28, 2021 |publisher=Google Online Security Blog}}</ref>
+
+<ref name="FaceUnlock9to5">{{Cite web |last=Li |first=Abener |date=April 22, 2022 |title=Sources: Pixel 6 Pro was supposed to launch with face unlock |url=https://9to5google.com/2022/04/22/pixel-6-pro-face-unlock/ |url-status=live |archive-url=https://web.archive.org/web/20220422233207/https://9to5google.com/2022/04/22/pixel-6-pro-face-unlock/ |archive-date=April 22, 2022 |access-date=April 22, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="FaceUnlockXDA">{{Cite web |last=Vyas |first=Kishan |date=December 15, 2021 |title=The Pixel 6 Pro might still get Face Unlock with a future update, but the Pixel 6 likely won't |url=https://www.xda-developers.com/pixel-6-pro-face-unlock-support-evidence/ |url-status=live |archive-url=https://web.archive.org/web/20211215085046/https://www.xda-developers.com/pixel-6-pro-face-unlock-support-evidence/ |archive-date=December 15, 2021 |access-date=April 22, 2022 |website=[[XDA Developers]]}}</ref>
+
+<!-- SOFTWARE -->
+
+<ref name="PhoneApp">{{Cite web |last=Li |first=Abner |date=October 19, 2021 |title=Pixel 6 can transcribe phone tree menus with 'Direct my Call' & show toll-free 'Wait Times' |url=https://9to5google.com/2021/10/19/google-phone-app-pixel-6/ |url-status=live |archive-url=https://web.archive.org/web/20211019174912/https://9to5google.com/2021/10/19/google-phone-app-pixel-6/ |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="LiveTranslate">{{Cite web |last=Holt |first=Kris |date=October 19, 2021 |title=Google's Pixel 6 can translate text as you type |url=https://www.engadget.com/pixel-6-live-translate-ai-google-tensor-chip-174938971.html |url-status=live |archive-url=https://web.archive.org/web/20211019175813/https://www.engadget.com/pixel-6-live-translate-ai-google-tensor-chip-174938971.html |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[Engadget]]}}</ref>
+
+<ref name="Gboard9to5">{{Cite web |last=Li |first=Abner |date=October 6, 2021 |title=Pixel 6 looks to debut the Gboard 'Assistant voice typing' experience first demoed at I/O 2019 |url=https://9to5google.com/2021/10/06/pixel-6-assistant-voice-typing/ |url-status=live |archive-url=https://web.archive.org/web/20211007030716/https://9to5google.com/2021/10/06/pixel-6-assistant-voice-typing/ |archive-date=October 7, 2021 |access-date=October 31, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="GboardAndroidCentral">{{Cite web |last=Bonggoloto |first=Jay |date=October 30, 2021 |title=New Gboard feature on the Google Pixel 6 will make you ditch Grammarly |url=https://www.androidcentral.com/gboard-grammar-correction-google-pixel-6 |url-status=live |archive-url=https://web.archive.org/web/20211030120341/https://www.androidcentral.com/gboard-grammar-correction-google-pixel-6 |archive-date=October 30, 2021 |access-date=October 31, 2021 |website=[[Android Central]]}}</ref>
+
+<ref name="CarKey">{{Cite web |last=Porter |first=Jon |date=December 1, 2021 |title=Google announces grab bag of new Android features for the end of 2021 |url=https://www.theverge.com/2021/12/1/22811617/google-android-auto-widgets-assistant-family-bell-updates-december-2021 |url-status=live |archive-url=https://web.archive.org/web/20211201180513/https://www.theverge.com/2021/12/1/22811617/google-android-auto-widgets-assistant-family-bell-updates-december-2021 |archive-date=December 1, 2021 |access-date=December 4, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="HowToWatch">{{Cite web |last=Ion |first=Florence |date=October 15, 2021 |title=How to Watch Google's Pixel 6 Event, and What to Expect |url=https://gizmodo.com/what-to-expect-from-googles-pixel-6-event-1847867480 |url-status=live |archive-url=https://web.archive.org/web/20211015120318/https://gizmodo.com/what-to-expect-from-googles-pixel-6-event-1847867480 |archive-date=October 15, 2021 |access-date=October 30, 2021 |website=[[Gizmodo]]}}</ref>
+
+<ref name="Android12AP">{{Cite web |last=Hager |first=Ryne |date=October 19, 2021 |title=Google is only giving the Pixel 6 three years of Android OS updates |url=https://www.androidpolice.com/google-pixel-6-three-years-os-updates-five-years-security-patches/ |url-status=live |archive-url=https://web.archive.org/web/20211019225743/https://www.androidpolice.com/google-pixel-6-three-years-os-updates-five-years-security-patches/ |archive-date=October 19, 2021 |access-date=October 19, 2021 |website=Android Police}}</ref>
+
+<ref name="Android12Engadget">{{Cite web |last=Bonifacic |first=Igor |date=October 4, 2021 |title=Android 12 has been released to the Android Open Source Project |url=https://www.engadget.com/android-12-android-open-source-project-173339442.html |url-status=live |archive-url=https://web.archive.org/web/20211004180231/https://www.engadget.com/android-12-android-open-source-project-173339442.html |archive-date=October 4, 2021 |access-date=April 5, 2022 |website=[[Engadget]]}}</ref>
+
+<ref name="Android12AP2">{{Cite web |last=Wang |first=Jules |date=October 19, 2021 |title=Android 12 gets a surprise release today alongside the Pixel 6 debut |url=https://www.androidpolice.com/android-12-factory-and-ota-images-are-here/ |url-status=live |archive-url=https://web.archive.org/web/20211019173015/https://www.androidpolice.com/android-12-factory-and-ota-images-are-here/ |archive-date=October 19, 2021 |access-date=April 5, 2022 |website=Android Police}}</ref>
+
+<ref name="GoogleCamera">{{Cite web |last=Sattelberg |first=Will |date=October 27, 2021 |title=Google Camera gets a big update ahead of Pixel 6 release day |url=https://www.androidpolice.com/google-camera-gets-a-big-update-ahead-of-pixel-6-release-day/ |url-status=live |archive-url=https://web.archive.org/web/20211027145120/https://www.androidpolice.com/google-camera-gets-a-big-update-ahead-of-pixel-6-release-day/ |archive-date=October 27, 2021 |access-date=October 30, 2021 |website=Android Police}}</ref>
+
+<ref name="SupportExtend">{{Cite web |last=Holt |first=Kris |date=December 6, 2024 |title=Google prolongs the lifespan of the Pixel Fold, 6 and 7 with extended OS updates |url=https://www.engadget.com/mobile/smartphones/google-prolongs-the-lifespan-of-the-pixel-fold-6-and-7-with-extended-os-updates-164712505.html |url-status=live |archive-url=https://web.archive.org/web/20241206235142/https://www.engadget.com/mobile/smartphones/google-prolongs-the-lifespan-of-the-pixel-fold-6-and-7-with-extended-os-updates-164712505.html |archive-date=December 6, 2024 |access-date=December 6, 2024 |website=[[Engadget]]}}</ref>
+
+<ref name="UnlimitedTomsGuide">{{Cite web |last1=Morris |first1=Ian |last2=Moore-Coyler |first2=Roland |date=May 7, 2021 |title=Google Pixel 6 won't get unlimited photo storage after all |url=https://www.tomsguide.com/news/google-pixel-6-wont-get-unlimited-photo-storage-after-all |url-status=live |archive-url=https://web.archive.org/web/20210507212416/https://www.tomsguide.com/news/google-pixel-6-wont-get-unlimited-photo-storage-after-all |archive-date=May 7, 2021 |access-date=April 5, 2022 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="UnlimitedAP">{{Cite web |last=Hager |first=Ryne |date=August 17, 2021 |title=The Pixel 5a won't have unlimited high-quality Google Photos backups |url=https://www.androidpolice.com/2021/08/17/the-pixel-5a-wont-have-unlimited-high-quality-google-photos-backups/ |url-status=live |archive-url=https://web.archive.org/web/20210817160922/https://www.androidpolice.com/2021/08/17/the-pixel-5a-wont-have-unlimited-high-quality-google-photos-backups/ |archive-date=August 17, 2021 |access-date=April 4, 2022 |website=Android Police}}</ref>
+
+<ref name="Android12TechCrunch">{{Cite web |last=Kamps |first=Haje Jan |date=October 19, 2021 |title=Google's brand new Android 12 operating system launches today |url=https://techcrunch.com/2021/10/19/android-12-launched/ |url-status=live |archive-url=https://web.archive.org/web/20211019173111/https://techcrunch.com/2021/10/19/android-12-launched/ |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[TechCrunch]]}}</ref>
+
+<ref name="Android12Yahoo">{{Cite web |last=Bell |first=Karissa |date=October 19, 2021 |title=Google shows off new security hub and privacy dashboard for Pixel 6 |url=https://finance.yahoo.com/news/pixel-6-security-hub-privacy-dashboard-180603530.html |url-status=live |archive-url=https://web.archive.org/web/20211020052110/https://finance.yahoo.com/news/pixel-6-security-hub-privacy-dashboard-180603530.html |archive-date=October 20, 2021 |access-date=October 20, 2021 |publisher=[[Yahoo! Finance]]}}</ref>
+
+<ref name="PixelPass">{{Cite web |last=Sorrentino |first=Mike |date=October 19, 2021 |title=Pixel Pass: Google bundles the Pixel 6 and a bunch of its services for $45 a month |url=https://www.cnet.com/tech/mobile/pixel-pass-google-bundles-the-pixel-6-and-a-bunch-of-its-services-for-45-a-month/ |url-status=live |archive-url=https://web.archive.org/web/20211019213625/https://www.cnet.com/tech/mobile/pixel-pass-google-bundles-the-pixel-6-and-a-bunch-of-its-services-for-45-a-month/ |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="PixelPassDead">{{Cite web |last=Mehta |first=Ivan |date=August 30, 2023 |title=Google discontinues its Pixel Pass subscription, which combined phones and services |url=https://techcrunch.com/2023/08/30/google-discontinues-its-pixel-pass-service-which-combined-phones-and-services/ |url-status=live |archive-url=https://web.archive.org/web/20230830070646/https://techcrunch.com/2023/08/30/google-discontinues-its-pixel-pass-service-which-combined-phones-and-services/ |archive-date=August 30, 2023 |access-date=August 30, 2023 |website=[[TechCrunch]]}}</ref>
+
+<!-- MARKETING -->
+
+<ref name="WidgetsAd">{{Cite web |last=Khan |first=Imad |date=October 1, 2021 |title=Google Pixel 6 is all about the widgets in latest ad about the upcoming phone |url=https://www.tomsguide.com/news/google-pixel-6-is-all-about-the-widgets-in-latest-ad-about-the-upcoming-phone |url-status=live |archive-url=https://web.archive.org/web/20211001214807/https://www.tomsguide.com/news/google-pixel-6-is-all-about-the-widgets-in-latest-ad-about-the-upcoming-phone |archive-date=October 1, 2021 |access-date=October 30, 2021 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="Billboards9to5">{{Cite web |last=Li |first=Abner |date= September 16, 2021 |title=First Pixel 6 and Pixel 6 Pro billboards are going up in the US |url=https://9to5google.com/2021/09/16/google-pixel-6-pro-billboard/ |url-status=live |archive-url=https://web.archive.org/web/20210917062218/https://9to5google.com/2021/09/16/google-pixel-6-pro-billboard/ |archive-date=September 17, 2021 |access-date=October 30, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="BillboardsAP">{{Cite web |last=Hager |first=Ryne |date=September 20, 2021 |title=Drool over these hi-res ad shots of the Pixel 6 and Pixel 6 Pro |url=https://www.androidpolice.com/2021/09/20/drool-over-these-hi-res-ad-shots-of-the-pixel-6-and-pixel-6-pro/ |url-status=live |archive-url=https://web.archive.org/web/20210921170841/https://www.androidpolice.com/2021/09/20/drool-over-these-hi-res-ad-shots-of-the-pixel-6-and-pixel-6-pro/ |archive-date=September 21, 2021 |access-date=October 30, 2021 |website=Android Police}}</ref>
+
+<ref name="MagazineAd">{{Cite web |last=Li |first=Abner |date=September 26, 2021 |title=Pixel 6 magazine ad teases camera, better voice recognition, and other likely features |url=https://9to5google.com/2021/09/26/google-pixel-6-magazine-ad/ |url-status=live |archive-url=https://web.archive.org/web/20210926075648/https://9to5google.com/2021/09/26/google-pixel-6-magazine-ad/ |archive-date=September 26, 2021 |access-date=October 30, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="PotatoChips">{{Cite web |last=Callaham |first=John |date=September 15, 2021 |title=Yes, real Google Pixel 6 potato chips in Japan were briefly available. Tasty. |url=https://www.androidauthority.com/google-pixel-6-chips-3024747/ |url-status=live |archive-url=https://web.archive.org/web/20210916090815/https://www.androidauthority.com/google-pixel-6-chips-3024747/ |archive-date=September 16, 2021 |access-date=October 30, 2021 |website=Android Authority}}</ref>
+
+<ref name="Channel4">{{Cite web |date=September 9, 2021 |title=Channel 4 partners with Google Pixel for branded entertainment show Highlife |url=https://www.channel4.com/press/news/channel-4-partners-google-pixel-branded-entertainment-show-highlife |url-status=live |archive-url=https://web.archive.org/web/20210909154744/https://www.channel4.com/press/news/channel-4-partners-google-pixel-branded-entertainment-show-highlife |archive-date=September 9, 2021 |access-date=October 30, 2021 |publisher=[[Channel 4]]}}</ref>
+
+<ref name="NBA">{{Cite web |last=Twohill |first=Lorraine |author-link=Lorraine Twohill |date=October 18, 2021 |title=NBA fans can get closer to the game with Google and Pixel |url=https://blog.google/inside-google/company-announcements/nba-fans-can-get-closer-game-google-and-pixel/ |url-status=live |archive-url=https://web.archive.org/web/20211018100311/https://blog.google/inside-google/company-announcements/nba-fans-can-get-closer-game-google-and-pixel/ |archive-date=October 18, 2021 |access-date=October 30, 2021 |website=[[The Keyword]]}}</ref>
+
+<ref name="Snapchat">{{Cite web |last=Shekar |first=Shruti |date=October 28, 2021 |title=Google was smart to partner with Snapchat, it's going to 'propel' Pixel 6 sales |url=https://www.androidcentral.com/snapchat-google-partnership-tiktok-facebook |url-status=live |archive-url=https://web.archive.org/web/20211028130743/https://www.androidcentral.com/snapchat-google-partnership-tiktok-facebook |archive-date=October 28, 2021 |access-date=October 30, 2021 |website=[[Android Central]]}}</ref>
+
+<ref name="Chelsea">{{Cite web |last=Maring |first=Joe |date=September 16, 2021 |title=You Can See The Pixel 6 In Person, But Only In One City |url=https://screenrant.com/pixel-6-see-in-person-how-google-store-nyc/ |url-status=live |archive-url=https://web.archive.org/web/20210917180506/https://screenrant.com/pixel-6-see-in-person-how-google-store-nyc/ |archive-date=September 17, 2021 |access-date=October 30, 2021 |website=[[Screen Rant]]}}</ref>
+
+<ref name="SimuLiu">{{Cite web |last=Li |first=Abner |date=December 1, 2021 |title=Shang-Chi's Simu Liu partnering with Google to shoot Pixel 6 ads |url=https://9to5google.com/2021/12/01/pixel-6-simu-liu/ |url-status=live |archive-url=https://web.archive.org/web/20211202005005/https://9to5google.com/2021/12/01/pixel-6-simu-liu/ |archive-date=December 2, 2021 |access-date=December 4, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="WatchWithMe">{{Cite tweet |last=Liu |first=Simu |author-link=Simu Liu |user=SimuLiu |number=1462873705508483074 |date=November 22, 2021 |title=Okay so as it turns out I am still pretty heavy in the stock photo game lol. This time I shot an episode of Watch With Me for Google TV and talked about some influential movies and shows. See all my watchlist picks at https://goo.gle/3lzfTxo! #WatchWithMe #GoogleTV #ad |url-status=live |archive-url=https://web.archive.org/web/20211123021318/https://twitter.com/SimuLiu/status/1462873705508483074 |archive-date=November 23, 2021 |access-date=December 4, 2021}}</ref>
+
+<ref name="Antetokounmpo">{{Cite web |last=Li |first=Abner |date=November 16, 2021 |title=Google nets Giannis Antetokounmpo as 'new face' of the Pixel 6 |url=https://9to5google.com/2021/11/16/pixel-6-giannis-antetokounmpo/ |url-status=live |archive-url=https://web.archive.org/web/20211117054226/https://9to5google.com/2021/11/16/pixel-6-giannis-antetokounmpo/ |archive-date=November 17, 2021 |access-date=December 31, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="MagicJohnson">{{Cite web |last=Li |first=Abner |date=December 26, 2021 |title=Pixel 6 gets high-profile 'For All The Fans' NBA ad [Update: Magic Johnson/Eraser] |url=https://9to5google.com/2021/12/26/pixel-6-nba-ad/ |url-status=live |archive-url=https://web.archive.org/web/20211229200534/https://9to5google.com/2021/12/26/pixel-6-nba-ad/ |archive-date=December 29, 2021 |access-date=December 31, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="FernandezGoogle">{{Cite web |date=January 12, 2022 |title=Canadian Tennis Star Leylah Fernandez joins #TeamPixel |url=https://canada.googleblog.com/2022/01/canadian-tennis-star-leylah-fernandez.html |url-status=live |archive-url=https://web.archive.org/web/20220112152617/https://canada.googleblog.com/2022/01/canadian-tennis-star-leylah-fernandez.html |archive-date=January 12, 2022 |access-date=February 6, 2022 |publisher=Official Google Canada Blog}}</ref>
+
+<ref name="FernandezTennis">{{Cite magazine |last=Vercelletto |first=Niko |date=January 17, 2022 |title=The Social Slice: Leylah Fernandez makes it big with Google partnership |url=http://www.tennis.com/baseline/articles/the-social-slice-leylah-fernandez-google-pixel-6-commercial-raducanu-nike |url-status=live |archive-url=https://web.archive.org/web/20220119161952/http://www.tennis.com/baseline/articles/the-social-slice-leylah-fernandez-google-pixel-6-commercial-raducanu-nike |archive-date=January 19, 2022 |access-date=February 5, 2022 |magazine=[[Tennis (magazine)|Tennis]]}}</ref>
+
+<ref name="SeenOnPixelBillboard">{{Cite magazine |last=Rowley |first=Glenn |date=February 8, 2022 |title=Lizzo Soundtracks Google Pixel Super Bowl Commercial With Unreleased Song: Watch |url=https://www.billboard.com/music/music-news/lizzo-super-bowl-commercial-teaser-google-pixel-1235028865/ |url-status=live |archive-url=https://web.archive.org/web/20220208235500/https://www.billboard.com/music/music-news/lizzo-super-bowl-commercial-teaser-google-pixel-1235028865/ |archive-date=February 8, 2022 |access-date=February 12, 2022 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+
+<ref name="SeenOnPixelAdAge">{{Cite magazine |last=Diaz |first=Ann-Christine |date=February 13, 2022 |title=Google Puts Diversity (and Lizzo) at the Heart of Its Super Bowl Ad |url=https://adage.com/article/special-report-super-bowl/google-pixel-6-super-bowl-commercial-stars-lizzo/2400286 |url-access=subscription |url-status=live |archive-url=https://web.archive.org/web/20220214032259/https://adage.com/article/special-report-super-bowl/google-pixel-6-super-bowl-commercial-stars-lizzo/2400286 |archive-date=February 14, 2022 |access-date=February 26, 2022 |magazine=[[Ad Age]]}}</ref>
+
+<ref name="SeenOnPixel9to5">{{Cite web |last=Li |first=Abner |date=February 10, 2022 |title=[Update: Live] Pixel 6 gets camera & Real Tone-focused Super Bowl ad featuring Lizzo |url=https://9to5google.com/2022/02/10/pixel-6-super-bowl-2022-ad/ |url-status=live |archive-url=https://web.archive.org/web/20220212003214/https://9to5google.com/2022/02/10/pixel-6-super-bowl-2022-ad/ |archive-date=February 12, 2022 |access-date=February 12, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="SeenOnPixelGLAAD">{{Cite web |date=February 11, 2022 |title=A Night of Pride with GLAAD and NFL event brings historic LGBTQ visibility to Super Bowl LVI |url=https://www.glaad.org/blog/night-pride-glaad-and-nfl-event-brings-historic-lgbtq-visibility-super-bowl-lvi |url-status=live |archive-url=https://web.archive.org/web/20220211203601/https://www.glaad.org/blog/night-pride-glaad-and-nfl-event-brings-historic-lgbtq-visibility-super-bowl-lvi |archive-date=February 11, 2022 |access-date=September 3, 2022 |publisher=[[GLAAD]]}}</ref>
+
+<ref name="SocksStickers">{{Cite web |last=Hicks |first=Michael L. |date=November 12, 2021 |title=Google's early Christmas gift to Pixel Superfans: Pixel 6 Pro socks and a Tensor sticker |url=https://www.androidcentral.com/pixel-superfans-get-pixel-6-pro-socks-and-tensor-sticker |url-status=live |archive-url=https://web.archive.org/web/20211112225534/https://www.androidcentral.com/pixel-superfans-get-pixel-6-pro-socks-and-tensor-sticker |archive-date=November 12, 2021 |access-date=December 31, 2021 |website=[[Android Central]]}}</ref>
+
+<ref name="Tarot">{{Cite web |last=Allen |first=Daniel |date=December 21, 2021 |title=Google released a Pixel 6-themed tarot card deck that you can download |url=https://www.androidpolice.com/google-pixel-6-tarot-cards/ |url-status=live |archive-url=https://web.archive.org/web/20211222072325/https://www.androidpolice.com/google-pixel-6-tarot-cards/ |archive-date=December 22, 2021 |access-date=December 31, 2021 |website=[[Android Central]]}}</ref>
+
+<!-- CRITICAL RESPONSE -->
+
+<ref name="ShowOfConfidence">{{Cite web |last=Schoon |first=Ben |date=August 3, 2021 |title=Comment: Google's early Pixel 6 reveal is a show of confidence and a commitment to its future |url=https://9to5google.com/2021/08/03/pixel-6-confident-google/ |url-status=live |archive-url=https://web.archive.org/web/20210803202338/https://9to5google.com/2021/08/03/pixel-6-confident-google/ |archive-date=August 3, 2021 |access-date=October 18, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="DullAsDirt">{{Cite web |last=Hicks |first=Michael L. |date=September 21, 2021 |title=If the Pixel 6 can't compete with the dull-as-dirt iPhone 13, Google will never win |url=https://www.androidcentral.com/if-google-cant-beat-dull-dirt-iphone-13-pixel-6-it-never-will |url-status=live |archive-url=https://web.archive.org/web/20210922024733/https://www.androidcentral.com/if-google-cant-beat-dull-dirt-iphone-13-pixel-6-it-never-will |archive-date=September 22, 2021 |access-date=October 18, 2021 |website=[[Android Central]]}}</ref>
+
+<ref name="MoreExciting">{{Cite web |last=Dayaram |first=Sareena |date=October 18, 2021 |title=Google's Pixel 6 may be more exciting than the iPhone 13 |url=https://www.cnet.com/tech/mobile/googles-pixel-6-may-be-more-exciting-than-the-iphone-13/ |url-status=live |archive-url=https://web.archive.org/web/20211018082542/https://www.cnet.com/tech/mobile/googles-pixel-6-may-be-more-exciting-than-the-iphone-13/ |archive-date=October 18, 2021 |access-date=October 18, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="LookingForward">{{Cite web |last=Wilde |first=Damien |date=September 13, 2021 |title=Here's just what Pixel 6 feature our readers are looking forward to most |url=https://9to5google.com/2021/09/13/heres-just-what-pixel-6-feature-our-readers-are-looking-forward-to-most/ |url-status=live |archive-url=https://web.archive.org/web/20210917000859/https://9to5google.com/2021/09/13/heres-just-what-pixel-6-feature-our-readers-are-looking-forward-to-most/ |archive-date=September 17, 2021 |access-date=October 18, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="RightMove">{{Cite web |last=Truly |first=Alan |date=August 9, 2021 |title=Why Google's Early Pixel 6 & 6 Pro Preview Was The Right Move |url=https://screenrant.com/google-pixel-6-6-pro-early-preview-leak-right-why/ |url-status=live |archive-url=https://web.archive.org/web/20211019002413/https://screenrant.com/google-pixel-6-6-pro-early-preview-leak-right-why/ |archive-date=October 19, 2021 |access-date=October 18, 2021 |website=[[Screen Rant]]}}</ref>
+
+<ref name="WiredReview">{{Cite magazine |last=Chokkattu |first=Julian |date=October 25, 2021 |title=Review: Google Pixel 6 and Pixel 6 Pro |url=https://www.wired.com/review/google-pixel-6-and-pixel-6-pro/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20211025161115/https://www.wired.com/review/google-pixel-6-and-pixel-6-pro/ |archive-date=October 25, 2021 |access-date=October 28, 2021 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+<ref name="VergeReview">{{Cite web |last=Seifert |first=Dan |date=October 28, 2021 |title=Google's Pixel 6 and Pixel 6 Pro are bigger, better, and smarter |url=https://www.theverge.com/22750387/google-pixel-6-pro-review |url-status=live |archive-url=https://web.archive.org/web/20211028165644/https://www.theverge.com/22750387/google-pixel-6-pro-review |archive-date=October 28, 2021 |access-date=October 28, 2021 |website=[[The Verge]]}}</ref>
+
+<ref name="CNETReview">{{Cite web |last=Holland |first=Patrick |date=October 28, 2021 |title=Google Pixel 6 review: At $599, it's everything I ever wanted |url=https://www.cnet.com/tech/mobile/google-pixel-6-review-yes-it-lives-up-to-the-hype/ |url-status=live |archive-url=https://web.archive.org/web/20211026005200/https://www.cnet.com/tech/mobile/google-pixel-6-review-yes-it-lives-up-to-the-hype/ |archive-date=October 26, 2021 |access-date=October 28, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="CNETReview2">{{Cite web |last=Lanxon |first=Andrew |date=October 25, 2021 |title=Google Pixel 6 Pro review: Finally, a proper iPhone rival |url=https://www.cnet.com/tech/mobile/google-pixel-6-pro-review-the-best-android-phone-money-can-buy/ |url-status=live |archive-url=https://web.archive.org/web/20211025162636/https://www.cnet.com/tech/mobile/google-pixel-6-pro-review-the-best-android-phone-money-can-buy/ |archive-date=October 25, 2021 |access-date=October 28, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="StandAChance">{{Cite web |last=Lanxon |first=Andrew |date=October 19, 2021 |title=With Pixel 6 Pro, Google might finally stand a chance against Apple and Samsung |url=https://www.cnet.com/tech/mobile/with-pixel-6-pro-google-might-finally-stand-a-chance-against-apple-and-samsung/ |url-status=live |archive-url=https://web.archive.org/web/20211019203417/https://www.cnet.com/tech/mobile/with-pixel-6-pro-google-might-finally-stand-a-chance-against-apple-and-samsung/ |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[CNET]]}}</ref>
+
+<ref name="CNNReview">{{Cite web |last=Krol |first=Jacob |date=October 27, 2021 |title=Google Pixel 6 and Pixel 6 Pro review: The best Android phones you can buy |url=https://www.cnn.com/2021/10/27/cnn-underscored/google-pixel-6-pixel-6-pro-review/index.html |url-status=live |archive-url=https://web.archive.org/web/20211028171344/https://www.cnn.com/2021/10/27/cnn-underscored/google-pixel-6-pixel-6-pro-review/index.html |archive-date=October 28, 2021 |access-date=October 28, 2021 |publisher=[[CNN Underscored]]}}</ref>
+
+<ref name="GizmodoReview">{{Cite web |last=Rutherford |first=Sam |date=October 25, 2021 |title=The Pixel 6 Is So Good, Why Buy Anything Else? |url=https://gizmodo.com/the-pixel-6-is-so-good-why-buy-anything-else-1847927331 |url-status=live |archive-url=https://web.archive.org/web/20211025160926/https://gizmodo.com/the-pixel-6-is-so-good-why-buy-anything-else-1847927331 |archive-date=October 25, 2021 |access-date=October 28, 2021 |website=[[Gizmodo]]}}</ref>
+
+<ref name="TomsGuideReview">{{Cite web |last=Michaels |first=Philip |date=October 19, 2021 |title=Google Pixel 6 hands-on review: A new Pixel is born |url=https://www.tomsguide.com/reviews/google-pixel-6 |url-status=live |archive-url=https://web.archive.org/web/20211019171514/https://www.tomsguide.com/reviews/google-pixel-6 |archive-date=October 19, 2021 |access-date=October 20, 2021 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="TomsGuideReview2">{{Cite web |last=Palmer |first=Jordan |date=October 19, 2021 |title=Google Pixel 6 Pro review: The best flagship phone value |url=https://www.tomsguide.com/reviews/google-pixel-6-pro |url-status=live |archive-url=https://web.archive.org/web/20211019173607/https://www.tomsguide.com/reviews/google-pixel-6-pro |archive-date=October 19, 2021 |access-date=June 7, 2022 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="TechRadarReview">{{Cite web |last=Lumb |first=David |date=October 19, 2021 |title=Google Pixel 6 review |url=https://www.techradar.com/reviews/google-pixel-6 |url-status=live |archive-url=https://web.archive.org/web/20211019170738/https://www.techradar.com/reviews/google-pixel-6 |archive-date=October 19, 2021 |access-date=June 7, 2022 |website=[[TechRadar]]}}</ref>
+
+<ref name="TechRadarReview2">{{Cite web |last=Peckham |first=James |date=October 25, 2021 |title=Google Pixel 6 Pro review |url=https://www.techradar.com/reviews/google-pixel-6-pro-review |url-status=live |archive-url=https://web.archive.org/web/20211026001557/https://www.techradar.com/reviews/google-pixel-6-pro-review |archive-date=October 26, 2021 |access-date=October 20, 2021 |website=[[TechRadar]]}}</ref>
+
+<ref name="MKBHDReview">{{Cite AV media |last=Brownlee |first=Marques |author-link=Marques Brownlee |date=October 27, 2021 |title=Pixel 6/6 Pro Review: Almost Incredible! |url=https://www.youtube.com/watch?v=9hvjBi4PKWA |url-status=live |archive-url=https://web.archive.org/web/20211027223418/https://www.youtube.com/watch?v=9hvjBi4PKWA |archive-date=October 27, 2021 |access-date=October 28, 2021 |via=[[YouTube]]}}</ref>
+
+<!-- COMMERCIAL RECEPTION -->
+
+<ref name="CarriersRetailers">{{Cite web |last=Li |first=Abner |date=October 26, 2021 |title=Google signed 45 carrier and retailer partnerships for the Pixel 6 |url=https://9to5google.com/2021/10/26/pixel-6-partnerships/ |url-status=live |archive-url=https://web.archive.org/web/20211026230618/https://9to5google.com/2021/10/26/pixel-6-partnerships/ |archive-date=October 26, 2021 |access-date=October 30, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="Crash">{{Cite web |last=Gurman |first=Mark |date=October 19, 2021 |title=Google Store Crashes Mar Rollout of Its New Pixel 6 Phone |url=https://www.bloomberg.com/news/articles/2021-10-19/google-store-crashes-for-users-seeking-to-buy-new-pixel-phone |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20211019231614/https://www.bloomberg.com/news/articles/2021-10-19/google-store-crashes-for-users-seeking-to-buy-new-pixel-phone |archive-date=October 19, 2021 |access-date=October 20, 2021 |publisher=[[Bloomberg News]]}}</ref>
+
+<ref name="ShippingMovedUp">{{Cite web |last=Schoon |first=Ben |date=October 20, 2021 |title=Google Store moves up shipping dates for some following Pixel 6 ordering chaos [Updated] |url=https://9to5google.com/2021/10/20/pixel-6-shipping-date-flux/ |url-status=live |archive-url=https://web.archive.org/web/20211020162616/https://9to5google.com/2021/10/20/pixel-6-shipping-date-flux/ |archive-date=October 20, 2021 |access-date=October 30, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="Scarce">{{Cite web |last=Schoon |first=Ben |date=October 28, 2021 |title=Google warns that 'high demand' for Pixel 6 Pro has heavily delayed shipping, retail stock is scarce |url=https://9to5google.com/2021/10/28/pixel-6-pro-stock-launch-day-delays/ |url-status=live |archive-url=https://web.archive.org/web/20211028162933/https://9to5google.com/2021/10/28/pixel-6-pro-stock-launch-day-delays/ |archive-date=October 28, 2021 |access-date=October 28, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="ShippingDelays">{{Cite web |last=Sattelberg |first=Will |date=October 27, 2021 |title=Pixel 6 pre-orders are so delayed your estimate is basically meaningless |url=https://www.androidpolice.com/pixel-6-preorders-are-so-delayed-your-estimate-is-basically-meaningless/ |url-status=live |archive-url=https://web.archive.org/web/20211027231933/https://www.androidpolice.com/pixel-6-preorders-are-so-delayed-your-estimate-is-basically-meaningless/ |archive-date=October 27, 2021 |access-date=October 30, 2021 |website=Android Police}}</ref>
+
+<ref name="MoreCarrierSales">{{Cite web |last=Schoon |first=Ben |date=December 16, 2021 |title=Report: Google Pixel 6 and Pixel 6 Pro drive more carrier sales during first full month of availability |url=https://9to5google.com/2021/12/16/pixel-6-carrier-sales-nov-2021/ |url-status=live |archive-url=https://web.archive.org/web/20211216144907/https://9to5google.com/2021/12/16/pixel-6-carrier-sales-nov-2021/ |archive-date=December 16, 2021 |access-date=December 21, 2021 |website=[[9to5Google]]}}</ref>
+
+<ref name="Bellroy">{{Cite web |last=Li |first=Abner |date=December 30, 2021 |title=Bellroy says Pixel 6 cases are its 'most popular product release ever' amid restock |url=https://9to5google.com/2021/12/30/bellroy-pixel-6-case/ |url-status=live |archive-url=https://web.archive.org/web/20211231024442/https://9to5google.com/2021/12/30/bellroy-pixel-6-case/ |archive-date=December 31, 2021 |access-date=January 9, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="RecordSales">{{Cite web |last=Amadeo |first=Ron |date=February 1, 2022 |title=The Pixel 6 is a hit: Google touts "record sales" in Q4 2021 |url=https://arstechnica.com/gadgets/2022/02/google-calls-out-record-pixel-sales-for-q4-2021/ |url-status=live |archive-url=https://web.archive.org/web/20220202005017/https://arstechnica.com/gadgets/2022/02/google-calls-out-record-pixel-sales-for-q4-2021/ |archive-date=February 2, 2022 |access-date=February 6, 2022 |website=[[Ars Technica]]}}</ref>
+
+<ref name="YoY">{{Cite web |last=Schoon |first=Ben |date=February 4, 2022 |title=Google's Pixel 6 'sales record' might have only been moderate YoY growth, suggests analyst data |url=https://9to5google.com/2022/02/04/pixel-6-sales-record-analyst-data/ |url-status=live |archive-url=https://web.archive.org/web/20220204234410/https://9to5google.com/2022/02/04/pixel-6-sales-record-analyst-data/ |archive-date=February 4, 2022 |access-date=February 6, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="MediaTekPCMag">{{Cite magazine |last=Segan |first=Sascha |date=March 2, 2022 |title=Qualcomm, MediaTek Duel Over No. 1 Status in US |url=https://www.pcmag.com/news/qualcomm-mediatek-duel-over-no-1-status-in-us |url-status=live |archive-url=https://web.archive.org/web/20220302152715/https://www.pcmag.com/news/qualcomm-mediatek-duel-over-no-1-status-in-us |archive-date=March 2, 2022 |access-date=March 20, 2022 |magazine=[[PCMag]]}}</ref>
+
+<ref name="MediaTekCR">{{Cite web |last=Parashar |first=Shivani |date=March 11, 2022 |title=Android Smartphone SoC Market: MediaTek Leads in Low-Mid Tiers, Qualcomm in Upper |url=https://www.counterpointresearch.com/android-smartphone-soc-market-2021/ |url-status=live |archive-url=https://web.archive.org/web/20220313005033/https://www.counterpointresearch.com/android-smartphone-soc-market-2021/ |archive-date=March 13, 2022 |access-date=March 20, 2022 |publisher=Counterpoint Research}}</ref>
+
+<ref name="StruggleBuyers">{{Cite magazine |last=Segan |first=Sascha |date=April 19, 2022 |title=Up Against Flashy Flagships, iPhone SE and Pixel 6 Struggle to Find Buyers |url=https://www.pcmag.com/news/up-against-flashy-flagships-iphone-se-and-pixel-6-struggle-to-find-buyers |url-status=live |archive-url=https://web.archive.org/web/20220419165108/https://www.pcmag.com/news/up-against-flashy-flagships-iphone-se-and-pixel-6-struggle-to-find-buyers |archive-date=April 19, 2022 |access-date=April 22, 2022 |magazine=[[PCMag]]}}</ref>
+
+<ref name="FastestSelling">{{Cite web |last=Amadeo |first=Ron |date=April 27, 2022 |title=Google calls the Pixel 6 "the fastest-selling Pixel ever" |url=https://arstechnica.com/gadgets/2022/04/google-calls-the-pixel-6-the-fastest-selling-pixel-ever/ |url-status=live |archive-url=https://web.archive.org/web/20220427174639/https://arstechnica.com/gadgets/2022/04/google-calls-the-pixel-6-the-fastest-selling-pixel-ever/ |archive-date=April 27, 2022 |access-date=May 14, 2022 |website=[[Ars Technica]]}}</ref>
+
+<ref name="Combined">{{Cite web |last=Sharma |first=Adamya |date=May 11, 2022 |title=Google says Pixel 6 has already outsold two of its predecessors combined |url=https://www.androidauthority.com/google-pixel-6-sales-vs-pixel-4-pixel-5-3163821/ |url-status=live |archive-url=https://web.archive.org/web/20220511193648/https://www.androidauthority.com/google-pixel-6-sales-vs-pixel-4-pixel-5-3163821/ |archive-date=May 11, 2022 |access-date=May 14, 2022 |website=Android Authority}}</ref>
+
+<ref name="IDC">{{Cite web |last1=Gurman |first1=Mark |last2=Savov |first2=Vlad |date=October 6, 2022 |title=Google Unveils New Phones and Watch That Undercut Apple on Price |url=https://www.bloomberg.com/news/articles/2022-10-06/google-unveils-new-phones-and-watch-that-undercut-apple-on-price |url-access=limited |url-status=live |archive-url=https://archive.today/20221006151719/https://www.bloomberg.com/news/articles/2022-10-06/google-unveils-new-phones-and-watch-that-undercut-apple-on-price |archive-date=October 6, 2022 |access-date=January 10, 2023 |publisher=[[Bloomberg News]]}}</ref>
+
+<ref name="MarketShareAP">{{Cite web |last=Whitman |first=Ryan |date=May 19, 2022 |title=Google nearly quadruples its share of North American smartphone market to a whopping 3% |url=https://www.androidpolice.com/google-nearly-quadruples-market-share-3-percent/ |url-status=live |archive-url=https://web.archive.org/web/20220519193246/https://www.androidpolice.com/google-nearly-quadruples-market-share-3-percent/ |archive-date=May 19, 2022 |access-date=May 23, 2022 |website=Android Police}}</ref>
+
+<ref name="MarketShare9to5">{{Cite web |last=Wilde |first=Damien |date=May 18, 2022 |title=Pixel 6 series helps Google to reach UK sales top 5 for first time in Q1 2022 w/ 3.3% market share |url=https://9to5google.com/2022/05/18/pixel-6-sales-uk/ |url-status=live |archive-url=https://web.archive.org/web/20220518145743/https://9to5google.com/2022/05/18/pixel-6-sales-uk/ |archive-date=May 18, 2022 |access-date=May 23, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="SalesGrowth">{{Cite web |last=Amadeo |first=Ron |date=August 24, 2022 |title=Google Pixel sees huge sales growth, has 2% of North American market |url=https://arstechnica.com/gadgets/2022/08/google-pixel-sees-huge-sales-growth-has-2-of-north-american-market/ |url-status=live |archive-url=https://web.archive.org/web/20220824161747/https://arstechnica.com/gadgets/2022/08/google-pixel-sees-huge-sales-growth-has-2-of-north-american-market/ |archive-date=August 24, 2022 |access-date=September 3, 2022 |website=[[Ars Technica]]}}</ref>
+
+<!-- FUTURE -->
+
+<ref name="Pixel7Verge">{{Cite web |last1=Clark |first1=Mitchell |last2=Roth |first2=Emma |date=September 6, 2022 |title=Google announces October 6th event to launch the Pixel Watch and Pixel 7 |url=https://www.theverge.com/2022/9/6/23339303/pixel-7-pro-pixel-watch-made-by-google-hardware-event-october-6th |url-status=live |archive-url=https://web.archive.org/web/20220907004346/https://www.theverge.com/2022/9/6/23339303/pixel-7-pro-pixel-watch-made-by-google-hardware-event-october-6th |archive-date=September 7, 2022 |access-date=September 7, 2022 |website=[[The Verge]]}}</ref>
+
+<ref name="Pixel7CNBC">{{Cite web |last=Bursztynsky |first=Jessica |date=May 11, 2022 |title=Google announces its first smartwatch, a new budget phone and more |url=https://www.cnbc.com/2022/05/11/google-pixel-watch-pixel-7-pixel-6a-announced.html |url-status=live |archive-url=https://web.archive.org/web/20220512024712/https://www.cnbc.com/2022/05/11/google-pixel-watch-pixel-7-pixel-6a-announced.html |archive-date=May 12, 2022 |access-date=May 12, 2022 |publisher=[[CNBC]]}}</ref>
+
+<ref name="Pixel7Verge2">{{Cite web |last=Johnson |first=Allison |date=May 11, 2022 |title=Here's an early look at the Pixel 7 and 7 Pro coming this fall |url=https://www.theverge.com/2022/5/11/23067073/google-pixel-7-pro-release-design-tensor |url-status=live |archive-url=https://web.archive.org/web/20220511190820/https://www.theverge.com/2022/5/11/23067073/google-pixel-7-pro-release-design-tensor |archive-date=May 11, 2022 |access-date=May 12, 2022 |website=[[The Verge]]}}</ref>
+
+<ref name="Pixel6a">{{Cite web |last=Amadeo |first=Ron |date=May 11, 2022 |title=The Pixel 6a is official, and it's set to dominate the mid-range market |url=https://arstechnica.com/gadgets/2022/05/the-pixel-6a-is-official-and-its-set-to-dominate-the-mid-range-market/ |url-status=live |archive-url=https://web.archive.org/web/20220511190908/https://arstechnica.com/gadgets/2022/05/the-pixel-6a-is-official-and-its-set-to-dominate-the-mid-range-market/ |archive-date=May 11, 2022 |access-date=August 6, 2022 |website=[[Ars Technica]]}}</ref>
+</references>
+
+== External links ==
+* [https://web.archive.org/web/20211028222859/https://store.google.com/product/pixel_6?hl=en-US  Pixel 6] (archived)
+* [https://web.archive.org/web/20211029191411/https://store.google.com/product/pixel_6_pro?hl=en-US Pixel 6 Pro] (archived)
+* {{Deprecated archive|url=https://archive.today/20211019183750/https://pixelevent.withgoogle.com/|title=Pixel Fall Launch|sec=el}} (archived)
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Foxconn]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

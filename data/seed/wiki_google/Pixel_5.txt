@@ -1,0 +1,96 @@
+{{short description|Android smartphone model developed by Google}}
+{{Use American English|date=October 2020}}
+{{Use mdy dates|date=August 2021}}
+{{Infobox mobile phone
+| codename = Redfin<ref>{{Cite web|url=https://9to5google.com/2020/07/29/google-camera-7-5-motion-blur-apk-insight/|title=Google Camera 7.5 preps motion blur, audio zoom, flash intensity, reconfirms Pixel 4a (5G)|website=[[9to5Google]]|last=Bradshaw|first=Kyle|date=July 29, 2020|access-date=September 30, 2020}}</ref>
+| logo = File:Pixel 5 wordmark.svg
+| logo_size = 200px
+| image = File:Pixel 5 (2020).svg
+| image_size = 
+| caption = Diagram of the Pixel 5
+| brand = [[Google]]
+| manufacturer = [[Foxconn]]
+| series = [[Google Pixel|Pixel]]
+| model_number = 
+| available = {{Collapsible list|framestyle=border:none; padding:0;|title=October 15, 2020
+|[[Australia]]
+|[[France]]
+|[[Germany]]
+|[[Ireland]]
+|[[Japan]]
+|[[United Kingdom]]
+|[[Taiwan]]}}
+{{Collapsible list|framestyle=border:none; padding:0;|title=October 29, 2020
+|[[United States]]
+|[[Canada]]
+}}
+| released = {{Start date and age|2020|10|15}}
+| discontinued = {{Start date and age|2021|08|20}}<ref>{{Cite web|url=https://www.theverge.com/2021/8/20/22634926/google-pixel-5-discontinued|title=Google has already discontinued the Pixel 5|website=[[The Verge]]|last=Johnson|first=Allison|date=August 20, 2021|access-date=August 21, 2021}}</ref>
+| units_sold = 1.92&nbsp;million (as of Oct. 2022)<ref>{{Cite web |last1=Gurman |first1=Mark |last2=Savov |first2=Vlad |date=October 6, 2022 |title=Google Unveils New Phones and Watch That Undercut Apple on Price |url=https://www.bloomberg.com/news/articles/2022-10-06/google-unveils-new-phones-and-watch-that-undercut-apple-on-price |url-access=limited |url-status=live |archive-url=https://archive.today/20221006151719/https://www.bloomberg.com/news/articles/2022-10-06/google-unveils-new-phones-and-watch-that-undercut-apple-on-price |archive-date=October 6, 2022 |access-date=January 10, 2023 |publisher=[[Bloomberg News]]}}</ref>
+| related = [[Pixel 5a]]
+| predecessor = [[Pixel 4]]
+| successor = [[Pixel 6]]
+| dimensions = H:&nbsp;{{convert|144.7|mm|in|abbr=on}}<br />W:&nbsp;{{convert|70.4|mm|in|abbr=on}}<br />D:&nbsp;{{convert|8|mm|in|abbr=on}}
+| weight = {{convert|151|g|oz|abbr=on}}
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| os = [[Android 11]]<br/> Upgradable to [[Android 14]]<!--ultimately 14-->
+| display = {{convert|6|in|mm|1|abbr=on}} FHD+ [[1080p]] [[OLED]] at 432{{nbsp}}[[Pixels per inch|ppi]], {{resx|2340|1080}} pixel resolution (13:6), [[Gorilla Glass|Corning Gorilla Glass]] 6, 90{{nbsp}}[[Hertz|Hz]] [[refresh rate]], [[HDR10+]]
+| soc = [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 750G and 765/765G/768G 5G (2020)|Qualcomm Snapdragon 765G]]
+| cpu = Octa-core (1{{nbsp}}×{{nbsp}}2.4{{nbsp}}GHz Kryo 475 Prime & 1{{nbsp}}×{{nbsp}}2.2{{nbsp}}GHz Kryo 475 Gold & 6{{nbsp}}×{{nbsp}}1.8{{nbsp}}GHz Kryo 475 Silver)
+| gpu = [[Adreno]] 620
+| modem = 
+| memory = 8&nbsp;GB [[LPDDR4X]]
+| storage = 128&nbsp;GB UFS 2.1
+| memory_card = None
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 4080{{nbsp}}mAh
+| rear_camera = Sony Exmor IMX363 12.2{{nbsp}}[[Pixel#Megapixel|MP]] (1.4{{nbsp}}μm) with {{f/}}1.7 lens, 27{{nbsp}}mm (wide), 1/2.55" + 16{{nbsp}}MP (1.0{{nbsp}}μm) with {{f/}}2.2 lens, 107° (ultrawide), Dual Pixel [[Autofocus#Phase detection|PDAF]], optical and electronic [[image stabilization]], LED flash, Live HDR+, panorama, [[1080p]] at 30/60/120{{nbsp}}[[Frames per second|fps]], [[4K resolution|4K]] at 30/60{{nbsp}}fps
+| input = Dual band [[Satellite navigation|GNSS]] ([[GPS]]/[[GLONASS]]/[[BeiDou Navigation Satellite System|BeiDou]]/[[Galileo (satellite navigation)|Galileo]])
+| sound = Stereo speakers
+| front_camera = 8{{nbsp}}MP with {{f/}}2.0 lens, 24{{nbsp}}mm (wide), 1.12{{nbsp}}μm, 1080p at 30{{nbsp}}fps, Auto-HDR
+| connectivity = [[USB-C]], [[IEEE 802.11#802.11ac|Wi-Fi 5 (a/b/g/n/ac)]] 2.4{{nbsp}}+ 5.0{{nbsp}}GHz, [[Bluetooth#Bluetooth 5|Bluetooth 5.0 + LE]], [[Near-field communication|NFC]], [[eSIM]] capable
+| other = {{ubl|18{{nbsp}}W fast charging|12 W [[Qi (standard)|Qi]] wireless charging|[[Titan M]] security module}}
+| website = {{url|store.google.com/product/pixel_5|Google Pixel 5}}
+| networks = [[GSM]]/[[EDGE (telecommunication)|EDGE]], [[UMTS]]/[[HSPA+]], [[Evolution-Data Optimized|CDMA EVDO Rev A]], [[WCDMA]], [[LTE (telecommunication)|LTE]], [[LTE Advanced]], [[5G]]
+| references = <ref name="Specs">{{Cite web |url=https://store.google.com/product/pixel_5_specs |title=Compare Pixel 5 Tech Specs{{Snd}} Google Store |website=[[Google Store]] |access-date=September 30, 2020|archive-url=https://web.archive.org/web/20210926214108/https://store.google.com/product/pixel_5_specs?hl=en-US|archive-date=September 26, 2021  |url-status=dead}}</ref><ref>{{cite web |title=Google Pixel 5 - Full phone specifications |url=https://www.gsmarena.com/google_pixel_5-10386.php |website=GSMArena |access-date=23 August 2023 |archive-url=https://web.archive.org/web/20230730190709/https://www.gsmarena.com/google_pixel_5-10386.php |archive-date=30 July 2023 |url-status=live}}</ref>
+| water_resistance = IP68, up to {{convert|1.5|m|ft|abbr=on}} for 30 minutes
+| name = Pixel 5
+}}
+
+The '''Pixel 5''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. It serves as the successor to the [[Pixel 4]]. It was officially announced on September 30, 2020 at the "[[Made by Google|Launch Night In]]" event alongside the [[Pixel 4a (5G)]] and released in the United States on October 29, 2020.<ref>{{cite web |title=The US and Canada are getting the Pixel 5 after everywhere else |url=https://www.androidpolice.com/2020/09/30/the-us-and-canada-are-getting-the-pixel-5-after-everywhere-else/ |website=Android Police |access-date=October 5, 2020 |date=September 30, 2020}}</ref> It is the first flagship smartphone in the Pixel line-up not to feature an XL version.<ref>{{Cite web|url=https://www.techradar.com/news/why-the-google-pixel-5-xl-doesnt-exist-but-really-should|title=Why the Google Pixel 5 XL doesn't exist but really should|work=[[TechRadar]]|last=Lumb|first=David|date=September 30, 2020|access-date=October 1, 2020}}</ref> On October 19, 2021, it was succeeded by the [[Pixel 6]] and [[Pixel 6 Pro]].
+
+== Specifications ==
+=== Design and hardware ===
+The Pixel 5 is constructed using a "100% recycled aluminum enclosure" and [[Gorilla Glass]] 6 for the screen. The device is available in Just Black and Sorta Sage colors, both of which have a matte finish. The housing has a thick coating of plastic, while the power button is anodized with a metallic finish. The bottom of the device has a [[USB-C]] connector, which is used for charging and audio output. It has stereo speakers, one of which is an under display unit, with the other speaker located to the right of the USB-C port. The back houses a capacitive fingerprint reader, which had been removed on the Pixel 4.<ref name="Specs"/><ref>{{Cite web|url=https://arstechnica.com/gadgets/2020/11/pixel-5-review-google-spends-its-bill-of-materials-budget-unwisely/|title=Pixel 5 review: Google spends its bill-of-materials budget unwisely|website=[[Ars Technica]]|last=Amadeo|first=Ron|date=November 9, 2020|access-date=October 24, 2021}}</ref>
+
+The Pixel 5 uses the mid-range [[List of Qualcomm Snapdragon systems-on-chip|Qualcomm Snapdragon 765G]] system-on-chip (consisting of eight [[Kryo#Kryo 475|Kryo 475]] cores, an [[Adreno|Adreno 620]] GPU and a [[Qualcomm Hexagon|Hexagon 696]] DSP), with 8 GB of [[LPDDR]]4X RAM and 128 GB of non-expandable [[Universal Flash Storage|UFS 2.1]] internal storage. The Snapdragon 765G allows for standard 5G connectivity; both "sub-6" and [[Extremely high frequency|millimeter-wave (mmWave)]] networks are supported.<ref name="Specs"/><ref>{{Cite web|url=https://arstechnica.com/gadgets/2020/09/google-makes-the-pixel-5-official-for-699/|title=Google's Pixel 5 has a metal back, wireless charging and costs $699|work=[[Ars Technica]]|last=Amadeo|first=Ron|date=September 30, 2020|access-date=October 1, 2020}}</ref>
+
+The Pixel 5 has a 4080{{nbsp}}mAh battery, a significant increase over its predecessor's 2800 mAh battery.<ref name="Specs"/> It is capable of fast-charging at up to 18 W, and supports [[Qi (standard)|Qi]] [[Inductive charging|wireless charging]] as well as reverse wireless charging. This is enabled through a cutout in the back panel for the wireless charging coil, covered by bio-resin.<ref>{{Cite web|url=https://www.forbes.com/sites/davidphelan/2020/10/02/exactly-how-google-pixel-5s-aluminum-design-works-with-wireless-charging/|title=Exactly How Google Pixel 5's Aluminum Design Works With Wireless Charging|work=[[Forbes]]|last=Phelan|first=David|date=October 2, 2020|access-date=October 3, 2020}}</ref> It retains the water protection rating of [[IP Code|IP68]] under [[International Electrotechnical Commission|IEC]] standard 60529. The Pixel 4's Motion Sense capabilities and [[Facial recognition system|facial recognition]] have been omitted, as well as Active Edge and Pixel Neural Core.<ref>{{Cite web|url=https://www.theverge.com/21514312/google-pixel-5-review-camera-speed-processor-fingerprint|title=Google Pixel 5 review: new phone, old tricks|website=[[The Verge]]|last=Bohn|first=Dieter|date=October 14, 2020|access-date=October 24, 2021}}</ref>
+
+The Pixel 5 features a 6-inch (152 mm) [[1080p]] [[OLED]] display with [[HDR10+]] support, that operates at a [[refresh rate]] of up to 90 [[Hertz|Hz]]; it dynamically adjusts depending on content to preserve battery life.<ref name="Specs"/> The display has a 19.5:9 [[Display aspect ratio|aspect ratio]], and adopts a design aesthetic similar to the Pixel 4a, with slim uniform bezels and a circular cutout in the upper left-hand corner for the front-facing camera.<ref>{{Cite web|url=https://www.cnet.com/news/pixel-5-4a-5g-unveiled-google-officially-joins-5g-game-with-new-premium-flagship-and-midtier-phones/|title=Pixel 5 unveiled: Google officially joins the 5G game with new flagship phone|publisher=[[CNET]]|last=Nieva|first=Richard|date=September 30, 2020|access-date=October 1, 2020}}</ref>
+
+The Pixel 5 includes dual rear-facing cameras located within a raised square module. While the wide camera is unchanged, it includes an ultrawide lens replacing the Pixel 4's telephoto lens. The wide 28 mm 77° f/1.7 lens has the Sony Exmor IMX363 12.2 MP sensor, while the ultrawide 107° f/2.2 lens has a 16 MP sensor; both sensors are shared with the Pixel 4a (5G).<ref>{{Cite web|url=https://www.theverge.com/2020/9/30/21456181/google-pixel-5-features-price-release-date-announcement|title=Google announces the Pixel 5 for $699|work=[[The Verge]]|last=Gartenberg|first=Chaim|date=September 30, 2020|access-date=October 1, 2020}}</ref> The front-facing camera uses an 8 MP sensor. Along with the Pixel 4a (5G), it is the first Pixel phone capable of recording 4K@60fps, as previous Pixel phones were limited to 30 fps.<ref name="Specs"/> Although it lacks Pixel Neural Core, Pixel Visual Core has been reworked to support Live HDR+ and Dual Exposure features present on the Pixel 4. Additional software improvements include a new Portrait Light mode, Portrait Mode for Night Sight, a Cinematic Pan setting and HDR+ with [[Bracketing|exposure bracketing]].
+
+=== Software ===
+The Pixel 5 shipped with [[Android 11]] and version 8.0 of the [[Google Camera]] app at launch, with features such as Call Screen and a Personal Safety app. A new feature introduced concurrently on the Pixel 4a (5G) is Extreme Battery Saver, which stops background app processing and only lets essential apps run. It will be available on older Pixel models as a part of a future software update. It is expected to receive 3 years of major OS upgrades, with support extending until 2023.
+
+The Pixel 5 is the last Pixel phone to ship with unlimited storage in high definition on [[Google Photos]], with subsequent phones (beginning with the [[Pixel 5a]] and [[Pixel 6]] series) no longer including this offer.<ref>{{Cite web |last=Hager |first=Ryne |date=August 17, 2021 |title=The Pixel 5a won't have unlimited high-quality Google Photos backups |url=https://www.androidpolice.com/2021/08/17/the-pixel-5a-wont-have-unlimited-high-quality-google-photos-backups/ |url-status=live |archive-url=https://web.archive.org/web/20210817160922/https://www.androidpolice.com/2021/08/17/the-pixel-5a-wont-have-unlimited-high-quality-google-photos-backups/ |archive-date=August 17, 2021 |access-date=April 4, 2022 |website=Android Police}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+* {{Official website|https://store.google.com/product/pixel_5}}
+* [https://launchnightin.withgoogle.com/en/ Launch Night In] {{Webarchive|url=https://web.archive.org/web/20210926214049/https://launchnightin.withgoogle.com/en/ |date=September 26, 2021 }}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Foxconn]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

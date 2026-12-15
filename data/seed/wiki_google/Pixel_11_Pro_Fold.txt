@@ -1,0 +1,163 @@
+{{Short description|2026 foldable smartphone developed by Google}}
+{{for-multi|base model|Pixel 11 |the Pro models|Pixel 11 Pro}}
+{{refimprove|date=August 2026}}
+{{Infobox mobile phone
+| name = {{ubl|Pixel 11 Pro Fold}}
+| codename = 
+| logo = Pixel wordmark.svg
+| logosize = <!-- include "px" - Uses users default image size if omitted -->
+| image = 
+| imagesize = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = 
+| developer = [[Google]]
+| manufacturer = 
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| colors = {{ubl
+  | {{Color icon|#8C9178|}} Olive
+  | {{Color icon|#2B2B2B|}} Obsidian
+}}
+| series = [[Google Pixel|Pixel]]
+| modelnumber = 
+| networks = {{flatlist|
+* [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+* [[UMTS]] / [[HSPA+]] / [[HSDPA]]
+* [[LTE (telecommunication)|LTE]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{Start date and age|2026|08|20}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| unitssold = 
+| unitsshipped = 
+| predecessor = {{ubl|[[Pixel 10 Pro Fold]]}}
+| successor = 
+| related = [[Pixel 11]]<br>[[Pixel 11 Pro|Pixel 11 Pro & 11 Pro XL]]
+| type = [[Smartphone]]
+| form_factor = [[Foldable smartphone|Foldable]]
+| size = <!-- {{convert|NNN|mm|in|abbr=on}} H <br /> {{convert|NNN|mm|in|abbr=on}} W <br /> {{convert|NNN|mm|in|abbr=on}} D -->
+| dimensions = {{ubl
+ | '''Folded:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|155.2|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|76.0|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|10.1|mm|in|1|abbr=on|order=flip}}}}
+ | '''Unfolded:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|155.2|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|150.4|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|5.0|mm|in|1|abbr=on|order=flip}}}}
+ }}
+| weight = {{convert|239|g|oz|abbr=on}}
+| os = [[Android 17]]
+| soc = [[Google Tensor G6]]
+| cpu = 1x 4.11&nbsp;GHz [[ARM_C-series|Cortex C1-Ultra]] + 4x 3.38&nbsp;GHz [[ARM_C-series|Cortex C1-Pro]] + 2x 2.65&nbsp;GHz Cortex C1-Pro
+| gpu = PowerVR CXTP-48-1536
+| modem = [[MediaTek]]
+| memory = 16&nbsp;GB [[LPDDR5X]]
+| storage = {{ubl
+|256&nbsp;GB [[Universal Flash Storage|UFS]] 4.0
+|512&nbsp;GB & 1&nbsp;TB Zoned UFS 4.0
+}}
+| memory_card = 
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 4806&nbsp;mAh
+| charging = {{ubl
+|30&nbsp;W? fast charging
+|25&nbsp;W [[Qi (standard)|Qi2.2]] wireless charging
+}}
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{ubl  | '''Cover:'''|{{convert|164|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[LTPO]] [[OLED]] at 399&nbsp;[[Pixels per inch|ppi]]|{{resx|2342|1080}}&nbsp;px (19.5:9)|1-120&nbsp;[[Hertz|Hz]] [[refresh rate]]  | '''Folding:'''|{{convert|204|mm|in|1|abbr=on|order=flip}} [[FHD+]] LTPO [[OLED]] at 372&nbsp;[[Pixels per inch|ppi]]|{{resx|2152|2076}}&nbsp;px (1.04:1)|1-120&nbsp;[[Hertz|Hz]] [[refresh rate]]  | '''Both:''' HDR }}
+| ext_display = 
+| rear_camera = {{ubl
+|48 MP, {{f/}}1.7, 85˚ [[field of view]] (wide), 1/1.56"
+|10.5 MP, {{f/}}2.2, 127˚ field of view (ultrawide), 1/3.4"
+|10.8 MP, {{f/}}3.1, 23° field of view (telephoto), 5x [[optical zoom]], 1/3.2"
+|[[4K resolution|4K]] video at 24, 30, 60 FPS
+|[[1080p]] video at 24, 30, 60 FPS
+}}
+| front_camera = {{ubl
+|Front & Inner:
+|10 MP, {{f/}}2.2, 87˚ field of view (ultrawide)
+|4K video at 30, 60 FPS
+|1080p video at 30, 60 FPS
+}}
+| sound = {{ubl|[[Stereo speakers]]|3 microphones|Noise suppression|[[Spatial audio]]}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 7]] + [[MIMO]]
+* [[Bluetooth 6.0]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]])
+* [[Ultra-wideband]] (UWB) chip
+*|[[Thread_(network_protocol)|Thread Radio]]
+* [[USB-C]] 3.2
+}}
+| water_resistance = [[IP68]]
+| other = {{ubl
+|[[Gorilla Glass]] Victus 2 cover
+|Ultra-thin Glass (Internal Display)
+|Gorilla Glass Victus 2 back
+|[[Titan M|Titan M3]] security module
+}}
+| sar = 
+| hac = 
+| website = <!--{{ubl|{{URL|https://store.google.com/product/pixel_11_pro_fold|Pixel 11 Pro Fold}}
+}}-->
+| references = <ref>{{Cite web |title=Review the Specs of the Pixel 11 Pro Fold|url=https://store.google.com/product/pixel_11_pro_fold_specs?hl=en-US |access-date=2026-08-12 |website=store.google.com}}</ref><ref>{{Cite web |title=Pixel phone hardware tech specs|url=https://support.google.com/pixelphone/answer/7158570 |access-date=2026-08-12}}</ref>
+}}
+
+The '''Pixel 11 Pro Fold''' is a [[Foldable smartphone|foldable]] [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by [[Google]] as part of its [[Google Pixel]] product line. It serves as the successor to the [[Pixel 10 Pro Fold]], with a similar feature set and design. Along with the rest of the Pixel 11 series, it debuted with [[Gemini Intelligence]], an [[agentic AI]] framework that would be powered by Google's Gemini models, capable of performing various tasks on behalf of the user. It was announced on August 12, 2026.<ref>{{cite web |last1=Clover |first1=Juli |title=Google's Pixel 11 Event Set for August 12, a Month Before Apple Debuts Foldable iPhone |url=https://www.macrumors.com/2026/07/07/google-pixel-11-event/ |website=[[MacRumors]] |access-date=July 7, 2026 |date=July 7, 2026}}</ref><ref>{{Cite web |last=bio |first=See full |date=2026-08-11 |title=How to Watch Made by Google, the Pixel 11 and Watch 5 Event - CNET |url=https://www.cnet.com/tech/mobile/how-to-watch-made-by-google-the-pixel-11-and-watch-5-event/ |access-date=2026-08-11 |language=en-US}}</ref><ref>{{Cite web |last=Sattelberg |first=Will |date=2026-08-12 |title=How to watch the Made by Google event stream and Pixel 11 announcement |url=https://9to5google.com/2026/08/12/how-to-watch-the-made-by-google-event-stream-and-pixel-11-announcement/ |access-date=2026-08-12 |website=9to5Google |language=en-US}}</ref><ref name=":0">{{Cite web |last=Li |first=Abner |date=2026-08-12 |title=Everything announced at Made by Google 2026: Pixel 11, Pixel Watch 5, Pixel Tag, & more |url=https://9to5google.com/2026/08/12/made-by-google-2026-announcements/ |access-date=2026-08-12 |website=9to5Google |language=en-US}}</ref>
+
+== History ==
+On July 7, 2026, Google sent out invites for the [[Made by Google]] event, set for August 12 in [[New York City]].<ref>{{cite web |last1=Li |first1=Abner |title=Google announces August 12 event for Pixel 11 and Pixel Watch 5 |url=https://9to5google.com/2026/07/07/made-by-google-2026-invite/ |website=9to5Google |access-date=July 7, 2026 |date=July 7, 2026}}</ref> The Pixel 11 Pro Fold's design was officially teased in a video on August 3, 2026, showing off the Pixel 11 Pro Fold lineup.<ref>{{Cite web |last=Li |first=Abner |date=2026-08-03 |title=Google teases Pixel 11 Pro Fold, early pre-order time on August 12 |url=https://9to5google.com/2026/08/03/pixel-11-pre-order-fold-tease/ |access-date=2026-08-03 |website=9to5Google |language=en-US}}</ref><ref>{{Cite web |last=Slavov |first=Mariyan |date=2026-08-04 |title=Here is your first official video of the Pixel 11 Pro Fold! |url=https://www.phonearena.com/news/Here-is-your-first-official-video-of-the-Pixel-11-Pro-Fold_id182341 |access-date=2026-08-04 |website=PhoneArena |language=en-US}}</ref>
+
+On August 6, 2026, Google announced that comedian [[Trevor Noah]] would host the Made by Google Keynote, with featured appearances by [[NBA]] star [[Stephen Curry]], podcaster [[Alex Cooper (podcaster)|Alex Cooper]], cricketer [[Shubman Gill]], along with several others.<ref>{{Cite web |last=Li |first=Abner |date=2026-08-06 |title=Google reveals who is hosting Pixel 11 launch event and other guests |url=https://9to5google.com/2026/08/06/pixel-11-launch-host/ |access-date=2026-08-06 |website=9to5Google |language=en-US |archive-date=2026-08-06 |archive-url=https://web.archive.org/web/20260806190121/https://9to5google.com/2026/08/06/pixel-11-launch-host/ |url-status=live }}</ref> This was the second time that Google would announce a comedian to host a Made by Google Keynote event since [[Jimmy Fallon]] in 2025.
+
+== Specifications ==
+
+=== Design ===
+The Pixel 11 Pro Fold retains the same shape as the previous two generations of Pixel foldables, with only a slight difference in dimensions. Similar to the rest of the Pixel 11 family, the body of the device has flat sides and rounded corners, and is slightly thicker when folded at 10.1mm. When unfolded, it becomes about half the thickness at 5mm. The body also contains magnets near the hinge in the middle and the outer edge that helps snap the two sides together when folding it, and adds resistance to keep it from opening unintentionally.<ref name=":0" />
+
+As a foldable, it will feature two displays, an external cover display with a shape similar to that of a typical slate-style smartphone, and a flexible internal display that is designed to be used when the device is unfolded.<ref name=":0" />
+
+Emulating a similar design evolution of the rear camera bar as the rest of the Pixel 11 series, both pill-shaped glass panels that cover the lenses and autofocus sensors now extend all the way to the right edge, covering over the microphone and flash module also. On the top of the two stacked camera covers, the flash moves over to the left side, while the telephoto switches places and moves to the right.<ref>{{Cite web |last=Pandey |first=Rajesh |date=2026-07-13 |title=Google Pixel 11 Pro Fold leak reveals what’s different this year |url=https://www.androidpolice.com/google-pixel-11-pro-fold-leak-reveals-whats-different-this-year/ |access-date=2026-07-24 |website=Android Police |language=en}}</ref> These glass covers also protrude out of the aluminum camera bar, rather than being flush with it.<ref>{{Cite news |last=Schoon |first=Ben |date=2026-03-09 |title=Pixel 11 Pro Fold looks barely different and just barely thinner in first leak [Gallery] |url=https://9to5google.com/2026/03/09/google-pixel-11-pro-fold-cad-render-leak/ |archive-url=https://web.archive.org/web/20260312183247/https://9to5google.com/2026/03/09/google-pixel-11-pro-fold-cad-render-leak/ |archive-date=2026-03-12 |access-date=2026-07-24 |work=9to5Google |language=en-US}}</ref><ref>{{Cite web |last=Lucic |first=Kristijan |date=2026-07-20 |title=Google Pixel 11 Pro Fold: Ultimate Preview Guide |url=https://www.androidheadlines.com/google-pixel-11-pro-fold-features |access-date=2026-07-24 |website=Android Headlines |language=en-US}}</ref>
+
+It is available in two colors: Obsidian and Olive.<ref name=":0" /><div class="overflowbugx" style="overflow:auto; width:auto">
+{| class="wikitable" style="text-align: center; width:60em; height:18em;"
+! colspan="2" |Pixel 11 Pro Fold
+|-
+|[[File:Pixel_wordmark.svg|frameless|74x74px]]
+|[[File:Pixel_wordmark.svg|frameless|74x74px]]
+|-
+|{{Color icon|#8C9178|}} Olive
+|{{Color icon|#2B2B2B|}} Obsidian
+|}</div>
+=== Hardware ===
+The cover display has slightly thinner bezels than the previous generation, now measuring 6.5" diagonally. It also gains [[LTPO]] technology, enabling a 1-120 [[Hz]] [[refresh rate]], and a slightly shorter [[FHD+]] resolution. The internal folding display is still 8.0" with a 120Hz LTPO refresh rate. Both displays feature a peak brightness of 3600 nits.<ref name=":0" />
+
+The rear camera system features a larger 48MP [[Wide-angle lens|wide-angle]] camera, the same one found in the Pixel 11, and retains the same 10.5MP ultrawide, 10.8MP 5x telephoto camera, and 10MP front-facing selfie camera for both displays.{{citation_needed|date=August 2026}} Like its slab-style counterparts, it contains an array of [[RGB LED|RGB LEDs]] within the flash module on the rear camera bar, used to power a new feature called HiLight.<ref name=":0" />
+
+The sixth-generation [[Google Tensor G6|Tensor G6]] custom [[System on a chip|System-on-Chip]] (SoC) will contain many changes under the hood. The second year Google has used [[TSMC]] to produce its custom silicon, the die size remains the same at [[3nm]].{{Citation needed|date=August 2026}} Unlike several reports had previously claimed, the chip was not developed on a 2nm process, as was confirmed by Google.<ref>{{cite web |title=Tensor G6 May Be Manufactured On An Older Node, Not TSMC’s 2nm Process; Google Offers No Confirmation Apart From Percentage Improvements [3nm Confirmed] |url=https://wccftech.com/google-tensor-g6-tsmc-2nm-node-node-uncertainty-pixel-11/ |access-date=2026-08-13 |last1=Sohail|first1=Omar}}</ref> The seven CPU cores use the new ARM [[ARM Cortex|Cortex C1-series]], consisting of a single Cortex C1-Ultra core and six C1-Pro cores.<ref>{{Cite web |last=Siddharth |title=Google Pixel 11’s Tensor G6 chipset specs revealed in leak |url=https://www.gsmarena.com/google_pixel_11s_tensor_g6_chipset_specs_revealed_in_leak-news-72597.php |access-date=2026-07-24 |website=GSMArena.com |language=en}}</ref> The GPU is an [[Imagination Technologies|Imagination]] PowerVR CXTP-48-1536. CXTP is a newly modified variant of the flagship CXT series from 2021; the extra "P" denotes power efficiency.<ref>{{Cite web |last=Saleem |first=Rohail |title=Google Tensor G6 Chip’s Architecture, Quirky GPU Choice, Specifications, And Launch |url=https://wccftech.com/roundup/google-tensor-g6-chips-architecture-quirky-gpu-choice-specifications-and-launch/ |access-date=2026-07-24 |website=Wccftech |language=en-US}}</ref> For the first time since the adoption of Tensor, the Samsung Exynos modems are dropped in favor of one from [[MediaTek]], which is said to reduce power drainage issues caused by signal-hunting, where the device struggles to find or stay connected to a mobile network.<ref>{{Cite news |last=Kellen |date=2026-07-13 |title=5 New Pixel 11 Phone FCC Listings Confirm Connectivity |url=https://www.droid-life.com/2026/07/13/5-new-google-pixel-11-devices-land-at-fcc/ |archive-url=https://web.archive.org/web/20260714181647/https://www.droid-life.com/2026/07/13/5-new-google-pixel-11-devices-land-at-fcc/ |archive-date=2026-07-14 |access-date=2026-07-24 |work=Droid Life |language=en-US}}</ref><ref>{{Cite web |last= |first= |date=2026-07-13 |title=Pixel 11 FCC Listings Reveal MediaTek Modem Swap Across All Models |url=https://android.gadgethacks.com/news/pixel-11-fcc-listings-reveal-mediatek-modem-swap-across-all-models/ |access-date=2026-07-24 |website=Gadget Hacks |language=en}}</ref> These improvements suggest that Tensor G6 provides additional performance for heavy workloads, and draws less power when connected to cellular networks.
+
+With Tensor G6 comes an updated Titan M3 security module, which brings post-quantum cryptography to the existing feature set from prior generations.<ref>{{Cite web |last=Slavov |first=Mariyan |date=2026-02-20 |title=The Pixel 11 could be one of the most secure phones thanks to a new chip |url=https://www.phonearena.com/news/googles-tensor-g6-new-titan-m3-security-coprocessor_id178359 |url-status=live |archive-url=https://web.archive.org/web/20260724022128/https://www.phonearena.com/news/googles-tensor-g6-new-titan-m3-security-coprocessor_id178359 |archive-date=2026-07-24 |access-date=2026-07-29 |website=PhoneArena |language=en-US}}</ref><ref>{{Cite web |title=Pixel Safe: Protect and Secure your private information |url=https://store.google.com/magazine/pixel-safe?hl=en-US |url-status=live |archive-url=https://web.archive.org/web/20260812191817/https://store.google.com/magazine/pixel-safe?hl=en-US |archive-date=2026-08-12 |access-date=2026-08-12 |website=Google Store |language=en-US}}</ref>
+
+=== Software ===
+The Pixel 11 series launched with Android 17.<ref name=":0" />
+
+The Pixel 11 series launched with Gemini Intelligence, consisting of a number of Agentic tools, suggestions or cues, etc. It is powered by Google's Gemini models in the cloud and Gemma models which run on-device.<ref name=":0" />
+
+Proactive Assistance is the updated version of Magic Cue, which originally launched with the Pixel 10 Series.<ref name=":0" />
+
+== References ==
+{{reflist}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Foldable smartphones]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones introduced in 2026]]

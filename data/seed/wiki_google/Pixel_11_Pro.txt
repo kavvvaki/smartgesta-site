@@ -1,0 +1,197 @@
+{{Short description|2026 Android smartphones developed by Google}}
+{{for-multi|the base model|Pixel 11|the foldable model|Pixel 11 Pro Fold}}
+{{Infobox mobile phone
+| name = {{ubl|Pixel 11 Pro|Pixel 11 Pro XL}}
+| codename = 
+| logo = 
+| logo_size = 150px
+| image = [[File:Pixel 11 Pro front (Canyon).svg|72px|frameless]]{{pad|1em}}[[File:Pixel 11 Pro XL front (Olive).svg|78px|frameless]]
+| alt = Diagrams of the Pixel 11 Pro and Pixel 11 Pro XL smartphones. These images are redrawn from Google Store (U.S.) raster images with scaling applied to show the relative difference in screen and bezel sizes.
+| caption = Diagrams of the Pixel 11 Pro {{abbr|(L)|left}} in Canyon,<br />and Pixel 11 Pro XL {{abbr|(R)|right}} in Olive
+| developer = [[Google]]
+| manufacturer = 
+| slogan = 
+| colors = {{ubl
+  | {{Color icon|#F6A593|}} Canyon
+  | {{Color icon|#8C9178|}} Olive
+  | {{Color icon|#E9F3F0|}} Fog
+  | {{Color icon|#2B2B2B|}} Obsidian (matte)
+}}
+| series = [[Google Pixel|Pixel]]
+| modelnumber = 
+| networks = {{flatlist|
+* [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+* [[UMTS]] / [[HSPA+]] / [[HSDPA]]
+* [[LTE (telecommunication)|LTE]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{Start date and age|2026|08|20}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| unitssold = 
+| unitsshipped = 
+| predecessor = {{ubl|[[Pixel 10 Pro]]|[[Pixel 10 Pro XL]]}}
+| successor = 
+| related = [[Pixel 11]]<br>[[Pixel 11 Pro Fold]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{ubl
+| '''Pixel 11 Pro:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|152.7|mm|in|1|abbr = on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|71.9|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.4|mm|in|1|abbr=on|order=flip}}}}
+| '''Pixel 11 Pro XL:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|162.7|mm|in|1|abbr = on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|76.5|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.5|mm|in|1|abbr=on|order=flip}}}}
+}}
+| size = <!-- {{convert|NNN|mm|in|abbr=on}} H <br /> {{convert|NNN|mm|in|abbr=on}} W <br /> {{convert|NNN|mm|in|abbr=on}} D -->
+| weight = {{ubl| '''Pixel 11 Pro:''' {{convert|204|g|oz|abbr = on|order=flip}}| '''Pixel 11 Pro XL:''' {{convert|226|g|oz|abbr = on|order=flip}}}}
+| os = [[Android 17]]
+| soc = [[Google Tensor G6]]
+| cpu = 1x 4.11&nbsp;GHz [[ARM_C-series|Cortex C1-Ultra]] + 4x 3.38&nbsp;GHz [[ARM_C-series|Cortex C1-Pro]] + 2x 2.65&nbsp;GHz Cortex C1-Pro
+| gpu = PowerVR CXTP-48-1536
+| modem = [[MediaTek]]
+| memory = {{ubl
+|12&nbsp;GB [[LPDDR5X]] (256GB versions)
+|16&nbsp;GB LPDDR5X (512GB, 1TB versions)
+}}
+| storage = {{ubl
+|256&nbsp;GB [[Universal Flash Storage|UFS]] 4.0
+|512&nbsp;GB & 1&nbsp;TB Zoned UFS 4.0
+}}
+| memory_card = 
+| sim = {{ubl
+ |Dual [[eSIM]] (US)
+ |[[Nano-SIM]] and eSIM (elsewhere)
+}}
+| battery = {{ubl
+| '''Pixel 11 Pro:''' 4850&nbsp;mAh
+| '''Pixel 11 Pro XL:''' 5115&nbsp;mAh
+}}
+| charging = {{ubl|
+| '''Pixel 11 Pro:'''
+|30&nbsp;W fast charging
+|25&nbsp;W [[Qi (standard)|Qi2.2]] wireless charging
+| '''Pixel 11 Pro XL:'''
+|45&nbsp;W fast charging
+|25&nbsp;W Qi2.2 wireless charging
+}}
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{ubl |'''Pixel 11 Pro:''' |{{convert|161|mm|in|1|abbr = on|order=flip}} FHD+ [[Low-temperature polycrystalline silicon|LTPO]] OLED at 495&nbsp;ppi |{{resx|2856|1280}}&nbsp;px (20:9) |2400 nits ([[High dynamic range|HDR]]) |3600 nits (peak brightness) |1–120&nbsp;Hz refresh rate |'''Pixel 11 Pro XL:''' |{{convert|172|mm|in|1|abbr = on|order=flip}} [[QHD+]] LTPO OLED at 486&nbsp;ppi |{{resx|2992|1344}}&nbsp;px (20:9) |2400 nits (HDR) |3600 nits (peak brightness) |1–120&nbsp;Hz refresh rate }}
+| ext_display = 
+| rear_camera = {{ubl
+|50 MP, {{f/}}1.68, 82˚ [[field of view]] (wide), 1/1.3"
+|48 MP, {{f/}}1.7, 123˚ field of view (ultrawide), 1/2.51"
+|48 MP, {{f/}}2.8, 23˚ field of view (telephoto), 5× [[optical zoom]], 1/1.95"
+|[[1080p]] video at 24, 30, or 60 [[Frame rate|FPS]]
+|[[4K resolution|4K]] video at 24, 30, or 60 FPS
+|[[8K resolution|8K]] video at 24, 30 FPS
+}}
+| front_camera = {{ubl
+|42 MP, {{f/}}2.2, 103˚ field of view (ultrawide)
+|1080p video at 30 or 60 FPS
+|4K video at 30 or 60 FPS
+}}
+| sound = {{ubl|[[Stereo speakers]]|3 microphones|Noise suppression|[[Spatial audio]]}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 7]] + [[MIMO]]
+* [[Bluetooth 6.0]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]])
+* [[Ultra-wideband]] (UWB) chip
+* [[Thread_(network_protocol)|Thread Radio]]
+* [[USB-C]] 3.2
+}}
+| water_resistance = [[IP68]]
+| other = {{ubl
+|[[Gorilla Glass]] Victus 2 cover with anti-scratch coating
+|Gorilla Glass Victus 2 back
+|[[Titan M|Titan M3]] security module
+}}
+| sar = 
+| hac = 
+| website = {{ubl|{{URL|https://store.google.com/product/pixel_11_pro|Pixel 11 & 11 Pro XL}}
+}}
+| references = <ref>{{Cite web |title=Google Pixel 11 Pro & 11 Pro XL Technical Specs & Features|url=https://store.google.com/product/pixel_11_pro_specs?hl=en-US |access-date=2026-08-12}}</ref><ref>{{Cite web |title=Pixel phone hardware tech specs|url=https://support.google.com/pixelphone/answer/7158570 |access-date=2026-08-12}}</ref>
+}}
+
+The '''Pixel 11 Pro''' and '''Pixel 11 Pro XL''' are a pair of flagship [[Android (operating system)|Android]]-based [[Smartphone|smartphones]] designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. It serves as the successor to the [[Pixel 10 Pro]] and [[Pixel 10 Pro XL]]. It was announced on August 12, 2026 at the [[Made by Google]] keynote.<ref name=":02">{{Cite web|last=Maxham|first=Alexander|date=2026-07-07|title=Google's Pixel 11 Event Is Set for August 12 in New York City|url=https://www.androidheadlines.com/2026/07/googles-pixel-11-event-is-set-for-august-12-in-new-york-city.html|access-date=2026-07-07|website=Android Headlines|language=en-US|archive-date=2026-07-08|archive-url=https://web.archive.org/web/20260708234655/https://www.androidheadlines.com/2026/07/googles-pixel-11-event-is-set-for-august-12-in-new-york-city.html|url-status=live}}</ref><ref>{{Cite web |last=bio |first=See full |date=2026-08-11 |title=How to Watch Made by Google, the Pixel 11 and Watch 5 Event - CNET |url=https://www.cnet.com/tech/mobile/how-to-watch-made-by-google-the-pixel-11-and-watch-5-event/ |access-date=2026-08-11 |language=en-US}}</ref><ref>{{Cite web |last=Sattelberg |first=Will |date=2026-08-12 |title=How to watch the Made by Google event stream and Pixel 11 announcement |url=https://9to5google.com/2026/08/12/how-to-watch-the-made-by-google-event-stream-and-pixel-11-announcement/ |access-date=2026-08-12 |website=9to5Google |language=en-US}}</ref><ref name=":2">{{Cite web |last=Li |first=Abner |date=2026-08-12 |title=Everything announced at Made by Google 2026: Pixel 11, Pixel Watch 5, Pixel Tag, & more |url=https://9to5google.com/2026/08/12/made-by-google-2026-announcements/ |access-date=2026-08-12 |website=9to5Google |language=en-US}}</ref>
+
+== History ==
+One of the Pixel 11 Pro's features and design changes were leaked prior to the official launch, including the color options for the phones.<ref>{{Cite web|last=Maxham|first=Alexander|date=2026-03-31|title=Exclusive: Google Pixel 11 Pro Official CAD Renders & Rumors|url=https://www.androidheadlines.com/google-pixel-11-pro|access-date=2026-07-20|website=Android Headlines|language=en-US|archive-date=2026-07-20|archive-url=https://web.archive.org/web/20260720203942/https://www.androidheadlines.com/google-pixel-11-pro|url-status=live}}</ref><ref>{{Cite web|last=Schoon|first=Ben|date=2026-07-13|title=This might be the Pixel 11, Pixel 11 Pro, and Fold in their new colors [Gallery]|url=https://9to5google.com/2026/07/13/this-might-be-the-pixel-11-in-three-colors-gallery/|access-date=2026-07-20|website=9to5Google|language=en-US|archive-date=2026-07-19|archive-url=https://web.archive.org/web/20260719032010/https://9to5google.com/2026/07/13/this-might-be-the-pixel-11-in-three-colors-gallery/|url-status=live}}</ref> In July 2026, an image of a Pixel 11 Pro was leaked on [[Google Fi Wireless|Google Fi]]'s website.<ref>{{Cite web|last=Romero|first=Andrew|date=2026-07-20|title=The Pixel 11 Pro showed up on one of Google's websites|url=https://9to5google.com/2026/07/20/pixel-11-pro-shows-up-on-one-of-googles-websites/|access-date=2026-07-20|website=9to5Google|language=en-US|archive-date=2026-07-20|archive-url=https://web.archive.org/web/20260720211408/https://9to5google.com/2026/07/20/pixel-11-pro-shows-up-on-one-of-googles-websites/|url-status=live}}</ref><ref>{{Cite web|last=Leon|first=Jean|date=2026-07-20|title=Oops, They Did It Again: Google Fi Leaks the Pixel 11 Pro Design and a Wild $100 Promo|url=https://www.androidheadlines.com/2026/07/google-fi-leaks-pixel-11-pro-canyon-design-promo.html|access-date=2026-07-20|website=Android Headlines|language=en-US|archive-date=2026-07-20|archive-url=https://web.archive.org/web/20260720204428/https://www.androidheadlines.com/2026/07/google-fi-leaks-pixel-11-pro-canyon-design-promo.html|url-status=live}}</ref> The phones were approved by the [[Federal Communications Commission]] that same month.<ref>{{Cite web |last=Romero |first=Andrew |date=2026-07-13 |title=Almost every Google Pixel 11 model appears on FCC website |url=https://9to5google.com/2026/07/13/google-pixel-11-models-appear-fcc-website/ |access-date=2026-08-09 |website=9to5Google |language=en-US}}</ref><ref name=":1" />
+
+Reports as early as April 2026 suggested Google was working on a feature dubbed 'Pixel Glow', and that it would be used in upcoming Pixel devices.<ref>{{Cite web |last=Li |first=Abner |date=2026-04-16 |title=Google working on Pixel ‘laptop’ and ‘Pixel Glow’ lights that are also coming to phones |url=https://9to5google.com/2026/04/16/pixel-glow-laptop/ |access-date=2026-08-06 |website=9to5Google |language=en-US |archive-date=2026-04-22 |archive-url=https://web.archive.org/web/20260422123539/https://9to5google.com/2026/04/16/pixel-glow-laptop/ |url-status=live }}</ref> In early-August 2026, ''[[9to5Google]]'' reported that the ‘Pixel Glow’ feature expected to debut on these devices would be called ‘HiLight’.<ref>{{Cite web |last=Schoon |first=Ben |date=2026-08-04 |title=Leak confirms Pixel 11 'Glow' is called 'HiLight' and what it can do |url=https://9to5google.com/2026/08/04/google-pixel-11-hilight-glow-leak/ |access-date=2026-08-06 |website=9to5Google |language=en-US |archive-date=2026-08-06 |archive-url=https://web.archive.org/web/20260806020324/https://9to5google.com/2026/08/04/google-pixel-11-hilight-glow-leak/ |url-status=live }}</ref>
+
+Four days prior to the formal introduction of the Pixel 11 Pro, a picture was posted showing the actual Pixel 11 Pro XL, along with its box, which were labeled as carrier demo units.<ref>{{Cite web |last=Schoon |first=Ben |date=2026-08-08 |title=Pixel 11 Pro XL shows up in hands-on leak days ahead of launch [Gallery] |url=https://9to5google.com/2026/08/08/google-pixel-11-pro-xl-hands-on-leak/ |access-date=2026-08-08 |website=9to5Google |language=en-US |archive-date=2026-08-08 |archive-url=https://web.archive.org/web/20260808203222/https://9to5google.com/2026/08/08/google-pixel-11-pro-xl-hands-on-leak/ |url-status=live }}</ref>
+
+=== Launch ===
+On July 7, 2026, Google sent out invites for the next [[Made by Google]] event, set for August 12 in [[New York City]].<ref name=":02" /><ref>{{Cite web|last=Li|first=Abner|date=2026-07-07|title=Google announces August 12 event for Pixel 11 and Pixel Watch 5|url=https://9to5google.com/2026/07/07/made-by-google-2026-invite/|access-date=2026-07-07|website=9to5Google|language=en-US|archive-date=2026-07-07|archive-url=https://web.archive.org/web/20260707192227/https://9to5google.com/2026/07/07/made-by-google-2026-invite/|url-status=live}}</ref> The Pixel 11's design was teased twice in videos that same month, showing off the Pixel 11 lineup,<ref>{{Cite web|last=Li|first=Abner|date=2026-07-15|title=Google releases first Pixel 11 teaser and shows Pixel Glow [Video]|url=https://9to5google.com/2026/07/15/pixel-11-first-tease/|access-date=2026-07-15|website=9to5Google|language=en-US|archive-date=2026-07-15|archive-url=https://web.archive.org/web/20260715182544/https://9to5google.com/2026/07/15/pixel-11-first-tease/|url-status=live}}</ref> and showing the Google services with the tagline "next obvious move".<ref>{{Cite web |last=Li |first=Abner |date=2026-07-29 |title=New Pixel 11 Pro ‘next obvious move’ teaser provides better look at Glow [Video] |url=https://9to5google.com/2026/07/29/pixel-11-pro-teaser-2/ |access-date=2026-07-29 |website=9to5Google |language=en-US |archive-date=2026-07-30 |archive-url=https://web.archive.org/web/20260730073406/https://9to5google.com/2026/07/29/pixel-11-pro-teaser-2/ |url-status=live }}</ref> On August 6, 2026, Google announced that comedian [[Trevor Noah]] would host the Made by Google Keynote, with featured appearances by [[NBA]] star [[Stephen Curry]], podcaster [[Alex Cooper (podcaster)|Alex Cooper]], cricketer [[Shubman Gill]], along with several others.<ref>{{Cite web |last=Li |first=Abner |date=2026-08-06 |title=Google reveals who is hosting Pixel 11 launch event and other guests |url=https://9to5google.com/2026/08/06/pixel-11-launch-host/ |access-date=2026-08-06 |website=9to5Google |language=en-US |archive-date=2026-08-06 |archive-url=https://web.archive.org/web/20260806190121/https://9to5google.com/2026/08/06/pixel-11-launch-host/ |url-status=live }}</ref>
+
+After teasing the device in early-August,<ref>{{Cite web |last=Diaz |first=Justin |date=2026-08-10 |title=Google's new Pixel 11 Pro teaser gives away just enough |url=https://www.androidheadlines.com/2026/08/googles-new-pixel-11-pro-teaser-gives-away-just-enough.html |access-date=2026-08-11 |website=Android Headlines |language=en-US}}</ref><ref>{{Cite web |date=2026-08-10 |title=Google is turning things up to 11 in latest Pixel 11 Pro teaser |url=https://www.androidauthority.com/pixel-11-pro-teaser-3696656/ |access-date=2026-08-11 |website=Android Authority |language=en}}</ref> and sending out discount codes for the phones,<ref>{{Cite web |last=Schoon |first=Ben |date=2026-08-12 |title=Google sends out $150 discount codes ahead of Pixel 11 pre-orders |url=https://9to5google.com/2026/08/11/google-pixel-11-discount-code-email/ |access-date=2026-08-12 |website=9to5Google |language=en-US}}</ref> Google officially announced the Pixel 11 Pro and Pixel 11 Pro XL on August 12, along with the rest of the lineup, consisting of the Pixel 11 Pro, Pixel 11 Pro XL, and [[Pixel 11 Pro Fold]].<ref name=":2" /> It debuted alongside the [[Pixel Watch 5]], a new Olive color option for the existing [[Pixel Buds Pro 2]], and a new Pixel Tag tracker. Preorders began on the same day, with a release date set for August 20 in the United States.<ref name=":2" />
+
+== Specifications ==
+
+=== Design ===
+The size and shape of both phones are both reflective of their predecessors, with flat sides and round corners, and share similar dimensions. The glass covering the rear lenses, microphone, and autofocus sensors on the camera bar now extends all the way to the right edge, making it symmetrical.<ref name=":0">{{Cite web |last=Maxham |first=Alexander |date=2026-07-07 |title=Google's Pixel 11 Event Is Set for August 12 in New York City |url=https://www.androidheadlines.com/2026/07/googles-pixel-11-event-is-set-for-august-12-in-new-york-city.html |access-date=2026-07-07 |website=Android Headlines |language=en-US |archive-date=2026-07-08 |archive-url=https://web.archive.org/web/20260708234655/https://www.androidheadlines.com/2026/07/googles-pixel-11-event-is-set-for-august-12-in-new-york-city.html |url-status=live }}</ref> The temperature sensor found on the Pixel 10 Pro and prior Pro models is removed, leaving the flash to occupy the same area next to the cameras at the same height behind the camera glass cover.<ref name=":2" />
+
+It is available in four colors: Canyon, Olive, Fog, and Obsidian.<ref>{{cite web |title=New leaked renders reveal every color option for the Pixel 11 lineup |url=https://www.gsmarena.com/new_leaked_renders_reveal_every_color_option_for_the_pixel_11_lineup-news-73839.php |website=GSMArena |access-date=2026-07-23 |archive-date=2026-07-23 |archive-url=https://web.archive.org/web/20260723114637/https://www.gsmarena.com/new_leaked_renders_reveal_every_color_option_for_the_pixel_11_lineup-news-73839.php |url-status=live }}</ref><ref name=":2" /> Obsidian is the only color variant with a matte finish on the aluminum frame, other colors have a polished finish.<ref>{{Cite news |last=Sattelberg |first=Will |date=2026-07-30 |title=Pixel 11 series leaks with seemingly official renders, includes all-matte Pixel 11 Pro [Gallery] |url=https://9to5google.com/2026/07/30/pixel-11-series-leaks-with-seemingly-official-renders-includes-all-matte-pixel-11-pro-gallery/ |archive-url=https://web.archive.org/web/20260731061638/https://9to5google.com/2026/07/30/pixel-11-series-leaks-with-seemingly-official-renders-includes-all-matte-pixel-11-pro-gallery/ |archive-date=2026-07-31 |access-date=2026-08-11 |work=9to5Google |language=en-US}}</ref>
+<div class="overflowbugx" style="overflow:auto; width:auto">
+{| class="wikitable" style="text-align: center; width:60em; height:18em;"
+|+ {{Screen reader-only|Color options for the Pixel 11 Pro & Pro XL}}<!-- Hex codes pulled from Google Store website -->
+! colspan="4" | Pixel 11 Pro
+! colspan="4" | Pixel 11 Pro XL
+|-
+|[[File:Pixel 11 Pro back (Canyon).svg|74px|frameless|upright=0.2]]
+|[[File:Pixel 11 Pro back (Olive).svg|74px|frameless|upright=0.2]]
+|[[File:Pixel 11 Pro back (Fog).svg|74px|frameless|upright=0.2]]
+|[[File:Pixel 11 Pro back (Obsidian).svg|74px|frameless|upright=0.2]]
+|[[File:Pixel 11 Pro XL back (Canyon).svg|80px|frameless|upright=0.2]]
+|[[File:Pixel 11 Pro XL back (Olive).svg|80px|frameless|upright=0.2]]
+|[[File:Pixel 11 Pro XL back (Fog).svg|80px|frameless|upright=0.2]]
+|[[File:Pixel 11 Pro XL back (Obsidian).svg|80px|frameless|upright=0.2]]
+|-
+|{{Color icon|#F6A593|}} Canyon
+|{{Color icon|#8C9178|}} Olive
+|{{Color icon|#E9F3F0|}} Fog
+| style="padding-left: 1em; text-indent: -1em;" | {{Color icon|#2B2B2B|}} Obsidian<br>(matte)
+|{{Color icon|#F6A593|}} Canyon
+|{{Color icon|#8C9178|}} Olive
+|{{Color icon|#E9F3F0|}} Fog
+| style="padding-left: 1em; text-indent: -1em;" | {{Color icon|#2B2B2B|}} Obsidian<br>(matte)
+|}</div>
+
+=== Hardware ===
+The phone's display resolution remains the same, with a 120Hz [[LTPO]] [[refresh rate]], and uses a new [[Samsung Display|Samsung M16]] OLED panel that increases brightness while reducing battery usage and improving color accuracy.<ref>{{cite web |last1=Washington |first1=Vineet |title=Pixel 11 series display upgrades will come through Samsung, just like Apple |url=https://www.notebookcheck.net/Pixel-11-series-display-upgrades-will-come-through-Samsung-just-like-Apple.1270287.0.html |website=Notebookcheck |access-date=2026-07-23 |archive-date=2026-07-24 |archive-url=https://web.archive.org/web/20260724022045/https://www.notebookcheck.net/Pixel-11-series-display-upgrades-will-come-through-Samsung-just-like-Apple.1270287.0.html |url-status=live }}</ref><ref name=":2" />
+
+The camera configuration is updated to a new [[Wide-angle lens|wide-angle]] 50MP primary camera on the rear.<ref name="PetaPixel">{{cite web |title=Google’s Redesigned Pixel 11 Phones Features Major Camera Upgrades |url=https://petapixel.com/2026/08/12/googles-redesigned-pixel-11-phones-features-major-camera-upgrades |website=PetaPixel|access-date=2026-09-29}}</ref> The 48MP [[Telephoto lens|telephoto]] camera is upgraded with a larger sensor size and optics, letting in a larger amount of light.<ref name="PetaPixel"/> This allows for 120x zoom with the AI-assisted 'Pro Zoom', up from 100x on the Pixel 10 Pro.<ref name="PetaPixel"/>
+
+The sixth-generation Tensor G6 custom [[System on a chip|System-on-Chip]] (SoC) contains many changes under the hood. The second year Google has used [[TSMC]] to produce its custom silicon, the die size remains the same at [[3nm]].{{Citation needed|date=August 2026}}  The seven CPU cores use the new ARM Cortex C1-series, consisting of a single Cortex C1-Ultra core and six C1-Pro cores.<ref>{{cite web |title=Google Pixel 11’s Tensor G6 chipset specs revealed in leak |url=https://m.gsmarena.com/google_pixel_11s_tensor_g6_chipset_specs_revealed_in_leak-news-72597.php |website=GSMArena |access-date=2026-07-23 |archive-date=2026-07-24 |archive-url=https://web.archive.org/web/20260724021949/https://m.gsmarena.com/google_pixel_11s_tensor_g6_chipset_specs_revealed_in_leak-news-72597.php |url-status=live }}</ref> The GPU is an [[Imagination Technologies|Imagination]] PowerVR CXTP-48-1536. CXTP is a newly modified variant of the flagship CXT series from 2021; the extra "P" denotes power efficiency.<ref>{{cite web |last1=Saleem |first1=Rohail |title=Google Tensor G6 Chip’s Architecture, Quirky GPU Choice, Specifications, And Launch |url=https://wccftech.com/roundup/google-tensor-g6-chips-architecture-quirky-gpu-choice-specifications-and-launch/ |website=wccftech |access-date=2026-07-23 |archive-date=2026-07-24 |archive-url=https://web.archive.org/web/20260724022100/https://wccftech.com/roundup/google-tensor-g6-chips-architecture-quirky-gpu-choice-specifications-and-launch/ |url-status=live }}</ref> For the first time since the adoption of Tensor, the Samsung Exynos modems are dropped in favor of one from [[MediaTek]], which is said to reduce power drainage issues caused by signal-hunting, where the device struggles to find or stay connected to a mobile network.<ref name=":1">{{Cite web |last=Kellen |date=2026-07-13 |title=5 New Pixel 11 Phone FCC Listings Confirm Connectivity |url=https://www.droid-life.com/2026/07/13/5-new-google-pixel-11-devices-land-at-fcc/ |access-date=2026-07-29 |language=en-US |archive-date=2026-07-30 |archive-url=https://web.archive.org/web/20260730050252/https://www.droid-life.com/2026/07/13/5-new-google-pixel-11-devices-land-at-fcc/ |url-status=live }}</ref><ref>{{cite web |title=Pixel 11 FCC Listings Reveal MediaTek Modem Swap Across All Models |url=https://android.gadgethacks.com/news/pixel-11-fcc-listings-reveal-mediatek-modem-swap-across-all-models/ |website=Gadget Hacks |access-date=2026-07-23 |archive-date=2026-07-24 |archive-url=https://web.archive.org/web/20260724021106/https://android.gadgethacks.com/news/pixel-11-fcc-listings-reveal-mediatek-modem-swap-across-all-models/ |url-status=live }}</ref> These improvements suggest that Tensor G6 provides additional performance for heavy workloads, and draws less power when connected to cellular networks.
+
+With Tensor G6 comes an updated Titan M3 security module, which brings post-quantum cryptography to the existing feature set from prior generations.<ref>{{Cite web |last=Slavov |first=Mariyan |date=2026-02-20 |title=The Pixel 11 could be one of the most secure phones thanks to a new chip |url=https://www.phonearena.com/news/googles-tensor-g6-new-titan-m3-security-coprocessor_id178359 |access-date=2026-07-29 |website=PhoneArena |language=en-US |archive-date=2026-07-24 |archive-url=https://web.archive.org/web/20260724022128/https://www.phonearena.com/news/googles-tensor-g6-new-titan-m3-security-coprocessor_id178359 |url-status=live }}</ref><ref>{{Cite web |title=Pixel Safe: Protect and Secure your private information |url=https://store.google.com/magazine/pixel-safe?hl=en-US |url-status=live |archive-url=https://web.archive.org/web/20260812191817/https://store.google.com/magazine/pixel-safe?hl=en-US |archive-date=2026-08-12 |access-date=2026-08-12 |website=Google Store |language=en-US}}</ref>
+
+=== Software ===
+The Pixel 11 Series launched with Android 17.<ref name=":2" />
+
+The Pixel 11 series launched with [[Gemini Intelligence]], consisting of a number of [[Agentic AI|agentic]] tools, suggestions, and cues. It is powered by Google's Gemini models in the cloud and on-device Gemma models.<ref name=":2" />
+
+Proactive Assistance is the updated version of Magic Cue, which originally launched with the Pixel 10 Series.<ref name=":2" />
+
+== References ==
+{{reflist}}
+
+== External links ==
+* [https://store.google.com/product/pixel_11_pro/ Pixel 11 & 11 Pro XL] – official website
+
+{{Google LLC}}
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2026]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Periscope lenses]]

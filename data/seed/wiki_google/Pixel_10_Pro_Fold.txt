@@ -1,0 +1,161 @@
+{{Short description|2025 foldable smartphone developed by Google}}
+{{for-multi|the base model|Pixel 10|the Pro models|Pixel 10 Pro}}
+{{More citations needed|date=August 2026}}
+{{Infobox mobile phone
+| name = {{ubl|Pixel 10 Pro Fold}}
+| image = Pixel 10 Pro Fold inside (Moonstone).svg
+| alt = Diagram of the Pixel 10 Pro Fold smartphone. This image is redrawn from a Google Store (U.S.) raster image with properly-scaled screen and bezel sizes.
+| caption = Diagram of the Pixel 10 Pro Fold (Moonstone), opened to show the internal screen
+| developer = [[Google]]
+| manufacturer = 
+| series = [[Google Pixel|Pixel]]
+| networks = {{flatlist|
+* [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+* [[UMTS]] / [[HSPA+]] / [[HSDPA]]
+* [[LTE (telecommunication)|LTE]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{
+Start date and age|2025|10|09
+}}
+| available = 
+| discontinued = {{End date|2026|08|12}}
+| predecessor = {{ubl|[[Pixel 9 Pro Fold]]}}
+| successor = {{ubl|[[Pixel 11 Pro Fold]]}}
+| related = [[Pixel 10]] <br /> [[Pixel 10 Pro|Pixel 10 Pro & 10 Pro XL]] <br /> [[Pixel 10a]]
+| type = [[Smartphone]]
+| form_factor = [[Foldable smartphone|Foldable]]
+| dimensions = {{ubl
+ | '''Folded:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|155.2|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|76.3|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|10.8|mm|in|1|abbr=on|order=flip}}}}
+ | '''Unfolded:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|155.2|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|150.4|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|5.2|mm|in|1|abbr=on|order=flip}}}}
+ }}
+| weight = {{convert|258|g|oz|abbr = on|order=flip}}
+| os = [[Android 16]], upgradable to [[Android 17]]
+| soc = [[Google Tensor G5]]
+| cpu = 1x 3.78&nbsp;GHz [[ARM_Cortex-X4|Cortex-X4]] + 5x 3.05&nbsp;GHz [[ARM_Cortex-A725|Cortex-A725]] + 2x 2.25&nbsp;GHz [[ARM_Cortex-A520|Cortex-A520]]
+| gpu = 2x 1.1&nbsp;GHz [[Imagination Technologies|Imagination]] DXT-48-1536
+| modem = [[Samsung Exynos]] 5400
+| memory = 16&nbsp;GB [[LPDDR5X]]
+| storage = {{ubl
+|256&nbsp;GB [[Universal Flash Storage|UFS]] 4.0
+|512&nbsp;GB & 1&nbsp;TB Zoned UFS 4.0
+}}
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 5015&nbsp;[[mAh]]
+| charging = {{ubl
+|30&nbsp;W fast charging
+|15&nbsp;W [[Qi (standard)|Qi2]] wireless charging
+}}
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{ubl
+ | '''Folded:'''|{{convert|162|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[OLED]] at 408&nbsp;[[Pixels per inch|ppi]]|{{resx|2364|1080}}&nbsp;px (20:9)|60-120&nbsp;[[Hertz|Hz]] [[refresh rate]]
+ | '''Unfolded:'''|{{convert|204|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[LTPO]] [[OLED]] at 373&nbsp;[[Pixels per inch|ppi]]|{{resx|2152|2076}}&nbsp;px (1.04:1)|1-120&nbsp;[[Hertz|Hz]] [[refresh rate]]
+ | '''Both:''' HDR
+}}
+| rear_camera = {{ubl
+|48 MP, {{f/}}1.7, 82˚ [[field of view]] (wide), 1/2"
+|10.5 MP, {{f/}}2.2, 127˚ field of view (ultrawide), 1/3.4"
+|10.8 MP, {{f/}}3.1, 23° field of view (telephoto), 5x [[optical zoom]], 1/3.4"
+|[[4K resolution|4K]] video at 24, 30, 60 FPS
+|[[1080p]] video at 24, 30, 60 FPS
+}}
+| front_camera = {{ubl
+|Front & Inner:
+|10 MP, {{f/}}2.2, 87˚ field of view (ultrawide)
+|4K video at 24, 30, 60 FPS
+|1080p video at 24, 30, 60 FPS
+}}
+| sound = {{ubl|[[Stereo speakers]]|3 microphones|Noise suppression|[[Spatial audio]]}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 7]] + [[MIMO]]
+* [[Bluetooth 6.0]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]])
+* [[USB-C]] 3.2
+}}
+| other = {{ubl
+|[[Gorilla Glass]] Victus 2 cover
+|Ultra-thin Glass (Internal Display)
+|Gorilla Glass Victus 2 back
+|[[Titan M|Titan M2]] security module
+|[[Thread_(network_protocol)|Thread Radio]]
+}}
+| water_resistance = [[IP68]]
+| made_in = 
+| website = {{ubl|{{URL|https://store.google.com/product/pixel_10_pro_fold|Pixel 10 Pro Fold}}
+}}
+| references = <ref>{{Cite web |title=Review the Specs of the Pixel 10 Pro Fold |url=https://store.google.com/product/pixel_10_pro_fold_specs?hl=en-US |access-date=2025-08-25 |website=store.google.com}}</ref><ref>{{Cite web |last=Vlad |title=Google Pixel 10 Pro Fold ups battery capacity and brings a larger cover display |url=https://www.gsmarena.com/google_pixel_10_pro_fold_ups_battery_capacity_and_brings_a_larger_cover_display-news-69126.php |access-date=2025-08-27 |website=GSMArena.com |language=en-US}}</ref>
+}}
+The '''Pixel''' '''10''' '''Pro Fold''' is a [[Foldable smartphone|foldable]] [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by [[Google]] as part of its [[Google Pixel]] product line. It was announced on August 20, 2025 at the [[Made by Google]] keynote in [[Brooklyn, New York]].<ref name=":0">{{Cite web |last=Li |first=Abner |date=2025-08-20 |title=Everything announced at Made by Google 2025: Pixel 10, Pixel Watch 4, & more |url=https://9to5google.com/2025/08/20/made-by-google-2025-announcements/ |access-date=2026-08-03 |website=9to5Google |language=en-US}}</ref><ref name=":1">{{Cite web |last=Li |first=Abner |date=2025-07-16 |title=Google announces August 20 event for Pixel 10 and Pixel Watch 4 |url=https://9to5google.com/2025/07/16/made-by-google-2025-invite/ |access-date=2026-08-03 |website=9to5Google |language=en-US}}</ref> It serves as the successor to the [[Pixel 9 Pro Fold]], which it shares a nearly-identical design with. It features the fifth-generation [[Google Tensor]] [[system-on-chip]], [[Qi2]] compatibility, and [[Gemini (chatbot)|Gemini]]-powered [[artificial intelligence]] features. Furthermore, it comes pre-installed with [[Android 16]] and newly-added [[Material 3 Expressive]] UI theming.
+
+== History ==
+The Pixel 10 Pro Fold was officially announced on August 20, 2025, with the [[Pixel 10]], [[Pixel 10 Pro]], and [[Pixel 10 Pro XL]] at the annual [[Made by Google]] keynote in [[Brooklyn, New York]].<ref name=":0" /> The launch event was hosted by [[Late-night talk show|late-night]] comedian [[Jimmy Fallon]], and featured appearances by [[NBA]] star [[Stephen Curry]], [[Formula One]] driver [[Lando Norris]], and the musical group [[Jonas Brothers]], where they also premiered the music video of "[[I Can't Lose (Jonas Brothers song)|I Can't Lose]]" which was also filmed on the Pixel 10 Pro.<ref name=":0" /><ref>{{Cite web |last=Li |first=Abner |date=2025-08-19 |title=Jimmy Fallon is ‘officially hosting’ Google’s Pixel 10 event |url=https://9to5google.com/2025/08/19/pixel-10-event-host/ |access-date=2026-08-03 |website=9to5Google |language=en-US}}</ref>
+
+Pre-orders began the same day at a starting price of US$1,799 for the 256&nbsp;GB model, the same as its predecessor, and the phone shipped on October 9, 2025.<ref name="engadget-preorder">{{Cite web |last=Dunn |first=Jeff |date=20 August 2025 |title=How to pre-order Google's new Pixel 10 phones, Pixel Watch 4 and Pixel Buds 2a |url=https://www.engadget.com/mobile/smartphones/how-to-pre-order-googles-new-pixel-10-phones-pixel-watch-4-and-pixel-buds-2a-160046941.html |access-date=24 November 2026 |website=[[Engadget]]}}</ref> The foldable was also accompanied by the [[Pixel Watch 4]] and [[Pixel Buds 2a]] as companion accessories for the line-up, which released alongside it on the same day. The Made By Google '25 event marks the second time Google has released their flagship Pixel products in August, before the [[Apple Inc.|Apple]] September Event for their annual [[iPhone]] release.<ref name=":0" />
+
+Its successor, the [[Pixel 11 Pro Fold]], was announced on August 12, 2026, with a thinner {{convert|10.1|mm|in|abbr=on}} body and a weight of {{convert|239|g|oz|abbr=on}}, around 10% lighter.<ref name="9to5google-p11">{{Cite web |last=Schoon |first=Ben |date=12 August 2026 |title=Pixel 11 Pro Fold is $1,899 and Google says the back is 'nearly impossible to crack' [Hands-on] |url=https://9to5google.com/2026/08/12/google-pixel-11-pro-fold-price-release-date-durability-details/ |access-date=24 November 2026 |website=9to5Google}}</ref>
+
+== Specifications ==
+
+=== Design ===
+Compared to its predecessor, the Pixel 10 Pro Fold's design is nearly identical. Like the rest of the Pixel 10 series, it has flat sides and rounded corners, but is much thinner to allow the phone to fold in half with nearly the same thickness as the slab-style models. As a foldable smartphone, it contains a flexible internal display that is nearly twice the size of the outer display, which can be folded in half to make the phone more pocketable. The cover display has slightly thinner bezels, increasing the screen size from 6.3" to 6.4". It is slightly thicker than the Pixel 9 Pro Fold due to a larger battery.<ref name=":0" />
+
+The Pixel 9 Pro Fold, and first [[Pixel Fold]] used only “Obsidian” and “Porcelain” colorways, but the Pixel 10 Pro Fold has 2 different colors that match Pixel 10 Pro & Pro XL: Moonstone and Jade.<ref name=":0" /><div class="overflowbugx" style="overflow:auto; width:auto">
+{| class="wikitable" style="text-align: center; width:70em; height:18em;"
+
+| colspan="6" | '''Pixel 10 Pro Fold'''
+|-
+| [[File:Pixel 10 Pro Fold back (Moonstone).svg|frameless|77px]]
+| [[File:Pixel 10 Pro Fold front (Moonstone).svg|frameless|77px]]
+| [[File:Pixel 10 Pro Fold inside (Moonstone).svg|frameless|151px]]
+| [[File:Pixel 10 Pro Fold back (Jade).svg|frameless|77px]]
+| [[File:Pixel 10 Pro Fold front (Jade).svg|frameless|77px]]
+| [[File:Pixel 10 Pro Fold inside (Jade).svg|frameless|151px]]
+|-
+| Back || Cover display || Inner folding display
+| Back || Cover display || Inner folding display
+|-
+| colspan="3" | {{Color icon|#7E8291|}} Moonstone
+| colspan="3" | {{Color icon|#DDE8CA|}} Jade
+|}</div>
+=== Hardware ===
+Both [[OLED]] displays of the Pixel 10 Pro Fold have similar specifications to the Pixel 9 Pro Fold. The 8" internal Super Actua Flex Display and external 6.4" Actua Display have a peak brightness of 3000 nits, and a 120Hz [[refresh rate]], although the internal display uses an [[LTPO]] display.<ref name=":0" />
+
+The camera configuration remains unchanged from the previous generation, using the same 48MP Wide, 10.5MP Ultrawide, and 10.8MP 5x Telephoto cameras on the rear, and the same identical 10MP selfie cameras on the cover display and internal folding display.
+
+It is the first foldable to support [[IP68]] water & dust resistance, which was achieved by reengineering the phone's hinge to be gearless.<ref>{{Cite web |date=2025-08-20 |title=Introducing Pixel 10 Pro Fold: Google's most durable foldable phone |url=https://blog.google/products/pixel/google-pixel-10-pro-fold/ |access-date=2025-09-17 |website=Google |language=en-us}}</ref>
+
+Following the rest of the Pixel 10 series, the Pixel 10 Pro Fold obtains the [[Google Tensor #G5|Tensor G5]] custom [[System on a chip|System-on-Chip]] (SoC), which is a noticeable upgrade over the [[Google Tensor #G4|Tensor G4]] and other previous Tensor processors. Instead of using [[Samsung Exynos]] fabrication, Google switched their chip manufacturer to [[TSMC]], and used their state of the art N3E [[3 nm process#3 nm process nodes|3 nm processing node]] that many other smartphone chips use, such as the [[Apple A18 Pro]] and [[List of Qualcomm Snapdragon systems on chips|Snapdragon 8 Elite]].<ref name=":0" /> Compared to Exynos, it provides better efficiency, performance improvements, and runs at lower temperatures, which often plagued older Pixel models. Although it uses a similar 8-core configuration as the Tensor G4, it slightly outperforms it in single-core and multicore benchmarks, and significantly outlasts it in terms of battery efficiency. It uses the same Samsung [[Exynos#List of Exynos modems|Exynos 5400 modem]] as the Tensor G4, allowing for [[Communications satellite|Satellite Connectivity]] for [[Satellite emergency notification device|contacting emergency services]] in dead zones.<ref name=":0" />
+
+Despite the foldable being nearly half the thickness of the Pixel 10 & 10 Pro when unfolded, it fully supports the new Google-branded "Pixelsnap" technology, adding a circular magnet array to the back of the phone to align cases, wallets, phone mounts, stands, and wireless charging pucks and stands, and other accessories using the magnetic field.<ref>{{Cite web |last=Romero |first=Andrew |date=2025-08-14 |title=Pixel 10 Pro Fold will also have Qi2 charging and delayed release, reliable leaker says |url=https://9to5google.com/2025/08/14/pixel-10-pro-fold-qi2-leak/ |access-date=2025-08-14 |website=9to5Google |language=en-US}}</ref> It is based on the wireless charging standard [[Qi2]]. It supports up to 15W wireless charging speed, same as some of its slab phone counterparts. Although it is not the first foldable smartphone to support the Qi2 specification, with the [[Samsung Galaxy Z Fold 7]] being the first to be Qi2-Ready, it is the very first to have magnets built into the back of the phone, similar to iPhones.<ref name=":0" />
+
+=== Software ===
+The Pixel 10 Series comes pre-installed with [[Android 16]], with the recently-announced [[Material 3 Expressive]] UI theming also onboard at launch. It is based on the same [[Material You]] theming introduced with the [[Pixel 6]] series and Android 12. It changes font & icon styles, makes text, time, buttons, and icons expand and scale dynamically. Furthermore, it makes animations more fluid and makes haptics more frequent throughout interfaces, and overhauls the notification bar and Quick Settings panel to allow for more customization.<ref name=":0" />
+
+Exclusive to the Pixel 10 Series are multiple AI-powered features. Magic Cue is an agentic suggestion integration that leverages on-device machine learning to provide relevant information to the user during a text conversation or phone call. It scans  information in emails, messages, notes, and surfaces relevant suggestions to autofill in a text message or display during a phone call. It is only integrated with Google services at the moment, such as [[Gmail]], Keep Notes, [[Google Messages]], [[Google Calendar]], etc.<ref name=":0" />
+
+Camera Coach is a [[Gemini (chatbot)|Gemini]]-powered virtual guide that assists the user in taking photos in the Camera app by providing step-by-step instructions for proper framing, lighting, composition and more. It does not run on-device, and therefore is reliant on an internet connection to function.<ref name=":2">{{Cite web |last=Wilde |first=Damien |date=2025-08-20 |title=Pixel 10 camera adds ‘Camera Coach’, 100x ‘Pro Res Zoom’ 24fps video, plus more new features |url=https://9to5google.com/2025/08/20/pixel-10-camera-features/ |access-date=2026-08-03 |website=9to5Google}}</ref>
+
+Also within the Camera app is a new “Instant View” mode. When the display is unfolded, you can preview a camera roll of recently-taken photos on the left-half of the screen, while the right-half displays the live viewfinder. This mode is exclusive to the Pixel 10 Pro Fold only.<ref name=":2" />
+
+==References==
+{{Reflist}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Foldable smartphones]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

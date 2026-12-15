@@ -1,0 +1,196 @@
+{{Short description|2024 foldable smartphone developed by Google}}
+{{Use American English|date=August 2024}}
+{{Use list-defined references|date=August 2024}}
+{{Use mdy dates|date=August 2024}}
+{{Infobox mobile phone
+| name = Pixel 9 Pro Fold
+| image = Google Pixel 9 Pro Fold (Porcelain) unfolded.svg
+| alt = An image of the Pixel 9 Pro Fold when it is unfolded to show the internal screen.
+| caption = Pixel 9 Pro Fold (Porcelain), open to show internal screen
+| developer = [[Google]]
+| manufacturer = [[Foxconn]]<ref name=dixon>{{Cite web |last=Khan |first=Danish |date=6 July 2024 |title=Google to export India-made Pixel smartphones to Europe, US; trial production begins |url=https://www.moneycontrol.com/technology/google-to-export-india-made-pixel-smartphones-to-europe-us-trial-production-begins-article-12762020.html |access-date=10 July 2024 |website=moneycontrol}}</ref>
+| colors = Porcelain, Obsidian
+| series = [[Google Pixel|Pixel]]
+| networks = {{hlist | [[GSM]] / [[EDGE (telecommunication)|EDGE]] | [[UMTS]] / [[HSPA+]] / [[HSDPA]] | [[LTE (telecommunication)|LTE]] | [[5G]] [[sub-6]] / [[mmWave]] }}
+| released = <!-- {{Start date and age|2024|09|04}} -->
+| available = {{Collapsible list
+ |framestyle=border:none;
+ |title=September 2024
+ |Australia
+ |Austria
+ |Bahrain
+ |Bangladesh
+ |Belgium
+ |Brazil
+ |Canada
+ |China
+ |Chile
+ |Colombia
+ |Croatia
+ |Czech Republic
+ |Denmark
+ |Estonia
+ |Finland
+ |France
+ |Germany
+ |Hong Kong
+ |Hungary
+ |India
+ |Ireland
+ |Israel
+ |Italy
+ |Jamaica
+ |Japan
+ |Kuwait
+ |Laos
+ |Latvia
+ |Lithuania
+ |Luxembourg
+ |Macau
+ |Malaysia
+ |Myanmar
+ |Netherlands
+ |New Zealand
+ |Nigeria
+ |Norway
+ |Oman
+ |Pakistan
+ |Panama
+ |Peru
+ |Philippines
+ |Poland
+ |Portugal
+ |Qatar
+ |Romania
+ |Saudi Arabia
+ |Serbia
+ |Singapore
+ |Slovakia
+ |Slovenia
+ |South Africa
+ |Spain
+ |Sweden
+ |Switzerland
+ |Taiwan
+ |Turkey
+ |United Kingdom
+ |United States
+ |Vietnam
+ }}
+| discontinued = {{End date|2025|08|20}}
+| predecessor = [[Pixel Fold]]
+| successor = [[Pixel 10 Pro Fold]]
+| related = {{ubl|[[Pixel 9]]|[[Pixel 9 Pro]]|[[Pixel 9 Pro XL]]}}
+| type = [[Smartphone]]
+| form_factor = [[Foldable smartphone|Foldable]]
+| dimensions = 
+| weight = 
+| os = '''Original:''' [[Android 14]] (QPR3)<br /> '''Current:''' [[Android 17]]
+| soc = [[Google Tensor G4]]
+| memory = 16&nbsp;GB [[LPDDR5]]
+| storage = 256 or 512&nbsp;GB [[Universal Flash Storage|UFS]] 3.1
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 4650&nbsp;[[mAh]]
+| charging = {{ubl|30&nbsp;W fast charging|[[Qi (standard)|Qi]] wireless charging}}
+| input = 
+| display = 
+| rear_camera = 48 MP
+| front_camera = 10 MP
+| sound = 
+| connectivity = 
+| water_resistance = [[IPX8]]
+| made_in = 
+| website = {{url|https://store.google.com/product/pixel_9_pro_fold|Pixel 9 Pro Fold}}
+}}
+
+The '''Pixel 9 Pro Fold''' is an [[Android (operating system)|Android]]-powered [[foldable smartphone]] designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. It serves as the successor to the first-generation [[Pixel Fold]]. It was officially announced on August 13, 2024, at the annual [[Made by Google]] event, and was released in the United States<!--Do not add other countries, this is an American product--> on September 4, 2024.
+
+== History ==
+In October 2023, ''9to5Google'' reported that a second [[Android (operating system)|Android]]-powered [[foldable smartphone]] was in development at [[Google]], codenamed “Comet”. This came after the release of the first-generation [[Pixel Fold]] the previous year.<ref name="Comet" />
+
+After previewing the phone in July 2024,<ref name="Teaser" /> Google officially announced the phone on August 13, alongside the [[Pixel 9]], [[Pixel 9 Pro]], [[Pixel 9 Pro XL]], and [[Pixel Watch 3]], at the annual [[Made by Google]] event.<ref name="WiredLaunch" /> The Pixel 9 Pro Fold was released on September 4.<ref>{{Cite web |last=Purdy |first=Kevin |date=2024-08-13 |title=The Pixel 9 phones are big cameras and screens soldered onto Gemini AI ambitions |url=https://arstechnica.com/gadgets/2024/08/the-pixel-9-phones-are-big-cameras-and-screens-soldered-onto-gemini-ai-ambitions/ |access-date=2024-08-14 |website=[[Ars Technica]] |language=en-us}}</ref>
+
+== Specifications ==
+
+=== Design ===
+The Google Pixel 9 Pro Fold is a [[foldable smartphone]], meaning it has a flexible display. This allows the phone to be either folded (in which case the display size is similar to that of a [[Smartphone|regular phone]]), or unfolded (in which case the display size is similar to that of a [[Tablet computer|tablet]]).
+
+The Google Pixel 9 Pro Fold features a redesigned appearance, with a taller and slimmer display compared to the previous generation [[Pixel Fold]]. It has been measured to be 1.5 mm thinner when closed, and 0.7 mm thinner when open compared to [[Pixel Fold|its predecessor]].<ref>{{Cite web |last=McHugh-Johnson |first=Molly |date=4 September 2024 |title=How we redesigned the Pixel 9 Pro Fold and made it thinner |url=https://blog.google/products/pixel/pixel-9-pro-fold-redesign/ |access-date=5 January 2025 |website=Google: The Keyword}}</ref> 
+
+The Pixel 9 Pro Fold comes in 2 colors: Porcelain (an [[ecru]] or off-white) and Obsidian (a dark charcoal gray). They are shown below:
+
+<div class="overflowbugx" style="overflow:auto; width:auto">
+{| class="wikitable" style="text-align: center; width:70em; height:18em;"
+
+| colspan="6" | '''Pixel 9 Pro Fold Smartphones'''
+|-
+| [[File:Google Pixel 9 Pro Fold (Porcelain) front folded.svg|frameless|77px]]
+| [[File:Google Pixel 9 Pro Fold (Porcelain) unfolded.svg|frameless|151px]]
+| [[File:Google Pixel 9 Pro Fold (Porcelain) rear folded.svg|frameless|77px]]
+| [[File:Google Pixel 9 Pro Fold (Obsidian) front folded.svg|frameless|77px]]
+| [[File:Google Pixel 9 Pro Fold (Obsidian) unfolded.svg|frameless|151px]]
+| [[File:Google Pixel 9 Pro Fold (Obsidian) rear folded.svg|frameless|77px]]
+|-
+| Front, folded || Front, unfolded || Back
+| Front, folded || Front, unfolded || Back
+|-
+| colspan="3" | {{Color icon|#e2dad2|}} Porcelain
+| colspan="3" | {{Color icon|#2d2d2d|}} Obsidian
+|}</div>
+
+=== Hardware ===
+The Pixel 9 Pro Fold uses [[OLED|OLED displays]] on both the cover display, and the internal display.<ref>{{Cite web |title=Pixel 9 Pro Fold Specs |url=https://store.google.com/ca/product/pixel_9_pro_fold_specs?hl=en-GB |access-date=5 January 2025 |website=Google Store}}</ref> The cover display (used when the phone is folded) has a screen size of 6.3 in (16 cm),<ref>{{Cite web |last=Eadicicco |first=Lisa |date=11 October 2024 |title=Google Pixel 9 Pro Fold Review: A New Design Goes a Long Way |url=https://www.cnet.com/tech/mobile/google-pixel-9-pro-fold-review-a-new-design-goes-a-long-way/#:~:text=8%2Dinch%20OLED%3B%202%2C152x2%2C076%20pixels%2C%201%2D120%20Hz%20variable%20refresh%20rate%20(LTPO) |access-date=5 January 2025 |website=CNET}}</ref> while the inner display (used when the phone is unfolded) has a screen size of 8 in (20.32 cm).<ref>{{Cite web |last=Eadicicco |first=Lisa |date=11 October 2024 |title=Google Pixel 9 Pro Fold: A New Design Goes a Long Way |url=https://www.cnet.com/tech/mobile/google-pixel-9-pro-fold-review-a-new-design-goes-a-long-way/#:~:text=8%2Dinch%20OLED%3B%202%2C152x2%2C076%20pixels%2C%201%2D120%20Hz%20variable%20refresh%20rate%20(LTPO) |access-date=5 January 2025 |website=CNET}}</ref>
+
+There are 3 rear-facing cameras:
+
+* The 48 MP Quad PD [[Wide-angle camera|wide angle camera]], which has an ƒ/1.7 [[aperture]], an 82° [[Field of view (image processing)|field of view]], and a 1/2" [[image sensor size]]. The wide angle camera also allows for [[image stabilization]].<ref>{{Cite web |title=Google Pixel 9 Pro Fold Technical Specifications |url=https://store.google.com/ca/product/pixel_9_pro_fold_specs?hl=en-GB#:~:text=1x%2C%205x10-,Wide%20camera,-48%20MP%20Quad |access-date=5 January 2025 |website=Google Store}}</ref>
+* The 10.5 MP Dual PD [[autofocus]] ultra-wide camera, which has an ƒ/2.2 [[aperture]], a 127° [[Field of view (image processing)|field of view]], and a 1/3.4" [[Image sensor format|image sensor size]].<ref>{{Cite web |title=Pixel 9 Pro Fold Technical Specifications |url=https://store.google.com/ca/product/pixel_9_pro_fold_specs?hl=en-GB#:~:text=image%20sensor%20size-,Ultrawide%20camera,-10.5%20MP%20Dual |access-date=5 January 2025 |website=Google Store}}</ref>
+* The 10.8 MP Dual PD [[Telephoto lens|telephoto camera]], which has an ƒ/3.1 [[aperture]], a 23° [[Field of view (image processing)|field of view]], and a 1/3.2" image sensor size. The [[telephoto lens]] allows for 5x [[optical zoom]], Super Res Zoom up to 20x and [[image stabilization]].<ref>{{Cite web |title=Pixel 9 Pro Fold Technical Specifications |url=https://store.google.com/ca/product/pixel_9_pro_fold_specs?hl=en-GB#:~:text=image%20sensor%20size-,Telephoto%20camera,-10.8%20MP%20Dual |access-date=5 January 2025 |website=Google Store}}</ref>
+
+The Pixel 9 Pro Fold also has a 10 MP Dual PD [[Front-facing camera|front-facing]] (selfie) camera, which has an ƒ/2.2 [[aperture]], and an 87° [[Field of view (image processing)|field of view]]. The specs for the front-facing cameras are the exact same both when the phone is folded and unfolded.<ref>{{Cite web |title=Pixel 9 Pro Fold Technical Specifications |url=https://store.google.com/ca/product/pixel_9_pro_fold_specs?hl=en-GB#:~:text=wide%20and%20telephoto-,Front%20camera,87%C2%B0%20field%20of%20view11,-Camera%20features |access-date=5 January 2025 |website=Google Store}}</ref>
+
+The Pixel 9 Pro Fold is powered by the fourth-generation of [[Google Tensor|Google's Tensor series of chips]] (marketed as "[[Google Tensor G4]]"),<ref>{{Cite web |title=Google Pixel 9 Pro Fold - Full Phone Specifications |url=https://www.gsmarena.com/google_pixel_9_pro_fold-13220.php#:~:text=Chipset,G4%20(4%20nm) |access-date=5 January 2025 |website=GSMarena}}</ref> as well as the [[Titan M2]] security [[coprocessor]].<ref>{{Cite web |last=Buondonno |first=Max |date=13 August 2024 |title=Google Pixel 9 Pro Fold vs. Pixel Fold: Which model should you buy? |url=https://www.zdnet.com/article/google-pixel-9-pro-fold-vs-pixel-fold/#:~:text=Google%27s%20Titan%20M2%20security%20chip |access-date=5 January 2025 |website=ZD NET}}</ref> The Pixel 9 Pro Fold comes with a new modem, the [[Exynos|Samsung Exynos]] [[Phone Modem|Modem]] 5400.<ref>{{Cite web |last=Nield |first=David |date=16 August 2024 |title=The Google Pixel 9 comes with a new modem - here's why it matters |url=https://www.techradar.com/phones/google-pixel-phones/the-google-pixel-9-comes-with-a-new-modem-inside-and-heres-why-it-matters#:~:text=the%20Pixel%209%2C%20the%20Pixel%209%20Pro%2C%20the%20Pixel%209%20Pro%20XL%2C%20and%20the%20Pixel%209%20Pro%20Fold%20all%20come%20with%20the%20Exynos%20Modem%205400%20inside |access-date=5 January 2025 |website=Tech Radar}}</ref> The new modem allows for better call quality, as well as the ability to [[Satellite emergency notification device|connect to emergency services via satellite]]. Similar to the Emergency SOS feature released by [[Apple Inc.|Apple]] on the [[iPhone 14]], this feature allows users to alert [[Emergency service|emergency services]] of danger through the use of satellites if the user is in a situation where they are unable to connect to Wi-Fi or a mobile network (such as if they get lost in a desert).<ref>{{Cite web |title=Get emergency help through satellite with your Pixel phone |url=https://support.google.com/pixelphone/answer/15254448?hl=en#:~:text=This%20feature%20is%20available%20on%20Pixel%209%2C%20Pixel%209%20Pro%2C%20Pixel%209%20Pro%20XL%2C%20and%20Pixel%209%20Pro%20Fold%20only. |access-date=5 January 2025 |website=Pixel Phone Help (Google Help)}}</ref>
+
+The Pixel 9 Pro Fold comes with 16 GB of [[Random-access memory|RAM]],<ref>{{Cite web |title=The Google Pixel 9 Pro Fold |url=https://fi.google.com/about/phones/pixel-9-pro-fold#:~:text=chip%20yet%20and-,16%20GB%20of%20RAM,-%2C%20Pixel%209%20Pro |access-date=5 January 2025 |website=Google Fi Wireless}}</ref> and allows the user to choose between either 256 GB of [[Computer Storage|storage]] (starting from US$1799) or 512 GB of [[Computer Storage|storage]] (starting from US$1919).<ref>{{Cite web |title=Pixel 9 Pro Fold |url=https://store.google.com/us/config/pixel_9_pro_fold?hl=en-US&selections=eyJwcm9kdWN0RmFtaWx5IjoiY0dsNFpXeGZPVjl3Y205ZlptOXNaQT09IiwidmFyaWFudHMiOltbIjIiLCJNUT09Il1dfQ%3D%3D#:~:text=Choose%20your%20storage,%241%2C919 |access-date=5 January 2025 |website=Google Store}}</ref>
+
+The Pixel 9 Pro Fold has a 4650mAh battery, which, according to GSMarena's testing, is equivalent to 11 hours and 54 minutes of screen time (however, it's important to note that things like battery age and usage will affect battery life beyond what tests can show).<ref>{{Cite web |date=18 September 2024 |title=Google Pixel 9 Pro Fold review |url=https://www.gsmarena.com/google_pixel_9_pro_fold-review-2744p3.php#:~:text=The%20Pixel%209%20Pro%20Fold%20features,Use%20Score%20of%2011%3A54%20hours |access-date=5 January 2025 |website=GSMarena}}</ref> It also has support for 45W fast charging, and supports Qi-certified wireless charging.<ref name=":0">{{Cite web |date=2024-08-14 |title=Pixel 9, 9 Pro, 9 Pro XL, 9 Pro Fold launched: Full list of India price, top specs and exclusive features |url=https://www.indiatoday.in/technology/features/story/pixel-9-9-pro-9-pro-xl-9-pro-fold-launched-full-list-of-india-price-specs-and-exclusive-features-2581902-2024-08-14 |access-date=2024-08-14 |website=India Today |language=en}}</ref>
+
+=== Software ===
+The Google Pixel 9 Pro Fold shipped with many new [[artificial intelligence]] and [[Gemini (chatbot)|Gemini]] features. These include updates such as [[Gemini (chatbot)|Gemini Live]] (a conversational AI that is based on the existing [[Gemini (chatbot)|Gemini]] chatbot),<ref>{{Cite web |title=Talk Naturally with Gemini Live |url=https://support.google.com/gemini/answer/15274899?hl=en&co=GENIE.Platform%3DAndroid |access-date=5 January 2025 |website=Gemini Apps Help (Google Help)}}</ref> AI photo editing tools (such as Add Me - a tool that allows you to add the person taking the photo to a group picture),<ref name=":1">{{Cite web |last=McHugh-Johnson |first=Molly |date=13 August 2024 |title=14 new things you can do in Pixel thanks to AI. |url=https://blog.google/products/pixel/google-pixel-9-new-ai-features/ |access-date=5 January 2025 |website=Google: The Keyword}}</ref> and Pixel Studio (a text-to-image AI photo generation tool that runs on-device and uses [[Google]]'s image generation tool - [[Imagen (text-to-image model)|Imagen 3]]).<ref name=":1" /> For a full list of new AI features, see the article [https://blog.google/products/pixel/google-pixel-9-new-ai-features/#pixel9phones 14 new things you can do with Pixel thanks to AI] (It's important to note that the linked article was written by [[Google]] - the makers of the [[Google Pixel|Pixel series of products]] including this phone).
+
+At launch, the Google Pixel 9 Pro Fold shipped with [[Android 14]]. However, on the 15th of October 2024, the Pixel 9 Pro Fold, along with the other phones in the [[Pixel 9]] series of products, received an update to [[Android 15]] (in the form of a feature drop).<ref>{{Cite web |title=Google Pixel 9 Pro Fold Android Update Status |url=https://www.androidupdatetracker.com/p/google-pixel-9-pro-fold |access-date=5 January 2025 |website=Android Update Tracker}}</ref> [[Google]] has claimed that the Pixel 9 Pro fold will receive a total of 7 years of OS and [[Security update|security updates]], meaning the phone will be supported until 2031.<ref>{{Cite web |title=Learn when you'll get software updates on Google Pixel phones |url=https://support.google.com/pixelphone/answer/4457705?hl=en#zippy=:~:text=get%20Pixel%20updates-,Pixel%208%20and%20later%20phones,Pixel%208,-Pixel%207a%2C%20Pixel |access-date=5 January 2025 |website=Pixel Phone Help (Google Help)}}</ref>
+
+[[GrapheneOS]] began officially supporting the Pixel 9, Pixel 9 Pro, and Pixel 9 Pro XL in August 2024, with full compatibility, shortly after the devices began shipping to consumers.<ref>{{Cite news |last=Wilde |first=Damien |date=2024-08-26 |title=GrapheneOS now officially supports Pixel 9, 9 Pro, and 9 Pro XL |url=https://9to5google.com/2024/08/26/grapheneos-now-officially-supports-pixel-9-9-pro-and-9-pro-xl/?extended-comments=1 |archive-url=https://web.archive.org/web/20240827000733/https://9to5google.com/2024/08/26/grapheneos-now-officially-supports-pixel-9-9-pro-and-9-pro-xl/?extended-comments=1 |archive-date=August 27, 2024 |access-date=2026-02-12 |work=9to5Google |language=en-US |url-status=live }}</ref><ref>{{Cite web |date=2024-08-26 |title=You can already de-Google your new Pixel 9 with the help of Graphene OS |url=https://www.androidauthority.com/pixel-9-graphene-os-3475356/ |access-date=2026-02-12 |website=Android Authority |language=en}}</ref>
+
+== Reception ==
+{{Update|part=section|date=May 2025}}
+Ahead of its expected release, ''[[The Verge]]''{{'s}} expressed excitement for prospective improvements to the original model's flaws.<ref name="Sequel" />
+
+== References ==
+<references>
+
+<!-- HISTORY -->
+
+<ref name="Comet">{{Cite web |last=Bradshaw |first=Kyle |date=October 2, 2023 |title=New Google Pixel foldable 'Comet' surfaces, possibly a Fold 2 or a Pixel Flip |url=https://9to5google.com/2023/10/02/pixel-comet-fold-2-flip/ |url-status=live |archive-url=https://web.archive.org/web/20231002213903/https://9to5google.com/2023/10/02/pixel-comet-fold-2-flip/ |archive-date=October 2, 2023 |access-date=October 3, 2023 |website=[[9to5Google]]}}</ref>
+
+<ref name="Sequel">{{Cite web |last=Welch |first=Chris |date=August 10, 2024 |title=Google's Pixel Fold one year later: I can't wait for the sequel |url=https://www.theverge.com/24211366/google-pixel-fold-one-year-later-review |url-status=live |archive-url=https://web.archive.org/web/20240810140219/https://www.theverge.com/24211366/google-pixel-fold-one-year-later-review |archive-date=August 10, 2024 |access-date=August 13, 2024 |website=[[The Verge]]}}</ref>
+
+<ref name="Teaser">{{Cite web |last=Moon |first=Mariella |date=July 18, 2024 |title=Google confirms the Pixel 9 Pro Fold with a teaser video |url=https://www.engadget.com/google-confirms-the-pixel-9-pro-fold-with-a-teaser-video-030440420.html |url-status=live |archive-url=https://web.archive.org/web/20240719035549/https://www.engadget.com/google-confirms-the-pixel-9-pro-fold-with-a-teaser-video-030440420.html |archive-date=July 19, 2024 |access-date=August 13, 2024 |website=[[Engadget]]}}</ref>
+
+<ref name="WiredLaunch">{{Cite magazine |last1=Chokkattu |first1=Julian |last2=So |first2=Adrienne |date=August 13, 2024 |title=Everything Google Announced at Its 'Made by Google' Pixel Hardware Event |url=https://www.wired.com/story/made-by-google-pixel-9-phones-pixel-watch-3-pixel-buds-pro-2/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20240813170337/https://www.wired.com/story/made-by-google-pixel-9-phones-pixel-watch-3-pixel-buds-pro-2/ |archive-date=August 13, 2024 |access-date=August 13, 2024 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+</references>
+
+== External links ==
+* {{Official website|https://store.google.com/product/pixel_9_pro_fold}}
+* [https://store.google.com/magazine/google_pixel_9_pro Made by Google 2024]
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Foldable smartphones]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2024]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

@@ -1,0 +1,373 @@
+{{Short description|2022 Android smartphones developed by Google}}
+{{Use American English|date=February 2022}}
+{{Use list-defined references|date=March 2023}}
+{{Use mdy dates|date=February 2022}}
+{{Infobox mobile phone
+| name = {{ubl|Pixel 7|Pixel 7 Pro}}
+| codename = {{ubl
+ | '''Pixel 7:''' Panther<ref name="Codenames" />
+ | '''Pixel 7 Pro:''' Cheetah<ref name="Codenames" />
+ }}
+| image = [[File:Google Pixel 7 front.svg|75px|frameless]]{{pad|1em}}[[File:Google Pixel 7 Pro front.svg|76px|frameless]]
+| alt = Diagrams of the Pixel 7 and Pixel 7 Pro smartphones. These images are redrawn from Google Store (U.S.) raster images with scaling applied to show the relative difference in screen and bezel sizes.
+| caption = Diagrams of the Pixel 7 ({{abbr|L|left}}) and Pixel 7 Pro ({{abbr|R|right}})
+| brand = [[Google]]
+| manufacturer = [[Foxconn]]
+| slogan = 
+| series = [[Google Pixel|Pixel]]
+| model_number = {{ubl
+ | '''Pixel 7:''' GVU6C, GQML3
+ | '''Pixel 7 Pro:''' GP4BC, GE2AE
+}}
+| networks = {{flatlist|
+* [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+* [[UMTS]] / [[HSPA+]] / [[HSDPA]]
+* [[LTE (telecommunication)|LTE]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{Start date and age|2022|10|13}}
+| available = {{Collapsible list|framestyle=border:none; |title=October 22 2022
+|Australia
+|Canada
+|Denmark
+|France
+|Germany
+|India
+|Ireland
+|Italy
+|Japan
+|Netherlands
+|Norway
+|Singapore
+|Spain
+|Sweden
+|Taiwan
+|United Kingdom
+|United States
+}}
+| discontinued = {{End date|2023|10|04}}
+| units_sold = < 10&nbsp;million (as of Oct. 2023)
+| units_shipped = 
+| predecessor = {{ubl|[[Pixel 6]]|[[Pixel 6 Pro]]}}
+| successor = [[Pixel 8]]
+| related = {{ubl|[[Pixel 7a]]|[[Pixel Fold]]|[[Pixel Tablet]]}}
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| colors = {{ubl
+  | {{Color icon|#D5E0A0|}} Lemongrass
+  | {{Color icon|#E7E7E7|}} Snow
+  | {{Color icon|#252525|}} Obsidian
+  | {{Color icon|#898C8A|}} Hazel
+  | {{Color icon|#E7E7E7|}} Snow
+  | {{Color icon|#252525|}} Obsidian
+  }}
+| dimensions = {{ubl
+ | '''Pixel 7:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|155.6|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|73.2|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.7|mm|in|1|abbr=on|order=flip}}}}
+ | '''Pixel 7 Pro:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|162.9|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|76.6|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.9|mm|in|1|abbr=on|order=flip}}}}
+ }}
+| weight = {{ubl
+ | '''Pixel 7:''' {{convert|197|g|oz|abbr=on|order=flip}}
+ | '''Pixel 7 Pro:''' {{convert|212|g|oz|abbr=on|order=flip}}
+ }}
+| os = [[Android 13]]<br />Upgradable to [[Android 17]]
+| soc = [[Google Tensor G2]]
+| cpu = 
+| gpu = 
+| memory = {{ubl
+ | '''Pixel 7:''' 8&nbsp;GB [[LPDDR5]]
+ | '''Pixel 7 Pro:''' 12&nbsp;GB LPDDR5
+ }}
+| modem = [[Samsung Exynos]] 5300g
+| storage = {{ubl
+ | '''Pixel 7:'''|128 or 256&nbsp;GB [[Universal Flash Storage|UFS]] 3.1
+ | '''Pixel 7 Pro:'''|128, 256, or 512&nbsp;GB UFS 3.1
+}}
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = {{ubl
+ | '''Pixel 7:''' 4355&nbsp;mAh
+ | '''Pixel 7 Pro:''' 5000&nbsp;mAh
+ }}
+| charging = {{ubl
+ | | '''Pixel 7:'''|20&nbsp;W fast charging|20&nbsp;W [[Qi (standard)|Qi]] wireless charging
+ | '''Pixel 7 Pro:'''|23&nbsp;W fast charging|23&nbsp;W Qi wireless charging
+ | '''Both:'''|Reverse wireless charging
+ }}
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{ubl
+ | '''Pixel 7:'''|{{convert|160.5|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[OLED]] at 416&nbsp;[[Pixels per inch|ppi]]|{{resx|2400|1080}}&nbsp;px (20:9)|90&nbsp;[[Hertz|Hz]] [[refresh rate]]
+ | '''Pixel 7 Pro:'''|{{convert|170|mm|in|1|abbr=on|order=flip}} [[QHD+]] [[1440p]] [[Low-temperature polycrystalline silicon|LTPO]] OLED at 512&nbsp;ppi|{{resx|3120|1440}}&nbsp;px (19.5:9)|120&nbsp;Hz refresh rate
+ | '''Both:''' [[High-dynamic-range television|HDR]]
+}}
+| rear_camera = {{ubl
+ | '''Pixel 7:'''|12 MP, {{f/}}2.2, 114˚ field of view (ultrawide), 1.25&nbsp;μm
+ | '''Pixel 7 Pro:'''|12 MP, {{f/}}2.2, 125.8˚ field of view (ultrawide), 1.25&nbsp;μm|48 MP, {{f/}}3.5, 20.6˚ field of view (telephoto), 0.7&nbsp;μm, 5× [[optical zoom]]
+ | '''Both:'''|50 MP, {{f/}}1.85, 82˚ [[field of view]] (wide), 1.2&nbsp;μm|[[4K resolution|4K]] video at 30 or 60 [[Frame rate|FPS]]|1080p video at 30 or 60 FPS
+}}
+| front_camera = {{ubl
+ |10.8 MP, {{f/}}2.2, 92.8˚ field of view (ultrawide), 1.22&nbsp;μm|4K video at 30 or 60 FPS
+ }}
+| sound = {{ubl|[[Stereo speakers]]|3 microphones|Noise suppression|[[Spatial audio]]}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 6E]] + HE160 + [[MIMO]]
+* [[Bluetooth 5.2]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]] / [[Quasi-Zenith Satellite System|QZSS]])
+* [[USB-C]] 3.2
+}}
+| other = {{ubl
+| '''Both:'''
+|[[Gorilla Glass]] Victus cover
+| Gorilla Glass Victus back
+|[[Titan M|Titan M2]] security module
+| '''Pixel 7 Pro:'''
+|[[Ultra-wideband]] (UWB) chip
+ }}
+| water_resistance = [[IP68]]
+| hac = M3, T4
+| made_in = {{ubl|China|Vietnam}}
+| website = {{ubl|{{URL|https://web.archive.org/web/20221013232058/https://store.google.com/product/pixel_7?hl{{=}}en-US|Pixel 7}}|{{URL|https://web.archive.org/web/20221013140015/https://store.google.com/product/pixel_7_pro?hl{{=}}en-US|Pixel 7 Pro}}}}
+| references = <ref name="7Specs" /><ref name="7ProSpecs" />
+}}
+The '''Pixel 7''' and '''Pixel 7 Pro''' are a pair of [[Android (operating system)|Android]]-based [[smartphone]]s designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. They serve as the successors to the [[Pixel 6]] and [[Pixel 6 Pro]], respectively. The phones were first previewed in May 2022, during the [[Google I/O]] keynote. They use the [[Google Tensor|Google Tensor G2]] chip, which is also used by the [[Pixel Tablet]] and [[Pixel Fold]]. They shipped with [[Android 13]] installed, and will receive OS and security updates until 2027. 
+
+The Pixel 7 and Pixel 7 Pro were officially announced on October 6, 2022, at the annual [[Made by Google]] event, and were released in the United States on October 13. They were succeeded by the [[Pixel 8]] and [[Pixel 8 Pro]], which were unveiled at the [[Made by Google|Made By Google]] event on October 4, 2023.
+
+== History ==
+The Pixel 7 and Pixel 7 Pro were previewed by [[Google]] on May 11, 2022, during the 2022 [[Google I/O]] keynote.<ref name="IO2022Engadget" /> During the keynote, the company confirmed that the phones would feature the second-generation [[Google Tensor]] [[system-on-chip]] (SoC),<ref name="IO2022CNBC" /> which had been in development by October 2021.<ref name="Tensor" /> The phones were approved by the [[Federal Communications Commission]] (FCC) in August 2022.<ref name="FCC" /> Google officially announced the phones on October 6, 2022, alongside the [[Pixel Watch]] smartwatch, at the annual [[Made by Google]] event,<ref name="LaunchVerge" /> and became available in 17 countries on October 13.<ref name="Availability" /> A portion of the phones were manufactured by [[Foxconn]] in Vietnam, shifting production from [[southern China]].<ref name="Foxconn" /> Google requested approximately eight&nbsp;million Pixel 7 units from suppliers, with the goal of increasing its sales numbers twofold.<ref name="Units" /> During the launch event, Google also announced the phones' official cases, which became available for pre-order on the same day with three color options for each phone.<ref name="Cases" /> Pre-orders for the phones began on the same day as the announcement.<ref name="PreOrdersTomsGuide" /><ref name="PreOrdersVerge" />
+
+== Specifications ==
+
+=== Design ===
+The Pixel 7 and Pixel 7 Pro both feature the single-tone back color scheme and large camera bar introduced in the [[Pixel 6]] and [[Pixel 6 Pro]], with the camera bar now made of aluminum.<ref name="EarlyLook" /> The front of the phones also retain the Pixel 6 series' centered hole-punch [[display notch]].<ref name="PriceTags" /> They are each available in three colors:<ref name="Colors" />
+
+<div style="overflow-x:auto;">
+{| class="wikitable" style="text-align: center; width:60em; height:18em;"
+|+ {{Screen reader-only|Color options for the Pixel 7 series}}<!-- Hex codes pulled from Google Store website -->
+!colspan="3" |'''Pixel 7'''
+|rowspan=3 style="font-size:70%;" | 
+!colspan="3" |'''Pixel 7 Pro'''
+|-
+| [[File:Google Pixel 7 back (Lemongrass).svg|75px|frameless|alt=Diagram of a Pixel 7 smartphone in gold.]]
+| [[File:Google Pixel 7 back (Snow).svg|75px|frameless|alt=Diagram of a Pixel 7 smartphone in white.]]
+| [[File:Google Pixel 7 back (Obsidian).svg|75px|frameless|alt=Diagram of a Pixel 7 smartphone in black.]]
+| [[File:Google Pixel 7 Pro back (Hazel).svg|76px|frameless|alt=Diagram of a Pixel 7 smartphone in green.]]
+| [[File:Google Pixel 7 Pro back (Snow).svg|76px|frameless|alt=Diagram of a Pixel 7 smartphone in white.]]
+| [[File:Google Pixel 7 Pro back (Obsidian).svg|76px|frameless|alt=Diagram of a Pixel 7 smartphone in black.]]
+|-
+| {{Color icon|#D5E0A0|}} Lemongrass
+| {{Color icon|#E7E7E7|}} Snow
+| {{Color icon|#252525|}} Obsidian
+| {{Color icon|#898C8A|}} Hazel
+| {{Color icon|#E7E7E7|}} Snow
+| {{Color icon|#252525|}} Obsidian
+|-
+|}</div>
+
+=== Hardware ===
+The Pixel 7 has a {{convert|160.5|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[OLED]] display at 416&nbsp;[[Pixels per inch|ppi]] with a {{resx|2400|1080}} pixel resolution and a 20:9 aspect ratio, while the Pixel 7 Pro has a {{convert|170|mm|in|1|abbr=on|order=flip}} [[QHD+]] [[1440p]] [[Low-temperature polycrystalline silicon|LTPO]] OLED curved-edge display at 512&nbsp;PPI with a {{resx|3120|1440}} pixel resolution and a 19.5:9 aspect ratio.<ref name="CNETHandsOn" /><ref name="Comparison" /> The Pixel 7 has a 90&nbsp;Hz refresh rate while the Pixel 7 Pro has a 120&nbsp;Hz [[variable refresh rate]]. Both phones contain a 50&nbsp;[[megapixel|MP]] [[Wide-angle lens|wide]] rear camera and a 12&nbsp;MP [[Ultra wide angle lens|ultrawide]] rear camera, with the Pixel 7 Pro featuring an additional 48&nbsp;MP [[telephoto]] 5× [[optical zoom]] rear camera. The front camera on both phones contains a 10.8&nbsp;MP ultrawide lens.<ref name="TensorFeatures" /><ref name="CentralHandsOn" /> The phones bring back the [[Pixel 4]] and [[Pixel 4 XL]]'s Face Unlock [[facial recognition system|facial recognition]] system, except the feature is now solely powered by the front camera rather than [[Project Soli]] radar technology.<ref name="FaceUnlock" />
+
+The Pixel 7 has a 4355&nbsp;mAh battery, while the Pixel 7 Pro has a 5000&nbsp;mAh battery. Both phones support fast charging,<ref name="TomsGuideHandsOn" /> [[Qi (standard)|Qi]] wireless charging, and reverse wireless charging.<ref name="WirelessCharging" /> The Pixel 7 is available in 128 or 256 GB of storage and 8 GB of [[RAM]], and the Pixel 7 Pro is available in 128, 256, or 512 GB of storage and 12 GB of RAM. In addition to the second-generation Tensor chip, both phones are also equipped with the [[Titan M|Titan M2]] security module, along with an under-display optical [[fingerprint scanner]], [[stereo speakers]], and [[Gorilla Glass]] Victus.<ref name="Security" /> Counterpoint Research calculated that the Pixel 7 Pro cost an estimated {{USD|413|link=yes}} to manufacture.<ref name="Cost" />
+
+=== Software ===
+The Pixel 7 and Pixel 7 Pro shipped with [[Android 13]] and version 8.7 of the [[Google Camera]] app at launch. It was originally set to receive three years of major OS upgrades and five years of security updates, but the former was later increased to five years, with support extending to 2027.<ref name="Launch9to5" /><ref name="CameraVersion" /><ref name="SupportExtend" /> In addition to enhancements to Night Sight and Real Tone, camera features introduced on the Pixel 7 and Pixel 7 Pro include Guided Frame, Photo Unblur, and Cinematic Blur. A [[macro photography|macrophotography]] mode is also available on the Pixel 7 Pro to accompany its additional telephoto lens,<ref name="CNETHandsOn" /><ref name="PreOrdersVerge" /> as are upgrades to Super Res Zoom.<ref name="TomsGuideHandsOn" /> The Direct My Call feature and Recorder app both received performance upgrades,<ref name="CNETHandsOn" /> while Google announced that its [[VPN]] service from [[Google One]] would be bundled with the Pixel 7 series at no additional charge.<ref name="VPN" /> The Pixel 7 and Pixel 7 Pro only run apps that have [[64-bit computing|64-bit]] binaries, the first Android smartphones with such a restriction.<ref name="64Bit" /> As part of a partnership with Google, [[Snapchat]] and [[TikTok]] announced support for 10-bit [[HDR video]] on the Pixel 7 series.<ref name="10BitHDR" />
+
+== Marketing ==
+Similar to the previous year, Pixel 7-themed chips were made available in Japan weeks prior to the phones' launch event.<ref name="PotatoChips" /> In October 2022, Google partnered with the [[NBA]] to produce a series of advertisements for the Pixel lineup featuring multiple NBA athletes.<ref name="NBA" /> In February 2023, Google released a commercial titled "Fixed on Pixel" which advertised the Pixel 7's Magic Eraser feature, ahead of its airing during [[Super Bowl LVII]]. Featuring [[Amy Schumer]], [[Doja Cat]], and [[Giannis Antetokounmpo]], the 90-second commercial marked Google's second [[Super Bowl commercial|Super Bowl spot]] in a row to market the Pixel.<ref name="SBFastCo" /><ref name="SBAdweek" /><ref name="SBAdAge" /> The song "[[We Run This]]" by [[Missy Elliott]] is used in the commercial.<ref name="SBBillboard" /> "Fixed on Pixel" was positively received by viewers, with [[Northwestern University]]'s [[Kellogg School of Management]] placing it among the highest-ranked spots of Super Bowl LVII.<ref name="SBCBSNews" /> ''[[People (magazine)|People]]'' and ''[[Teen Vogue]]'' both named it one of the best commercials of the event,<ref name="SBPeople" /><ref name="SBVogue" /> while [[CBS Sports]] ranked it as second-best and ''[[Tom's Guide]]'' labeled it as the best.<ref name="SBCBSSports" /><ref name="CBSTomsGuide" /> It was the fifth most-watched Super Bowl LVII commercial on [[YouTube]],<ref name="SBVariety" /> and was ranked 12th on ''[[USA Today]]''{{'s}} [[Super Bowl Ad Meter]], scoring 5.81&nbsp;points on a scale of 10.<ref name="SBUSAToday" /> In June 2023, the Pixel 7 Pro and [[Pixel Fold]] were featured in a series of [[comparative advertisement]]s targeting the [[iPhone]].<ref name="BestPhonesForever" />
+
+== Reception ==
+
+=== Critical response ===
+Following the Pixel 7 and Pixel 7 Pro's reveal at the 2022 Google I/O, Sean Hollister of ''[[The Verge]]'' praised Google's development of a distinctive Pixel [[design language]] with the continuation of the Pixel 6 and [[Pixel 6a]]'s camera bar.<ref name="VergePreview" /> Both phones were well received after their launch. Julian Chokkattu of ''[[Wired (magazine)|Wired]]'' and Max Buondonno of [[CNN Underscored]] lauded the phones' competitive pricing, displays, and camera capabilities.<ref name="WiredReview" /><ref name="CNNReview" /> Dave LeClair of ''[[PCMag]]'' commended the Pixel 7's price and performance,<ref name="PCMagReview" /> while praising the Pixel 7 Pro's display and photography-related features.<ref name="PCMagReview2" /> ''[[Gizmodo]]''{{'s}} Florence Ion acclaimed the phones' camera system,<ref name="GizmodoReview" /> and [[Marques Brownlee]] highlighted their software features.<ref name="MKBHDReview" /> Mark Knapp and Kevin Lee of ''[[IGN]]'' viewed the phones as marginally superior to the Pixel 6 series, but praised Google's refinements nonetheless.<ref name="IGNReview" /><ref name="IGNReview2" /> ''The Verge''{{'s}} Allison Johnson concurred, but found some new AI features "underwhelming".<ref name="VergeReview" /> Lisa Eadicicco and Andrew Lanxon of ''[[CNET]]'' hailed the phones' incremental improvements as a reflection of Google's successful product formula, praising their design and features but criticizing the battery life.<ref name="CNETReview" /><ref name="CNETReview2" /> ''[[Engadget]]'' reviewer Sam Rutherford had a more positive experience with battery life, also praising the phones' upgraded designs.<ref name="EngadgetReview" /> ''[[Mashable]]''{{'s}} Alex Perry eulogized the larger phone's camera, but had reservations about the smaller Pixel 7 and lamented the loss of the Pixel 6 series' two-toned back design.<ref name="MashableReview" /> Writing for ''[[TechRadar]]'', Alex Walker-Todd applauded the Pixel 7's design and camera,<ref name="TechRadarReview" /> while his colleague Philip Berne had mixed feelings about the Pixel 7 Pro's software features.<ref name="TechRadarReview2" />
+
+=== Commercial reception ===
+During Google parent company [[Alphabet Inc.|Alphabet]]'s [[Fiscal year#United States|quarterly earnings]] [[investor call]] in February 2023, Google and Alphabet CEO [[Sundar Pichai]] touted the Pixel 6a, 7, and 7 Pro as Google's "best-selling generation of phones", allowing Google to gain [[market share]] in all of its markets.<ref name="Q42022" /> Additionally, a survey conducted by [[market research]] firm Wave7 in January 2023 further indicated that the Pixel 7 series, especially the Pro model, experienced stronger numbers than the Pixel 6 series.<ref name="CarrierNumbers" /> The Pixel 7 series, alongside the Pixel 6a, were principally responsible for the Pixel's 87&nbsp;% [[wikt:year-over-year|year-over-year]] growth globally.<ref name="YoY" /> Data from the [[International Data Corporation]] showed that Google sold around 10&nbsp;million Pixel phones during the 2022–2023 [[fiscal year]].<ref name="10Million" />
+
+== Successors ==
+{{main|Pixel 8}}
+The Pixel 7 and Pixel 7 Pro were succeeded by the Pixel 8 and Pixel 8 Pro in October 2023.<ref name="Pixel8" />
+
+== References ==
+<references>
+<!-- INFOBOX -->
+
+<ref name="Codenames">{{Cite web |last=Li |first=Abner |date=October 13, 2022 |title=Google releases Pixel 7 'panther' and 7 Pro 'cheetah' factory images |url=https://9to5google.com/2022/10/13/pixel-7-pro-factory-images/ |url-status=live |archive-url=https://web.archive.org/web/20221013172013/https://9to5google.com/2022/10/13/pixel-7-pro-factory-images/ |archive-date=October 13, 2022 |access-date=October 16, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="7Specs">{{Cite web |title=Google Pixel 7 Tech Specs |url=https://store.google.com/product/pixel_7_specs |url-status=deviated |archive-url=https://web.archive.org/web/20221007190735/https://store.google.com/product/pixel_7_specs?hl=en-US |archive-date=October 7, 2022 |access-date=October 7, 2022 |publisher=[[Google Store]]}}</ref>
+
+<ref name="7ProSpecs">{{Cite web |title=Google Pixel 7 Pro Tech Specs |url=https://store.google.com/product/pixel_7_pro_specs |url-status=deviated |archive-url=https://web.archive.org/web/20221007190813/https://store.google.com/product/pixel_7_pro_specs?hl=en-US |archive-date=October 7, 2022 |access-date=October 7, 2022 |publisher=[[Google Store]]}}</ref>
+
+<!-- HISTORY -->
+
+<ref name="IO2022Engadget">{{Cite web |last=Rutherford |first=Sam |date=May 11, 2022 |title=Google teases the Pixel 7 with next-gen Tensor chip at I/O 2022 |url=https://www.engadget.com/google-just-teased-the-pixel-7-at-io-2022-184400206.html |url-status=live |archive-url=https://web.archive.org/web/20220511184810/https://www.engadget.com/google-just-teased-the-pixel-7-at-io-2022-184400206.html |archive-date=May 11, 2022 |access-date=May 15, 2022 |website=[[Engadget]]}}</ref>
+
+<ref name="IO2022CNBC">{{Cite web |last=Bursztynsky |first=Jessica |date=May 11, 2022 |title=Google announces its first smartwatch, a new budget phone and more |url=https://www.cnbc.com/2022/05/11/google-pixel-watch-pixel-7-pixel-6a-announced.html |url-status=live |archive-url=https://web.archive.org/web/20220512024712/https://www.cnbc.com/2022/05/11/google-pixel-watch-pixel-7-pixel-6a-announced.html |archive-date=May 12, 2022 |access-date=May 12, 2022 |publisher=[[CNBC]]}}</ref>
+
+<ref name="Tensor">{{Cite web |last=Mohan |first=Babu |date=October 29, 2021 |title=Google is reportedly already working on a new Tensor chip for the Pixel 6 successor |url=https://www.androidcentral.com/google-reportedly-already-working-new-tensor-chip-pixel-6-successor |url-status=live |archive-url=https://web.archive.org/web/20211029175505/https://www.androidcentral.com/google-reportedly-already-working-new-tensor-chip-pixel-6-successor |archive-date=October 29, 2021 |access-date=October 30, 2021 |website=[[Android Central]]}}</ref>
+
+<ref name="FCC">{{Cite web |last=Li |first=Abner |date=August 16, 2022 |title=Pixel 7 series arrives at FCC with UWB only on 7 Pro |url=https://9to5google.com/2022/08/16/pixel-7-pro-fcc/ |url-status=live |archive-url=https://web.archive.org/web/20220816142625/https://9to5google.com/2022/08/16/pixel-7-pro-fcc/ |archive-date=August 16, 2022 |access-date=August 27, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="LaunchVerge">{{Cite web |last1=Clark |first1=Mitchell |last2=Roth |first2=Emma |date=September 6, 2022 |title=Google announces October 6th event to launch the Pixel Watch and Pixel 7 |url=https://www.theverge.com/2022/9/6/23339303/pixel-7-pro-pixel-watch-made-by-google-hardware-event-october-6th |url-status=live |archive-url=https://web.archive.org/web/20220907004346/https://www.theverge.com/2022/9/6/23339303/pixel-7-pro-pixel-watch-made-by-google-hardware-event-october-6th |archive-date=September 7, 2022 |access-date=September 7, 2022 |website=[[The Verge]]}}</ref>
+
+<ref name="Availability">{{Cite web |last=Amadeo |first=Ron |date=October 6, 2022 |title=Google's Pixel 7 is official, with wider 17-country rollout |url=https://arstechnica.com/gadgets/2022/10/googles-pixel-7-is-official-with-wider-17-country-rollout/ |url-status=live |archive-url=https://web.archive.org/web/20221006144812/https://arstechnica.com/gadgets/2022/10/googles-pixel-7-is-official-with-wider-17-country-rollout/ |archive-date=October 6, 2022 |access-date=October 7, 2022 |website=[[Ars Technica]]}}</ref>
+
+<ref name="Foxconn">{{Cite news |last1=Wakabayashi |first1=Daisuke |last2=Mickle |first2=Tripp |date=September 1, 2022 |title=Tech Companies Slowly Shift Production Away From China |url=https://www.nytimes.com/2022/09/01/business/tech-companies-china.html |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20220901090824/https://www.nytimes.com/2022/09/01/business/tech-companies-china.html |archive-date=September 1, 2022 |access-date=September 22, 2022 |newspaper=[[The New York Times]] |issn=0362-4331}}</ref>
+
+<ref name="Units">{{Cite web |last1=Yu |first1=Yifan |last2=Cheng |first2=Ting-Fang |date=October 6, 2023 |title=Google seeks largest-ever order for Pixel 7 launch |url=https://asia.nikkei.com/Business/Technology/Google-seeks-largest-ever-order-for-Pixel-7-launch |url-status=live |archive-url=https://web.archive.org/web/20221006071354/https://asia.nikkei.com/Business/Technology/Google-seeks-largest-ever-order-for-Pixel-7-launch |archive-date=October 6, 2022 |access-date=March 18, 2023 |website=[[Nikkei Asia]]}}</ref>
+
+<ref name="Cases">{{Cite web |last=Romero |first=Andrew |date=October 6, 2022 |title=Google announces Pixel 7 and 7 Pro cases with matching dual-toned colors |url=https://9to5google.com/2022/10/06/pixel-7-7-pro-cases-announcement/ |url-status=live |archive-url=https://web.archive.org/web/20221006153600/https://9to5google.com/2022/10/06/pixel-7-7-pro-cases-announcement/ |archive-date=October 6, 2022 |access-date=October 7, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="PreOrdersTomsGuide">{{Cite web |last=Spoonauer |first=Mark |date=September 21, 2022 |title=Google Pixel 7 preorders start October 6 — and there's a new teaser video |url=https://www.tomsguide.com/news/google-pixel-7-preorders-start-october-6-and-theres-a-new-teaser-video |url-status=live |archive-url=https://web.archive.org/web/20220921041400/https://www.tomsguide.com/news/google-pixel-7-preorders-start-october-6-and-theres-a-new-teaser-video |archive-date=September 21, 2022 |access-date=October 6, 2022 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="PreOrdersVerge">{{Cite web |last=Newcome-Beill |first=Alice |date=October 6, 2022 |title=How to preorder the Google Pixel 7 and 7 Pro |url=https://www.theverge.com/23389597/google-pixel-7-pro-preorder-how-to-buy-price-release-date |url-status=live |archive-url=https://web.archive.org/web/20221006152549/https://www.theverge.com/23389597/google-pixel-7-pro-preorder-how-to-buy-price-release-date |archive-date=October 6, 2022 |access-date=October 7, 2022 |website=[[The Verge]]}}</ref>
+
+<!-- DESIGN -->
+
+<ref name="EarlyLook">{{Cite web |last=Johnson |first=Allison |date=May 11, 2022 |title=Here's an early look at the Pixel 7 and 7 Pro coming this fall |url=https://www.theverge.com/2022/5/11/23067073/google-pixel-7-pro-release-design-tensor |url-status=live |archive-url=https://web.archive.org/web/20220511190820/https://www.theverge.com/2022/5/11/23067073/google-pixel-7-pro-release-design-tensor |archive-date=May 11, 2022 |access-date=May 12, 2022 |website=[[The Verge]]}}</ref>
+
+<ref name="PriceTags">{{Cite web |last=Allison |first=Michael |date=October 6, 2022 |title=The Pixel 7 and 7 Pro are finally here, and with price tags you'll love |url=https://www.digitaltrends.com/mobile/google-pixel-7-pro-announce-news-price-release/ |url-status=live |archive-url=https://web.archive.org/web/20221006144730/https://www.digitaltrends.com/mobile/google-pixel-7-pro-announce-news-price-release/ |archive-date=October 6, 2022 |access-date=October 7, 2022 |website=[[Digital Trends]]}}</ref>
+
+<ref name="Colors">{{Cite web |last=Iyer |first=Karthik |date=May 23, 2022 |title=Google Pixel 7 and Pixel 7 Pro: Here are all the different color options! |url=https://www.xda-developers.com/google-pixel-7-pro-colors/ |url-status=live |archive-url=https://web.archive.org/web/20220523144557/https://www.xda-developers.com/google-pixel-7-pro-colors/ |archive-date=May 23, 2022 |access-date=August 6, 2022 |website=[[XDA Developers]]}}</ref>
+
+<!-- HARDWARE -->
+
+<ref name="CNETHandsOn">{{Cite web |last=Eadicicco |first=Lisa |date=October 6, 2022 |title=Google's Pixel 7 Hands-On: Fresh Design, New Camera Features for the Same Price |url=https://www.cnet.com/tech/mobile/google-pixel-7-hands-on-fresh-design-new-camera-features-same-price/ |url-status=live |archive-url=https://web.archive.org/web/20221007044829/https://www.cnet.com/tech/mobile/google-pixel-7-hands-on-fresh-design-new-camera-features-same-price/ |archive-date=October 7, 2022 |access-date=October 7, 2022 |website=[[CNET]]}}</ref>
+
+<ref name="Comparison">{{Cite web |last=Iyer |first=Karthik |date=October 6, 2022 |title=Google Pixel 7 vs Google Pixel 7 Pro: What do you get for an extra $300? |url=https://www.xda-developers.com/google-pixel-7-vs-google-pixel-7-pro/ |url-status=live |archive-url=https://web.archive.org/web/20221021170412/https://www.xda-developers.com/google-pixel-7-vs-google-pixel-7-pro/ |archive-date=October 21, 2022 |access-date=July 17, 2023 |website=[[XDA Developers]]}}</ref>
+
+<ref name="TensorFeatures">{{Cite web |last=Johnson |first=Allison |date=October 6, 2022 |title=The Pixel 7 and 7 Pro double down on Tensor-fueled features |url=https://www.theverge.com/2022/10/6/23381214/google-pixel-7-pro-specs-price-screen-battery-tensor-g2 |url-status=live |archive-url=https://web.archive.org/web/20221006145542/https://www.theverge.com/2022/10/6/23381214/google-pixel-7-pro-specs-price-screen-battery-tensor-g2 |archive-date=October 6, 2022 |access-date=October 7, 2022 |website=[[The Verge]]}}</ref>
+
+<ref name="CentralHandsOn">{{Cite web |last=Wedel |first=Chris |date=October 6, 2022 |title=Google Pixel 7 and 7 Pro Hands-on: The tock for last year's tick |url=https://www.androidcentral.com/phones/google-pixel-7-and-7-pro-hands-on |url-status=live |archive-url=https://web.archive.org/web/20221007043518/https://www.androidcentral.com/phones/google-pixel-7-and-7-pro-hands-on |archive-date=October 7, 2022 |access-date=October 7, 2022 |website=[[Android Central]]}}</ref>
+
+<ref name="FaceUnlock">{{Cite web |last=Sin |first=Ben |date=October 6, 2022 |title=Google Pixel 7 series brings back face unlock, but more secure than before |url=https://www.xda-developers.com/google-pixel-7-series-brings-back-face-unlock-but-more-secure-than-before/ |url-status=live |archive-url=https://web.archive.org/web/20221006151617/https://www.xda-developers.com/google-pixel-7-series-brings-back-face-unlock-but-more-secure-than-before/ |archive-date=October 6, 2022 |access-date=October 7, 2022 |website=[[XDA Developers]]}}</ref>
+
+<ref name="TomsGuideHandsOn">{{Cite web |last=Palmer |first=Jordan |date=October 6, 2022 |title=Google Pixel 7 and Pixel 7 Pro hands-on: Sleeker, smarter and still cheap |url=https://www.tomsguide.com/reviews/google-pixel-7 |url-status=live |archive-url=https://web.archive.org/web/20221007052537/https://www.tomsguide.com/reviews/google-pixel-7 |archive-date=October 7, 2022 |access-date=October 7, 2022 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="WirelessCharging">{{Cite web |last=Iyer |first=Karthik |date=October 6, 2022 |title=Does the Google Pixel 7 series support wireless and reverse wireless charging? |url=https://www.xda-developers.com/google-pixel-7-wireless-charging/ |url-status=live |archive-url=https://web.archive.org/web/20221007052743/https://www.xda-developers.com/google-pixel-7-wireless-charging/ |archive-date=October 7, 2022 |access-date=October 7, 2022 |website=[[XDA Developers]]}}</ref>
+
+<ref name="Security">{{Cite magazine |last=LeClair |first=Dave |date=October 6, 2022 |title=Security-Focused Pixel 7, 7 Pro Powered by Second-Gen Google Tensor Chips |url=https://www.pcmag.com/news/security-focused-pixel-7-7-pro-powered-by-second-gen-google-tensor-chips |url-status=live |archive-url=https://web.archive.org/web/20221006150703/https://www.pcmag.com/news/security-focused-pixel-7-7-pro-powered-by-second-gen-google-tensor-chips |archive-date=October 6, 2022 |access-date=October 7, 2022 |magazine=[[PCMag]]}}</ref>
+
+<ref name="Cost">{{Cite web |last=Wilde |first=Damien |date=February 8, 2023 |title=Pixel 7 Pro reportedly costs $413 to make w/ 50% Samsung hardware utilized |url=https://9to5google.com/2023/02/08/pixel-7-pro-cost/ |url-status=live |archive-url=https://web.archive.org/web/20230208163128/https://9to5google.com/2023/02/08/pixel-7-pro-cost/ |archive-date=February 8, 2023 |access-date=February 12, 2023 |website=[[9to5Google]]}}</ref>
+
+<!-- SOFTWARE -->
+
+<ref name="Launch9to5">{{Cite web |last=Schoon |first=Ben |date=October 6, 2022 |title=Google Pixel 7 goes official with Tensor G2, face unlock, smaller battery for $599 |url=https://9to5google.com/2022/10/06/google-pixel-7-price-specs-release-date/ |url-status=live |archive-url=https://web.archive.org/web/20221006142623/https://9to5google.com/2022/10/06/google-pixel-7-price-specs-release-date/ |archive-date=October 6, 2022 |access-date=October 7, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="SupportExtend">{{Cite web |last=Holt |first=Kris |date=December 6, 2024 |title=Google prolongs the lifespan of the Pixel Fold, 6 and 7 with extended OS updates |url=https://www.engadget.com/mobile/smartphones/google-prolongs-the-lifespan-of-the-pixel-fold-6-and-7-with-extended-os-updates-164712505.html |url-status=live |archive-url=https://web.archive.org/web/20241206235142/https://www.engadget.com/mobile/smartphones/google-prolongs-the-lifespan-of-the-pixel-fold-6-and-7-with-extended-os-updates-164712505.html |archive-date=December 6, 2024 |access-date=December 6, 2024 |website=[[Engadget]]}}</ref>
+
+<ref name="CameraVersion">{{Cite web |last=Bradshaw |first=Kyle |date=December 8, 2022 |title=Google Camera 8.7 is rolling out now for older Pixel phones |url=https://9to5google.com/2022/12/08/camera-8-7-older-pixel-phones/ |url-status=live |archive-url=https://web.archive.org/web/20221209063114/https://9to5google.com/2022/12/08/camera-8-7-older-pixel-phones/ |archive-date=December 9, 2022 |access-date=December 10, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="VPN">{{Cite web |last=Clark |first=Mitchell |date=October 6, 2022 |title=Google's including its VPN service with the Pixel 7 and 7 Pro |url=https://www.theverge.com/2022/10/6/23390274/google-pixel-7-pro-vpn-one-no-cost |url-status=live |archive-url=https://web.archive.org/web/20221006145600/https://www.theverge.com/2022/10/6/23390274/google-pixel-7-pro-vpn-one-no-cost |archive-date=October 6, 2022 |access-date=October 9, 2022 |website=[[The Verge]]}}</ref>
+
+<ref name="64Bit">{{Cite web |last=Conway |first=Adam |date=October 13, 2022 |title=The Google Pixel 7 and Pixel 7 Pro are the first Android phones to only support 64-bit apps |url=https://www.xda-developers.com/google-pixel-7-64-bit-only-apps/ |url-status=live |archive-url=https://web.archive.org/web/20221013191159/https://www.xda-developers.com/google-pixel-7-64-bit-only-apps/ |archive-date=October 13, 2022 |access-date=October 15, 2022 |website=[[XDA Developers]]}}</ref>
+
+<ref name="10BitHDR">{{Cite web |last=Conway |first=Adam |date=October 6, 2022 |title=Snapchat and TikTok will support 10-bit HDR video on Pixel 7 series |url=https://www.xda-developers.com/snapchat-tiktok-10-bit-hdr-pixel-7/ |url-status=live |archive-url=https://web.archive.org/web/20221007054902/https://www.xda-developers.com/snapchat-tiktok-10-bit-hdr-pixel-7/ |archive-date=October 7, 2022 |access-date=October 7, 2022 |website=[[XDA Developers]]}}</ref>
+
+<!-- MARKETING -->
+
+<ref name="PotatoChips">{{Cite web |last=Savov |first=Vlad |date=September 14, 2022 |title=Google Turns to Potato Chips to Promote Pixel 7 Phones in Japan |url=https://www.bloomberg.com/news/articles/2022-09-14/google-turns-to-potato-chips-to-promote-pixel-7-phones-in-japan |url-access=limited |url-status=live |archive-url=https://archive.today/20220914033846/https://www.bloomberg.com/news/articles/2022-09-14/google-turns-to-potato-chips-to-promote-pixel-7-phones-in-japan |archive-date=September 14, 2022 |access-date=October 6, 2022 |publisher=[[Bloomberg News]]}}</ref>
+
+<ref name="NBA">{{Cite magazine |last=Blount |first=Leslie |date=October 27, 2022 |title=Google Pixel's NBA Campaign Sees All-Stars in the Pick-Up Game of the Decade |url=https://www.adweek.com/creativity/google-pixels-nba-campaign-sees-all-stars-in-the-pick-up-game-of-the-decade/ |url-status=live |archive-url=https://web.archive.org/web/20221027210121/https://www.adweek.com/creativity/google-pixels-nba-campaign-sees-all-stars-in-the-pick-up-game-of-the-decade/ |archive-date=October 27, 2022 |access-date=November 4, 2022 |magazine=[[Adweek]]}}</ref>
+
+<ref name="SBFastCo">{{Cite magazine |last=Beer |first=Jeff |date=February 8, 2023 |title=Google Pixel 7 makes ex-boyfriends and photobombs vanish like magic in a new Super Bowl spot |url=https://www.fastcompany.com/90847188/google-pixel-7-super-bowl-commercial-doja-cat-magic |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20230209002243/https://www.fastcompany.com/90847188/google-pixel-7-super-bowl-commercial-doja-cat-magic |archive-date=February 9, 2023 |access-date=February 12, 2023 |magazine=[[Fast Company]]}}</ref>
+
+<ref name="SBAdweek">{{Cite web |last=Lepitak |first=Stephen |date=February 3, 2023 |title=Amy Schumer, Doja Cat and Giannis Antetokounmpo Need Some Photo Help in Google's Super Bowl Ad |url=https://www.adweek.com/brand-marketing/amy-schumer-doja-cat-giannis-antetokounmpo-google-super-bowl-ad/ |url-status=live |archive-url=https://web.archive.org/web/20230203202618/https://www.adweek.com/brand-marketing/amy-schumer-doja-cat-giannis-antetokounmpo-google-super-bowl-ad/ |archive-date=February 3, 2023 |access-date=February 14, 2023 |website=[[Adweek]]}}</ref>
+
+<ref name="SBAdAge">{{Cite web |last=Sloane |first=Garett |date=February 8, 2023 |title=Google's Super Bowl Commercial Shows How Its Phone Fixes the Funniest Photo Mishaps |url=https://adage.com/article/special-report-super-bowl/googles-super-bowl-commercial-pixel-fixes-funny-photo-mishaps/2469871 |url-access=subscription |url-status=live |archive-url=https://web.archive.org/web/20230208163544/https://adage.com/article/special-report-super-bowl/googles-super-bowl-commercial-pixel-fixes-funny-photo-mishaps/2469871 |archive-date=February 8, 2023 |access-date=February 28, 2023 |website=[[Ad Age]]}}</ref>
+
+<ref name="SBBillboard">{{Cite magazine |last=Bowenbank |first=Starr |date=February 12, 2023 |title=Doja Cat Pops Up In Google Pixel's 2023 Super Bowl Commercial: Watch |url=https://www.billboard.com/music/music-news/doja-cat-google-pixel-2023-super-bowl-commerical-watch-1235252608/ |url-status=live |archive-url=https://web.archive.org/web/20230213065552/https://www.billboard.com/music/music-news/doja-cat-google-pixel-2023-super-bowl-commerical-watch-1235252608/ |archive-date=February 13, 2023 |access-date=February 14, 2023 |magazine=[[Billboard (magazine)|Billboard]]}}</ref>
+
+<ref name="SBCBSNews">{{Cite web |last=Picchi |first=Aimee |date=February 13, 2023 |title=Super Bowl 2023 commercials: Here are the winners and losers |url=https://www.cbsnews.com/news/super-bowl-2023-commercials-best-and-worst/ |url-status=live |archive-url=https://web.archive.org/web/20230213163057/https://www.cbsnews.com/news/super-bowl-2023-commercials-best-and-worst/ |archive-date=February 13, 2023 |access-date=February 28, 2023 |publisher=[[CBS News]]}}</ref>
+
+<ref name="SBPeople">{{Cite magazine |last1=Gibson |first1=Kelsie |last2=Schonfeld |first2=Alexandra |date=February 13, 2023 |title=The Best Super Bowl 2023 Commercials and Ads |url=https://people.com/tv/super-bowl-2023-commercials/ |url-status=live |archive-url=https://web.archive.org/web/20230213222923/https://people.com/tv/super-bowl-2023-commercials/ |archive-date=February 13, 2023 |access-date=February 28, 2023 |magazine=[[People (magazine)|People]]}}</ref>
+
+<ref name="SBVogue">{{Cite magazine |last=Delgado |first=Sara |date=February 13, 2023 |title=Best Super Bowl Commercials 2023: See Them All Here |url=https://www.teenvogue.com/story/best-super-bowl-commercials-2023-see-them-all-here |url-status=live |archive-url=https://web.archive.org/web/20230214121819/https://www.teenvogue.com/story/best-super-bowl-commercials-2023-see-them-all-here |archive-date=February 14, 2023 |access-date=February 28, 2023 |magazine=[[Teen Vogue]]}}</ref>
+
+<ref name="SBCBSSports">{{Cite web |last=Nivison |first=Austin |date=February 13, 2023 |title=2023 Super Bowl commercials ranked: The top five ads from Chiefs vs. Eagles in Super Bowl 57 |url=https://www.cbssports.com/nfl/news/2023-super-bowl-commercials-ranked-the-top-five-ads-from-chiefs-vs-eagles-in-super-bowl-57/ |url-status=live |archive-url=https://web.archive.org/web/20230214024146/https://www.cbssports.com/nfl/news/2023-super-bowl-commercials-ranked-the-top-five-ads-from-chiefs-vs-eagles-in-super-bowl-57/ |archive-date=February 14, 2023 |access-date=February 28, 2023 |work=[[CBS Sports]]}}</ref>
+
+<ref name="CBSTomsGuide">{{Cite web |last=Michaels |first=Philip |date=February 13, 2023 |title=Google Pixel 7 had the best Super Bowl ad — here's why |url=https://www.tomsguide.com/opinion/google-pixel-7-had-the-best-super-bowl-ad-heres-why |url-status=live |archive-url=https://web.archive.org/web/20230213202704/https://www.tomsguide.com/opinion/google-pixel-7-had-the-best-super-bowl-ad-heres-why |archive-date=February 13, 2023 |access-date=February 28, 2023 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="SBVariety">{{Cite magazine |last=Spangler |first=Todd |date=February 13, 2023 |title=Super Bowl Ads: Most-Viewed Spots on YouTube |url=https://variety.com/2023/digital/news/super-bowl-ads-youtube-most-viewed-1235521069/ |url-status=live |archive-url=https://web.archive.org/web/20230213151556/https://variety.com/2023/digital/news/super-bowl-ads-youtube-most-viewed-1235521069/ |archive-date=February 13, 2023 |access-date=February 28, 2023 |magazine=[[Variety (magazine)|Variety]]}}</ref>
+
+<ref name="SBUSAToday">{{Cite news |date=February 13, 2023 |title=Complete results, 1 through 51, from USA TODAY Ad Meter's Super Bowl commercials |url=https://www.usatoday.com/story/sports/Ad-Meter/2023/02/13/best-2023-super-bowl-commercials-voted-usa-today-ad-meter/11247208002/ |url-status=live |archive-url=https://web.archive.org/web/20230213160417/https://www.usatoday.com/story/sports/Ad-Meter/2023/02/13/best-2023-super-bowl-commercials-voted-usa-today-ad-meter/11247208002/ |archive-date=February 13, 2023 |access-date=February 28, 2023 |newspaper=[[USA Today]]}}</ref>
+
+<ref name="BestPhonesForever">{{Cite web |last=Weatherbed |first=Jess |date=June 22, 2023 |title=iPhone is dumb and besotted with Pixel in Google's latest ad campaign |url=https://www.theverge.com/2023/6/22/23769713/google-pixel-ad-apple-iphone-best-phones-forever |url-status=live |archive-url=https://web.archive.org/web/20230622183012/https://www.theverge.com/2023/6/22/23769713/google-pixel-ad-apple-iphone-best-phones-forever |archive-date=June 22, 2023 |access-date=June 22, 2023 |website=[[The Verge]]}}</ref>
+
+<!-- CRITICAL RESPONSE -->
+
+<ref name="VergePreview">{{Cite web |last=Hollister |first=Sean |date=May 12, 2022 |title=The Pixel's camera bar is here to stay, and that's a good thing |url=https://www.theverge.com/23067931/google-pixel-7-6-a-pro-design-camera-bar-brand |url-status=live |archive-url=https://web.archive.org/web/20220512142024/https://www.theverge.com/23067931/google-pixel-7-6-a-pro-design-camera-bar-brand |archive-date=May 12, 2022 |access-date=May 15, 2022 |website=[[The Verge]]}}</ref>
+
+<ref name="WiredReview">{{Cite magazine |last=Chokkattu |first=Julian |date=October 13, 2022 |title=Review: Google Pixel 7 and Pixel 7 Pro |url=https://www.wired.com/review/google-pixel-7-pixel-7-pro/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20221012170535/https://www.wired.com/review/google-pixel-7-pixel-7-pro/ |archive-date=October 12, 2022 |access-date=January 4, 2023 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+<ref name="CNNReview">{{Cite web |last=Buondonno |first=Max |date=October 12, 2022 |title=The Google Pixel 7 and 7 Pro are 2 of the best phones you can get for the money |url=https://www.cnn.com/cnn-underscored/reviews/google-pixel-7-and-7-pro |url-status=live |archive-url=https://web.archive.org/web/20221018205705/https://www.cnn.com/cnn-underscored/reviews/google-pixel-7-and-7-pro |archive-date=October 18, 2022 |access-date=January 4, 2023 |publisher=[[CNN Underscored]]}}</ref>
+
+<ref name="PCMagReview">{{Cite magazine |last=LeClair |first=Dave |date=October 12, 2022 |title=Google Pixel 7 Review |url=https://www.pcmag.com/reviews/google-pixel-7 |url-status=live |archive-url=https://web.archive.org/web/20221012185248/https://www.pcmag.com/reviews/google-pixel-7 |archive-date=October 12, 2022 |access-date=January 4, 2023 |magazine=[[PCMag]]}}</ref>
+
+<ref name="PCMagReview2">{{Cite magazine |last=LeClair |first=Dave |date=October 12, 2022 |title=Google Pixel 7 Pro Review |url=https://www.pcmag.com/reviews/google-pixel-7-pro |url-status=live |archive-url=https://web.archive.org/web/20221012172656/https://www.pcmag.com/reviews/google-pixel-7-pro |archive-date=October 12, 2022 |access-date=January 4, 2023 |magazine=[[PCMag]]}}</ref>
+
+<ref name="GizmodoReview">{{Cite web |last=Ion |first=Florence |date=October 12, 2022 |title=Google's Pixel 7 Still Has the Best Smartphone Camera |url=https://gizmodo.com/google-pixel-7-pro-release-date-price-review-iphone-14-1849646035 |url-status=live |archive-url=https://web.archive.org/web/20221012170201/https://gizmodo.com/google-pixel-7-pro-release-date-price-review-iphone-14-1849646035 |archive-date=October 12, 2022 |access-date=January 10, 2023 |website=[[Gizmodo]]}}</ref>
+
+<ref name="MKBHDReview">{{Cite AV media |last=Brownlee |first=Marques |author-link=Marques Brownlee |date=October 12, 2022 |title=Google Pixel 7/Pro Review: Hard Problems? Software Answers! |url=https://www.youtube.com/watch?v=NE5H5intsck |url-status=live |archive-url=https://web.archive.org/web/20221012170151/https://www.youtube.com/watch?v=NE5H5intsck |archive-date=October 12, 2022 |access-date=January 10, 2022 |via=[[YouTube]]}}</ref>
+
+<ref name="IGNReview">{{Cite web |last=Knapp |first=Mark |date=October 12, 2022 |title=Google Pixel 7 Review |url=https://www.ign.com/articles/google-pixel-7-review |url-status=live |archive-url=https://web.archive.org/web/20221012222809/https://www.ign.com/articles/google-pixel-7-review |archive-date=October 12, 2022 |access-date=January 4, 2023 |website=[[IGN]]}}</ref>
+
+<ref name="IGNReview2">{{Cite web |last=Lee |first=Kevin |date=October 12, 2022 |title=Google Pixel 7 Pro Review |url=https://www.ign.com/articles/google-pixel-7-pro-review |url-status=live |archive-url=https://web.archive.org/web/20221012170227/https://www.ign.com/articles/google-pixel-7-pro-review |archive-date=October 12, 2022 |access-date=January 4, 2023 |website=[[IGN]]}}</ref>
+
+<ref name="VergeReview">{{Cite web |last=Johnson |first=Alison |date=October 12, 2022 |title=Google Pixel 7 and Pixel 7 Pro review: better and better |url=https://www.theverge.com/23399315/google-pixel-7-pro-review-screen-camera-battery-price |url-status=live |archive-url=https://web.archive.org/web/20221022002240/https://www.theverge.com/23399315/google-pixel-7-pro-review-screen-camera-battery-price |archive-date=October 22, 2022 |access-date=January 4, 2023 |website=[[The Verge]]}}</ref>
+
+<ref name="CNETReview">{{Cite web |last=Eadicicco |first=Lisa |date=October 12, 2022 |title=Pixel 7 Review: Slightly Better Phone, Same $599 Price |url=https://www.cnet.com/tech/mobile/google-pixel-7-review-slightly-better-pixel-599-price/ |url-status=live |archive-url=https://web.archive.org/web/20221013000118/https://www.cnet.com/tech/mobile/google-pixel-7-review-slightly-better-pixel-599-price/ |archive-date=October 13, 2022 |access-date=January 4, 2023 |website=[[CNET]]}}</ref>
+
+<ref name="CNETReview2">{{Cite web |last=Lanxon |first=Andrew |date=October 12, 2022 |title=Pixel 7 Pro Review: Google's Best Flagship Phone Gets Better |url=https://www.cnet.com/tech/mobile/pixel-7-pro-review-googles-best-flagship-phone-gets-better/ |url-status=live |archive-url=https://web.archive.org/web/20221012205033/https://www.cnet.com/tech/mobile/pixel-7-pro-review-googles-best-flagship-phone-gets-better/ |archive-date=October 12, 2022 |access-date=January 4, 2023 |website=[[CNET]]}}</ref>
+
+<ref name="EngadgetReview">{{Cite web |last=Rutherford |first=Sam |date=October 12, 2022 |title=Google Pixel 7 and Pixel 7 Pro review: Still the best bargain in flagship phones |url=https://www.engadget.com/google-pixel-7-and-pixel-7-pro-review-still-the-best-bargain-in-flagship-phones-170031940.html |url-status=deviated |archive-url=https://web.archive.org/web/20221012170419/https://www.engadget.com/google-pixel-7-and-pixel-7-pro-review-still-the-best-bargain-in-flagship-phones-170031940.html |archive-date=October 12, 2022 |access-date=January 4, 2023 |website=[[Engadget]]}}</ref>
+
+<ref name="MashableReview">{{Cite web |last=Perry |first=Alex |date=October 12, 2022 |title=Pixel 7 and 7 Pro review: Google weaves its camera magic again |url=https://mashable.com/review/google-pixel-7-pro-review |url-status=live |archive-url=https://web.archive.org/web/20221012170250/https://mashable.com/review/google-pixel-7-pro-review |archive-date=October 12, 2022 |access-date=January 5, 2023 |website=[[Mashable]]}}</ref>
+
+<ref name="TechRadarReview">{{Cite web |last=Walker-Todd |first=Alex |date=October 12, 2022 |title=Google Pixel 7 review |url=https://www.techradar.com/reviews/google-pixel-7 |url-status=live |archive-url=https://web.archive.org/web/20221012175119/https://www.techradar.com/reviews/google-pixel-7 |archive-date=October 12, 2022 |access-date=January 10, 2023 |website=[[TechRadar]]}}</ref>
+
+<ref name="TechRadarReview2">{{Cite web |last=Berne |first=Philip |date=October 12, 2022 |title=Google Pixel 7 Pro review |url=https://www.techradar.com/reviews/google-pixel-7-pro |url-status=live |archive-url=https://web.archive.org/web/20221012103644/https://www.techradar.com/reviews/google-pixel-7-pro |archive-date=October 12, 2022 |access-date=January 10, 2023 |website=[[TechRadar]]}}</ref>
+
+<!-- COMMERCIAL RECEPTION -->
+
+<ref name="Q42022">{{Cite web |last=Thomas |first=Dallas |date=February 3, 2023 |title=Surprisingly strong Pixel sales have Google prioritizing hardware in 2023 |url=https://www.androidpolice.com/alphabet-google-q4-2022-earnings/ |url-status=live |archive-url=https://web.archive.org/web/20230203201303/https://www.androidpolice.com/alphabet-google-q4-2022-earnings/ |archive-date=February 3, 2023 |access-date=March 18, 2023 |website=Android Police}}</ref>
+
+<ref name="CarrierNumbers">{{Cite web |last=Sattelberg |first=Will |date=January 4, 2023 |title=Carriers love the Google Pixel 7, and so do their subscribers |url=https://www.androidpolice.com/carriers-google-pixel-7-subscriber-sales/ |url-status=live |archive-url=https://web.archive.org/web/20230117055338/https://www.androidpolice.com/carriers-google-pixel-7-subscriber-sales/ |archive-date=January 17, 2023 |access-date=March 18, 2023 |website=Android Police}}</ref>
+
+<ref name="YoY">{{Cite web |last=Schoon |first=Ben |date=July 7, 2023 |title=Google Pixel sales continue to rise, with Japan now being the biggest market
+ |url=https://9to5google.com/2023/07/07/google-pixel-sales-2023-japan/ |url-status=live |archive-url=https://web.archive.org/web/20230707230644/https://9to5google.com/2023/07/07/google-pixel-sales-2023-japan/ |archive-date=July 7, 2023 |access-date=July 11, 2023 |website=[[9to5Google]]}}</ref>
+
+<ref name="10Million">{{Cite web |last=Schoon |first=Ben |date=October 7, 2023 |title=Google has shipped almost 40 million Pixel phones since 2016, 10 million last year |url=https://9to5google.com/2023/10/07/google-pixel-40-million-shipments-total/ |url-status=live |archive-url=https://web.archive.org/web/20231007152545/https://9to5google.com/2023/10/07/google-pixel-40-million-shipments-total/ |archive-date=October 7, 2023 |access-date=October 16, 2023 |website=[[9to5Google]]}}</ref>
+
+<!-- FUTURE -->
+
+<ref name="Pixel8">{{Cite web |last=Roth |first=Emma |date=September 7, 2023 |title=Google teaser previews Pixel Watch 2 and both Pixel 8 phones |url=https://www.theverge.com/2023/9/7/23863192/google-pixel-8-pro-watch-2 |url-status=live |archive-url=https://web.archive.org/web/20230907173008/https://www.theverge.com/2023/9/7/23863192/google-pixel-8-pro-watch-2 |archive-date=September 7, 2023 |access-date=September 7, 2023 |website=[[The Verge]]}}</ref>
+</references>
+
+== Further reading ==
+{{refbegin}}
+* {{Cite web |last=Shankland |first=Stephen |date=October 6, 2022 |title=Pixel 7 Pro AI-Powered Cameras Could Make You Rethink That iPhone |url=https://www.cnet.com/tech/mobile/pixel-7-pro-ai-powered-cameras-could-make-you-rethink-that-iphone/ |url-status=live |archive-url=https://web.archive.org/web/20221007191148/https://www.cnet.com/tech/mobile/pixel-7-pro-ai-powered-cameras-could-make-you-rethink-that-iphone/ |archive-date=October 7, 2022 |access-date=October 7, 2022 |website=[[CNET]]}}
+{{refend}}
+
+== External links ==
+* [https://web.archive.org/web/20221013232058/https://store.google.com/product/pixel_7?hl=en-US Pixel 7] (archived)
+* [https://web.archive.org/web/20221013140015/https://store.google.com/product/pixel_7_pro?hl=en-US Pixel 7 Pro] (archived)
+* [https://web.archive.org/web/20221006235630/https://store.google.com/magazine/events?hl=en-US Made by Google 2022] (archived)
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Foxconn]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2022]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

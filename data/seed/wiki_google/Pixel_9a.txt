@@ -1,0 +1,87 @@
+{{Short description|2025 Android smartphone by Google}}
+{{Infobox mobile phone
+| name = Pixel 9a
+| image = Google Pixel 9a (Peony) front.svg
+| caption = The front side of the Pixel 9a, in the Peony color
+| developer = [[Google]]
+| colors = Iris, Peony, Porcelain, Obsidian
+| series = [[Google Pixel|Pixel]]
+| released = {{Start date and age|2025|04|10}}
+| discontinued = {{End date|2026|03|05}}
+| predecessor = [[Pixel 8a]]
+| successor = [[Pixel 10a]]
+| related = [[Pixel 9|Pixel 9, 9 Pro, 9 Pro XL]]; [[Pixel 9 Pro Fold]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{ubl|{{abbr|H|Height}}:&nbsp;{{convert|154.7|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|73.3|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|8.9|mm|in|1|abbr=on|order=flip}}}}
+| weight = {{convert|185.9|g|oz|abbr=on|order=flip}}
+| os = '''Original:''' [[Android 15]] <br/> '''Current:''' [[Android 17]]
+| soc = [[Google Tensor G4]]
+| modem = [[Exynos]] 5300t
+| memory = 8 GB [[LPDDR5X]]
+| storage = 128 or 256&nbsp;GB [[Universal Flash Storage|UFS]] 3.1
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 5100 [[ampere hour|mAh]]
+| charging = Fast charging up to 23W<br />7.5W [[Qi (standard)|Qi]] wireless charging
+| display = {{ubl|{{convert|6.3|in|mm|1|abbr=on}} [[1080p]] [[FHD+]] [[OLED]]  |{{resx|1080|2424}} px resolution, 20:9 [[Display aspect ratio|aspect ratio]] (~422.2 ppi density)  |[[High-dynamic-range|HDR]], 60-120{{nbsp}}Hz [[refresh rate]], [[Gorilla Glass|Corning Gorilla Glass 3]] }}
+| rear_camera = {{ubl
+ |48 [[Megapixel|MP]], {{f/}}1.7, 82° (wide), 1/2", 0.8&nbsp;μm, Quad-PD Dual Pixel CLAF, [[Optical Image Stabilization|OIS]]
+ |13 [[Megapixel|MP]], {{f/}}2.2, 120˚ (ultrawide), 1.12&nbsp;μm, [[Electronic image stabilization|EIS]]
+ |Pixel Shift, Auto-HDR, panorama
+ |4K@30/60fps, 1080p@30/60/120fps; gyro-EIS, OIS
+}}
+| front_camera = {{ubl
+ |13 [[Megapixel|MP]], {{f/}}2.2, 96.1° (ultrawide), 1.12&nbsp;μm
+ |Auto-HDR, panorama
+ |4K@30fps, 1080p@30fps
+}}
+| water_resistance = [[IP code|IP68]]
+| website = {{ubl|{{URL|https://store.google.com/product/pixel_9a|Pixel 9a}} }}
+| references = <ref>{{cite web |url= https://store.google.com/sg/product/pixel_9a_specs|title= Google Pixel 9a - Tech Specs|last= |first= |date= 19 March 2025|website= Google Store|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://support.google.com/pixelphone/answer/7158570|title= Pixel phone hardware tech specs|last= |first= |date= 19 March 2025|website= Google Support|publisher= |access-date= |quote=}}</ref>
+}}
+
+The '''Pixel 9a''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by [[Google]] as part of its [[Google Pixel]] product line. It serves as a mid-range variant within the [[Pixel 9]] series. The device has similar features and functionality with the rest of the Pixel 9 family, with the main focus on its improved durability, photography features, long battery life, AI-powered tools, and [[Google Gemini|Gemini]] assistant integration.
+
+It is the first A-series Pixel phone to have an [[IP code|IP68]] dust and water resistance rating, and has the largest battery of a Pixel handset, at 5100 [[mAh]].<ref>{{Cite web |title=Explore Pixel 9a Phone Specifications - Google Store |url=https://store.google.com/product/pixel_9a_specs?hl=en-US |access-date=2025-03-20 |website=store.google.com}}</ref> The battery has received criticism for being glued to the hardware, which prevents it from being replaced or recycled, opposing current industry practices.<ref>{{cite news |last1=Sharma |first1=Adamya |title=JerryRigEverything raises big red flags after Pixel 9a teardown: 'Don't buy it' |url=https://www.androidauthority.com/google-pixel-9a-teardown-3557467/ |access-date=7 June 2025 |publisher=Android Authority |date=May 14, 2025}}</ref> It is priced $499, the same as its predecessor.<ref>{{Cite web |last=Brown |first=Arthur |date=2025-03-28 |title=Google Finally Reveals Pixel 9a Launch Dates After Mysterious Delay |url=https://www.androidheadlines.com/2025/03/official-pixel-9a-launch-date.html |access-date=2025-04-21 |website=Android Headlines |language=en-US}}</ref>
+
+== History ==
+The Pixel 9a was announced on March 19, 2025, through a Google blog post.<ref>{{Cite web |date=2025-03-19 |title=Pixel 9a: The latest A-series phone with Google AI smarts at an unbeatable value |url=https://blog.google/products/pixel/pixel-9a-the-latest-a-series-phone-with-google-ai-smarts-at-an-unbeatable-value/ |access-date=2025-03-20 |website=Google |language=en-us}}</ref> It follows the same shift in the sequential rollout as the rest of the Pixel 9 series by releasing around two months earlier compared to the previous generations. Typically, previous A-series Pixels would be announced in May, around or during the [[Google I/O]] Event around the same time.
+
+On the same day the Pixel 9a was announced, Google spotted a potential "component quality issue" with a few number of the devices, and cancelled pre-orders and delayed the phone's launch until April 2025.<ref>{{Cite web |last=Welch |first=Chris |date=2025-03-19 |title=Google briefly delays Pixel 9A release to investigate "component quality issue" |url=https://www.theverge.com/news/632509/google-pixel-9a-quality-issue-delay |access-date=2025-03-20 |website=The Verge |language=en-US}}</ref> It was originally slated to be released on March 26, 2025.<ref>{{Cite web |last=Schoon |first=Ben |date=2025-03-19 |title=Pixel 9a release was delayed to April due to 'component quality issue' |url=https://9to5google.com/2025/03/19/google-pixel-9a-delay-quality-issue/ |access-date=2025-03-20 |website=9to5Google |language=en-US}}</ref> A new release date of April 10th was later announced, after the issue was resolved.<ref>{{Cite web |last=Roth |first=Emma |date=2025-03-28 |title=Google's Pixel 9A will launch on April 10th |url=https://www.theverge.com/news/638348/google-pixel-9a-april-10-launch-date |access-date=2025-03-31 |website=The Verge |language=en-US}}</ref> On the same month, [[GrapheneOS]] launched an experimental release for Pixel 9a.<ref>{{Cite web |date=2025-04-15 |title=Graphene OS launches experimental release for the Pixel 9a |url=https://discuss.privacyguides.net/t/graphene-os-launches-experimental-release-for-the-pixel-9a/26733 |access-date=2026-07-06 |website=Privacy Guides Community |language=en}}</ref>
+
+== Design ==
+
+The design of the Pixel 9a shares similarities with the rest of the [[Pixel 9]] family, the notable exception being the rear cameras with smaller sensors that are now nearly flush with the body, as opposed to a camera cutout found on the other models in the family. Compared to its predecessor, the [[Pixel 8a]], the body of the device has been squared up with flat rails and rounded edges, matching the rest of the Pixel 9 series. It is also the first Pixel phone since the [[Pixel 5a]] to not feature the customary visor or cutout that spans horizontally across the back, top-half of the device, which houses rear cameras and other sensors.
+
+The Pixel 9a comes in four colors, Iris, Peony, Porcelain, and Obsidian.
+
+{{Screen reader-only|Color options for the Pixel 9a series}}<div class="overflowbugx" style="overflow:auto; width:auto">
+<!-- Hex codes pulled from Google Store website -->{| class="wikitable" style="text-align: center; width:40em; height:18em;"
+! colspan="4" |Pixel 9a
+|-
+| [[File:Google Pixel 9a (Iris) rear.svg|72px|frameless|alt=Diagram of a Pixel 9a smartphone in light purple.]]
+| [[File:Google Pixel 9a (Peony) rear.svg|72px|frameless|alt=Diagram of a Pixel 9a smartphone in pink.]]
+| [[File:Google Pixel 9a (Porcelain) rear.svg|72px|frameless|alt=Diagram of a Pixel 9a smartphone in white.]]
+| [[File:Google Pixel 9a (Obsidian) rear.svg|72px|frameless|alt=Diagram of a Pixel 9a smartphone in black.]]
+|-
+| {{Color icon|#B3BCDF|}} Iris
+| {{Color icon|#FF9CA9|}} Peony
+| {{Color icon|#EEE9E8|}} Porcelain
+| {{Color icon|#343434|}} Obsidian
+|}</div>
+
+== References ==
+{{reflist}}
+
+== External links ==
+{{Commons category|Google Pixel 9a}}
+* {{official website|https://store.google.com/product/pixel_9a}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2025]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

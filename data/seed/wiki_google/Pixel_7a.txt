@@ -1,0 +1,161 @@
+{{Short description|2023 Android smartphone developed by Google}}
+{{Infobox mobile phone
+| name = Pixel 7a
+| codename = Lynx
+| logo = <!-- file name only, i.e. example.png -->
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Pixel 7a (2023).svg
+| image_size = 200px
+| alt = 
+| caption = Front side of the Pixel 7a
+| brand = [[Google]]
+| manufacturer = [[Foxconn]]
+| series = [[Google Pixel|Pixel]]
+| model_number = GWKK3, GHL1X, G0DZQ, G82U8
+| networks = {{flatlist|
+* [[GSM]]/[[EDGE (telecommunication)|EDGE]]
+* [[UMTS]]/[[HSPA+]], [[Evolution-Data Optimized|CDMA EVDO Rev A]], [[WCDMA]]
+* [[LTE (telecommunication)|LTE]], [[LTE Advanced]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{Start date and age|2023|05|10}}
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = {{End date|2024|05|07}}
+| units_sold = <10 million
+| units_shipped = 
+| predecessor = [[Pixel 6a]]
+| successor = [[Pixel 8a]]
+| related = [[Pixel 7|Pixel 7 & 7 Pro]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| colors = {{plainlist|
+* {{Color sample|#565656}} Charcoal
+* {{Color sample|#ededed}} Snow
+* {{Color sample|#dceffb}} Sea
+* {{Color sample|#fd7661}} Coral
+}}
+| dimensions = {{convert|152|mm|in|abbr=on}} H <br /> {{convert|72.9|mm|in|abbr=on}} W <br /> {{convert|9|mm|in|abbr=on}} D
+| weight = {{convert|193.5|g|oz|abbr=on}}
+| os = {{ubl
+ |'''Original:''' [[Android 13]]
+ |'''Current:''' [[Android 17]]
+}}
+| soc = [[Google Tensor G2]]
+| cpu = Octa-core (2x2.85 GHz Cortex-X1 & 2x2.35 GHz Cortex-A78 & 4x1.80 GHz Cortex-A55)
+| gpu = Mali-G710 MP7
+| modem = [[Samsung Exynos]] 5300
+| memory = 8{{Nbsp}}GB [[Random Access Memory|RAM]]
+| storage = 128{{Nbsp}}GB [[UFS 3.1]]
+| memory_card = None
+| sim = Nano-SIM and [[eSIM]]
+| battery = Li-Po 4385 mAh Non-removable
+| charging = Fast charging up to 30W {{nbsp}}W PD 3.0<br>Wireless charging<br>7.5{{nbsp}}W (with [[Google Pixel#Pixel Stand|Pixel Stand]])<br>5{{nbsp}}W
+| input = {{flatlist|
+* [[Multi-touch]] [[Touchscreen|screen]]
+* [[Fingerprint scanner]] (under display, optical)
+* [[Accelerometer]]
+* [[Gyroscope]]
+* [[Proximity sensor]]
+* [[Compass]]
+}}
+| display = {{ubl|{{convert|6.1|in|mm|1|abbr=on}} [[1080p]] [[FHD+]] [[OLED]]
+ |{{resx|2400|1080}} px resolution, 20:9 [[Display aspect ratio|aspect ratio]] (~431 ppi density)
+ |[[High-dynamic-range|HDR]], 90{{nbsp}}Hz [[refresh rate]], [[Gorilla Glass|Corning Gorilla Glass 3]]
+ |[[Always on Display|Always on]]
+}}
+| rear_camera = {{ubl
+ |64 [[Megapixel|MP]], {{f/}}1.9, 26mm (wide), 1/1.73", 0.8&nbsp;μm, dual pixel PDAF, OIS
+ |13 [[Megapixel|MP]], {{f/}}2.2, 120˚ (ultrawide), 1.12&nbsp;μm
+ |Dual-LED flash, Pixel Shift, Auto-HDR, panorama
+ |4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS
+}}
+| front_camera = {{ubl
+ |13 [[Megapixel|MP]], {{f/}}2.2, 20mm (ultrawide), 1.12&nbsp;μm
+ |Auto-HDR, panorama
+ |4K@30fps, 1080p@30/60fps
+}}
+| sound = Stereo speakers, no audio jack
+| connectivity = {{flatlist|
+* [[Wi-Fi 6E]] + HE80 + [[MIMO]]
+* [[Bluetooth 5.3]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]] / [[Quasi-Zenith Satellite System|QZSS]])
+* [[USB-C]]: [[USB 10Gbps]]
+}}
+| water_resistance = [[IP code|IP67]], up to {{convert|1|m|ft|abbr=on}} for 30 minutes
+| other = 
+| sar = 
+| hac = M3/T4 HAC rating
+| website = {{URL|https://store.google.com/product/pixel_7a}}
+| references = <ref>{{Cite web|url=https://store.google.com/us/product/pixel_7a_specs?hl=en-US|title=Pixel 7a - Technical Specifications|website= Google Store|date=10 May 2023}}</ref><ref>{{Cite web |title=Pixel phone hardware tech specs|url=https://support.google.com/pixelphone/answer/7158570|access-date=|website=Google Support}}</ref>
+}}
+The '''Pixel 7a''' is an [[Android (operating system)|Android]]-based [[smartphone]] designed, developed, and marketed by [[Google]] as part of its [[Google Pixel]] product line. It serves as a smaller variant of the [[Pixel 7]] and [[Pixel 7 Pro]].<ref>{{cite web |url= https://www.techadvisor.com/article/1366307/google-pixel-7a.html|title= Google Pixel 7a: Everything you need to know|last= Preston|first= Dominic|date= 10 May 2023|website= TechAdvisor|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.phonearena.com/google-pixel-7a-release-date-price-features-news|title= Pixel 7a release date, price, features, and news|last= Serbezov|first= Stanislav|date= 10 May 2023|website= PhoneArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.tomsguide.com/news/google-pixel-7a|title= Google Pixel 7a unveiled — release date, price, specs and all the upgrades|last= Priday|first= Richard|date= 10 May 2023|website= Tom’s Guide|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.androidauthority.com/when-will-pixel-7a-come-out-3297782/|title= Google Pixel 7a release date: Everything you need to know|last= Horne|first= Matt|date= 10 May 2023|website= Android Authority|publisher= |access-date= |quote=}}</ref> It was announced at the annual [[Google I/O]] keynote in May 2023<ref>{{Cite news |last=Chen |first=Brian X. |date=10 May 2023 |title=Pixel 7A Review: We're Running Out of Reasons to Splurge on a 'Pro' Phone |url=https://www.nytimes.com/2023/05/10/technology/personaltech/pixel-7a-review-were-running-out-of-reasons-to-splurge-on-a-pro-phone.html |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20230510190353/https://www.nytimes.com/2023/05/10/technology/personaltech/pixel-7a-review.html |archive-date=10 May 2023 |access-date=10 May 2023 |newspaper=[[The New York Times]] |issn=0362-4331}}</ref><ref>{{cite web |url= https://www.gsmarena.com/google_unveils_pixel_7a_with_tensor_g2_90hz_display_and_64mp_camera-news-58506.php|title= Google unveils Pixel 7a with Tensor G2, 90Hz display and 64MP camera|last= |first= |date= 10 May 2023|website= GSMArena|publisher= |access-date= |quote=}}</ref><ref>{{cite web |url= https://www.theverge.com/2023/5/10/23692934/google-pixel-7a-screen-release-date-specs-wireless-charging-price-io|title= Google announces Pixel 7a with 90Hz display and wireless charging|last= Welch|first= Chris|date= 10 May 2023|website= [[The Verge]]|publisher= |access-date= |quote=}}</ref> and succeeded by the [[Pixel 8a]] the following year.<ref>{{Cite web |last=Villas-Boas |first=Antonio |editor-last=Lynch |editor-first=John |date=May 7, 2024 |title=Google reveals the Pixel 8a, an affordable phone with flagship performance and cameras — here's how to order |url=https://www.businessinsider.com/guides/tech/google-pixel-8a-order-release-date-price-features-specs |url-status=live |archive-url=https://web.archive.org/web/20240507163054/https://www.businessinsider.com/guides/tech/google-pixel-8a-order-release-date-price-features-specs |archive-date=May 7, 2024 |access-date=May 14, 2024 |website=[[Business Insider]]}}</ref>
+
+== Specifications ==
+=== Hardware ===
+[[File:Google Pixel 7A.jpg|left|thumb|Pixel 7a in Snow color]]
+The Pixel 7a is built with an [[aluminum]] frame, a plastic back and [[Gorilla Glass]] 3 for the screen. The smartphone has an [[IP code|IP67 water protection]] rating. The design includes a metallic camera bar matching the frame. It has stereo loudspeakers, one located on the bottom edge and the other doubling as the earpiece. A [[USB-C]] port is used for charging and connecting other accessories. The Google Pixel 7a was available in the following colors:
+
+{| class="wikitable"
+! Color
+! Name
+|-
+| class="mw-no-invert" style="background-color: #565656;" |
+| Charcoal
+|-
+| class="mw-no-invert" style="background-color: #ededed;" |
+| Snow
+|-
+| class="mw-no-invert" style="background-color: #dceffb;" |
+| Sea
+|-
+| class="mw-no-invert" style="background-color: #fd7661;" |
+| Coral
+|}
+
+The Pixel 7a uses the [[Google Tensor G2]] [[system on a chip]], with 8 [[Gigabyte|GB]] of [[Random-access memory|RAM]] and 128 GB of non-expandable [[Universal Flash Storage|UFS]] 3.1 [[Read-only memory|internal storage]].
+
+The Pixel 7a has a 4385 mAh battery, which is a slight decrease from the Pixel 6a at 4410 mAh. It is capable of fast charging at up to 18{{nbsp}}W, as well as wireless charging at up to 7.5{{nbsp}}W using the Pixel Stand and up to 5{{nbsp}}W using other [[Qi (standard)|Qi]]-certified chargers.<ref>{{Cite web |date=2023-06-22 |title=Does the Pixel 7a support wireless charging? |url=https://www.androidauthority.com/does-pixel-7a-support-wireless-charging-3319526/ |access-date=2024-09-06 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Hawkins |first=Joshua |date=2023-05-11 |title=Does the Google Pixel 7a have wireless charging? |url=https://www.androidpolice.com/does-the-google-pixel-7a-have-wireless-charging/ |access-date=2024-09-06 |website=Android Police |language=en}}</ref> Adaptive charging can help with battery life on the phone.
+
+The Pixel 7a features a 6.1-inch 1080p [[OLED]] display with HDR support and a 90{{nbsp}}Hz [[refresh rate]]. The display has a 20:9 aspect ratio, and a circular cutout in the upper center for the front-facing camera.
+
+The Pixel 7a includes dual rear-facing cameras. The wide 26&nbsp;mm {{f/}}1.9 lens has a 64-megapixel sensor, while the ultrawide 120° {{f/}}2.2 lens has a 13-megapixel sensor; the front-facing camera uses a 13-megapixel sensor. It is capable of recording 4K video at 30 or 60 fps.
+
+=== Software ===
+The Pixel 7a ships with [[Android 13]] at launch, which is upgradable to [[Android 16]], based on the [[Android Open Source Project]]. It is expected to receive 5 years of major OS upgrades and security updates.<ref>{{Cite web|url=https://support.google.com/pixelphone/answer/4457705#zippy=%2Cpixel-phones%2Cpixel-later-including-fold|title=Learn when you'll get Android updates on Google Pixel phones & Nexus devices|website=Pixel Phone Help|publisher=Google Inc.|access-date=20 September 2023}}</ref>
+
+In March 2024, the Pixel 7a, along with the Pixel 6, Pixel 6 Pro, and Pixel 6a, received the Circle to Search feature which allows user to search for circled items.<ref>{{Cite web |last=Vlad |title=Google's Circle to Search is rolling out to the Pixel 6 series and Pixel 7a |url=https://www.gsmarena.com/googles_circle_to_search_is_rolling_out_to_the_pixel_6_series_and_pixel_7a-news-62197.php |access-date=2024-09-07 |website=GSMArena.com |language=en-US}}</ref>
+
+== Battery swelling and Extended Repair Program ==
+Battery defects caused many Pixel 7a units to swell, discharge unusually quickly, or produce odd odors<ref>{{Cite web |title= |url=https://support.google.com/pixelphone/thread/359012641/pixel-7a-metal-fruity-smell-swelling-battery?hl=en}}</ref>. On April 23, 2025, Google officially extended the repair program for qualified units<ref name=":1">{{Cite web |title=Extended Repair Program for Pixel 7a - Pixel Phone Help |url=https://support.google.com/pixelphone/answer/16043453 |archive-url=https://web.archive.org/web/20260828060824/https://support.google.com/pixelphone/answer/16043453 |archive-date=2026-08-28 |access-date=2026-09-22 |website=support.google.com |language=en}}</ref>. All qualified devices were given one battery replacement with no charge, even if the device was past the warranty period.
+
+Only devices purchased in [[Australia]], [[Canada]], [[India]], [[Japan]], [[Malaysia]], [[Singapore]], [[Taiwan]], [[United States]], [[United Kingdom]], [[Switzerland]], and all [[European Economic Area]] countries were considered qualified under the extension.<ref name=":1" />
+
+Replacement batteries were provided to repair centers for walk-in repairs in the [[United States]], [[Canada]], [[United Kingdom]], [[Germany]], [[Japan]], [[Singapore]], [[Australia]], and [[France]]. With the United States and India offering the option to mail-in the device to Google repair centers.<ref name=":1" />
+
+For 7a users with qualified devices that were not located in a location where walk-in repair or mail-in repairs were offered, users were able to receive an appeasement option based on their warranty status. <ref name=":1" />
+
+Out of warranty users located outside walk-in repair or mail-in repair locations were given:<ref name=":1" />
+
+* $200 USD converted to the user's local currency
+* $300 USD converted to the user's local currency as a discount code usable within the Google Store towards their next Pixel device.
+
+In warranty users located outside walk-in repair or mail-in repair locations were given $456 USD converted to the user's local currency.<ref name=":1" />
+
+==References==
+{{reflist}}
+
+== External links ==
+{{Commons category|Google Pixel 7a|Google Pixel 7a}}
+* {{Official website|https://store.google.com/product/pixel_7a}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Discontinued smartphones]]

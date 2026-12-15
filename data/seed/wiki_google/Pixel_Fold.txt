@@ -1,0 +1,246 @@
+{{Short description|2023 foldable smartphone developed by Google}}
+{{Use American English|date=January 2022}}
+{{Use list-defined references|date=March 2023}}
+{{Use mdy dates|date=January 2022}}
+{{Infobox mobile phone
+| codename = Felix
+| name = Pixel Fold
+| image = PixelFold.jpg
+| alt = A black foldable smartphone running Wikipedia and a calculator app
+| caption = An Obsidian Pixel Fold, unfolded,<br />running two apps
+| brand = [[Google]]
+| manufacturer = 
+| slogan = 
+| series = [[Google Pixel|Pixel]]
+| model_number = G9FPL
+| networks = {{flatlist|
+* [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+* [[UMTS]] / [[HSPA+]] / [[HSDPA]]
+* [[LTE (telecommunication)|LTE]]
+* [[5G]] [[sub-6]] / [[mmWave]]
+}}
+| released = {{Start date and age|2023|6|28}}
+| available = {{Collapsible list|framestyle=border:none; |title=June 2023
+|Germany
+|Japan
+|United Kingdom
+|United States
+}}
+| discontinued = August 13, 2024
+| units_sold = 
+| successor = [[Pixel 9 Pro Fold]]
+| related = {{Plainlist|
+* [[Pixel 7]]
+* [[Pixel 7a]]
+}}
+| type = [[Foldable smartphone|Foldable]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{ubl
+ | '''Folded:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|139.7|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|79.5|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|12.1|mm|in|1|abbr=on|order=flip}}}}
+ | '''Unfolded:'''{{ubl|{{abbr|H|Height}}:&nbsp;{{convert|139.7|mm|in|1|abbr=on|order=flip}}|{{abbr|W|Width}}:&nbsp;{{convert|158.7|mm|in|1|abbr=on|order=flip}}|{{abbr|D|Depth}}:&nbsp;{{convert|5.8|mm|in|1|abbr=on|order=flip}}}}
+ }}
+| weight = {{convert|283|g|oz|abbr=on|order=flip}}
+| os = Original: [[Android 13]]<br />
+Current: [[Android 17]]
+| soc = [[Google Tensor G2]]
+| cpu = 
+| gpu = 
+| memory = 12&nbsp;GB [[LPDDR5]]
+| storage = 256 or 512&nbsp;GB [[Universal Flash Storage|UFS]] 3.1
+| sim = [[Nano SIM]] and [[eSIM]]
+| battery = 4821&nbsp;mAh
+| charging = {{ubl|30&nbsp;W fast charging|[[Qi (standard)|Qi]] wireless charging}}
+| input = {{flatlist|
+* [[Accelerometer]]
+* [[Ambient light sensor]]
+* [[Barometer]]
+* [[Fingerprint scanner]]
+* [[Gyroscope]]
+* [[Hall effect]]
+* [[Magnetometer]]
+* [[Proximity sensor]]
+}}
+| display = {{ubl
+ | '''Folded:'''|{{convert|146.7|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[OLED]] at 408&nbsp;[[Pixels per inch|ppi]]|{{resx|2092|1080}}&nbsp;px (17.4:9)|120&nbsp;[[Hertz|Hz]] [[refresh rate]]
+ | '''Unfolded:'''|{{convert|192.3|mm|in|1|abbr=on|order=flip}} [[FHD+]] [[1080p]] [[OLED]] at 380&nbsp;[[Pixels per inch|ppi]]|{{resx|2208|1840}}&nbsp;px (6:5)|120&nbsp;[[Hertz|Hz]] [[refresh rate]]
+ | '''Both:''' HDR
+}}
+| rear_camera = {{ubl|48 MP, {{f/}}1.7, 82˚ [[field of view]] (wide), 0.8&nbsp;μm|10.8 MP, {{f/}}2.2, 121.1˚ field of view (ultrawide), 1.25&nbsp;μm|10.8 MP, {{f/}}3.05, 21.9˚ field of view (telephoto), 1.22&nbsp;μm|[[4K resolution|4K]] video at 30 or 60 [[Frame rate|FPS]]|1080p video at 30 or 60 FPS}}
+| front_camera = {{ubl
+| | '''Folded:'''|9.5 MP, {{f/}}2.2, 84˚ field of view (wide), 1.22&nbsp;μm|4K video at 30 or 60 FPS|1080p video at 30 or 60 FPS
+| '''Unfolded:'''|8 MP, {{f/}}2.0, 84˚ field of view (wide), 1.12&nbsp;μm|1080p video at 30 FPS
+ }}
+| sound = {{ubl|[[Spatial audio]]|[[Stereo speakers]]|3 microphones|Noise suppression}}
+| connectivity = {{flatlist|
+* [[Wi-Fi 6E]] + HE160 + [[MIMO]]
+* [[Bluetooth 5.2]]
+* [[Near-field communication|NFC]]
+* [[Google Cast]]
+* Dual-band [[Satellite navigation|GNSS]] ([[GPS]] / [[GLONASS]] / [[Galileo (satellite navigation)|Galileo]] / [[Quasi-Zenith Satellite System|QZSS]])
+* [[USB-C]] 3.2
+}}
+| other = {{ubl
+ | '''Folded:'''|[[Gorilla Glass]] Victus cover
+ | '''Unfolded:'''|Ultra Thin Glass cover
+ | '''Both:'''|Gorilla Glass Victus back|[[Titan M|Titan M2]] security module|[[Ultra-wideband]] (UWB) chip
+}}
+| water_resistance = [[IPX8]]
+| hac = M3, T4
+| made_in = 
+| website = {{url|https://store.google.com/product/pixel_fold|Pixel Fold}}
+| references = <ref name="Specs" />
+}}
+
+The '''Pixel Fold''' is an [[Android (operating system)|Android]]-powered [[foldable smartphone]] designed, developed, and marketed by [[Google]] as part of the [[Google Pixel]] product line. It was officially announced on May 10, 2023, at the annual [[Google I/O]] keynote, and was released in the United States<!-- Do not add other countries, this is an American product --> on June 28. Reception was mixed, with many critics praising the phone's cameras and overall design but criticizing the price, durability, weight, and inner display.
+
+== History ==
+In May 2019, then-[[Google Pixel|Pixel]] product lead Mario Queiroz revealed that a [[foldable smartphone]] was in early development at [[Google]]'s [[Made by Google|hardware division]]. However, the company had no immediate plans to bring said phone to the market.<ref name="IO2019" /> The company had previously filed a patent for an unknown foldable display in March.<ref name="Patent" /> By August 2020, an [[Android (operating system)|Android]]-powered Pixel foldable was in active development, with the codename "Passport" and a planned launch date of late 2021.<ref name="Passport" /> This had been delayed to 2022 by November 2021, with the device now codenamed "Pipit".<ref name="Pitpit" /> Shortly thereafter, Google abandoned its plans for a Pixel foldable due to increased competition from other smartphone manufacturers,<ref name="Canceled" /> before restarting production by January 2022.<ref name="Restart" /> ''[[9to5Google]]'' reported "Pixel Notepad" as a potential name for the device, with "Pixel Logbook" previously being considered.<ref name="Notepad" /> In September 2022, ''[[The New York Times]]'' reported that Google was "exploring" a foldable phone with a targeted release date of 2023;<ref name="China" /> by then, Google was working on the third iteration of the Pixel foldable, now codenamed "Felix".<ref name="Felix" /> Google designer [[Ivy Ross]] later explained that Google had held off releasing the foldable for so long because they felt prototype models had not been "good enough yet".<ref name="NotGoodEnough" />
+
+[[CNBC]] reported the device's name to be the "Pixel Fold" in April 2023, asserting that it would be similar to [[Samsung Electronics|Samsung]]'s [[Samsung Galaxy Z series|Galaxy Z Fold]] series in terms of specifications and pricing. The phone was reported to be powered by the second-generation [[Google Tensor|Tensor]] [[system-on-a-chip]] and be the most expensive entry in Google's Pixel lineup yet.<ref name="CNBCDetails" /> The device was approved by the [[Federal Communications Commission]] in May, ahead of its imminent launch.<ref name="FCC" /> On May 4, Google confirmed the device's existence on social media, revealing its full design and teasing an announcement at the forthcoming [[Google I/O]] keynote.<ref name="StarWarsDay" /> The company unveiled the Pixel Fold at I/O on May 10 accordingly,<ref name="IO2023" /> with pre-orders available immediately at the online [[Google Store]].<ref name="PreOrders" /> With the Fold's launch, [[Apple Inc.|Apple]] became the only major [[List of mobile phone brands by country|smartphone brand]] without a foldable offering.<ref name="Apple" /> Other [[wireless carriers]] began pre-orders in late June.<ref name="Carriers" /> it became available in four countries on June 28.<ref name="Thinnest" /><ref name="Delay" /> Days after receiving their devices, many buyers reported that their screens had broken.<ref name="BrokenZD" /><ref name="BrokenVerge" />
+
+== Specifications ==
+
+=== Design ===
+The Pixel Fold is available in two colors:<ref name="VergeComparison" />
+
+<div class="overflowbugx" style="overflow:auto; width:auto">
+{| class="wikitable" style="text-align: center; width:70em; height:19em;"
+|+ {{Screen reader-only|Color options for the Pixel Fold}}<!-- Hex codes pulled from Google Store website -->
+!colspan="3" |{{Color icon|#E3DED9|}} Porcelain
+|rowspan=3 style="font-size:70%;" | 
+!colspan="3" |{{Color icon|#353938|}} Obsidian
+|-
+| [[File:Google Pixel Fold front (Porcelain).svg|100px|frameless|alt=Diagram of the front of a Pixel Fold smartphone in white.]]
+| [[File:Google Pixel Fold inside (Porcelain).svg|200px|frameless|alt=Diagram of the interior of a Pixel Fold smartphone in white.]]
+| [[File:Google Pixel Fold back (Porcelain).svg|100px|frameless|alt=Diagram of the back of a Pixel Fold smartphone in white.]]
+| [[File:Google Pixel Fold front (Obsidian).svg|100px|frameless|alt=Diagram of the front of a Pixel Fold smartphone in black.]]
+| [[File:Google Pixel Fold inside (Obsidian).svg|200px|frameless|alt=Diagram of the interior of a Pixel Fold smartphone in black.]]
+| [[File:Google Pixel Fold back (Obsidian).svg|100px|frameless|alt=Diagram of the back of a Pixel Fold smartphone in black.]]
+|-
+| Front, folded
+| Front, unfolded
+| Back
+| Front, folded
+| Front, unfolded
+| Back
+|}</div>
+
+=== Hardware ===
+The Pixel Fold has a {{convert|146.7|mm|in|1|abbr=on|order=flip}} display, which opens vertically to reveal a {{convert|192.3|mm|in|1|abbr=on|order=flip}} display. At launch, it was the shortest and widest Pixel phone, and the thinnest foldable smartphone on the market.<ref name="Thinnest" /> The exterior screen is edge-to-edge, akin to regular smartphones, while the interior screen has slim black bezels.<ref name="StarWarsDay" /> Both displays have a 120&nbsp;[[Hertz|Hz]] [[variable refresh rate]], while the phone's battery size of 4821&nbsp;mAh is the largest amongst foldables in the U.S. It is available in 256 or 512&nbsp;GB of storage and 12&nbsp;GB of RAM.<ref name="Thinnest" /> Google markets the phone as having the "most durable hinge on a foldable".<ref name="CNBCDetails" /> It is equipped with a total of five cameras, with three on the back, one on the front, and one on the inside. The three rear cameras include a 48 [[megapixel]] [[Wide-angle lens|wide]] lens, a 10.8 megapixel [[Ultra wide angle lens|ultrawide]] lens, and a 10.8 megapixel [[telephoto]] lens; the front camera has a 9.5 megapixel sensor, while the inner camera has an 8 megapixel sensor.<ref name="Thinnest" />
+
+=== Software ===
+The Pixel Fold shipped with [[Android 13]].<ref name="VergeComparison" />
+
+== Marketing ==
+Ahead of its launch at I/O in May 2023, the Pixel Fold was included in a commercial starring [[NBA]] and [[WNBA]] athletes.<ref name="NBA" /> In June, the Pixel Fold and [[Pixel 7 Pro]] were featured in a series of [[comparative advertisement]]s targeting the [[iPhone]].<ref name="BestPhonesForever" />
+
+== Reception ==
+Critical reception to the Pixel Fold was decidedly mixed. Ron Amadeo of ''[[Ars Technica]]'' gave the phone high praise, deeming it vastly superior to the competition.<ref name="ArsReview" /> Chris Wedel of ''[[XDA Developers]]'' called it a respectable first attempt from Google, praising the Fold's compact design, cameras, and software.<ref name="XDAReview" /> ''[[Engadget]]''{{'s}} Sam Rutherford agreed, also highlighting the phone's design, cameras, and software, while expressing ambivalence over its price and durability.<ref name="EngadgetHandsOn" /><ref name="EngadgetReview" /> Brian Heater of ''[[TechCrunch]]'' called it a "well-rounded take on the foldable form factor", but was disappointed that the high price meant it was unlikely to become a "mainstream device".<ref name="TechCrunchReview" />
+
+Writing for ''Android Police'', Will Sattelberg lamented that the Pixel Fold "fails to live up to its full potential", specifically criticizing the quality of the inner display and the phone's durability, or lack thereof.<ref name="APReview" /> ''[[The Washington Post]]''{{'s}} Chris Velazco found it to be a mixed bag, praising its design and cameras but feeling that its shortcomings and lack of uniqueness made the high price "harder to swallow".<ref name="WaPoReview" /> Samuel Gibbs of ''[[The Guardian]]'' appreciated the Fold's wider and shorter screen and lauded its cameras, but was less enthusiastic about the software, price, and heaviness.<ref name="GuardianReview" /> Allison Johnson of ''[[The Verge]]'' also criticized its price, durability, and heaviness, while finding the camera system versatile and praising the design.<ref name="VergeReview" /> Her colleague Dan Seifert opined that the Fold was inferior to Samsung's foldables in various aspects.<ref name="ZFoldComparison" />
+
+Analyst Anshel Sag of Moor Insights & Strategy believed that the Pixel Fold's high price signaled that Google was not seeking to achieve high sales numbers, but rather use the device as a "vessel on which [it] can perfect its foldable software future".<ref name="WiredAnalysis" />
+
+== See also ==
+* [[Galaxy Z series]]
+* [[Surface Duo]]
+
+== References ==
+<references>
+
+<!-- INFOBOX -->
+
+<ref name="Specs">{{Cite web |title=Pixel Fold Tech Specs & Screen Size |url=https://store.google.com/product/pixel_fold_specs |url-status=deviated |archive-url=https://web.archive.org/web/20230511005402/https://store.google.com/product/pixel_fold_specs?hl=en-US |archive-date=May 11, 2023 |access-date=June 22, 2023 |publisher=[[Google Store]]}}</ref>
+
+<!-- HISTORY -->
+
+<ref name="IO2019">{{Cite web |last=Nieva |first=Richard |date=May 7, 2019 |title=Google is already working on a foldable Pixel phone |url=https://www.cnet.com/tech/mobile/google-is-already-working-on-a-foldable-pixel-phone/ |url-status=live |archive-url=https://web.archive.org/web/20210922204242/https://www.cnet.com/tech/mobile/google-is-already-working-on-a-foldable-pixel-phone/ |archive-date=September 22, 2021 |access-date=August 7, 2022 |website=[[CNET]]}}</ref>
+
+<ref name="Patent">{{Cite web |last=Porter |first=Jon |date=March 14, 2019 |title=Looks like Google's thinking about a folding screen of its own |url=https://www.theverge.com/2019/3/14/18266257/google-folding-bending-screen-display-patent |url-status=live |archive-url=https://web.archive.org/web/20190315093058/https://www.theverge.com/2019/3/14/18266257/google-folding-bending-screen-display-patent |archive-date=March 15, 2019 |access-date=March 21, 2023 |website=[[The Verge]]}}</ref>
+
+<ref name="Passport">{{Cite web |last=Schoon |first=Ben |date=August 5, 2020 |title=Leaked Android document points to Google Pixel 5a, foldable Pixel, and more in the pipeline |url=https://9to5google.com/2020/08/05/google-pixel-foldable-leaked-document/ |url-status=live |archive-url=https://web.archive.org/web/20200806095015/https://9to5google.com/2020/08/05/google-pixel-foldable-leaked-document/ |archive-date=August 6, 2020 |access-date=August 7, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="Pitpit">{{Cite web |last=Bradshaw |first=Kyle |date=November 4, 2021 |title=Google's Pixel foldable coming in 2022, cameras will be a step down from Pixel 6 |url=https://9to5google.com/2021/11/04/googles-pixel-foldable-coming-in-2022-cameras-will-be-a-step-down-from-pixel-6/ |url-status=live |archive-url=https://web.archive.org/web/20211104223336/https://9to5google.com/2021/11/04/googles-pixel-foldable-coming-in-2022-cameras-will-be-a-step-down-from-pixel-6/ |archive-date=November 4, 2021 |access-date=August 7, 2022 |website=[[9to5Google]]}}</ref>
+
+<ref name="Canceled">{{Cite web |last=Michaels |first=Philip |date=November 15, 2021 |title=Google Pixel Fold reportedly cancelled — here's why |url=https://www.tomsguide.com/news/google-pixel-fold-reportedly-cancelled-heres-why |url-status=live |archive-url=https://web.archive.org/web/20211115201427/https://www.tomsguide.com/news/google-pixel-fold-reportedly-cancelled-heres-why |archive-date=November 15, 2021 |access-date=August 7, 2022 |website=[[Tom's Guide]]}}</ref>
+
+<ref name="Restart">{{Cite web |last=Lambrechts |first=Stephen |date=January 12, 2022 |title=Google Pixel Fold still on the way according to hints in latest Android beta |url=https://www.techradar.com/news/google-pixel-fold-still-on-the-way-according-to-hints-in-latest-android-beta |url-status=live |archive-url=https://web.archive.org/web/20220113052324/https://www.techradar.com/news/google-pixel-fold-still-on-the-way-according-to-hints-in-latest-android-beta |archive-date=January 13, 2022 |access-date=August 7, 2022 |website=[[TechRadar]]}}</ref>
+
+<ref name="Notepad">{{Cite web |last=Li |first=Abner |date=January 14, 2022 |title=Rumor: Google's foldable might be called 'Pixel Notepad' and may cost less than the Galaxy Fold |url=https://9to5google.com/2022/01/14/google-pixel-notepad-foldable-name/ |url-status=live |archive-url=https://web.archive.org/web/20220114211718/https://9to5google.com/2022/01/14/google-pixel-notepad-foldable-name/ |archive-date=January 14, 2022 |access-date=March 21, 2023 |website=[[9to5Google]]}}</ref>
+
+<ref name="China">{{Cite news |last1=Wakabayashi |first1=Daisuke |last2=Mickle |first2=Tripp |date=September 1, 2022 |title=Tech Companies Slowly Shift Production Away From China |url=https://www.nytimes.com/2022/09/01/business/tech-companies-china.html |url-status=live |archive-url=https://web.archive.org/web/20220901090824/https://www.nytimes.com/2022/09/01/business/tech-companies-china.html/ |archive-date=September 1, 2022 |access-date=September 22, 2022 |newspaper=[[The New York Times]] |issn=0362-4331}}</ref>
+
+<ref name="Felix">{{Cite web |last=Bradshaw |first=Kyle |date=November 16, 2022 |title=Third time's the charm: Everything we know about the Google Pixel Fold |url=https://9to5google.com/2022/11/16/google-pixel-fold-everything-we-know/ |url-status=live |archive-url=https://web.archive.org/web/20221116181950/https://9to5google.com/2022/11/16/google-pixel-fold-everything-we-know/ |archive-date=November 16, 2022 |access-date=March 21, 2023 |website=[[9to5Google]]}}</ref>
+
+<ref name="NotGoodEnough">{{Cite web |last=Kundu |first=Kishalaya |date=May 30, 2023 |title=Google confirms it canceled its first foldable phone because it wasn't 'good enough' |url=https://www.xda-developers.com/google-canceled-first-foldable-phone/ |url-status=live |archive-url=https://web.archive.org/web/20230530163121/https://www.xda-developers.com/google-canceled-first-foldable-phone/ |archive-date=May 30, 2023 |access-date=June 22, 2023 |website=[[XDA Developers]]}}</ref>
+
+<ref name="CNBCDetails">{{Cite web |last=Elias |first=Jennifer |date=April 18, 2023 |title=Google to launch its first foldable phone, the 'Pixel Fold,' in June |url=https://www.cnbc.com/2023/04/18/google-pixel-fold-release-date.html |url-status=live |archive-url=https://web.archive.org/web/20230418204735/https://www.cnbc.com/2023/04/18/google-pixel-fold-release-date.html |archive-date=April 18, 2023 |access-date=April 21, 2023 |publisher=[[CNBC]]}}</ref>
+
+<ref name="FCC">{{Cite web |last=Li |first=Abner |date=May 1, 2023 |title=Google Pixel Fold with UWB arrives at FCC |url=https://9to5google.com/2023/05/01/pixel-fold-fcc/ |url-status=live |archive-url=https://web.archive.org/web/20230501183731/https://9to5google.com/2023/05/01/pixel-fold-fcc/ |archive-date=May 1, 2023 |access-date=May 6, 2023 |website=[[9to5Google]]}}</ref>
+
+<ref name="StarWarsDay">{{Cite magazine |last=Calore |first=Michael |date=May 4, 2023 |title=Google Is Making a Folding Phone |url=https://www.wired.com/story/pixel-fold-specs-details-release-date/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20230504183644/https://www.wired.com/story/pixel-fold-specs-details-release-date/ |archive-date=May 4, 2023 |access-date=May 6, 2023 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+<ref name="IO2023">{{Cite web |last=Gurman |first=Mark |date=May 10, 2023 |title=Google Enters Foldable Market With $1,799 Pixel Phone to Rival Samsung |url=https://www.bloomberg.com/news/articles/2023-05-10/google-pixel-fold-pixel-tablet-price-and-release-date-official |url-access=limited |url-status=live |archive-url=https://archive.today/20230510190229/https://www.bloomberg.com/news/articles/2023-05-10/google-pixel-fold-pixel-tablet-price-and-release-date-official |archive-date=May 10, 2023 |access-date=May 10, 2023 |publisher=[[Bloomberg News]]}}</ref>
+
+<ref name="PreOrders">{{Cite web |last=Skorheim |first=Amy |date=May 10, 2023 |title=How to pre-order the Google Pixel Fold |url=https://www.engadget.com/how-to-pre-order-the-google-pixel-fold-190517124.html |url-status=live |archive-url=https://web.archive.org/web/20230510231214/https://www.engadget.com/how-to-pre-order-the-google-pixel-fold-190517124.html |archive-date=May 10, 2023 |access-date=June 22, 2023 |website=[[Engadget]]}}</ref>
+
+<ref name="Apple">{{Cite web |last=Savov |first=Vlad |date=May 10, 2023 |title=Apple Is Now the Only Major Phone Brand Without a Foldable |url=https://www.bloomberg.com/news/articles/2023-05-11/foldable-iphone-is-nowhere-near-as-google-adds-pixel-fold |url-access=limited |url-status=live |archive-url=https://archive.today/20230511013742/https://www.bloomberg.com/news/articles/2023-05-11/foldable-iphone-is-nowhere-near-as-google-adds-pixel-fold |archive-date=May 11, 2023 |access-date=June 22, 2023 |publisher=[[Bloomberg News]]}}</ref>
+
+<ref name="Carriers">{{Cite web |last=Whitelock |first=Alex |date=June 20, 2023 |title=Google Pixel Fold preorders now live at AT&T and Verizon: get up to $900 off |url=https://www.techradar.com/phones/google-pixel-phones/google-pixel-fold-preorders-now-live-at-atandt-and-verizon-get-up-to-dollar900-off |url-status=live |archive-url=https://web.archive.org/web/20230621221300/https://www.techradar.com/phones/google-pixel-phones/google-pixel-fold-preorders-now-live-at-atandt-and-verizon-get-up-to-dollar900-off |archive-date=June 21, 2023 |access-date=June 22, 2023 |website=[[TechRadar]]}}</ref>
+
+<ref name="Thinnest">{{Cite web |last=Amadeo |first=Ron |date=May 10, 2023 |title=Google Pixel Fold: The thinnest foldable (with the biggest battery) in the US |url=https://arstechnica.com/gadgets/2023/05/google-pixel-fold-the-thinnest-foldable-with-the-biggest-battery-in-the-us/ |url-status=live |archive-url=https://web.archive.org/web/20230510191118/https://arstechnica.com/gadgets/2023/05/google-pixel-fold-the-thinnest-foldable-with-the-biggest-battery-in-the-us/ |archive-date=May 10, 2023 |access-date=June 22, 2023 |website=[[Ars Technica]]}}</ref>
+
+<ref name="Delay">{{Cite web |last=Li |first=Abner |date=June 15, 2023 |title=Pixel Fold ship dates are getting delayed and slipping into July |url=https://9to5google.com/2023/06/15/pixel-fold-ship-delay/ |url-status=live |archive-url=https://web.archive.org/web/20230615192259/https://9to5google.com/2023/06/15/pixel-fold-ship-delay/ |archive-date=June 15, 2023 |access-date=June 22, 2023 |website=[[9to5Google]]}}</ref>
+
+<ref name="BrokenZD">{{Cite web |last=Wan |first=June |date=June 29, 2023 |title=Pixel Fold screens are breaking a day after launch. Here's Google's response |url=https://www.zdnet.com/article/pixel-fold-screens-are-breaking-a-day-after-launch-heres-googles-response/ |url-status=live |archive-url=https://web.archive.org/web/20230629145222/https://www.zdnet.com/article/pixel-fold-screens-are-breaking-a-day-after-launch-heres-googles-response/ |archive-date=June 29, 2023 |access-date=July 10, 2023 |website=[[ZDNET]]}}</ref>
+
+<ref name="BrokenVerge">{{Cite web |last=Johnson |first=Allison |date=June 29, 2023 |title=It's taken one day for customers to report broken Pixel Fold screens |url=https://www.theverge.com/2023/6/28/23777211/google-pixel-fold-screen-breaking-reports |url-status=live |archive-url=https://web.archive.org/web/20230628192131/https://www.theverge.com/2023/6/28/23777211/google-pixel-fold-screen-breaking-reports |archive-date=June 28, 2023 |access-date=July 10, 2023 |website=[[The Verge]]}}</ref>
+
+<!-- DESIGN -->
+
+<ref name="VergeComparison">{{Cite web |last=Di Benedetto |first=Antonio G. |date=May 10, 2023 |title=Here's how the new Google Pixel Fold stacks up to Samsung's Galaxy Z Fold 4 |url=https://www.theverge.com/23715900/google-pixel-fold-vs-samsung-galaxy-z-4-comparison-specs |url-status=live |archive-url=https://web.archive.org/web/20230510223432/https://www.theverge.com/23715900/google-pixel-fold-vs-samsung-galaxy-z-4-comparison-specs |archive-date=May 10, 2023 |access-date=June 22, 2023 |website=[[The Verge]]}}</ref>
+
+<!-- MARKETING -->
+
+<ref name="NBA">{{Cite web |last=Weatherbed |first=Jess |date=May 10, 2023 |title=Google leaked its own Pixel Fold ad with Giannis Antetokounmpo a little early |url=https://www.theverge.com/2023/5/10/23718037/google-pixel-fold-early-preview-video-ad-nba-basketball |url-status=live |archive-url=https://web.archive.org/web/20230510084934/https://www.theverge.com/2023/5/10/23718037/google-pixel-fold-early-preview-video-ad-nba-basketball |archive-date=May 10, 2023 |access-date=June 22, 2023 |website=[[The Verge]]}}</ref>
+
+<ref name="BestPhonesForever">{{Cite web |last=Weatherbed |first=Jess |date=June 22, 2023 |title=iPhone is dumb and besotted with Pixel in Google's latest ad campaign |url=https://www.theverge.com/2023/6/22/23769713/google-pixel-ad-apple-iphone-best-phones-forever |url-status=live |archive-url=https://web.archive.org/web/20230622183012/https://www.theverge.com/2023/6/22/23769713/google-pixel-ad-apple-iphone-best-phones-forever |archive-date=June 22, 2023 |access-date=June 22, 2023 |website=[[The Verge]]}}</ref>
+
+<!-- RECEPTION -->
+
+<ref name="ArsReview">{{Cite web |last=Amadeo |first=Ron |date=July 13, 2023 |title=Pixel Fold review: The first foldable that actually feels like a tablet |url=https://arstechnica.com/google/2023/07/pixel-fold-review-the-first-foldable-that-actually-feels-like-a-tablet/ |url-status=live |archive-url=https://web.archive.org/web/20230717073854/https://arstechnica.com/google/2023/07/pixel-fold-review-the-first-foldable-that-actually-feels-like-a-tablet/ |archive-date=July 17, 2023 |access-date=July 17, 2023 |website=[[Ars Technica]]}}</ref>
+
+<ref name="XDAReview">{{Cite web |last=Wedel |first=Chris |date=June 26, 2023 |title=Google Pixel Fold review: An impressive first attempt |url=https://www.xda-developers.com/google-pixel-fold-review/ |url-status=live |archive-url=https://web.archive.org/web/20230626171210/https://www.xda-developers.com/google-pixel-fold-review/ |archive-date=June 26, 2023 |access-date=July 17, 2023 |website=[[XDA Developers]]}}</ref>
+
+<ref name="EngadgetHandsOn">{{Cite web |last=Rutherford |first=Sam |date=May 10, 2023 |title=Google Pixel Fold hands-on: Finally, a real rival for Samsung's foldables |url=https://www.engadget.com/google-pixel-fold-hands-on-finally-a-real-rival-for-samsungs-foldables-185253034.html |url-status=live |archive-url=https://web.archive.org/web/20230510194443/https://www.engadget.com/google-pixel-fold-hands-on-finally-a-real-rival-for-samsungs-foldables-185253034.html |archive-date=May 10, 2023 |access-date=July 17, 2023 |website=[[Engadget]]}}</ref>
+
+<ref name="EngadgetReview">{{Cite web |last=Rutherford |first=Sam |date=June 26, 2023 |title=Google Pixel Fold review: The challenger that Samsung needs |url=https://www.engadget.com/google-pixel-fold-review-the-challenger-that-samsung-needs-specs-price-170003458.html |url-status=live |archive-url=https://web.archive.org/web/20230626175107/https://www.engadget.com/google-pixel-fold-review-the-challenger-that-samsung-needs-specs-price-170003458.html |archive-date=June 26, 2023 |access-date=July 17, 2023 |website=[[Engadget]]}}</ref>
+
+<ref name="TechCrunchReview">{{Cite web |last=Heater |first=Brian |date=June 27, 2023 |title=Google's Pixel Fold is a well-rounded take on the foldable form factor |url=https://techcrunch.com/2023/06/27/googles-pixel-fold-is-a-well-rounded-take-on-the-foldable-form-factor/ |url-status=live |archive-url=https://web.archive.org/web/20230627205500/https://techcrunch.com/2023/06/27/googles-pixel-fold-is-a-well-rounded-take-on-the-foldable-form-factor/ |archive-date=June 27, 2023 |access-date=July 17, 2023 |website=[[TechCrunch]]}}</ref>
+
+<ref name="APReview">{{Cite web |last=Sattelberg |first=Will |date=June 30, 2023 |title=Google Pixel Fold review: An $1,800 rough draft |url=https://www.androidpolice.com/google-pixel-fold-review/ |url-status=live |archive-url=https://web.archive.org/web/20230626174105/https://www.androidpolice.com/google-pixel-fold-review/ |archive-date=June 26, 2023 |access-date=July 17, 2023 |website=Android Police}}</ref>
+
+<ref name="WaPoReview">{{Cite news |last=Velazco |first=Chris |date=June 26, 2023 |title=Google Pixel Fold review: Competent, not captivating |url=https://www.washingtonpost.com/technology/2023/06/26/google-pixel-fold-review-foldable-phone/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20230626175138/https://www.washingtonpost.com/technology/2023/06/26/google-pixel-fold-review-foldable-phone/ |archive-date=June 26, 2023 |access-date=July 17, 2023 |newspaper=[[The Washington Post]] |issn=0190-8286}}</ref>
+
+<ref name="GuardianReview">{{Cite news |last=Gibbs |first=Samuel |date=July 5, 2023 |title=Google Pixel Fold review: the slick phone-tablet hybrid with killer camera |url=https://www.theguardian.com/technology/2023/jul/05/google-pixel-fold-review-the-slick-phone-tablet-hybrid-with-killer-camera |url-status=live |archive-url=https://web.archive.org/web/20230705063607/https://www.theguardian.com/technology/2023/jul/05/google-pixel-fold-review-the-slick-phone-tablet-hybrid-with-killer-camera |archive-date=July 5, 2023 |access-date=July 17, 2023 |newspaper=[[The Guardian]] |issn=0261-3077}}</ref>
+
+<ref name="VergeReview">{{Cite web |last=Johnson |first=Allison |date=June 26, 2023 |title=Google Pixel Fold review: closing the gap |url=https://www.theverge.com/23773594/google-pixel-fold-review-screen-battery-hinge-camera |url-status=live |archive-url=https://web.archive.org/web/20230626170352/https://www.theverge.com/23773594/google-pixel-fold-review-screen-battery-hinge-camera |archive-date=June 26, 2023 |access-date=July 17, 2023 |website=[[The Verge]]}}</ref>
+
+<ref name="ZFoldComparison">{{Cite web |last=Seifert |first=Dan |date=June 26, 2023 |title=The Pixel Fold shows how far ahead Samsung's folding phones are |url=https://www.theverge.com/23773112/google-pixel-fold-vs-samsung-z-fold-4-comparison-head-to-head-foldable-phones |url-status=live |archive-url=https://web.archive.org/web/20230626173354/https://www.theverge.com/23773112/google-pixel-fold-vs-samsung-z-fold-4-comparison-head-to-head-foldable-phones |archive-date=June 26, 2023 |access-date=July 17, 2023 |website=[[The Verge]]}}</ref>
+
+<ref name="WiredAnalysis">{{Cite magazine |last=Ashworth |first=Boone |date=May 11, 2023 |title=Google Doesn't Need You to Buy Its Folding Phone |url=https://www.wired.com/story/google-doesnt-need-you-to-buy-a-pixel-fold/ |url-access=limited |url-status=live |archive-url=https://web.archive.org/web/20230511110518/https://www.wired.com/story/google-doesnt-need-you-to-buy-a-pixel-fold/ |archive-date=May 11, 2023 |access-date=July 17, 2023 |magazine=[[Wired (magazine)|Wired]]}}</ref>
+
+</references>
+
+== External links ==
+* {{Official website|https://store.google.com/product/pixel_fold}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Foldable smartphones]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2023]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]

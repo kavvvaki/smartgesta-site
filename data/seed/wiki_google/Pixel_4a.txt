@@ -1,0 +1,157 @@
+{{short description|2020 Android smartphone designed by Google}}
+{{Use mdy dates|date=September 2026}}
+{{Infobox mobile phone
+| name = {{ubl|Pixel 4a|Pixel 4a (5G)}}
+| codename = {{ubl|Sunfish (Pixel 4a)<ref name="9to5G">{{Cite web|url=https://9to5google.com/2020/07/29/google-camera-7-5-motion-blur-apk-insight/|title=Google Camera 7.5 preps motion blur, audio zoom, flash intensity, reconfirms Pixel 4a (5G)|website=[[9to5Google]]|last=Bradshaw|first=Kyle|date=July 29, 2020|access-date=August 4, 2020}}</ref>|Bramble (Pixel 4a (5G))<ref name="9to5G"/>}}
+| logo = Pixel 4a wordmark.svg
+| logo_size = 
+| image = Pixel 4a front schematic.svg
+| image_size = 
+| alt = 
+| caption = A diagram of the Pixel 4a's front side, showing its hole-punch camera on the top left side
+| brand = Google
+| manufacturer = [[Foxconn]]
+| series = [[Google Pixel|Pixel]]
+| model_number = 
+| networks = [[GSM]]/[[EDGE (telecommunication)|EDGE]], [[UMTS]]/[[HSPA+]], [[Evolution-Data Optimized|CDMA EVDO Rev A]], [[WCDMA]], [[LTE (telecommunication)|LTE]], [[LTE Advanced]], [[5G]]
+| released = {{ubl
+|'''Pixel 4a''': {{Start date and age|2020|08|20}}
+|'''Pixel 4a (5G)''': {{Start date and age|2020|11|05}}
+}}
+| available = {{ubl
+|Pixel 4a:{{Collapsible list|framestyle=border:none; padding:0;|title=August 20, 2020
+|United States
+|Canada
+|Australia
+|Singapore
+|Taiwan
+}}
+{{Collapsible list|framestyle=border:none; padding:0;|title=October 1, 2020
+|United Kingdom
+|France}}
+{{Collapsible list|framestyle=border:none; padding:0;|title=October 13, 2020
+|India}}<!--Need sources to confirm other countries-->
+}}
+ {{ubl
+|Pixel 4a (5G):{{Collapsible list|framestyle=border:none; padding:0;|title=October 15, 2020
+|Japan}}
+}}
+| discontinued = {{ubl
+|'''Pixel 4a''': {{Start date and age|2022|01|31}}<ref>{{Cite web|url=https://9to5google.com/2022/01/31/pixel-4a-google-store/|title=Pixel 4a removed from the Google Store after being out of stock for months|website=[[9to5Google]]|last=Li|first=Abner|date=January 31, 2022|access-date=February 1, 2022}}</ref>
+|'''Pixel 4a (5G)''': {{Start date and age|2021|08|20}}<ref>{{Cite web|url=https://www.theverge.com/2021/8/20/22634926/google-pixel-5-discontinued|title=Google has already discontinued the Pixel 5|website=[[The Verge]]|last=Johnson|first=Allison|date=August 20, 2021|access-date=August 21, 2021}}</ref>
+}}
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Pixel 3a]]
+| successor = [[Pixel 5a]]
+| related = [[Pixel 4]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = {{ubl
+|'''Pixel 4a''':<br />
+'''H''':&nbsp;{{convert|144|mm|in|abbr=on}}<br />'''W''':&nbsp;{{convert|69.4|mm|in|abbr=on}}<br />'''D''':&nbsp;{{convert|8.2|mm|in|abbr=on}}
+|'''Pixel 4a (5G)''':<br />
+'''H'''&nbsp;{{convert|153.9|mm|in|abbr=on}}<br />'''W''':&nbsp;{{convert|74|mm|in|abbr=on}}<br />'''D'''&nbsp;{{convert|8.2-8.5|mm|in|abbr=on}}
+}}
+| weight = {{ubl
+|'''Pixel 4a''': {{convert|143|g|oz|abbr=on}}
+|'''Pixel 4a (5G)''': {{convert|168-171|g|oz|abbr=on}}
+}}
+| os = {{ubl
+|'''Pixel 4a''':<br />[[Android 10]], upgradable to [[Android 13]]
+|'''Pixel 4a (5G)''':<br />[[Android 11]], upgradable to [[Android 14]]
+}}
+| soc = {{ubl
+|'''Pixel 4a''': [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 720G, 730/730G and 765/765G/768G (2019/20)|730G]]
+|'''Pixel 4a (5G)''': Qualcomm Snapdragon 765G
+}}
+| cpu = Octa-core
+{{ubl
+|'''Pixel 4a''': (2×2.2&nbsp;GHz Kryo 470 Gold & 6×1.8&nbsp;GHz Kryo 470 Silver)
+|'''Pixel 4a (5G)''': (1×2.4&nbsp;GHz Kryo 475 Prime & 1×2.2&nbsp;GHz Kryo 475 Gold & 6×1.8&nbsp;GHz Kryo 475 Silver)
+}}
+| gpu = {{ubl
+|'''Pixel 4a''': [[Adreno]] 618
+|'''Pixel 4a (5G)''': Adreno 620
+}}
+| modem = 
+| memory = 6{{nbsp}}[[Gigabyte|GB]] [[LPDDR4X]]
+| storage = 128{{nbsp}}GB [[Universal Flash Storage|UFS]] 2.1
+| memory_card = None
+| sim = [[Nano-SIM]] and [[eSIM]]
+| battery = {{ubl
+|'''Pixel 4a''': 3140{{nbsp}}mAh
+|'''Pixel 4a (5G)''': 3885{{nbsp}}mAh
+}}
+| input = [[USB-C]]
+| display = FHD+ [[OLED]], {{resx|2340|1080}} resolution (19.5:9 aspect ratio)<br />[[Gorilla Glass]] 3
+{{ubl
+|'''Pixel 4a''':<br />{{convert|5.8|in|mm|1|abbr=on}}, 443{{nbsp}}[[Pixels per inch|ppi]]
+|'''Pixel 4a (5G)''':<br />{{convert|6.2|in|mm|1|abbr=on}}, 413{{nbsp}}ppi
+}}
+| rear_camera = {{ubl
+|'''Pixel 4a''':<br />12.2{{nbsp}}[[Pixel#Megapixel|MP]], 1.4{{nbsp}}μm with {{f/}}1.7 lens (wide), Dual Pixel Phase autofocus and optical image stabilization, Electronic [[image stabilization]]<br />
+[[4K resolution|4K]] at 30{{nbsp}}fps, [[1080p]] at 30/60/120{{nbsp}}[[Frames per second|fps]], [[720p]] at 30/60/240{{nbsp}}fps
+|'''Pixel 4a (5G)''':<br />12.2{{nbsp}}MP, 1.4{{nbsp}}μm with {{f/}}1.7 lens (wide), Dual Pixel Phase autofocus and optical image stabilization + 16{{nbsp}}MP (ultrawide), 1.0{{nbsp}}μm with {{f/}}2.2 lens, 107[[Angle of view|°]], Electronic [[image stabilization]]<br />
+[[4K resolution|4K]] at 30/60{{nbsp}}fps, [[1080p]] at 30/60/120/240{{nbsp}}[[Frames per second|fps]], [[720p]] at 30/60/240{{nbsp}}fps
+}}
+| front_camera = 8{{nbsp}}MP with {{f/}}2.0 lens and 84° lens, fixed focus, 1080p at 30{{nbsp}}fps, 720p at 30{{nbsp}}fps, 480p at 30{{nbsp}}fps
+| sound = Stereo speakers, 3.5{{nbsp}}mm [[Phone connector (audio)|headphone jack]]
+| connectivity = [[IEEE 802.11#802.11ac|Wi-Fi 5 (ac/n/g/b/a)]] 2.4{{nbsp}}+ 5.0{{nbsp}}GHz, [[Bluetooth 5|Bluetooth 5.0 + LE]], [[Near-field communication|NFC]], [[GPS]] ([[GLONASS]], [[Galileo (satellite navigation)|Galileo]], [[QZSS]])
+| other = {{ubl|18{{nbsp}}W fast charging|[[Titan M]] security module}}
+| sar = 
+| hac = 
+| website = {{URL|store.google.com/product/pixel_4a|Google Pixel 4a}}<br />
+{{URL|store.google.com/product/pixel_4a_5g|Google Pixel 4a (5G)}}
+| references = <ref>{{Cite web |url=https://store.google.com/product/pixel_4a_specs |title=Pixel 4a Hardware Specs - Google Store|website=Google Store  |access-date=May 11, 2019}}</ref>
+}}
+The '''Pixel 4a''' and '''Pixel 4a (5G)''' are a pair of [[Android (operating system)|Android]]-based [[smartphone]]s designed, developed, and marketed by [[Google]] as part of its [[Google Pixel]] product line. They collectively serve as mid-range variants of the [[Pixel 4]] and [[Pixel 4 XL]]. The Pixel 4a was announced on August 3, 2020, via a press release,<ref>{{Cite web|last=Bohn|first=Dieter|date=August 3, 2020|title=Google announces Pixel 5, Pixel 4A 5G, and Pixel 4A all at once|url=https://www.theverge.com/2020/8/3/21352032/google-pixel-5-4a-5g-price-release-date-specs|access-date=August 3, 2020|website=[[The Verge]]|language=en}}</ref><ref>{{Cite web|last=Haselton|first=Todd|date=August 3, 2020|title=Google's new $350 phone packs a killer camera|url=https://www.cnbc.com/2020/08/03/google-pixel-4a-review-price-release-date-versus-iphone-se.html|access-date=August 3, 2020|website=CNBC|language=en}}</ref> while the Pixel 4a (5G) was announced on September 30, 2020, at the "[[Made by Google|Launch Night In]]" event.<ref>{{Cite web|last=Statt|first=Nick|date=September 30, 2020|title=Google announces Pixel 4A 5G with larger 6.2-inch display for $499|url=https://www.theverge.com/2020/9/30/21459661/google-pixel-4a-5g-price-features-release-date-announcement|access-date=October 1, 2020|website=[[The Verge]]|language=en}}</ref><ref>{{Cite web|last=Tibken|first=Shara|date=September 30, 2020|title=Google's Pixel 4A 5G gives you 5G and other high-end specs at a $499 budget price|url=https://www.cnet.com/news/googles-pixel-4a-5g-gives-you-5g-and-other-high-end-specs-at-a-499-budget-price/|access-date=October 1, 2020|website=[[CNET]]|language=en}}</ref> The Pixel 4a was considered to be one of the best budget smartphones of the 2020 year, being priced at around $400 [[United States dollar|USD]].
+
+== Specifications ==
+=== Design and hardware ===
+[[File:Pixel 4a back schematic.svg|thumb|left|upright=0.5|Schematic of Pixel 4a's back, showing camera module and fingerprint sensor in upper left and upper center, respectively]]
+The Pixel 4a and 4a (5G) resemble the Pixel 4, but have a [[polycarbonate]] unibody construction and [[Gorilla Glass]] 3 for the screen. Both devices are available in 'Just Black', with a hint of a minty-light-green power button. 'Clearly White' is exclusive to the Pixel 4a (5G), only on [[Verizon]] with [[Extremely high frequency|millimeter-wave (mmWave)]] support at launch.<ref>{{Cite web|url=https://www.theverge.com/2020/9/30/21495895/verizon-pixel-4a-5g-uw-exclusive-model-white-price|title=Verizon has an exclusive Pixel 4A 5G that's $100 more expensive|work=[[The Verge]]|last=Kastrenakes|first=Jacob|date=September 30, 2020|access-date=October 1, 2020}}</ref> A limited edition 'Barely Blue' color for the Pixel 4a was later added to the Google Store.<ref>{{Cite web|url=https://www.theverge.com/2020/11/16/21570019/google-pixel-4a-barely-baby-blue-limited-edition|title=The baby blue Google Pixel 4A is real, and you can buy one right now|work=[[The Verge]]|last=Hollister|first=Sean|date=November 16, 2020|access-date=November 16, 2020}}</ref> The back houses a capacitive fingerprint sensor centered below the camera lens, which was decently reliable at the time of release. Both have stereo loudspeakers, one located on the bottom edge and the other doubling as the earpiece, the main one being the bottom edge speaker, and a 3.5{{nbsp}}mm [[Phone connector (audio)|headphone jack]]. A [[USB-C]] port is used for charging and connecting other accessories. The USB-C Port is version 2.0.<ref>{{Cite web|title=The Google Pixel 4a vs. the competition: The midrange heats up|url=https://www.engadget.com/google-pixel-4a-vs-galaxy-a51-iphone-se-175248441.html|access-date=August 3, 2020|website=Engadget|date=August 3, 2020 |language=en}}</ref>
+
+The Pixel 4a is powered by the [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 720G, 730/730G and 765/765G/768G (2019/20)|Qualcomm Snapdragon 730G]]<ref name="GoogleBlog">{{cite web |last1=Rakowski |first1=Brian |title=New Pixels—and new prices—are here |url=https://blog.google/products/pixel/pixel4a-new-helpful-google-phone/ |website=Google Blog |date=August 3, 2020 |access-date=August 8, 2020}}</ref> system-on-chip / [[Adreno]] 618 GPU, while the Pixel 4a (5G) is powered by the Qualcomm Snapdragon 765G<ref name="GoogleBlog2">{{cite web |last1=Rakowski |first1=Brian |title=Pixel 4a (5G) and Pixel 5 pack 5G speeds and so much more |url=https://blog.google/products/pixel/new-5g-pixels-more-helpful-features/ |website=Google Blog |date=September 30, 2020 |access-date=October 1, 2020}}</ref> system-on-chip / Adreno 620 GPU. Both have 6{{nbsp}}[[Gigabyte|GB]] of RAM, with 128{{nbsp}}GB of non-expandable internal storage. They both lack [[wireless charging]], water resistance, Active Edge and the Pixel Neural Core (PNC); all of which are standard on the Pixel 4. The battery capacity is 3140 mAh for the Pixel 4a and 3885 mAh for the Pixel 4a (5G); fast charging is supported at up to 18 [[Watt|W]], which while considered slow, due to the small battery, the Pixel 4a and 4a (5G) charged quite fast. (USB Power Delivery, using in-box adapter).<ref>{{cite web |last1=Ruddock |first1=David |title=My Google Pixel 4a battery life impressions after two weeks using the phone |url=https://www.androidpolice.com/2020/08/03/my-google-pixel-4a-battery-life-impressions-after-two-weeks-using-the-phone/ |website=Android Police |date=August 3, 2020 |access-date=August 4, 2020 }}{{Dead link|date=December 2024 |bot=InternetArchiveBot |fix-attempted=yes }}</ref>
+
+The Pixel 4a and Pixel 4a (5G) feature a [[1080p]] [[OLED]] display with [[High-dynamic-range video|HDR]] support measuring 5.8-inches and 6.2-inches respectively. The display has slim uniform bezels, and a circular cutout in the upper left hand corner for the front-facing camera, with a 19.5:9 aspect ratio.
+
+The Pixel 4a and Pixel 4a (5G) have a raised square module housing the in built camera system. The Pixel 4a has a single rear-facing camera, with the same 12.2-[[megapixel]] sensor found on the Pixel 4; the Pixel 4a (5G) adds a secondary 16-megapixel ultrawide sensor. The front-facing camera has an 8-megapixel sensor. Both phones can record video at 4K resolution; the Pixel 4a is limited to 30 fps when recording at a resolution greater than 1080p, and the Pixel 4a (5G) supports 60 fps. They have [[Google Camera|Google Camera 7.4]] with software enhancements, including Live HDR+ with dual exposure controls, improved Night Sight with Astrophotography mode, and improved Portrait Mode with more realistic [[bokeh]]. Google also offers unlimited cloud photo storage at "high quality"; original resolution storage requires users to pay for [[Google One]].
+
+=== Software ===
+The Pixel 4a shipped with [[Android 10]] and version 7.4 of the [[Google Camera]] app at launch, while the Pixel 4a (5G) shipped with [[Android 11]] and version 8.0 of the Google Camera app at launch. Both are expected to receive 3 years of major OS upgrades with support extending until 2023, and have features such as Call Screen and a Personal Safety app.<ref>{{cite web |last1=Ruddock |first1=David |title=Pixel 4a review |url=https://www.androidpolice.com/2020/08/03/google-pixel-4a-review-all-the-phone-you-need-none-of-what-you-dont/ |website=Android Police |date=August 3, 2020 |access-date=August 4, 2020 |archive-date=August 7, 2020 |archive-url=https://web.archive.org/web/20200807124641/https://www.androidpolice.com/2020/08/03/google-pixel-4a-review-all-the-phone-you-need-none-of-what-you-dont/ |url-status=dead }}</ref>
+
+== Reception ==
+The Pixel 4a was released to generally positive reviews with many reviewers praising the camera quality and overall value for money. At the time, the  biggest competitor of the Pixel 4a was the iPhone SE. The iPhone SE failed compared to the Pixel 4a, having a generally worse battery, screen, and worse value for money. This was said by several reviewers including [[Mrwhosetheboss|MrWhoseTheBoss]], and [[Marques Brownlee]]. [[CNET]]'s Lynn La gave the Pixel 4a a score of 8.4/10, considering it to have the best photo quality among phones in the same price range. Dieter Bohn of ''[[The Verge]]'' praised the phone for its excellent camera and acceptable battery life, but criticized the mediocre video recording performance and lack of wireless charging and water resistance. Brian Chen of ''[[The New York Times]]'' compared the Pixel 4a with the [[iPhone SE (2nd generation)|second-generation iPhone SE]], remarking that the Pixel had superior low light photos, and a better display and battery life, but the iPhone had better performance. Samuel Gibbs of ''[[The Guardian]]'' stated that the phone operated smoothly and had better battery life than the [[Pixel 3a XL]] and the iPhone SE.<ref>{{Cite web|last=La|first=Lynn|title=Pixel 4A review: If you want a budget phone, this is the one for you|url=https://www.cnet.com/news/google-pixel-4a-review-budget-smartphone-price/|access-date=August 4, 2020|website=CNET|language=en}}</ref><ref>{{cite web|url=https://www.theguardian.com/technology/2020/aug/04/pixel-4a-review-the-best-phone-google-has-made-in-years-camera-battery|title=Pixel 4a review: the best phone Google has made in years|work=The Guardian|date=August 4, 2020|access-date=August 10, 2020|archive-url=https://web.archive.org/web/20200804063527/https://www.theguardian.com/technology/2020/aug/04/pixel-4a-review-the-best-phone-google-has-made-in-years-camera-battery|archive-date=August 4, 2020}}</ref><ref>{{cite web|url=https://www.nytimes.com/2020/08/03/technology/personaltech/google-pixel-4a-review.html|title=Google Pixel 4A Review: At $350, a Win for Those on a Budget|work=The New York Times|date=August 3, 2020|access-date=August 10, 2020|archive-url=https://web.archive.org/web/20200804050940/https://www.nytimes.com/2020/08/03/technology/personaltech/google-pixel-4a-review.html|archive-date=August 4, 2020}}</ref>
+
+== Known issues ==
+* Some Pixel 4a (5G) users reported touchscreen problems. Google addressed this in a February 2021 security update.<ref>{{Cite web|url=https://www.theverge.com/2021/1/13/22230007/google-pixel-4a-5g-touchscreen-issue|title=Google will address Pixel 4A 5G touchscreen woes in February update
+|website=[[The Verge]]|last=Johnson|first=Allison|date=January 13, 2021|access-date=August 30, 2021}}</ref>
+
+===Battery overheating===
+Some batteries in Pixel 4a devices are prone to overheating.<ref>{{Cite web |last=Purdy |first=Kevin |date=March 10, 2025 |title=Google Pixel 4a's painful "update" was due to battery overheating risk |url=https://arstechnica.com/gadgets/2025/03/google-pixel-4as-painful-update-was-due-to-battery-overheating-risk/ |access-date=July 12, 2025 |website=Ars Technica |language=en}}</ref> The [[Australian Competition & Consumer Commission]] recalled the Pixel 4a for battery overheating that "could pose a risk of fire and/or burns to a user."<ref>{{Cite web |last=Safety |first=ACCC Product |date=March 7, 2025 |title=Google Pixel 4a smartphone |url=https://www.productsafety.gov.au/search-consumer-product-recalls/google-pixel-4a-smartphone |access-date=July 12, 2025 |website=[[Australian Competition & Consumer Commission]] Product Safety|language=en}}</ref> 
+
+The battery overheating issue, which Google didn't explicitly state,<ref>{{Cite web | title=Pixel 4a Battery Performance Program - Pixel Phone Help | url=https://support.google.com/pixelphone/answer/15701861 | access-date=July 30, 2025 | website=support.google.com}}</ref><ref>{{Cite web |last=Purdy |first=Kevin |date=January 7, 2025 |title=Google Pixel 4a gets an unexpected update: Lower battery life |url=https://arstechnica.com/gadgets/2025/01/good-news-bad-news-pixel-4a-is-getting-an-update-but-it-reduces-battery-life/ |access-date=July 12, 2025 |website=Ars Technica |language=en}}</ref> prompted an automatic Android 13 update rolled out to all Pixel 4a devices beginning on January 8, 2025. For impacted devices, the update reduced "battery's runtime and charging performance." As compensation, Google offered an appeasement option to impacted users for a partial refund, store credit, or free battery replacement for qualifying impacted devices. 
+
+Google's {{US dollar|50|2025}} partial refund implementation was criticized for only paying out to impacted users with [[Payoneer]] bank accounts{{explain|date=August 2025}}, which have an annual account fee of {{US dollar|29.95|2025}}.<ref>{{Cite web |last=Anderson |first=Nate |date=March 24, 2025 |title=After borking my Pixel 4a battery, Google borks me, too |url=https://arstechnica.com/gadgets/2025/03/how-google-nerfed-my-pixel-4a-then-stuck-it-to-me-too/ |access-date=July 12, 2025 |website=Ars Technica |language=en}}</ref> 
+
+There has been some speculation in tech media that there could be a serious problem with the 4a batteries, similar to those that prompted Apple, in the [[Batterygate|batterygate]] incident in 2017, to reduce performance on certain iPhones to prevent accidental shutdowns. Apple subsequently had to pay hundreds of millions of dollars resulting from class action lawsuits.<ref>{{Cite web |last=Davis |first=Wes |date=January 8, 2025 |title=Google's new Pixel 4A update is going to lower battery life for some owners |url=https://www.theverge.com/2025/1/7/24338566/google-pixel-4a-battery-stability-replacement-reduced-capacity |access-date=January 22, 2025 |website=The Verge |language=en}}</ref> Google's appeasement program may be an effort to proactively address the issue rather than waiting for the courts to do so.<ref>{{Cite web |last=Ryan |first=Tess |date=January 7, 2025 |title=Google Is Reducing Your Pixel 4a's Battery Life and Rewarding You for the Trouble |url=https://www.makeuseof.com/google-reducing-pixel-4a-battery-life/ |access-date=January 23, 2025 |website=MUO |language=en}}</ref>
+
+== See also ==
+
+* [[Pixel 6a]], another Google device with similar purported battery issues
+
+== References ==
+{{reflist}}
+
+== External links ==
+* {{Official website|https://store.google.com/product/pixel_4a}}
+
+{{Google Pixel}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Discontinued smartphones]]
+[[Category:Google hardware]]
+[[Category:Google Pixel]]
+[[Category:Mobile phones introduced in 2020]]
+[[Category:Mobile phones with 4K video recording]]
