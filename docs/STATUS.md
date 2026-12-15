@@ -144,3 +144,10 @@
 - Правила: iQOO→vivo, Redmi/POCO→Xiaomi, Red Magic→Nubia; HONOR и realme — отдельные бренды; разные чипы = разные телефоны.
 - Xiaomi/Redmi сверены со списками Википедии (`data/seed/wiki_xiaomi_redmi_models.json`, `tools/site/wiki_table_models.py`).
 - Скорость: превью карточек `data/th/*.txt` (`tools/media/press_thumbs.py`) — пересобирать после любых изменений фото.
+
+### 16.12.2026 — Xiaomi добит
+- Сверка с Википедией (списки Xiaomi и Redmi), mi.com, po.co: совпало 232 из 237 (оставшиеся 5 — NFC-варианты и прочие подверсии, отдельно не заводим).
+- Добавлено 12 моделей с датой из источника: 10 Redmi (Википедия), POCO X8 Pro (страница анонса mi.com, 03.2026), Xiaomi 17T Pro (FAQ mi.com, 28.05.2026).
+- Склеены дубли «Plus» / «+» (7 записей: Magic3 Pro+, iQOO Z9 Turbo+, Red Magic 9S Pro+, Redmi Note 14 Pro+ и др.).
+- POCO F8 (базовый) и POCO X8 (базовый) пока не выпущены официально — не добавлены.
+- Следом: vivo, realme, HONOR, Motorola, OPPO, Huawei.
