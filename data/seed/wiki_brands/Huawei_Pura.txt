@@ -1,0 +1,181 @@
+{{short description|Smartphone series by Huawei}}
+{{infobox information appliance
+| developer = [[Huawei]]
+| logo = 
+| type = 
+| os = * Until 2019: [[Android (operating system)|Android]]
+* From 2019:
+** [[HarmonyOS]]: [[China]] & [[Philippines]] first
+** [[EMUI]]: International (2019–2026)<ref>{{cite web |author=Benjamin |title=Exclusive – There will be no "dual-frame" for Mate 70 global launch next month |url=https://harmonyoshub.com/exclusive-there-will-be-no-dual-frame-for-mate-70-global-launch-next-month/ |website=HarmonyOSHub |date=22 October 2024 |access-date=23 October 2024 }}</ref>
+| release_date = {{start date and age|df=yes|2012}}
+| image = Huawei Pura 80 Pro backside.jpg
+| caption = The Huawei Pura 80 Pro in a Gold color finish
+}}
+
+The '''Huawei Pura''' series, formerly known as the '''P series''', is a line of smartphones made by [[Huawei]], serving as company's [[flagship product|flagship]] smartphones, refining and expanding upon technologies introduced in [[Huawei Mate|Mate series]] [[phablet]] devices (which are typically positioned towards [[early adopter]]s). The Pura series has featured a strong emphasis on [[camera phone|camera]] functionality; and from 2016-2021, and beginning with the [[Huawei P9]], Huawei has been in a co-engineering partnership with the German optics manufacturer [[Leica Camera|Leica]].<ref name="anand-p30release">{{Cite web|url=https://www.anandtech.com/show/14125/huawei-launches-the-p30-and-p30-pro-p-for-photography|archive-url=https://web.archive.org/web/20190326165133/https://www.anandtech.com/show/14125/huawei-launches-the-p30-and-p30-pro-p-for-photography|url-status=dead|archive-date=March 26, 2019|title=Huawei Launches the P30 and P30 Pro: P is for Photography|last=Cutress|first=Ian|website=Anandtech|access-date=2019-03-26}}</ref><ref>{{Cite news|url=https://www.theverge.com/2016/4/26/11507260/leica-phone-huawei-p9-no|title=There is no such thing as a Leica phone|work=The Verge|access-date=13 November 2018}}</ref><ref>{{Cite news|url=https://www.engadget.com/2017/04/07/huawei-p10-review/|title=Huawei finally has a phone worthy of the Leica brand|work=Engadget|access-date=13 November 2018}}</ref>
+
+On April 15, 2024, Huawei rebranded its P series as the "Pura series", starting with the Pura 70.<ref>{{Cite web |date=2024-04-15 |title=Yu Chengdong announces: Huawei P Series upgraded to 'Huawei Pura' |url=https://www.igeekphone.com/yu-chengdong-announces-huawei-p-series-upgraded-to-huawei-pura/ |access-date=2024-04-15 |website=IGeeKphone China |language=en-US }}</ref>
+
+==Phones==
+{{timeline of release years
+|range1=2012 – 2014
+|range1_color=Red
+|title=Huawei Pura
+|2012a=[[Huawei Ascend P1]]
+|2012b=[[Huawei Ascend P1 S]]
+|2012c=[[Huawei Ascend P1 XL]]
+|2012d=[[Huawei Ascend P1 LTE]]
+|2013a=[[Huawei Ascend P2]]
+|2013b=[[Huawei Ascend P6]]
+|2014a=[[Huawei Ascend P6 S]]
+|2014b=[[Huawei Ascend P7 mini]]
+|2014c=[[Huawei Ascend P7]]
+|range2=2015 – 2023
+|range2_color=Blue
+|2015a=[[Huawei P8 lite]]
+|2015b=[[Huawei P8]]
+|2015c=[[Huawei P8 Max]]
+|2016a=[[Huawei P9 lite]]
+|2016b=[[Huawei P9]]
+|2016c=[[Huawei P9 Plus]]
+|2017a=[[Huawei P8 lite 2017]]
+|2017b=[[Huawei P9 lite 2017]]
+|2017c=[[Huawei P10 lite]]
+|2017d=[[Huawei P10]]
+|2017e=[[Huawei P10 Plus]]
+|2017f=[[Huawei P9 lite mini]]
+|2018a=[[Huawei P20 lite]]
+|2018b=[[Huawei P20]]
+|2018c=[[Huawei P20 Pro]]
+|2019a=[[Huawei P30 lite]]
+|2019b=[[Huawei P30]]
+|2019c=[[Huawei P30 Pro]]
+|2019d=[[Huawei P20 lite 2019]]
+|2020a=[[Huawei P30 lite New Edition]]
+|2020b=[[Huawei P40 lite]]
+|2020c=[[Huawei P40 lite 5G]]
+|2020d=[[Huawei P40 lite E]]
+|2020e=[[Huawei P40]]
+|2020f=[[Huawei P40 Pro]]
+|2020g=[[Huawei P40 Pro+]]
+|2020h=[[Huawei P30 Pro New Edition]]
+|2021a=[[Huawei P40 4G]]
+|2021b=[[Huawei P50]]
+|2021d=[[Huawei P50 Pro]]
+|2021e=[[Huawei P50 Pocket]]
+|2022=[[Huawei P50E]]
+|2023a=[[Huawei P60]]
+|2023b=[[Huawei P60 Art]]
+|2023c=[[Huawei P60 Pro]]
+|range3=2024 - 
+|range3_color=Olive
+|2024a=[[Huawei Pura 70]]
+|2024b=[[Huawei Pura 70 Pro]]
+|2024c=[[Huawei Pura 70 Pro+]]
+|2024d=[[Huawei Pura 70 Ultra]]
+|2025a=[[Huawei Pura X]]
+|2025b=[[Huawei Pura 80]]
+|2025c=[[Huawei Pura 80 Pro]]
+|2025d=[[Huawei Pura 80 Pro+]]
+|2025e=[[Huawei Pura 80 Ultra]]
+|2026a=[[Huawei Pura X Max]]
+|2026b=[[Huawei Pura 90]]
+|2026c=[[Huawei Pura 90 Pro]]
+|2026d=[[Huawei Pura 90 Pro Max]]
+|2026e=[[Huawei Pura 90s Pro]]
+|2026f=[[Huawei Pura 90s Pro Max]]
+}}
+===Ascend P1===
+{{Main|Huawei Ascend P1}}
+The Huawei Ascend P1 was released on July 19, 2012, in Canada, named as the Ascend P20 lite.{{Citation needed|date=April 2024}}
+===Ascend P2===
+{{Main|Huawei Ascend P2}}
+===Ascend P6===
+{{Main|Huawei Ascend P6}}
+[[File:HUAWEI Ascend P6.jpg|thumb|Huawei Ascend P6]]
+Introduced in March 2013 and released in June 2013. The first smartphone with a 5 MP front camera.
+===Ascend P7===
+{{Main|Huawei Ascend P7}}
+The Huawei Ascend P7 was announced on May 7, 2014, and released on June 7, 2014. It was the last phone in series to carry the ''Ascend'' name.
+===P8 lite, P8 and P8 Max===
+{{Main|Huawei P8}}
+[[File:Huawei P8 smartphone (16540589854).jpg|thumb| 
+Huawei P8]]
+The Huawei P8 was released in April 2015.<ref>{{Cite web|url=https://www.gsmarena.com/huawei_p8-7006.php|title=Huawei P8 - Full phone specifications|website=www.gsmarena.com|language=en-US|access-date=2018-10-21}}</ref> The phone has a light painting function.<ref>{{Cite news|url=https://www.androidauthority.com/huawei-p8-light-painting-images-605592/|title=Artist creates amazing photos with the Huawei P8's Light Painting function|date=2015-05-01|work=Android Authority|access-date=2018-10-21|language=en-US}}</ref> The P8 Max was the sibling of the P8 in terms of phone size.
+===P9 lite, P9 and P9 Plus===
+{{Main|Huawei P9}}
+The Huawei P9 and P9 Plus were the first phones from Huawei to receive a Leica Dual Camera from [[Leica Camera|Leica]] AG, the P9 lite is the last smartphone in the series to have a single main camera. It was revealed on April 6, 2016, in Battersea Park.<ref>{{Cite news|url=https://www.techadvisor.co.uk/how-to/mobile-phone/how-watch-huawei-p9-launch-live-blog-uk-today-as-it-happened-3637601/|title=Re-read our live blog as the Huawei P9 and P9 Plus launched in London|last=Martin|first=Chris|work=Tech Advisor|access-date=2018-10-17|language=en-GB}}</ref>[[File:Huawei P9 main camera.jpg|thumb|The dual rear cameras of the Huawei P9]]
+===P10 lite, P10 and P10 Plus===
+{{Main|Huawei P10}}
+[[File:Huawei P10.jpg|thumb|Huawei P10]]
+The Huawei P10 and P10 Plus were launched in Mobile World Congress 2017<ref>{{Cite news|url=https://www.androidheadlines.com/2017/03/best-of-mwc-2017-huawei-p10.html|title=Best Of MWC 2017: Huawei P10|date=2017-03-06|work=AndroidHeadlines.com|access-date=2018-10-17|language=en-US}}</ref><ref>{{Cite news |url=https://www.anandtech.com/show/11156/mwc-2017-huawei-p10-and-p10-plus-press-event-live-blog|archive-url=https://web.archive.org/web/20170226143123/http://www.anandtech.com/show/11156/mwc-2017-huawei-p10-and-p10-plus-press-event-live-blog|url-status=dead|archive-date=February 26, 2017|title=MWC 2017: Huawei P10 and P10 Plus Press Event Live Blog|last1=Cutress|first2=Anton|last2=Shilov|first1=Ian|website=[[AnandTech]]|access-date=2018-10-17 }}</ref> on February 26, 2017, at Barcelona, Spain. It has a 20-megapixel monochrome sensor and a 12-megapixel RGB, in which the camera position was retained the same as the P9. Huawei partnered with the [[Pantone]] Color Institute in implementing their Color of the Year 2017 named Pantone Greenery into the P10, including 7 more color options.<ref>{{Cite news|url=https://www.phonescoop.com/articles/article.php?a=18784|title=Huawei P10 to Come in Eight Pantone Colors|work=Phone Scoop|access-date=2018-10-17|language=en-us}}</ref>
+===P20 lite, P20 and P20 Pro===
+{{Main|Huawei P20}}
+[[File:Huawei P20 Pro in Paris.jpg|thumb|Huawei P20 Pro in "Twilight" finish]]
+Huawei P20 and P20 Pro<ref>{{Cite web|url=https://consumer.huawei.com/en/phones/p20-pro/|title=HUAWEI P20 Pro Smartphone, Leica Triple Camera, FullView Display {{!}} HUAWEI Global|website=consumer.huawei.com|access-date=2018-10-17}}</ref> were launched in Huawei's Special Event in Paris on March 27, 2018.<ref>{{Citation|last=Huawei Mobile|title=Meet the #HuaweiP20 live from Paris. #SeeMooore|date=2018-03-27|url=https://www.youtube.com/watch?v=nmyVH15r1lA|access-date=2018-10-17 |via=YouTube }}</ref> Both of them received a high rating from DXOMark, with the P20 having 102<ref>{{Cite news|url=https://www.dxomark.com/huawei-p20-camera-review-high-end-rounder/|title=Huawei P20 camera review: High-end all-rounder - DxOMark|date=2018-03-27|work=DxOMark|access-date=2018-10-17|language=en-US}}</ref> and P20 Pro having 109.<ref>{{Cite news|url=https://www.dxomark.com/huawei-p20-pro-camera-review-innovative-technologies-outstanding-results/|title=Huawei P20 Pro camera review: Innovative technologies, outstanding results - DxOMark|date=2018-03-27|work=DxOMark|access-date=2018-10-17|language=en-US}}</ref> They both also have a short notch while retaining the home button for the fingerprint sensor.<ref>{{Cite news|url=https://www.anandtech.com/show/12578/huawei-p20-and-p20-pro-hands-on-embrace-the-notch|archive-url=https://web.archive.org/web/20180331180407/https://www.anandtech.com/show/12578/huawei-p20-and-p20-pro-hands-on-embrace-the-notch|url-status=dead|archive-date=March 31, 2018|title=Huawei P20 and P20 Pro Hands-On: Embrace the Notch|last=Cutress|first=Ian|access-date=2018-10-17}}</ref> The pro version has a Leica triple camera setup featuring a 40 MP RGB sensor, 5× Hybrid Zoom, and an AI Scene and Object Recognition sensor capable of detecting 19 scenes.
+
+Over 10 million Huawei P20 and P20 Pro units were sold globally.<ref>{{Cite web|url=https://consumer.huawei.com/en/press/news/2018/Huawei-celebrates-10-million-huawei-p20-pro-and-p20-units-sold-globally/|title=Huawei celebrates 10 million HUAWEI P20 Pro and P20 units sold globally|website=consumer.huawei.com|access-date=2018-10-20|archive-date=2018-10-20|archive-url=https://web.archive.org/web/20181020223905/https://consumer.huawei.com/en/press/news/2018/Huawei-celebrates-10-million-huawei-p20-pro-and-p20-units-sold-globally/|url-status=dead}}</ref>
+===P30 lite, P30 lite New Edition, P30, P30 Pro and P30 Pro New Edition===
+{{Main|Huawei P30}}
+[[File:Huawei P30 Pro Rückseite.jpg|thumb|The quad-camera setup of the Huawei P30 Pro]]
+The P30 and P30 Pro were unveiled in Paris during a media event on 26 March 2019 which features a main RYYB subpixel array (replacing green pixels for yellow) that is very sensitive to light making it able to shoot photos in very low lighting conditions. The P30 Pro has a quad-camera Leica setup which also features a telephoto camera that utilises a triangular prism (using periscope technology with lenses and a camera sensor 90° offset near the centre of the phone) reflecting light giving it the ability to have 5× optical, 10× hybrid and 50× digital zoom.<ref name="verge-p30unveil">{{Cite news|url=https://www.theverge.com/2019/3/26/18281466/huawei-p30-pro-price-release-date-specs-camera-photos|title=Huawei's P30 Pro is a photographic powerhouse with a tiny notch|last=Savov|first=Vlad|date=2019-03-26|website=The Verge|access-date=2019-03-26}}</ref>
+===P40 lite, P40 lite 5G, P40 lite E, P40, P40 Pro and P40 Pro+===
+{{Main|Huawei P40}}
+The P40, P40 Pro and P40 Pro+ were unveiled in Paris on 26 March 2020. Some P40 models have a new 50 MP "Ultra Vision" wide sensor with Leica optics. The P40 Pro and P40 Pro+ are the first P series phones to feature a 90&nbsp;Hz display and infrared face unlock. The software is also improved with a new Golden Snap feature that takes a burst of HDR+ photos and automatically picks the best shots. The P40 Pro+ has two telephoto lenses at 3× and 10× optical zoom, the latter of which is a periscope lens. These models do not have [[Google Mobile Services]] installed.<ref>{{Cite web|url=https://www.theverge.com/2020/3/26/21194248/huawei-p40-pro-plus-release-date-specs-price-features-camera-google|title=Huawei hopes the P40 Pro's hardware can lure you away from Google|work=[[The Verge]]|last=Porter|first=Jon|date=26 March 2020|access-date=26 March 2020}}</ref>
+===P50, P50E, P50 Pro and P50 Pocket===
+{{Main|Huawei P50}}
+The latest Huawei P50 series was officially launched on July 30, 2021. This year,{{when|date=December 2024}} there are two models launched: Huawei P50 and Huawei P50 Pro, which are the first flagship smartphones of the company to run on the HarmonyOS operating system, upgraded with a new Leica camera and using a chipset. The latest flagship, [[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]], 4G version, which model Huawei P50 Pro have a Kirin 9000 chipset to choose from, but it supports 4G as well (not supporting 5G in both models).<ref>{{Cite web|date=30 July 2021|title=HUAWEI P50 series with Snapdragon 888 chip, Price, Release Date|url=https://goriber.tech/huawei-p50-series-with-snapdragon-888-chip-price-release-date/|access-date=30 July 2021|website=Goriber.Tech}}</ref> On March 17, 2022, Huawei launched the Huawei P50E with the Qualcomm Snapdragon 778G instead of Snapdragon 888, and it is the last Huawei phone with Leica optics.<ref>{{Cite web|title=Huawei debuts P50E, nova 9 SE and new colors for the P50 Pro in China|url=https://www.gsmarena.com/huawei_debuts_p50e_nova_9_se_and_new_colors_for_the_p50_pro_in_china-news-53600.php|access-date=2022-05-23|website=GSMArena.com|language=en-US}}</ref><ref>{{Cite web|date=2022-05-23|title=After Xiaomi/Leica deal, Huawei confirms end of Leica partnership|url=https://www.androidauthority.com/huawei-leica-partnership-ending-3167928/|access-date=2022-05-23|website=Android Authority}}</ref>
+===P60, P60 Pro and P60 Art===
+{{Main|Huawei P60}}
+[[File:Huawei P60 Pro.jpg|thumb|Huawei P60 Pro in Rococo Pearl]]
+The Huawei P60, along with the Huawei P60 Pro and P60 Art, was launched on March&nbsp;23, 2023 in China. In Europe, the Huawei P60 Pro was launched on May&nbsp;9, 2023.<ref name=":0">{{Cite web|last1=Walker-Todd|first1=Alex|first2=Axel|last2=Metz|date=2023-03-07|title=Huawei P60: everything you need to know|url=https://www.techradar.com/news/huawei-p60|access-date=2023-07-02|website=TechRadar}}</ref> According to news reports, the Huawei P60 will not be sold in the United States and Australia due to the "[[China–United States trade war#Biden administration restrictions|tech embargo]]".<ref name=":0"/> In China, the P60 was shipped with the operating system [[HarmonyOS]] 3.1 at launch; in Europe, the launch operating system was the [[Android (operating system)|Android]]-based [[EMUI]] 13.1.<ref name=":0"/> All P60 models were upgraded to HarmonyOS 4, starting from August 2023;<ref>{{Cite web|last=Chetan|date=2023-08-18|title=Huawei Mate 50 & P60 get stable HarmonyOS 4 update in China|url=https://www.gizmochina.com/2023/08/18/huawei-mate-50-p60-receives-harmonyos-4/|access-date=2023-09-13}}</ref> in Europe, the P60 Pro was upgraded to EMUI 14.2, starting from May 2024.<ref>{{Cite web|last=Matsui|first=Emiko|date=2024-05-31|title=Huawei releases EMUI 14.2 update for P60 Pro non-beta users|url=https://www.huaweicentral.com/huawei-releases-emui-14-2-update-for-p60-pro-non-beta-users/|access-date=2024-10-09|website=Huawei Central|language=en-US}}</ref>
+===Pura70, Pura70 Pro, Pura70 Pro+, Pura70 Ultra===
+{{Main|Huawei Pura 70}}
+[[File:Huawei Pura 70 Ultra.jpg|thumb|Green variant of the Huawei Pura 70 Ultra]]
+On April 15, 2024, the Huawei P series was officially rebranded as "Huawei Pura series", ahead of the Pura70 flagship line launch.<ref>{{Cite web|last=Li|first=Deng|date=2024-04-15|title=Breaking: Huawei P Series rebrands as 'Huawei Pura Series'|url=https://www.huaweicentral.com/breaking-huawei-p-series-rebrands-as-huawei-pura-series/ |access-date=2024-04-15|website=Huawei Central|language=en-US}}</ref> Huawei also revealed that the Pura series will have four models: Pura70, Pura70 Pro, Pura70 Pro+, Pura70 Ultra.<ref>{{Cite web|last=Michail|title=Huawei Pura 70 series officially teased|url=https://www.gsmarena.com/huawei_pura_70_series_officially_teased-news-62439.php|access-date=2024-04-15|website=GSMArena.com|language=en-US}}</ref><ref>{{Cite web|date=2024-04-15|title=HUAWEI is killing its P series flagships and starting again 'with a new attitude'|url=https://www.androidauthority.com/huawei-pura-70-series-rebranding-3434037/|access-date=2024-04-15|website=Android Authority}}</ref> On April 18, 2024, Huawei officially launched Pura&nbsp;70, Pura&nbsp;70 Pro, Pura&nbsp;70 Pro+ in China for pre-order; the Pura&nbsp;70 Pro and 70 Ultra version launched on April 22.
+
+The 70 devices weigh 207 grams, and the Pro model weighs 220 grams, with 226 grams for Ultra. The Pura&nbsp;70 has a 6.6-inch screen, and Pura&nbsp;70 Pro, Pro+ and Ultra models offer quad-curved OLED screens with 1–120&nbsp;Hz LTPO adaptive refresh rate, 1440 Hz high-frequency PWM dimming, and 300 Hz touch sampling rate.
+
+The screen of the devices is protected with second-generation Kunlun glass. The standard Pura&nbsp;70 has a 4900&nbsp;mAh battery with 66&nbsp;W wired charger, backward compatible. Pura&nbsp;70 Pro and Pro+ have a 5050&nbsp;mAh battery with 100&nbsp;W wired charger, backward compatible, that is 80&nbsp;W wireless-charging compatible. The Pura&nbsp;70 Ultra has a 5200&nbsp;mAh battery with 100&nbsp;W wired charger, backward compatible, that is 80&nbsp;W wireless-charging compatible.
+
+Pro and Pro+ share the same rear XMAGE branded camera technology specifications consisting of a 50-megapixel main camera. The camera has a secondary 12.5-megapixel ultra wide-angle camera and a third 48&nbsp;MP macro telephoto camera. The Ultra variant brings increased camera capabilities featuring a 1-inch sensor. The main camera in the Ultra version has 50 megapixel, 40-megapixel ultra wide-angle camera, and a 50-megapixel macro telephoto periscope camera with 100&nbsp;times digital zoom. The Huawei Pura&nbsp;70 series was launched with a variable aperture ranging from f/1.4 to f/4.0 in the first three models. The Ultra model has large variable aperture range of f/1.6 to f/4.0. Meanwhile, the front camera on these devices features 13&nbsp;MP for selfies.
+
+The three more expensive models, but not the Pura&nbsp;70 standard model, feature [[NearLink]] communications and satellite features for messaging or calling. All models sold in Mainland China have [[5G]] inside, models outside Mainland China have only 4G and no satellite communication. Pura&nbsp;70 models launched in Mainland China also run [[HarmonyOS]] 4.2 software while [[EMUI]] 14.2 was run globally (still current in September 2024<ref>{{Cite web|date=2024-10-12|title=HUAWEI Pura 70 Reihe - Firmware Update - September 24 {{!}} HUAWEI.blog|url=https://www.huaweiblog.de/software/firmware/huawei-pura-70-reihe-firmware-update-september-24/|access-date=2024-10-19|website=www.huaweiblog.de|language=de-DE}}</ref>). On 28 June 2024, Huawei announced new version of Pura 70 featuring [[BeiDou]] satellite messaging and [[HiSilicon#Kirin 9000S, Kirin 9000W and Kirin 9010|Kirin 9010E]] processor.
+
+The new processors are HiSilicon Kirin 9000S1 and Kirin 9010, a purely domestic Chinese development, used in the Pura&nbsp;70 were noted for their performance relative to other competitors' processors, with analysts seeing them both as "a step backward"<ref>{{Cite web|date=2024-04-21|title=Kirin 9010: Huawei Pura70 Ultra's chipset fails to beat mid-range SoCs in benchmark tests|url=https://www.notebookcheck.net/Kirin-9010-Huawei-Pura70-Ultra-s-chipset-fails-to-beat-mid-range-SoCs-in-benchmark-tests.829853.0.html|access-date=2024-04-21|website=Notebook Check}}</ref> in comparison with the "international" processors used in the 2023 Huawei P60, but also highlighting<ref>{{Cite web|last=Sohail|first=Omar|date=2024-04-26|title=Huawei's Pura 70 Ultra Teardown Reveals The Kirin 9010 Is Mass Produced On SMIC's 7nm Process, The Same One Used For The Mate 60's Kirin 9000S|url=https://wccftech.com/huawei-pura-70-ultra-uses-7nm-kirin-9010-reveals-teardown/|access-date=2024-04-27|website=Wccftech|language=en-US}}</ref> that the "fact that Huawei persevered and produced the Kirin&nbsp;9010 with the [US] trade ban in place is a miracle in its own right."<ref>{{Cite web|date=2024-04-18|title=The HUAWEI Pura 70 Ultra is here, complete with a retractable (!) camera|url=https://www.androidauthority.com/huawei-pura-70-series-3435275/|access-date=2024-04-19|website=Android Authority}}</ref><ref>{{Cite web|date=2024-04-18|title=Huawei Pura 70 Pro, Pura 70 Pro+ and Pura 70 Ultra series, all go on sale in China today with Pura 70 on 22nd. (Update) -|url=https://harmonyoshub.com/huawei-pura-70-pura-70-pro-pura-70-pro-and-pura-70-ultra-series-all-go-on-sale-in-china-today/|access-date=2024-04-19|website=harmonyoshub.com|language=en-GB}}</ref>
+
+According to news agency [[Reuters]], all Pura&nbsp;70 devices were out of stock at Huawei's official online store just a minute after their sale started on 18&nbsp;April 2024, and hundreds of Huawei fans were said to have lined up at Huawei stores in Beijing, Shanghai and Shenzhen.<ref>{{Cite web|date=2024-04-18|title=Huawei starts sales of new Pura 70 smartphone to crowds amid chip scrutiny|url=https://www.reuters.com/technology/chinas-huawei-start-selling-pura-70-smartphones-2024-04-18/|access-date=2024-04-19|website=Reuters}}</ref> Analyst Ming-Chi Kuo stated in April 2024 that the Huawei Pura&nbsp;70 series could conceivably increase sales compared to the preceding Huawei P60 series by a factor of 1.5, selling more than 10&nbsp;million Pura smartphones in 2024.<ref>{{Cite web|date=2024-04-18|title=Huawei Pura 70 series expected to exceed 10 million units this year: Analyst|url=https://www.huaweicentral.com/huawei-pura-70-series-expected-to-exceed-10-million-units-this-year-analyst/|access-date=2024-04-27|website=HuaweiCentral}}</ref> Regardless of whether this milestone was actually reached on 31&nbsp;December 2024, it was reported in 2025 that Huawei had sold a total of more than 13&nbsp;million Pura&nbsp;70 devices between April 2024 and July 2025 (with the successor model Pura&nbsp;80 launched in June 2025).<ref>{{Cite web|last=Matsui|first=Emiko|date=2025-07-24|title=Huawei Pura 70 sales hit another striking score even after a year of launch|url=https://www.huaweicentral.com/huawei-pura-70-sales-hit-another-striking-score-even-after-a-year-of-launch/|access-date=2025-07-24|website=Huawei Central|language=en-US}}</ref>
+
+As of late 2024, Huawei Pura 70 Ultra was the best camera phone in the world according to DXO Mark.<ref>{{cite web|title=Smartphone Camera Ranking|website=DXO Mark|date=2018-10-01|url=https://www.dxomark.com/smartphones/|access-date=2024-10-22|archive-date=2024-10-22|archive-url=https://archive.today/20241022205513/https://www.dxomark.com/smartphones/}}</ref>
+===Pura X===
+{{Main|Huawei Pura X}}
+[[File:Huawei Store, Guangdong, Dongguan (March 21, 2025) (4).jpg|thumb|Huawei Pura X displayed at Huawei Store in China]]
+The Huawei Pura X 16:10 wide foldable flip pocket book style phone was announced on March 20, 2025 in China that featured HarmonyOS 5.0.1 of [[HarmonyOS NEXT]] iterative software marking the first Pura series with Android-free HarmonyOS version and went on sale March 30, 2025 exclusively in China.<ref>{{Cite web|title=Huawei’s new flip phone is weirdly wide|url=https://www.theverge.com/news/633159/huawei-pura-x-flip-phone-wide-1610-aspect-ratio-harmonyos-next|website=The Verge|date=2025-03-20|access-date=2025-12-02|language=en-US|first=Dominic|last=Preston}}</ref><ref>{{Cite web|title=Huawei's $1,000 foldable will run self-developed HarmonyOS 5 as it pushes Apple, Google alternative|url=https://www.cnbc.com/2025/03/20/huawei-pura-x-launch-specs-price-harmonyos-5.html|website=CNBC|date=2025-03-20|access-date=2025-12-02|first=Arjun|last=Kharpal}}</ref>
+===Pura80, Pura80 Pro, Pura80 Pro+, Pura80 Ultra===
+{{Main|Huawei Pura 80}}
+[[File:Huawei Pura 80 Pro Glazed Red.jpg|thumb|The Huawei Pura 80 Pro in Glazed Red]]
+On 11&nbsp;June 2025, Huawei launched the Huawei Pura 80 series in China with 6.8&nbsp;inch screen, 1-inch main camera, a switchable telephoto lens, and the operating system [[HarmonyOS NEXT]], amongst others.<ref>{{Cite web|last=Li|first=Deng|date=2025-06-11|title=Huawei Pura 80 series launched with 6.8′ screen, 1-inch main camera, Switchable telephoto lens, HarmonyOS NEXT and more|url=https://www.huaweicentral.com/huawei-pura-80-series-launched-with-6-8-screen-1-inch-main-camera-switchable-telephoto-lens-harmonyos-next-and-more/|access-date=2025-06-16|website=Huawei Central|language=en-US}}</ref> According to news reports, the first batch of  Pura 80 Pro and Pro+ devices was sold out in China within ten minutes of the sales launch in the official stores and authorized online channels.<ref>{{Cite web|last=Matsui|first=Emiko|date=2025-06-14|title=Huawei Pura 80 Pro/Pro+ wild demand putting Ultra shipment on hold |url=https://www.huaweicentral.com/huawei-pura-80-pro-pro-wild-demand-putting-ultra-shipment-on-hold/|access-date=2025-06-16|website=Huawei Central|language=en-US}}</ref>
+
+The international version of the Pura 80 series launched on 11&nbsp;July 2025, with the HarmonyOS&nbsp;4.3 variant of the global [[EMUI|EMUI 15]] software being utilised in Southeast Asian and African markets, followed by a launch in European (in October 2025) and Latin American markets.<ref>{{Cite web|title=Huawei Pura 80 Series: Check Global Price and Availability details|url=https://www.huaweicentral.com/huawei-pura-80-series-check-global-price-and-availability-details/|website=Huawei Central|date=2025-07-11|access-date=2025-12-02|language=en-US|first=Emiko|last=Matsui}}</ref>
+
+=== Pura 90 Pro, Pura 90 Pro Max ===
+Huawei introduced the Pura 90 Series in China on April 20, 2026, continuing the brand's legacy as a reference in smartphone photography. The lineup arrives with second generation of Huawei's True-to-Colour technology, powered by XMAGE, and pushes flagship photography further with a '''200 MP periscope telephoto camera''' (up up to 4x optical and 100x digital zoom) built around a large sensor, alongside a 50 MP main camera featuring LOFIC technology and a variable physical aperture (f/1.4-f/4.0) for outstanding low-light and dynamic-range performance. 
+
+Beyond the cameras, the series debuts the second generation of Kunlun Glass for superior durability and the version in the Pura 90 Pro Max also includes antiglare technology. The series are powered by the new Kirin 9030S chipset with full 5G connectivity.<ref name="Matsui 2026">{{Cite web |last=Matsui |first=Emiko |date=2026-07-17 |title=Huawei Pura 90s series is official in UAE with two exciting benefits |url=https://www.huaweicentral.com/huawei-pura-90s-series-is-official-in-uae/ |access-date=2026-07-20 |website=Huawei Central |language=en-US}}</ref>
+
+The international version of the lineup was unveiled on July 14, 2026, in Kuala Lumpur, Malaysia,<ref name="Matsui 2026" /> under the names '''HUAWEI Pura 90s Pro''' and '''HUAWEI Pura 90s Pro Max.''' These models bring Huawei's latest imaging innovations to global markets, together with the return of 5G, eSIM support and Wi-Fi 7 connectivity. 
+
+The "s" added to the series in intended solely to distinguish it from its Chinese launch version, which was released as the Pura 90 Pro Max, while the international version was named '''Pura 90s Series.'''<ref>{{Cite web |title=Huawei Pura 90s Pro Max hands-on review |url=https://www.gsmarena.com/huawei_pura_90s_pro_max_hands_on-review-2979.php |access-date=2026-10-09 |website=GSMArena.com |language=en-US}}</ref> 
+
+== See also ==
+* [[Huawei Mate series]]
+* [[Samsung Galaxy S series]]
+* [[LG G series]]
+
+== References ==
+{{Reflist}}
+
+{{Huawei}}
+
+[[Category:Huawei smartphones|Pura series]]
+[[Category:Lines of flagship smartphones]]

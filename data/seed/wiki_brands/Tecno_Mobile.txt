@@ -1,0 +1,154 @@
+{{Short description|Smartphone manufacturer based in Hong Kong}}
+{{Use dmy dates|date=October 2019}}
+{{Infobox company
+| name = TECNO Mobile Limited
+| trade_name = '''TECNO'''
+| logo = Tecno Mobile logo.svg
+| type = [[Subsidiary]]
+| industry = [[Consumer electronics]]
+| founded = {{Start date and age|2006}} in [[Hong Kong]]
+| founder = [[George Zhu]]
+| headquarters_location = * [[New Territories]], [[Hong Kong]]<ref name=lcc>{{cite web |url=https://www.leicode.hk/leicert/984500AE41096CB0C750 |title=Lei Code Certificate 984500AE41096CB0C750 |publisher=LeiCode Hong Kong |date= |access-date=2025-08-13}}</ref><br>([[registered office]])
+* [[Shenzhen]], [[China]]<ref name="ROW"/><br>(Operational headquarters)
+| area_served = Worldwide
+| key_people = George Zhu (founder & CEO)
+| num_employees = 1000+
+| products = [[Mobile phone]]s, [[tablet computer|tablet]]s, [[Router (computing)|router]]s, accessories
+| revenue = {{increase}} {{USD}}1 billion (2020)<ref>{{Cite web|title=Tecno Mobile Unlimited – Supplier Profile|url=https://service.ariba.com/Discovery.aw/ad/profile?key=AN01015827434|website=service.ariba.com|access-date=2020-05-17|archive-date=15 June 2018|archive-url=https://web.archive.org/web/20180615163256/https://service.ariba.com/Discovery.aw/ad/profile?key=AN01015827434|url-status=live}}</ref>
+| parent = [[Transsion Holdings]]
+| website = {{URL|https://www.tecno-mobile.com/|tecno-mobile.com}}
+}}
+
+'''TECNO''' is a Hong Kong-based Chinese [[smartphone]] manufacturer.<ref name=lcc/><ref name="ROW">{{Cite web|last=Deck|first=Andrew|date=2020-06-23|title=Your guide to Transsion, Africa's biggest mobile phone supplier|url=https://restofworld.org/2020/transsion-from-china-to-africa/|access-date=2020-08-08|website=Rest of World|language=en-US|archive-date=10 August 2020|archive-url=https://web.archive.org/web/20200810082819/https://restofworld.org/2020/transsion-from-china-to-africa/|url-status=live}}</ref> It was established in 2006. It is a subsidiary of [[Transsion Holdings]].
+
+Aimed at [[emerging market]]s, Tecno has mainly focused its business on [[Africa]], [[Asia]], [[Latin America]], and [[Eastern Europe]].
+
+Its operating system, branded as [[HiOS]], as of 2026, remains [[closed source]].
+
+==History==
+
+In 2006, TECNO was founded as Tecno Telecom Limited, but later changed its name to Transsion Holdings with TECNO serving as one of its subsidiaries. In 2007, Tecno created a second brand, [[Itel Mobile|Itel]] that sold in Africa. In early 2008, Tecno focused entirely to [[Africa]] following market research, and by 2010, it was among the top three mobile phone brands in Africa.<ref>{{Cite news|url=https://guardian.ng/technology/samsung-apple-tecno-top-list-of-mobile-brands-with-highest-sov-in-q2-of-2016/|location=Lagos, Nigeria|title=Samsung, Apple, Tecno top list of mobile brands with highest SOV in Q2 of 2016|access-date=2017-08-26|language=en-US|archive-date=1 October 2022|archive-url=https://web.archive.org/web/20221001001650/https://guardian.ng/technology/samsung-apple-tecno-top-list-of-mobile-brands-with-highest-sov-in-q2-of-2016/|url-status=live|newspaper=[[The Guardian (Nigeria)|The Guardian]]}}</ref>
+
+Tecno entered the [[Middle East]] mobile phone market in 2016,<ref>{{cite web|title=Chinese phone maker Tecno Mobile forays into Middle East|url=https://www.khaleejtimes.com/technology/chinese-phone-maker-tecno-mobile-forays-into-middle-east|access-date=1 October 2017|archive-date=9 December 2018|archive-url=https://web.archive.org/web/20181209212744/https://www.khaleejtimes.com/technology/chinese-phone-maker-tecno-mobile-forays-into-middle-east|url-status=live}}</ref> and entered India, [[Bangladesh]] and [[Nepal]] markets in 2017, with trial sales in [[Pakistan]] also starting that year.<ref>{{Cite news|url=https://www.scmp.com/tech/social-gadgets/article/2127671/how-unknown-chinese-phone-maker-became-no-3-india-solving-oily|title=How Transsion became No 3 in India by solving oily fingers problem|work=South China Morning Post|access-date=2018-01-15|language=en|archive-date=25 December 2022|archive-url=https://web.archive.org/web/20221225014156/https://www.scmp.com/tech/social-gadgets/article/2127671/how-unknown-chinese-phone-maker-became-no-3-india-solving-oily|url-status=live}}</ref>
+
+The TECNO phones sold in India are assembled in their manufacturing facility in [[Noida]], [[Uttar Pradesh]].<ref>{{Cite web|url=https://www.thehindubusinessline.com/info-tech/chinese-mobile-phone-maker-transsion-mulls-second-manufacturing-unit-in-india/article29501718.ece|title=Transsion Holdings to shift manufacturing base to India|date=24 September 2019|access-date=18 June 2021|archive-date=3 October 2022|archive-url=https://web.archive.org/web/20221003153916/https://www.thehindubusinessline.com/info-tech/chinese-mobile-phone-maker-transsion-mulls-second-manufacturing-unit-in-india/article29501718.ece|url-status=live}}</ref>
+
+Tecno collaborated with the [[University of Leeds]] School of Design on developing an accurate way to capture diverse skin tones in camera images,<ref>{{cite web |title=The School of Design and Tecno to collaborate for more inclusive smartphone photography |url=https://www.leeds.ac.uk/news/article/5124/the_school_of_design_and_tecno_to_collaborate_for_more_inclusive_smartphone_photography |website=University of Leeds |date=9 August 2023 |access-date=20 June 2025}}</ref> using a combination of spectral data and [[Artificial intelligence|AI]]-powered algorithms to improve skin tone rendering in smartphone photography.<ref>{{cite web|title=Tecno's Universal Tone skin tone technology now includes more skin tone types|url=https://www.amateurphotographer.co.uk/latest/photo-news/tecnos-universal-tone-skin-tone-technology-now-includes-more-skin-tone-types-186228|website=Amateur Photographer|date=7 December 2024|access-date=16 June 2025}}{{Dead link|date=August 2025 |bot=InternetArchiveBot |fix-attempted=yes }}</ref><ref>{{cite web|title=Tecno's Universal Tone: Celebrating Skin Tone Diversity|url=https://www.trendygadget.com/2023/10/30/tecnos-universal-tone-celebrating-skin-tone-diversity/|website=Trendy Gadget|date=30 October 2023|access-date=16 June 2025}}</ref>
+
+In 2024, TECNO developed a tri-foldable phone concept.<ref>{{Cite web |last=Connoisseur |first=Manila |date=2024-08-28 |title=TECNO unveils own tri-fold smartphone concept |url=https://www.gadgetmatch.com/tecno-phantom-ultimate-2-tri-fold-foldable-smartphone-concept/ |access-date=2025-09-12 |website=GadgetMatch |language=en-US}}</ref>
+
+TECNO maintains a customized [[Android (operating system)|Android]] [[operating system]] called [[HiOS]], it is used in the company's smartphones.<ref>{{cite web|last1=Zhang|first1=Cicen|title=TECNO HiOS Beta Version Means TECNO Hi-Manager|url=http://bbs.tecno-mobile.com/forum/HIOS/17481-differentiation-tecno-hios-beta-version-means-tecno-hi-manager|website=Tecno Spot|accessdate=25 December 2016}}</ref><ref>{{cite web|last1=expressng|title=Tecno Hios- 4 Reasons you will love tecno new UI|url=http://expressng.com/2016/03/tecno-hios-4-reasons-you-will-love-tecno-new-ui/|website=expressng}}</ref>
+
+==List of products==
+[[File:Tecno Spark 20.png|thumb|Tecno Spark 20]]
+
+===Tecno Camon series===
+Camon is mid-range
+
+*[[Tecno Camon 11]]
+*[[Tecno Camon 12]]
+*[[Tecno Camon 15]]
+*[[Tecno Camon 16]]
+*[[Tecno Camon 17]]
+*[[Tecno Camon 18]]
+*[[Tecno Camon 19]]
+*[[Tecno Camon 20]]
+*[[Tecno Camon 20 Pro]]
+*[[Tecno Camon 20 Premier]]
+*[[Tecno Camon 30]]
+*[[Tecno Camon 30s]]
+*[[Tecno Camon 30s Pro]]
+*[[Tecno Camon 30 Pro 5G]]
+*[[Tecno Camon 30 Premier 5G]]
+*[[Tecno Camon 40]]
+* Tecno Camon 40 Pro
+* Tecno Camon 40 Pro 5G
+* Tecno Camon 40 Premier 5G
+* [[Tecno Camon 50|Tecno Camon 50 4G]]
+* Tecno Camon 50 Pro 4G
+* [[Tecno Camon 50 Pro]]
+* Tecno Camon 50 Ultra
+* Tecno Camon Slim
+
+===Tecno Phantom series===
+Phantom is Tecno's flagship and foldable lineup
+*[[Tecno Phantom V Flip]]
+*[[Tecno Phantom V Flip 2]]
+*[[Tecno Phantom X]]
+*[[Tecno Phantom X2]]
+*[[Tecno Phantom X2 Pro]]
+*[[Tecno Phantom V Fold]]
+* Tecno Phantom V Fold 2
+
+===Tecno Spark series===
+Spark is entry-level
+*[[Tecno Spark 3]]
+*[[Tecno Spark 4]]
+*[[Tecno Spark 5]]
+*[[Tecno Spark 6]]
+* Tecno Spark 6 Go
+*[[Tecno Spark 7]]
+*[[Tecno Spark 8]]
+*[[Tecno Spark 9]]
+*[[Tecno Spark 10]]
+*[[Tecno Spark 20]]
+*[[Tecno Spark 20C]]
+*[[Tecno Spark 20 Pro]]
+*[[Tecno Spark 20 Pro+]]
+* Tecno Spark 30C
+* Tecno Spark 30C 5G
+*[[Tecno Spark 30]]
+* Tecno Spark 30 Pro
+*[[Tecno Spark 40]]
+*[[Tecno Spark 40 Pro]]
+*[[Tecno Spark 40 Pro+]]
+* Tecno Spark 50
+* Tecno Spark 50 4G
+* Tecno Spark 50 Pro
+* Tecno Spark Slim - 5.93mm<ref>{{Cite web |title=SPARK Slim {{!}} Tech Specs {{!}} Official TECNO |url=https://www.tecno-mobile.com/phones/tech-specs/techspecs/spark-slim/ |access-date=2026-07-20 |website=Tecno |language=en-EN}}</ref>
+
+===Tecno Pova series===
+*[[Tecno Pova 2]]
+*[[Tecno Pova 4]]
+* Tecno Pova 4 Pro
+* Tecno Pova Neo 3
+*[[Tecno Pova 5]]
+* Tecno Pova 5 Pro 5G
+*[[Tecno Pova 6]]
+* Tecno Pova 6 Neo
+* Tecno Pova 6 Neo 5G
+* Tecno Pova 6 Pro 5G
+*[[Tecno Pova 7]]<ref>{{Cite web |title=TECNO POVA 7 {{!}} Best Phones |url=https://www.tecno-mobile.com/phones/product-detail/product/pova-7/ |access-date=2026-07-12 |website=Tecno |language=en}}</ref>
+*[[Tecno Pova 7 Ultra 5G]]
+*[[Tecno Pova 8 5G]]<ref>{{Cite web |last=Olaoluwa |first=Samuel |date=2026-07-09 |title=Tecno Phones With the Best Battery Life - TechCartel |url=https://techcartel.net/tecno-phones-with-the-best-battery-life/ |access-date=2026-07-12 |language=en-US}}</ref>
+*Tecno Pova 8 Pro
+* Tecno Pova Slim 5G - 5.95mm<ref>{{Cite web |title=POVA Slim 5G {{!}} Tech Specs {{!}} Official TECNO |url=https://www.tecno-mobile.com/phones/tech-specs/techspecs/pova-slim-5g/ |access-date=2026-07-20 |website=Tecno |language=en-EN}}</ref>
+*
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{commons category|Tecno Mobile}}
+{{Portal|Technology|Companies}}
+*{{Official website}}
+
+{{Electronics industry in China}}
+{{Major mobile device companies}}
+
+{{DEFAULTSORT:Tecno Mobile}}
+[[Category:Computer companies of China]]
+[[Category:Computer hardware companies]]
+[[Category:Display technology companies]]
+[[Category:Mobile phone companies of China]]
+[[Category:Telecommunication equipment companies of China]]
+[[Category:Mobile phone manufacturers]]
+[[Category:Networking hardware companies]]
+[[Category:Multinational companies headquartered in China]]
+[[Category:Manufacturing companies based in Shenzhen]]
+[[Category:Electronics companies established in 2006]]
+[[Category:Manufacturing companies established in 2006]]
+[[Category:Chinese companies established in 2006]]
+[[Category:Privately held companies of China]]
+[[Category:Chinese brands]]
+[[Category:Transsion]]

@@ -1,0 +1,365 @@
+{{short description|High-end HarmonyOS phablet smartphone line by Huawei}}
+{{About|the series of smartphones|the first smartphone in the series|Huawei Ascend Mate}}
+{{Infobox computing device
+| developer = [[Huawei]]
+| logo = 
+| image = [[File:Huawei Mate XT Ultimate Design.jpg|205px]]
+| caption = Front face of the latest flagship model, [[Huawei Mate XT|Huawei Mate XT Ultimate Design]]
+| type = [[Smartphone]], [[foldable smartphone]], [[Tablet computer|tablet]]
+| os = [[HarmonyOS]] {{start date and age|df=yes|2021}}  <br /> [[Android (operating system)|Android]] (2013-2021)
+| release_date = {{start date and age|df=yes|2013}}
+}}
+
+'''Huawei Mate''', formally '''Huawei Ascend Mate''', is a series of [[high-end]] [[smartphones]] and [[tablet computer]]s produced by [[Huawei]], based on their proprietary [[HarmonyOS]] [[mobile operating system]] (previously based on [[Android (operating system)|Android]] prior to [[United States sanctions against China#Huawei and ZTE|technology sanction]]s of the [[China-United States trade war]]). It is one of Huawei's two [[flagship product]] lines for [[mobile device]]s, along with the phone-only [[Huawei Pura series|Pura series]].
+
+Under the company's current hardware release cadence, the Pura series phones are typically directed towards mainstream [[camera phone]] enthusiasts, while the Mate series focus on refining and expanding more radically innovative technologies that lean towards [[early adopter]]s.<ref>{{cite web |url=https://pandaily.com/huawei-explains-the-difference-between-the-p-and-mate-series/ | title=Huawei explains the difference between the P and Mate series | date=30 March 2018 }}</ref> From 2016 until 2021, Huawei was in a co-engineering partnership with the German [[optical device|optics]] manufacturer [[Leica Camera|Leica]], whose [[camera lens]]es were used on the Mate series cameras but have since been replaced by Huawei's in-house XMAGE ({{zh|s=睿影|p=ruì ying|l=wise image}}) imaging brand.<ref>{{Cite news|url=https://www.engadget.com/2017/04/07/huawei-p10-review/|title=Huawei finally has a phone worthy of the Leica brand|work=Engadget|access-date=13 November 2018}}</ref><ref>{{cite web |last1=Matsui |first1=Emiko |title=XMAGE: New Huawei mobile camera image technology |url=https://www.huaweicentral.com/xmage-new-huawei-mobile-camera-image-technology/ |website=HC Newsroom |date=2 July 2022 |access-date=10 February 2024}}</ref>
+
+On 26 November 2024, [[Huawei]] unveiled the '''Mate 70 series,''' comprising [[Huawei Mate 70|Mate 70]], Mate 70 Pro, Mate 70 Pro+, and Mate 70 RS Ultimate Design, all running '''HarmonyOS NEXT (5.0)''' built entirely in-house and no longer compatible with Android apps. The Mate 70 Pro and higher models are powered by the '''Kirin 9020''' chip developed by Huawei's subsidiary [[HiSilicon]], while the base model Mate 70 uses the '''Kirin 9010'''. These models feature advanced camera hardware, robust build quality (e.g. Kunlun Glass, IP69), and high‑capacity batteries with fast [[USB-C]] and [[wireless charging]].
+
+In early 2025, Huawei launched the Pura 80 series, integrating upgraded imaging sensors (including a 1‑inch main sensor on the Ultra model), improved periscope zoom, and [[HDR10+|HDR]] technology, further refining design and camera innovations initially introduced by the Mate series. The Huawei '''Mate 80 series''' with Mate 80, Pro, Pro Max and RS Ultimate Design, alongside '''Mate X7''' foldable phone was later announced on November 25, 2025, and went on sale November 28, 2025 in China officially with post-Android [[HarmonyOS|HarmonyOS 6]] software preinstalled with latest rumoured 5&nbsp;nm '''Kirin 9030''' and '''Kirin 9030 Pro''' chips with [[NearLink]] E2.0 on board with new infinity design on Mate 80 series except RS Ultimate Design and Mate X7 features new foldable Xuanwu Architecture. The Mate 80 series features the world's brightest display with 8,000 nits peak brightness.<ref>{{Cite web|title=Huawei Mate 80 Pro Max has the world's brightest phone screen|url=https://www.theverge.com/news/828543/huawei-mate-80-pro-max-dual-layer-oled-display-8000-nits|website=The Verge|date=2025-11-25|access-date=2025-12-02|language=en-US|first=Dominic|last=Preston}}</ref>
+
+==Phones==
+{{timeline of release years
+|title = Huawei Mate
+|range1 = 2013 - 2014
+|range1_color = Red
+|2013 = [[Huawei Ascend Mate]]
+|2014a = [[Huawei Ascend Mate 2]]
+|2014b = [[Huawei Ascend Mate 7]]
+|2015a = [[Huawei Ascend Mate 7 Monarch]]
+|range2 = 2015 -
+|range2_color = Blue
+|2015b = [[Huawei Mate S]]
+|2015c = [[Huawei Mate 8]]
+|2016 = [[Huawei Mate 9]]
+|2017a = [[Huawei Mate 9 Porsche Design]]
+|2017b = [[Huawei Mate 9 Pro]]
+|2017c = [[Huawei Mate 10]]
+|2017d = [[Huawei Mate 10 Lite]]
+|2017e = [[Huawei Mate 10 Pro]]
+|2017f = [[Huawei Mate 10 Porsche Design]]
+|2018a = [[Huawei Mate SE]]
+|2018b = [[Huawei Mate RS Porsche Design]]
+|2018c = [[Huawei Mate 20 Lite]]
+|2018d = [[Huawei Mate 20]]
+|2018e = [[Huawei Mate 20 Pro]]
+|2018f = [[Huawei Mate 20 X]]
+|2018g = [[Huawei Mate 20 RS Porsche Design]]
+|2019a = [[Huawei Mate 20 X 5G]]
+|2019b = [[Huawei Mate 30]]
+|2019c = [[Huawei Mate 30 5G]]
+|2019d = [[Huawei Mate 30 Pro]]
+|2019e = [[Huawei Mate 30 Pro 5G]]
+|2019f = [[Huawei Mate 30 RS Porsche Design]]
+|2019g = [[Huawei Mate X]]
+|2020a = [[Huawei Mate Xs]]
+|2020b = [[Huawei Mate 30E Pro 5G]]
+|2020c = [[Huawei Mate 40]]
+|2020d = [[Huawei Mate 40 Pro]]
+|2020e = [[Huawei Mate 40 Pro+]]
+|2020f = [[Huawei Mate 40 RS Porsche Design]]
+|2021a = [[Huawei Mate X2]]
+|2021b = [[Huawei Mate 40E]]
+|2021c = [[Huawei Mate 40E 4G]]
+|2021d = [[Huawei Mate X2 4G]]
+|2022a = [[Huawei Mate Xs 2]]
+|2022b = [[Huawei Mate 50]]
+|2022c = [[Huawei Mate 50E]]
+|2022d = [[Huawei Mate 50 Pro]]
+|2022e = [[Huawei Mate 50 RS Porsche Design]]
+|2023a = [[Huawei Mate X3]]
+|2023b = [[Huawei Mate X5]]
+|2023c = [[Huawei Mate 60]]
+|2023d = [[Huawei Mate 60 Pro]]
+|2023e = [[Huawei Mate 60 Pro+]]
+|2023f = [[Huawei Mate 60 RS Ultimate Design]]
+|2024a = [[Huawei Mate XT Ultimate Design]]
+|2024b = [[Huawei Mate 70]]
+|2024c = [[Huawei Mate 70 Pro]]
+|2024d = [[Huawei Mate 70 Pro+]]
+|2024e = [[Huawei Mate 70 RS Ultimate Design]]
+|2024f = [[Huawei Mate X6]]
+|2025a = [[Huawei Mate XTs]]
+|2025b = [[Huawei Mate 70 Air]]
+|2025c = [[Huawei Mate 80]]
+|2025d = [[Huawei Mate 80 Pro]]
+|2025e = [[Huawei Mate 80 Pro Max]]
+|2025f = [[Huawei Mate 80 RS Ultimate Design]]
+|2025g = [[Huawei Mate X7]]
+|2026a = [[Huawei Mate XT 2 Ultimate Design]]
+|2026b = [[Huawei Mate 90]]
+|2026c = [[Huawei Mate 90 Pro]]
+|2026d = [[Huawei Mate 90 RS Ultimate Design]]
+|2026e = [[Huawei Mate 90 Pro Max]]
+}}
+
+===Huawei Ascend Mate===
+{{main|Huawei Ascend Mate}}
+The Huawei Ascend Mate smartphone was announced in 2013 at [[Consumer Electronics Show|CES]]. It was released in [[China]] in February 2013; its international release was in March 2013.
+
+*Display: 6.1-inch IPS display with 720×1280 pixel resolution
+*RAM: 1 or 2&nbsp;GB
+*Battery: 4050&nbsp;mAh
+
+===Huawei Ascend Mate 2 4G===
+{{main|Huawei Ascend Mate 2 4G}}
+Huawei announced the Huawei Ascend Mate 2 4G smartphone at CES in 2014.
+
+*Display: 6.1-inch display with 720×1280 pixel resolution
+*Processor: Qualcomm Snapdragon 400
+
+===Huawei Ascend Mate 7===
+{{main|Huawei Ascend Mate 7}}
+Released September 2014
+
+*Display: 6.0 inches, 1080 × 1920 pixels
+*Processor: HiSilicon Kirin 925
+
+=== Huawei Mate S ===
+{{main|Huawei Mate S}}
+Huawei announced the Huawei Mate S smartphone on September 2, 2015, at [[Internationale Funkausstellung Berlin|IFA]] in [[Berlin]].<ref>{{cite web|last1=Dobie|first1=Alex|title=Huawei officially announces the Mate S with Force Touch technology|url=https://www.androidcentral.com/huawei-officially-announces-mate-s|website=Android Central|publisher=Mobile Nations|access-date=8 March 2018}}</ref>
+
+*Display: 5.5-inch display with 1080×1920 pixel resolution
+*Processor: HiSilicon Kirin 935
+*RAM: 3&nbsp;GB
+*Battery: 2700&nbsp;mAh
+
+===Huawei Mate 8===
+{{main|Huawei Mate 8}}
+Released on 26 November 2015 in [[China]] and globally Q1 2016.
+
+*Display: 6.0-inch display with 1080×1920 pixel resolution
+*Processor: HiSilicon Kirin 950
+*Ram: 4&nbsp;GB
+
+===Huawei Mate 9===
+{{main|Huawei Mate 9}}
+Released December 2016
+
+*Display: 5.9-inch display IPS LCD capacitive touchscreen
+*Processor: HiSilicon Kirin 960
+*Ram: 4&nbsp;GB
+
+===Huawei Mate 10===
+{{main|Huawei Mate 10}}
+Released October 2017
+
+*Display: 5.9-inch display with 1440 × 2560 pixels
+*Processor: HiSilicon Kirin 970
+*Ram: 6&nbsp;GB
+
+===Huawei Mate SE===
+{{main|Huawei Mate SE}}
+Huawei launched the Huawei Mate SE in the [[United States]] on March 6, 2018. It is an essentially a rebranded version of the international [[Honor 7X]], as the Honor 7X smartphone that had previously been released in the United States was different from the international version.<ref>{{cite web|last1=Whitwam|first1=Ryan|title=Huawei Mate SE launches in the US, but it's just a slightly better Honor 7X|url=https://www.androidpolice.com/2018/03/06/huawei-mate-se-launches-us-just-slightly-better-honor-7x/|website=Android Police|date=6 March 2018|publisher=Illogical Robot LLC|access-date=6 March 2018}}</ref><ref>{{cite web|last1=Gartenberg|first1=Chaim|title=The Huawei Mate SE is a US-branded version of the Honor 7X|url=https://www.theverge.com/circuitbreaker/2018/3/6/17087430/huawei-mate-se-honor-7x-android-phone-budget-4gb-ram-64gb-storage|website=The Verge|date=6 March 2018|publisher=Vox Media, Inc.|access-date=6 March 2018}}</ref><ref>{{cite web|last1=Elder|first1=Duncan|title=Huawei Mate SE is an Honor 7X with more RAM and storage|url=https://www.androidauthority.com/huawei-mate-se-honor-7x-more-ram-and-storage-843307|website=Android Authority|date=6 March 2018|access-date=6 March 2018}}</ref><ref>{{cite web|last1=Cantisano|first1=Timi|title=Huawei Mate SE makes its U.S. debut price at $229.99|url=https://www.neowin.net/news/huawei-mate-se-makes-its-us-debut-priced-at-22999|website=Neowin|publisher=Neowin LLC|access-date=6 March 2018}}</ref>
+
+*Display: 5.93-inch display with 1080×2160 pixel resolution
+*Processor: HiSilicon Kirin 659
+*Storage: 64&nbsp;GB (expandable)
+*RAM: 4&nbsp;GB
+*Battery: 3340&nbsp;mAh
+*Colors: Gray or Gold
+
+===Huawei Mate 20===
+{{Main|Huawei Mate 20}}
+Huawei announced three phones in the Huawei Mate 20 series, the '''Huawei Mate 20''', '''Huawei Mate 20 Pro''', and '''Huawei Mate 20 X''' at an event in [[London]], England on October 16, 2018, after announcing the cheaper '''Huawei Mate 20 lite''' in [[Berlin]], [[Germany]] on August 31, 2018.<ref>{{cite web|last1=Kerns|first1=Taylor|title=Huawei announces Mate 20 and Mate 20 Pro with big batteries and triple rear cameras, starting at €799|url=https://www.androidpolice.com/2018/10/16/huawei-announces-mate-20-mate-20-pro-big-batteries-triple-rear-cameras-starting-e799/|website=Android Police|date=16 October 2018|publisher=Illogical Robot LLC}}</ref><ref>{{cite web|last1=Porter|first1=Jon|title=Huawei announces 7.2-inch Mate 20 X|url=https://www.theverge.com/2018/10/16/17983328/huawei-mate-20-x-release-date-news-features|website=The Verge|date=16 October 2018|publisher=Vox Media, Inc.}}</ref><ref>{{cite web|last1=Simons|first1=Hadlee|title=Huawei Mate 20 lite announced: Four cameras, Kirin 710, AI everywhere|url=https://www.androidauthority.com/huawei-mate-20-lite-898630/|website=Android Authority|date=31 August 2018 }}</ref>
+
+===Huawei Mate X===
+{{main|Huawei Mate X}}
+The Mate X is Huawei's first foldable device.<ref>{{Cite web|url=https://www.gsmarena.com/huawei_mate_x_arrives_with_foldable_screen_and_55w_supercharge-news-35673.php|title=Huawei Mate X arrives with foldable screen and 55W SuperCharge|website=gsmArena|date=24 February 2019|access-date=24 February 2019}}</ref> The phone offers an 8-inch OLED display that folds outwards, with a wraparound design. While folded, there is a 6.6-inch screen on the front and a 6.38-inch screen on the back.<ref>{{Cite web|url=https://techlomedia.in/2019/02/huawei-mate-x-foldable-phone-with-5g-support-launched-at-mwc-2019-65804/|title= Huawei Mate X foldable phone with 5G support launched at MWC 2019 |website=techlomedia|date=24 February 2019|access-date=24 February 2019}}</ref><ref>{{Cite web|url=https://arstechnica.com/gadgets/2019/02/move-over-samsung-huaweis-foldable-smartphone-is-an-absolute-stunner/|title=Move over Samsung, Huawei's foldable smartphone is an absolute stunner|work=[[Ars Technica]]|last=Amadeo|first=Ron|date=24 February 2019|access-date=24 February 2019}}</ref>
+{{clear}}
+
+===Huawei Mate 30===
+{{main|Huawei Mate 30}}
+The Huawei Mate 30 and Pro versions were unveiled on September 19, 2019, in [[Munich]], [[Germany]] and released on September 26, 2019, in [[China]].<ref>{{Cite web|url=https://www.techradar.com/reviews/huawei-mate-30-pro|title=Hands on: Hands on: Huawei Mate 30 Pro review|last=phones|first=James Peckham 2019-09-20T11:39:32Z Mobile|website=TechRadar|language=en|access-date=2019-09-21}}</ref> They are the first models that could be released without pre-installed [[G Suite|Google apps]] because of [[Huawei#US business restrictions|US sanctions]].<ref>{{Cite web|url=https://www.afp.com/en/news/3954/huawei-public-test-it-unveils-sanction-hit-phone-doc-1kd9ly1|title=Huawei in public test as it unveils sanction-hit phone|website=AFP.com|date=16 January 2012|language=en|access-date=2019-09-21|archive-date=2019-09-21|archive-url=https://web.archive.org/web/20190921105337/https://www.afp.com/en/news/3954/huawei-public-test-it-unveils-sanction-hit-phone-doc-1kd9ly1|url-status=dead}}</ref>
+
+===Huawei Mate 40===
+{{main|Huawei Mate 40}}
+The Huawei Mate 40 and Pro versions were unveiled on October 22, 2020, and do not feature [[Google Mobile Services|Google services]]. The Chinese variant featured the operating system HarmonyOS 2.0, marking the start of HarmonyOS as an operating system in the Mate series.<ref>{{Cite news|title=Huawei Mate 40 phones launch despite chip freeze|url=https://www.bbc.co.uk/news/technology-54644999|work=BBC News|date=2020-10-22|access-date=2025-12-02|language=en-GB}}</ref>
+
+===Huawei Mate X2===
+{{main|Huawei Mate X2}}
+The Huawei Mate X2 successor was unveiled on February 22, 2021, and do not feature [[Google Mobile Services|Google services]].<ref>{{Cite news|date=2021-02-22|title=Huawei Mate X2 folding phone unveiled despite chip supply worries|language=en-GB|work=BBC News|url=https://www.bbc.com/news/technology-56155450|access-date=2022-09-10}}</ref>
+
+===Huawei Mate Xs 2===
+The Huawei Mate Xs 2 foldable smartphone was unveiled on April 22, 2022, which features the new [[HarmonyOS]] 2.0 operating system.<ref>{{Cite web|last=Kwan|first=Henry|date=2022-04-22|title=HUAWEI Mate Xs 2 will launch on 28 April 2022|url=https://technave.com/gadget/HUAWEI-Mate-Xs-2-will-launch-on-28-April-2022-29782.html|access-date=2022-09-10|website=TechNave}}</ref>
+
+===Huawei Mate 50===
+{{main|Huawei Mate 50}}
+The Huawei Mate 50, 50E and 50 Pro and 50 RS, the first phones in Mate Series with Huawei's in-house XMAGE imaging were unveiled on September 6, 2022, which features the new [[HarmonyOS]] 3.0 operating system.<ref>{{Cite web|title=Huawei Mate 50 series debuts with SD 8+ Gen 1, variable aperture camera|url=https://www.gsmarena.com/huawei_mate_50_series_debut_with_sd_8_gen_1_variable_aperture_camera-news-55667.php|access-date=2022-09-10|website=GSMArena.com|language=en-US}}</ref>
+
+===Huawei Mate X3===
+{{main|Huawei Mate X3}}
+Huawei Mate X3 foldable was announced on March 23, 2023, and released April 8, 2023 with HarmonyOS 3.1 and EMUI 13.1 globally with Snapdragon 8+ Gen 1 4G chip.<ref>{{Cite web|title=Huawei Mate X3 - Full phone specifications|url=https://www.gsmarena.com/huawei_mate_x3-12186.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+===Huawei Mate 60===
+{{main|Huawei Mate 60}}
+The Huawei Mate 60 series was officially launched on August 29, 2023,<ref name=":0"/> equipped with the HarmonyOS 4.0 operating system.<ref>{{Cite web|title=HUAWEI Mate 60 规格参数 - 华为官网|url=https://consumer.huawei.com/cn/phones/mate60/specs/|archive-url=https://web.archive.org/web/20230830123312/https://consumer.huawei.com/cn/phones/mate60/specs/|archive-date=2023-08-30|access-date=2023-08-30|website=consumer.huawei.com}}</ref><ref name=":1">{{Cite web|last=Lancaster|first=Marco|date=2023-08-31|title=Huawei Mate 60 is also out with Kirin 9000 and XMAGE Camera Setup|url=https://www.gizchina.com/2023/08/30/huawei-mate-60-is-also-out-with-kirin-9000-and-xmage-camera-setup/|access-date=2023-09-06|website=Gizchina.com|language=en-US}}</ref> The promotion emphasizes its ability to carry out satellite telephony through the [[Tiantong (Satellite)|Tiantong system]],<ref name=":0">{{Cite web|date=2023-08-29|title=华为 Mate 60 Pro 正式开售：首发卫星通话，12+512GB 售价 6999 元|url=https://www.ithome.com/0/715/482.htm|archive-url=https://web.archive.org/web/20230829124609/https://www.ithome.com/0/715/482.htm|archive-date=2023-08-29|access-date=2023-08-29|website=IT之家}}</ref><ref>{{Cite web|last=Gloria|date=2021-02-17|title=6G對於半導體以及所有產業來說，將開啟一個新時代和新商機|url=http://iknow.stpi.narl.org.tw/Post/Read.aspx?PostID=17510|archive-url=https://web.archive.org/web/20230831225101/https://iknow.stpi.narl.org.tw/Post/Read.aspx?PostID=17510|archive-date=2023-08-31|access-date=2023-08-31|website=iKnow科技產業資訊室}}</ref><ref>{{Cite web|last=Li|first=Deng|date=2023-08-29|title=Huawei Mate 60 Pro satellite calling costs 100 yuan ($13) for 80 minutes of talktime|url=https://www.huaweicentral.com/huawei-mate-60-pro-satellite-calling-costs-100-yuan-13-for-80-minutes-of-talktime/|archive-url=https://web.archive.org/web/20230830123155/https://www.huaweicentral.com/huawei-mate-60-pro-satellite-calling-costs-100-yuan-13-for-80-minutes-of-talktime/|archive-date=2023-08-30|access-date=2023-08-30|website=Huawei Central|language=en-US}}</ref><ref>{{Cite web|title=为华为Mate 60 Pro提供卫星通话服务，天通卫星系统亮相服贸会|url=https://news.ycwb.com/2023-09/04/content_52183912.htm|access-date=2023-09-06|website=news.ycwb.com}}</ref> and the ability to send and receive short messages through the [[BeiDou|Beidou system]].<ref>{{Cite web|title=HUAWEI Mate 60 - 华为官网|url=https://consumer.huawei.com/cn/phones/mate60/|archive-url=https://web.archive.org/web/20230830123156/https://consumer.huawei.com/cn/phones/mate60/|archive-date=2023-08-30|access-date=2023-08-30|website=consumer.huawei.com|language=zh-CN}}</ref><ref name=":1"/>
+
+According to third-party technical dismantling and analysis, this model is equipped with the Kirin 9000S [[System on a chip|SoC chipset]] developed by [[HiSilicon]], which is a [[7 nm process|7nm process]] chip. According to analysis this chip may have been produced by [[Semiconductor Manufacturing International Corporation|SMIC]].<ref>{{Cite web|title=TechInsights Finds SMIC 7nm (N+2) in Huawei Mate 60 Pro {{!}} TechInsights|url=https://www.techinsights.com/blog/techinsights-finds-smic-7nm-n2-huawei-mate-60-pro|access-date=2023-09-06|website=www.techinsights.com}}</ref><ref>{{Cite news|date=2023-09-04|title=Huawei Teardown Shows Chip Breakthrough in Blow to US Sanctions|author-first1=Vlad|author-last1=Savov|author-first2=Debby|author-last2=Wu|language=en|work=Bloomberg|url=https://www.bloomberg.com/news/features/2023-09-04/look-inside-huawei-mate-60-pro-phone-powered-by-made-in-china-chip|access-date=2023-09-06}}</ref> The launch of the phone garnered significant attention, and was widely touted as a victory against US government sanctions intended to stop Chinese companies from producing or obtaining advanced chips.<ref>{{Cite web|author1=Mark Tyson|date=2023-09-05|title=Chinese Netizens Mock U.S. Sanctions Following Huawei Chip Breakthrough|url=https://www.tomshardware.com/news/chinese-netizens-mock-us-sanctions-following-huawei-chip-breakthrough|access-date=2023-09-06|website=Tom's Hardware|language=en}}</ref><ref>{{Cite web|date=2023-09-05|title=A new Huawei phone has defeated US chip sanctions against China|url=https://qz.com/a-new-huawei-phone-has-defeated-us-chip-sanctions-again-1850803360|access-date=2023-09-06|website=Quartz|language=en}}</ref> Huawei's breakthrough raised concerns within the US government that  technological restrictions alone were unable to prevent Huawei from obtaining advanced chips:<ref>{{Cite news|date=2023-09-07|title=Huawei's Surprise Phone Gives Ammo to Biden Doubters on China|newspaper=Bloomberg|url=https://www.bloomberg.com/news/articles/2023-09-07/huawei-mate-60-pro-phone-gives-ammo-to-biden-doubters-on-china|url-status=live |archive-url=https://web.archive.org/web/20230907191047/https://www.bloomberg.com/news/articles/2023-09-07/huawei-mate-60-pro-phone-gives-ammo-to-biden-doubters-on-china |archive-date=2023-09-07|access-date=2023-09-08|via=彭博社}}</ref> the [[U.S. Department of Commerce]] launched an investigation into the situation at the end of 2023.<ref name="早报 2023 q435">{{cite web|date=2023-09-08|title=美国正式对华为手机芯片展开调查|url=https://www.zaobao.com.sg/news/china/story20230908-1431651|access-date=2023-09-08|website=早报|language=zh|archive-date=2023-09-09|archive-url=https://web.archive.org/web/20230909160521/https://www.zaobao.com.sg/news/china/story20230908-1431651|url-status=dead}}</ref>
+
+===Huawei Mate X5===
+{{main|Huawei Mate X5}}
+Huawei Mate X5 foldable was announced on September 8, 2023, and released September 16, 2023 with HarmonyOS 4 and included the new Kirin 9000s chip like Mate 60 series counterpart.<ref>{{Cite web|title=Huawei Mate X5 - Full phone specifications|url=https://www.gsmarena.com/huawei_mate_x5-12550.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+===Huawei Mate XT===
+{{main|Huawei Mate XT}}
+The Huawei Mate XT, also known as Huawei Mate XT Ultimate Design, is the world's first double-folding, or tri-fold, [[foldable smartphone]].<ref>{{cite web|title=Huawei launches the world's first tri-foldable smartphone despite ongoing US-China friction|url=https://www.euronews.com/next/2025/02/18/huawei-launches-the-worlds-first-tri-foldable-smartphone-despite-ongoing-us-china-friction|website=Euronews|access-date=11 April 2025}}</ref> It was announced on September 10, 2024, and made available for pre-order in [[China]] the same day. It released in China on September 20, 2024, released in Q1 2025 in global markets with EMUI 14.2, global variant of HarmonyOS 4.2 and 4G.<ref>{{Cite web|date=2024-09-20|title=We checked out the world's first triple-screen foldable, and it's bonkers|url=https://www.androidauthority.com/huawei-mate-xt-hands-on-3483398/|access-date=2024-11-15|website=Android Authority|language=en}}</ref>
+
+===Huawei Mate 70===
+{{main|Huawei Mate 70}}
+The Huawei Mate 70 series was released on November 26, 2024, with latest enhanced 7&nbsp;nm Kirin 9020 chip that features complete self developed CPU cores for the first time and preinstalled with HarmonyOS 4.3. The SKU included the Pioneer Edition that bundled [[HarmonyOS NEXT]]/5.0 for early adopters in China.<ref>{{Cite web|title=Huawei Mate 70, 70 Pro, 70 Pro+ and 70 RS officially launched|url=https://soyacincau.com/2024/11/27/huawei-mate-70-70-pro-70-pro-plus-70-rs-launch-pricing-features/|website=SoyaCincau|access-date=2025-12-02|language=en-US}}</ref>
+
+===Huawei Mate X6===
+{{main|Huawei Mate X6}}
+Huawei Mate X6 foldable released November 26, 2024 with HarmonyOS 4.3 standard SKUs. The SKU included the Pioneer Edition that bundled [[HarmonyOS NEXT]]/5.0 for early adopters in China with Kirin 9020 series chip. The device expanded in global markets with December 12 official announcement in Dubai<ref>{{Cite web|title=HUAWEI's latest foldable is a great example of year-on-year improvements done right|url=https://www.androidauthority.com/huawei-mate-x6-global-launch-3508167/|website=Android Authority|date=2024-12-12|access-date=2025-12-02|language=en}}</ref> and went on sale globally on January 6, 2025, with 4G, EMUI 15, HarmonyOS 4.3 global variant software on board.<ref>{{Cite web|title=Huawei Mate X6 Now Available Globally|url=https://mobilemall.co/blog/huawei-mate-x6-now-available-globally/|website=MobileMall Blog|date=2024-12-13|access-date=2025-12-02|language=en-US|first=Sagar|last=Bakre}}</ref>
+
+===Huawei Mate XTs===
+Mate XTs Ultimate Design, a sequel to [[Huawei Mate XT|Mate XT Ultimate Design]] has been released on September 4, 2025, running [[HarmonyOS NEXT|HarmonyOS 5.1]] with improved Kirin 9020 chip debuted in Mate 70 series.<ref>{{Cite web|title=Huawei launches second trifold smartphone at $2,500 as it looks to cement comeback|url=https://www.cnbc.com/2025/09/04/huawei-mate-xts-trifold-launch-specs-price-features.html|website=CNBC|date=2025-09-04|access-date=2025-12-02|language=en|first=Arjun|last=Kharpal}}</ref>
+
+===Huawei Mate 70 Air===
+Mate 70 Air, an Air variant of Mate 70 series has been released on November 6, 2025, running [[HarmonyOS NEXT|HarmonyOS 5.1]] with 7&nbsp;nm Kirin 9020 chip and has outsold [[IPhone Air|Apple iPhone Air]] in the Chinese market of 120,000 units of the 47th week challenging struggling competitors in the Android market.<ref>{{Cite web|title=Huawei Mate 70 Air challenging Apple's slimmest phone in sales|url=https://www.huaweicentral.com/huawei-mate-70-air-challenging-apples-slimmest-phone-in-sales/|website=Huawei Central|date=2025-11-29|access-date=2025-12-02|language=en-US|first=Emiko|last=Matsui}}</ref>
+
+===Huawei Mate 80===
+{{main|Huawei Mate 80}}
+Huawei Mate 80 series with Mate 80, Pro, Pro Max and RS Ultimate Design was announced on November 25, 2025, and went on sale November 28, 2025 officially with [[HarmonyOS|HarmonyOS 6]] preinstalled with latest 5&nbsp;nm Kirin 9030 and Kirin 9030 Pro chips with NearLink E2.0 on board that features the highest bright display of any smartphone in the market of 8,000 nits and featured 5G and 5GA as Huawei's 5A network enhance feature on status bar for the first time since [[Huawei Mate 40]] series with 5G status bar.<ref>{{Cite web|title=Huawei Mate 80, Pro, Pro Max and RS Ultimate Design: Specs Comparison|url=https://www.huaweicentral.com/huawei-mate-80-pro-pro-max-and-rs-ultimate-design-specs-comparison/|website=Huawei Central|date=2025-11-26|access-date=2025-12-02|language=en-US|first=Emiko|last=Matsui}}</ref><ref>{{Cite web|date=2025-11-25|title=Huawei Kirin 9030 Mobile SoC Benchmarked - Leaked Scores Suggest Room for Improvement|url=https://www.techpowerup.com/343283/huawei-kirin-9030-mobile-soc-benchmarked-leaked-scores-suggest-room-for-improvement|access-date=2025-12-07|website=TechPowerUp|language=en}}</ref><ref>{{Cite web|last=Computer|first=Lunar|date=2025-11-25|title=Huawei's Kirin 9030 Becomes First 5nm Smartphone Chip Made Without Advanced Western Tech|url=https://lunar.computer/huawei-s-kirin-9030-becomes-first-5nm-smartphone-20251125|access-date=2025-12-07|website=Lunar Computer|language=en}}</ref>
+
+===Huawei Mate X7===
+Huawei Mate X7 foldable was announced on November 25, 2025, and went officially on sale on November 28, 2025, with [[HarmonyOS 6]] preinstalled with latest 5&nbsp;nm Kirin 9030 Pro chipset with NearLink E2.0 on board. Huawei officially announced on November 27, 2025, 48 hours after press release conference, that Mate X7 will hit global markets with a December 11, 2025 press conference event in Dubai.<ref>{{Cite web|title=Huawei's Mate X7 Premium Foldable & Mate 80 Launch: Up To 8,000 Nits & Kirin Power|url=https://www.androidheadlines.com/2025/11/huawei-mate-x7-mate-80-launches-specs-8000-nits-kirin.html|website=Android Headlines|date=2025-11-25|access-date=2025-12-02|language=en-US|first=Jean|last=Leon}}</ref><ref>{{Cite web|title=Huawei Mate X7 to hit global platform on December 11|url=https://www.huaweicentral.com/huawei-mate-x7-to-hit-global-platform-on-december-11/|website=Huawei Central|date=2025-11-27|access-date=2025-12-02|language=en-US|first=Emiko|last=Matsui}}</ref><ref>{{Cite web|last=Ganti|first=Anil|date=2025-11-25|title=Kirin 9030: SMIC's first 5 nm class smartphone SoC debuts on Geekbench alongside Huawei Mate 80 Pro Max|url=https://www.notebookcheck.net/Kirin-9030-SMIC-s-first-5-nm-class-smartphone-SoC-debuts-on-Geekbench-alongside-Huawei-Mate-80-Pro-Max.1170391.0.html|access-date=2025-12-07|website=Notebookcheck|language=en}}</ref>
+
+=== Huawei Mate 90 ===
+
+== Tablets ==
+{{timeline of release years
+| range1 = 2019 -
+| title = MatePad
+| 2019 = Huawei MatePad Pro
+| 2020 = Huawei MatePad
+|2021=Huawei MatePad 11|2022=Huawei MatePad SE|2021b=Huawei MatePad Pro|2022b=Huawei MatePad|2022c=Huawei MatePad Pro 11|2022d=Huawei MatePad C5e|2023a=Huawei MatePad 11 (2023)|2023b=MatePad Air|2023c=Huawei MatePad 11.5|2023d=Huawei MatePad Pro 13.2|2024a=Huawei MatePad 11.5 S|2024b=Huawei MatePad SE 11|2024c=Huawei MatePad Pro 12.2 (2024)|2024d=Huawei MatePad Pro 12.2(2024)|2024e=Huawei MatePad SE 11|2024f=Huawei MatePad Pro 12.2 (2024)|2024g=Huawei MatePad Air (2024)|2024h=Huawei MatePad 12X|2024i=Huawei MatePad 11.5 (2024)|2024j=Huawei MatePad Pro 13.2 (2025)|2025a=Huawei MatePad 11.5 S(2025)|2025b=Huawei MatePad Air (2025)|2025c=Huawei MatePad Mini|2025d=Huawei MatePad 12X (2025)|2025e=Huawei MatePad Edge|2026a=MatePad Pro Max}}
+
+=== Huawei MatePad Pro ===
+{{main|Huawei MatePad Pro}}
+
+The Huawei MatePad Pro was announced on 25 November 2019 and was officially released on 12 December 2019. It is one of Huawei's devices to feature no [[Google Products|Google services]] just like many of the company's other recently released devices but still retains [[Android 10]] as the source code for [[EMUI|EMUI 10.1]]. The tablet received mainly positive reviews from critics but was criticised for its camera and lack of a wide variety of apps.<ref>{{Cite web|title=Hands on with the Huawei MatePad Pro|url=https://www.9to5google.com/2020/02/24/huawei-matepad-pro-5g-hands-on/|website=[[9to5Google]]|date=24 February 2020}}</ref>
+
+=== Huawei MatePad ===
+The Huawei MatePad was announced on 23 April 2020 and was officially released on 28 April 2020. It is one of Huawei's devices to feature no [[Google Products|Google services]] just like many of the company's other recently released devices but still retains [[Android 10]] as the source code for [[EMUI|EMUI 10.1]].<ref>{{Cite web|url=https://www.androidheadlines.com/2020/04/huawei-matepad-announcement.html|title = Huawei MatePad Announced with More Appealing Design Than the 'Pro' Model|date = 24 April 2020}}</ref>
+
+=== Huawei MatePad 11 ===
+The Huawei MatePad 11 was announced June 2, 2021 during Huawei's HarmonyOS 2 launch and it was officially released on July 13, 2021. It is one of Huawei's first tablet devices to have HarmonyOS 2 pre-installed globally.<ref>{{Cite web |title=Huawei MatePad 11 (2021) - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_11_(2021)-10943.php |access-date=2022-08-29 |website=www.gsmarena.com}}</ref>
+
+=== Huawei MatePad Pro ===
+The Huawei MatePad Pro 2021 line of 10.8 and 12.6-inch tablets was announced on June 2, 2021, during Huawei's HarmonyOS 2 launch and it was officially released on June 25, 2021, globally which marks the world's first tablets to have HarmonyOS pre-installed.<ref>{{Cite web |title=Huawei MatePad Pro 10.8 (2021) - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_pro_10_8_(2021)-10938.php |access-date=2022-08-29 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Huawei MatePad Pro 12.6 (2021) - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_pro_12_6_(2021)-10942.php |access-date=2022-08-29 |website=www.gsmarena.com}}</ref>
+
+=== Huawei MatePad SE ===
+The Huawei MatePad SE was announced on April 28, 2022, and was officially released May 10, 2022 globally with HarmonyOS 2 pre-installed.<ref>{{Cite web |title=Huawei MatePad SE - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_se-11506.php |access-date=2022-08-29 |website=www.gsmarena.com}}</ref>
+
+=== Huawei MatePad ===
+The Huawei MatePad 10.4 2022 model was announced on May 13, 2022, which was released on the same day globally with [[Android 10]] as the source code for [[EMUI]] 10.1 pre-installed.<ref>{{Cite web |title=Huawei MatePad 10.4 (2022) - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_10_4_(2022)-11525.php |access-date=2022-08-29 |website=www.gsmarena.com}}</ref>
+
+=== Huawei MatePad Pro 11 ===
+The Huawei MatePad Pro 11 was announced on July 27, 2022, during Huawei's HarmonyOS 3 launch and was released August 10, 2022 globally with HarmonyOS 3 pre-installed.<ref>{{Cite web |title=Huawei MatePad Pro 11 (2022) - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_pro_11_(2022)-11720.php |access-date=2022-08-29 |website=www.gsmarena.com}}</ref>
+
+=== Huawei MatePad C5e ===
+The Huawei MatePad C5e was announced on October 19, 2022, with Android 10 based EMUI and was released November 2022 with Android 10 pre-installed.<ref>{{Cite web|title=Huawei MatePad C5e - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_c5e-11942.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad 11 (2023) ===
+Huawei MatePad 11 (2023) model came with HarmonyOS 3.1 on March 31, 2023, and PaperMatte Edition in November 2023.<ref>{{Cite web |title=Huawei MatePad 11 (2023) - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_11_(2023)-12185.php |access-date=2024-05-11 |website=www.gsmarena.com}}</ref><ref>{{Cite web |last=Sin |first=Ben |title=Huawei MatePad 11 PaperMatte Review: Versatile Tablet Can Be Both E-Ink And Conventional Slate |url=https://www.forbes.com/sites/bensin/2023/11/07/huawei-matepad-11-papermatte-review-versatile-tablet-can-be-both-e-ink-and-conventional-slate/ |access-date=2024-05-11 |website=Forbes |language=en}}</ref>
+
+=== Huawei MatePad Air ===
+Huawei MatePad Air model announced May 18, 2023 and released July 22, 2023, preinstalled with HarmonyOS 3.1. Alongside PaperMatte Edition on December 13, 2023, in European markets.<ref>{{Cite web |title=Huawei MatePad Air - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_air-12415.php |access-date=2024-05-11 |website=www.gsmarena.com}}</ref><ref>{{Cite web |last=Michail |title=Huawei MatePad Air PaperMatte Edition announced, MateBook D 16 2024 comes to Europe |url=https://www.gsmarena.com/huawei_matepad_air_papermatte_edition_announced_matebook_d_16__2024_comes_to_europe-news-60895.php |access-date=2024-05-11 |website=GSMArena.com |language=en-US}}</ref><ref>{{Cite web |last=Alexandr |title=Huawei MatePad Air Review — instead of a book, laptop and smartphone |url=https://mrandroid.ru/obzor-huawei-matepad-air-vmesto-knizhki-noutbuka-i-smartfona/ |access-date=2024-06-13 |website=mrandroid.ru |date=13 June 2024 |language=ru-RU}}</ref>
+
+=== Huawei MatePad 11.5 ===
+Huawei MatePad 11.5 model announced May 18, 2023 and released July 22, 2023 preinstalled with HarmonyOS 3.1.<ref>{{Cite web |title=Huawei MatePad 11.5 - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_11_5-12420.php |access-date=2024-05-11 |website=www.gsmarena.com}}</ref>
+
+=== Huawei MatePad Pro 13.2 ===
+The Huawei MatePad Pro 13.2 was announced and released on September 25, 2023, during Huawei's Autumn New Product Launch Conference with [[HarmonyOS]] 4 pre-installed with Kirin 9000&nbsp;W Wi-Fi only variant of Kirin 9000s.<ref>{{Cite web |last=Udin |first=Efe |date=2023-09-25 |title=Huawei MatePad Pro 13.2 is released - The world's thinnest & lightest edge-to-edge tablet |url=https://www.gizchina.com/2023/09/25/huawei-matepad-pro-13-2-2/ |access-date=2023-09-28 |website=Gizchina.com |language=en-US}}</ref><ref>{{Cite web |title=Huawei MatePad Pro 13.2 goes on sale, offers 144Hz OLED display, Kirin 9000s, 10,100mAh battery, and more |date=28 September 2023 |url=https://www.gizmochina.com/2023/09/28/huawei-matepad-pro-13-2-goes-on-sale-offers-144hz-oled-display-kirin-9000s-10100mah-battery-and-more/}}</ref>
+
+On April 8, 2024, Huawei expanded the MatePad Pro 13.2-inch tablet line with a SIM card version on a SKU model called Collector's Edition with Kirin 9000s in black colour via Huawei VMALL in China.<ref>{{Cite web |last=Amit |date=2024-04-08 |title=Huawei MatePad Pro 13.2-inch tablet adds new SIM card version |url=https://www.huaweiupdate.com/huawei-matepad-pro-13-2-inch-tablet-adds-new-sim-card-version/ |access-date=2024-04-08 |website=Huawei Update}}</ref><ref>{{Cite web |last=Matsui |first=Emiko |date=2024-04-08 |title=Huawei releases new MatePad Pro 13.2 SIM card variant in Black color |url=https://www.huaweicentral.com/huawei-releases-new-matepad-pro-13-2-sim-card-variant-in-black-color/ |access-date=2024-04-08 |website=Huawei Central |language=en-US}}</ref><ref>{{Cite web |last=Matsui |first=Emiko |date=2024-04-09 |title=Huawei MatePad Pro 13.2 Collector's Edition gets new SIM card variant |url=https://www.huaweicentral.com/huawei-matepad-pro-13-2-collectors-edition-gets-new-sim-card-variant/ |access-date=2024-04-09 |website=Huawei Central |language=en-US}}</ref>
+
+On May 8, 2024, the company revealed poster for new colour variant expansion in China with MatePad Pro 13.2 tablet line that comes with GoPaint application pre-installed ahead of event on May 15, 2024.<ref>{{Cite web |last=Matsui |first=Emiko |date=2024-05-08 |title=Huawei to unveil new MatePad Pro 13.2 color variant with GoPaint app on May 15 |url=https://www.huaweicentral.com/huawei-to-unveil-new-matepad-pro-13-2-color-variant-with-gopaint-app-on-may-15/ |access-date=2024-05-11 |website=Huawei Central |language=en-US}}</ref>
+
+=== Huawei MatePad 11.5 S ===
+The Huawei MatePad 11.5 S was announced on May 7, 2024, for later release in the same month during Huawei's Innovative Product Launch in Dubai that comes with GoPaint pre-installed with HarmonyOS 4.2 software, Papermatte Edition in global markets.<ref>{{Cite web |title=Huawei MatePad 11.5 S - Full tablet specifications |url=https://www.gsmarena.com/huawei_matepad_11_5_s-12993.php |access-date=2024-05-11 |website=www.gsmarena.com}}</ref><ref>{{Cite web |last=Mandal |first=Sovan |date=2024-05-09 |title=Huawei MatePad PaperMatte Edition Launched |url=https://goodereader.com/blog/tablet-slates/huawei-matepad-papermatte-edition-launched |access-date=2024-05-11 |website=Good e-Reader |language=en-CA}}</ref>
+
+=== Huawei MatePad SE 11 ===
+
+Huawei MatePad SE 11 budget tablet went global via Huawei online store on June 9, 2024, with HarmonyOS 2.0 preinstalled.<ref>{{Cite news|title=Huawei MatePad SE 11 With 7,000mAh Battery, M-Pen Lite Stylus Support Launched: Specifications - Gadget Scoop|url=https://gadgetscoop.com/2024/06/10/huawei-matepad-se-11-with-7000mah-battery-m-pen-lite-stylus-support-launched-specifications/|work=Gadget Scoop|date=2024-06-10|access-date=2025-12-02|archive-url=https://web.archive.org/web/20250525021718/https://gadgetscoop.com/2024/06/10/huawei-matepad-se-11-with-7000mah-battery-m-pen-lite-stylus-support-launched-specifications/|archive-date=2025-05-25|language=en-US|last=admin|url-status=live}}</ref><ref>{{Cite web|title=Huawei MatePad SE 11 - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_se_11-13135.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad Pro 12.2 (2024) ===
+Huawei MatePad Pro 12.2 (2024) was launched on August 6, 2024, with Kirin T91 chip variant<ref>{{Cite news |last=PhoneDB |title=HiSilicon Kirin T91 Hi36A0 datasheet {{!}} Processor Specs {{!}} PhoneDB |url=https://phonedb.net/index.php?m=processor&id=989&c=hisilicon_kirin_t91_hi36a0&d=detailed_specs |archive-url=https://web.archive.org/web/20250709195326/https://phonedb.net/index.php?m=processor&id=989&c=hisilicon_kirin_t91_hi36a0&d=detailed_specs |archive-date=2025-07-09 |access-date=2025-12-02 |language=en |url-status=live }}</ref> of Kirin 9000s and HarmonyOS 4.2 out of the box.<ref>{{Cite web|title=Huawei launches MatePad Pro 12.2 tablet with dual-layer OLED display|url=https://www.gizmochina.com/2024/08/06/huawei-launches-matepad-pro-12-2-tablet-with-dual-layer-oled-display/|website=Gizmochina|date=2024-08-06|access-date=2025-12-02|language=en-US|last=Rajesh}}</ref><ref>{{Cite web|title=Huawei MatePad Pro 12.2 (2024) - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_pro_12_2_(2024)-13250.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad Air (2024) ===
+Huawei MatePad Air (2024) Chinese variant of MatePad 12X was launched on August 6, 2024, with Kirin T90A<ref>{{Cite news|title=HiSilicon Kirin T90A Hi36A0 {{!}} Processor Specs {{!}} PhoneDB|url=https://phonedb.net/index.php?m=processor&id=984&c=hisilicon_kirin_t90a_hi36a0|access-date=2025-12-02|archive-url=https://web.archive.org/web/20250826182716/https://phonedb.net/index.php?m=processor&id=984&c=hisilicon_kirin_t90a_hi36a0|archive-date=2025-08-26|language=en|last=PhoneDB|url-status=live}}</ref> chip and HarmonyOS 4.2 out of the box in China.<ref>{{Cite web|title=Huawei MatePad Air (2024) arrives with ultra-thin design and 1,000-nit display|url=https://www.notebookcheck.net/Huawei-MatePad-Air-2024-arrives-with-ultra-thin-design-and-1-000-nit-display.871897.0.html|website=Notebookcheck|date=2024-08-06|access-date=2025-12-02|language=en|first=Alex|last=Alderson}}</ref>
+
+=== Huawei MatePad 12 X ===
+Huawei launched global variant of MatePad Air dubbed as MatePad 12X with HarmonyOS 4.2 out of the box that included PaperMatte Display on September 19, 2024, and went on sale on October 22, 2024.<ref>{{Cite web|title=Huawei launches MatePad 12 X globally with PaperMatte display, sleek design, creative tools & more|url=https://www.gizmochina.com/2024/09/19/huawei-matepad-12-x-launched-globally/|website=Gizmochina|date=2024-09-19|access-date=2025-12-02|language=en-US|last=Soumyakanti}}</ref><ref>{{Cite web|title=Huawei MatePad 12 X - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_12_x-13352.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad 11.5 (2024) ===
+On October 30, 2024, Huawei launched the mid range MatePad 11.5 tablet with Kirin 8000 chipset and HarmonyOS 4.2 preinstalled.<ref>{{Cite web |last=Matsui |first=Emiko |date=2024-10-30 |title=Huawei launches MatePad 11.5 2024 with 7700mAh battery and HarmonyOS 4.2 |url=https://www.huaweicentral.com/huawei-launches-matepad-11-5-2024-with-7700mah-battery-and-harmonyos-4-2/ |access-date=2025-12-06 |website=Huawei Central |language=en-US}}</ref>
+
+=== Huawei MatePad Pro 13.2 (2025) ===
+Huawei MatePad Pro 13.2 (2025) model was launched on November 26, 2024, standard version with Kirin T92 Octo-core SoC chip and HarmonyOS 4.3 out of the box while Pioneer SKU in China bundled [[HarmonyOS NEXT]]/5.0 out of the box for early adopters. The tablet went on sale on December 12, 2024.<ref>{{Cite web|title=Huawei MatePad Pro 13.2 (2025) - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_pro_13_2_(2024)-13523.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref> The global version was announced on February 18, 2025, with HarmonyOS 4.3 out of the box which went officially on sale on February 28, 2025, that included [[European Union|EU]] and [[United Kingdom|UK]] markets.<ref>{{Cite web|title=Huawei confirms MatePad Pro 13.2 2025 debut for global consumers|url=https://www.huaweicentral.com/huawei-confirms-matepad-pro-13-2-2025-debut-for-global-consumers/|website=Huawei Central|date=2025-02-11|access-date=2025-12-02|language=en-US|first=Emiko|last=Matsui}}</ref><ref>{{Cite web|title=Huawei MatePad Pro 13.2 2025 now available in EU & UK with early-bird offers & discounts|url=https://www.gizmochina.com/2025/02/28/huawei-matepad-pro-13-2-2025-now-available-eu-uk/|website=Gizmochina|date=2025-02-28|access-date=2025-12-02|language=en-US|last=Sudhanshu}}</ref>
+
+=== Huawei MatePad Pro 12.2 (2025) ===
+Huawei announced and released mid-range MatePad Pro 12.2 (2025) on May 15, 2025, with 7&nbsp;nm Kirin T92A variant of Kirin T92 SoC chip with HarmonyOS 4.3 out of the box in China and globally that includes EU and UK markets.<ref>{{Cite web|title=Huawei MatePad Pro 12.2 (2025) - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_pro_12_2_(2025)-13870.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref><ref>{{Cite web|title=Huawei MatePad Pro 12.2 2025 Brings PaperMatte Display and Flagship Specs to Global Markets {{!}} Tablet News|url=https://tablet-news.com/huawei-matepad-pro-12-2-2025-brings-papermatte-display-and-flagship-specs-to-global-markets/|date=2025-05-16|access-date=2025-12-02|language=en-US|first=Radu|last=Iorga}}</ref>
+
+=== Huawei MatePad 11.5 (2025) ===
+Huawei announced mid range budget MatePad 11.5 on July 10, 2025, with a mid range budget Kirin T82B variant chip of Kirin 8 series with HarmonyOS 4.3 factory software out of the box.<ref>{{Cite web|title=Huawei MatePad 11.5 (2025) launches with Kirin 8020 chipset and a 10,100mAh battery|url=https://me.mashable.com/tech/58154/huawei-matepad-115-2025-launches-with-kirin-8020-chipset-and-a-10100mah-battery|website=Mashable ME|date=2025-07-11|access-date=2025-12-02|language=en-ae|first=Ayush|last=Chourasia}}</ref><ref>{{Cite web|title=Huawei MatePad 11.5 (2025) - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_11_5_(2025)-14008.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad 11.5 S (2025) ===
+Huawei announced lower end mid range budget variant MatePad 11.5S on August 15, 2025, with [[HarmonyOS NEXT|HarmonyOS 5.0.1]] (NEXT) out of the box in China with Octo-core Kirin chip which went on sale on August 21, 2025.<ref>{{Cite web|title=Huawei MatePad 11.5 S (2025) - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_11_5_s_(2025)-14083.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad Air (2025) ===
+Huawei announced MatePad Air 2025 mid range, Chinese variant of MatePad 12X 2025 that bundled with [[HarmonyOS NEXT|HarmonyOS 5.0.1]] (NEXT) out of the box in China with Kirin 9000W.<ref>{{Cite web|title=Huawei MatePad Air (2025) - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_air_(2025)-14084.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref><ref>{{Cite web|title=Huawei MatePad Air 2025 Processor: Kirin 9000W Performance And Full Specs Explained|url=https://www.acciyo.com/huawei-matepad-air-2025-processor-kirin-9000w-performance-and-full-specs-explained/|date=2025-10-18|access-date=2025-12-02|language=en-US|last=Acciyo}}</ref>
+
+=== Huawei MatePad Mini ===
+Huawei announced the smaller compact affordable MatePad Mini 8.8' inch tablet on September 4, 2025, with [[HarmonyOS NEXT|HarmonyOS 5.1]] with Kirin 9010 5G chip variant<ref>{{Cite web|title=Huawei MatePad Mini has a flagship 5G chip, but it's not 9020!|url=https://www.huaweicentral.com/huawei-matepad-mini-has-a-flagship-5g-chip-but-its-not-9020/|website=Huawei Central|date=2025-09-03|access-date=2025-12-02|language=en-US|first=Emiko|last=Matsui}}</ref> of Pura 70 series chip out of the box and went officially on sale in China on September 13, 2025. It has been the first mini tablet from Huawei since Huawei MatePad T8<ref>{{Cite web|title=Huawei MatePad T8 - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_t8-10231.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref> in May 2020.<ref>{{Cite web|title=Huawei MatePad Mini - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_mini_5g-14122.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+Huawei launched a Reading Edition SKU on December 1, 2024, with a price cut in China that include the same configurations as the standard SKU.<ref>{{Cite web|title=Huawei MatePad Mini Reading Edition gets a price decline|url=https://www.huaweicentral.com/huawei-matepad-mini-reading-edition-gets-a-price-decline/|website=Huawei Central|date=2025-12-01|access-date=2025-12-02|language=en-US|first=Deng|last=Li}}</ref>
+
+=== Huawei MatePad 12 X (2025) ===
+Huawei announced and launched global variant of MatePad Air on September 19, 2025, a mid range tablet that features HarmonyOS 4.3 out of the box with Kirin T92B variant chip.<ref>{{Cite web|title=Huawei MatePad 12 X (2025) - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_12_x_(2025)-14169.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad Edge ===
+Huawei MatePad Edge 2-in-1 tablet PC officially announced on November 25, 2025, replacing [[Huawei MateBook|MateBook E]] series that had Intel and Windows 11 Home edition. The MatePad Edge features HarmonyOS 5.1 that includes both tablet mode and PC mode with a 7&nbsp;nm Kirin X90 PC series chip configuration out of the box with Kirin X90 powerful SKU features liquid cooling while lower end Kirin 90A SKU feature a soft screen like PaperMatte MatePad tablets with both SKUs featuring owl-like fans setup. It supports NearLink M-Pen for drawing. The software on MatePad Edge enables flexibility for users that enables native mobile, tablet and PC apps setup alongside compatibility utility of Android containers like EasyAbroad and DroiTong on tablet mode, alongside PC mode side with Oseasy and Kaimaster Armor Master for Windows 11 ARM-based virtual machine environments with a four swipe of the trackpad.<ref>{{Cite web|title=Huawei MatePad Edge 2-in-1 tablet unveiled with 14.2-inch display, PC level processor, 12900mAh battery and more|url=https://www.huaweicentral.com/huawei-matepad-edge-unveiled/|website=Huawei Central|date=2025-11-25|access-date=2025-12-02|language=en-US|first=Deng|last=Li}}</ref><ref>{{Cite web|title=Huawei MatePad Edge - Full tablet specifications|url=https://www.gsmarena.com/huawei_matepad_edge-14316.php|website=www.gsmarena.com|access-date=2025-12-02}}</ref>
+
+=== Huawei MatePad Pro Max ===
+In 2026, Huawei launched the MatePad Pro Max, its thinnest and lightest high-end tablet to date, weighing about 509 grams in its PaperMatte version and measuring just 4.7&nbsp;mm thick, featuring the classic 13.2“ screen size, it replaced the 12.2” MatePad Pro from 2025 and boasts a flexible OLED PaperMatte Display that delivers a massive 94% screen-to-body ratio with an ultra-thin 3.55&nbsp;mm bezel. On the software side, the PaperMatte version features the Kirin T93 Pro, a 9-core processor.<ref>{{Cite web |title=HUAWEI MatePad Pro Max Specifications - HUAWEI Global |url=https://consumer.huawei.com/en/tablets/matepad-pro-max/specs/ |access-date=2026-07-30 |website=consumer.huawei.com}}</ref>
+
+The main purpose of this tablet is to be as useful as a PC, including apps like GoPaint and Huawei Notes, as well as incorporating the desktop version of WPS Office, which for the first time integrates AI tools, allowing to create documents, spreadsheets, and slide presentations with the help of artificial intelligence.<ref>{{Cite web |title=HUAWEI MatePad Pro Max - HUAWEI Global |url=https://consumer.huawei.com/en/tablets/matepad-pro-max/ |access-date=2026-07-30 |website=consumer.huawei.com |language=en}}</ref>
+
+=== Huawei MatePad Air ===
+In August 2026, Huawei presented the MatePad Air.<ref>{{Cite web |last=Matsui |first=Emiko |date=2026-07-14 |title=Huawei introduces MatePad Air 2026 with slimmer look, Pro-like features |url=https://www.huaweicentral.com/huawei-introduces-matepad-air-2026/ |access-date=2026-11-04 |website=Huawei Central |language=en-US}}</ref> An ultra-slim, productivity-focused 12-inch tablet featuring an OLED PaperMatte display and Kirin hardware. This tablet features a lighter version of the original MatePad with specs that keep it as one of the top tablets on the market.<ref>{{Cite web |title=HUAWEI MatePad Air Specifications - HUAWEI KSA |url=https://consumer.huawei.com/sa-en/tablets/matepad-air/specs/ |access-date=2026-11-04 |website=consumer.huawei.com}}</ref>  Its made for productivity, studying and creative work, helped by its light design and his practicity. It features an attachable keyboard that makes easier the work in this device.
+
+== Accessories ==
+=== Huawei M-Pen ===
+[[File:Huawei M-Pen 3 (Oct 1, 2025).jpg|thumb|Huawei M-Pen 3]]
+The '''M-Pen''' or later the '''M-Pencil''' are a series of [[active pen]] developed for selected Mate smartphones, MatePad tablets and [[Huawei MateBook|MateBook]] laptop computers, first released alongside the [[Huawei Mate 20 X|Mate 20 X]] in November 2018. The latest model, the M-Pencil Pro, was released in August 2025 and supports [[haptic technology|tactile feedback]] and [[NearLink]] tracking.
+
+=== Huawei Wireless Mouse ===
+The Huawei Wireless Mouse is a series of [[AI]]-powered, ergonomic [[wireless mouse]] designed for various Huawei PCs, laptops and tablets. It supports dual-mode data communication, with [[NearLink]] for ultra-low latency and strong anti-interference, and [[Bluetooth 5.4]] for broad compatibility.
+
+=== Huawei XMAGE Z10 ===
+[[File:Huawei xmage z10 in huawei flagship store east nanjing road.jpg|thumb|Huawei XMAGE Z10]]
+The '''XMAGE Z10''' is a detachable 1-10[[magnification|×]] [[lens controller|power zooming]] [[modular camera]] launched in October 2026 for the flagship Mate 90 Pro Max and Mate 90 RS Ultimate Design, onto which the XMAGE Z10 fastens over the round [[camera module]] on the phone's back panel via a [[lens mount]]-like [[bayonet connector]]. The camera module draws power from the phone via a 3-pin [[pogo pin|springed]] [[electrical connector|connector]], and imaging data from the Z10's internal 50&nbsp;[[megapixel|MP]] [[image sensor format#Table of sensor formats and sizes|1-inch]] [[color filter array#List of color filter arrays|RYYB]] [[image sensor]] is [[wireless communication|wireless]]ly [[synchronization (computer science)|synchronized]] to the phone via [[NearLink]]. There is a manual zoom adjustment ring that allows the user to operate the module like a conventional [[zoom lens]], although the actual zooming is done via [[servomotor]]s within the module.
+
+== See also ==
+*[[Huawei Pura series]]
+*[[Huawei MateBook]]
+*[[Huawei MateStation]]
+*[[List of Huawei products]]
+
+== References ==
+<ref>{{Cite web|url=https://consumer.huawei.com/en/phones/mate30-5g/|title=Huawei Mate 30 5G|access-date=2019-09-20|archive-date=2019-09-24|archive-url=https://web.archive.org/web/20190924014148/https://consumer.huawei.com/en/phones/mate30-5g/|url-status=dead}}</ref>
+<ref>{{Cite web|url=https://consumer.huawei.com/en/phones/mate30-pro-5g/|title=Huawei Mate 30 Pro 5G|access-date=2019-09-20|archive-date=2019-09-21|archive-url=https://web.archive.org/web/20190921005314/https://consumer.huawei.com/en/phones/mate30-pro-5g/|url-status=dead}}</ref>
+<ref>{{Cite web|url=https://consumer.huawei.com/en/phones/mate30/|title=Huawei Mate 30|access-date=2019-09-20|archive-date=2019-09-21|archive-url=https://web.archive.org/web/20190921005325/https://consumer.huawei.com/en/phones/mate30/|url-status=dead}}</ref>
+<ref>{{Cite web|url=https://consumer.huawei.com/en/phones/mate30-pro/|title=Huawei Mate 30 Pro|access-date=2019-09-20|archive-date=2019-09-24|archive-url=https://web.archive.org/web/20190924014151/https://consumer.huawei.com/en/phones/mate30-pro/|url-status=dead}}</ref>
+
+{{Reflist}}
+
+{{Huawei}}
+
+[[Category:Huawei products]]
+[[Category:Huawei smartphones]]
+[[Category:Android (operating system) devices]]
+[[Category:Lines of flagship smartphones]]

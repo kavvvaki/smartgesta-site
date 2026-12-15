@@ -1,0 +1,66 @@
+{{infobox information appliance
+| logo = Motorola Edge logo and wordmark.png
+| image =
+| developer = [[Motorola Mobility]]
+| type = [[Smartphone]]s
+| system_on_chip = {{Ubl
+  | [[Qualcomm Snapdragon]] (2020–present)
+  | [[MediaTek]] (2021–present)
+  }}
+| release_date = {{start date and age|2020|04|22|df=y}}
+| image_size = 200px
+| related  = [[Motorola Moto#Moto G|Moto G series]] <br /> [[Motorola Moto#Moto S|Moto S series]] <br /> [[Motorola Moto#Moto X|Moto X series]]
+| website = {{URL|https://www.motorola.com/us/en/family/edge}}
+}}
+
+The '''Motorola Edge series''' (stylized in [[Letter case#All lowercase|all lowercase]]; known as the '''[[Motorola Moto|Moto]] Edge series''' in [[China]]) is a line of smartphones marketed by [[Motorola Mobility]] since 2020, replacing the [[Motorola Moto#Moto X|Moto X]] as the company's mid-range and high-end lineup.
+
+== Products ==
+* [[Motorola Edge (2020)|edge]] (2020)
+* [[Motorola Edge+|edge+]] (2020)
+* [[Motorola Edge S|edge S/moto g100]] (2021)
+* edge 20 Lite
+* edge 20 Fusion
+* [[Motorola Edge 20|edge 20]]
+* edge 20 <small>PRO</small>/edge S <small>PRO</small> (PRC)
+* [[Motorola Edge (2021)|edge (2021)]]
+* edge S30 (PRC)
+* edge X30 (PRC)
+* edge (2022)
+* edge+ (2022)
+* [[Motorola Edge 30|edge 30]] (2022)
+* edge 30 <small>PRO</small> (2022)
+* edge 30 <small>ULTRA</small> (2022)
+* edge 30 <small>FUSION</small>
+* edge 30 <small>NEO</small>
+* edge 40 (2023)
+* edge 40 <small>PRO</small>/edge+ (2023) (US)/edge X40 (PRC)
+* edge 40 <small>NEO</small>
+* [[Motorola edge 50 series|edge 50]]
+* [[Motorola edge 50 series|edge 50 <small>PRO</small>]]
+* [[Motorola Edge 50 Fusion|edge 50 <small>FUSION</small>]]
+* [[Motorola edge 50 series|edge 50 <small>NEO</small>]]
+* [[Motorola edge 50 series|edge 50 <small>ULTRA</small>]]
+* [[Motorola edge 50 series|edge (2024)]]
+* [[Motorola edge 60 series|edge 60 <small>FUSION</small>]]
+* [[Motorola edge 60 series|edge 60]]
+* [[Motorola edge 60 series|edge 60 <small>FUSION</small>]]
+* [[Motorola edge 60 series|edge 60 <small>STYLUS</small>]]
+* [[Motorola Edge 60 Pro|edge 60 <small>PRO</small>]]
+* [[Motorola edge 60 series|edge 60 <small>NEO</small>]]
+* edge 70
+* edge 70 <small>FUSION</small>
+* edge 70 pro
+* edge 70 pro+
+* edge 70 Max (2026)
+
+==References==
+{{Reflist}}
+
+{{Set index article}}
+
+{{Motorola phones|state=collapsed}}
+
+[[Category:Motorola smartphones|Edge]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2020]]

@@ -1,0 +1,143 @@
+{{short description|Smartphone developed by Huawei}}
+{{Use dmy dates|date=October 2016}}
+{{Infobox mobile phone
+| name             = Huawei Nova
+| logo             = Huawei Nova logo.png
+| logo_size        = 250px
+| image            = 
+| image_size       = 
+| manufacturer     = [[Huawei]]
+| networks         = [[2G]] [[GSM|GSM/GPRS/EDGE]] &ndash; 850, 900, 1800, 1900&nbsp;MHz<br />
+[[2G]] [[CDMA2000|CDMA 1xRTT]] &ndash; 800, 850, 1900&nbsp;MHz<br />
+[[3G]] [[TD-SCDMA]] &ndash; 1900, 2000&nbsp;MHz<br/ >
+[[3G]] [[UMTS]] &ndash; 800, 850, 900, 1700, 1900, 2100&nbsp;MHz<br />
+[[3G]] [[Evolution-Data Optimized|CDMA2000 1xEV-DO]]<br />
+[[4G]] [[LTE (telecommunication)|LTE]] &ndash; Bands 1/2/3/4/5/7/8/12/17/18/19/20/28/38/40
+| released         = {{Start date and age|df=yes|2016|9|1}}
+| discontinued     = 
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = 
+| successor        = [[Huawei Nova 2]]
+| related          = 
+| type             = [[Smartphone]]
+| form_factor      = Slate
+| dimensions       = {{convert|141.2|mm|in|abbr=on}}&nbsp;H<br/>
+{{convert|69.1|mm|in|abbr=on}}&nbsp;W<br/>
+{{convert|7.1|mm|in|abbr=on}}&nbsp;D
+| weight           = {{convert|146|g|oz|abbr=on}}
+| os               = [[Android 6.0 Marshmallow|Android 6.0 "Marshmallow" with Emotion UI 4.1]]
+| soc              = [[Qualcomm]] [[Snapdragon 625]]
+| cpu              = <!-- Clock speed, manufacturer, model number, model name, number of cores -->
+| gpu              = 
+| memory           = 3&nbsp;[[Gigabyte|GB]] [[LPDDR3]] [[Random Access Memory|RAM]] (worldwide)<br>4&nbsp;[[Gigabyte|GB]] [[LPDDR3]] [[Random Access Memory|RAM]] (China)
+| storage          = 32&nbsp;GB (worldwide)<br>64&nbsp;GB (China)
+| memory_card      = [[microSD]] up to 128&nbsp;GB
+| battery          = 4.4 V, 3020 mAh (13.29 Wh) [[Li-ion]] battery
+| input            = <!-- Data inputs: keypad or touch screen, push buttons, microphone, accelerometer, gyroscope, GPS, etc. -->
+| display          = 5-inch 1080 x 1920 pixels IPS display, 16M colors
+| external_display = 
+| rear_camera      = 12&nbsp;[[Megapixel|MP]], with autofocus
+| front_camera     = 8&nbsp;[[Megapixel|MP]], with fixed focus
+| sound            = <!-- Sound and audio features e.g. speaker(s), audio jack, vibration motor, etc. -->
+| connectivity     = <!-- Physical and wireless e.g. USB Typ C, Bluetooth 2.1, 802.11b/g/n WiFi, etc. -->
+| other            = <!-- Other key capabilities and specifications not noted above (e.g. WiFi hotspot, Gorilla glass display, etc.) -->
+| sar              = <!-- Specific absorption rate in W/kg -->
+| hac              = <!-- Hearing aid compatibility -->
+| website          = {{URL|https://consumer.huawei.com/en/mobile-phones/nova/index.htm}}
+| references       = <!-- List infobox references here -->
+}}{{For|the Plus version of the model|Huawei Nova Plus}}{{Infobox mobile phone
+| name = Huawei Nova Plus<br/><small>(Huawei G9 Plus)</small>
+| logo = Huawei Nova Plus logo.png
+| logo_size = 250px
+| image = 
+| image_size = 
+| manufacturer = [[Huawei]]
+| networks = [[2G]] [[GSM|GSM/GPRS/EDGE]] &ndash; 850, 900, 1800, 1900&nbsp;MHz<br />
+[[3G]] [[UMTS]] &ndash; 800, 850, 900, 1700, 1900, 2100&nbsp;MHz<br />
+[[4G]] [[LTE (telecommunication)|LTE]] &ndash; Bands 1/2/3/4/5/7/8/12/17/18/19/20/28/38/40
+| released = {{Start date and age|df=yes|2016|9|1}}
+| discontinued = 
+| units_sold = 
+| units_shipped = 
+| predecessor = [[Huawei G8]]
+| successor = [[Huawei Nova 2 Plus]]
+| related = [[Huawei P9 lite|Huawei G9 lite]]
+| type = [[Smartphone]]
+| form_factor = Slate
+| dimensions = {{convert|151.8|mm|in|abbr=on}}&nbsp;H<br/>
+{{convert|75.7|mm|in|abbr=on}}&nbsp;W<br/>
+{{convert|7.3|mm|in|abbr=on}}&nbsp;D
+| weight = {{convert|160|g|oz|abbr=on}}
+| os = [[Android Nougat|Android 7.0]] with [[EMUI|Emotion UI 4.1]]
+| soc = [[Qualcomm]] [[Snapdragon 625]]
+| cpu = <!-- Clock speed, manufacturer, model number, model name, number of cores -->
+| gpu = 
+| memory = 3&nbsp;[[Gigabyte|GB]] [[LPDDR3]] [[Random Access Memory|RAM]]
+| storage = 32&nbsp;GB
+| memory_card = [[microSD]] up to 128&nbsp;GB
+| battery = 4.4 V, 3340 mAh (14.70 Wh) [[Li-ion]] battery
+| input = <!-- Data inputs: keypad or touch screen, push buttons, microphone, accelerometer, gyroscope, GPS, etc. -->
+| display = 5.5-inch 1080 x 1920 pixels IPS display, 16M colors
+| external_display = 
+| rear_camera = 16&nbsp;[[Megapixel|MP]], with autofocus
+| front_camera = 8&nbsp;[[Megapixel|MP]], with fixed focus
+| sound = <!-- Sound and audio features e.g. speaker(s), audio jack, vibration motor, etc. -->
+| connectivity = <!-- Physical and wireless e.g. Micro USB, Bluetooth 2.1, 802.11b/g/n WiFi, etc. -->
+| other = <!-- Other key capabilities and specifications not noted above (e.g. WiFi hotspot, Gorilla glass display, etc.) -->
+| sar = <!-- Specific absorption rate in W/kg -->
+| hac = <!-- Hearing aid compatibility -->
+| website = {{URL|http://consumer.huawei.com/en/mobile-phones/novaplus/index.htm}}
+| references = <!-- List infobox references here -->
+}}
+The '''Huawei Nova''' and '''Huawei Nova Plus''' are mid-range [[smartphone]]s manufactured by [[Huawei]]. They were announced and released at the [[Internationale Funkausstellung Berlin]] (IFA) on September 1, 2016.<ref name="Wired">{{cite news|url=https://www.wired.co.uk/article/huawei-nova-huawei-nova-plus-specs-price-release-date|title=Huawei's mid-range Nova phones sacrifice specs for price|publisher=Wired|date=1 September 2016|access-date=3 November 2016}}</ref><ref name="HWNEWS">{{cite news|url=https://www.huawei.com/en/news/2016/9/New-nova-Series-of-Smartphones|title=Huawei Debuts New nova Series of Smartphones at IFA 2016|publisher=Huawei|date=1 September 2016|access-date=3 November 2016}}</ref>
+
+==Specifications==
+
+===Hardware===
+The Nova and Nova Plus feature sand-blasted aluminum and slightly rounded backs, allowing them to rest neatly in a user's palm.<ref name="Cnet">{{cite news|url=https://www.cnet.com/products/huawei-nova/preview/|title=Huawei Debuts New nova Series of Smartphones at IFA 2016|publisher=CNET|date=1 September 2016|access-date=3 November 2016}}</ref> Both models use "new generation" 2.5D glass and 1080p IPS displays. The Nova features a five-inch display, whereas the Nova Plus display is 5.5 inches.<ref name="mashable">{{cite news|url=https://mashable.com/article/huawei-nova|title=Huawei nova and nova plus are premium-looking phones at a decent price|publisher=[[Mashable]]|date=1 September 2016|access-date=3 November 2016}}</ref> Both phones support a native fingerprint sensor that Huawei lauds as the fastest in the world,<ref name="Wired"/> requiring only 0.3 seconds to identify a user's fingerprint.<ref name="Verge">{{cite news|url=https://www.theverge.com/circuitbreaker/2016/9/1/12736896/huawei-nova-plus-mediapad-m3-release-date-price-specs-ifa-2016|title=Huawei's Nova phones strip down to their aluminum unibody essentials|publisher=The Verge|date=1 September 2016|access-date=3 November 2016}}</ref>
+
+Both models have high-capacity batteries, with final specifications coming to 3,020 mAh for the Nova and 3,340 mAh for the Nova Plus. The Smart Power 4.0 software comes pre-installed on both phones and controls and optimizes battery performance and app power consumption.<ref name="HWNEWS"/><ref name="mashable"/>
+
+Both models are equipped with an [[octa-core]] [[14 nm]] Snapdragon 625 processor that computes at speeds of 2&nbsp;GHz. The chipset specializes in increasing the phone's performance and reducing power consumption.<ref name="HWNEWS"/><ref name="Cnet"/>
+ 
+The Nova and Nova Plus support [[GSM]], [[UMTS]], [[LTE-TDD]] and [[LTE-FDD]] networks (supported bands vary by models).<ref>{{cite news|url=https://consumer.huawei.com/en/mobile-phones/tech-specs/nova-en.htm|title=Huawei Nova specifications|publisher=Huawei|access-date=3 November 2016}}</ref><ref>{{cite news|url=http://consumer.huawei.com/en/mobile-phones/tech-specs/novaplus-en.htm|title=Huawei Nova Plus specifications|publisher=Huawei|access-date=3 November 2016|url-status=dead|archive-url=https://web.archive.org/web/20161106130622/http://consumer.huawei.com/en/mobile-phones/tech-specs/novaplus-en.htm|archive-date=6 November 2016|df=dmy-all}}</ref> The Chinese edition of the Nova also supports [[TD-SCDMA]] and [[Evolution-Data Optimized|CDMA2000 1xEV-DO]] networks.<ref name=China>{{cite news|url=http://consumer.huawei.com/cn/mobile-phones/huawei-nova/conf.htm|title=Huawei Nova规格参数|publisher=Huawei|access-date=3 November 2016|archive-url=https://web.archive.org/web/20170523173922/http://consumer.huawei.com/cn/mobile-phones/huawei-nova/conf.htm|archive-date=23 May 2017|url-status=dead}}</ref> In some countries, a [[Dual SIM]] version is available.<ref name="Cnet"/> Both smartphones also support [[near-field communications]] (NFC) and [[Android Pay]].<ref name=dt>{{cite news|url=http://www.digitaltrends.com/mobile/huawei-nova-news-hands-on/|title=Smartphone Novaload! Huawei's Nova phones are primed and ready for your jeans pocket|publisher=Digital Trends|date=1 September 2016|access-date=3 November 2016}}</ref>
+
+The Nova's rear camera is 12 megapixels with a 1.25 micrometer sensor. It works indoors, showing realistic colors and shadows.<ref name=dt/> The Nova also supports fast autofocus.<ref name="HWNEWS"/> The rear camera of the Nova Plus is larger, coming in at 16 megapixels. Both phones are equipped with an 8-megapixel front camera<ref name="Cnet"/> and support [[4K resolution|4K]] video recording.<ref name=aa/> They also feature [[DTS (sound system)|DTS]] Headphone:X technology.<ref name="HWNEWS"/>
+
+Both models come in silver, grey, and gold. They are equipped with 3&nbsp;GB RAM, 32&nbsp;GB ROM, and microSD support up to 128&nbsp;GB.<ref name="Wired"/> In China, the Nova comes in white, black, rose gold, and silver. The hardware configuration is higher than the worldwide version, which is equipped with 4&nbsp;GB RAM and 64&nbsp;GB ROM.<ref name=China/>
+
+===Software===
+The Nova and the Nova Plus are preloaded with [[Android Marshmallow|Android 6.0 "Marshmallow"]] and Huawei's Emotion UI (EMUI) 4.1, but users can also switch to the [[Google Now Launcher]]. The phones also include a battery manager, giving users a high level of control over battery-related features. They also offer an ultra power saving mode, which will disable everything except calls and messages and activate a simple, monochromatic interface.<ref name=aa>{{cite news|url=https://www.androidauthority.com/huawei-nova-and-nova-plus-review-716605/|title=HUAWEI NOVA AND NOVA PLUS REVIEW|publisher=Android Authority|date=12 September 2016|access-date=3 November 2016}}</ref>
+
+Both phones' cameras offer built-in filters, which include options for car light trails, light graffiti, silky water, and star track. They also offer some modes, including super night mode, slow-motion mode, all-focus mode and a full manual mode (professional mode).<ref name=aa/> The Nova and the Nova Plus also include Beauty Makeup 2.0 and Beautiful Skin 3.0, which apply cosmetic effects and skin smoothing filters to create more flattering images.<ref name="HWNEWS"/>
+
+==Release==
+The Nova and the Nova Plus went on sale in October 2016 in over 50 countries, with the Nova starting from €399 and the Nova Plus starting from €429.<ref name="HWNEWS"/>
+
+In China, [[Lay (entertainer)|Zhang Yixing]] and [[Guan Xiaotong]] are spokespersons of Huawei Nova.<ref>{{cite news|url=https://it.sohu.com/20161028/n471634235.shtml|title=张艺兴关晓彤代言，主打美拍的华为nova前景如何?|publisher=[[Sohu]]|date=28 October 2016|access-date=3 November 2016}}</ref> In time for the production of Huawei's 100 millionth smartphone, Huawei gifted limited edition versions of the Nova to them. The limited edition's back is printed "100000000," "2016年华为手机第1亿部" (Huawei's 100 millionth smartphone in 2016) and "2016.10.14."<ref name=ifeng>{{cite news|url=https://tech.ifeng.com/a/20161016/44469988_0.shtml|title=这就是华为2016年第1亿部手机 珍藏版nova|publisher=Ifeng.com|date=16 October 2016|access-date=3 November 2016}}</ref>
+
+==Reception==
+Vlad Savov, writing for ''[[The Verge]]'', said that "the Nova is a good-looking device with a build quality that matches or exceeds the best in its targeted price range, which the company describes with the cringe-inducing language of aiming for young 'dynamic aspirers.'"
+
+It concluded that the Nova will be cheap enough for those who cannot afford a flagship device.<ref name="Verge" /> The website ''Slashgear'' also reviewed the device and said, "Huawei, though, didn’t get that memo, and proceeded to aggressively challenge the status quo with several devices that could compete on thinness, metal construction, and design."<ref>{{cite news|url=https://www.slashgear.com/huawei-is-now-a-force-to-be-feared-in-smartphone-design-02454592/|title=Huawei is now a force to be feared in smartphone design|publisher=Slashgear|date=2 September 2016|access-date=3 November 2016}}</ref>
+
+The website ''Recombu'' said, "...there’s plenty of cool touches to help the Nova stand out in a crowded market."<ref>{{cite news|url=https://recombu.com/mobile/article/huawei-nova-review|title=Huawei Nova Review: In Depth|publisher=Recombu|date=2 September 2016|access-date=3 November 2016}}</ref>
+
+===Sales===
+The CEO of Smartphone Division of Huawei Customer BG, He Gang, said the Nova will achieve a sales target of 10 million units.<ref name=ifeng/>
+
+==References==
+{{reflist|2}}
+
+==External links==
+*{{Official website|https://consumer.huawei.com/en/mobile-phones/nova/index.htm|Huawei Nova}} – official site
+*{{Official website|http://consumer.huawei.com/en/mobile-phones/novaplus/index.htm|Huawei Nova Plus}} – official site
+
+{{Huawei|phones=yes|tablets=yes|laptops=yes|wearables=yes|cpu=yes|os=yes|services=yes|people=yes|other=yes|below=yes}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2016]]
+[[Category:Huawei smartphones|Nova]]
+[[Category:Discontinued smartphones]]
+[[Category:Mobile phones with 4K video recording]]

@@ -1,0 +1,127 @@
+{{Short description|Chinese smartphone brand}}
+{{Use dmy dates|date=September 2021}}
+{{Infobox company
+| name = Honor Device Co., Ltd.
+| logo = Honor 2026 logo.svg
+| logo_class = skin-invert
+| logo_caption = Logo used since 23 July 2026
+| image = Honor headquarter.jpg
+| image_upright = 1.0
+| image_caption = Headquarters in [[Shenzhen]]
+| native_name = 荣耀终端股份有限公司
+| native_name_lang = zh
+| type = State-owned enterprise
+| industry = Consumer electronics, mobile internet
+| founded = {{Start date and age|df=yes|2013}}
+| headquarters_location = [[Futian, Shenzhen]], China
+| area_served = Worldwide
+| key_people = Li Jian
+| products = smartphones, laptops, wearables, accessories, routers
+| production_output = 
+| revenue = 
+| revenue_year = 
+| operating_income = 
+| operating_income_year = 
+| num_employees = 
+| num_employees_year = 
+| parent = [[Huawei]] (2013–2020)<br />Shenzhen Zhixin New Information Technology Co., Ltd. ({{start date|2020}}–present)
+| divisions = 
+| website = {{URL|https://www.honor.com/|honor.com}}
+| embed = 
+}}
+{{Infobox Chinese
+| t = 榮耀
+| s = 荣耀
+| p = Róngyào
+| j = wing4 jiu6
+| l = Glory
+| order = st
+}}
+'''Honor Device Co., Ltd.,''' commonly known as '''Honor''' ({{Lang-zh|s=荣耀|p=Róngyào}}), is a Chinese [[consumer electronics]] company majority-owned by Shenzhen Zhixin New Information Technology Co. Ltd. It was formerly a [[subsidiary]] of [[Huawei]], which sold the brand in November 2020.<ref name="AP-Huawei selling">{{Cite news |date=17 November 2020 |title=Huawei selling Honor phone brand in face of US sanctions |work=[[Associated Press]] |url=https://apnews.com/article/technology-smartphones-china-c40f336e19667d36012900d6089581af |access-date=19 September 2021}}</ref> Honor develops [[smartphone]]s, [[tablet computer]]s, [[wearable technology|wearable devices]] and [[mobile device]] [[software]].
+
+== History ==
+[[File:Huawei Honor Logo.svg|thumb|left|Logo from 2013 to 2018|202x202px]]{{multiple image
+| align             = right
+| direction         = vertical
+| header            = Logo 2018-2026
+| width             = 200
+| image1            = Honor Logo (2020).svg
+| caption1          = Classic
+| image2            = LOGO Honor.svg
+| caption2          = Chromatic-colored
+}}
+
+[[File:HonorStoreHangzhou.jpg|thumb|Honor store in [[Hangzhou]] ]]
+Honor was founded in 2013 as a Huawei sub-brand.<ref name=":2" /> Honor's line of smartphones allowed Huawei to compete with mid-range online smartphone brands in China and globally.<ref name="Lai">{{cite web |last1=Lai |first1=Richard |date=16 December 2013 |title=Huawei's Honor brand challenges Xiaomi with 3X and 3C low-cost phones |url=https://www.engadget.com/2013/12/16/huawei-honor-3x-3c/ |access-date=8 August 2016 |website=[[Engadget]]}}</ref><ref name="Stinson">{{cite web|url=https://www.techradar.com/reviews/phones/mobile-phones/huawei-honor-3c-1279888/review|title=Huawei Honor 3C review|last1=Stinson|first1=Ben|date=22 January 2015|website=[[TechRadar]]|publisher=[[Future plc]]|access-date=8 August 2016}}</ref><ref name="Kan">{{cite news|url=http://www.cio.com/article/2942513/huaweis-honor-brand-strives-to-become-global.html|title=Huawei's Honor brand strives to become global|last1=Kan|first1=Michael|date=30 June 2015|work=[[CIO magazine]]|access-date=9 August 2016|publisher=[[International Data Group]]|archive-date=1 June 2017|archive-url=https://web.archive.org/web/20170601104106/http://www.cio.com/article/2942513/huaweis-honor-brand-strives-to-become-global.html|url-status=dead}}</ref> Honor primarily sells products online, but some Honor products are also available at stores in selected markets.<ref name="Honor7">{{cite web|last1=Boxall|first1=Andy|date=13 January 2016|title=Huawei Honor 7 Review|url=https://www.digitaltrends.com/cell-phone-reviews/huawei-honor-7-review/|access-date=8 August 2016|website=Digital Trends}}</ref><ref name="Ellis">{{cite web|last1=Ellis|first1=Tomos|date=4 June 2015|title=Honor 4X review|url=https://www.techradar.com/reviews/phones/mobile-phones/honor-4x-1287220/review|access-date=8 August 2016|website=TechRadar}}</ref>
+
+On 15 May 2019, the [[United States sanctions against China#Ban of Huawei and ZTE equipment|US government imposed a ban on Huawei]] and its subsidiary Honor. This prevented the use of apps such as the Play Store, Google Maps and Gmail on Honor smartphones.<ref name=":1">{{Cite news|last1=Nakashima |first1=Ellen |last2=Whalen |first2=Jeanne |date=19 September 2021 |title=Key security agencies split over whether to blacklist former Huawei smartphone unit|newspaper=[[The Washington Post]] |url=https://www.washingtonpost.com/national-security/huawei-honor-security-export/2021/09/19/6d49d27c-17ef-11ec-b976-f4a43b740aeb_story.html|access-date=19 September 2021}}</ref>
+
+In order to establish independence from Huawei and maintain Honor's operations, the brand and associated business assets were sold to Shenzhen Zhixin New Information Technology Co., Ltd.,<ref name="AP-Huawei selling" /><ref>{{Cite web |last=Livingston |first=Scott |date=2020-12-11 |title=Huawei, HONOR, and China's Evolving State Capitalist Tool Kit |url=https://www.csis.org/analysis/huawei-honor-and-chinas-evolving-state-capitalist-tool-kit |website=www.csis.org}}</ref> a newly founded conglomerate of 30 Chinese companies, some of which have close ties to the government.<ref>{{Cite web |date=2020-11-17 |title=Honor: Huawei hat wohl einen Käufer gefunden |url=https://www.computerbild.de/artikel/cb-News-Handy-Honor-Huawei-Kaeufer-Trennung-29280563.html |access-date=2023-11-07 |website=computerbild.de |language=de}}</ref><ref name=":0">{{Cite web |date=2020-11-18 |title=Huawei verkauft Honor an die chinesische Regierung |url=https://www.galaxus.de/de/page/huawei-verkauft-honor-an-die-chinesische-regierung-18355 |access-date=2023-11-07 |website=Galaxus |language=de}}</ref> The founder and main shareholder of the conglomerate is ''Shenzhen Smart City Technology Development Group Co'', a [[state-owned enterprise|state-controlled company]] owned by the Shenzhen City Government.<ref name="AP-Huawei selling" /><ref name=":0" /><ref>{{Cite web |last= |first= |date=2020-11-17 |title=Huawei verkauft Smartphone-Tochtermarke Honor |url=https://www.heise.de/news/Huawei-verkauft-Smartphone-Tochtermarke-Honor-4962587.html |access-date=2023-11-07 |website=heise online |language=de}}</ref> On 17 November 2020, Huawei announced that it had sold Honor entirely.<ref>{{Cite web |title=Statement |quote=华为投资控股有限公司决定整体出售荣耀业务资产，收购方为深圳市智信新信息技术有限公司。对于交割后的荣耀，华为不占有任何股份，也不参与经营管理与决策。|url=https://www.huawei.com/en/news/2020/11/huawei-honor-statement |access-date=2023-11-07 |website=huawei |language=en}}</ref>
+
+=== Timeline of international expansion ===
+Honor began to offer its products internationally in 2014,<ref name=":2">{{Cite web |author1=Tom Bedford |date=2022-01-20 |title=What are Honor phones? A guide to the company and its smartphones |url=https://www.techradar.com/news/what-are-honor-phones-a-guide-to-the-company-and-its-smartphones |access-date=2022-06-25 |website=TechRadar |language=en}}</ref> launching the [[Honor 3C]] in April in Malaysia,<ref>{{Cite web |date=2014-04-21 |title=Quad-Core Huawei Honor 3C To Be Available In Malaysia On 29 April, Might Costs Under RM 600 |url=https://www.lowyat.net/2014/24366/quad-core-huawei-honor-3c-to-be-available-in-malaysia-on-29-april-might-costs-under-rm-600/ |access-date=2022-06-25 |website=Lowyat.NET |language=en-US}}</ref> followed by the Honor 6 in Europe in October.<ref name="Tries">{{cite web|url=https://www.digitaltrends.com/mobile/huawei-honor-6-news-europe/|title=Huawei tries something new, relaunches the Honor 6 smartphone without the Huawei name|last1=Boxall|first1=Andy|date=29 October 2014|website=[[Digital Trends]]|oclc=810203593|access-date=9 August 2016}}</ref> By June 2015, the brand was available in 74 countries.<ref name="Kan" /> In October of that year, Honor announced plans to focus on the Indian market.<ref name="Aiming">{{cite news |date=7 October 2015 |title=Aiming to double profit, Huawei's Honor brand eyes India |work=[[The Economic Times]] |publisher=[[The Times Group]] |url=http://telecom.economictimes.indiatimes.com/news/devices/aiming-to-double-profit-huaweis-honor-brand-eyes-india/49259749 |url-status=dead |access-date=9 August 2016 |archive-url=https://web.archive.org/web/20190404130041/https://telecom.economictimes.indiatimes.com/news/devices/aiming-to-double-profit-huaweis-honor-brand-eyes-india/49259749 |archive-date=4 April 2019}}</ref><ref name="Khan">{{cite news|url=https://economictimes.indiatimes.com/tech/hardware/huawei-planning-to-make-smartphones-in-india/articleshow/49294947.cms|title=Huawei planning to make smartphones in India |last=Khan |first=Danish |date=10 October 2015|work=The Economic Times|access-date=9 August 2016}}</ref>
+
+In 2015, Honor's Vmall online store, previously available only in China, launched in Europe and the United Kingdom, enabling direct purchases from the manufacturer.<ref>{{cite web|url=https://www.phonearena.com/news/Huawei-P8-sells-out-on-launch-day-in-China_id68622|title=Huawei P8 Sells Out in One Day|date=24 April 2015|website=PhoneArena|access-date=23 April 2015}}</ref><ref>{{cite web|url=http://www.gsmarena.com/huawei_honor_7_to_launch_in_the_uk_for_less_than__pound200-news-13683.php|title=Huawei Honor 7 to launch in the UK for less than £200|website=GSM Arena|access-date=31 October 2016}}</ref><ref name="Hanson">{{cite web|last1=Hanson|first1=Matt|date=July 2016|title=Honor 7 review|url=http://www.techradar.com/us/reviews/phones/mobile-phones/honor-7-1302807/review|url-status=dead|archive-url=https://web.archive.org/web/20160813183136/http://www.techradar.com/us/reviews/phones/mobile-phones/honor-7-1302807/review|archive-date=13 August 2016|access-date=8 August 2016|website=TechRadar}}</ref>
+
+Honor made its debut in the United States with the release of the [[Huawei Honor 5X]] at the [[Consumer Electronics Show]] (CES) in January 2016.<ref name="Twice">{{cite journal |last1=Palenchar |first1=Joseph |date=15 June 2016 |title=Huawei's Honor Brand Adds Brick-and-Mortar Sales |url=http://www.twice.com/news/smartphones/huawei-s-honor-brand-adds-brick-and-mortar-sales/61874 |journal=[[Twice (magazine)|Twice]] |publisher=[[NewBay Media]] |issn=0892-7278 |access-date=9 August 2016}}</ref><ref name="Honor7" /> Initially available for online purchase only, the Huawei Honor 5X was later made available at select brick and mortar stores.<ref name="Twice" /> Also this year Honor started to sell the first fitness-trackers.<ref name=":2" />
+
+In August 2016, ''[[Recode]]'' reported that Honor had sold over 60 million products, generating over $8.4 billion in revenue.<ref name="Fried">{{cite web|url=http://www.recode.net/2016/8/16/12492310/huawei-smartphone-brand-honor-us|title=Despite its tiny U.S. market share, China's Huawei is launching a second brand here |last=Fried |first=Ina |date=16 August 2016|website=[[Recode]]|publisher=[[Vox Media]]|access-date=30 August 2016}}</ref>
+
+In January 2017 at CES, Honor announced that the Honor 6X, previously available only in China, would be available in thirteen new markets, including the United States.<ref>{{cite news|url=http://tech.firstpost.com/news-analysis/ces-2017-huawei-announces-global-launch-of-honor-6x-priced-at-249-356233.html|title=CES 2017: Huawei announces global launch of Honor 6x, priced at $249|date=5 January 2017|access-date=10 May 2017|publisher=[[Firstpost]]|archive-date=2 June 2017|archive-url=https://web.archive.org/web/20170602131116/http://tech.firstpost.com/news-analysis/ces-2017-huawei-announces-global-launch-of-honor-6x-priced-at-249-356233.html|url-status=dead}}</ref><ref name="Woollaston">{{cite magazine|last1=Woollaston|first1=Victoria|date=3 January 2017|title=CES 2017: Honor unveils a £225 handset with a two-day battery life|url=https://www.wired.co.uk/article/honor-6x-handset-ces-2017|magazine=Wired|access-date=10 May 2017}}</ref> The phone earned "best of CES 2017" accolades from several technology publications, including Android Authority,<ref>{{cite web|url=https://www.androidauthority.com/best-of-ces-2017-741647/|title=Best of CES 2017: the most impressive products from the show|last1=Grush|first1=Andrew|date=10 January 2017|website=Android Authority|access-date=10 May 2017}}</ref><ref name="Banerjee">{{cite web|url=https://www.androidauthority.com/interview-honor-vp-zack-zhang-ces-2017-742320/|title=Interview with Honor VP Zack Zhang at CES 2017|last1=Banerjee|first1=Ankit|website=Android Authority|date=10 January 2017|access-date=10 May 2017}}</ref> ''[[Digital Trends]]'',<ref>{{cite news|url=https://www.digitaltrends.com/top-tech-of-ces-2017-awards/|title=Digital Trends Top Tech of CES 2017 Award Winners|work=Digital Trends|access-date=10 May 2017|archive-date=2 November 2020|archive-url=https://web.archive.org/web/20201102195026/https://www.digitaltrends.com/top-tech-of-ces-2017-awards/|url-status=dead}}</ref> ''Slash Gear'',<ref name="Davies">{{cite web|url=https://www.slashgear.com/the-best-of-ces-2017-08470808/|title=The Best of CES 2017 |last=Davies |first=Chris |date=8 January 2017|website=Slash Gear|access-date=10 May 2017}}</ref> and ''Talk Android''.<ref name="Herrick">{{cite web|url=http://www.talkandroid.com/307941-talk-android-best-of-ces-2017-awards/ |title=Talk Android Best of CES 2017 Awards |last=Herrick |first=Justin |date=9 January 2017 |website=Talk Android |access-date=10 May 2017}}</ref>
+
+In 2018 Honor started to sell laptops and smartwatches, in 2019 earbuds and TVs.<ref name=":2" />
+
+Since the US sanctions and the brand sale to Shenzhen Zhixin New Information Technology in 2020 Honor has maintained its presence in the Indian market and launched laptops and wearables through e-commerce platforms.<ref name=":3">{{Cite news |last=Khan |first=Danish |date=2023-09-05 |title=How Honor plans to make its comeback into Indian market |work=The Economic Times |url=https://economictimes.indiatimes.com/industry/cons-products/electronics/how-honor-plans-to-make-its-comeback-into-indian-market/articleshow/103400020.cms |access-date=2023-11-07 |issn=0013-0389}}</ref> The first non-Huawei phone, the V40, was released in January 2021<ref>{{Cite web |last=Kharpal |first=Arjun |date=22 January 2021 |title=Honor launches first phone since being sold by Huawei after U.S. sanctions |url=https://www.cnbc.com/2021/01/22/honor-v40-launch-former-huawei-units-first-smartphone-since-being-sold.html |access-date=23 January 2021 |website=CNBC |language=en}}</ref> and the Honor 50 was released in December 2021 as the first to bring back the [[Google Play Services]].<ref>{{Cite web |last=Conway |first=Adam |date=2021-10-31 |title=Honor 50 Review: Google Services were sorely missed |url=https://www.xda-developers.com/honor-50-review/ |access-date=2023-11-07 |website=XDA Developers |language=en}}</ref> In September 2021, it had 15% market share in China.<ref>{{cite news|last=Kharpal|first=Arjun|date=September 29, 2021|url=https://www.cnbc.com/2021/09/29/honor-the-smartphone-brand-huawei-sold-off-regains-share-in-china.html|title=The smartphone brand that Huawei sold off is regaining market share in China|location=[[Guangzhou]]|publisher=[[CNBC]]|access-date=September 11, 2026}}</ref> Globally, the company expanded its product line to include foldable smartphones.<ref name=":3" />
+
+== Products ==
+The company offers smartphones and tablets with Android and the EMUI and Magic UI user interfaces, [[Windows]], [[laptop|laptops]], [[Wearable technology|wearable]], [[Earphones|earbuds]], [[TV|TVs]], and [[smart home]] devices.<ref name=":2" />
+
+=== Smartphones ===
+[[File:Honor 8 black - reverse.jpg|thumb|Honor 8 from 2016]]
+
+[[File:Honor Magic 8 Pro rear.jpg|thumb|Honor Magic 8 Pro]]
+As of August 2026, the current generation of their N series lineup is the 600 series. Some models are available in "Lite" and "Pro" versions.<ref name=":2" />
+
+The View series (V series in China) is another flagship lineup that was originally introduced in January 2018 as the View 10, while the View 20 was introduced in December 2018 and the View 30 was released in 2020, before they discontinued their lineup with the View 40 in 2021.
+
+The [[Honor X series|X series]] is a less expensive lineup with large screens, which originally introduced in 2013 as the 3X.
+
+[[File:Honor Magic V5.jpg|thumb|Honor Magic V5 foldable (2025)]]
+The Magic line is yet another flagship lineup that was originally introduced in 2016, while the Magic 2 was introduced in 2018. The Magic 3 was introduced in 2021 under its Zhixin ownership, and the foldable Magic V was introduced in 2022, and the first foldable smartphone in European market, the Honor Magic VS, was introduced in 2023.
+
+The S, A, I, and C series is generally a lesser-known budget lineup, which the A series was introduced in 2014 as the Chinese-exclusive 4A (Huawei Y6), the I series was in 2015 as the 7i, the C series was in 2017 as the 6C (Huawei Enjoy 6S), and the S series was in 2018 as the 7S.
+
+Honor Play 2018, 2022 Honor X40 GT, in 2024 [[Honor GT|GT]] split away from [[Honor X series|X series]] and became a separate sub-brand, in 2025 GT changed its name into Win. Win Turbo is low end model without built-in fan, Win RT is middle-range model with a single built-in fan, Win is high-end model with two built-in fans.<ref>{{Cite web |title=荣耀WIN Turbo2-年度T0电竞夯机 {{!}} 荣耀官方网站 |url=https://www.honor.com/cn/phones/honor-win-turbo2/ |access-date=2026-10-27 |website=www.honor.com |language=zh-CN}}</ref><ref>{{Cite web |title=荣耀WIN RT2-年度T0电竞夯机 {{!}} 荣耀官方网站 |url=https://www.honor.com/cn/phones/honor-win-rt2/ |access-date=2026-10-27 |website=www.honor.com |language=zh-CN}}</ref><ref>{{Cite web |title=荣耀WIN2-年度T0电竞夯机 {{!}} 荣耀官方网站 |url=https://www.honor.com/cn/phones/honor-win2/ |access-date=2026-10-27 |website=www.honor.com |language=zh-CN}}</ref> Not to be confused with Number series GT models, such as 2022 Honor 80 GT or 2023 Honor 90 GT.<ref>{{Cite web |title=Honor 80 GT Launch Date Set for December 26 |url=https://www.gadgets360.com/mobiles/news/honor-80-gt-launch-date-december-26-specifications-expected-3620587}}</ref><ref>{{Cite web |last=Sagar |title=Honor 90 GT's launch date and design confirmed |url=https://www.gsmarena.com/honor_gt_90_launch_key_specs_design_colors-news-60917.php |access-date=2026-10-28 |website=GSMArena.com |language=en-US}}</ref>
+
+In August 2026, Honor released the Robot Phone, the first smartphone with a built-in [[gimbal]]. At 6 mm in thickness and weighing 2.6 g, it is also the world's most compact gimbal, being 65% smaller than the [[DJI Osmo]].<ref>{{cite web |url=https://www.gsmarena.com/honor_robot_phone_handson_review-news-74184.php |title=Honor Robot Phone hands-on review |website=GSMArena.com |date=2026-08-15 |access-date=2026-10-28}}</ref>
+
+=== Notebooks ===
+In April 2018,<ref>{{Cite web |title=Huawei Honor MagicBooK Laptop Full Specification |url=https://www.gizmochina.com/product/honor-magicbook/ |access-date=2024-06-04 |website=Gizmochina}}</ref> the first notebook of the brand, the MagicBook, was released.<ref>{{Cite news |title=Here is Honor's First Laptop, The Honor MagicBook in Pictures |url=https://www.gizmochina.com/2018/04/22/here-is-honors-first-laptop-the-honor-magicbook-in-pictures/ |access-date=2024-06-05 |work=Gizmochina}}</ref> The series has been continued regularly as Honor's only laptop series.
+
+=== TVs ===
+In 2019, Honor launched its first two TVs, the Vision and Vision Pro. So far, no successors have been released.<ref name=":2" />
+
+=== Wearables ===
+Since 2016, Honor has been offering fitness trackers and, since 2018, smartwatches.<ref name=":2" /> These products are marketed under the names Honor Watch (smartwatches) and Honor Band (fitness trackers).
+
+=== Audio ===
+Since 2019, Honor has released wireless earbuds under various model series.<ref name=":2" />
+
+==MagicOS==
+{{Main|Magic OS}}
+
+==References==
+{{Reflist}}
+
+== External links ==
+* {{Official website}}
+
+{{Navboxes|list1={{Honor}}
+{{Major mobile device companies}}
+{{Electronics industry in China}}
+}}
+
+{{Android |state = collapsed }}
+[[Category:Mobile phone companies of China]]
+[[Category:2020 mergers and acquisitions]]
+[[Category:Government-owned companies of Guangdong]]

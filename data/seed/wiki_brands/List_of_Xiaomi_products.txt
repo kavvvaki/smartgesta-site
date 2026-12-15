@@ -1,0 +1,4129 @@
+{{Short description|None}}
+{{Use dmy dates|date=July 2020}}
+[[File:Xiaomi New Font.svg|thumb|Xiaomi products logo]]
+[[Xiaomi]] produces smartphones (Xiaomi, [[Redmi]], [[Poco (smartphone)|Poco]] and [[Black Shark]] brands), tablets, laptops, wearable devices, TVs, routers, and other smart home devices on their web store and on third-party websites.<ref>{{cite web|url=https://www.bloomberg.com/news/articles/2015-04-09/xiaomi-confronts-counterfeits-as-fake-products-eat-into-sales|title=Xiaomi Confronts Counterfeits as Fake Products Eat Into Sales - Bloomberg Business|date=10 April 2015|publisher=Bloomberg L.P.|archive-url=https://web.archive.org/web/20150413082926/http://www.bloomberg.com/news/articles/2015-04-09/xiaomi-confronts-counterfeits-as-fake-products-eat-into-sales |archive-date=13 April 2015|url-status=live|access-date=28 February 2016}}</ref> Some of their products are listed below.
+<!--Please do not include devices made by Xiaomi-affiliated manufacturers in the list (e.g., Xiaomi Smart Home, Xiaomi Life, Mijia, Xiaomi Ecosystem, Xiaomi Shengtailian, Xiaomi Youpin, Xiaomi Crowdfunding), they are not manufactured by Xiaomi itself.-->
+
+== Software ==
+
+=== MIUI ===
+{{Main|MIUI}}
+
+Xiaomi's smartphones run [[MIUI]], Xiaomi's earliest known product, a stock and aftermarket Android firmware for [[smartphones]] and [[tablet computers]] based on the [[open-source]] [[Android (operating system)|Android]] [[operating system]]. It is available on Xiaomi devices and devices made by other companies. However, Xiaomi officially announced its new [[HyperOS]] software on 17 October 2023, and made its debut on 26 October 2023, with the release of the Xiaomi 14 series in China. It was designed to replace MIUI, unifying Xiaomi's ecosystem of smartphones, IoT devices, and automobiles. Xiaomi has recently announced that it will release HyperOS 4 in August 2026, where the Xiaomi 17 series and Xiaomi 15T Pro are rumoured to be the first devices to run on the new version.
+
+=== Xiaomi Cloud ===
+'''Xiaomi Cloud''' (formerly known as '''Mi Cloud''') is a [[cloud storage]] and [[cloud computing]] service created by Xiaomi. The service allows users to store data such as contacts, messages, photos and notes on remote computer servers for download to multiple devices running MIUI operating system. The service also includes a feature that allows users to track the location of their MIUI device as well as alarm, lock or reset it. Xiaomi Cloud service <ref>{{cite web |title=Xiaomi Cloud service |url=https://xiaomitrends.com/download-app-create-backup-how-use-xiaomi-cloud/ |access-date=September 6, 2022 |work=xiaomitrends.com}}</ref> is available public to connect directly through web or using your Xiaomi device.
+
+=== Mi Talk ===
+'''Mi Talk''' was an internet-based [[cross-platform]] [[Instant messaging|instant messenger]] [[mobile app]] available for [[Android (operating system)|Android]] and [[iOS]], that launched in 2011.<ref>{{citation |title=Welcome to Mitalk! |url=http://www.mitalk.com/ |access-date=15 April 2014 |archive-url=https://web.archive.org/web/20140322081456/http://www.mitalk.com/ |archive-date=22 March 2014 |url-status=live}}</ref> On 19 January 2021, Xiaomi announced Mi Talk would be discontinued in a message sent to all users, with the messaging functionality of the app being disabled on 1 February the same year. The whole service was discontinued on 19 February.<ref>{{Cite web |last=Ikoba |first=Jed John |date=2021-01-19 |title=Xiaomi announces that its Mi Talk chat services will be shut down on February 19 |url=https://www.gizmochina.com/2021/01/19/xiaomi-mi-talk-chat-services-will-be-shut-down-on-february-19/ |access-date=2021-01-19 |website=Gizmochina |language=en-US}}</ref>
+
+== Smartphones ==
+
+=== Xiaomi brand ===
+Xiaomi's flagship mobile handset line is the Xiaomi brand (formerly known as ''Mi series''), which focuses on the [[high-end]]  [[smartphone]] market.<ref>{{Cite web|title=Xiaomi officially ditching the Mi branding for its premium phones|url=https://www.gsmarena.com/xiaomi_officially_ditch_mi_branding-news-50645.php|access-date=2021-08-24|website=GSMArena.com|language=en-US}}</ref>
+
+The Mi 3 uses a modified [[Qualcomm Snapdragon]] 800 and was found on a test to be the world's fastest Android smartphone according to [[Benchmark (computing)|benchmark]] testing apps [[Antutu]], Quadrant, and [[Geekbench]].<ref>{{citation|title=Xiaomi - Google+ - A comparison between # XiaoMi3 and other flagship…|date=25 November 2013|url=https://plus.google.com/112108000562542116245/posts/e4sbTVSiPs2|archive-url=https://web.archive.org/web/20140416205343/https://plus.google.com/112108000562542116245/posts/e4sbTVSiPs2|url-status=live|access-date=15 April 2014|archive-date=16 April 2014}}</ref>
+
+Xiaomi showed its ceramic [[Xiaomi Mi 5 (phone)|Mi 5]] on 24 February at MWC 2016. It supports [[Near-field communication|NFC]] and a mobile payment function [[Mi-Pay|Mi Pay]] launched in April 2016.<ref>{{cite news|url=http://allchinatech.com/8652-2/|title=Xiaomi to launch Mi Pay to take on Apple Pay|date=21 April 2016|archive-url=https://web.archive.org/web/20160424152953/http://www.allchinatech.com/8652-2/ |archive-date=24 April 2016|url-status=live|publisher=allchinatech.com}}</ref> On 27 September 2016, Xiaomi released the Mi 5s and Mi 5s Plus.<ref>{{cite web |url=http://www.gsmarena.com/xiaomi_launches_mi_5s_and_mi_5s_plus-news-20730.php|title=Xiaomi launches Mi 5s and Mi 5s Plus|archive-url=https://web.archive.org/web/20160928172015/http://www.gsmarena.com/xiaomi_launches_mi_5s_and_mi_5s_plus-news-20730.php|archive-date=28 September 2016|url-status=live}}</ref>
+
+On 4 November 2016, Xiaomi released the [[Xiaomi Mi MIX|Mi MIX]].<ref>{{Cite web|url=https://www.theverge.com/2016/10/25/13401440/xiaomi-mi-mix-concept-phone-specs-release-date-price|title=Xiaomi is selling the concept phone of your wildest dreams|website=The Verge|date=25 October 2016 |archive-url=https://web.archive.org/web/20171119142131/https://www.theverge.com/2016/10/25/13401440/xiaomi-mi-mix-concept-phone-specs-release-date-price|archive-date=19 November 2017|url-status=live}}</ref> The MI MIX has a 91.3% screen to body ratio, achieved by removing all the top-mounted sensors: the [[proximity sensor]] has been replaced by ultrasound, the earpiece has been replaced by a [[piezoelectric speaker]] that uses the metal frame to generate sound, and the front-facing camera is relocated to the bottom.<ref>{{Cite web|url=http://www.gsmarena.com/xiaomi_mi_mix-8400.php|title=Xiaomi Mi Mix|publisher=gsmarena.com|archive-url=https://web.archive.org/web/20170324051333/http://www.gsmarena.com/xiaomi_mi_mix-8400.php|archive-date=24 March 2017|url-status=live}}</ref>
+
+The [[Xiaomi Mi 5c]] was launched in February 2017, the first phone with Xiaomi's in-house processor, Pinecone Surge S1.<ref>{{cite web|url=http://gadgets.ndtv.com/xiaomi-mi-5c-4048|title=Xiaomi Mi 5c price, specifications, features, comparison|website=NDTV Gadgets360.com|archive-url=https://web.archive.org/web/20170328195503/http://gadgets.ndtv.com/xiaomi-mi-5c-4048|archive-date=28 March 2017|url-status=live}}</ref><ref>{{Cite news|url=http://www.trustedreviews.com/news/xiaomi-mi5c-surge-s1-news-specs-release-date-price-2954175|title=Xiaomi Mi 5C: All you need to know about the Surge S1-powered phone {{!}} Trusted Reviews|date=28 February 2017|work=Trusted Reviews|access-date=2 July 2018|language=en-US}}</ref>
+
+[[Xiaomi Mi 9]] was launched on 20 February 2019 in Beijing, China. This is Xiaomi's first triple camera smartphone. It is powered by [[List of Qualcomm Snapdragon systems-on-chip|Snapdragon 855]] SoC with 8GB [[Random-access memory|RAM]].<ref>{{Cite news|url=https://www.androidleo.com/xiaomi-mi9-specs-price/|title=Xiaomi Mi 9 Full specifications, Price|date=21 February 2019|work=Androidleo.com|access-date=21 February 2019|language=en}}</ref>
+
+[[Xiaomi Mi 10]] was announced on 13 February 2020. This is Xiaomi's first phone with a Super-AMOLED display with a high refresh rate. This phone is powered by the Qualcomm Snapdragon 865 processor. Xiaomi Mi 10 Ultra was announced on 11 August 2020. This is Xiaomi's first phone to support 120-watt wired charging.
+
+Xiaomi 12T and 12T Pro was launched on 4 October 2022. Xiaomi 12T Pro is the first Xiaomi phone with 200 MP camera.
+
+[[Xiaomi 15|Xiaomi 15 Ultra]] was announced in January 2025, continuing Xiaomi's trend of high-end flagship devices. It features a Snapdragon 8 Elite processor, a 200MP periscope telephoto camera, and a 5,500mAh battery with 120W fast charging. With an IP69 rating and a peak brightness of 3,000 nits, it stands out as one of the most durable and high-performance Xiaomi devices to date.
+
+On 25 December 2025, in China, alongside the Xiaomi 17 Ultra, [[Xiaomi]] introduced the Xiaomi 17 Ultra Leica Edition.<ref>{{Cite web |last=Siddharth |title=Xiaomi 17 Ultra packs a 1-inch sensor, 200MP periscope telephoto, and a 6,800mAh battery |url=https://www.gsmarena.com/xiaomi_17_ultra_packs_a_1inch_sensor_200mp_periscope_telephoto_and_a_6800mah_battery-news-70863.php |access-date=2026-10-05 |website=GSMArena.com |language=en-US}}</ref>
+
+==== Current ====
+
+===== Xiaomi series =====
+{|class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date <!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[Long Term Evolution|4G LTE]] support
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+
+|[[Xiaomi Mi 1|Mi 1]]<ref>{{Cite web|url=http://www.xiaomi.com/goods/1016|title=小米网 - 小米手机官网 官方论坛 小米手机及原装配件唯一在线销售渠道-小米手机 双核1.5G（MiOne）-商品详情|date=17 January 2012|archive-url=https://web.archive.org/web/20120416040421/http://www.xiaomi.com/goods/1016|archive-date=16 April 2012|url-status=bot: unknown|access-date=5 September 2017}}</ref>
+| rowspan="2" |'''''mione'''''
+|{{Date table sorting|2011|08}}
+| rowspan="4" |[[Thin-film-transistor liquid-crystal display|TFT LCD]]
+| rowspan="4" |4"
+| rowspan="4" |480 x 854
+<small>(~245 [[Pixel density|ppi]])</small>
+| rowspan="4" style="text-align:center;" |No
+| rowspan="4" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] S3
+2x 1.5&nbsp;GHz
+| rowspan="4" |[[Adreno]] 220
+@266&nbsp;MHz
+| rowspan="4" |1&nbsp;GB
+<small>([[LPDDR|LPDDR2]])</small>
+| rowspan="4" |4&nbsp;GB
+| rowspan="4" |8 [[Pixel#Megapixel|MP]]
+|2 [[Pixel#Megapixel|MP]]
+| rowspan="4" |1930 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Gingerbread|Android 2.3.6]]
+([[MIUI]] V2.3)
+| rowspan="2" |[[Android Jelly Bean|Android 4.1.2]]
+([[MIUI]] V5)
+|-
+
+|Mi 1 Youth<ref>{{cite web|url=https://www.engadget.com/2012/05/16/xiaomi-phone-youth-edition/|title=Xiaomi Phone gets a Youth Edition, a less powerful, cheaper alternative for students|date=16 May 2012|website=[[Engadget]]|archive-url=https://web.archive.org/web/20161015194753/https://www.engadget.com/2012/05/16/xiaomi-phone-youth-edition/|archive-date=15 October 2016|url-status=live|access-date=1 October 2016}}</ref>
+|{{Date table sorting|2012|05}}
+|[[Qualcomm Snapdragon]] S3
+2x 1.2&nbsp;GHz
+|N/A
+| rowspan="3" |[[Android Jelly Bean|Android 4.0.4]]
+([[MIUI]] V4)
+|-
+
+|[[Xiaomi Mi 1S|Mi 1S]]<ref>{{Cite web|url=http://www.xiaomi.com/mi1s|title=小米手机1s——小米手机官网（小米手机1s订购_小米手机1s图片及参数_小米手机1s评测）|date=19 August 2012|archive-url=https://web.archive.org/web/20120819232240/http://www.xiaomi.com/mi1s|archive-date=19 August 2012|url-status=bot: unknown|access-date=5 September 2017}}</ref>
+| rowspan="2" |'''''mione_plus'''''
+|{{Date table sorting|2012|08}}
+|[[Qualcomm Snapdragon]] S3
+2x 1.7&nbsp;GHz
+| rowspan="2" |2 [[Pixel#Megapixel|MP]]
+| rowspan="2" |[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 8)
+|-
+
+|Mi 1S Youth
+|{{Date table sorting|2012|10}}
+|[[Qualcomm Snapdragon]] S3
+2x 1.5&nbsp;GHz
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 2|Mi 2]]<ref>{{Cite web|url=http://www.xiaomi.com/mi2/|title=小米手机2——小米手机官网（小米手机2订购_小米手机2图片及参数_M2评测）|date=8 April 2013|archive-url=https://web.archive.org/web/20130408105315/http://www.xiaomi.com/mi2/|archive-date=8 April 2013|url-status=bot: unknown|access-date=5 September 2017}}</ref>
+| rowspan="2" |'''''aries'''''
+|{{Date table sorting|2012|08}}
+| rowspan="3" |[[IPS panel|IPS LCD]]
+| rowspan="2" |4.3"
+| rowspan="2" |720 x 1280
+<small>(~342 [[Pixel density|ppi]])</small>
+| rowspan="3" style="text-align:center;" |No
+| rowspan="3" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] S4 Pro
+4x 1.5&nbsp;GHz
+| rowspan="3" |[[Adreno]] 320
+@400&nbsp;MHz
+|2&nbsp;GB
+<small>([[LPDDR|LPDDR2]])</small>
+| rowspan="2" |16&nbsp;GB<br />32&nbsp;GB
+|8 MP, f/2.0
+| rowspan="3" |2 MP
+| rowspan="2" |2000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Jelly Bean|Android 4.1.1]]
+([[MIUI]] V4)
+| rowspan="2" |[[Android Lollipop|Android 5.0.2]]
+([[MIUI]] 9)
+|-
+
+|[[Xiaomi Mi 2S|Mi 2S]]<ref>{{Cite web|url=http://www.mi.com/hk/mi2s/|title=小米手機 2S - 小米香港官網|publisher=mi.com|language=zh-HK|archive-url=https://web.archive.org/web/20170613204753/http://www.mi.com/hk/mi2s/|archive-date=13 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+| rowspan="2" |{{Date table sorting|2013|04}}
+|[[Qualcomm Snapdragon]] 600
+4x 1.7&nbsp;GHz
+|2&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|8 MP, f/2.2<br /><small>(16 GB version)</small>
+13 MP, f/2.2<br /><small>(32 GB version)</small>
+| rowspan="2" |[[Android Jelly Bean|Android 4.1.1]]
+([[MIUI]] V5)
+|-
+
+|[[Xiaomi Mi 2A|Mi 2A]]<ref>{{Cite web|url=http://www.mi.com/mi2a/|title=小米手机2A - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170626042458/http://www.mi.com/mi2a/|archive-date=26 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+|'''''taurus'''''
+|4.5"
+|720 x 1280
+<small>(~326 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] S4 Pro
+2x 1.7&nbsp;GHz
+|1&nbsp;GB
+<small>([[LPDDR|LPDDR2]])</small>
+|16&nbsp;GB
+|8 MP, f/2.0
+|2030 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android KitKat|Android 4.4.4]]
+
+([[MIUI]] 7)
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 3|Mi 3]]<ref>{{Cite web|url=http://www.mi.com/en/mi3|title=Mi 3|date=30 May 2014|archive-url=https://web.archive.org/web/20140530081507/http://www.mi.com/en/mi3|archive-date=30 May 2014|url-status=bot: unknown|access-date=29 January 2017}}</ref>
+|'''''cancro'''''
+|{{Date table sorting|2013|09}}
+| rowspan="2" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |5"
+| rowspan="2" |1080 x 1920
+<small>(~441 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align:center;" |No
+| rowspan="2" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 800
+4x 2.3&nbsp;GHz
+|[[Adreno]] 330
+@578&nbsp;MHz
+| rowspan="2" |2&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+| rowspan="2" |16&nbsp;GB<br />64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 4.5)</small>
+| rowspan="2" |13 MP, f/2.2
+| rowspan="2" |2 MP, f/2.2
+| rowspan="2" |3050 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Jelly Bean|Android 4.3]]
+([[MIUI]] V5)
+|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 10)
+|-
+
+|Mi 3 TD<ref>{{Cite web|url=http://www.mi.com/mi3/|title=小米手机3 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170616081250/http://www.mi.com/mi3/|archive-date=16 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+|'''''pisces'''''
+|{{Date table sorting|2013|10}}
+|NVIDIA [[Tegra]] 4
+4x 1.8&nbsp;GHz [[ARM Cortex-A15|Cortex-A15]] +<br />1x [[ARM Cortex-A9|Cortex-A9]]
+|
+|[[Android Jelly Bean|Android 4.2.2]]
+([[MIUI]] V5)
+|[[Android Lollipop|Android 5.0]]
+([[MIUI]] 9)
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 4|Mi 4]]<ref>{{Cite web|url=https://www.tme.net/device/xiaomi-mi-4/|title=Mi 4 Specification - Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170609063644/http://www.mi.com/en/mi4/specs/|archive-date=9 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+|'''''cancro'''''
+|{{Date table sorting|2014|08}}
+| rowspan="4" |[[IPS panel|IPS LCD]]
+| rowspan="4" |5"
+| rowspan="4" |1080 x 1920
+<small>(~441 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |Yes<br /><small>(4G version)</small>
+| rowspan="4" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 801
+4x 2.45&nbsp;GHz
+|[[Adreno]] 330
+@578&nbsp;MHz
+|3&nbsp;GB<br /><small>(WDCMA version)</small>
+2&nbsp;GB, 3&nbsp;GB<br /><small>(4G version)</small>
+<small>([[LPDDR|LPDDR3]])</small>
+|16&nbsp;GB, 64&nbsp;GB<br /><small>(WDCMA version)</small>
+16&nbsp;GB, 32&nbsp;GB, 64&nbsp;GB<br /><small>(4G version)</small>
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+| rowspan="4" |13 MP, f/1.8
+| rowspan="4" |8 MP, f/1.8
+|3080 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android KitKat|Android 4.4.2]]
+([[MIUI]] V5)
+|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 10)
+|-
+
+|[[Xiaomi Mi 4i|Mi 4i]]<ref>{{Cite web|url=https://www.mi.com/global/mi4i/specs/|title=Mi 4i - Innovation made compact|publisher=mi.com|archive-url=https://web.archive.org/web/20170904063328/https://www.mi.com/en/mi4i/specs/|archive-date=4 September 2017|url-status=live|access-date=5 September 2017}}</ref>
+|'''''ferrari'''''
+|{{Date table sorting|2015|04}}
+| rowspan="3" style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 615
+4x 1.7&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]] +<br />4x 1&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 405
+@550&nbsp;MHz
+|2&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16&nbsp;GB<br />32&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 4.5)</small>
+|3120 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Lollipop|Android 5.0.2]]
+([[MIUI]] 6)
+|[[Android Nougat|Android 7.0]]
+([[MIUI]] 9) 
+|-
+
+|[[Xiaomi Mi 4c|Mi 4c]]<ref>{{Cite web|url=https://www.mi.com/mi4c/specs|title=小米4c 参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170629213706/http://www.mi.com/mi4c/specs/|archive-date=29 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+|'''''libra'''''
+|{{Date table sorting|2015|09}}
+| rowspan="2" |[[Qualcomm Snapdragon]] 808
+2x 1.82&nbsp;GHz [[ARM Cortex-A57|Cortex-A57]]+<br />4x 1.44&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+| rowspan="2" |[[Adreno]] 418
+@600&nbsp;MHz
+|2&nbsp;GB<br />3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16&nbsp;GB<br />32&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|3080 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+| rowspan="2" |[[Android Lollipop|Android 5.1.1]]
+([[MIUI]] 7)
+| rowspan="2" |[[Android Nougat|Android 7.0]]
+([[MIUI]] 10)
+|-
+
+|Mi 4S<ref>{{Cite web|url=http://www.mi.com/mi4s/specs/|title=小米手机4S 参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170627223409/http://www.mi.com/mi4s/specs/|archive-date=27 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+|'''''aqua'''''
+|{{Date table sorting|2016|03}}
+|3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|3260 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 5 (phone)|Mi 5]]<ref>{{Cite web|url=https://www.mi.com/global/mi5/specs/|title=Mi 5 Specs - Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170905183913/http://www.mi.com/en/mi5/specs/|archive-date=5 September 2017|url-status=live|access-date=5 September 2017}}</ref>
+| rowspan="2" |'''''gemini'''''
+| rowspan="2" |{{Date table sorting|2016|04}}
+| rowspan="5" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 4</small>
+| rowspan="3" |5.15"
+| rowspan="5" |1080 x 1920
+<small>(~428 [[Pixel density|ppi]])</small>
+| rowspan="6" style="text-align:center;" |Yes
+| rowspan="6" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 820
+2x 1.8&nbsp;GHz +<br />2x 1.36&nbsp;GHz
+|[[Adreno]] 530
+@510&nbsp;MHz
+|3&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|32&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.0)</small>
+| rowspan="2" |16 MP, f/2.0
+| rowspan="4" |4 MP, f/2.0
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 7)
+| rowspan="2" |[[Android Oreo|Android 8.0]]
+([[MIUI]] 10)
+|-
+
+|Mi 5 Prime / Pro
+|[[Qualcomm Snapdragon]] 820
+2.15&nbsp;GHz +<br />1.6&nbsp;GHz
+| rowspan="2" |[[Adreno]] 530
+@624&nbsp;MHz
+|3&nbsp;GB<br /><small>(Prime edition)</small>
+4&nbsp;GB<br /><small>(Pro edition)</small>
+<small>([[LPDDR|LPDDR4]])</small>
+|64&nbsp;GB<br /><small>(Prime edition)</small>
+128&nbsp;GB<br /><small>(Pro edition)</small>
+<small>([[Universal Flash Storage|UFS]] 2.0)</small>
+|-
+
+|Mi 5s<ref>{{Cite web|url=http://www.mi.com/en/mi5s/|title=Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170129095422/http://www.mi.com/en/mi5s/|archive-date=29 January 2017|url-status=live|access-date=24 January 2017}}</ref>
+|'''''capricorn'''''
+| rowspan="2" |{{Date table sorting|2016|10}}
+|[[Qualcomm Snapdragon]] 821
+2x 2.15&nbsp;GHz +<br />2x 1.6&nbsp;GHz
+|3&nbsp;GB<br />4&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+| rowspan="2" |64&nbsp;GB<br />128&nbsp;GB
+|12 MP, f/2.0
+|3200 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+| rowspan="3" |[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 8)
+| rowspan="2" |[[Android Oreo|Android 8.0]]
+([[MIUI]] 11)
+|-
+
+|[[Xiaomi Mi 5s Plus|Mi 5s Plus]]<ref>{{Cite web|url=http://www.mi.com/en/mi5splus/#specs|title=Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170129084256/http://www.mi.com/en/mi5splus/#specs|archive-date=29 January 2017|url-status=live|access-date=24 January 2017}}</ref>
+|'''''natrium'''''
+|5.7"
+|[[Qualcomm Snapdragon]] 821
+2x 2.35&nbsp;GHz +<br />2x 1.6&nbsp;GHz
+|[[Adreno]] 530
+@653&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|13 MP, f/2.0 +
+13 MP
+|3800 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|-
+
+|[[Xiaomi Mi 5c|Mi 5c]]<ref>{{Cite web|url=http://www.mi.com/mi5c/|title=小米5c - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170313062402/http://www.mi.com/mi5c/|archive-date=13 March 2017|url-status=live|access-date=13 March 2017}}</ref>
+|'''''meri'''''
+|{{Date table sorting|2017|03}}
+|5.15"
+|Xiaomi Surge S1
+4x 2.2&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]] +<br />4x 1.4&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Mali (GPU)|Mali]]-T860 MP4
+@800&nbsp;MHz
+|3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|64&nbsp;GB
+|12 MP, f/2.2
+|8 MP, f/2.0
+|2860 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 11)
+|-
+
+|Mi 5X<ref>{{Cite web|url=https://www.mi.com/mi5x/specs/|title=小米5X 参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170728215840/http://www.mi.com/mi5x/specs/|archive-date=28 July 2017|url-status=live|access-date=26 July 2017}}</ref>
+<small>[[Xiaomi Mi A1|Mi A1]]</small><ref>{{Cite web|url=http://www.mi.com/en/mi-a1/specs/|title=Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170905184633/http://www.mi.com/en/mi-a1/specs/|archive-date=5 September 2017|url-status=live|access-date=5 September 2017}}</ref>
+|'''''tiffany'''''
+|{{Date table sorting|2017|08}}<ref>{{Cite web|url=https://www.findpare.com/smartphone/xiaomi-mi5x-4gb-64gb|title=Price and specifications - Xiaomi Mi5x 4GB 64GB smartphone|publisher=Findpare|website=Findpare.com|language=en-US|access-date=1 January 2019}}</ref>
+{{Date table sorting|2017|09}} <small>(Mi A1)</small>
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|5.5"
+|1080 x 1920
+<small>(~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 625
+8x 2&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 506
+@650&nbsp;MHz
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32&nbsp;GB<br />64&nbsp;GB<ref>{{Cite web|url=https://www.findpare.com/smartphone/xiaomi-mi5x-4gb-32gb|title=Price and specifications - Xiaomi Mi5x 4GB 32GB smartphone|publisher=Findpare|website=Findpare.com|language=en-US|access-date=1 January 2019}}</ref>
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP +
+12 MP <small>([[Telephoto lens|telephoto]])</small>
+|5 MP
+|3080 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Nougat|Android 7.1.2]]
+([[Android One]])
+|[[Android Pie|Android 9]]
+([[Android One]])
+|-
+
+! colspan="17" |
+|-
+
+|Mi 6<ref>{{Cite web|url=http://www.mi.com/en/mi6/specs/|title=Mi 6 Specs - Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170905185421/http://www.mi.com/en/mi6/specs/|archive-date=5 September 2017|url-status=live|access-date=5 September 2017}}</ref>
+|'''''sagit'''''
+|{{Date table sorting|2017|04}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 4</small>
+|5.15"
+|1080 x 1920
+<small>(~428 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align:center;" |Yes
+| rowspan="2" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 835
+4x 2.45&nbsp;GHz & 4x 1.9&nbsp;GHz
+|[[Adreno]] 540
+@710&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.8 +
+12 MP, f/2.6 <small>([[Telephoto lens|telephoto]])</small>
+|8 MP
+|3350 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Nougat|Android 7.1.1]]
+([[MIUI]] 8
+|[[Android Pie|Android 9]]
+([[MIUI]] 11)
+|-
+
+|Mi 6X
+<small>[[Xiaomi Mi A2|Mi A2]]</small><ref>{{Cite web|url=https://www.mi.com/mi6x/specs/|title=小米6X 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=27 April 2018}}</ref>
+|'''''wayne'''''
+|{{Date table sorting|2018|04}}
+{{Date table sorting|2018|07}} <small>(Mi A2)</small>
+|[[IPS panel|IPS LCD]]
+|5.99"
+|1080 x 2160
+<small>(~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 660
+4x 2.2&nbsp;GHz [[ARM Cortex-A73|Cortex-A73]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 512
+@650&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|32&nbsp;GB<br />64&nbsp;GB<br />128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.8 +
+20 MP, f/1.8
+|20 MP, f/1.8
+20 MP, f/2.2 <small>(Mi A2)</small>
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Oreo|Android 8.1]]
+([[Android One]])
+|[[Android Pie|Android 9]]
+([[Android One]])
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 8|Mi 8]]<ref>{{cite web|title=小米8 参数-小米商城|url=http://www.mi.com/mi8/specs/|agency=www.mi.com|access-date=1 June 2018|language=zh}}</ref>
+|'''''dipper'''''
+| rowspan="2" |{{Date table sorting|2018|06}}<!-- 5 June 2018 10:00CST -->
+|[[AMOLED]]
+<small>Corning [[Gorilla Glass]] 4</small>
+|6.21"
+|1080 x 2248
+<small>(~402 [[Pixel density|ppi]])</small>
+| rowspan="6" style="text-align:center;" |Yes
+| rowspan="6" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 845
+4x 2.8&nbsp;GHz +<br />4x 1.8&nbsp;GHz
+|[[Adreno]] 630
+@710&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|12 MP, f/1.8 +
+12 MP, f/2.4 <small>([[Telephoto lens|telephoto]])</small>
+| rowspan="3" |20 MP, f/2.0
+|3400 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="3" |[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+| rowspan="3" |[[Android 10]]
+([[MIUI]] 12.5)
+|-
+
+|Mi 8 SE<ref>{{cite web|title=小米8 SE 参数-小米商城|url=http://www.mi.com/mi8i/specs/|agency=www.mi.com|access-date=1 June 2018|language=zh-CN}}</ref>
+|'''''sirius'''''
+| rowspan="2" |Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|5.88"
+|1080 x 2244
+<small>(~423 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 710
+2x 2.2&nbsp;GHz [[ARM Cortex-A75|Cortex-A75]] +<br />6x 1.7&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 616
+@750&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+|12 MP +
+5 MP, f/2.0 <small>(depth)</small>
+|3120 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|[[Xiaomi Mi 8 EE|Mi 8 Explorer]]
+|'''''ursa'''''
+| rowspan="2" |{{Date table sorting|2018|07}}
+|6.21"
+|1080 x 2248
+<small>(~402 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 845
+4x 2.8&nbsp;GHz +<br />4x 1.8&nbsp;GHz
+|[[Adreno]] 630
+@710&nbsp;MHz
+|8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+|12 MP, f/1.8 +
+12 MP, f/2.4
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|[[Xiaomi Mi A2 Lite|Mi A2 Lite]]<ref>{{Cite web|url=https://www.findpare.com/smartphone/xiaomi-mi-a2-lite-3gb-32gb|title=Price and specifications - Xiaomi Mi A2 Lite 3GB 32GB smartphone|date=15 September 2018|website=Findpare}}</ref>
+|'''''daisy'''''
+| rowspan="2" |[[IPS panel|IPS LCD]]
+|5.84"
+|1080 x 2280
+<small>(~432 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 625
+8x 2.0&nbsp;GHz
+|[[Adreno]] 506
+@650&nbsp;MHz
+|3&nbsp;GB<br />4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32&nbsp;GB<br />64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/2.2 +
+5 MP, f/2.2 <small>(depth)</small>
+|5 MP, f/2.0
+|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Oreo|Android 8.1]]
+([[Android One]])
+|[[Android 10]]
+([[Android One]])
+|-
+
+|Mi 8 Lite
+|'''''platina'''''
+| rowspan="2" |{{Date table sorting|2018|09}}
+|6.26"
+|1080 x 2280
+<small>(~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 660
+4x 2.2&nbsp;GHz [[ARM Cortex-A73|Cortex-A73]] +<br />4x 1.84&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 512
+@650&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.9 +
+5 MP, f/2.0 <small>(depth)</small>
+|24 MP, f/2.0
+|3350 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+| rowspan="2" |[[Android 10]]
+([[MIUI]] 12.5)
+|-
+
+|Mi 8 Pro
+|'''''equuleus'''''
+|Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.21"
+|1080 x 2248
+<small>(~402 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 845
+4x 2.8&nbsp;GHz +<br />4x 1.8&nbsp;GHz
+|[[Adreno]] 630
+@710&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|12 MP, f/1.8 +
+12 MP, f/2.4
+|20 MP, f/2.0
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 9|Mi 9]]<ref>{{Cite web|url=https://www.gsmarena.com/xiaomi_mi_9-9507.php|title=Xiaomi Mi 9 – Full phone specifications|website=gsmArena|access-date=20 February 2019}}</ref>
+|'''''cepheus'''''
+| rowspan="2" |{{Date table sorting|2019|03}}
+| rowspan="3" |Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.39"
+|1080 x 2340
+<small>(~403 [[Pixel density|ppi]])</small>
+| rowspan="9" style="text-align:center;" |Yes
+| rowspan="7" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 855
+1x 2.84&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 640
+@585&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|48 MP, f/1.8 +
+12 MP, f/2.2 <small>([[Telephoto lens|telephoto]])</small> +
+16 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small>
+| rowspan="3" |20 MP, f/2.0
+|3300 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="5" |[[Android Pie|Android 9]]
+([[MIUI]] 10)
+| rowspan="3" |[[Android 11]]
+([[MIUI]] 13)
+|-
+
+|Mi 9 SE<ref>{{Cite web|url=https://www.gsmarena.com/xiaomi_mi_9_se-9583.php|title=Xiaomi Mi 9 SE – Full phone specifications|website=gsmArena|access-date=20 February 2019}}</ref>
+|'''''grus'''''
+|5.97"
+|1080 x 2340
+<small>(~432 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 712
+2x 2.3&nbsp;GHz [[ARM Cortex-A75|Cortex-A75]] +<br />6x 1.7&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 616
+@750&nbsp;MHz
+|6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.0)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.4 <small>([[Telephoto lens|telephoto]])</small> +
+13 MP, f/2.4 <small>([[Ultrawide formats|ultrawide]])</small>
+|3070 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|Mi 9 Transparent<ref>{{Cite web|url=https://www.gsmarena.com/xiaomi_mi_9_explore-9584.php|title=Xiaomi Mi 9 Explore – Full phone specifications|website=gsmArena|access-date=20 February 2019}}</ref>
+|'''''cepheus'''''
+|{{Date table sorting|2019|06}}
+| rowspan="2" |6.39"
+| rowspan="2" |1080 x 2340
+<small>(~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 855
+1x 2.84&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 640
+@585&nbsp;MHz
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|48 MP +
+12 MP, f/2.2 <small>([[Telephoto lens|telephoto]])</small> +
+16 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small>
+|3300 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|Mi CC9
+<small>Global: Mi 9 Lite</small>
+|'''''pyxis'''''
+| rowspan="3" |{{Date table sorting|2019|07}}
+| rowspan="3" |Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[Qualcomm Snapdragon]] 710
+2x 2.2&nbsp;GHz [[ARM Cortex-A75|Cortex-A75]] +<br />6x 1.7&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 616
+@750&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+| rowspan="4" |48 MP, f/1.8 +
+8 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="4" |32 MP, f/2.0
+| rowspan="3" |4030 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|-
+
+|[[Xiaomi Mi A3|Mi CC9e]]
+<small>Global: Mi A3</small>
+|'''''laurus'''''
+|6.01"
+|720 x 1560
+<small>(~286 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[Qualcomm Snapdragon]] 665
+4x 2.0&nbsp;GHz [[ARM Cortex-A73|Cortex-A73]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+| rowspan="2" |[[Adreno]] 610
+@950&nbsp;MHz
+| rowspan="2" |4&nbsp;GB<br />6&nbsp;GB
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|[[Android 10]]
+([[MIUI]] 12.5)
+|-
+
+|[[Xiaomi Mi A3|Mi A3]]<ref>{{Cite web|url=https://gsmarena.com/xiaomi_mi_a3_unveiled_with_720p_oled_screen_s665_chipset_250_price_tag-news-38177.php|title=Xiaomi Mi A3 unveiled with 720p+ OLED screen, S665 chipset, €250 price tag|website=gsmArena|date=17 July 2019|access-date=17 July 2019}}</ref><small>China: Mi CC9e</small>
+|'''''laurel_sprout'''''<ref name="xda">{{cite news|url=https://www.xda-developers.com/xiaomi-mi-cc9e-android-one-international|title=[Update 1: Possibly Mi A3] The Xiaomi Mi CC9e may launch internationally as an Android One smartphone|last=Conway|first=Adam|date=2019-07-05|publisher=[[XDA Developers]]|access-date=2024-07-03}}</ref>
+|6.09"
+|720 x 1560
+<small>(~282 [[Pixel density|ppi]])</small>
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|[[Android Pie|Android 9]]
+([[Android One]])
+|[[Android 11]]
+([[Android One]])
+|-
+
+|Mi 9 Lite
+<small>China: Mi CC9</small>
+|'''''pyxis'''''
+| rowspan="2" |{{Date table sorting|2019|09}}
+|
+| rowspan="2" |6.39"
+| rowspan="2" |1080 x 2340
+<small>(~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 710
+2x 2.2&nbsp;GHz [[ARM Cortex-A75|Cortex-A75]] +<br />6x 1.7&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 616
+@750&nbsp;MHz
+|6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|4030 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|[[Android 11]]
+([[MIUI]] 12.5)
+|-
+
+|[[Xiaomi Mi 9 Pro|Mi 9 Pro 5G]]
+|'''''crux'''''
+|Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 6</small>
+| style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 855+
+1x 2.96&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.80&nbsp;GHz
+|[[Adreno]] 640
+@675&nbsp;MHz
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB<br />256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.0)</small>
+|48 MP, f/1.8 +
+12 MP, f/2.2 <small>([[Telephoto lens|telephoto]])</small> +
+16 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small>
+|20 MP, f/2.0
+|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 10]]
+([[MIUI]] 11)
+| rowspan="2" |[[Android 11]]
+([[MIUI]] 13)
+|-
+
+|[[Xiaomi Mi CC9 Pro|Mi CC9 Pro]]
+<small>Global: Mi Note 10/Pro</small>
+|'''''tucana'''''
+|{{Date table sorting|2019|11}}
+|[[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.47"
+|1080 x 2340
+<small>(~398 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 730
+2x 2.2&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 618
+@700&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|108 MP +
+12 MP, f/2.0 <small>([[Telephoto lens|telephoto]])</small> +
+5 MP, f/2.0 <small>([[Telephoto lens|telephoto]])</small> +
+20 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|32 MP, f/2.0
+|5260 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Pie|Android 9]]
+([[MIUI]] 11)
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 10|Mi 10]]
+|'''''umi'''''
+| rowspan="2" |{{Date table sorting|2020|02}}
+| rowspan="2" |Super [[AMOLED]], 90&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1080 x 2340
+<small>(~386 [[Pixel density|ppi]])</small>
+| rowspan="7" style="text-align:center;" |Yes
+| rowspan="7" style="text-align:center;" |Yes
+| rowspan="2" |[[Qualcomm Snapdragon]] 865
+1x 3.1&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.80&nbsp;GHz
+| rowspan="2" |[[Adreno]] 650
+@587&nbsp;MHz
+| rowspan="2" |8&nbsp;GB<br />12&nbsp;GB
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.0)</small>
+|108 MP, f/1.7 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |20 MP, f/2.0
+|4780 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="4" |[[Android 10]]
+([[MIUI]] 11)
+| rowspan="2" |[[Android 13]]
+([[Xiaomi HyperOS]])
+|-
+
+|Mi 10 Pro
+|'''''cmi'''''
+|256&nbsp;GB<br />512&nbsp;GB
+|108 MP, f/1.7 +
+12 MP, f/2.0 <small>(telephoto)</small> +
+8 MP, f/2.0 <small>(telephoto)</small> +
+20 MP, f/2.2 <small>(ultrawide)</small>
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|Mi 10 Lite Zoom
+|'''''vangogh'''''
+| rowspan="2" |{{Date table sorting|2020|05}}
+|Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.57"
+| rowspan="2" |1080 x 2400
+<small>(~401 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[Qualcomm Snapdragon]] 765G
+1x 2.4&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />1x 2.2&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="2" |[[Adreno]] 620
+@750&nbsp;MHz
+| rowspan="2" |6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|48 MP, f/1.8 +
+8 MP, f/3.4 <small>(periscope telephoto)</small> +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |16 MP, f/2.5
+| rowspan="2" |4160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 12]]
+([[MIUI]] 13)
+|-
+
+|Mi 10 Lite
+|'''''monet'''''
+|[[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|-
+
+|[[Xiaomi Mi 10 Ultra|Mi 10 Ultra]]
+|'''''cas'''''
+|{{Date table sorting|2020|08}}
+|[[OLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="3" |6.67"
+|1080 x 2340
+<small>(~386 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 865
+1x 3.1&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.80&nbsp;GHz
+|[[Adreno]] 650
+@587&nbsp;MHz
+|8&nbsp;GB<br />12&nbsp;GB<br />16&nbsp;GB
+|128&nbsp;GB<br />256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|48 MP, f/1.9 +
+48 MP, f/4.1 <small>(periscope telephoto)</small> +
+12 MP, f/2.0 <small>(telephoto)</small> +
+20 MP, f/2.2 <small>(ultrawide)</small>
+|20 MP, f/2.3
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 10]]
+([[MIUI]] 12)
+|[[Android 13]]
+(Xiaomi HyperOS)
+|-
+
+|[[Xiaomi Mi 10T|Mi 10i]]
+<small>China: Redmi Note 9 Pro 5G</small>
+|'''''gauguinpro'''''
+|{{Date table sorting|2021|01}}
+|[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|1080 x 2400
+<small>(~395 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 750G
+2x 2.2&nbsp;GHz [[ARM Cortex-A77|Cortex-A77]] +<br />6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 619
+@950&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|16 MP, f/2.5
+|4820 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] 14)
+|-
+
+|Mi 10S
+|'''''thyme'''''
+|{{Date table sorting|2021|03}}
+|[[AMOLED]], 90&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|1080 x 2340
+<small>(~386 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 870
+1x 3.2&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.8&nbsp;GHz
+|[[Adreno]] 650
+@670&nbsp;MHz
+|8&nbsp;GB<br />12&nbsp;GB
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.0)</small>
+|108 MP, f/1.7 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|20 MP
+|4780 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12)
+|[[Android 13]]
+(Xiaomi HyperOS)
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi Mi 11|Mi 11]]
+|'''''venus'''''
+|{{Date table sorting|2021|01}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.81"
+|1440 x 3200
+<small>(~515 [[Pixel density|ppi]])</small>
+| rowspan="11" style="text-align:center;" |Yes
+| style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 888
+1x 2.84&nbsp;GHz Cortex-X1 +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 660
+@840&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|20 MP, f/2.2
+|4600 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="8" |[[Android 11]]
+([[MIUI]] 12)
+|[[Android 14]]
+(Xiaomi HyperOS 2)
+|-
+
+|Mi 11 Lite
+|'''''courbet'''''
+| rowspan="5" |{{Date table sorting|2021|04}}
+|[[AMOLED]], 90&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.55"
+| rowspan="2" |1080 x 2400
+<small>(~402 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 732G
+2x 2.3&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 618
+@825&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|16 MP, f/2.5
+| rowspan="3" |4250 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 13]]
+([[MIUI]] 14)
+|-
+
+|Mi 11 Lite 5G
+<small>China: Mi 11 Youth</small>
+|'''''renoir'''''
+|[[AMOLED]], 90&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 6</small>
+| rowspan="9" style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 780G
+1x 2.4&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />3x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.9&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 642
+@490&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|20 MP, f/2.2
+|-
+
+|Mi 11X
+<small>China: Redmi K40</small>
+
+<small>Global: POCO F3</small>
+|'''''aliothin'''''
+|Super [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.67"
+|1080 x 2400
+<small>(~395 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 870
+1x 3.2&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.8&nbsp;GHz
+|[[Adreno]] 650
+@670&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|20 MP, f/2.5
+|[[Android 13]]
+(Xiaomi HyperOS)
+|-
+
+|Mi 11 Pro
+| rowspan="2" |'''''star'''''
+| rowspan="2" |[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+| rowspan="2" |6.81"
+| rowspan="2" |1440 x 3200
+<small>(~515 [[Pixel density|ppi]])</small>
+| rowspan="4" |[[Qualcomm Snapdragon]] 888
+1x 2.84&nbsp;GHz Cortex-X1 +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="4" |[[Adreno]] 660
+@840&nbsp;MHz
+| rowspan="2" |8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|50 MP, f/2.0 +
+8 MP <small>(periscope telephoto)</small> +
+13 MP, f/2.4 <small>(ultrawide)</small>
+| rowspan="2" |20 MP, f/2.2
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 14]]
+(Xiaomi HyperOS 2)
+|-
+
+|[[Xiaomi Mi 11 Ultra|Mi 11 Ultra]]
+|256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|50 MP +
+48 MP, f/4.1 <small>(periscope telephoto)</small> +
+48 MP, f/2.2 <small>(ultrawide)</small>
+|-
+
+|[[Redmi K40|Mi 11i]]
+<small>China: Redmi K40 Pro+</small>
+|'''''haydnpro'''''
+| rowspan="2" |{{Date table sorting|2021|05}}
+| rowspan="2" |Super [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1080 x 2400
+<small>(~395 [[Pixel density|ppi]])</small>
+| rowspan="2" |8&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+| rowspan="2" |128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+| rowspan="2" |108 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(telephoto macro)</small>
+| rowspan="2" |20 MP, f/2.5
+| rowspan="2" |4520 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 14]]
+(Xiaomi HyperOS)
+|-
+
+|Mi 11X Pro
+<small>China: Redmi K40 Pro+</small>
+|'''''haydnin'''''
+|-
+
+|Xiaomi 11 Lite 5G NE
+<small>China: Mi 11 LE</small>
+|'''''lisa'''''
+|{{Date table sorting|2021|10}}
+|[[AMOLED]], 90&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.55"
+|1080 x 2400
+<small>(~402 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 778G
+1x 2.4&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />3x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.9&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 642L
+@490&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+| rowspan="3" |128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|64 MP +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(telephoto macro)</small>
+|20 MP, f/2.2
+|4250 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|[[Android 14]]
+(Xiaomi HyperOS 2)
+|-
+|[[Redmi Note 11|Xiaomi 11i]]<small>China: Redmi Note 11 Pro</small>
+|'''''pissarro'''''
+| rowspan="2" |{{Date table sorting|2022|01}}
+| rowspan="2" |[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1080 x 2400
+<small>(~395 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[MediaTek]] Dimensity 920
+2x 2.5&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />6x 2.0&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="2" |[[Mali (GPU)|Mali]]-G68 MC4
+@950&nbsp;MHz
+| rowspan="2" |6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |16 MP, f/2.5
+|5160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 12]]
+[[MIUI]] 13)
+| rowspan="2" |[[Android 13]]
+(Xiaomi HyperOS)
+|-
+
+|[[Redmi Note 11|Xiaomi 11i HyperCharge]]<small>Global: Redmi Note 11 Pro+</small>
+|'''''pissarropro'''''
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi 12]]
+|'''''cupid'''''
+| rowspan="3" |{{Date table sorting|2021|12}}
+| rowspan="2" |[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+| rowspan="2" |6.28"
+| rowspan="2" |1080 x 2400
+<small>(~419 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |Yes
+| style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 8 Gen 1
+1x 3.0&nbsp;GHz Cortex-X2 +<br />3x 2.5&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 730
+@818&nbsp;MHz
+| rowspan="4" |8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+| rowspan="4" |128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+| rowspan="2" |50 MP, f/1.9 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(telephoto macro)</small>
+| rowspan="7" |32 MP, f/2.5
+| rowspan="2" |4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+
+|Xiaomi 12X
+|'''''psyche'''''
+|
+|
+|[[Qualcomm Snapdragon]] 870
+1x 3.2&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.8&nbsp;GHz
+|[[Adreno]] 650
+@670&nbsp;MHz
+|[[Android 11]]
+([[MIUI]] 13)
+|[[Android 13]]
+(Xiaomi HyperOS)
+|-
+
+|Xiaomi 12 Pro
+|'''''zeus'''''
+| rowspan="2" |LTPO [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+| rowspan="2" |6.73"
+| rowspan="2" |1440 x 3200
+<small>(~521 [[Pixel density|ppi]])</small>
+|
+|
+|[[Qualcomm Snapdragon]] 8 Gen 1
+1x 3.0&nbsp;GHz Cortex-X2 +<br />3x 2.5&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 730
+@818&nbsp;MHz
+|50 MP, f/1.9 +
+50 MP, f/1.9 <small>(telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+|4600 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="6" |[[Android 12]]
+([[MIUI]] 13)
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+
+|Xiaomi 12 Pro Dimensity
+|'''''daumier'''''
+| rowspan="5" |{{Date table sorting|2022|07}}
+|
+|
+|[[MediaTek]] Dimensity 9000+
+1x 3.2&nbsp;GHz Cortex-X2 +<br />3x 2.85&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Mali (GPU)|Mali]]-G710 MC10
+|50 MP, f/1.9 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(telephoto macro)</small>
+|5160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 14]]
+(Xiaomi HyperOS 2)
+|-
+
+|Xiaomi 12 Lite
+|'''''taoyao'''''
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.55"
+|1080 x 2400
+<small>(~402 [[Pixel density|ppi]])</small>
+|
+|
+|[[Qualcomm Snapdragon]] 778G
+1x 2.4&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />3x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.9&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 642L
+@490&nbsp;MHz
+|8&nbsp;GB
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|4300 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 14]]
+(Xiaomi HyperOS)
+|-
+
+|Xiaomi 12S
+|'''''mayfly'''''
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.28"
+|1080 x 2400
+<small>(~419 [[Pixel density|ppi]])</small>
+|
+|
+| rowspan="3" |[[Qualcomm Snapdragon]] 8+ Gen 1
+1x 3.2&nbsp;GHz Cortex-X2 +<br />3x 2.75&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+| rowspan="3" |[[Adreno]] 730
+@900&nbsp;MHz
+| rowspan="3" |8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+| rowspan="2" |128&nbsp;GB<br />256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|50 MP, f/1.9 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(telephoto macro)</small>
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="3" |[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+
+|Xiaomi 12S Pro
+|'''''unicorn'''''
+| rowspan="2" |LTPO [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+| rowspan="2" |6.73"
+| rowspan="2" |1440 x 3200
+<small>(~522 [[Pixel density|ppi]])</small>
+|
+|
+|50 MP, f/1.9 +
+50 MP, f/1.9 <small>(telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+|4600 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|Xiaomi 12S Ultra
+|'''''thor'''''
+|
+|
+|256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|50.3 MP, f/1.9 +
+48 MP, f/4.1 <small>(periscope telephoto)</small> +
+48 MP, f/2.2 <small>(ultrawide)</small> +
+[[Time-of-flight camera|TOF 3D]] <small>(depth)</small>
+|32 MP, f/2.4
+|4860 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+! colspan="17" |
+|-
+|[[Xiaomi 13]]
+|'''''fuxi'''''
+| rowspan="2" |{{Date table sorting|2022|12}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.36"
+|1080 x 2400
+<small>(~414 [[Pixel density|ppi]])</small>
+| rowspan="4"; style="text-align:center;" |Yes
+| rowspan="4"; style="text-align:center;" |Yes
+| rowspan="2" |[[Qualcomm Snapdragon]] 8 Gen 2
+1x 3.2&nbsp;GHz Cortex-X3 +<br />3x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A715]] +<br />2x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />2x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+| rowspan="2" |[[Adreno]] 740
+| rowspan="2" |8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="2" |128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small><br />256&nbsp;GB
+
+512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+
+|50 MP, f/1.8 +
+12 MP, f/2.2 <small>(ultrawide)</small> +
+10 MP, f/2.0 <small>(telephoto)</small>
+| rowspan="2" |32 MP, f/2.0
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 12|Android 13]]
+([[MIUI]] 14)
+| rowspan="4" |[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+|[[Xiaomi 13|Xiaomi 13 Pro]]
+|'''''nuwa'''''
+|LTPO [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.73"
+|1440 x 3200
+<small>(~522 [[Pixel density|ppi]])</small>
+|50.3 MP, f/1.9 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+|4820 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+|[[Xiaomi 13|Xiaomi 13 Lite]]
+|'''''ziyi'''''
+|{{Date table sorting|2023|02}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.55"
+|1080 x 2400
+<small>(~402 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 7 Gen 1
+1x 2.4&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />3x 2.36&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 644
+|8&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|32 MP <small>(ultrawide)</small> +
+8 MP <small>(depth)</small>
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] 14)
+|-
+|Xiaomi 13 Ultra
+|'''''ishtar'''''
+|{{Date table sorting|2023|04}}
+|LTPO [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.73"
+|1440 x 3200
+<small>(~522 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8 Gen 2
+1x 3.2&nbsp;GHz Cortex-X3 +<br />3x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A715]] +<br />2x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />2x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 740
+|12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256&nbsp;GB
+512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50.3 MP, f/1.9-4.0 +
+50 MP, f/3.0 <small>(periscope telephoto)</small> +
+
+50 MP, f/1.8 <small>(telephoto)</small> +
+50 MP, f/1.8 <small>(ultrawide)</small>
+|32 MP, f/2.0
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12|Android 13]]
+([[MIUI]] 14)
+|-
+
+! colspan="17" |
+|-
+
+|[[Xiaomi 14]]
+|'''''houji'''''
+| rowspan="2" |{{Date table sorting|2023|11}}
+|LTPO [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.36"
+|1200 x 2670
+<small>(~460 [[Pixel density|ppi]])</small>
+| rowspan="4" style="text-align:center;" ; |Yes
+| rowspan="4" style="text-align:center;" ; |Yes
+| rowspan="3" |[[Qualcomm Snapdragon]] 8 Gen 3
+1x 3.3&nbsp;GHz Cortex-X4 +<br />3x 3.2&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]] +<br />2x 3.0&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]] +<br />2x 2.3&nbsp;GHz [[ARM Cortex-A520|Cortex-A520]]
+| rowspan="3" |[[Adreno]] 750
+|8&nbsp;GB
+12&nbsp;GB
+16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="3" |256&nbsp;GB
+512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.6 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+| rowspan="3" |32 MP, f/2.0
+|4610 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="4" |[[Android 14]]
+([[Xiaomi HyperOS]])
+| rowspan="4" |[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+|[[Xiaomi 14|Xiaomi 14 Pro]]
+|'''''shennong'''''
+| rowspan="2" |LTPO[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Xiaomi Shield (Longjing) Glass</small>
+| rowspan="2" |6.73"
+| rowspan="2" |1440 x 3200
+<small>(~522 ppi)</small>
+| rowspan="2" |12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|50 MP, f/1.4-4.0 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+|4880 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+|[[Xiaomi 14|Xiaomi 14 Ultra]]
+|'''''aurora'''''
+|{{Date table sorting|2024|02}}
+|50 MP, f/1.63-4.0
++ 50 MP, f/2.5 <small>(periscope telephoto)</small>
+
++
+50 MP, f/1.8 <small>(telephoto)</small>
+
++
+50 MP, f/1.8 <small>(ultrawide)</small>
+|5000 [[Ampere-hour|mAh]]
+<small>(Global)</small>
+5300 mAh
+<small>(China)</small>
+
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+|Xiaomi 14 Civi
+<small>China: Xiaomi Civi 4 Pro</small>
+|'''''chenfeng'''''
+|{{Date table sorting|2024|06}}
+|LTPO [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.55"
+|1236 x 2750
+<small>(~460 ppi)</small>
+|[[Qualcomm Snapdragon]] 8s Gen 3
+1x 3.0&nbsp;GHz Cortex-X4 +<br />4x 2.8&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]] +<br />3x 2.0&nbsp;GHz [[ARM Cortex-A520|Cortex-A520]]
+|[[Adreno]] 735
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256&nbsp;GB
+512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.6 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+12 MP, f/2.2 <small>(ultrawide)</small>
+|32 MP, f/2.0 <small>(wide)</small> +
+32 MP, f/2.4 <small>(ultrawide)</small>
+|4700 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+! colspan="17" |
+|-
+|[[Xiaomi 15]]
+|'''''dada'''''
+| rowspan="2" |{{Date table sorting|2024|10}}
+|LTPO[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Xiaomi Shield (Longjing) Glass</small>
+|6.36"
+|1200 x 2670
+<small>(~460 [[Pixel density|ppi]])</small>
+| rowspan="3" style="text-align:center;" ; |Yes
+| rowspan="3" style="text-align:center;" ; |Yes
+| rowspan="3" |[[Qualcomm Snapdragon]] 8 Elite
+2x 4.32&nbsp;GHz Oryon V2 Phenix L +<br />6x 3.53&nbsp;GHz Oryon V2 Phenix M
+| rowspan="3" |[[Adreno]] 830
+| rowspan="3" |12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="2" |256&nbsp;GB
+512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.6 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+| rowspan="3" |32 MP, f/2.0
+|5240 [[Ampere-hour|mAh]]
+<small>(Global)</small>5400 mAh
+<small>(China)</small>
+
+<small>([[Research in lithium-ion batteries|Si/C]])</small>
+| colspan="2" rowspan="3" |[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+|[[Xiaomi 15|Xiaomi 15 Pro]]
+|'''''haotian'''''
+| rowspan="2" |LTPO[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Xiaomi Shield Longjing Glass 2.0</small>
+| rowspan="2" |6.73"
+| rowspan="2" |1440 x 3200
+<small>(~522 ppi)</small>
+|50 MP, f/2.0 +
+50 MP, f/2.5 <small>(periscope telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+|6140 [[Ampere-hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]])</small>
+|-
+|[[Xiaomi 15|Xiaomi 15 Ultra]]
+|'''''xuanyuan'''''
+|{{Date table sorting|2025|02}}
+|256&nbsp;GB
+512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.6
++ 200 MP, f/2.6 <small>(periscope telephoto)</small>
+
++
+50 MP, f/1.8 <small>(telephoto)</small>
+
++
+50 MP, f/2.2 <small>(ultrawide)</small>
+|5410 [[Ampere-hour|mAh]]
+<small>(Global)</small>6000 mAh
+<small>(China)</small>
+
+<small>([[Research in lithium-ion batteries|Si/C]])</small>
+
+|-
+! colspan="17" |
+|-
+|[[Xiaomi 17]]
+|'''''pudding'''''
+| rowspan="3" |{{Date table sorting|2025|9}}
+| rowspan="2" |LTPO[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Xiaomi Shield (Longjing) Glass</small>
+|6.3"
+|1220 x 2656
+<small>(~465 [[Pixel density|ppi]])</small>
+| rowspan="4" style="text-align:center;" ; |Yes
+| rowspan="4" style="text-align:center;" ; |Yes
+| rowspan="4" |[[Qualcomm Snapdragon]] 8 Elite Gen 5
+2x 4.61&nbsp;GHz Oryon Gen 3 Prime +<br />6x 3.63&nbsp;GHz Oryon Gen 3 Performance
+| rowspan="4" |[[Adreno]] 840
+| rowspan="3" |12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="2" |256&nbsp;GB
+512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.6 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+50 MP, f/2.4 <small>(ultrawide)</small>
+| rowspan="4" |50 MP, f/2.2
+|6330 [[Ampere-hour|mAh]]<small>(Global)</small>
+7000 mAh<small>(China)</small>
+<small>([[Research in lithium-ion batteries|Si/C]])</small>
+| colspan="2" rowspan="4" |[[Android 16]]
+(Xiaomi HyperOS 3)
+
+|-
+|[[Xiaomi 17|Xiaomi 17 Pro]]
+|'''''pandora'''''
+|6.3"
+2.7"<small>(rear display)</small>
+|1220 x 2656
+<small>(~465 [[Pixel density|ppi]])</small>
+904 x 572
+<small>(~396 ppi, rear display)</small>
+|50 MP, f/1.6 +
+50 MP, f/3.0 <small>(periscope telephoto)</small> +
+50 MP, f/2.4 <small>(ultrawide)</small>
+|6300 [[Ampere-hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]])</small>
+
+|-
+|[[Xiaomi 17|Xiaomi 17 Pro Max]]
+|'''''popsicle'''''
+| rowspan="2" |LTPO[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Xiaomi Shield Longjing Glass 3.0</small>
+|6.9"
+2.9"<small>(rear display)</small>
+|1200 x 2608
+<small>(~416 [[Pixel density|ppi]], RGB stripe)</small>
+976 x 596
+<small>(~394 ppi, rear display)</small>
+|512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.6 +
+50 MP, f/1.2 <small>(telephoto)</small> +
+50 MP, f/2.4 <small>(ultrawide)</small>
+|7500 [[Ampere-hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]])</small>
+
+|-
+|[[Xiaomi 17|Xiaomi 17 Ultra/Leica Edition]]
+|'''''nezha'''''
+|{{Date table sorting|2025|12}}
+|6.9"
+|1200 x 2608
+<small>(~416 [[Pixel density|ppi]], RGB stripe)</small>
+|16&nbsp;GB<small>(Global, Leica Edition)</small>
+12&nbsp;GB<small>(China)</small>
+
+<small>([[LPDDR|LPDDR5X]])</small>
+|512&nbsp;GB
+
+1&nbsp;TB
+<small>(Leica Edition, 1 TB only)</small>
+
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.6 +
+200 MP, f/2.39-2.96 <small>(telephoto)</small> +
+50 MP, f/2.2 <small>(ultrawide)</small>
+|6000 [[Ampere-hour|mAh]]<small>(Global)</small>
+6800 mAh<small>(China)</small>
+<small>([[Research in lithium-ion batteries|Si/C]])</small>
+
+|-
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[Long Term Evolution|4G LTE]] support
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+!Rear
+!Front
+! rowspan="2" |[[Electric battery|Battery]]
+!Initial
+!Latest
+|-
+! colspan="2" |[[Camera]]
+! colspan="2" |[[Operating system]]
+|}
+
+===== Xiaomi T series  =====
+{| class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+
+|[[Redmi K20|Mi 9T]]<ref>{{Cite web |title=Xiaomi Mi 9T - Full phone specifications |url=https://www.gsmarena.com/xiaomi_mi_9t-9738.php |access-date=2 July 2019 |website=www.gsmarena.com}}</ref>
+<small>China and India: Redmi K20</small>
+|'''''davinci'''''
+|{{Date table sorting|2019|06}}
+| rowspan="2" |Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.39"
+| rowspan="2" |1080 x 2340
+<small>(~403 [[Pixel density|ppi]])</small>
+| rowspan="2" |No
+|[[Qualcomm Snapdragon]] 730
+2x 2.2&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 618
+@700&nbsp;MHz
+| rowspan="2" |6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.0)</small>
+| rowspan="2" |48 MP, f/1.8 +
+8 MP, f/2.4 <small>([[Telephoto lens|telephoto]])</small> +
+13 MP, f/2.4 <small>([[Ultrawide formats|ultrawide]])</small>
+| rowspan="2" |20 MP, f/2.2
+| rowspan="2" |4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|[[Android 11]]
+([[MIUI]] 12)
+|-
+
+|[[Redmi K20|Mi 9T Pro]]<ref>{{Cite web |title=Xiaomi Mi 9T Pro - Full phone specifications |url=https://www.gsmarena.com/xiaomi_mi_9t_pro-9791.php |access-date=14 April 2020 |website=www.gsmarena.com}}</ref>
+<small>China and India: Redmi K20 Pro</small>
+|'''''raphael'''''
+|{{Date table sorting|2019|08}}
+|[[Qualcomm Snapdragon]] 855
+1x 2.84&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 640
+@585&nbsp;MHz
+|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|-
+
+! colspan="16" |
+|-
+
+|[[Xiaomi Mi 10T|Mi 10T]]<ref>{{Cite web |title=Xiaomi Mi 10T and 10T Pro are S865-powered phones with 144Hz adaptive displays |url=https://www.gsmarena.com/xiaomi_mi_10t_and_10t_pro_are_s865powered_phones_with_144_hz_adaptive_displays-news-45543.php |access-date=2020-09-30 |website=GSMArena.com |language=en-US}}</ref>
+<small>China: Redmi K30S Ultra</small>
+|'''''apollo'''''
+| rowspan="3" |{{Date table sorting|2020|10}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 144&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="3" |6.67"
+| rowspan="3" |1080 x 2400
+<small>(~395 [[Pixel density|ppi]])</small>
+| rowspan="3" |Yes
+| rowspan="2" |[[Qualcomm Snapdragon]] 865
+1x 3.1&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.80&nbsp;GHz
+| rowspan="2" |[[Adreno]] 650
+@587&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.9 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.4 (macro)
+| rowspan="2" |20 MP, f/2.2
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="3" |[[Android 10]]
+([[MIUI]] 12)
+| rowspan="3" |[[Android 12]]
+([[MIUI]] 14)
+|-
+
+|[[Xiaomi Mi 10T|Mi 10T Pro]]
+|'''''apollopro'''''
+|8&nbsp;GB
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP, f/1.7 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|-
+
+|[[Xiaomi Mi 10T|Mi 10T Lite]]
+|'''''gauguin'''''
+|[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[Qualcomm Snapdragon]] 750G
+2x 2.2&nbsp;GHz [[ARM Cortex-A77|Cortex-A77]] +<br />6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 619
+@950&nbsp;MHz
+|6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br /><small>([[Universal Flash Storage|UFS]] 2.1)</small>
+128&nbsp;GB<br /><small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|16 MP, f/2.5
+|4820 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+! colspan="16" |
+|-
+
+|[[Xiaomi 11T]]
+|'''''agate'''''
+| rowspan="2" |{{Date table sorting|2021|10}}
+| rowspan="2" |[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1080 x 2400
+<small>(~395 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[MediaTek]] Dimensity 1200
+1x 3.0&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />3x 2.6&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Mali (GPU)|Mali]]-G77 MC9
+@850&nbsp;MHz
+|8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+| rowspan="2" |108 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(telephoto macro)</small>
+| rowspan="2" |16 MP, f/2.5
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 11]]
+([[MIUI]] 12.5)
+| rowspan="2" |[[Android 14]]
+(Xiaomi HyperOS)
+|-
+
+|[[Xiaomi 11T|Xiaomi 11T Pro]]
+|'''''vili'''''
+|[[Qualcomm Snapdragon]] 888
+1x 2.84&nbsp;GHz Cortex-X1 +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 660
+@840&nbsp;MHz
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|-
+
+! colspan="16" |
+|-
+
+|[[Xiaomi 12T]]
+|'''''plato'''''
+| rowspan="2" |{{Date table sorting|2022|10}}
+| rowspan="2" |[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1220 x 2712
+<small>(~446 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[MediaTek]] Dimensity 8100 Ultra
+4x 2.85&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Mali (GPU)|Mali]]-G610 MC6
+|8&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+| rowspan="2" |128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP, f/1.7 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |20 MP, f/2.2
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 12]]
+([[MIUI]] 13)
+| rowspan="2" |[[Android 15]]
+(Xiaomi HyperOS 2.2)
+|-
+
+|[[Xiaomi 12T|Xiaomi 12T Pro]]
+|'''''diting'''''
+|[[Qualcomm Snapdragon]] 8+ Gen 1
+1x 3.2&nbsp;GHz Cortex-X2 +<br />3x 2.75&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 730
+@900&nbsp;MHz
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|200 MP, f/1.7 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|-
+! colspan="16" |
+|-
+|Xiaomi 13T<ref>{{Cite web |title=Xiaomi 13T - Full phone specifications |url=https://www.gsmarena.com/xiaomi_13t-12389.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''aristotle'''''
+| rowspan="2" |{{Date table sorting|2023|09}}
+| rowspan="2" |[[AMOLED]], 144&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1220 x 2712
+<small>(~446 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[MediaTek]] Dimensity 8200 Ultra
+1x 3.1&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] + 3x 3&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Mali (processor)|Mali]]-G610 MC6
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+| rowspan="2" |50 MP, f/1.9 +
+50 MP, f/1.9 <small>(telephoto)</small> +
+12 MP, f/2.2 <small>(ultrawide)</small>
+| rowspan="2" |20 MP, f/2.2
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 13]]
+([[MIUI]] 14)
+| rowspan="2" |[[Android 15]]
+(Xiaomi HyperOS 2.2)
+|-
+|[[Xiaomi 13T Pro]]<ref>{{Cite web |title=Xiaomi 13T Pro - Full phone specifications |url=https://www.gsmarena.com/xiaomi_13t_pro-12388.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''corot'''''
+|[[MediaTek]] Dimensity 9200+
+1x 3.35&nbsp;GHz [[ARM Cortex-X3|Cortex-X3]] + 3x 3&nbsp;GHz [[ARM Cortex-A715|Cortex-A715]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Mali (processor)|Immortalis]]-G715 MC11
+|12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256&nbsp;GB<br />512&nbsp;GB
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|-
+! colspan="16" |
+|-
+|[[Xiaomi 14T]]<ref>{{Cite web |title=Xiaomi 14T - Full phone specifications |url=https://www.gsmarena.com/xiaomi_14t-13329.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''degas'''''
+| rowspan="2" |{{Date table sorting|2024|09}}
+| rowspan="2" |[[AMOLED]], 144&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1220 x 2712
+<small>(~446 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[MediaTek]] Dimensity 8300 Ultra
+1x 3.35&nbsp;GHz [[ARM Cortex-A715|Cortex-A715]] + 3x 3.2&nbsp;GHz [[ARM Cortex-A715|Cortex-A715]] +<br />4x 2.2&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Mali (processor)|Mali]]-G615 MC6
+| rowspan="2" |12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="2" |256&nbsp;GB<br />512&nbsp;GB
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.7 +
+50 MP, f/1.9 <small>(telephoto)</small> +
+12 MP, f/2.2 <small>(ultrawide)</small>
+| rowspan="2" |32 MP, f/2.0
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 14]]
+(Xiaomi HyperOS)
+| rowspan="2" |[[Android 16]]
+(Xiaomi HyperOS 3)
+|-
+|[[Xiaomi 14T|Xiaomi 14T Pro]]<ref>{{Cite web |title=Xiaomi 14T Pro - Full phone specifications |url=https://www.gsmarena.com/xiaomi_14t_pro-13328.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''rothko'''''
+|[[MediaTek]] Dimensity 9300+
+1x 3.4&nbsp;GHz [[ARM Cortex-X4|Cortex-X4]] + 3x 2.85&nbsp;GHz [[ARM Cortex-X4|Cortex-X4]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]]
+|[[Mali (processor)|Immortalis]]-G720 MC12
+|50 MP, f/1.6 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+12 MP, f/2.2 <small>(ultrawide)</small>
+|-
+! colspan="16" |
+|-
+|Xiaomi 15T<ref>{{Cite web |title=Xiaomi 15T - Xiaomi Global |url=https://www.mi.com/global/product/xiaomi-15t/specs/ |access-date=2026-01-11 |website=mi.com}}</ref>
+|'''''goya'''''
+| rowspan="2" |{{Date table sorting|2025|09}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 7i</small>
+| rowspan="2" |6.83"
+| rowspan="2" |1220 x 2772
+<small>(~447 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[MediaTek]] Dimensity 8400 Ultra
+1x 3.25&nbsp;GHz [[ARM Cortex-A725|Cortex-A725]] + 3x 3&nbsp;GHz [[ARM Cortex-A725|Cortex-A725]] +<br />4x 2.1&nbsp;GHz [[ARM Cortex-A725|Cortex-A725]]
+|[[Mali (processor)|Mali]]-G720 MC7
+| rowspan="2" |12&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.7 +
+50 MP, f/1.9 <small>(telephoto)</small> +
+12 MP, f/2.2 <small>(ultrawide)</small>
+| rowspan="2" |32 MP, f/2.2
+| rowspan="2" |5500 [[Ampere hour|mAh]]
+| rowspan="2" |[[Android 15]]
+(Xiaomi HyperOS 2.2)
+| rowspan="2" |[[Android 16]]
+(Xiaomi HyperOS 3)
+|-
+|Xiaomi 15T Pro<ref>{{Cite web |title=Xiaomi 15T Pro - Xiaomi Global |url=https://www.mi.com/global/product/xiaomi-15t-pro/specs/ |access-date=2026-01-11 |website=mi.com}}</ref>
+|'''''klimt'''''
+|[[AMOLED]], 144&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 7i</small>
+|[[MediaTek]] Dimensity 9400+
+1x 3.63&nbsp;GHz [[ARM Cortex-X925|Cortex-X925]] + 3x 3.3&nbsp;GHz [[ARM Cortex-X4|Cortex-X4]] +<br />4x 2.4&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]]
+|[[Mali (processor)|Immortalis]]-G925
+|256&nbsp;GB<br />512&nbsp;GB
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.62 +
+50 MP, f/3.0 <small>(periscope telephoto)</small> +
+12 MP, f/2.2 <small>(ultrawide)</small>
+|-
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+!Rear
+!Front
+! rowspan="2" |[[Electric battery|Battery]]
+!Initial
+!Latest
+|-
+! colspan="2" |[[Camera]]
+! colspan="2" |[[Operating system]]
+|}
+
+===== Xiaomi MIX series =====
+{|class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date <!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+
+|[[Xiaomi Mi MIX|Mi MIX]]<ref>{{Cite web|url=http://www.mi.com/en/mix/specs/|title=Mi MIX Specs - Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170202013416/http://www.mi.com/en/mix/specs/|archive-date=2 February 2017|url-status=live|access-date=24 January 2017}}</ref>
+|'''''lithium'''''
+|{{Date table sorting|2016|11}}
+|[[IPS panel|IPS LCD]]
+|6.4"
+|1080 x 2040
+<small>(~362 [[Pixel density|ppi]])</small>
+| rowspan="4" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 821
+2x 2.34&nbsp;GHz +<br />2x 1.6&nbsp;GHz
+|[[Adreno]] 530
+@653&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+|16 MP, f/2.0
+|5 MP, f/2.2
+|4400 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Marshmallow|Android 6.0]]
+([[MIUI]] 8)
+|[[Android Oreo|Android 8.0]]
+([[MIUI]] 11)
+|-
+
+|[[Xiaomi Mi MIX 2|Mi MIX 2]]<ref>{{Cite web|url=https://www.mi.com/mix2/specs/|title=小米MIX 2 参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170911161832/https://www.mi.com/mix2/specs/|archive-date=11 September 2017|url-status=live|access-date=11 September 2017}}</ref>
+|'''''chiron'''''
+|{{Date table sorting|2017|09}}<!-- Full date: 15 September 2017 10AM Source: https://item.mi.com/product/10000070.html -->
+| rowspan="2" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 4</small>
+| rowspan="2" |5.99"
+| rowspan="2" |1080 x 2160
+<small>(~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 835
+4x 2.45&nbsp;GHz +<br />4x 1.9&nbsp;GHz
+|[[Adreno]] 540
+@710&nbsp;MHz
+| rowspan="2"|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2"|64&nbsp;GB<br />128&nbsp;GB<br />256&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/2.0
+| rowspan="2" |5 MP, f/2.0
+| rowspan="2" |3400 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Nougat|Android 7.1]]
+([[MIUI]] 8.5)
+|[[Android Pie|Android 9]]
+([[MIUI]] 12)
+|-
+
+|[[Xiaomi Mi MIX 2S|Mi MIX 2S]]<ref>{{Cite web|url=https://www.mi.com/mix2s/specs/|title=小米MIX 2S 参数 - 小米商城|website=www.mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20180402225950/https://www.mi.com/mix2s/specs/|archive-date=2 April 2018|url-status=live|access-date=2 April 2018}}</ref>
+|'''''polaris'''''
+|{{Date table sorting|2018|04}}<!-- Full date: 3 April 2018 10AM CST Source: https://item.mi.com/product/10000085.html -->
+| rowspan="2" |[[Qualcomm Snapdragon]] 845
+4x 2.8&nbsp;GHz +<br />4x 1.8&nbsp;GHz
+| rowspan="2" |[[Adreno]] 630
+@710&nbsp;MHz
+| rowspan="3" |12 MP, f/1.8 +
+12 MP, f/2.4 <small>([[Telephoto lens|telephoto]])</small>
+|[[Android Oreo|Android 8.0]]
+([[MIUI]] 9.5)
+|[[Android 10]]
+([[MIUI]] 12.5)
+|-
+
+|[[Xiaomi Mi MIX 3|Mi MIX 3]]<ref>{{Cite web|url=https://www.mi.com/mix3/specs/|title=小米MIX 3 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=29 October 2018}}</ref>
+|'''''perseus'''''
+|{{Date table sorting|2018|11}}
+| rowspan="2" |Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.39"
+| rowspan="2" |1080 x 2340
+<small>(~403 [[Pixel density|ppi]])</small>
+|6&nbsp;GB<br />8&nbsp;GB<br />10&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+| rowspan="2" |12 MP +
+12 MP <small>([[Telephoto lens|telephoto]])</small>
+|3200 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|[[Android 10]]
+([[MIUI]] 12.5)
+|-
+
+|[[Xiaomi Mi MIX 3|Mi MIX 3 5G]]
+|'''''andromeda'''''
+|{{Date table sorting|2019|05}}
+| rowspan="5" style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 855
+1x 2.84&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 640
+@585&nbsp;MHz
+|6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|3800 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Pie|Android 9]]
+([[MIUI]] 12)
+|-
+
+|[[Xiaomi Mi MIX Fold|Mi MIX Fold]]
+|'''''cetus'''''
+|{{Date table sorting|2021|04}}
+|Main: Foldable [[AMOLED]]
+Cover: [[AMOLED]], 90&nbsp;[[Hertz|Hz]]
+|Main: 8.01"
+Cover: 6.52"
+|Main: 1860 x 2480<br /><small>(~387 [[Pixel density|ppi]])</small>
+Cover: 840 x 2520<br /><small>(~407 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 888
+1x 2.84&nbsp;GHz Cortex-X1 +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="2" |[[Adreno]] 660
+@840&nbsp;MHz
+|12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP, f/1.8 +
+8 MP <small>([[Telephoto lens|telephoto]] macro)</small> +
+13 MP, f/2.4 <small>([[Ultrawide formats|ultrawide]])</small>
+| rowspan="2" |20 MP
+|5020 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12)
+|[[Android 13]]
+([[Xiaomi HyperOS]])
+|-
+
+|[[Xiaomi MIX 4]]
+|'''''odin'''''
+|{{Date table sorting|2021|08}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.67"
+|1080 x 2400
+<small>(~395 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 888+
+1x 3.0&nbsp;GHz Cortex-X1 +<br />3x 2.42&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.80&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128&nbsp;GB<br />256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP, f/1.9 +
+8 MP, f/4.1 <small>(periscope [[Telephoto lens|telephoto]])</small> +
+13 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small>
+| rowspan="2" |4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|[[Android 14]]
+(Xiaomi HyperOS)
+|-
+
+|[[Xiaomi MIX Fold 2]]
+|'''''zizhan'''''
+|{{Date table sorting|2022|08}}
+|Main: Foldable [[OLED]], 120&nbsp;[[Hertz|Hz]]
+Cover: [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+
+<small>Corning [[Gorilla Glass]] Victus</small>
+|Main: 8.02"
+Cover: 6.56"
+|Main: 1914 x 2160<br /><small>(~360 [[Pixel density|ppi]])</small>
+Cover: 1080 x 2520<br /><small>(~417 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8+ Gen 1
+1x 3.2&nbsp;GHz Cortex-X2 +<br />3x 2.75&nbsp;GHz Cortex-A710 +<br />4x 2.0&nbsp;GHz Cortex-A510
+|[[Adreno]] 730
+@900&nbsp;MHz
+|12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|256&nbsp;GB<br />512&nbsp;GB<br />1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|50 MP, f/1.8 +
+8 MP, f/2.6 <small>([[Telephoto lens|telephoto]])</small> +
+13 MP, f/2.4 <small>([[Ultrawide formats|ultrawide]])</small>
+|20 MP, f/2.4
+|[[Android 12]]
+([[MIUI]] Fold 13)
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+|Xiaomi MIX Fold 3
+|'''''Babylon'''''
+|{{Date table sorting|2023|08}}
+|Main: Foldable [[OLED]], 120&nbsp;[[Hertz|Hz]]
+Cover: [[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+
+<small>Corning [[Gorilla Glass]] Victus 2</small>
+|Main: 8.03"
+Cover: 6.56"
+|Main: 1916 x 2160<br /><small>(~360 [[Pixel density|ppi]])</small>Cover: 1080 x 2520<br /><small>(~417 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8 Gen 2
+1x 3.2&nbsp;GHz Cortex-X3 +<br />3x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A715]] +<br />2x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />2x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 740
+|12&nbsp;GB
+16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5]])</small>
+|256&nbsp;GB<br />512&nbsp;GB<br />1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.8 +
+10 MP, f/2.0 <small>([[Telephoto lens|telephoto]])</small> +
+10 MP, f/2.9 <small>(telephoto)</small>+
+12 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small>
+|20 MP, f/2.3
+|4800 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 13]]
+([[MIUI]] Fold 14)
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+|Xiaomi MIX Fold 4
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|}
+
+===== Xiaomi Civi series =====
+{| class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+
+|[[Xiaomi Civi]]
+<small>Global : [[Xiaomi 11 Lite 5G NE]]</small>
+|'''''Mona/Lisa'''''
+|{{Date table sorting|2021|09}}: Xiaomi Civi
+September/October 2021: Xiaomi 11 Lite NE 5G
+| rowspan="2" |[[OLED]], 120&nbsp;[[Hertz|Hz]]
+90 [[Hertz|Hz]]- XIaomi Mi 11 Lite NE 5G
+<small>Corning [[Gorilla Glass]] 5 (Both)</small>
+| rowspan="2" |6.55" (Same on Both)
+| rowspan="2" |1080 x 2400
+<small>(~402 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 778G
+1x 2.4&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />3x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.9&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="2" |[[Adreno]] 642L
+@490&nbsp;MHz
+| rowspan="2" |Xiaomi Civi : 8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+
+Xiaomi 11 Lite NE 5G 
+
+6 GB/8 GB
+
+(LPDDR4X )
+| rowspan="2" |Civi 1 : 128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+
+Xiaomi 11 Lite Ne 5G: 
+
+128GB 256GB    <small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |Civi 1 : 64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+
+Xiaomi 11 Lite NE 5G:
+
+64 MP ,f/1.79
+
++ 
+
+8 MP , f/2.2 <small>(ultrawide)</small>
+
++  
+
+5 MP  , f/2.4 <small>(macro)</small>
+| rowspan="2" |Civi 1:
+32 MP
+Xiaomi 11 Lite NE 5G:
+20 MP
+| rowspan="2" |Civi 1: 4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+
+Xiaomi 11 Lite NE 5G: 4250
+
+[[Ampere hour|mAh]]
+
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Civi 1/Xiaomi 11 Lite NE 5G 
+[[Android 11]]
+([[MIUI]] 12.5)
+|Civi 1: 
+[[Android 13]]
+([[Xiaomi HyperOS]]1 ) or [[MIUI]]  14 ) 
+
+Xiaomi 11 Lite NE 5G 
+
+[[Android 14]]
+
+([[Xiaomi HyperOS]] 2) 
+
+(For less issues and better experiences leave on [[Xiaomi HyperOS|(Xiaomi HyperOS]] 1)
+
+|-
+
+|[[Xiaomi Civi|Xiaomi Civi 1S]]
+|'''''zijin'''''
+|{{Date table sorting|2022|04}}
+|[[Qualcomm Snapdragon]] 778G+
+1x 2.5&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />3x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 1.9&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 14]]
+(Xiaomi HyperOS)
+|-
+
+|Xiaomi Civi 2
+|'''''ziyi'''''
+|{{Date table sorting|2022|09}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.55"
+|1080 x 2400
+<small>(~402 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 7 Gen 1
+1x 2.4&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />3x 2.36&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 644
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+20 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|32 MP, f/2.0 +
+32 MP <small>(ultrawide)</small>
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+! colspan="16" |
+|-
+|[[Xiaomi Civi 3]]
+|'''''yuechu'''''
+|{{Date table sorting|2023|05}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.55"
+|1080 x 2400
+<small>(~402 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |Yes
+|[[MediaTek]] Dimensity 8200 Ultra
+1x 3.1&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +
+
+3x 3.0&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Mali (GPU)|Mali]]-G610 MC6
+|12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|256&nbsp;GB
+512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|32 MP, f/2.0 +
+32 MP, f/2.4 <small>(ultrawide)</small>
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 13]]
+([[MIUI]] 14)
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+! colspan="16" |
+|-
+|Xiaomi Civi 4 Pro
+<small>India: Xiaomi 14 Civi</small>
+|'''''chenfeng'''''
+|{{Date table sorting|2024|03}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus 2</small>
+|6.55"
+|1236 x 2750
+<small>(~460 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |Yes
+|[[Qualcomm Snapdragon]] 8s Gen 3
+1x 3.0&nbsp;GHz Cortex-X4 +<br />4x 2.8&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]] +<br />3x 2.0&nbsp;GHz [[ARM Cortex-A520|Cortex-A520]]
+|[[Adreno]] 735
+|12&nbsp;GB<br />16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256&nbsp;GB
+512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.6 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+12 MP, f/2.2 <small>(ultrawide)</small>
+|32 MP, f/2.0 +
+32 MP, f/2.4 <small>(ultrawide)</small>
+|4700 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 14]]
+([[Xiaomi HyperOS]])
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|-
+! colspan="16" |
+|-
+|[[Xiaomi Civi 5 Pro|Civi 5 Pro]]<ref>{{Cite web |title=Xiaomi Civi 5 Pro Price in Bangladesh 2026, Full Specs & Review |website=MobileDokan |url=https://www.mobiledokan.co/product/xiaomi-civi-5-pro/p |access-date=1 May 2026}}</ref>
+|'''''luming'''''
+|May 2025
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<sub>Corning</sub>
+[[Gorilla Glass|<sub>Gorilla Glass</sub>]]
+<sub>Victus 2</sub>
+|6.55"
+|1236 x 2750
+<sub>(~460 [[Pixels per inch|ppi]])</sub>
+| style="text-align: center;" |Yes
+|[[Qualcomm Snapdragon]]8s Gen 4
+1x 3.21&nbsp;GHz Cortex-X4 + 3x 3.0&nbsp;GHz[[ARM Cortex-A720|Cortex-A720]] +
+
+2x 2.8&nbsp;GHz
+[[ARM Cortex-A720|Cortex-A720]] +
+2x 2.0&nbsp;GHz
+[[ARM Cortex-A720|Cortex-A720]]
+|[[Adreno]] 825
+|12&nbsp;GB
+16&nbsp;GB
+
+<sub>([[LPDDR|LPDDR5X]])</sub>
+|256&nbsp;GB
+512&nbsp;GB
+<sub>([[Universal Flash Storage|UFS]] 4.0)</sub>
+|50MP, f/1.6 +
+50 MP, f/2.0 <sub>(telephoto) +</sub>
+
+12 MP, f/2.2 <sub>(ultrawide)</sub>
+|50MP, f/2.0
+|6000 [[Ampere-hour|mAh]] 
+<sub>([[Li-ion]])</sub>
+|[[Android 15]]
+(Xiaomi HyperOS 2)
+|[[Android 15]]
+
+(Xiaomi HyperOS 2)
+|}
+
+==== Discontinued ====
+
+===== Mi Note series =====
+In January 2015 in [[Beijing]], China, Xiaomi unveiled the [[Xiaomi mi note pro|Mi Note and Mi Note Pro]].<ref>{{cite news|url=http://tech.firstpost.com/news-analysis/xiaomi-unveils-mi-note-mi-note-pro-has-big-plans-to-expand-in-india-250101.html|title=Xiaomi unveils Mi Note, Mi Note Pro; has big plans to expand in India – Tech2|date=16 January 2015|work=Tech2|access-date=16 May 2016|archive-url=https://web.archive.org/web/20160503154810/http://tech.firstpost.com/news-analysis/xiaomi-unveils-mi-note-mi-note-pro-has-big-plans-to-expand-in-india-250101.html|archive-date=3 May 2016|url-status=live|language=en-US}}</ref> Both devices have a 5.7-inch display and use a dual-glass design with a 2.5D front and 3D rear glass.<ref>{{cite web|url=http://qz.com/351647/exactly-why-xiaomis-new-mi-note-is-the-best-phone-you-cant-get-in-america/|title=Exactly why Xiaomi's new Mi Note is "the best phone you can't get in America"|website=Quartz|date=26 February 2015 |archive-url=https://web.archive.org/web/20150228164412/http://qz.com/351647/exactly-why-xiaomis-new-mi-note-is-the-best-phone-you-cant-get-in-america/|archive-date=28 February 2015|url-status=live|access-date=28 February 2015}}</ref><ref>{{cite news|url=https://www.wsj.com/articles/xiaomi-mi-note-review-changing-the-smartphone-game-from-china-1424810010|title=Xiaomi Mi Note Review: The Best Smartphone You Can't Buy in America|last1=Fowler|first1=Geoffrey A.|date=25 February 2015|access-date=28 February 2015|archive-url=https://web.archive.org/web/20150226163147/http://www.wsj.com/articles/xiaomi-mi-note-review-changing-the-smartphone-game-from-china-1424810010|archive-date=26 February 2015|url-status=live|website=The Wall Street Journal}}</ref><ref>{{cite web|url=https://www.theverge.com/2015/2/26/8107087/xiaomi-mi-note-review|title=The Xiaomi Mi Note is the best phone you can't have|last1=Ziegler|first1=Chris|website=The Verge|date=26 February 2015 |archive-url=https://web.archive.org/web/20150228133145/http://www.theverge.com/2015/2/26/8107087/xiaomi-mi-note-review|archive-date=28 February 2015|url-status=live|access-date=28 February 2015}}</ref><ref>{{cite web|url=http://www.gizmodo.com.au/2015/02/xiaomi-mi-note-the-first-chinese-smartphone-youll-actually-want/|title=Xiaomi Mi Note: The First Chinese Smartphone You'll Actually Want|last1=Hollister|first1=Sean|website=Gizmodo Australia|archive-url=https://web.archive.org/web/20150228010029/http://www.gizmodo.com.au/2015/02/xiaomi-mi-note-the-first-chinese-smartphone-youll-actually-want/|archive-date=28 February 2015|access-date=28 February 2015}}</ref>
+
+The Mi Note is powered by hardware more than a year old at launch,<ref>{{cite web|url=http://www.goodgearguide.com.au/review/xiaomi/mi-note/579373/|title=Xiaomi Mi Note review: The phablet form factor, perfected|last1=Ibrahim|first1=Tony|website=Good Gear Guide|archive-url=https://web.archive.org/web/20150924023029/http://www.goodgearguide.com.au/review/xiaomi/mi-note/579373/|archive-date=24 September 2015|url-status=live|access-date=12 August 2015}}</ref> the Mi Note Pro has the newer [[octa-core]] Qualcomm Snapdragon 810 processor, Adreno 430 GPU, 4&nbsp;GB LPDDR4 RAM and LTE Cat 9, giving it a higher performance than the Mi Note, with approximately the same battery life.<ref>{{cite web|url=https://www.shopjoy.com.au/buy/genuine-xiaomi-mi-note-pro-fdd-lte-4g|title=Xiaomi Mi Note Pro FDD LTE 4G|website=ShopJoy|archive-url=https://web.archive.org/web/20150907230400/https://www.shopjoy.com.au/buy/genuine-xiaomi-mi-note-pro-fdd-lte-4g|archive-date=7 September 2015|url-status=live|access-date=12 August 2015}}</ref>
+
+{|class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date <!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+
+|[[Xiaomi Mi Note|Mi Note]]<ref>{{Cite web|url=http://www.mi.com/en/minote/specs/|title=Mi Note Specs - Mi Global Home|date=14 September 2015|archive-url=https://web.archive.org/web/20150914182210/http://www.mi.com/en/minote/specs/|archive-date=14 September 2015|url-status=bot: unknown|access-date=29 January 2017}}</ref>
+|'''''virgo'''''
+|{{Date table sorting|2015|01}}
+| rowspan="2" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |5.7"
+|1080 x 1920
+<small>(~386 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 801
+4x 2.45&nbsp;GHz
+|[[Adreno]] 330
+@578&nbsp;MHz
+|3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16&nbsp;GB<br />64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+| rowspan="2" |13 MP, f/2.0
+| rowspan="2" |4 MP, f/2.0
+| rowspan="2" |3000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 6)
+|[[Android Marshmallow|Android 6.0]]
+([[MIUI]] 9)
+|-
+
+|[[Xiaomi Mi Note Pro|Mi Note Pro]]<ref>{{Cite web|url=http://www.mi.com/minote/pro/|title=小米Note 顶配版 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170627221805/http://www.mi.com/minote/pro/|archive-date=27 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+|'''''leo'''''
+|{{Date table sorting|2015|05}}
+|1440 x 2560
+<small>(~515 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 810
+4x 2.0&nbsp;GHz [[ARM Cortex-A57|Cortex-A57]] +<br />4x 1.5&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 430
+@650&nbsp;MHz
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|[[Android Lollipop|Android 5.0]]
+([[MIUI]] 6)
+|[[Android Nougat|Android 7.0]]
+([[MIUI]] 9)
+|-
+! colspan="16" |
+|-
+
+|[[Xiaomi Mi Note 2|Mi Note 2]]<ref>{{Cite web|url=http://www.mi.com/en/minote2/|title=Mi Note 2 - Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170117110648/http://www.mi.com/en/minote2/|archive-date=17 January 2017|url-status=live|access-date=24 January 2017}}</ref>
+|'''''scorpio'''''
+|{{Date table sorting|2016|10}}
+|[[AMOLED]]
+|5.7"
+|1080 x 1920
+<small>(~386 [[Pixel density|ppi]])</small>
+|style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 821
+2x 2.34&nbsp;GHz +<br />2x 1.6&nbsp;GHz
+|[[Adreno]] 530
+@653&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+|22.5 MP, f/2.0
+|8 MP, f/2.0
+|4070 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Marshmallow|Android 6.0]]
+([[MIUI]] 8)
+|[[Android Oreo|Android 8.0]]
+([[MIUI]] 11)
+|-
+! colspan="16" |
+|-
+
+|Mi Note 3<ref>{{Cite web|url=https://www.mi.com/minote3/specs/|title=小米Note 3 参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170912011508/https://www.mi.com/minote3/specs/|archive-date=12 September 2017|url-status=live|access-date=11 September 2017}}</ref>
+|'''''jason'''''
+|{{Date table sorting|2017|09}}<!-- full: 12 September 2017 -->
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 4</small>
+|5.5"
+|1080 x 1920
+<small>(~401 [[Pixel density|ppi]])</small>
+|style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 660
+4x 2.2&nbsp;GHz [[ARM Cortex-A73|Cortex-A73]]<br />4x 1.84&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 512
+@650&nbsp;MHz
+|6&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+|12 MP, f/1.8 +
+12 MP, f/2.6 <small>([[Telephoto lens|telephoto]])</small>
+|16 MP, f/2.5
+|3500 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Nougat|Android 7.1]]
+([[MIUI]] 8.5)
+|[[Android Pie|Android 9]]
+([[MIUI]] 12)
+|-
+! colspan="16" |
+|-
+
+|[[Xiaomi Mi CC9 Pro|Mi Note 10]]
+<small>China: Mi CC9 Pro</small>
+| rowspan="2" |'''''tucana'''''
+| rowspan="2" |{{Date table sorting|2019|11}}
+| rowspan="3" |[[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="3" |6.47"
+| rowspan="3" |1080 x 2340
+<small>(~398 [[Pixel density|ppi]])</small>
+| rowspan="3"; style="text-align:center;" |No
+| rowspan="3" |[[Qualcomm Snapdragon]] 730G
+2x 2.2&nbsp;GHz [[ARM Cortex-A76|Cortex-A76]]<br />6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="3" |[[Adreno]] 618
+@825&nbsp;MHz
+|6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.0)</small>
+| rowspan="2" |108 MP +
+12 MP, f/2.0 <small>([[Telephoto lens|telephoto]])</small> +
+8 MP, f/2.0, <small>([[Telephoto lens|telephoto]])</small> +
+20 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |32 MP, f/2.0
+| rowspan="3" |5260 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android Pie|Android 9]]
+([[MIUI]] 11)
+| rowspan="2" |[[Android 11]]
+([[MIUI]] 13)
+|-
+
+|[[Xiaomi Mi CC9 Pro|Mi Note 10 Pro]]
+<small>China: Mi CC9 Pro Premium</small>
+|8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.0)</small>
+|-
+
+|Mi Note 10 Lite
+|'''''toco'''''
+|{{Date table sorting|2020|05}}
+|6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.0)</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>([[Ultrawide formats|ultrawide]])</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+5 MP, f/2.4 <small>(depth)</small>
+|16 MP, f/2.5
+|[[Android 10]]
+([[MIUI]] 11)
+|[[Android 12]]
+([[MIUI]] 13)
+|}
+
+===== Mi Play series =====
+{| class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+|Mi Play
+|'''''lotus'''''
+|{{Date table sorting|2018|12}}
+|[[IPS panel|IPS LCD]]
+|5.84"
+|1080 x 2280
+<small>(~432 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Helio P35
+4x 2.3&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]] +<br />4x 1.8&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[PowerVR]] GE8320
+@680&nbsp;MHz
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/2.2 +
+2 MP (depth)
+|8 MP
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 10)
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 11)
+
+|}
+
+===== Mi Max series =====
+{| class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+
+|Mi Max<ref>{{Cite web|url=http://www.mi.com/en/mimax/specs/|title=Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170202013643/http://www.mi.com/en/mimax/specs/|archive-date=2 February 2017|url-status=live|access-date=24 January 2017}}</ref>
+|'''''hydrogen'''''
+| rowspan="2" |{{Date table sorting|2016|05}}
+| rowspan="2" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 4</small>
+| rowspan="2" |6.44"
+| rowspan="2" |1080 x 1920
+<small>(~342 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 650
+2x 1.8&nbsp;GHz [[ARM Cortex-A72|Cortex-A72]] +<br />4x 1.4&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+| rowspan="2" |[[Adreno]] 510
+@600&nbsp;MHz
+|2&nbsp;GB<br />3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16&nbsp;GB<br />32&nbsp;GB<br />
+| rowspan="2" |16 MP, f/2.0
+| rowspan="2" |5 MP, f/2.0
+| rowspan="2" |4850 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+| rowspan="2" |[[Android Marshmallow|Android 6.0]]
+([[MIUI]] 7)
+| rowspan="2" |[[Android Nougat|Android 7.0]]
+([[MIUI]] 10)
+|-
+
+|Mi Max Prime
+|'''''helium'''''
+|[[Qualcomm Snapdragon]] 652
+4x 1.8&nbsp;GHz [[ARM Cortex-A72|Cortex-A72]] +<br />4x 1.4&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|64&nbsp;GB
+128&nbsp;GB
+|-
+! colspan="16" |
+|-
+
+|Mi Max 2<ref>{{Cite web|url=http://www.mi.com/en/max2/|title=Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170905183409/http://www.mi.com/en/max2/|archive-date=5 September 2017|url-status=live|access-date=5 September 2017}}</ref>
+|'''''oxygen'''''
+|{{Date table sorting|2017|06}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.44"
+|1080 x 1920
+<small>(~342 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 625
+8x 2&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 506
+@650&nbsp;MHz
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32&nbsp;GB<br />64&nbsp;GB<br />128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/2.2
+|5 MP, f/2.0
+|5300 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 8)
+|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 11)
+|-
+! colspan="16" |
+|-
+
+|Mi Max 3<ref>{{Cite web|url=https://www.digitaltrends.com/mobile/xiaomi-mi-max-3-news/?amp|website=www.digitaltrends.com|access-date=9 January 2020|title=The Xiaomi Mi Max 3 has a tablet-sized screen and a huge battery|date=19 July 2018 }}</ref>
+|'''''nitrogen'''''
+|{{Date table sorting|2018|07}}
+|[[IPS panel|IPS LCD]]
+|6.9"
+|1080 x 2160
+<small>(~350 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |No
+|[[Qualcomm Snapdragon]] 636
+4x 1.8&nbsp;GHz [[ARM Cortex-A73|Cortex-A73]] +<br />4x 1.6&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|[[Adreno]] 509
+@720&nbsp;MHz
+|4&nbsp;GB<br />6&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.9 +
+5 MP, f/2.2 (depth)
+|8 MP, f/2.0
+|5500 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+|[[Android 10]]
+([[MIUI]] 12.5)
+|}
+
+=== Redmi brand ===
+{{Main|List of Redmi products}}
+
+=== POCO brand ===
+{{Main|Poco (smartphone)#Smartphones}}
+
+Although originally marketed under Xiaomi, '''POCO''' (formerly '''POCOPHONE''' on the global market) was later split off into a separate sub-brand. Xiaomi's vice president and Xiaomi India's Managing Director Manu Kumar Jain tweeted,<ref name="Xda-developers 17 January 2020">{{cite news |title=Xiaomi India spins-off POCO into an independent brand |url=https://www.xda-developers.com/xiaomi-india-spins-off-poco-independent-brand/ |work=[[xda-developers]] |date=17 January 2020}}</ref>
+
+{{blockquote|What started as a sub-brand within Xiaomi, has grown into its own identity. Pocophone F1 was an incredibly popular phone. We feel the time is right to let POCO operate on its own.}}
+
+===Concept phones===
+The [[Xiaomi Mi MIX Alpha]] is an Android-based smartphone, Xiaomi described it as a concept phone, but planned on bringing it into small-scale production. It was scheduled to be released in December 2019, but was cancelled due to manufacturing complexities.<ref>{{Cite web|url=https://www.theverge.com/circuitbreaker/2019/9/24/20881378/xiaomi-mi-mix-alpha-announced-wrap-around-screen|title=Xiaomi's Mi Mix Alpha is almost entirely made of screen|work=[[The Verge|Circuitbreaker]]|last=Byford|first=Sam|date=24 September 2019|access-date=2 October 2019}}</ref><ref>{{Cite web|url=https://www.digitaltrends.com/mobile/xiaomi-mi-mix-alpha-concept-phone-news/|title=The Xiaomi Mi Mix Alpha with its 'surround screen' costs more than a Galaxy Fold|work=[[Digital Trends]]|last=Jansen|first=Mark|date=24 September 2019|access-date=2 October 2019}}</ref>
+
+== Tablets ==
+=== Pad series ===
+The '''Xiaomi Pad''' (formerly known as '''Mi Pad''') is the line of tablets from Xiaomi. The first Mi Pad was released in 2014.<ref name="en.miui.com">{{citation|title=Xiaomi New Product Launch Event: Mi TV 2 and Mi Pad - News - MIUI Official Community|url=http://en.miui.com/thread-21337-1-1.html|archive-url=https://web.archive.org/web/20140518173528/http://en.miui.com/thread-21337-1-1.html|url-status=live|access-date=14 May 2014|archive-date=18 May 2014}}</ref>
+
+{|class="wikitable sortable mw-collapsible"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Release date <!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[Long Term Evolution|4G LTE]] support
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[Random-access memory|RAM]]
+! rowspan="2" |Internal Storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+|-
+!Rear
+!Front
+!Initial
+!Latest
+|-
+
+|[[Xiaomi Mi Pad|Mi Pad]]<ref>{{Cite web|url=http://www.mi.com/en/mipad/#param|title=Mi Pad - Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170521211114/http://www.mi.com/en/mipad/#param|archive-date=21 May 2017|url-status=live|access-date=24 May 2017}}</ref>
+|'''''mocha'''''
+|{{Date table sorting|2014|05}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|7.9"
+|1536 x 2048
+<small>(~326 [[Pixel density|ppi]])</small>
+| style="text-align:center;" |N/A
+| style="text-align:center;" |N/A
+|Nvidia [[Tegra]] K1 [[ARM Cortex-A15|Cortex-A15]]
+4x 2.2&nbsp;GHz
+|[[Kepler (microarchitecture)|Kepler]] GK20A
+|2&nbsp;GB
+|16&nbsp;GB<br />64&nbsp;GB
+|8 MP, f/2.0
+|5 MP
+|6700 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android KitKat|Android 4.4.4]]
+([[MIUI]] V5)
+|[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 9)
+|-
+! colspan="17" |
+|-
+
+|Mi Pad 2<ref>{{Cite web|url=http://www.mi.com/mipad2/specs/|title=小米平板2参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170609063719/http://www.mi.com/mipad2/specs/|archive-date=9 June 2017|url-status=live|access-date=18 June 2017}}</ref>
+|'''''latte'''''
+|{{Date table sorting|2015|11}}
+|[[IPS panel|IPS LCD]]
+|7.9"
+|1536 x 2048
+<small>(~326 [[Pixel density|ppi]])</small>
+|style="text-align:center;" |N/A
+|style="text-align:center;" |N/A
+|[[Intel Atom]] X5-Z8500
+4x 1.44&nbsp;GHz - 2.24&nbsp;GHz
+|[[Intel Graphics Technology|Intel HD Graphics]]
+@200&nbsp;MHz - @600&nbsp;MHz
+|2&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16&nbsp;GB<br />64&nbsp;GB
+|8 MP, f/2.0
+|5 MP
+|6190 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Lollipop|Android 5.1]]
+([[MIUI]] 7)
+or
+[[Windows 10]] Home 64-bit
+|[[Android Lollipop|Android 5.1]]
+([[MIUI]] 9)
+or
+[[Windows 10]] Home 64-bit
+|-
+! colspan="17" |
+|-
+
+|Mi Pad 3<ref>{{Cite web|url=http://www.mi.com/mipad3/specs/|title=小米平板3参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170525095427/http://www.mi.com/mipad3/specs/|archive-date=25 May 2017|url-status=live|access-date=26 May 2017}}</ref>
+|'''''cappu'''''
+|{{Date table sorting|2017|04}}
+|[[IPS panel|IPS LCD]]
+|7.9"
+|1536 x 2048
+<small>(~326 [[Pixel density|ppi]])</small>
+|style="text-align:center;" |N/A
+|style="text-align:center;" |N/A
+|[[Mediatek]] MT8176
+2x 2.0&nbsp;GHz [[ARM Cortex-A72|Cortex-A72]]<br />4x 1.6&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]<ref>{{cite web |url=http://www.mediatek.com/en/products/mobile-communications/tablet/mt8176/ |title=MediaTek MT8176 - MediaTek |website=www.mediatek.com |access-date=19 October 2022 |archive-url=https://web.archive.org/web/20161115165744/http://www.mediatek.com/en/products/mobile-communications/tablet/mt8176/ |archive-date=15 November 2016 }}</ref>
+|[[PowerVR]] GX6250
+@600&nbsp;MHz
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|64&nbsp;GB
+|13 MP, f/2.2
+|5 MP, f/2.0
+|6600 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Nougat|Android 7.0]]
+([[MIUI]] 8)
+|[[Android Nougat|Android 7.0]]
+([[MIUI]] 10)
+|-
+! colspan="17" |
+|-
+
+|Mi Pad 4<ref>{{Cite web|url=https://www.mi.com/mipad4/specs/|title=小米平板4参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=29 June 2018}}</ref>
+| rowspan="2" |'''''clover'''''
+|{{Date table sorting|2018|06}}
+| rowspan="2" |[[IPS panel|IPS LCD]]
+|8.0"
+|1200 x 1920
+<small>(~283 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align:center;" |Yes 
+| rowspan="2" style="text-align:center;" |No
+| rowspan="2" |[[Qualcomm Snapdragon]] 660
+4x 2.2&nbsp;GHz [[ARM Cortex-A73|Cortex-A73]]<br />4x 1.84&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+| rowspan="2" |[[Adreno]] 512
+@650&nbsp;MHz
+|3&nbsp;GB<br />4&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|32&nbsp;GB<br />64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |13 MP, f/2.0
+| rowspan="2" |5 MP, f/2.0
+|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+| rowspan="2" |[[Android Oreo|Android 8.1]]
+([[MIUI]] 10)
+|-
+
+|Mi Pad 4 Plus
+|{{Date table sorting|2018|08}}
+|10.1"
+|1200 x 1920
+<small>(~224 [[Pixel density|ppi]])</small>
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4]])</small>
+|64&nbsp;GB<br />128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|8620 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+|-
+! colspan="17" |
+|-
+
+|[[Xiaomi Pad 5]]
+|'''''nabu'''''
+| rowspan="3" |{{Date table sorting|2021|08}}
+| rowspan="3" |[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+| rowspan="3" |11"
+| rowspan="3" |1600 x 2560
+<small>(~274 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align:center;" |N/A
+| rowspan="2" style="text-align:center;" |N/A
+|[[Qualcomm Snapdragon]] 860
+1x 2.96&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.80&nbsp;GHz
+|[[Adreno]] 640
+@675&nbsp;MHz
+|6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="3" |128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|13 MP, f/2.0
+| rowspan="3" |8 MP, f/2.0
+|8720 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="3" |[[Android 11]]
+([[MIUI]] 12.5 for Pad)
+| rowspan="3" |[[Android 13]]
+([[Xiaomi HyperOS]])
+|-
+
+|[[Xiaomi Pad 5|Xiaomi Pad 5 Pro]]
+|'''''elish'''''
+| rowspan="3" |[[Qualcomm Snapdragon]] 870
+1x 3.2&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.80&nbsp;GHz
+| rowspan="3" |[[Adreno]] 650
+@670&nbsp;MHz
+| rowspan="2" |6&nbsp;GB<br />8&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|13 MP, f/2.0 +
+5 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |8600 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|[[Xiaomi Pad 5|Xiaomi Pad 5 Pro (5G)]]
+|'''''enuma'''''
+|style="text-align:center;" |Yes
+|style="text-align:center;" |Yes
+|50 MP +
+5 MP, f/2.4 <small>(depth)</small>
+|-
+
+|[[Xiaomi Pad 5|Xiaomi Pad 5 Pro 12.4]]
+|'''''dagu'''''
+|{{Date table sorting|2022|08}}
+|[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|12.4"
+|1600 x 2560
+<small>(~243 [[Pixel density|ppi]])</small>
+|style="text-align:center;" |N/A
+|style="text-align:center;" |N/A
+|6&nbsp;GB<br />8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128&nbsp;GB<br />256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|20 MP, f/2.2
+|10000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] Pad 13.1)
+|[[Android 14]]
+(Xiaomi HyperOS 2)
+|-
+! colspan="17" |
+|-
+|Xiaomi Pad 6
+|'''''pipa'''''
+| rowspan="2" |{{Date table sorting|2023|04}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 144&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |11"
+| rowspan="2" |1800 x 2880
+<small>(~309 [[Pixel density|ppi]])</small>
+| rowspan="4" style="text-align:center;" ; |N/A
+| rowspan="4" style="text-align:center;" ; |N/A
+|[[Qualcomm Snapdragon]] 870
+1x 3.2&nbsp;GHz +<br />3x 2.42&nbsp;GHz +<br />4x 1.80&nbsp;GHz
+|[[Adreno]] 650
+@670&nbsp;MHz
+|6&nbsp;GB<br />8&nbsp;GB
+|128&nbsp;GB<br />256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|13 MP, f/2.2
+|8 MP, f/2.0
+|8840 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="3" |[[Android 13]]
+([[MIUI]] Pad 14)
+|[[Android 14]]
+(Xiaomi HyperOS 2)
+|-
+|Xiaomi Pad 6 Pro
+|'''''liquin'''''
+| rowspan="2" |[[Qualcomm Snapdragon]] 8+ Gen 1
+1x 3.2&nbsp;GHz Cortex-X2 +<br />3x 2.75&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />4x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+| rowspan="2" |[[Adreno]] 730
+@900&nbsp;MHz
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128&nbsp;GB<br />256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+| rowspan="3" |50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |20 MP, f/2.2
+|8600 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="3" |[[Android 16]]
+(Xiaomi HyperOS 3)
+|-
+|Xiaomi Pad 6 Max 14
+|'''''yudi'''''
+|{{Date table sorting|2023|08}}
+|[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+|14"
+|1800 x 2880
+<small>(~242 [[Pixel density|ppi]])</small>
+| rowspan="2" |8&nbsp;GB<br />12&nbsp;GB
+16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5]])</small>
+|256&nbsp;GB<br />512&nbsp;GB
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+| rowspan="2" |10000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+|Xiaomi Pad 6S Pro 12.4
+|'''''sheng'''''
+|{{Date table sorting|2024|02}}
+|[[IPS panel|IPS LCD]], 144&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|12.4"
+|2032 x 3048
+<small>(~295 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8 Gen 2
+1x 3.2&nbsp;GHz Cortex-X3 +<br />3x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A715]] +<br />2x 2.8&nbsp;GHz [[ARM Cortex-A710|Cortex-A710]] +<br />2x 2.0&nbsp;GHz [[ARM Cortex-A510|Cortex-A510]]
+|[[Adreno]] 740
+|256&nbsp;GB<br />512&nbsp;GB
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|32 MP, f/2.2
+|[[Android 14]]
+(HyperOS 1)
+|-
+! colspan="17" |
+|-
+|Xiaomi Pad 7
+<small>Poco Pad X1</small>
+|'''''uke'''''
+| rowspan="2" |{{Date table sorting|2024|10}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 144&nbsp;[[Hertz|Hz]]
+| rowspan="2" |11.2"
+| rowspan="2" |2136 x 3200
+<small>(~344 [[Pixel density|ppi]])</small>
+| rowspan="4" style="text-align:center;" |N/A
+| rowspan="4" style="text-align:center;" |N/A
+|[[Qualcomm Snapdragon]] 7+ Gen 3
+1x 2.8&nbsp;GHz Cortex-X4 +<br />4x 2.6&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]] +<br />3x 1.9&nbsp;GHz [[ARM Cortex-A520|Cortex-A520]]
+|[[Adreno]] 732
+| rowspan="2" |8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small><br />256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|13 MP, f/2.2
+|8 MP, f/2.3
+| rowspan="2" |8850 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 15]]
+(Xiaomi HyperOS 2)
+| rowspan="4" |[[Android 16]]
+(Xiaomi HyperOS 3)
+|-
+|Xiaomi Pad 7 Pro
+|'''''muyu'''''
+|[[Qualcomm Snapdragon]] 8s Gen 3
+1x 3.0&nbsp;GHz Cortex-X4 +<br />4x 2.8&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]] +<br />3x 2.0&nbsp;GHz [[ARM Cortex-A520|Cortex-A520]]
+|[[Adreno]] 735
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small><br />256&nbsp;GB<br />512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="3" |32 MP, f/2.2
+|-
+|Xiaomi Pad 7 Ultra<ref>{{Cite web |title=Xiaomi Pad 7 Ultra - Full tablet specifications |url=https://www.gsmarena.com/xiaomi_pad_7_ultra-13896.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''jinghu'''''
+|{{Date table sorting|2025|05}}
+|[[AMOLED]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|14"
+|2136 x 3200
+<small>(~275 [[Pixel density|ppi]])</small>
+| rowspan="2" |Xiaomi Xring O1
+2x 3.7&nbsp;GHz [[ARM Cortex-X925|Cortex-X925]] +<br />4x 3.4&nbsp;GHz [[ARM Cortex-A725|Cortex-A725]] +<br />2x 1.9&nbsp;GHz [[ARM Cortex-A725|Cortex-A725]] +<br />2x 1.8&nbsp;GHz [[ARM Cortex-A520|Cortex-A520]]
+| rowspan="2" |[[Mali (processor)|Immortalis]]-G925 MP16
+|12&nbsp;GB
+16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5]])</small>
+| rowspan="2" |256&nbsp;GB<br />512&nbsp;GB
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+| rowspan="2" |50 MP, f/1.8
+|12000 [[Ampere hour|mAh]]
+|[[Android 15]]
+(Xiaomi HyperOS 2.1)
+|-
+|Xiaomi Pad 7S Pro 12.5<ref>{{Cite web |title=Xiaomi Pad 7S Pro 12.5 - Full tablet specifications |url=https://www.gsmarena.com/xiaomi_pad_7s_pro_12_5-13968.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''violin'''''
+|{{Date table sorting|2025|06}}
+|[[IPS panel|IPS LCD]], 144&nbsp;[[Hertz|Hz]]
+|12.5"
+|2136 x 3200
+<small>(~308 [[Pixel density|ppi]])</small>
+|8&nbsp;GB<br />12&nbsp;GB
+16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5X]])</small>
+|10610 [[Ampere hour|mAh]]
+|[[Android 15]]
+(Xiaomi HyperOS 2.2)
+|-
+! colspan="17" |
+|-
+|Xiaomi Pad Mini<ref>{{Cite web |title=Xiaomi Pad Mini - Full tablet specifications |url=https://www.gsmarena.com/xiaomi_pad_mini-14179.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+<small>China: Redmi K Pad</small>
+|'''''turner'''''
+|{{Date table sorting|2025|09}}
+|[[IPS panel|IPS LCD]], 165&nbsp;[[Hertz|Hz]]
+|8.8"
+|1880 x 3008
+<small>(~403 [[Pixel density|ppi]])</small>
+| style="text-align: center;" |N/A
+| style="text-align: center;" |N/A
+|MediaTek Dimensity 9400+
+1x 3.73&nbsp;GHz [[ARM Cortex-X925|Cortex-X925]] +<br />3x 3.3&nbsp;GHz [[ARM Cortex-X4|Cortex-X4]] +<br />4x 2.4&nbsp;GHz [[ARM Cortex-A720|Cortex-A720]]
+|[[Mali (processor)|Immortalis]]-G925
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256&nbsp;GB<br />512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|13 MP, f/2.2
+|8 MP, f/2.3
+|7500 [[Ampere hour|mAh]]
+|[[Android 15]]
+(Xiaomi HyperOS 2.2)
+|[[Android 16]]
+(Xiaomi HyperOS 3)
+|-
+! colspan="17" |
+|-
+|Xiaomi Pad 8<ref>{{Cite web |title=Xiaomi Pad 8 - Full tablet specifications |url=https://www.gsmarena.com/xiaomi_pad_8-14184.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''yupei'''''
+| rowspan="2" |{{Date table sorting|2025|09}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 144&nbsp;[[Hertz|Hz]]
+| rowspan="2" |11.2"
+| rowspan="2" |2136 x 3200
+<small>(~344 [[Pixel density|ppi]])</small>
+| rowspan="2" style="text-align: center;" |N/A
+| rowspan="2" style="text-align: center;" |N/A
+|[[Qualcomm Snapdragon]]8s Gen 4
+1x 3.21&nbsp;GHz Cortex-X4 + 3x 3.0&nbsp;GHz[[ARM Cortex-A720|Cortex-A720]] +
+
+2x 2.8&nbsp;GHz
+[[ARM Cortex-A720|Cortex-A720]] +
+2x 2.0&nbsp;GHz
+[[ARM Cortex-A720|Cortex-A720]]
+|[[Adreno]] 825
+|8&nbsp;GB<br />12&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small><br />256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|13 MP, f/2.2
+|8 MP, f/2.3
+| rowspan="2" |9200 [[Ampere hour|mAh]]
+| colspan="2" rowspan="2" |[[Android 16]]
+(Xiaomi HyperOS 3)
+|-
+|Xiaomi Pad 8 Pro<ref>{{Cite web |title=Xiaomi Pad 8 Pro - Full tablet specifications |url=https://www.gsmarena.com/xiaomi_pad_8_pro-14183.php |access-date=2026-01-11 |website=www.gsmarena.com}}</ref>
+|'''''piano'''''
+|[[Qualcomm Snapdragon]] 8 Elite
+2x 4.32&nbsp;GHz Oryon V2 Phenix L +<br />6x Oryon V2 Phenix M
+|[[Adreno]] 830
+|8&nbsp;GB<br />12&nbsp;GB
+16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5X]])</small>
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small><br />256&nbsp;GB<br />512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.8
+|32 MP, f/2.2
+|}
+
+== Mi WiFi ==
+The Xiaomi Mi WiFi is a series network [[Router (computing)|routers]] initially launched on 23 April 2014. The latest in the series is a corporate-class router with built-in storage of up to 6&nbsp;TB. It is said to have a PCB dual-antenna array supporting 802.11ac Wi-Fi standard, a [[Broadcom]] 4709C dual-core 1.4&nbsp;GHz processor and 512&nbsp;MB of flash memory. The router can be used as a wireless hard drive for movies and photos, in tandem with Xiaomi's apps that feature remote downloads, automatic backups, remote access to files and other features.<ref>{{cite web|url=http://gadgets.ndtv.com/internet/news/xiaomi-launches-new-mi-wi-fi-router-with-6tb-storage-and-more-702031|title=Xiaomi Launches New Mi Wi-Fi Router With 6TB Storage and More|last1=Sinha|first1=Robin|date=10 June 2015|website=NDTV Gadgets|archive-url=https://web.archive.org/web/20150610234046/http://gadgets.ndtv.com/internet/news/xiaomi-launches-new-mi-wi-fi-router-with-6tb-storage-and-more-702031|archive-date=10 June 2015|url-status=live}}</ref>
+
+== TVs and set-top boxes ==
+
+=== Xiaomi TV ===
+The '''Xiaomi TV''' (formerly known as '''Mi TV''') is a line of [[smart TV]]s designed and marketed by Xiaomi. It runs [[Android (operating system)|Android]] and was initially announced in 2013. In March 2016, Xiaomi announced Mi TV 3s 43 inch and the Mi TV 3s 65 inch curved. The Mi TV 3s 43 inch has a 43-inch 1920p x 1080p from either [[LG Corporation|LG]] or AUO. It has the 1.45&nbsp;GHz quad-core MStar 6A908 [[ARM Cortex-A9|Cortex-A9]] processor with [[Mali-450]] MP4 GPU, and 1&nbsp;GB DDR3 RAM and 8&nbsp;GB internal memory ([[eMMC]] 4.5).<ref name="fonearena.com">{{cite web|url=http://www.fonearena.com/blog/179517/xiaomi-mi-tv-3s-65-inch-curved-4k-tv-and-43-inch-full-hd-tv-announced.html|title=Xiaomi Mi TV 3S 65-inch curved 4K TV and 43-inch Full HD TV announced|archive-url=https://web.archive.org/web/20160325170246/http://www.fonearena.com/blog/179517/xiaomi-mi-tv-3s-65-inch-curved-4k-tv-and-43-inch-full-hd-tv-announced.html|archive-date=25 March 2016|url-status=live}}</ref> At 10.9&nbsp;mm, it is pretty thin for a TV. The Mi TV 65 inch curved has a 4K Samsung display. It has a 1.4&nbsp;GHz quad-core MStar 6A928 [[Cortex-A17]] processor with Mali-760 MP4 GPU. For the memory, it has 2&nbsp;GB DDR3 RAM and 8&nbsp;GB internal memory (eMMC 50).<ref name="fonearena.com" /> It is 5.9&nbsp;mm thick, but it has to have a sound bar for audio.<ref>{{cite web|url=http://www.gsmarena.com/xiaomi_unveils_curved_65_mi_tv_3s_with_4k_samsung_screen-blog-17391.php|title=Xiaomi unveils curved 65|publisher=GSMArena.com|archive-url=https://web.archive.org/web/20160323175415/http://www.gsmarena.com/xiaomi_unveils_curved_65_mi_tv_3s_with_4k_samsung_screen-blog-17391.php|archive-date=23 March 2016|url-status=live}}</ref>
+
+=== Xiaomi TV Box and TV Stick ===
+The '''Xiaomi TV Box''' and '''Xiaomi TV Stick''' (formerly known as '''Mi Box''' and '''Mi TV Stick''') are a [[Smart TV|smart]] [[set-top box]] and [[Dongle#Small peripheral appliances|streaming stick]] for [[televisions]].<ref>{{citation|title=Mi Box|url=http://www.mi.com/en/mibox|archive-url=https://web.archive.org/web/20140530040144/http://www.mi.com/en/mibox|url-status=live|access-date=30 May 2014|archive-date=30 May 2014}}</ref> From deals struck with content providers, the set-top box offers films and TV shows with no user account nor subscription required. The box can also access content via its USB port,<ref>[https://support.kitcast.tv/support-center/how-to-connect-android-to-tv/ How to Connect Android TV Device via USB]</ref> such as through an [[external hard disk]]. Due to content licensing restrictions, it was only available in [[mainland China]] until October 2016, Xiaomi released a Mi Box running Android TV, making it accessible worldwide. In October 2018, Xiaomi released Mi Box S,<ref>[https://www.mi.com/global/mi-box-s Xiaomi Mi Box S Official Page]</ref> new version of Mi Box with [[Android TV]] Oreo,<ref>{{Cite web|url=https://www.techradar.com/reviews/xiaomi-mi-box-s|title=Xiaomi Mi Box S review|first=Christian|last=de Looper|date=2018-11-21|website=TechRadar|language=en|access-date=28 January 2019}}</ref> later updated to Pie (9.0).<ref>{{cite web |last1=Singh |first1=Karandeep |title=Xiaomi's original 2016 Mi Box is getting Android 9 Pie in beta |url=https://www.androidpolice.com/2020/08/13/xiaomis-original-2016-mi-box-is-getting-android-9-pie-in-beta/ |website=Android Police |access-date=15 August 2020 |date=13 August 2020}}</ref> In India, Xiaomi launched the Mi Box S as Mi Box 4K.<ref>{{Cite web|title=Mi launches 'MI Box 4K'|url=https://techandcarz.blogspot.com/2020/05/mi-launches-mi-box-4k.html|website=Tech and Carz|access-date=14 May 2020}}</ref> In July 2020, Xiaomi released the Mi TV Stick,<ref>{{Cite web|title=Xiaomi Mi TV Stick launched: 1080p Android TV dongle arrives globally for €39.99|url=https://www.notebookcheck.net/Xiaomi-Mi-TV-Stick-launched-1080p-Android-TV-dongle-arrives-globally-for-EUR39-99.481469.0.html|website=NotebookCheck.net|date=15 July 2020 |access-date=18 October 2021}}</ref> a 1080p Android TV streaming stick with Android 9 Pie preinstalled. In December 2021, Xiaomi released the Xiaomi TV Stick 4K,<ref>[https://www.mi.com/global/product/xiaomi-tv-stick-4k/ Xiaomi TV Stick 4K Official Page]</ref> a 4K UHD streaming dongle with Android TV 11, and it supports [[Dolby Atmos]] and [[Dolby Vision]].<ref>{{Cite web|title=Xiaomi TV Stick 4K is finally here with Android TV 11, Dolby Vision/Atmos, and more|url=https://www.gizmochina.com/2021/12/17/xiaomi-tv-stick-4k-launch-price-specs-features/|website=Gizmochina|access-date=27 February 2022}}</ref> In 2023, Xiaomi released the Xiaomi TV Box S (2nd Gen), a successor to the original Mi Box S with Android TV 11 OS running on [[Google TV (interface)|Google TV]] interface, upgraded processor, Dolby Vision, HDR10+, and Dolby Atmos support.
+
+{| class="wikitable plainrowheaders" style="text-align:center;"
+|-
+! colspan="2" |Model
+! colspan="1" |Mi Box<ref>{{citation|title=Xiaomi Mi Box officially launched: 60fps 4K video and HDR for just $69|url=https://www.androidauthority.com/xiaomi-mi-box-specs-price-release-date-719607/|website=www.androidauthority.com|date=3 October 2016 }}</ref>
+! colspan="1" |Mi Box S <br />(1st generation)<ref>{{citation|title=Mi Box S|url=https://www.mi.com/global/product/mi-box-s/specs|website=www.mi.com}}</ref>
+! colspan="1" |Mi TV Stick <br />(1st generation)<ref>{{citation|title=Mi TV Stick|url=https://www.mi.com/global/product/mi-tv-stick/specs|website=www.mi.com}}</ref>
+! colspan="1" |Xiaomi TV Stick 4K <br />(1st generation)<ref>{{citation|title=Xiaomi TV Stick 4K|url=https://www.mi.com/global/product/xiaomi-tv-stick-4k/specs|website=www.mi.com}}</ref>
+! colspan="1" |Xiaomi TV Box S <br />(2nd generation)<ref>{{citation|title=Xiaomi TV Box S (2nd Gen)|url=https://www.mi.com/global/product/xiaomi-tv-box-s-2nd-gen/specs|website=www.mi.com}}</ref>
+!Xiaomi TV Stick 4K (2nd generation)
+<ref>{{Cite web |title=Xiaomi TV Stick 4K (2nd Gen) Specs - Xiaomi Global |url=https://www.mi.com/global/product/xiaomi-tv-stick-4k-2nd-gen/specs/ |access-date=2026-11-27 |website=Mi Global Home |language=en}}</ref>
+! colspan="1" |Xiaomi TV Box S <br />(3rd generation)<ref>{{citation|title=Xiaomi TV Box S (3rd Gen)|url=https://www.mi.com/global/product/xiaomi-tv-box-s-3rd-gen/|website=www.mi.com}}</ref>
+|-
+! colspan="2" scope="row" |Release date
+| 2016
+| 2018
+| 2020
+| 2021
+| 2023
+|2025
+| 2025
+|-
+! colspan="2" scope="row" |Initial release [[operating system]]
+| [[Android TV|Android TV 6.0]]
+| [[Android TV|Android TV 8.1]]
+| [[Android TV|Android TV 9.0]]
+| [[Android TV|Android TV 11]]
+| [[Android TV|Android TV 11]]
+|[[Android TV#Google TV interface|Google TV]]
+| [[Android TV#Google TV interface|Google TV]]
+|-
+! colspan="2" scope="row" |CPU
+| colspan="3"|[[ARM Cortex-A53]]
+| [[ARM architecture family|ARM Cortex-A35]]
+| [[ARM Cortex-A55]]
+|[[ARM Cortex-A55]]
+| [[ARM Cortex-A55]]
+|-
+! colspan="2" scope="row" |GPU
+| colspan="3"|[[Mali (processor)|Mali-450]]
+| colspan="2"|[[Mali (processor)|Mali-G31]]
+|ARM G310 V2
+|[[Mali (processor)|Mali-G310]]
+|-
+! colspan="2" scope="row" |RAM
+| colspan="2"|2GB
+| 1GB
+| colspan="4" |2GB
+|-
+! colspan="2" scope="row" |Resolution
+| colspan="2"|4K
+| 1080p
+| colspan="4" |4K
+|-
+! colspan="2" scope="row" |Storage
+| colspan="6" |8GB
+| 32GB
+|-
+! colspan="2" scope="row" |Dolby Vision
+| colspan="3"|No
+| colspan="4" |Yes
+|-
+! colspan="2" scope="row" |Weight (grams)
+| 176.5 
+| 147 
+| 28.5 
+| 42.8 
+| 142 
+|44
+| 91.2
+|-
+|}
+
+== Laptops ==
+
+=== Mi Notebook Air ===
+In August 2016, Xiaomi launched two ultrabooks, 12.5" and 13.3".<ref>{{cite web|url=https://www.cnet.com/products/xiaomi-mi-notebook-air/|title=Xiaomi Mi Notebook Air Release Date, Price and Specs - CNET|archive-url=https://web.archive.org/web/20171215021230/https://www.cnet.com/products/xiaomi-mi-notebook-air/|archive-date=15 December 2017|url-status=live|access-date=6 April 2018}}</ref>
+
+The 2016 12.5" laptop had an [[Intel Core|Intel Core m3]] (th generation) processor, 4&nbsp;GB DDR4 RAM and a 128&nbsp;GB [[Solid-state drive|SSD]]. The price is RMB 3,499 and officially is only sold in mainland China.
+
+The 2016 13.3" laptop had an Intel i5/i7 processor, 8 GB DDR4 RAM and a 256 GB [[Solid-state drive|SSD]]. It weighs 1.07&nbsp;kg and is 12.9mm thin. The price is RMB 4,999 and officially is only sold in mainland China.
+
+In March 2017, the new 12.5" laptop had an [[Intel Core|Intel Core m3]] (7th generation) processor and a 256&nbsp;GB [[Solid-state drive|SSD]].<ref>{{cite web|url=https://www.gizmochina.com/2017/03/30/xiaomi-mi-notebook-air-12-5-processor-upgrade-256gb-storage-version/|title=Xiaomi Mi Notebook Air 12.5 Gets a Processor Upgrade & New 256GB Storage Version - Gizmochina|archive-url=https://web.archive.org/web/20171220132825/https://www.gizmochina.com/2017/03/30/xiaomi-mi-notebook-air-12-5-processor-upgrade-256gb-storage-version/|archive-date=20 December 2017|url-status=live|access-date=6 April 2018}}</ref>
+
+In February 2018, Xiaomi released its Mi Notebook Air in Spain<ref>{{Cite web|url=https://www.insightportal.io/news/all-news/xiaomi-mi-notebook-air-2017-release-date-and-specifications|title=Xiaomi Mi Notebook Air 2017 Release Date and Specifications|last=Kudev|first=Stefan|website=www.insightportal.io|access-date=4 July 2018}}</ref>
+
+=== Mi Notebook Air 4G ===
+Xiaomi released the Mi Notebook Air 4G<ref>{{Cite web|url=http://en.miui.com/thread-448870-1-1.html|title=Xiaomi Mi Notebook Air 4G Launched: Price, Specifications, and More - Mi Notebook Air - Xiaomi MIUI Official Forum|last=Forum|first=Xiaomi MIUI Official|website=en.miui.com|archive-url=https://web.archive.org/web/20171201043724/http://en.miui.com/thread-448870-1-1.html|archive-date=1 December 2017|url-status=live|access-date=24 November 2017}}</ref> with built-in 4G LTE by a SIM card.
+
+The 12.5" laptop is powered by an Intel Core m3 processor with 4 GB of RAM and a 128 GB SSD.
+
+The 13.3" laptop is powered by an Intel Core i7 processor with 8 GB of RAM and a 256 GB SSD.
+
+Both laptops support [[USB-C]].
+
+=== Mi Gaming Laptop ===
+Specifications - 15.6" wide-color gamut ultra-thin bezels - NVIDIA Geforce GTX 1060 - 7th gen Intel Core i7 processor - 256GB SSD + 1TB HDD - Professional gaming keyboard.
+
+=== Mi Notebook Pro ===
+Specifications-15.6" wide color gamut - NVIDIA MX150 - 8th Gen Intel Core i5/i7 processor - 256GB SSD - Long Battery Life
+
+=== Xiaomi Book Pro ===
+In March 2021, Xiaomi released the new generation of Pro notebook, the Xiaomi Book Pro. It comes with two different sizes, 14" and 15.6". The 15.6" model comes with 3.5K E4 OLED display white 14" features 2.5K 120&nbsp;Hz LCD. Both available in Intel's [[Tiger Lake]] Core i5/i7 processor at launch. 15.6" models featuring [[Zen 3|AMD Ryzen 5000 series]] were released in May but 14" Ryzen model wasn't released till November.
+
+In July 2022, Xiaomi released the 2022 model of Xiaomi Book Pro, bringing haptic trackpad and touchscreen. It comes with two different sizes, 14" and 16". The 16" model comes with 4K OLED touchscreen white 14" features 2.8K 90&nbsp;Hz OLED touchscreen. Both available in Intel's [[Alder Lake]] Core i5/i7 processor at launch. 14" model later also available with [[Zen 3|AMD Ryzen 6600H/6800H]] processor, but AMD model has no touchscreen or haptic trackpad.
+
+=== Xiaomi Book Pro X ===
+In June 2021, Xiaomi released the Xiaomi Book Pro X, marketed as the first Xiaomi Laptop that costs around 10000 yuan. Like the Pro it comes with two different sizes, 14" and 15.6". The 15.6" model comes with 3.5K E4 OLED display white 14" features 2.5K 120&nbsp;Hz LCD. Both available in Intel's [[Tiger Lake]] Core i5/i7 processor but with more powerful NVIDIA [[GeForce 30 series|RTX 3050/3050 Ti]] GPU.
+
+=== Xiaomi Book S ===
+In June 2022, Xiaomi released the '''Xiaomi Book S''', its first [[Qualcomm Snapdragon]]-based 2-in-1 convertible tablet, and it runs on the [[Windows 11 on ARM|ARM version]] of [[Windows 11]].<ref>{{Cite web|url=https://www.windowscentral.com/hardware/laptops/xiaomi-book-s-124-runs-windows-11-on-arm-and-is-available-for-preorder-this-week|title=Xiaomi Book S 12.4" runs Windows 11 on ARM and is available for preorder this week|last=Endicott|first=Scott|website=www.windowscentral.com|date=27 June 2022 |access-date=24 July 2022}}</ref>
+
+=== Xiaomi Book Air ===
+In October 2022, Xiaomi released the new generation of '''Xiaomi Book Air''', its first [[X86-64|x86]]-based 2-in-1 convertible laptop.
+
+== Automobiles ==
+=== Xiaomi series ===
+* [[Xiaomi SU7]]
+* [[Xiaomi YU7]]
+
+=== SkyNomad series ===
+* [[Xiaomi SkyNomad N70]]
+* [[Xiaomi SkyNomad N90]]
+
+== Mi Electric Scooter ==
+The M365 Electric Scooter is an aluminium frame scooter (Approx. 1080mm * 430mm * 1140mm) that weighs about 12.5&nbsp;kg. The M365 has a maximum speed of 25&nbsp;km/h (max 18&nbsp;km/h on Cruise control) with a 250 watt rated motor (16 Nm max torque). The battery pack is made up of thirty 18650 lithium-ion batteries from LG, allowing for a 30&nbsp;km range. (30&nbsp;km long-distance range on a single full charge measured under the following conditions: 75&nbsp;kg load, 25&nbsp;°C weather temperatures, flat road without strong winds, power saving mode, and 15&nbsp;km/h constant speeds.)<ref>{{cite web |title=Mi Electric Scooter |url=https://www.mi.com/global/mi-electric-scooter/specs |website=www.mi.com |publisher=Xiaomi |access-date=21 January 2020}}</ref>
+
+== Aquariums and fish tanks ==
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! Model
+! Geometry Mini Lazy Fish Tank
+! Geometry C Smart Fish Tank Pro
+! Geometry C Smart Fish Tank Pro
+! Petkit Smart Fish Tank
+! Petkit Smart Fish Tank Pro
+! Mijia Smart Fish Tank
+! colspan="2" | Geometry AI Smart Fish Tank
+! Desgeo Smart Ecological Fish Tank
+|-
+|Model Number
+|
+| C180
+| C500
+|
+|
+| MYG100
+| Exploration Edition
+| Amphibious Edition
+| S600 
+|-
+| Features
+|
+| remote/automatic feeding
+|
+|
+| remote/automatic feeding, intelligent lighting
+| remote/automatic feeding, water temperature monitoring, intelligent lighting
+|
+|
+|
+|-
+| [[Mijia]] App Support
+| colspan="9" | Yes
+|-
+| [[Mobile operating system|OS Requirements]]
+| colspan="9" | [[Android (operating system)|Android]] 5.0 or [[iOS]] 11.0 and above
+|-
+|-
+| [[Wi-Fi|Wireless]]
+|
+|
+|
+|
+| Wi-Fi IEEE 802.11 b/g/n2.4&nbsp;GHz
+|
+|
+|
+|
+|-
+| Shape
+| colspan="3" | Double bullnose
+| colspan="6" | Rectangular
+|-
+| Glass Material
+| ABS Plastic
+| ABS Plastic
+| ABS Plastic
+| ABS Plastic
+| ABS Plastic
+| colspan="4" | UHA Glass
+|-
+| [[Dimensions]]<br />Length x Width x Height ([[centimeter|cm]])
+| 20.3 x 10.2 x 25.4&nbsp;cm
+| 38.2 x 16.6 x 22.9&nbsp;cm
+| 38.2 x 16.6 x 29.3&nbsp;cm
+| 40.2 x 17.0 x 20.5&nbsp;cm
+| 40.0 x 16.8 x 26.5&nbsp;cm
+| 44.6 x 24.6 x 29.5&nbsp;cm
+| 38.4 x 22.5 x 28.0&nbsp;cm 
+| 38.4 x 30.6 x 37.0&nbsp;cm
+| 48.8 x 32.1 x 35.6&nbsp;cm
+|-
+| Water Capacity [[Liters]]
+| 1.5 L
+|
+|
+| 10 L
+| 15 L
+| 20 L
+| 15 L
+| 30 L
+| 30 L
+|-
+| Weight ([[Kilogram|kg]])
+|
+|
+|
+|
+|
+| 7.3&nbsp;kg 
+|
+|
+|
+|-
+| Lighting
+| 7 color LED RGB light beads
+|
+|
+|
+|
+| 24 LED white lights beads + 16 LED RGB light beads 
+| colspan="3" | 18 LED RGB light beads
+|-
+| Filtration & Oxygenation
+| basic level filtration system
+|
+|
+| 4 level filtration system
+|
+| 5 level pro. grade filtration system
+| colspan="3" | 7 level pro. grade filtration system + [[Ultraviolet|UV]] light sterilization
+|-
+| Water quality monitoring
+| No
+|
+|
+|
+|
+|
+| colspan="3" | [[Total dissolved solids|TDS]] sensors
+|-
+| Water temperature monitoring
+| No
+|
+|
+|
+| 
+| colspan="4" | Yes
+|-
+| Heating
+| No
+|
+|
+|
+|
+| No | Optional heater compartment
+| colspan="3" | 18&nbsp;°C to 32&nbsp;°C automatic water heating 
+|-
+| Feeding
+| None
+| colspan="8" | Smart automatic feeder
+|-
+| Release date
+|
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+| Launch Price (China)
+| 199 [[Renminbi|CNY]]
+| 379 CNY
+| 599 CNY
+| 359 CNY
+| 599 CNY
+| 399 CNY
+| 000 CNY
+| 000 CNY
+| 000 CNY
+|-
+|}
+
+== Wearable devices ==
+<!-- Following content have been hiddened as they are not released by Xiaomi itself
+=== AMAZFIT Smartwatches ===
+On 30 August 2016, Xiaomi unveiled its first smartwatch the AMAZFIT Pace.<ref>{{Cite web|url=https://www.gadgetsnow.com/more-gadgets/Xiaomis-first-smartwatch-Amazfit-launched-in-China/articleshow/53931225.cms|title=Xiaomi's first smartwatch 'Amazfit' launched in China {{!}} Gadgets Now|website=Gadget Now|archive-url=https://web.archive.org/web/20171201030633/https://www.gadgetsnow.com/more-gadgets/Xiaomis-first-smartwatch-Amazfit-launched-in-China/articleshow/53931225.cms|archive-date=1 December 2017|url-status=live|access-date=24 November 2017}}</ref>
+
+On 19 September 2018, Xiaomi released the Amazfit Verge Smartwatch.<ref>{{Cite news|url=https://www.gizmochina.com/2018/09/17/huami-amazfit-verge-vs-amazfit-stratos-vs-amazfit-bip-specs-comparison/|title=Huami Amazfit Verge vs Amazfit Stratos vs Amazfit Bip: Specs Comparison - Gizmochina|date=17 September 2018|work=Gizmochina|access-date=19 September 2018|language=en-US}}</ref>
+{| class="wikitable"
+!Model
+!Display
+!Specifications
+|-
+|AmazFit
+Pace<ref>{{Cite news|url=https://us.amazfit.com/shop/pace|title=Amazfit {{!}} Pace {{!}} Sports Tracking Smartwatch with GPS + Heart Rate|last=Octopus|date=21 November 2016|work=Amazfit|access-date=4 September 2017|language=en-us}}</ref>
+|Circular 1.34" MIP, 300 x 300 pixels, touch screen
+|[[CPU]] 1.2&nbsp;GHz; [[Random-access memory|RAM]] 512MB; 4GB storage, [[Wi-Fi]], [[GPS]], Heart Rate Monitor, Pedometer, Vibration
+|-
+|AmazFit
+Bip<ref>{{Cite web|url=http://cn.amazfit.com/watch-lite.html|title=AMAZFIT_米动手表青春版_官方网站|website=cn.amazfit.com|language=zh|archive-url=https://web.archive.org/web/20170904200413/http://cn.amazfit.com/watch-lite.html|archive-date=4 September 2017|url-status=live|access-date=4 September 2017}}</ref>
+|1.28" screen, 176 x 176 pixels, touch screen
+|GPS, Heart Rate Monitor, Barometer, Bluetooth, Notifications, Vibration, Pedometer
+|-
+|AmazFit
+Arc<ref>{{Cite news|url=https://us.amazfit.com/shop/arc?variant=792|title=Amazfit {{!}} Arc {{!}} Heart Rate, Activity & Sleep Tracker|last=Octopus|date=26 October 2016|work=Amazfit|access-date=4 September 2017|archive-url=https://web.archive.org/web/20170903115440/https://us.amazfit.com/shop/arc?variant=792|archive-date=3 September 2017|url-status=live|language=en-us}}</ref>
+|OLED, touch screen
+|Heart Rate Monitor, Pedometer, Vibration, Bluetooth
+|-
+|AmazFit
+Health<ref>{{Cite web|url=http://cn.amazfit.com/health-band.html|title=AMAZFIT_米动健康手环_官方网站|website=cn.amazfit.com|language=zh|archive-url=https://web.archive.org/web/20170903073850/http://cn.amazfit.com/health-band.html|archive-date=3 September 2017|url-status=live|access-date=4 September 2017}}</ref>
+|0.42" OLED
+|Heart Rate Monitor, Pedometer, Vibration, Bluetooth, Touchpad, [[EKG]]
+|-
+|AmazFit Cor<ref>{{Cite news|url=http://www.huami-usa.com/wp-content/uploads/2017/07/amazfit_cor_huami_slider_hero_image.jpg|title=AmazFit Core|access-date=30 January 2018|archive-url=https://web.archive.org/web/20180224085240/http://www.huami-usa.com/wp-content/uploads/2017/07/amazfit_cor_huami_slider_hero_image.jpg|archive-date=24 February 2018|url-status=live}}</ref><ref>{{Cite web|url=http://cn.amazfit.com/midong-band.html|title=AMAZFIT_米动手环_官方网站|website=cn.amazfit.com|language=zh|archive-url=https://web.archive.org/web/20180131023516/http://cn.amazfit.com/midong-band.html|archive-date=31 January 2018|url-status=live|access-date=30 January 2018}}</ref>
+|1.23" IPS, 80 x 160 pixels
+|Heart Rate Monitor, Pedometer, Vibration, Bluetooth, Touch key
+|-
+|AmazFit Stratos / AmazFit 2<ref>{{Cite web|url=http://cn.amazfit.com/watch-2.html|title=AMAZFIT 智能运动手表 2 官方网站|website=cn.amazfit.com|language=zh|archive-url=https://web.archive.org/web/20180131023806/http://cn.amazfit.com/watch-2.html|archive-date=31 January 2018|url-status=live|access-date=30 January 2018}}</ref>
+|Circular 1.34" IPS, 320 x 300 pixels, touch screen
+| rowspan="2" |CPU 1.2&nbsp;GHz; RAM 512MB; 4GB storage, Wi-Fi, GPS, Heart Rate Monitor, Pedometer, Vibration
+|-
+|AmazFit 2S<ref>{{Cite web|url=http://cn.amazfit.com/watch-2s.html|title=AMAZFIT_智能运动手表2s_官方网站|website=cn.amazfit.com|language=zh|archive-url=https://web.archive.org/web/20180131024010/http://cn.amazfit.com/watch-2s.html|archive-date=31 January 2018|url-status=live|access-date=30 January 2018}}</ref>
+|Circular 1.34" IPS, 320 x 300 pixels, touch screen, 2.5D Sapphire Crystal
+|-
+|Amazfit Verge<ref>{{Cite news|url=https://www.gizmochina.com/2018/09/17/huami-amazfit-verge-vs-amazfit-stratos-vs-amazfit-bip-specs-comparison/|title=Huami Amazfit Verge vs Amazfit Stratos vs Amazfit Bip: Specs Comparison - Gizmochina|date=17 September 2018|work=Gizmochina|access-date=19 September 2018|language=en-US}}</ref>
+|Circular 1.3" inches, 360 x 360p, AMOLED
+|Dual-core 1.2 GHz, 512 MB RAM, 4 GB ROM, Heart rate sensor, Air pressure sensor, Geomagnetic sensor, [[Near Field Communications|NFC]]
+|}-->
+<!-- Following content have been hiddened as they are not released by Xiaomi itself
+=== Xiaomi WeLoop Hey 3S ===
+{| class="wikitable"
+|CPU
+|ARM Cortex M4F
+|-
+|Display
+|1.28″ 176×176 color memory LCD
+|-
+|Connectivity
+|Bluetooth 4.0 BLE
+|-
+|Features
+|Optical heart rate monitoring, GPS, 3-axis accelerometer, gyroscope, electronic compass
+|-
+|Water resistance
+|5 ATM
+|-
+|Battery
+|270 mAh
+|-
+|Compatibility
+|iOS and Android OS
+|}
+<ref>{{Cite news|url=https://pokde.net/tech/olike-weloop-hey-3s-review/|title=OLIKE WeLoop Hey 3S review; better than a fitness band, but not quite a smartwatch – Pokde|work=Pokde|access-date=21 September 2018|language=en-US}}</ref>-->
+
+=== Smart bands ===
+The [[Xiaomi Mi Band|Mi Band]] was announced in August 2014. It has a 30-day battery life, can act as an alarm clock and tracks the wearer's fitness and sleep. The band also has the ability to unlock your phone based on proximity.<ref>{{cite news|url=https://venturebeat.com/2014/07/22/chinese-smartphone-maker-xiaomi-launches-sleek-new-phone-and-13-fitness-band/|title=Chinese smartphone maker Xiaomi launches sleek new phone and $13 fitness band|work=VentureBeat|access-date=16 May 2016|archive-url=https://web.archive.org/web/20160430063108/http://venturebeat.com/2014/07/22/chinese-smartphone-maker-xiaomi-launches-sleek-new-phone-and-13-fitness-band/|archive-date=30 April 2016|url-status=dead}}</ref> With 2.8 million Mi Band shipments in the first quarter of 2015, Xiaomi became the world's second-largest wearables maker, accounting for 24.6% of the global market share.<ref>{{cite web|url=https://www.theguardian.com/technology/2015/jun/04/xiaomi-worlds-second-biggest-wearables-maker|title=Xiaomi now world's second-biggest wearables maker|last1=Gibbs|first1=Samuel|date=4 June 2015|work=The Guardian|archive-url=https://web.archive.org/web/20161209182010/https://www.theguardian.com/technology/2015/jun/04/xiaomi-worlds-second-biggest-wearables-maker|archive-date=9 December 2016|url-status=live}}</ref>
+
+Xiaomi announced the Mi Band 2 in June 2016.<ref>{{Cite news|url=https://www.theverge.com/circuitbreaker/2016/6/2/11840394/xiaomi-mi-band-2-official|title=Xiaomi officially launches the Mi Band 2|work=The Verge|access-date=24 November 2017|archive-url=https://web.archive.org/web/20171201040358/https://www.theverge.com/circuitbreaker/2016/6/2/11840394/xiaomi-mi-band-2-official|archive-date=1 December 2017|url-status=live}}</ref> Mi Band 2 features [[Photoplethysmogram|PPG]] sensor for accurate heart rate tracking. It also uses an upgraded pedometer algorithm for gathering better fitness and sleep data. The Mi Band 2's housing was rated for [[IP67]] water resistance.
+
+The Mi Band 3 was released 18 July 2018. It has a larger battery, larger screen and improved water resistance.<ref>{{Cite news|url=https://www.techadvisor.co.uk/new-product/wearable-tech/xiaomi-mi-band-3-3678215/|title=Pre-order the Mi Band 3 fitness tracker|last=Macro|first=Ashleigh|work=Tech Advisor|access-date=3 August 2018|language=en-GB|archive-date=3 August 2018|archive-url=https://web.archive.org/web/20180803134004/https://www.techadvisor.co.uk/new-product/wearable-tech/xiaomi-mi-band-3-3678215/}}</ref><ref name="Xiaomi Mi Band 3 review">{{Cite news|url=https://www.techradar.com/uk/reviews/xiaomi-mi-band-3-review|title=Xiaomi Mi Band 3 review|work=TechRadar|access-date=3 August 2018|language=en}}</ref><ref>{{Cite web|url=https://geek360.com.br/melhores-smartbands/|title=Melhores Smartbands do Mercado, Atualizado para 2019 - Geek360|date=10 October 2018|website=Geek 360|language=pt-BR|access-date=4 March 2019}}</ref>
+
+{| class="wikitable"
+!Legend:
+|{{legend2|silver|{{abbr|Discontinued and unsupported|Device is discontinued and no longer sold}}|border=1px solid #AAAAAA}}
+|{{legend2|#f8eaba|{{abbr|Discontinued, but still supported	|Discontinued older device versions, not currently being sold but still supported.}}|border=1px solid #AAAAAA}}
+|{{legend2|#a4f4a4|{{abbr|Current|Current versions of devices being sold.}}|border=1px solid #AAAAAA}}
+|}
+
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! Model
+! [[Xiaomi Mi Band|Mi Band]]<ref name=":0">{{Cite web|url=http://www.mi.com/en/miband/|title=Mi Band - Mi Global Home|publisher=mi.com|archive-url=https://web.archive.org/web/20170825144318/http://www.mi.com/en/miband/|archive-date=25 August 2017|url-status=live|access-date=5 September 2017}}</ref>
+! [[Xiaomi Mi Band#Xiaomi Mi Band Pulse|Mi Band 1S]]<ref>{{Cite web|url=http://www.mi.com/shouhuan/spec/|title=小米智能手环参数 - 小米商城|publisher=mi.com|language=zh-CN|archive-url=https://web.archive.org/web/20170904063944/http://www.mi.com/shouhuan/spec/|archive-date=4 September 2017|url-status=live|access-date=5 September 2017}}</ref>
+! [[Xiaomi Mi Band 2|Mi Band 2]]<ref>{{Cite web|url=http://www.mi.com/en/miband2/|title=Mi Band 2 - Mi Global Home|date=10 November 2016|archive-url=https://web.archive.org/web/20161110085242/http://www.mi.com/en/miband2/|archive-date=10 November 2016|url-status=bot: unknown|access-date=29 January 2017}}</ref>
+! [[Xiaomi Mi Band 2|Mi Band - HRX Edition]]<ref>{{Cite web|url=http://www.mi.com/in/mi-band-hrx/|title=Mi India|publisher=mi.com|archive-url=https://web.archive.org/web/20171027231945/http://www.mi.com/in/mi-band-hrx/|archive-date=27 October 2017|url-status=live|access-date=27 October 2017}}</ref>
+! [[Xiaomi Mi Band 3|Mi Band 3]]
+! [[Xiaomi Mi Smart Band 4|Mi Smart Band 4]]<ref>{{Cite web|url=https://www.gizmochina.com/2019/06/11/xiaomi-mi-band-4-officially-launched/|title=Xiaomi Mi Band 4 officially launched with AMOLED color Display & Cheap Price tag|last=Jaszly|first=Airyl|date=11 June 2019|website=Gizmochina|language=en-US|access-date=12 June 2019}}</ref>
+![[Xiaomi Mi Smart Band 4C|Mi Smart Band 4C]]
+<small>China: Redmi Smart Band</small>
+! [[Xiaomi Mi Smart Band 5|Mi Smart Band 5]]<ref name=":3">{{Cite web|title=Xiaomi Mi Band 5 debuts with bigger display and magnetic charger|url=https://www.gsmarena.com/xiaomi_mi_band_5_debuts_with_bigger_display_and_magnetic_charging_dock-news-43709.php|access-date=11 June 2020|website=GSMArena.com|language=en-US}}</ref>
+! [[Xiaomi Mi Smart Band 6|Mi Smart Band 6]]<ref>{{Cite web|url=https://www.gsmarena.com/xiaomi_mi_smart_band_6_arrives_with_larger_display_mi_smart_projector_2_pro_unveiled-news-48423.php|title=Xiaomi Mi Smart Band 6 gets "full screen" AMOLED display, Mi Smart Projector 2 Pro also unveiled|last=Wearables|website=GSMArena|language=en}}</ref>
+!style="background:#f8eaba;"| Xiaomi Smart Band 7
+! [[Xiaomi Smart Band 7 Pro]]
+!style="background:#a4f4a4;"| [[Xiaomi Smart Band 8]]
+!style="background:#f8eaba;"| [[Xiaomi Smart Band 8 Active]]
+<small>Also: Redmi Smart Band 2</small>
+!style="background:#a4f4a4;"| [[Xiaomi Smart Band 8 Pro]]
+!style="background:#a4f4a4;"| [[Xiaomi Smart Band 9]]
+!style="background:#a4f4a4;"| [[Xiaomi Smart Band 9|Xiaomi Smart Band 9 Active]]
+<small>China: Redmi Smart Band 3</small>
+!style="background:#a4f4a4;"| [[Xiaomi Smart Band 9|Xiaomi Smart Band 9 Pro]]
+|-
+| [[Satellite navigation]]
+| colspan="10" | No
+| [[Global Positioning System|GPS]], [[GLONASS]], [[Galileo (satellite navigation)|Galileo]], [[BeiDou]], [[Quasi-Zenith Satellite System|QZSS]]
+| colspan="2" | No
+| [[Global Positioning System|GPS]], [[GLONASS]], [[Galileo (satellite navigation)|Galileo]], [[BeiDou]], [[Quasi-Zenith Satellite System|QZSS]]
+| colspan="2" |No
+|[[Global Positioning System|GPS]], [[GLONASS]], [[Galileo (satellite navigation)|Galileo]], [[BeiDou]], [[Quasi-Zenith Satellite System|QZSS]]
+|-
+| [[Water Resistant mark|Water Resistant]]
+| colspan="4" | [[IP Code|IP67]]
+| colspan="13" | 5 [[Standard atmosphere (unit)|ATM]]
+|-
+| [[Bluetooth]]
+| colspan="4" | Bluetooth 4.0 [[Bluetooth Low Energy|BLE]]
+| Bluetooth 4.2 [[Bluetooth Low Energy|BLE]]
+| colspan="4" |Bluetooth 5.0 [[Bluetooth Low Energy|BLE]]
+| colspan="2" |Bluetooth 5.2 [[Bluetooth Low Energy|BLE]]
+| colspan="2" |Bluetooth 5.1 [[Bluetooth Low Energy|BLE]]
+| Bluetooth 5.3 [[Bluetooth Low Energy|BLE]]
+|Bluetooth 5.4 [[Bluetooth Low Energy|BLE]]
+|Bluetooth 5.3 [[Bluetooth Low Energy|BLE]]
+|Bluetooth 5.4 [[Bluetooth Low Energy|BLE]]
+|-
+| [[Heart rate monitor|Optical Heart Sensor]]
+| No
+| PPG heart rate sensor
+| PPG heart rate sensor
+| No
+| colspan="13" | PPG heart rate sensor
+|-
+| [[Electrocardiography|Electrical heart sensor (ECG/EKG)]]
+| colspan="17" | No
+|-
+| [[Oxygen saturation (medicine)|Blood oxygen sensor]]
+| colspan="8" | No 
+| colspan="9" | Yes
+|-
+| [[Accelerometer]]
+| colspan="11" | 3-axis
+| 6-axis
+| colspan="5" |Yes
+|-
+| [[Gyroscope]]
+| colspan="5" | No
+| colspan="7" | 3-axis
+|No
+|Yes
+|Yes
+|No
+|Yes
+|-
+| [[Ambient light sensor]]
+| colspan="10" | No
+| colspan="2" | Yes
+|No
+| colspan="2" |Yes
+|No
+|Yes
+|-
+| [[Altimeter]]
+| colspan="17" | No
+|-
+| [[Compass]]
+| colspan="16" | No 
+|Yes
+|-
+| Display
+| 3 [[LED]]<br />Multi Color
+| 3 [[LED]]<br />White
+| 0.42"[[OLED]]<br />[[Monochrome|Monochromatic]]
+| 0.42" [[OLED]]<br />[[Monochrome|Monochromatic]]
+| 0.78"[[OLED]]<br />80*128 resolution<br />[[Monochrome|Monochromatic]]
+| 0.95" [[AMOLED]]<br />120*240 resolution<br />291 PPI<br />24 bit color depth<br />≥ 400 nits brightness, adjustable
+|1.08" [[Thin-film transistor|TFT]]<br />128*220 resolution
+236 PPI
+16 bit color depth<br />≥ 200 nits brightness, adjustable
+| 1.1" [[AMOLED]]<br />126*294 resolution<br />16 bit color depth<br />≥ 450 nits brightness, adjustable
+| 1.56" [[AMOLED]]<br />152*486 resolution<br />326 PPI<br />up to 450 nits brightness, adjustable
+| 1.62" [[AMOLED]]<br />192*490 resolution<br />326 PPI<br />up to 500 nits brightness, adjustable
+| 1.64" [[AMOLED]]<br />280*456 resolution<br />326 PPI<br />up to 500 nits brightness, adjustable
+| 1.62" [[AMOLED]]<br />192*490 resolution<br />326 PPI<br />60&nbsp;Hz Refresh Rate<br />up to 600 nits brightness, adjustable
+| 1.47" [[Thin-film transistor|TFT]]<br />172*320 resolution<br />247 PPI<br />60&nbsp;Hz Refresh Rate<br />up to 450 nits brightness, adjustable
+| 1.74" [[AMOLED]]<br />336*480 resolution<br />336 PPI<br />up to 600 nits brightness, adjustable
+|1.62" [[AMOLED]]<br />192*490 resolution<br />326 PPI<br />60&nbsp;Hz Refresh Rate<br />up to 1200 nits brightness, adjustable
+|1.47" [[Thin-film transistor|TFT]]<br />172*320 resolution<br />247 PPI<br />60&nbsp;Hz Refresh Rate<br />up to 450 nits brightness, adjustable
+|1.74" [[AMOLED]]<br />336*480 resolution<br />336 PPI<br />up to 1200 nits brightness, adjustable
+|-
+| Requires
+| colspan="4" | [[Android (operating system)|Android]] 4.4 or [[iOS]] 7.0 and above
+| colspan="3" | [[Android (operating system)|Android]] 4.4 or [[iOS]] 9.0 and above
+| colspan="4" | [[Android (operating system)|Android]] 6.0 or [[iOS]] 10.0 and above
+| colspan="3" |[[Android (operating system)|Android]] 6.0 or [[iOS]] 12.0 and above
+| colspan="3" |[[Android (operating system)|Android]] 8.0 or [[iOS]] 12.0 and above
+|-
+| Battery
+| 41 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 30 days
+| 45 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 30 days
+| 70 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 20 days
+| 70 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 23 days
+| 110 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 20 days
+| 135 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 20 days
+|130 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 14 days
+| 125 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 14 days
+| 125 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 14 days
+| 180 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 15 days
+| 235 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 12 days
+| 190 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 16 days
+| 210 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 14 days
+|229 [[Ampere-hour|mA·h]]<br />Battery life: up to 14 days
+|233 [[Ampere-hour|mA·h]]<br />Battery life: up to 21 days
+|300 [[Ampere-hour|mA·h]]<br />Battery life: up to 18 days
+|350 [[Ampere-hour|mA·h]]<br />Battery life: up to 21 days
+|-
+| Charge Times
+| 2 Pin Pogo Pin
+| 2 Pin Pogo Pin
+| 2 Pin Pogo Pin
+| 2 Pin Pogo Pin
+| 2 Pin Pogo Pin
+| ≤ 2 hours to 100%<br />2 Pin Pogo Pin
+|≤ 2 hours to 100%
+USB-A
+| < 2 hours to 100%<br />Magnetic charging
+| ≤ 2 hours to 100%<br />Magnetic charging
+| ≤ 2 hours to 100%<br />Magnetic charging
+| ≤ 1 hour to 100%<br />Magnetic charging
+| ≤ 1 hour to 100%<br />Magnetic fast charging
+|< 2 hours to 100%<br />Magnetic fast charging
+|≤ 80 minutes to 100%<br />Magnetic fast charging
+|≤ 1 hour to 100%<br />Magnetic charging
+|< 2 hours to 100%<br />Magnetic fast charging
+|≤ 75 minutes to 100%<br />Magnetic fast charging
+|-
+| Weight
+| 13.0 g
+| 14.0 g
+| 19.0 g
+| 19.0 g
+| 20.0 g
+| 22.1 g
+|13.0 g
+| 11.9 g<br />12.1 g (NFC Model)
+| 12.8 g<br />13.0 g (NFC Model)
+| 13.5 g<br /> 13.8 g (NFC Model)
+| 20.5 g
+| 27.0 g
+|14.9 g
+|22.5 g
+|15.8 g<br /> 22.4 g (Ceramic Special Edition)
+|16.5 g
+|24.5 g
+|-
+| Release date
+| 22 July 2014
+| 7 November 2015
+| 7 June 2016
+| 15 September 2017 (India)
+| 31 May 2018
+| 14 June 2019
+|6 July 2020
+| 11 June 2020
+| 29 March 2021
+| 31 May 2022
+| 4 July 2022
+| 18 April 2023
+|4 October 2023
+|14 August 2023
+|20 July 2024
+|18 November 2024
+|29 October 2024
+|-
+| Launch Price (China)
+| 79 [[Renminbi|CNY]]
+| 99 [[Renminbi|CNY]]
+| 149 [[Renminbi|CNY]]
+| 1,299 [[Indian rupee|RS]] (India)
+| 169 [[Renminbi|CNY]]<br />199 CNY (NFC Model)
+| 169 [[Renminbi|CNY]]<br />229 CNY (NFC Model)
+|
+| 189 [[Renminbi|CNY]]<br />229 CNY (NFC Model)
+| 229 [[Renminbi|CNY]]<br />279 CNY (NFC Model)
+| 249 [[Renminbi|CNY]]<br />289 CNY (NFC Model)
+| 399 [[Renminbi|CNY]]
+| 239 [[Renminbi|CNY]]<br />279 CNY (NFC Model)
+|
+|
+|249 [[Renminbi|CNY]]<br />299 CNY (NFC Model)
+349 CNY (Ceramic Special Edition)
+|
+|399 [[Renminbi|CNY]]
+|}
+
+=== Smartwatches ===
+Xiaomi released the [https://www.pinoymetrogeek.com/2023/07/xiaomi-redmi-watch-3-active-review-best.html Redmi Watch 3 Active] in July 2023. It's an entry-level smartwatch aimed at transforming the fitness experience for individuals who wants to prioritize their health and well-being.<ref>{{Cite news |last=Fuentes |first=Ian |title=Xiaomi Redmi Watch 3 Active Review |url=https://www.pinoymetrogeek.com/2023/07/xiaomi-redmi-watch-3-active-review-best.html |access-date=8 August 2023 |work=PinoyMetroGeek |language=en}}</ref>
+
+=== Mechanical Watch ===
+Xiaomi released a mechanical watch called the CIGA Automatic Mechanical Watch. It has a square shape with rounded corners. The body is stainless steel and comes with a choice of black or silver. The watch comes with a metal mesh band or a leather strap. The mechanical movement is made by Seagull watch company. The watch was designed by Hong-Kong-based Michael Young and has won the German [[IF Product Design Award|IF Design award]].<ref>{{Cite news|url=https://www.xiaomitoday.com/xiaomi-ciga-automatic-mechanical-watch-offered-for-180-99coupon/|title=Xiaomi CIGA Automatic Mechanical Watch Offered For $159.74|date=19 September 2018|work=XiaomiToday|access-date=21 September 2018|language=en-US}}</ref>
+
+=== Headphones ===
+{{Empty section|date=January 2024}}
+
+== Smart home products ==
+{{Main|Xiaomi Smart Home}}
+
+<!-- Insert summary of main article -->
+Includes [[robotic vacuum cleaner]]s and other goods.
+
+Xiaomi Home app manages Xiaomi [[Home automation|smart home]] products.
+
+== Mi Drone ==
+The Mi Drone has a [[1080p]] camera and a [[4K resolution|4K camera]].<ref>{{Cite web|url=http://www.mi.com/en/drone/|title=Mi Global Home|website=www.mi.com|language=en-EN|archive-url=https://web.archive.org/web/20180127084204/http://www.mi.com/en/drone/|archive-date=27 January 2018|url-status=live|access-date=26 January 2018}}</ref> It has a range of 2&nbsp;km while able to maintain a [[720p]] video stream.<ref>{{Cite news|url=https://www.engadget.com/2016/05/25/xiaomi-mi-drone/|title=Xiaomi's Mi Drone is pretty affordable for what it does|work=Engadget|access-date=26 September 2018|language=en-US}}</ref>
+
+==See also==
+* [[History of Xiaomi]]
+
+== References ==
+{{reflist}}
+
+{{Xiaomi}}
+
+[[Category:Xiaomi products| ]]
+[[Category:Lists of products|Xiaomi]]
+[[Category:Lists of mobile computers|Xiaomi]]

@@ -1,0 +1,2455 @@
+{{Short description|Smartphone brand from Sony Mobile Communications}}
+{{Use dmy dates|date=November 2020}} 
+{{Redirect-distinguish|Xperia|Xperi|Nexperia}}
+{{Infobox information appliance
+| name = Sony Xperia
+| logo = [[File:Xperia Logo.svg|frameless|class=skin-invert]]
+| logo_size = 200px
+| image = Sony Xperia 1 III.png
+| image_size = 125px
+| caption = The front face of [[Sony Xperia 1 III|Xperia 1 III]]
+| manufacturer = [[Sony Ericsson Mobile Communications]] (2008–2012)<br>[[Sony Mobile Communications]] (2012–2021)<br>[[Sony Corporation]] (2021–present)
+| type = [[Smartphone]]s, [[tablet computer|tablets]], [[phablet]]s
+| os = [[Android (operating system)|Android]] (since 2010)<br>[[Windows Mobile]] (2008–2010)
+| system_on_chip = {{Plainlist|
+*[[Qualcomm Snapdragon|Snapdragon]]
+* [[MediaTek]]
+* Others ([[NovaThor]] and [[Tegra]])
+}}
+| input = [[Touchscreen]]
+| release_date = {{start date and age|2008|10|27|df=y}}
+}}
+
+{{Nihongo|'''Xperia'''|エクスペリア|Ekusuperia|{{IPAc-en|ɛ|k|ˈ|s|p|ɪər|i|ə}}|lead=yes}} is a series of, and the sole brand name of, [[smartphone]]s marketed by [[Sony]]. It also includes various related mobile hardware such as [[tablet computer|tablets]] as well as software. Xperia was originally developed by Sony Ericsson before becoming [[Sony Mobile]] as a result of the mobile phone manufacturer being taken over and solely owned by Sony in 2012;<ref>{{cite web |date=16 February 2012 |title=Sony Ericsson now owned solely by Sony; rebranding to occur within the month |url=http://www.androidcentral.com/sony-ericsson-officially-sony-mobile-communications-rebranding-occur-within-month |access-date=16 February 2012 |publisher=Androidcentral.com |archive-date=17 February 2012 |archive-url=https://web.archive.org/web/20120217122624/http://www.androidcentral.com/sony-ericsson-officially-sony-mobile-communications-rebranding-occur-within-month |url-status=live }}</ref> it has been under Sony Corporation since 2021 following Sony Mobile's merger. The name Xperia is derived from the word "experience", and was first used in the [[Sony Ericsson Xperia X1|Xperia X1]] tagline, "I Xperia the best".<ref>{{Cite web |last=Horrocks |first=Simon |date=2019-04-10 |title=Sony Xperia 1 - A Surprise Smartphone Filmmaking Leader? |url=https://momofilmfest.com/sony-xperia-one/ |access-date=2023-11-10 |website=Mobile Motion |language=en-US |archive-date=26 November 2023 |archive-url=https://web.archive.org/web/20231126084446/https://momofilmfest.com/sony-xperia-one/ |url-status=usurped }}</ref> The latest flagship smartphone of the brand is the [[Sony Xperia 1 VIII|Xperia 1 VIII]].
+
+==History==
+[[File:Sony Ericsson Xperia X1 on sale 20081229.jpg|thumb|left|150px|Windows-powered Xperia X1, the very first Xperia device]]
+The Xperia X1 was the first phone to be released in the Xperia range.<ref>{{cite news|last1=Wilson|first1=Mark|title=XPERIA X1 Hiptop Killer: Sony Ericsson's First Video Plus Gallery|url=https://gizmodo.com/354742/xperia-x1-hiptop-killer-sony-ericssons-first-video-plus-gallery|access-date=21 October 2015|publisher=Gizmodo|date=2 October 2008|archive-date=23 December 2015|archive-url=https://web.archive.org/web/20151223151343/http://gizmodo.com/354742/xperia-x1-hiptop-killer-sony-ericssons-first-video-plus-gallery|url-status=dead}}</ref> Released in 2008, it featured a high resolution display (~311 ppi pixel density) and it was intended to fill the widening gap of smartphones as other competitors were producing high-end smartphone devices such as [[HTC]] and [[Apple Inc.|Apple]].
+
+The X2 was released in the following year, which included an 8.1&nbsp;MP camera and included Wifi and GPS. By this time there was a clear shift towards the smartphone end of the spectrum. An exception was the [[Sony Ericsson Xperia Pureness|Xperia Pureness]], a translucent phone without camera that was sold by selected retailers in selected cities.<ref name="Theverge">{{cite news|title=First Click: The clear appeal of transparent gadgets|url=https://www.theverge.com/2015/5/12/8590501/the-clear-appeal-of-transparent-gadgets|access-date=21 October 2015|publisher=The Verge|date=12 May 2015|archive-date=10 October 2015|archive-url=https://web.archive.org/web/20151010233558/http://www.theverge.com/2015/5/12/8590501/the-clear-appeal-of-transparent-gadgets|url-status=live}}</ref><ref name="sonyinsider.com">[http://www.sonyinsider.com/2010/11/30/the-xperia-x12-completely-detailed-by-mobile-review/ Sony Ericsson XPERIA X12 Completely Detailed By Mobile Review] {{Webarchive|url=https://web.archive.org/web/20120620163717/http://www.sonyinsider.com/2010/11/30/the-xperia-x12-completely-detailed-by-mobile-review/ |date=20 June 2012 }}. Sony Insider (30 November 2010). Retrieved 18 October 2011.</ref> The Xperia X5 Pureness is based on Sony Ericsson's proprietary operating system (OSE).
+
+The X10 was released at the start of 2010.<ref>{{cite news|last1=Chan|first1=Casey|title=Sony Ericsson XPERIA X10 Officially Announced|url=http://www.androidcentral.com/sony-ericsson-xperia-x10-officially-announced|access-date=21 October 2015|publisher=Androidcentral|date=3 November 2009|archive-date=4 March 2016|archive-url=https://web.archive.org/web/20160304113558/http://www.androidcentral.com/sony-ericsson-xperia-x10-officially-announced|url-status=live}}</ref> It was the first in the Xperia line to feature the [[Android (operating system)|Android]] operating system, where previous models ran on the [[Windows Mobile]] OS. The phone was praised on its design, but its downfall was its use of [[Android Donut|Android 1.6]] at a time when competitors were on 2.1. There was a great delay in the update of the firmware, due to the heavily skinned OS, as well as Timescape and Mediascape which needed to be reprogrammed every time an update was made. The phone also lacked pinch to zoom, but this was added later as well as HD video recording. 
+
+The [[X10 Mini]] and the [[X10 Mini Pro]] were, as the names suggest, smaller versions of the X10. These were received relatively well and proved to be very popular, as there were no other smartphones on the market at that time which were as small as the two.
+
+The Z series smartphones continued the Xperia legacy with an omni-balance design and water resistance. On several Sony Xperia smartphones such as the [[Xperia Z]], the [[charging port]] is located at the top of the left edge, rather than popularly at the bottom center.<ref>{{cite web |url=https://de.ifixit.com/Anleitung/Sony+Xperia+Z+Charging+Port+-+Micro+USB+Replacement/102432 |website=iFixit |title=Sony Xperia Z Charging Port / Micro USB Replacement |first1=Alex |last1=Sander |date=19 January 2018 |access-date=11 February 2021 |archive-date=11 February 2021 |archive-url=https://web.archive.org/web/20210211214616/https://de.ifixit.com/Anleitung/Sony+Xperia+Z+Charging+Port+-+Micro+USB+Replacement/102432 |url-status=live }}</ref><!-- Should the charging port blurb be here? --> 
+
+The Xperia Z is the earliest known device to feature [[high dynamic range]] filming, and does it at 1080p. Its image sensor is an [[Exmor]] IMX135.<ref>{{cite web |last1=P. |first1=Daniel |title=Sony Xperia Z HDR video compilation: less burn, more detail |url=https://www.phonearena.com/news/Sony-Xperia-Z-HDR-video-compilation-less-burn-more-detail_id38773 |website=Phone Arena |access-date=2 December 2021 |date=2013-01-21 |archive-date=2 December 2021 |archive-url=https://web.archive.org/web/20211202005501/https://www.phonearena.com/news/Sony-Xperia-Z-HDR-video-compilation-less-burn-more-detail_id38773 |url-status=live }}</ref>
+
+After the [[Sony Xperia Z]] (early 2013), the [[Sony Xperia Z1|Z1]] (late 2013) was released with increased processing performance and a physical shutter button, as well as [[augmented reality]] camera effects such as a walking dinosaur.<ref>{{cite web |title=Golem.de: IT-News für Profis |url=https://www.dpreview.com/reviews/sony-xperia-z1-camera-review/5 |website=www.golem.de |access-date=21 December 2020 |archive-date=27 March 2022 |archive-url=https://web.archive.org/web/20220327005131/https://www.dpreview.com/reviews/sony-xperia-z1-camera-review/5 |url-status=live }}</ref>
+
+In early 2014, the [[Sony Xperia Z2]] was introduced with [[2160p]] video recording, [[1080p]] at 60 frames per second, and [[720p]] at 120fps for [[slow motion]], as well as precluded [[screencast]]ing functionality.<ref>{{cite web |title=How to record screen on Sony Xperia Z2 |url=https://www.devicesfaq.com/en/record-screen/sony-xperia-z2 |website=www.devicesfaq.com |access-date=5 December 2020 |archive-date=5 December 2020 |archive-url=https://web.archive.org/web/20201205101736/https://www.devicesfaq.com/en/record-screen/sony-xperia-z2 |url-status=live }}</ref>
+
+In 2016, Sony introduced the new Xperia X series to replace the Z series and in 2018, Sony introduced the [[Sony Xperia XZ2]] along with the [[Sony Xperia XZ2 Compact]] at Mobile World Congress 2018 featuring Sony's brand new "Ambient Flow" smartphone design while the premium smartphone, the [[Sony Xperia XZ2 Premium]] featuring a [[4K resolution|4K]] [[High Dynamic Range|HDR]] Display and a 19&nbsp;[[Megapixel|MP]] + 12&nbsp;[[Megapixel|MP]] MotionEye Dual camera built for 'extreme' low-light shooting was announced two months later.<ref>{{Cite web|url = https://www.theverge.com/circuitbreaker/2018/4/16/17240508/sony-xz2-premium-announced-specs-features-release-date|title = Sony's Xperia XZ2 Premium has a 4K display and cameras built for 'extreme' low-light shooting|date = 16 April 2018|access-date = 18 April 2018|archive-date = 23 March 2022|archive-url = https://web.archive.org/web/20220323220012/https://www.theverge.com/circuitbreaker/2018/4/16/17240508/sony-xz2-premium-announced-specs-features-release-date|url-status = live}}</ref>
+
+Sony has been criticized for the heavily inconsistent naming of their Xperia devices.<ref>{{Cite web|date=24 February 2020|title=Xperia 1 II is a silly name that perfectly sums up Sony's smartphone woes|url=https://www.androidauthority.com/xperia-1-ii-mark-2-name-1086350/|access-date=15 July 2020|website=Android Authority|language=en-US|archive-date=15 July 2020|archive-url=https://web.archive.org/web/20200715024103/https://www.androidauthority.com/xperia-1-ii-mark-2-name-1086350/|url-status=live}}</ref><ref>{{Cite web|last=Osati|first=Sohrab|date=27 February 2019|title=Sony Mobile still can't figure out how to name phones|url=https://sonyreconsidered.com/sony-mobile-still-cant-figure-out-how-to-name-phones-1c981c5b62f9|access-date=15 July 2020|website=Medium|language=en}}</ref><ref>{{Cite web|last=Pocket-lint|date=24 February 2020|title=Sony Xperia has a new naming strategy: Here's how it works|url=https://www.pocket-lint.com/phones/news/sony-mobile/151150-sony-xperia-new-naming-strategy|access-date=15 July 2020|website=Pocket-lint|language=en-gb|archive-date=15 July 2020|archive-url=https://web.archive.org/web/20200715020716/https://www.pocket-lint.com/phones/news/sony-mobile/151150-sony-xperia-new-naming-strategy|url-status=live}}</ref>
+
+== Default software ==
+Software that comes preloaded on current (2023) Sony Xperia devices include:
+
+* [[Music (Xperia)|Music]], a music player
+* Music Pro, music recording with AI studio processing<ref>{{Cite web |title=Sony's Xperia {{!}} Made for music lovers |url=https://www.sony.co.uk/electronics/xperia-audio |access-date=2023-10-04 |website=www.sony.co.uk |language=en}}</ref>
+* Video Pro, "premium" video recording feature<ref>{{Cite web |title=User guide |url=https://helpguide.sony.net/mobile/xperia-1/v1/en-us/contents/cinema-pro.html |access-date=2023-10-04 |website=helpguide.sony.net |archive-date=10 November 2023 |archive-url=https://web.archive.org/web/20231110153459/https://helpguide.sony.net/mobile/xperia-1/v1/en-us/contents/cinema-pro.html |url-status=live }}</ref>
+* Cinema Pro, "premium" video recording feature
+* PlayStation App, voice chat and PS Store integration<ref>{{Cite web |title=PlayStation™App {{!}} Connect to your PlayStation world on Android and iOS |url=https://www.playstation.com/en-gb/playstation-app/ |access-date=2023-10-04 |website=PlayStation |language=en-GB |archive-date=29 September 2023 |archive-url=https://web.archive.org/web/20230929124049/https://www.playstation.com/en-gb/playstation-app/ |url-status=live }}</ref>
+* Creators' App, for imaging<ref>{{Cite web |title=Creators' App {{!}} Sony USA |url=https://www.sony.com/electronics/support/articles/CCCA01000 |access-date=2023-10-04 |website=www.sony.com |language=en |archive-date=10 November 2023 |archive-url=https://web.archive.org/web/20231110050100/https://www.sony.com/electronics/support/articles/CCCA01000 |url-status=live }}</ref>
+* Game Enhancer, improves gaming on Xperia<ref>{{Cite web |title=Tips for using the Xperia Game Enhancer app {{!}} Sony USA |url=https://www.sony.com/electronics/support/articles/00279678 |access-date=2023-10-04 |website=www.sony.com |language=en}}</ref>
+* [[Bravia Core]], Sony Pictures movies on demand service
+
+Several other stock software had existed in the past but are no longer made, including Xperia Lounge,<ref>{{Cite web |last=XB |date=2019-08-15 |title=Xperia Lounge to close by end of August 2019 {{!}} Xperia Blog |url=https://www.xperiablog.net/2019/08/15/xperia-lounge-to-close-by-end-of-august-2019/,%20https://www.xperiablog.net/2019/08/15/xperia-lounge-to-close-by-end-of-august-2019/ |access-date=2023-10-04 |website=www.xperiablog.net |language=en-GB}}</ref> Album,<ref>{{Cite web |last=Mahipal |first=Abhin |date=2020-09-28 |title=6 Sony Album alternatives for newer Xperia phones |url=https://geekthingy.com/sony-album-alternatives-for-newer-xperia-phones/ |access-date=2023-10-04 |website=Geek Thingy |language=en-US |archive-date=30 September 2023 |archive-url=https://web.archive.org/web/20230930195048/https://geekthingy.com/sony-album-alternatives-for-newer-xperia-phones/ |url-status=live }}</ref> and Weather.<ref>{{Cite web |last=XB |date=2018-06-05 |title=Sony Mobile will no longer develop Xperia Weather app {{!}} Xperia Blog |url=https://www.xperiablog.net/2018/06/05/sony-mobile-will-no-longer-develop-xperia-weather-app/,%20https://www.xperiablog.net/2018/06/05/sony-mobile-will-no-longer-develop-xperia-weather-app/ |access-date=2023-10-04 |website=www.xperiablog.net |language=en-GB}}</ref>
+
+==Sony Ericsson Xperia products==
+
+===Smartphones (Windows Mobile)===
+{| class="wikitable sortable" style="font-size: 85%;"
+|-
+! Code<br />name
+!Model
+! Market name
+! Release<br />date
+! [[Windows Mobile|Windows Mobile<br />version]]
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display <br/>(inch)
+! Weight
+! Battery<br />([[ampere hour|mAh]])
+! [[Computer keyboard|Physical<br />keyboard]]
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! Camera
+! [[Telecommunications network|Network]]
+|-
+| [[Sony Ericsson Xperia X1|Venus]]
+| X1a<br />X1c<br />X1i
+| Xperia X1<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/100340-wp_x1_r5a.pdf |title=Xperia X1 – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=8 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410172007/http://dl-developer.sonymobile.com/documentation/whitepapers/100340-wp_x1_r5a.pdf |url-status=dead }}</ref>
+| 2008–10
+| 6.1
+| 528&nbsp;MHz Qualcomm [[MSM7000|MSM7200A]]<ref>{{cite web |url=http://pdadb.net/index.php?m=specs&id=1117&c=sony_ericsson_xperia_x1__x1i__x1c_se_venus |title=Sony Ericsson Xperia X1 / X1i / X1c (SE Venus) Specs |publisher=PDAdb.net |access-date=8 March 2013 |archive-date=20 April 2013 |archive-url=https://web.archive.org/web/20130420070954/http://pdadb.net/index.php?m=specs&id=1117&c=sony_ericsson_xperia_x1__x1i__x1c_se_venus |url-status=live }}</ref>
+| 256&nbsp;MB
+| 512&nbsp;MB
+| 3 [[Wide VGA|WVGA]]
+| 146&nbsp;g<ref>{{cite web | last=Hessel | first=Daniel | last2=Källman | first2=Mattias | title=Xperia X1 – the world's first full review | website=M3 | date=2008-10-07 | url=https://www.m3.se/article/1837786/xperia-x1-the-worlds-first-full-review.html | archive-url=https://web.archive.org/web/20230529205601/https://www.m3.se/article/1837786/xperia-x1-the-worlds-first-full-review.html | archive-date=2023-05-29 | url-status=live | language=en | access-date=2025-07-10 | quote = Weight: 146 g}}</ref>
+| 1500
+| {{Yes}}
+| [[Bluetooth 2.0 + EDR|2.0 + EDR]]
+| 802.11b/g
+| Rear: 3.2&nbsp;MP<br />Front: QCIF
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia X2|Vulcan]]
+| X2a<br />X2i
+| Xperia X2<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/DW-101288-WP_X2_2.pdf |title=Xperia X2 – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=8 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410182347/http://dl-developer.sonymobile.com/documentation/whitepapers/DW-101288-WP_X2_2.pdf |url-status=dead }}</ref>
+| 2010–01
+| 6.5
+| 528&nbsp;MHz Qualcomm [[MSM7000|MSM7200A]]<ref>{{cite web |url=http://pdadb.net/index.php?m=specs&id=1932&c=sony_ericsson_xperia_x2__x2i_se_vulcan |title=Sony Ericsson Xperia X2 / X2i (SE Vulcan) Specs |publisher=PDAdb.net |access-date=8 March 2013 |archive-date=9 March 2013 |archive-url=https://web.archive.org/web/20130309230746/http://pdadb.net/index.php?m=specs&id=1932&c=sony_ericsson_xperia_x2__x2i_se_vulcan |url-status=live }}</ref>
+| 288&nbsp;MB
+| 512&nbsp;MB
+| 3.2 [[Wide VGA|WVGA]]
+| 155&nbsp;g
+| 1500
+| {{Yes}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g
+| Rear: 8&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|}
+
+===Smartphones (Android)===
+{| class="wikitable sortable" style="font-size: 85%;"
+|-
+! Code<br />name
+!Model
+! Market name
+! Platform
+! Release<br />date
+! [[Android (operating system)|Android<br />version]]
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display <br/>(inch)
+! Weight
+! Battery<br />([[ampere hour|mAh]])
+! [[Computer keyboard|Physical<br />keyboard]]
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! Camera
+! [[Telecommunications network|Network]]
+|-
+| [[Sony Ericsson Xperia X10|Rachael]]
+| X10a<br />X10i
+| Xperia X10<ref>{{cite web |url=http://www.sonymobile.com/global-en/products/phones/xperia-x10/ |title=Xperia X10 |website=Sony Mobile |publisher=Sony |access-date=8 March 2013 |archive-date=1 October 2015 |archive-url=https://web.archive.org/web/20151001205236/http://www.sonymobile.com/global-en/products/phones/xperia-x10/ |url-status=live }}</ref>
+| Es209ra
+| 2010–03<ref>{{cite web |url=https://www.engadget.com/2010/03/22/sony-ericsson-xperia-x10-finally-arrives-in-uk-t-mobile-will-de/ |title=Sony Ericsson Xperia X10 finally arrives in UK, T-Mobile will deliver it within 10 days |last=Savov |first=Vlad |date=22 March 2010 |website=[[Engadget]] |publisher=[[AOL]] |access-date=8 March 2013 |archive-date=7 December 2012 |archive-url=https://web.archive.org/web/20121207100322/http://www.engadget.com/2010/03/22/sony-ericsson-xperia-x10-finally-arrives-in-uk-t-mobile-will-de/ |url-status=live }}</ref>
+| [[Android Donut|1.6]], [[Android Eclair|2.1]], [[Android Gingerbread|2.3]]
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] QSD8250
+| {{sort|0384|384&nbsp;MB}}<ref name="GSMArena X10">{{cite web |url=http://www.gsmarena.com/sony_ericsson_xperia_x10-2964.php |title=Sony Ericsson Xperia X10 – Full phone specifications |publisher=GSMArena |access-date=8 March 2013 |archive-date=27 July 2016 |archive-url=https://web.archive.org/web/20160727123347/http://www.gsmarena.com/sony_ericsson_xperia_x10-2964.php |url-status=live }}</ref>
+| {{sort|1024|1&nbsp;GB}}
+| 4 [[FWVGA]]
+| 135&nbsp;g
+| 1500<ref name="GSMArena X10" />
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g
+| 8.1&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia X10 Mini Pro|Mimmi]]
+| U20a<br />U20i
+| Xperia X10 mini pro<ref>{{cite web |url= http://dl-developer.sonymobile.com/documentation/whitepapers/X10_minipro_WP_8.pdf |title= Xperia X10 mini pro – White Paper |website= Sony Mobile Developer World |publisher= Sony |access-date= 8 March 2013 |archive-date= 10 April 2016 |archive-url= https://web.archive.org/web/20160410182317/http://dl-developer.sonymobile.com/documentation/whitepapers/X10_minipro_WP_8.pdf |url-status= dead }}</ref>
+| Delta
+| 2010–05
+| 1.6, 2.1
+| {{sort|0600|600&nbsp;MHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] MSM7227
+| {{sort|0256|256&nbsp;MB}}<ref>{{cite web |url=http://pdadb.net/index.php?m=specs&id=2239&view=1&c=sony_ericsson_xperia_x10_mini_pro_u20a_se_mimmi |title=Sony Ericsson Xperia X10 mini pro U20a (SE Mimmi) Detailed Specs |publisher=PDAdb.net |access-date=8 March 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304052419/http://pdadb.net/index.php?m=specs&id=2239&view=1&c=sony_ericsson_xperia_x10_mini_pro_u20a_se_mimmi |url-status=live }}</ref>
+| {{sort|0256|256&nbsp;MB}}
+| 2.55 [[QVGA]]
+| 120&nbsp;g
+| 970
+| {{Yes}}
+| [[Bluetooth 2.0 + EDR|2.0 + EDR]]
+| 802.11b/g
+| 5&nbsp;MP<ref name="Engadget X10 mini/mini pro" />
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia X10 Mini|Robyn]]
+| E10a<br />E10i
+| Xperia X10 mini<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/X10_mini_WP_8.pdf |title=Xperia X10 mini – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=8 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410180859/http://dl-developer.sonymobile.com/documentation/whitepapers/X10_mini_WP_8.pdf |url-status=dead }}</ref>
+| Delta
+| 2010–05
+| 1.6, 2.1
+| {{sort|0600|600&nbsp;MHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] MSM7227
+| {{sort|0256|256&nbsp;MB}}<ref>{{cite web |url=http://pdadb.net/index.php?m=specs&id=2240&view=1&c=sony_ericsson_xperia_x10_mini_e10a_se_robyn |title=Sony Ericsson Xperia X10 mini E10a (SE Robyn) Detailed Specs |publisher=PDAdb.net |access-date=8 March 2013 |archive-date=10 June 2015 |archive-url=https://web.archive.org/web/20150610203223/http://pdadb.net/index.php?m=specs&id=2240&view=1&c=sony_ericsson_xperia_x10_mini_e10a_se_robyn |url-status=live }}</ref>
+| {{sort|0256|256&nbsp;MB}}
+| 2.55 [[QVGA]]
+| {{0}}88&nbsp;g
+| 950
+| {{No}}
+| [[Bluetooth 2.0 + EDR|2.0 + EDR]]
+| 802.11b/g
+| 5&nbsp;MP<ref name="Engadget X10 mini/mini pro">{{cite web |url=https://www.engadget.com/2010/07/08/sony-ericsson-xperia-x10-mini-mini-pro-review/ |title=Sony Ericsson Xperia X10 Mini / Mini Pro review |last=Lai |first=Richard |date=8 July 2010 |website=[[Engadget]] |publisher=[[AOL]] |access-date=8 March 2013 |archive-date=12 June 2018 |archive-url=https://web.archive.org/web/20180612224502/https://www.engadget.com/2010/07/08/sony-ericsson-xperia-x10-mini-mini-pro-review/ |url-status=live }}</ref>
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia X8|Shakira]]
+| E15a
+| Xperia X8<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/X8_WP_6.pdf |title=Xperia X8 – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=25 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410182435/http://dl-developer.sonymobile.com/documentation/whitepapers/X8_WP_6.pdf |url-status=dead }}</ref>
+| Delta
+| 2010–09
+| 1.6, 2.1
+| {{sort|0600|600&nbsp;MHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] MSM7227
+| {{sort|0168|168&nbsp;MB}}<ref>{{cite web |url=http://www.gsmarena.com/sony_ericsson_xperia_x8-3403.php |title=Sony Ericsson Xperia X8 – Full phone specifications |publisher=GSMArena |access-date=25 March 2013 |archive-date=11 January 2016 |archive-url=https://web.archive.org/web/20160111131659/http://www.gsmarena.com/sony_ericsson_xperia_x8-3403.php |url-status=live }}</ref>
+| {{sort|0128|128&nbsp;MB}}
+| 3 [[HVGA]]
+| 104&nbsp;g
+| 1200
+| {{No}}
+| [[Bluetooth 2.0 + EDR|2.0 + EDR]]
+| 802.11b/g
+| 3.2&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia arc|Anzu]]
+| LT15a<br />LT15i<br />SO-01C
+| Xperia arc<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaarc/ |title=Xperia arc – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=25 March 2013 |archive-date=14 April 2016 |archive-url=https://web.archive.org/web/20160414010932/http://developer.sonymobile.com/products/phones/specification/xperiaarc/ |url-status=dead }}</ref>
+| Mogami
+| 2011–03
+| 2.3, [[Android Ice Cream Sandwich|4.0]]
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 4.2 [[FWVGA]]
+| 117&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| 8.1&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia neo|Hallon]]
+| MT15a<br />MT15i
+| Xperia neo<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperianeo/ |title=Xperia neo – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413080551/http://developer.sonymobile.com/products/phones/specification/xperianeo/ |url-status=dead }}</ref>
+| Mogami
+| 2011–03
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 3.7 [[FWVGA]]
+| 126&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 8.1&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia Play|Zeus]]
+| R800a<br />R800at<br />R800i<br />SO-01D
+| Xperia Play<ref name="Sony Mobile Dev - Zeus">{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaplay/ |title=Xperia PLAY – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=25 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413044046/http://developer.sonymobile.com/products/phones/specification/xperiaplay/ |url-status=dead }}</ref>
+| Zeus
+| 2011–03
+| 2.3
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255<ref name="GSMArena - Zeus">{{cite web |url=http://www.gsmarena.com/sony_ericsson_xperia_play-3608.php |title=Sony Ericsson Xperia PLAY – Full phone specifications |publisher=GSMArena |access-date=25 March 2013 |archive-date=3 June 2016 |archive-url=https://web.archive.org/web/20160603064224/http://www.gsmarena.com/sony_ericsson_xperia_play-3608.php |url-status=live }}</ref>
+| {{sort|0512|512&nbsp;MB}}<ref name="GSMArena - Zeus" />
+| {{sort|0400|400&nbsp;MB}}
+| 4 [[FWVGA]]
+| 175&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 5.1&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia Play|Zeusc]]
+| R800x
+| Xperia Play<ref name="Sony Mobile Dev - Zeus" />
+| Zeus
+| 2011–05
+| 2.3
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255<ref name="GSMArena - Zeusc">{{cite web |url=http://www.gsmarena.com/sony_ericsson_xperia_play_cdma-3780.php |title=Sony Ericsson Xperia Play CDMA – Full phone specifications |publisher=GSMArena |access-date=25 March 2013 |archive-date=2 February 2016 |archive-url=https://web.archive.org/web/20160202061212/http://www.gsmarena.com/sony_ericsson_xperia_play_cdma-3780.php |url-status=live }}</ref>
+| {{sort|0512|512&nbsp;MB}}<ref name="GSMArena - Zeusc" />
+| {{sort|0400|400&nbsp;MB}}
+| 4 [[FWVGA]]
+| 175&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 5.1&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[CDMA]], [[Evolution-Data Optimized|EV-DO]]
+|-
+| [[Sony Ericsson Xperia acro|Akane]]
+| SO-02C
+| Xperia acro<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/IS11S_WP_1.pdf |title=Xperia acro IS11S – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410190044/http://dl-developer.sonymobile.com/documentation/whitepapers/IS11S_WP_1.pdf |url-status=dead }}</ref>
+| Mogami
+| 2011–06<ref>{{cite web |url=http://www.kddi.com/corporate/news_release/2011/0622a/ |title=〈お知らせ〉 「INFOBAR A01」「Xperia™ acro IS11S」「AQUOS PHONE IS11SH」「AQUOS PHONE IS12SH」「CA007」の販売開始について |date=22 June 2011 |website=[[KDDI Mobile]] |publisher=[[KDDI]] |access-date=29 March 2013 |language=ja |archive-date=22 September 2013 |archive-url=https://web.archive.org/web/20130922213612/http://www.kddi.com/corporate/news_release/2011/0622a/ |url-status=live }}</ref>
+| 2.3
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8655
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 4.2 [[FWVGA]]
+| 135&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| 8.1&nbsp;MP
+| [[CDMA]], [[GSM]], [[Evolution-Data Optimized|EV-DO]]
+|-
+| [[Sony Ericsson Xperia acro S|Azusa]]
+| IS11S
+| Xperia acro<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/SO-02C_WP_1.pdf |title=Xperia acro SO-02C – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410180548/http://dl-developer.sonymobile.com/documentation/whitepapers/SO-02C_WP_1.pdf |url-status=dead }}</ref>
+| Mogami
+| 2011–06
+| 2.3
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 4.2 [[FWVGA]]
+| 135&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| 8.1&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia mini|Mango]]
+| SK17a
+| Xperia mini pro<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/minipro_WP_2.pdf |title=Xperia mini pro – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410182342/http://dl-developer.sonymobile.com/documentation/whitepapers/minipro_WP_2.pdf |url-status=dead }}</ref>
+| Mogami
+| 2011–08
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 3 [[HVGA]]
+| 136&nbsp;g
+| 1200
+| {{Yes}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP<ref>{{cite web |url=http://www.gsmarena.com/sony_ericsson_xperia_mini_pro-3713.php |title=Sony Ericsson Xperia mini pro – Full phone specifications |publisher=GSMArena |access-date=29 March 2013 |archive-date=27 July 2016 |archive-url=https://web.archive.org/web/20160727081047/http://www.gsmarena.com/sony_ericsson_xperia_mini_pro-3713.php |url-status=live }}</ref>
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Live with Walkman|Coconut]]
+| WT19i
+| Live with Walkman<ref>{{cite web | url=http://developer.sonymobile.com/products/phones/specification/livewithwalkman/ | title=Live with Walkman | website=Sony Mobile Developer World | publisher=Sony | access-date=20 May 2014 | archive-date=20 May 2014 | archive-url=https://web.archive.org/web/20140520221509/http://developer.sonymobile.com/products/phones/specification/livewithwalkman/ | url-status=dead }}</ref>
+| Mogami
+| 2011–08
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|0400|400&nbsp;MB}}
+| 3.2 [[HVGA]]
+| {{0}}115&nbsp;g
+| 1200
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP<ref>{{cite web | url=http://www.gsmarena.com/sony_ericsson_live_with_walkman-4111.php | title=Live with Walkman | access-date=20 May 2014 | archive-date=12 June 2018 | archive-url=https://web.archive.org/web/20180612162332/http://www.gsmarena.com/sony_ericsson_live_with_walkman-4111.php | url-status=live }}</ref>
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia mini|Smultron]]
+| ST15a<br />ST15i
+| Xperia mini<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiamini/ |title=Xperia mini – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413014605/http://developer.sonymobile.com/products/phones/specification/xperiamini/ |url-status=dead }}</ref>
+| Mogami
+| 2011–08
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 3 [[HVGA]]
+| {{0}}99&nbsp;g
+| 1200
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| 5&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia ray|Urushi]]
+| ST18a<br />ST18i<br />SO-03C
+| Xperia ray<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaray/ |title=Xperia ray – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=4 February 2016 |archive-url=https://web.archive.org/web/20160204172453/http://developer.sonymobile.com/products/phones/specification/xperiaray/ |url-status=dead }}</ref>
+| Mogami
+| 2011–08
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 3.3 [[FWVGA]]
+| 100&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 8.1&nbsp;MP<br />Front: 0.3&nbsp;MP<ref>{{cite web |url=http://pdadb.net/index.php?m=specs&id=2963&view=1&c=sony_ericsson_xperia_ray_st18__st18i_se_urushi |title=Sony Ericsson Xperia ray ST18 / ST18i (SE Urushi) Detailed Specs |publisher=PDAdb.net |access-date=29 March 2013 |archive-date=10 June 2015 |archive-url=https://web.archive.org/web/20150610220339/http://pdadb.net/index.php?m=specs&id=2963&view=1&c=sony_ericsson_xperia_ray_st18__st18i_se_urushi |url-status=live }}</ref>
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia arc S|Ayame]]
+| LT18a<br />LT18i
+| Xperia arc S<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaarcs/ |title=Xperia arc S – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413002913/http://developer.sonymobile.com/products/phones/specification/xperiaarcs/ |url-status=live }}</ref>
+| Mogami
+| 2011-Q3
+| 2.3, 4.0
+| {{sort|1400|1.4&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 4.2 [[FWVGA]]
+| 117&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| 8.1&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia neo V|Haida]]
+| MT11a<br />MT11i
+| Xperia neo V<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperianeov/ |title=Xperia neo V – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=21 November 2015 |archive-url=https://web.archive.org/web/20151121124119/http://developer.sonymobile.com/products/phones/specification/xperianeov/ |url-status=dead }}</ref>
+| Mogami
+| 2011-Q3
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 3.7 [[FWVGA]]
+| 126&nbsp;g
+| 1500
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia active|Satsuma]]
+| ST17a<br />ST17i
+| Xperia active<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaactive/ |title=Xperia active – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=12 April 2016 |archive-url=https://web.archive.org/web/20160412150813/http://developer.sonymobile.com/products/phones/specification/xperiaactive/ |url-status=dead }}</ref>
+| Mogami
+| 2011-Q3
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 3 [[HVGA]]
+| 110.8&nbsp;g
+| 1200
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| 5&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+| [[Sony Ericsson Xperia pro|Iyokan]]
+| MK16a<br />MK16i
+| Xperia pro<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiapro/ |title=Xperia pro – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=9 December 2015 |archive-url=https://web.archive.org/web/20151209035458/http://developer.sonymobile.com/products/phones/specification/xperiapro/ |url-status=dead }}</ref>
+| Mogami
+| 2011–10
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|0512|512&nbsp;MB}}
+| {{sort|1024|1&nbsp;GB}}
+| 3.7 [[FWVGA]]
+| 142&nbsp;g
+| 1500
+| {{Yes}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| Rear: 8.1&nbsp;MP<br />Front: 0.3&nbsp;MP<ref>{{cite web |url=http://www.gsmarena.com/sony_ericsson_xperia_pro-3779.php |title=Sony Ericsson Xperia pro – Full phone specifications |publisher=GSMArena |access-date=29 March 2013 |archive-date=4 February 2016 |archive-url=https://web.archive.org/web/20160204191420/http://www.gsmarena.com/sony_ericsson_xperia_pro-3779.php |url-status=live }}</ref>
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|}
+
+===Feature phones===
+{| class="wikitable sortable" style="font-size: 85%;"
+|-
+! Code<br />name
+! Market name
+! Release<br />date
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display <br/>(inch)
+! Weight
+! Battery<br />([[ampere hour|mAh]])
+! [[Computer keyboard|Physical<br />keyboard]]
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! Camera
+! [[Telecommunications network|Network]]
+|-
+| [[Sony Ericsson Xperia X5 Pureness|Kiki]]
+| Xperia X5 Pureness<ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/X5_WP_1.pdf |title=Xperia X5 Pureness – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=29 March 2013 |archive-date=15 March 2017 |archive-url=https://web.archive.org/web/20170315193053/http://dl-developer.sonymobile.com/documentation/whitepapers/X5_WP_1.pdf |url-status=dead }}</ref><ref>{{cite web |url=http://www.gsmarena.com/sony_ericsson_xperia_pureness-3015.php |title=Sony Ericsson Xperia Pureness – Full phone specifications |publisher=GSMArena |access-date=29 March 2013 |archive-date=29 March 2013 |archive-url=https://web.archive.org/web/20130329055254/http://www.gsmarena.com/sony_ericsson_xperia_pureness-3015.php |url-status=live }}</ref>
+| 2009–11
+| {{N/A}}
+| {{N/A}}
+| 2&nbsp;GB
+| 1.8 [[QVGA]]
+| 70&nbsp;g
+| {{N/A}}
+| {{No}}
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| {{No}}
+| {{No}}
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|}
+
+==Sony Xperia smartphones==
+{{Cleanup list|section=1|date=September 2023}}
+{| class="wikitable sortable" style="font-size:85%;"
+|-
+! Model
+! Release date
+! Market name
+! [[Android (operating system)|Android version]]
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display
+! Weight
+! Battery ([[ampere hour|mAh]])
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! [[Near field communication|NFC]]
+! Camera
+! [[Telecommunications network|Network]]
+|-
+|LT26a<br>LT26i<br>SO-02D
+| 2012–02<ref>{{cite web |url=http://blogs.sonymobile.com/press_release/the-sony-smartphone-xperia-s-arrives-in-stores/ |title=The Sony smartphone Xperia S arrives in stores |date=29 February 2012 |website=Sony Mobile |publisher=Sony |access-date=27 March 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304083300/http://blogs.sonymobile.com/press_release/the-sony-smartphone-xperia-s-arrives-in-stores/ |url-status=dead }}</ref>
+| Xperia S/NX/arc HD<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperias/ |title=Xperia S – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=23 February 2013 |archive-date=31 January 2016 |archive-url=https://web.archive.org/web/20160131162400/http://developer.sonymobile.com/products/phones/specification/xperias/ |url-status=dead }}</ref>
+| 2.3, 4.0, [[Android Jelly Bean|4.1]]<ref name="Android Police S, SL, acro S 4.1">{{cite web |url=http://www.androidpolice.com/2013/08/26/bug-squashing-android-4-1-update-rolling-out-to-xperia-s-xperia-sl-and-xperia-acro-s/ |title=Bug-Squashing Android 4.1 Update Rolling Out To Xperia S, Xperia SL, And Xperia Acro S |last=Whitwam |first=Ryan |date=26 August 2013 |website=Android Police |publisher=Illogical Robot LLC |access-date=28 August 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413161457/http://www.androidpolice.com/2013/08/26/bug-squashing-android-4-1-update-rolling-out-to-xperia-s-xperia-sl-and-xperia-acro-s/ |url-status=live }}</ref>
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S3|Snapdragon S3]] MSM8260, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|32768|32&nbsp;GB}}
+| 4.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 144&nbsp;g
+| 1750
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{Yes}}
+| Rear: 12.1&nbsp;MP<br />Front: 1.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|LT28at<br>LT28i<br>LT28h
+| 2012–03
+| Xperia ion<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaionlt28i/ |title=Xperia ion LTE – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=23 February 2013 |archive-date=9 December 2015 |archive-url=https://web.archive.org/web/20151209035324/http://developer.sonymobile.com/products/phones/specification/xperiaionlt28i/ |url-status=dead }}</ref><ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaionlt28h/ |title=Xperia ion HSPA – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=26 March 2013 |archive-date=9 December 2015 |archive-url=https://web.archive.org/web/20151209035319/http://developer.sonymobile.com/products/phones/specification/xperiaionlt28h/ |url-status=live }}</ref>
+| 2.3, 4.0, 4.1
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S3|Snapdragon S3]] APQ8060, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 4.55 [[Graphics display resolution#HD (1280x720)|HD]]
+| 144&nbsp;g
+| 1900
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{Yes}}
+| Rear: 12&nbsp;MP<br />Front: 1.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]{{efn|The LT28i variant of the Xperia ion is LTE capable, while the LT28h variant is not LTE capable.}}
+|-
+|IS12S
+| 2012–03<ref name="Engadget acro HD" />
+| Xperia acro HD<ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-acro-hd-soi12-white-paper/ |title=Sony Xperia acro HD SOI12 white paper |date=22 May 2012 |website=Sony Mobile Developer World |publisher=Sony |access-date=27 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413154749/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-acro-hd-soi12-white-paper/ |url-status=dead }}</ref>
+| 2.3, 4.0
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S3|Snapdragon S3]] MSM8660, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|11264|11&nbsp;GB}}
+| 4.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 149&nbsp;g
+| 1900
+| [[Bluetooth#Bluetooth v2.1 + HS|2.1]]
+| 802.11b/g/n
+| {{No}}
+| Rear: 12.1&nbsp;MP<br />Front: 1.3&nbsp;MP
+| [[Code division multiple access|CDMA]], [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|[[Sony Xperia acro HD SO-03D|SO-03D]]<br>LT26w
+| 2012–03 (HD)<ref name="Engadget acro HD">{{cite web |url=https://www.engadget.com/2012/03/13/sony-launches-xperia-acro-in-japan-march-15/ |title=Sony Xperia Acro HD launches March 15 in Japan |last=Smith |first=Mat |date=13 March 2013 |website=[[Engadget]] |publisher=[[AOL]] |access-date=27 March 2013 |archive-date=5 April 2013 |archive-url=https://web.archive.org/web/20130405184418/http://www.engadget.com/2012/03/13/sony-launches-xperia-acro-in-japan-march-15/ |url-status=live }}</ref><br />2012–08 (S)<ref>{{cite web |url=http://www.gsmarena.com/sony_xperia_acro_s-4781.php |title=Sony Ericsson Xperia acro S – Full phone specifications |publisher=GSMArena |access-date=18 March 2013 |archive-date=20 January 2016 |archive-url=https://web.archive.org/web/20160120161125/http://www.gsmarena.com/sony_xperia_acro_s-4781.php |url-status=live }}</ref>
+| Xperia acro HD<ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-acro-hd-so-03d-white-paper/ |title=Sony Xperia acro HD SO-03D white paper |date=22 May 2012 |website=Sony Mobile Developer World |publisher=Sony |access-date=27 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413125118/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-acro-hd-so-03d-white-paper/ |url-status=dead }}</ref><br />Xperia acro S<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaacros/ |title=Xperia arco S – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=23 February 2013 |archive-date=26 May 2016 |archive-url=https://web.archive.org/web/20160526235151/http://developer.sonymobile.com/products/phones/specification/xperiaacros/ |url-status=dead }}</ref>
+| 2.3, 4.0, 4.1<ref name="Android Police S, SL, acro S 4.1" />
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S3|Snapdragon S3]] MSM8260, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|11264|11&nbsp;GB}} (HD)<br />16&nbsp;GB (S)
+| 4.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 149&nbsp;g (HD)<br />147&nbsp;g (S)
+| 1910
+| [[Bluetooth#Bluetooth v2.1 + HS|2.1]] (HD)<br />[[Bluetooth 3.0|3.0]] (S)
+| 802.11b/g/n
+| {{Yes}}
+| Rear: 12.1&nbsp;MP<br />Front: 1.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|MT27i
+| 2012–03
+| Xperia sola<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiasola/ |title=Xperia sola – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=24 February 2013 |archive-date=22 December 2015 |archive-url=https://web.archive.org/web/20151222191142/http://developer.sonymobile.com/products/phones/specification/xperiasola/ |url-status=dead }}</ref>
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} ST-Ericsson [[NovaThor]] U8500, dual-core
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|08192|8&nbsp;GB}}
+| 3.7 [[FWVGA]]
+| 107&nbsp;g
+| 1320
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{Yes}}
+| 5&nbsp;MP
+| [[GSM]], [[W-CDMA]]
+|-
+|MT25i
+| 2012–03
+| [[Sony Xperia neo L|Xperia neo L]]<ref>{{cite web |url=http://www.sonymobile.com/global-en/products/phones/xperia-neo-l/ |title=Xperia™ neo L |website=Sony Mobile |access-date=21 October 2015 |url-status=dead |archive-url=https://web.archive.org/web/20150924104223/http://www.sonymobile.com/global-en/products/phones/xperia-neo-l/ |archive-date=24 September 2015  }}</ref>
+| 4.0
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S2|Snapdragon S2]] MSM8255
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|01024|1&nbsp;GB}}
+| 4 [[FWVGA]]
+| 131.5&nbsp;g
+| 1500
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{No}}
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+|LT22i
+| 2012–04
+| Xperia P<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiap/ |title=Xperia P – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=24 February 2013 |archive-date=24 November 2015 |archive-url=https://web.archive.org/web/20151124024058/http://developer.sonymobile.com/products/phones/specification/xperiap/ |url-status=dead }}</ref>
+| 2.3, 4.0, 4.1
+| {{sort|1000|1&nbsp;GHz}} ST-Ericsson [[NovaThor]] U8500, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 4 [[Graphics display resolution#qHD .28960.C3.97540.29|qHD]]
+| 126&nbsp;g
+| 1305
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{Yes}}
+| Rear: 8&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|ST25a<br>ST25i
+| 2012–05
+| Xperia U<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiau/ |title=Xperia U – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=24 February 2013 |archive-date=5 January 2016 |archive-url=https://web.archive.org/web/20160105123148/http://developer.sonymobile.com/products/phones/specification/xperiau/ |url-status=dead }}</ref>
+| 2.3, 4.0
+| {{sort|1000|1&nbsp;GHz}} ST-Ericsson [[NovaThor]] U8500, dual-core
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|04096|4&nbsp;GB}}
+| 3.5 [[FWVGA]]
+| 110&nbsp;g
+| 1320
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{No}}
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP<ref>{{cite web |url=http://www.gsmarena.com/sony_xperia_u-4437.php |title=Sony Xperia U – Full phone specifications |publisher=GSMArena |access-date=24 February 2013 |archive-date=29 January 2016 |archive-url=https://web.archive.org/web/20160129104758/http://www.gsmarena.com/sony_xperia_u-4437.php |url-status=live }}</ref>
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|ST27a<br>ST27i
+| 2012–07<ref>{{cite web |url=http://www.gsmarena.com/sony_xperia_go-4782.php |title=Sony Ericsson Xperia go – Full phone specifications |publisher=GSMArena |access-date=18 March 2013 |archive-date=17 January 2016 |archive-url=https://web.archive.org/web/20160117054451/http://www.gsmarena.com/sony_xperia_go-4782.php |url-status=live }}</ref>
+| Xperia advance/go<ref>{{cite web |url=http://www.sonymobile.com/global-en/products/phones/xperia-go/ |title=Sony Xperia Go |website=Sony Mobile |access-date=21 October 2015 |archive-date=21 October 2015 |archive-url=https://web.archive.org/web/20151021094052/http://www.sonymobile.com/global-en/products/phones/xperia-go/ |url-status=live }}</ref>
+| 2.3, 4.0, 4.1
+| {{sort|1000|1&nbsp;GHz}} ST-Ericsson [[NovaThor]] U8500, dual-core
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|08192|8&nbsp;GB}}
+| 3.5 [[HVGA]]
+| 110&nbsp;g
+| 1305
+| [[Bluetooth 3.0|3.0]]
+| 802.11b/g/n
+| {{No}}
+| 5&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|MT28i<br>SO-05D
+| 2012–08
+| Xperia SX<ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-sx-white-paper/ |title=Sony Xperia SX white paper |date=23 November 2012 |website=Sony Mobile Developer World |publisher=Sony |access-date=6 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413094019/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-sx-white-paper/ |url-status=dead }}</ref>
+| 4.0
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Plus]] MSM8960, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|04096|4&nbsp;GB}}
+| 3.7 [[540p|qHD]]
+| 95&nbsp;g
+| 1500
+| [[Bluetooth 3.0|3.1]]
+| 802.11b/g/n, dual-band
+| {{No}}
+| Rear: 8.1&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[W-CDMA]], [[LTE (telecommunication)|LTE]]
+|-
+|ST21a<br>ST21a2<br>ST21i<br>ST21i2
+| 2012–08
+| Xperia tipo<ref>{{cite web|url=http://www.sonymobile.com/global-en/products/phones/xperia-tipo/|title=Sony Xperia tipo|website=Sony Mobile|access-date=21 October 2015|archive-date=23 October 2015|archive-url=https://web.archive.org/web/20151023070257/http://www.sonymobile.com/global-en/products/phones/xperia-tipo/|url-status=live}}</ref><br />Xperia tipo dual<ref>{{cite web|url=http://www.sonymobile.com/global-en/products/phones/xperia-tipo-dual/|title=Sony Xperia tipo dual|website=Sony Mobile|access-date=21 October 2013|url-status=dead|archive-url=https://web.archive.org/web/20131026220851/http://www.sonymobile.com/global-en/products/phones/xperia-tipo-dual/|archive-date=26 October 2013}}</ref>
+| 4.0
+| {{sort|0800|800&nbsp;MHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] MSM7225A
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|02970|2.9&nbsp;GB}}
+| 3.2 [[HVGA]]
+| 99.4&nbsp;g
+| 1500
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{No}}
+| 3.2&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]{{efn|name="dual"}}
+|-
+|LT29i<br>SO-04D
+| 2012–09
+| Xperia TX<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiatx/ |title=Xperia TX – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=27 February 2013 |archive-date=10 July 2015 |archive-url=https://web.archive.org/web/20150710222442/http://developer.sonymobile.com/products/phones/specification/xperiatx/ |url-status=dead }}</ref><br />Xperia GX
+| 4.0, 4.1, 4.3
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Plus]] MSM8260A, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 4.55 [[Graphics display resolution#HD (1280x720)|HD]]
+| 127&nbsp;g
+| 1750 (BA900)
+| [[Bluetooth 3.0|3.1]]
+| 802.11b/g/n, dual-band
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 1.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|ST23a<br>ST23i
+| 2012–09
+| Xperia miro<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiamiro/ |title=Xperia miro – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=24 February 2013 |archive-date=3 February 2016 |archive-url=https://web.archive.org/web/20160203161548/http://developer.sonymobile.com/products/phones/specification/xperiamiro/ |url-status=dead }}</ref>
+| 4.0
+| {{sort|0800|800&nbsp;MHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] MSM7225A
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|04096|4&nbsp;GB}}
+| 3.5 [[HVGA]]
+| 110&nbsp;g
+| 1500
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{No}}
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+|LT30a<br>LT30at<br>LT30p
+| 2012–09
+| Xperia T<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiat/ |title=Xperia T – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=27 February 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413093440/http://developer.sonymobile.com/products/phones/specification/xperiat/ |url-status=dead }}</ref><ref>{{cite web |url=http://dl-developer.sonymobile.com/documentation/whitepapers/Xperia_T_LTE_WP_3.pdf |title=Xperia T LTE – White Paper |website=Sony Mobile Developer World |publisher=Sony |access-date=26 March 2013 |archive-date=10 April 2016 |archive-url=https://web.archive.org/web/20160410182044/http://dl-developer.sonymobile.com/documentation/whitepapers/Xperia_T_LTE_WP_3.pdf |url-status=dead }}</ref><br />Xperia TL<ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-tl-white-paper/ |title=Sony Xperia TL white paper |date=14 March 2012 |website=Sony Mobile Developer World |publisher=Sony |access-date=26 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413114227/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-tl-white-paper/ |url-status=dead }}</ref>
+| 4.0, 4.1, 4.3
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Plus]] dual-core, MSM8260A&nbsp;(non-LTE) or MSM8960&nbsp;(LTE){{efn|name="Mint"}}
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 4.55 [[Graphics display resolution#HD (1280x720)|HD]]
+| 139&nbsp;g (non-LTE){{efn|name="Mint"}}<br />148&nbsp;g (LTE)
+| 1850
+| [[Bluetooth 3.0|3.1]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 1.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]] (Non-LTE){{efn|name="Mint"}}<br />[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]] (LTE)
+|-
+|LT26ii
+| 2012–09<ref>{{cite web |url=http://www.phonearena.com/phones/Sony-Xperia-SL_id7426 |title=Sony Xperia SL specs |publisher=PhoneArena |access-date=27 March 2013 |archive-date=11 June 2016 |archive-url=https://web.archive.org/web/20160611165510/http://www.phonearena.com/phones/Sony-Xperia-SL_id7426 |url-status=live }}</ref>
+| [[Sony Xperia SL|Xperia SL]]<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiasl/ |title=Xperia SL – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=23 February 2013 |archive-date=14 April 2016 |archive-url=https://web.archive.org/web/20160414004049/http://developer.sonymobile.com/products/phones/specification/xperiasl/ |url-status=dead }}</ref>
+| 2.3, 4.0, 4.1<ref name="Android Police S, SL, acro S 4.1" />
+| {{sort|1700|1.7&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S3|Snapdragon S3]] MSM8260, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|32768|32&nbsp;GB}}
+| 4.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 144&nbsp;g
+| 1750
+| [[Bluetooth 3.0|3.0]]
+| 802.11b/g/n
+| {{Yes}}
+| Rear: 12.1&nbsp;MP<br />Front: 1.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|ST26a<br>ST26i
+| 2012–10
+| Xperia J<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaj/ |title=Xperia J – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=24 February 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413070523/http://developer.sonymobile.com/products/phones/specification/xperiaj/ |url-status=dead }}</ref>
+| 4.0, 4.1
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] MSM7227A
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|04096|4&nbsp;GB}}
+| 4 [[FWVGA]]
+| 124&nbsp;g
+| 1750 (BA900)
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{No}}
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]
+|-
+|LT25a<br>LT25i<br>LT25c<br>SO-01E<br>SOL21
+| 2012–12
+| Xperia V<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiav/ |title=Xperia V – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=27 February 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413193731/http://developer.sonymobile.com/products/phones/specification/xperiav/ |url-status=dead }}</ref><br />Xperia AX<ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-ax-white-paper/ |title=Sony Xperia AX white paper |date=27 November 2012 |website=Sony Mobile Developer World |publisher=Sony |access-date=27 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413125028/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-ax-white-paper/ |url-status=dead }}</ref><br />Xperia VL<ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-vl-white-paper/ |title=Sony Xperia VL white paper |date=27 November 2012 |website=Sony Mobile Developer World |publisher=Sony |access-date=27 March 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413141114/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-vl-white-paper/ |url-status=dead }}</ref><br />Xperia VC
+| 4.0, 4.1, 4.2, 4.3
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Plus]] MSM8960, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|08192|8&nbsp;GB}} (V)<br />16&nbsp;GB (AX/VL)
+| 4.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 120&nbsp;g
+| 1750
+| [[Bluetooth 4|4.0]]
+| 802.11b/g/n, dual-band
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]] (V)<br />[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]] (AX)<br />[[Code division multiple access|CDMA]], [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]] (VL)<br />[[GSM]], [[Evolved HSPA|HSPA+]] (VC)
+|-
+|L36h/C6602<br>L36i/C6603<br>L36a/C6606<br>C6616<br>SO-02E
+| 2013–02<ref>{{cite web |url=http://www.androidauthority.com/sony-xperia-z-slated-february-9-release-japan-151446/ |title=Sony Xperia Z slated for February 9 release in Japan |last=Hughes |first=Conan |date=28 January 2013 |publisher=Android Authority |access-date=18 March 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304051038/http://www.androidauthority.com/sony-xperia-z-slated-february-9-release-japan-151446/ |url-status=dead }}</ref>
+| Xperia Z<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaz/ |title=Xperia Z – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=27 February 2013 |archive-date=31 January 2016 |archive-url=https://web.archive.org/web/20160131155351/http://developer.sonymobile.com/products/phones/specification/xperiaz/ |url-status=dead }}</ref>
+| 4.1, 4.2,<ref>{{cite web |url=http://www.androidcentral.com/sony-xperia-z-android-422-update-rolling-out-now |title=Sony Xperia Z Android 4.2.2 update rolling out now |last=Martonik |first=Andrew |date=24 June 2013 |website=Android Central |publisher=Mobile Nations |access-date=5 July 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304112931/http://www.androidcentral.com/sony-xperia-z-android-422-update-rolling-out-now |url-status=live }}</ref> 4.3,<ref name="4.3 Z, ZL, ZR, TabZ">{{cite web |url=http://androidandme.com/2013/12/news/sony-rolling-android-4-3-updates-out-to-xperia-z-zl-zr-and-tablet-z/ |title=Sony rolling Android 4.3 updates out to Xperia Z, ZL, ZR and Tablet Z |last=Wagner |first=Alex |date=23 December 2013 |website=Android and Me |publisher=PhoneDog Media, LLC |access-date=15 January 2014 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304084250/http://androidandme.com/2013/12/news/sony-rolling-android-4-3-updates-out-to-xperia-z-zl-zr-and-tablet-z/ |url-status=live }}</ref> [[Android KitKat|4.4]], [[Android Lollipop|5.0]], 5.1
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Pro]] APQ8064, quad-core
+| {{sort|02048|2&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 5 [[1080×1920|FHD]]
+| 146&nbsp;g
+| 2330
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 13.1&nbsp;MP<br />Front: 2.2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]{{efn|The C6603 variant of the Xperia Z is LTE capable, while the C6602 variant is not LTE capable.}}
+|-
+|C1504<br>C1505<br>C1604<br>C1605
+| 2013–03<ref>{{cite web |url=http://gadgets.ndtv.com/mobiles/news/sony-xperia-e-and-xperia-e-dual-up-for-pre-order-342050 |title=Sony Xperia E and Xperia E dual up for pre-order |last=Chawla |first=Surbhi |date=13 March 2013 |website=NDTV Gadgets |publisher=[[NDTV]] |access-date=23 March 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304052835/http://gadgets.ndtv.com/mobiles/news/sony-xperia-e-and-xperia-e-dual-up-for-pre-order-342050 |url-status=live }}</ref>
+| Xperia E<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiae/ |title=Xperia E – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=27 February 2013 |archive-date=26 May 2016 |archive-url=https://web.archive.org/web/20160526235209/http://developer.sonymobile.com/products/phones/specification/xperiae/ |url-status=dead }}</ref><br />Xperia E dual<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaedual/ |title=Xperia E dual – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=26 March 2013 |archive-date=5 January 2016 |archive-url=https://web.archive.org/web/20160105202640/http://developer.sonymobile.com/products/phones/specification/xperiaedual/ |url-status=dead }}</ref>
+| 4.0, 4.1
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S1|Snapdragon S1]] MSM7227A
+| {{sort|00512|512&nbsp;MB}}
+| {{sort|04096|4&nbsp;GB}}
+| 3.5 [[HVGA]]
+| 115.7&nbsp;g
+| 1530
+| [[Bluetooth 2.1 + EDR|2.1 + EDR]]
+| 802.11b/g/n
+| {{No}}
+| 3.2&nbsp;MP
+| [[GSM]], [[High Speed Packet Access|HSPA]]{{efn|name="dual"}}
+|-
+|C5306<br>M35h/C5302<br>M35t-CS<br>M35t-SG/M35ts<br>M35c
+| 2013–04<ref name="GSMArena SP & L Release">{{cite web |url=http://www.gsmarena.com/sony_xperia_sp_and_xperia_l_go_on_preorder_across_europe-news-5868.php |title=Sony Xperia SP and Xperia L go on pre-order across Europe |date=17 April 2013 |publisher=GSMArena |access-date=13 May 2013 |archive-date=3 September 2014 |archive-url=https://web.archive.org/web/20140903030029/http://www.gsmarena.com/sony_xperia_sp_and_xperia_l_go_on_preorder_across_europe-news-5868.php |url-status=live }}</ref>
+| [[Xperia SP]]<ref name="Verge SP & L">{{cite web |url=https://www.theverge.com/2013/3/18/4118242/sony-xperia-sp-xperia-l-android-smartphone-video-pictures |title=Sony unveils mid-range Xperia SP and L, due in Europe and Asia this spring |last=Souppouris |first=Aaron |date=18 March 2013 |website=[[The Verge]] |access-date=18 March 2013 |archive-date=19 March 2013 |archive-url=https://web.archive.org/web/20130319154036/http://www.theverge.com/2013/3/18/4118242/sony-xperia-sp-xperia-l-android-smartphone-video-pictures |url-status=live }}</ref><ref name="PR Newswire SP & L">{{cite press release |url=http://www.prnewswire.com/news-releases/sony-mobile-adds-two-new-xperia-smartphones-to-its-spring-line-up-bringing-best-of-sony-experiences-to-a-broader-device-range-198747141.html |title=Sony Mobile Adds Two New Xperia Smartphones to its Spring Line up, Bringing Best of Sony Experiences to a Broader Device Range |date=18 March 2013 |agency=[[PR Newswire]] |access-date=18 March 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304000602/http://www.prnewswire.com/news-releases/sony-mobile-adds-two-new-xperia-smartphones-to-its-spring-line-up-bringing-best-of-sony-experiences-to-a-broader-device-range-198747141.html |url-status=live }}</ref><ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiasp/ |title=Xperia SP – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=21 March 2013 |archive-date=31 January 2016 |archive-url=https://web.archive.org/web/20160131013324/http://developer.sonymobile.com/products/phones/specification/xperiasp/ |url-status=dead }}</ref>
+| 4.1, 4.3<ref>{{cite web|url = http://www.phonearena.com/news/Android-4.3-Jelly-Bean-update-starts-rolling-out-for-the-Sony-Xperia-SP_id52494|title = Android 4.3 Jelly Bean update starts rolling out for the Sony Xperia SP|date = 11 February 2014|access-date = 28 June 2014|website = PhoneArena|publisher = Meet Gadget|last = K|first = Peter|archive-date = 9 March 2014|archive-url = https://web.archive.org/web/20140309114443/http://www.phonearena.com/news/Android-4.3-Jelly-Bean-update-starts-rolling-out-for-the-Sony-Xperia-SP_id52494|url-status = live}}</ref>
+| {{sort|1700|1.7&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Pro]] MSM8960T, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|08192|8&nbsp;GB}}
+| 4.6 [[Graphics display resolution#HD (1280x720)|HD]]
+| 155&nbsp;g
+| 2370
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 8&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]{{efn|The C5303 & C5306 variants of the Xperia SP are LTE capable, while the C5302 variant is not LTE capable.}}
+|-
+|L35i/C6503<br>L35a/C6506<br>L35h/C6502
+| 2013–04<ref>{{cite web |url=http://gadgets.ndtv.com/mobiles/news/sony-xperia-zl-to-start-retailing-in-germany-from-april-for-600-euros-report-330734 |title=Sony Xperia ZL to start retailing in Germany from April for 600 Euros: Report |last=Chawla |first=Surbhi |date=14 February 2013 |website=NDTV Gadgets |publisher=[[NDTV]] |access-date=23 March 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304035906/http://gadgets.ndtv.com/mobiles/news/sony-xperia-zl-to-start-retailing-in-germany-from-april-for-600-euros-report-330734 |url-status=live }}</ref><ref>{{cite web |url=http://mobilesyrup.com/2013/03/20/confirmed-sony-xperia-zl-launching-in-canada-on-april-2nd |title=Confirmed: Sony Xperia ZL launching in Canada on April 2nd |last=Hardy |first=Ian |date=20 March 2013 |publisher=MobileSyrup |access-date=23 March 2013 |archive-date=27 May 2016 |archive-url=https://web.archive.org/web/20160527002444/http://mobilesyrup.com/2013/03/20/confirmed-sony-xperia-zl-launching-in-canada-on-april-2nd/ |url-status=live }}</ref>
+| Xperia ZL<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiazl/ |title=Xperia ZL – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=27 February 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413015823/http://developer.sonymobile.com/products/phones/specification/xperiazl/ |url-status=live }}</ref><br />Xperia ZQ
+| 4.1, 4.2,<ref>{{cite web |url=http://www.androidcentral.com/sony-xperia-zl-c6506-android-422-update-now-available |title=Sony Xperia ZL (C6506) Android 4.2.2 update now available |last=Martonik |first=Andrew |date=20 June 2013 |website=Android Central |publisher=Mobile Nations |access-date=5 July 2013 |archive-date=11 March 2016 |archive-url=https://web.archive.org/web/20160311225147/http://www.androidcentral.com/sony-xperia-zl-c6506-android-422-update-now-available |url-status=dead }}</ref> 4.3,<ref name="4.3 Z, ZL, ZR, TabZ" /> 4.4, 5.0, 5.1<ref>{{cite web |url=https://support.sonymobile.com/global-en/xperiazl/software/ |title=Sony Xperia™ support (English) |access-date=2 February 2016 |archive-date=3 May 2021 |archive-url=https://web.archive.org/web/20210503151606/https://support.sonymobile.com/global-en/xperiazl/software/ |url-status=live }}</ref>
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Pro]] APQ8064, quad-core
+| {{sort|02048|2&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 5 [[1080×1920|FHD]]
+| 151&nbsp;g
+| 2370
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]{{efn|The C6503 & C6506 variants of the Xperia ZL are LTE capable, while the C6502 variant is not LTE capable.}}
+|-
+|M36h/C5502<br>M36i/C5503<br>SO-04E
+| 2013–05
+| Xperia ZR<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiazr/ |title=Xperia ZR – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=13 May 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413032442/http://developer.sonymobile.com/products/phones/specification/xperiazr/ |url-status=dead }}</ref><ref>{{cite web |url=https://www.theverge.com/2013/5/13/4325886/sony-xperia-zr-waterproof-android-phone |title=Sony shrinks the Xperia Z to 4.6 inches with new Xperia ZR |last=Brian |first=Matt |date=13 May 2013 |website=[[The Verge]] |access-date=13 May 2013 |archive-date=7 June 2013 |archive-url=https://web.archive.org/web/20130607044527/http://www.theverge.com/2013/5/13/4325886/sony-xperia-zr-waterproof-android-phone |url-status=live }}</ref><ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-zr-lte-white-paper/ |title=Sony Xperia ZR LTE white paper |date=26 May 2013 |website=Sony Mobile Developer World |publisher=Sony |access-date=28 August 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413111218/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-zr-lte-white-paper/ |url-status=dead }}</ref><br />Xperia A<ref>{{cite web |url=http://www.androidcentral.com/ntt-docomo-announces-sony-xperia |title=NTT Docomo announces the Sony Xperia A |last=Dobie |first=Alex |date=15 May 2013 |website=Android Central |publisher=Mobile Nations |access-date=17 May 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304073824/http://www.androidcentral.com/ntt-docomo-announces-sony-xperia |url-status=live }}</ref>
+| 4.1, 4.3,<ref name="4.3 Z, ZL, ZR, TabZ" /> 4.4, 5.0, 5.1.1
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Pro]] APQ8064, quad-core
+| {{sort|02048|2&nbsp;GB}}
+| {{sort|08192|8&nbsp;GB}} (ZR)<br />32&nbsp;GB (A)
+| 4.55 [[Graphics display resolution#HD (1280x720)|HD]]
+| 138&nbsp;g
+| 2300
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]{{efn|The C5503 variant of the Xperia ZR & the Xperia A are LTE capable, while the C5502 variant is not LTE capable.}}
+|-
+|SOL22
+| 2013–05
+| Xperia UL<ref>{{cite web |url=https://www.engadget.com/2013/05/20/sony-xperia-ul-announced-may-release-date/ |title=Sony Xperia UL announced for Japan: 5-inch 1080p display and 15-frame burst photography skills (video) |last=Smith |first=Mat |date=20 May 2013 |website=[[Engadget]] |publisher=[[AOL]] |access-date=27 May 2013 |archive-date=8 June 2013 |archive-url=https://web.archive.org/web/20130608000454/http://www.engadget.com/2013/05/20/sony-xperia-ul-announced-may-release-date/ |url-status=live }}</ref><ref>{{cite web |url=http://www.androidcentral.com/sony-xperia-ul-announced-japan-5-inches-and-1080p-display |title=Sony Xperia UL announced for Japan, 5-inches and 1080p display |last=Devine |first=Richard |date=20 May 2013 |website=Android Central |publisher=Mobile Nations |access-date=27 May 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304055046/http://www.androidcentral.com/sony-xperia-ul-announced-japan-5-inches-and-1080p-display |url-status=dead }}</ref><ref>{{cite web |url=http://www.sonymobile.co.jp/xperia/au/sol22/spec/spec.html |title=Xperia™ UL SOL22 &#124; 主な仕様 &#124; ソニーモバイルコミュニケーションズ |website=Sony Mobile Japan |publisher=Sony |access-date=6 June 2013 |language=ja |archive-date=7 June 2013 |archive-url=https://web.archive.org/web/20130607152432/http://www.sonymobile.co.jp/xperia/au/sol22/spec/spec.html |url-status=live }}</ref>
+| 4.1, 4.2
+| {{sort|1500|1.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Pro]] APQ8064, quad-core
+| {{sort|02048|2&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 5 [[1080×1920|FHD]]
+| 145&nbsp;g
+| 2300
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|C2104<br>C2105
+| 2013–05<ref name="GSMArena SP & L Release" />
+| Xperia L<ref name="Verge SP & L" /><ref name="PR Newswire SP & L" /><ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperial/ |title=Xperia L – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=21 March 2013 |archive-date=31 January 2016 |archive-url=https://web.archive.org/web/20160131235748/http://developer.sonymobile.com/products/phones/specification/xperial/ |url-status=dead }}</ref>
+| 4.1, 4.2
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Plus]] MSM8230, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|08192|8&nbsp;GB}}
+| 4.3 [[FWVGA]]
+| 137&nbsp;g
+| 1750 (BA900)
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 8&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|C2304<br>C2305
+| 2013–07<ref>{{cite web |url=http://pdadb.net/index.php?m=specs&id=4696&c=sony_xperia_c_s39h_sony_cn3 |title=Sony Xperia C S39h (Sony CN3) Specs |publisher=PDAdb.net |access-date=4 September 2013 |archive-date=29 September 2013 |archive-url=https://web.archive.org/web/20130929044602/http://pdadb.net/index.php?m=specs&id=4696&c=sony_xperia_c_s39h_sony_cn3 |url-status=live }}</ref>
+| Xperia C<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiac/ |title=Xperia C – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=28 June 2013 |archive-date=31 January 2016 |archive-url=https://web.archive.org/web/20160131013319/http://developer.sonymobile.com/products/phones/specification/xperiac/ |url-status=dead }}</ref>
+| 4.2, 4.3
+| {{sort|1200|1.2&nbsp;GHz}} [[List of MediaTek processors|MediaTek MT6589]], quad-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|04096|4&nbsp;GB}}
+| 5 [[540p|qHD]]
+| 153&nbsp;g
+| 2390
+| [[Bluetooth 4|4.0]]
+| 802.11b/g/n
+| {{No}}
+| Rear: 8&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|C1904<br>C1905<br>C2004<br>C2005
+| 2013–08<ref>{{cite web |url=http://www.phonearena.com/news/Sony-Xperia-M-to-launch-in-Europe-this-month_id46372 |title=Sony Xperia M to launch in Europe this month |last=F. |first=Alan |date=13 August 2013 |website=Phone Arena |publisher=MeetGadget |access-date=4 September 2013 |archive-date=3 March 2016 |archive-url=https://web.archive.org/web/20160303224155/http://www.phonearena.com/news/Sony-Xperia-M-to-launch-in-Europe-this-month_id46372 |url-status=live }}</ref>
+| Xperia M<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiam/ |title=Xperia M – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=4 June 2013 |archive-date=11 June 2013 |archive-url=https://web.archive.org/web/20130611101318/http://developer.sonymobile.com/products/phones/specification/xperiam/ |url-status=dead }}</ref><br />Xperia M dual<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiamdual/ |title=Xperia M dual – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=4 June 2013 |archive-date=8 June 2013 |archive-url=https://web.archive.org/web/20130608232808/http://developer.sonymobile.com/products/phones/specification/xperiamdual/ |url-status=dead }}</ref>
+| 4.1, 4.2, 4.3
+| {{sort|1000|1&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Plus]] MSM8227, dual-core
+| {{sort|01024|1&nbsp;GB}}
+| {{sort|04096|4&nbsp;GB}}
+| 4 [[FWVGA]]
+| 115&nbsp;g
+| 1750 (BA900)
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 5&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]{{efn|name="dual"}}
+|-
+|C6802/XL39h<br>C6803<br>C6806<br>C6833<br>C6843<br>SOL24
+| 2013–09<ref>{{cite web |url=http://www.knowyourmobile.com/sony/sony-xperia-z-ultra/20540/sony-xperia-z-ultra-hands-specs-release-date-and-price |title=Sony Xperia Z Ultra hands-on, specs, release date and price |last=Briden |first=Paul |date=29 August 2013 |website=Know Your Mobile |publisher=Dennis Publishing |access-date=4 September 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304171752/http://www.knowyourmobile.com/sony/sony-xperia-z-ultra/20540/sony-xperia-z-ultra-hands-specs-release-date-and-price |url-status=live }}</ref>
+| Xperia Z Ultra<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiazultra/ |title=Xperia Z Ultra – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=26 June 2013 |archive-date=31 January 2016 |archive-url=https://web.archive.org/web/20160131235803/http://developer.sonymobile.com/products/phones/specification/xperiazultra/ |url-status=dead }}</ref><ref>{{cite web |url=http://androidandme.com/2013/06/smartphones-2/sony-outs-gargantuan-xperia-z-ultra/ |title=Sony outs gargantuan Xperia Z Ultra |last=Sarafolean |first=Nick |date=25 June 2013 |website=Android and Me |publisher=PhoneDog Media, LLC |access-date=26 June 2013 |archive-date=28 June 2013 |archive-url=https://archive.today/20130628031411/http://androidandme.com/2013/06/smartphones-2/sony-outs-gargantuan-xperia-z-ultra/ |url-status=live }}</ref><ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-z-ultra-hspa-xl39h-white-paper/ |title=Sony Xperia Z Ultra HSPA+ XL39h white paper |date=1 August 2013 |website=Sony Mobile Developer World |publisher=Sony |access-date=4 September 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413201954/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-z-ultra-hspa-xl39h-white-paper/ |url-status=live }}</ref>
+| 4.2, 4.3,<ref name="4.3 ZU, Z1">{{cite web |url=http://androidandme.com/2013/12/news/sony-xperia-z1-z-ultra-receiving-android-4-3-updates/ |title=Sony Xperia Z1, Z Ultra receiving Android 4.3 updates |last=Wagner |first=Alex |date=16 December 2013 |website=Android and Me |publisher=PhoneDog Media, LLC |access-date=15 January 2013 |archive-date=4 March 2016 |archive-url=https://web.archive.org/web/20160304023800/http://androidandme.com/2013/12/news/sony-xperia-z1-z-ultra-receiving-android-4-3-updates/ |url-status=live }}</ref> 4.4,<ref>{{cite web |url=http://androidandme.com/2013/12/news/sony-z-ultra-google-play-edition-android-4-4-2-update-begins-its-rollout |title=Sony Z Ultra Google Play edition Android 4.4.2 update begins its rollout |last=Wagner |first=Alex |date=17 December 2013 |website=Android and Me |publisher=PhoneDog Media, LLC |access-date=15 January 2013 |archive-date=27 September 2015 |archive-url=https://web.archive.org/web/20150927122518/http://androidandme.com/2013/12/news/sony-z-ultra-google-play-edition-android-4-4-2-update-begins-its-rollout/ |url-status=live }}</ref> 5.1
+| {{sort|2200|2.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 800|Snapdragon 800]] quad-core, MSM8274 (non-LTE) or MSM8974 (LTE){{efn|name="Togari"|The C6833 & C6806 variants of the Xperia Z Ultra are LTE capable, while the C6802 variant is not LTE capable.<ref>{{cite web |url=http://developer.sonymobile.com/2013/06/25/sony-xperia-z-ultra-unleashed-6-4-full-hd-triluminos-display-quad-core-waterproof-smartphone/ |title=Sony Xperia Z Ultra unleashed – 6.4" Full HD TRILUMINOS display, quad-core, waterproof smartphone [video] |last=Padre |first=Joe |date=25 June 2013 |website=Sony Mobile Developer World |publisher=[[Sony]] |access-date=26 June 2013 |archive-date=3 March 2016 |archive-url=https://web.archive.org/web/20160303184457/http://developer.sonymobile.com/2013/06/25/sony-xperia-z-ultra-unleashed-6-4-full-hd-triluminos-display-quad-core-waterproof-smartphone/ |url-status=dead }}</ref>}}
+| {{sort|02048|2&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 6.44 [[1080×1920|FHD]]
+| 212&nbsp;g
+| 3050
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 8&nbsp;MP<br />Front: 2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]{{efn|name="Togari"}}
+|-
+|C6902<br>C6903<br>C6906<br>C6943<br>L39t<br>L39u<br>SO-01F<br>SOL23
+| 2013–09
+| Xperia Z1/Z1s<ref>{{cite web |url=https://www.theverge.com/2013/9/4/4682518/sonys-xperia-z1-specs-features-release-date |title=Sony's Xperia Z1 aims to be the biggest and best Android cameraphone yet |last=Savov |first=Vlad |date=4 September 2013 |website=[[The Verge]] |access-date=4 September 2013 |archive-date=8 June 2019 |archive-url=https://web.archive.org/web/20190608205353/https://www.theverge.com/2013/9/4/4682518/sonys-xperia-z1-specs-features-release-date |url-status=live }}</ref><ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaz1/ |title=Xperia Z1 – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=4 September 2013 |archive-date=1 February 2016 |archive-url=https://web.archive.org/web/20160201013403/http://developer.sonymobile.com/products/phones/specification/xperiaz1/ |url-status=dead }}</ref><ref>{{cite web |url=http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-z1-hspa-white-paper/ |title=Sony Xperia Z1 HSPA+ white paper |date=4 September 2013 |website=Sony Mobile Developer World |publisher=Sony |access-date=4 September 2013 |archive-date=13 April 2016 |archive-url=https://web.archive.org/web/20160413113619/http://developer.sonymobile.com/downloads/whitepapers/sony-xperia-z1-hspa-white-paper/ |url-status=dead }}</ref>
+| 4.2, 4.3,<ref name="4.3 ZU, Z1" /> 4.4, 5.0, 5.1.1
+| {{sort|2200|2.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 800|Snapdragon 800]] quad-core, MSM8274 (non-LTE) or MSM8974 (LTE){{efn|name="Honami"|The C6903, C6906 & C6943 variants of the Xperia Z1 are LTE capable, while the C6902 & L39h variants are not LTE capable.<ref>{{cite web |url=http://developer.sonymobile.com/2013/09/04/introducing-sony-xperia-z1-a-5-waterproof-smartphone-with-a-large-12-3-type-20-7mp-camera-tech-specs/ |title=Introducing Sony Xperia Z1 – a 5" waterproof smartphone with a large 1/2.3-type 20.7&nbsp;MP camera [tech specs] |last=Padre |first=Joe |date=4 September 2013 |website=Sony Mobile Developer World |publisher=[[Sony]] |access-date=4 September 2013 |archive-date=14 June 2016 |archive-url=https://web.archive.org/web/20160614112830/http://developer.sonymobile.com/2013/09/04/introducing-sony-xperia-z1-a-5-waterproof-smartphone-with-a-large-12-3-type-20-7mp-camera-tech-specs/ |url-status=dead }}</ref>}}
+| {{sort|02048|2&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 5.0 [[1080×1920|FHD]]
+| 170&nbsp;g
+| 3000
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 20.7&nbsp;MP<br />Front: 2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]{{efn|name="Honami"}}
+|-
+|D5503<br>M51w<br>SO-02F
+| 2014–02
+| Xperia Z1 Compact/Xperia Z1 f<ref>{{cite web |url=http://developer.sonymobile.com/products/phones/specification/xperiaz1compact/ |title=Xperia Z1 Compact – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=15 January 2014 |archive-date=21 November 2015 |archive-url=https://web.archive.org/web/20151121122303/http://developer.sonymobile.com/products/phones/specification/xperiaz1compact/ |url-status=dead }}</ref><ref>{{cite web |url=https://www.theverge.com/2014/1/6/5267578/sony-xperia-z1-compact-launch-ces-2014 |title=Sony heeds the call for a small superphone with Xperia Z1 Compact |last=Savov |first=Vlad |date=6 January 2014 |website=[[The Verge]] |access-date=15 January 2014 |archive-date=14 January 2014 |archive-url=https://web.archive.org/web/20140114122503/http://www.theverge.com/2014/1/6/5267578/sony-xperia-z1-compact-launch-ces-2014 |url-status=live }}</ref>
+| 4.3, 4.4, 5.0, 5.1.1
+| {{sort|2200|2.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 800|Snapdragon 800]] MSM8974, quad-core
+| {{sort|02048|2&nbsp;GB}}
+| {{sort|16384|16&nbsp;GB}}
+| 4.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 137&nbsp;g
+| 2300
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 20.7&nbsp;MP<br />Front: 2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–03
+| Xperia E1<ref>{{cite web|url=http://www.gsmarena.com/sony_xperia_e1-5966.php|title=Sony Xperia E1 – Full phone specifications|access-date=20 June 2014|archive-date=12 June 2018|archive-url=https://web.archive.org/web/20180612233134/https://www.gsmarena.com/sony_xperia_e1-5966.php|url-status=live}}</ref><ref>{{cite web|url=http://www.xperiablog.net/specifications/2014-xperias/xperia-e1/|title=Xperia E1 – Xperia Blog|date=18 January 2014|access-date=20 June 2014|archive-date=17 July 2014|archive-url=https://web.archive.org/web/20140717180931/http://www.xperiablog.net/specifications/2014-xperias/xperia-e1/|url-status=live}}</ref>
+| 4.3, 4.4
+| {{sort|1200|1.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 200|Snapdragon 200]] MSM8210, dual-core
+| {{sort|00512|512&nbsp;MB}}
+| 4 GB
+| 4.0 [[WVGA854|WVGA]]
+| 120&nbsp;g
+| 1750 (BA900)
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{No}}
+| Rear: 3.15&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]&nbsp;
+|-
+|
+| 2014–01
+| Xperia T2 Ultra<ref>{{cite web|url=http://blogs.sonymobile.com/press_release/xperia-t2-ultra-the-large-screen-smartphone-for-entertainment-on-the-go/|title=Introducing Xperia™ T2 Ultra and Xperia™ T2 Ultra dual|publisher=Sony Mobile|date=14 January 2014|access-date=21 October 2015|archive-date=22 October 2015|archive-url=https://web.archive.org/web/20151022112935/http://blogs.sonymobile.com/press_release/xperia-t2-ultra-the-large-screen-smartphone-for-entertainment-on-the-go/|url-status=live}}</ref>
+| 4.3, 4.4.2, 4.4.3, 4.4.4, 5.0.2, 5.1.1
+| {{sort|1400|1.4&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 400|Snapdragon 400]] MSM8928, quad-core
+| 1 GB
+| 8 GB
+| 6 [[Graphics display resolution#HD (1280x720)|HD]]
+| 172&nbsp;g
+| 3000
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 1.1&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–05
+| Xperia Z2<ref>{{cite web |url=http://vr-zone.com/articles/sony-sirius-go-official-xperia-z2-mwc-quad-hd-5-2-inch-screen-tow/69334.html |title=Sony 'Sirius' to go official as Xperia Z2 at MWC, Quad HD 5.2-inch screen in tow |date=14 January 2014 |website=A. Diaconescu |publisher=Vr-Zone |access-date=11 February 2014 |archive-date=29 January 2014 |archive-url=https://web.archive.org/web/20140129184402/http://vr-zone.com/articles/sony-sirius-go-official-xperia-z2-mwc-quad-hd-5-2-inch-screen-tow/69334.html |url-status=dead }}</ref><ref>{{cite web|url=https://www.youtube.com/watch?v=PoUzAbvbAB4|title=Something extraordinary is coming from Sony...|website=Sony Xperia|via=YouTube|date=21 February 2014|access-date=22 February 2014}}{{cbignore}}{{Dead Youtube links|date=February 2022}}</ref>
+| 4.4.2, 4.4.4, 5.0.2, 5.1.1, [[Android Marshmallow|6.0.1]]
+| {{sort|2300|2.3&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 801|Snapdragon 801]] MSM8974AB, quad-core
+| 3 GB
+| 16 GB
+| 5.2 [[Graphics display resolution#HD (1920x1080)|FHD]]
+| 163&nbsp;g
+| 3200
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 20.7&nbsp;MP<br />Front: 2.2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–06<br /> 2015–05
+| Xperia A2<br>Xperia J1 Compact
+| 4.4.2, 4.4.4 (J1 Compact only)
+| {{sort|2200|2.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 800|Snapdragon 800]], quad-core
+| 2 GB
+| 16 GB
+| 4.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 138&nbsp;g
+| 2300
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n
+| {{Yes}}
+| Rear: 20.7&nbsp;MP<br />Front: 2.2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–03
+| Xperia M2<ref>{{cite web|url=http://www.xperiablog.net/2014/02/19/sony-d230x-eagle-passes-through-the-fcc-single-sim-and-dual-sim-versions-planned/|title=Sony D230X 'Eagle' passes through the FCC; single-SIM and dual-SIM versions planned|date=19 February 2014|publisher=Xperia Blog|access-date=24 April 2014|archive-date=1 March 2014|archive-url=https://web.archive.org/web/20140301223911/http://www.xperiablog.net/2014/02/19/sony-d230x-eagle-passes-through-the-fcc-single-sim-and-dual-sim-versions-planned/|url-status=live}}</ref>
+| 4.3, 4.4.4, 5.1.1
+| {{sort|1200|1.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 400|Snapdragon 400]], quad-core
+| 1 GB
+| 8 GB
+| 4.8 [[540p|qHD]]
+| 148&nbsp;g
+| 2300
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear:<br />8&nbsp;MP<br />Front: 0.3&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–06
+| Xperia ZL2<br>Xperia Z2a
+| 4.4.2, 5.0.2, 5.1.1 (Z2a only), 6.0.1 (Z2a only)
+| {{sort|1200|2.3&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 801|Snapdragon 801]] MSM8974AB, quad-core
+| 3 GB
+| 16 GB
+| 5.0 [[Graphics display resolution#HD (1920x1080)|FHD]]
+| 163&nbsp;g
+| 3000
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear:<br />20.7&nbsp;MP<br />
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–07
+| Xperia T3
+| 4.4.4
+| {{sort|1200|1.4&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 400|Snapdragon 400]] MSM8928-2, quad-core
+| 1 GB
+| 8 GB
+| 5.3 [[Graphics display resolution#HD (1280x720)|HD]]
+| 148&nbsp;g
+| 2500
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear:<br />8&nbsp;MP<br />
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–08
+| Xperia C3<ref>{{cite web |url=http://www.sonymobile.com/global-en/products/phones/xperia-c3/specifications/ |title=Xperia C3 – Introducing the PROselfie smartphone |website=Sony Corporation |access-date=8 July 2014 |archive-date=8 February 2015 |archive-url=https://web.archive.org/web/20150208040951/http://www.sonymobile.com/global-en/products/phones/xperia-c3/specifications/ |url-status=live }}</ref>
+| 4.4.4, 5.0.2, 5.1.1
+| {{sort|1200|1.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 400|Snapdragon 400]], quad-core
+| 1 GB
+| 8 GB
+| 5.5 [[Graphics display resolution#HD (1280x720)|HD]]
+| 150&nbsp;g
+| 2500
+| [[Bluetooth 4|4.0]]
+| 802.11b/g/n
+| {{Yes}}
+| Rear: 8&nbsp;MP<br />Front: 5&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–09
+| Xperia Z3
+| 4.4.4, 5.0.2, 5.1.1, 6.0.1, N (Developer Preview)
+| {{sort|1200|2.5&nbsp;GHz}}  Qualcomm [[List of Qualcomm Snapdragon processors|Snapdragon 801]] MSM8974AC, quad-core
+| 3 GB
+| 16/32 GB
+| 5.2 [[Graphics display resolution#HD (1920x1080)|FHD]]
+| 152&nbsp;g
+| 3100
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 20.7&nbsp;MP<br />Front: 2.2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–09
+| Xperia Z3 Compact
+| 4.4.2, 5.0.2, 5.1.1, 6.0.1
+| {{sort|1200|2.5&nbsp;GHz}} Qualcomm [[List of Qualcomm Snapdragon processors|Snapdragon 801]] MSM8974AC, quad-core
+| 2 GB
+| 16 GB
+| 4.6 [[Graphics display resolution#HD (1280x720)|HD]]
+| 129&nbsp;g
+| 2600
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 20.7&nbsp;MP<br />Front: 2.2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2014–09
+| Xperia E3
+| 4.4
+| {{sort|1200|1.2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 400|Snapdragon 400]], quad-core
+| 1 GB
+| 4 GB
+| 4.5 [[FWVGA]]
+| 143.8&nbsp;g
+| 2330
+| [[Bluetooth 4|4.0]]
+| 802.11b/g/n
+| {{Yes}}
+| Rear: 5&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2015–03
+| [[Sony Xperia E4|Xperia E4]]
+| 4.4.4
+| {{sort|1300|1.3&nbsp;GHz}} [[List of MediaTek processors|MediaTek MT6582]], quad-core
+| 1 GB
+| 8 GB
+| 5 [[960×540|qHD]]
+| 144&nbsp;g
+| 2300
+| [[Bluetooth 4.1|4.1]]
+| 802.11b/g/n
+| {{No}}
+| Rear: 5&nbsp;MP<br />Front: 2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]]
+|-
+|
+| 2015–04
+| [[Sony Xperia E4g|Xperia E4g]]
+| 4.4.4
+| {{sort|1300|1.5&nbsp;GHz}} [[List of MediaTek processors|MediaTek MT6732]], quad-core
+| 1 GB
+| 8 GB
+| 4.7 [[960×540|qHD]]
+| 135&nbsp;g
+| 2300
+| [[Bluetooth 4.1|4.1]]
+| 802.11a/b/g/n
+| {{Yes}}{{efn|Only available for E2003}}
+| Rear: 5&nbsp;MP<br />Front: 2&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2015–03
+| [[Sony Xperia M4 Aqua|Xperia M4 Aqua]]<ref>{{cite web |url=http://blogs.sonymobile.com/press_release/new-mid-range-standard-xperia-m4-aqua/ |title=Sony sets the new mid-range standard with Xperia™ M4 Aqua |access-date=7 April 2015 |archive-date=12 April 2015 |archive-url=https://web.archive.org/web/20150412110422/http://blogs.sonymobile.com/press_release/new-mid-range-standard-xperia-m4-aqua/ |url-status=dead }}</ref>
+| 5.0, 6.0.1
+| [[List of Qualcomm Snapdragon devices#Snapdragon 617, 625 and 626 (2015/16)|Snapdragon 615]], octa-core (4&nbsp;×&nbsp;1.5&nbsp;GHz, 4&nbsp;×&nbsp;1.0&nbsp;GHz)
+| 2 GB
+| 8&nbsp;GB{{efn|E2303, E2312, E2333, E2353}}<br>16&nbsp;GB{{efn|E2306, E2363}}
+| 5 [[Graphics display resolution#HD (1280x720)|HD]]
+| 136&nbsp;g
+| 2400
+| [[Bluetooth 4.1|4.1]]
+| 802.11a/b/g/n
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 5&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2015–05
+| [[Sony Xperia C4|Xperia C4]]
+| 5.0, 5.1, 6.0
+| {{sort|700|1.7&nbsp;GHz}} [[List of MediaTek processors|MediaTek MT6752]], octa-core
+| 2 GB
+| 16 GB
+| 5.5 [[Graphics display resolution#FHD (1920x1080)|FHD]]
+| 147&nbsp;g
+| 2600
+| [[Bluetooth 4.1|4.1]]
+| 802.11a/b/g/n
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 5&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2015–06
+| Xperia Z3+<ref>{{cite web|url=http://www.sonymobile.com/global-en/products/phones/xperia-z3-plus/specifications/#tabs|title=Xperia™ Z3+ Specification|publisher=Sony Mobile|access-date=10 June 2015|archive-date=20 November 2018|archive-url=https://web.archive.org/web/20181120130328/https://www.sonymobile.com/global-en/products/phones/xperia-z3-plus/specifications/#tabs|url-status=live}}</ref><br /> Xperia Z4
+| 5.0.2, 6.0, 6.0.1, 7.0, [[Android Nougat|7.1.1]]
+| [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 808 and 810 (2015)|Snapdragon 810 MSM8994]], octa-core (4&nbsp;×&nbsp;2.0&nbsp;GHz, 4&nbsp;×&nbsp;1.5&nbsp;GHz)
+| 3 GB
+| 32&nbsp;GB
+| 5.2 FHD
+| 144&nbsp;g
+| 2930
+| [[Bluetooth 4|4.1]]
+| 802.11a/b/g/n/ac, dual-band
+| {{Yes}}
+| Rear: 20.7{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2015–06
+| Xperia A4
+| 5.0.2
+| [[List of Qualcomm Snapdragon processors|Snapdragon 801]] MSM8974AC, quad-core (4&nbsp;×&nbsp;2.5&nbsp;GHz)
+| 2 GB
+| 16&nbsp;GB
+| 4.6 HD
+| 138&nbsp;g
+| 2300
+| [[Bluetooth 4|4.1]]
+| 802.11a/b/g/n/ac
+| {{Yes}}
+| Rear: 20.7{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2015–08
+| [[Sony Xperia C5 Ultra|Xperia C5 Ultra]]
+| 5.0, 5.1, 6.0
+| {{sort|700|1.7&nbsp;GHz}} [[List of MediaTek processors|MediaTek MT6752]], octa-core
+| 2 GB
+| 16 GB
+| 6.0 [[Graphics display resolution#FHD (1920x1080)|FHD]]
+| 187&nbsp;g
+| 2930
+| [[Bluetooth 4.1|4.1]]
+| 802.11a/b/g/n
+| {{Yes}}
+| Rear: 13&nbsp;MP<br />Front: 13&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|
+| 2015–09
+| [[Sony Xperia M5|Xperia M5]]
+| 5.0, 5.1, 6.0.1
+| 2.0&nbsp;GHz [[List of MediaTek processors|MediaTek Helio X10]], octa-core
+| 3 GB
+| 16 GB
+| 5.0 [[Graphics display resolution#FHD (1920x1080)|FHD]]
+| 142.5&nbsp;g
+| 2600
+| [[Bluetooth 4.1|4.1]]
+| 802.11a/b/g/n
+| {{Yes}}
+| Rear: 21.5&nbsp;MP<br />Front: 13&nbsp;MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|E6603<br>E6633<br>E6653<br>E6683
+SO-01H
+SOV32
+| 2015–10
+| [[Sony Xperia Z5|Xperia Z5]]<ref>{{Cite web|title = Xperia™ Z5|url = http://www.sonymobile.com/gb/products/phones/xperia-z5/specifications/|website = Sony Xperia (UK)|access-date = 3 October 2015|archive-date = 4 October 2015|archive-url = https://web.archive.org/web/20151004230449/http://www.sonymobile.com/gb/products/phones/xperia-z5/specifications/|url-status = live}}</ref>
+| 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1
+| [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 808 and 810 (2015)|Snapdragon 810 MSM8994]], octa-core (4&nbsp;×&nbsp;2.0&nbsp;GHz, 4&nbsp;×&nbsp;1.5&nbsp;GHz)
+| 3 GB
+| 32 GB
+| 5.2 FHD
+| 154{{nbsp}}g
+| 2900
+| [[Bluetooth 4|4.1]]
+| 802.11a/b/g/n/ac, dual-band, MIMO
+| {{Yes}}
+| Rear: 23{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|E5803<br>E5823
+SO-02H
+| 2015–10
+| [[Sony Xperia Z5 Compact|Xperia Z5 Compact]]<ref>{{Cite web|title = Xperia™ Z5 Compact|url = http://www.sonymobile.com/gb/products/phones/xperia-z5-compact/specifications/|website = Sony Xperia (UK)|access-date = 3 October 2015|archive-date = 19 September 2015|archive-url = https://web.archive.org/web/20150919230101/http://www.sonymobile.com/gb/products/phones/xperia-z5-compact/specifications/|url-status = live}}</ref>
+| 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1
+| [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 808 and 810 (2015)|Snapdragon 810 MSM8994]], octa-core (4&nbsp;×&nbsp;2.0&nbsp;GHz, 4&nbsp;×&nbsp;1.5&nbsp;GHz)
+| 2 GB
+| 32 GB
+| 4.6 HD
+| 138{{nbsp}}g
+| 2700
+| [[Bluetooth 4|4.1]]
+| 802.11a/b/g/n/ac, dual-band, MIMO
+| {{Yes}}
+| Rear: 23{{nbsp}}MP<br />Front: 5.1{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|E6833<br>E6853<br>E6883
+SO-03H
+| 2015–11
+| [[Sony Xperia Z5 Premium|Xperia Z5 Premium]]<ref>{{Cite web|title = Xperia™ Z5 Premium|url = http://www.sonymobile.com/gb/products/phones/xperia-z5-premium/specifications/|website = Sony Xperia (UK)|access-date = 30 January 2016|archive-date = 29 January 2016|archive-url = https://web.archive.org/web/20160129142811/http://www.sonymobile.com/gb/products/phones/xperia-z5-premium/specifications/|url-status = live}}</ref>
+| 5.1.1, 6.0, 6.0.1, 7.0, 7.1.1
+| [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 808 and 810 (2015)|Snapdragon 810 MSM8994]], octa-core (4&nbsp;×&nbsp;2.0&nbsp;GHz, 4&nbsp;×&nbsp;1.5&nbsp;GHz)
+| 3 GB
+| 32 GB
+| 5.5 [[Graphics display resolution#4K UHD|4K]]
+| 181{{nbsp}}g
+| 3430
+| [[Bluetooth 4|4.1]]
+| 802.11a/b/g/n/ac, dual-band, MIMO
+| {{Yes}}
+| Rear: 23{{nbsp}}MP<br />Front: 5.1{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|F5121<br>F5122
+| 2016–02
+| [[Sony Xperia X|Xperia X]]<ref>{{Cite web|title = Xperia™ X Official Site – Sony Mobile (UK)|url = http://www.sonymobile.com/gb/products/phones/xperia-x/#specifications|access-date = 22 February 2016|archive-date = 7 July 2017|archive-url = https://web.archive.org/web/20170707003914/https://www.sonymobile.com/gb/products/phones/xperia-x/#specifications|url-status = live}}</ref>
+| 6.0.1, 7.0, 7.1.1, [[Android Oreo|8.0]]
+| [[List of Qualcomm Snapdragon devices#Snapdragon 650 .28618.29 and 652 .28620.29|Snapdragon 650]], hexa-core (2&nbsp;×&nbsp;1.8&nbsp;GHz, 4&nbsp;×&nbsp;1.4&nbsp;GHz)
+| 3 GB
+| 32 GB (Single SIM)<br>64 GB (Dual SIM)
+| 5.0 Full HD 1080p
+| 153{{nbsp}}g
+| 2620
+| [[Bluetooth#Bluetooth 4.2|4.2]]
+| 802.11a/b/g/n/ac, dual-band, MIMO
+| {{Yes}}
+| Rear: 23{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|F3111<br>F3112<br>F3113<br>F3115<br>F3116
+| 2016–02
+| [[Sony Xperia XA|Xperia XA]]<ref>{{Cite web|title = Xperia™ XA – Official site – Sony Mobile (UK)|url = http://www.sonymobile.com/gb/products/phones/xperia-xa/#specifications|access-date = 22 February 2016|archive-date = 5 March 2016|archive-url = https://web.archive.org/web/20160305045841/http://www.sonymobile.com/gb/products/phones/xperia-xa/#specifications|url-status = live}}</ref>
+| 6.0, 7.0
+| [[List of MediaTek processors|MediaTek MT6755]], octa-core 64 bits (4&nbsp;×&nbsp;2.0&nbsp;GHz, 4&nbsp;×&nbsp;1.0&nbsp;GHz)
+| 2 GB
+| 16 GB
+| 5.0 HD 720p
+| 137.4{{nbsp}}g
+| 2300
+| [[Bluetooth#Bluetooth 4.1|4.1]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 13{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|F8131<br>F8132
+SO-04H
+SOV33
+| 2016–02
+| [[Sony Xperia X Performance|Xperia X Performance]]<ref>{{Cite web |title = Xperia™ X Performance Specifications – Sony Mobile (UK) |url = http://www.sonymobile.com/gb/products/phones/xperia-x-performance/specifications/ |access-date = 22 February 2016 |url-status = dead |archive-url = https://web.archive.org/web/20160305050909/http://www.sonymobile.com/gb/products/phones/xperia-x-performance/specifications/ |archive-date = 5 March 2016 |df = dmy-all }}</ref>
+| 6.0.1, 7.0, 7.1.1, 8.0
+| [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 820 and 821 (2016)|Snapdragon 820]], quad-core 64 bits (2&nbsp;×&nbsp;2.15&nbsp;GHz, 2 × 1.6&nbsp;GHz)
+| 3 GB
+| 32 GB (Single SIM)<br>64 GB (Dual SIM)
+| 5.0 Full HD 1080p
+| 164.4{{nbsp}}g
+| 2700
+| [[Bluetooth#Bluetooth 4.2|4.2]]
+| 802.11a/b/g/n/ac, dual-band, MIMO
+| {{Yes}}
+| Rear: 23{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|F3211<br>F3213<br>F3213<br>F3215<br>F3216
+| 2016–05
+| [[Sony Xperia XA Ultra|Xperia XA Ultra]]
+| 6.0, 7.0
+| [[List of MediaTek processors|MediaTek MT6755]], octa-core 64 bits (4&nbsp;×&nbsp;2.0&nbsp;GHz, 4&nbsp;×&nbsp;1.0&nbsp;GHz)
+| 3 GB
+| 16 GB
+| 6.0 Full HD 1080p
+| 202{{nbsp}}g
+| 2700
+| [[Bluetooth#Bluetooth 4.1|4.1]]
+| 802.11a/b/g/n, dual-band
+| {{Yes}}
+| Rear: 21.5{{nbsp}}MP<br />Front: 16{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|F3311<br>F3313
+| 2016–05
+| [[Sony Xperia E5|Xperia E5]]
+| 6.0
+| [[List of MediaTek processors|MediaTek MT6735]], quad-core 64 bits (4&nbsp;×&nbsp;1.3&nbsp;GHz)
+| 1.5 GB
+| 16 GB
+| 5.0 HD 720p
+| 147{{nbsp}}g
+| 2300
+| [[Bluetooth 4|4.1]]
+| 802.11a/b/g/n, dual-band, MIMO
+| {{Yes}}
+| Rear: 13{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|F8331<br>F8332
+SO-01J
+SOV34
+| 2016–09
+| [[Sony Xperia XZ|Xperia XZ]]
+| 6.0.1, 7.0, 7.1.1, 8.0<ref name="xperiablog.net">{{Cite web|url=http://www.xperiablog.net/2017/11/24/xperia-xz-and-xzs-received-android-oreo-update-41-3-a-0-401/|title=Xperia XZ and XZs received Android Oreo update (41.3.A.0.401)|date=24 November 2017|website=XperiaBlog.net|access-date=26 November 2017|archive-date=25 November 2017|archive-url=https://web.archive.org/web/20171125060822/http://www.xperiablog.net/2017/11/24/xperia-xz-and-xzs-received-android-oreo-update-41-3-a-0-401/|url-status=live}}</ref>
+| [[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 820 and 821 (2016)|Snapdragon 820]], quad-core 64 bits (2&nbsp;×&nbsp;2.15&nbsp;GHz, 2 × 1.6&nbsp;GHz)
+| 3 GB
+| 32 GB (Single SIM)<br>64 GB (Dual SIM)
+| 5.2 Full HD 1080p
+| 161{{nbsp}}g
+| 2900
+| 4.2
+| 802.11a/b/g/n/ac, dual-band, MIMO
+| {{Yes}}
+| Rear: 23{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|F5321
+SO-02J
+| 2016–09
+| [[Sony Xperia X Compact|Xperia X Compact]]
+| 6.0.1, 7.0, 7.1.1, 8.0
+| [[List of Qualcomm Snapdragon devices#Snapdragon 650 .28618.29 and 652 .28620.29|Snapdragon 650]], hexa-core (2&nbsp;×&nbsp;1.8&nbsp;GHz, 4&nbsp;×&nbsp;1.8&nbsp;GHz)
+| 3 GB
+| 32 GB
+| 4.6 HD 720p
+| 135{{nbsp}}g
+| 2700
+| 4.2
+| 802.11a/b/g/n/ac, dual-band, MIMO
+| {{Yes}}
+| Rear: 23{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+| [[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G8231<br>G8232<br>SOV35
+|2017–02
+| [[Sony Xperia XZs|Xperia XZs]]
+|7.1, 8.0<ref name="xperiablog.net"/>
+|[[Snapdragon 820]], quad-core 64 bits (2&nbsp;×&nbsp;2.15&nbsp;GHz, 2 × 1.6&nbsp;GHz)
+|4 GB
+|32 GB (Single SIM)<br>64 GB (Dual SIM)
+|5.2 Full HD 1080p
+|161{{nbsp}}g
+|2900
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G8141<br>G8142
+SO-04J
+|2017–02
+| [[Sony Xperia XZ Premium|Xperia XZ Premium]]
+|7.1, 8.0, [[Android Pie|9]]
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 835|Snapdragon 835]], octa-core (4&nbsp;×&nbsp;2.45&nbsp;GHz, 4&nbsp;×&nbsp;1.9&nbsp;GHz)
+|4 GB
+|64 GB
+|5.5 4K HDR
+|195{{nbsp}}g
+|3230
+|[[Bluetooth#Bluetooth 5|5]]
+|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G3121<br>G3123<br>G3125
+|2017–02
+| [[Sony Xperia XA1|Xperia XA1]]
+|7.0, 8.0
+|[[List of MediaTek processors|MediaTek MT6757]], octa-core 64 bits (4&nbsp;×&nbsp;2.3&nbsp;GHz, 4&nbsp;×&nbsp;1.6&nbsp;GHz)
+|3 GB
+|32 GB
+|5.0 HD 720p
+|143{{nbsp}}g
+|2300
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11a/b/g/n, dual-band
+|{{Yes}}
+|Rear: 23{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G3212<br>G3221<br>G3223<br>G3226
+|2017–02
+| [[Sony Xperia XA1 Ultra|Xperia XA1 Ultra]]
+|7.0, 8.0
+|[[List of MediaTek processors|MediaTek MT6757]], octa-core 64 bits (4&nbsp;×&nbsp;2.3&nbsp;GHz, 4&nbsp;×&nbsp;1.6&nbsp;GHz)
+|4 GB
+|32 GB (G3212, G3221, G3223)<br>64 GB (G3226)
+|6.0 Full HD 1080p
+|188{{nbsp}}g
+|2700
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11a/b/g/n, dual-band
+|{{Yes}}
+|Rear: 23{{nbsp}}MP<br />Front: 16{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G3311<br>G3313
+|2017–03
+| [[Sony Xperia L1|Xperia L1]]
+|7.0
+|[[List of MediaTek processors|MediaTek MT6737T]], quad-core 64 bits (4&nbsp;×&nbsp;1.5&nbsp;GHz)
+|2 GB
+|16 GB
+|5.5 HD 720p
+|180{{nbsp}}g
+|2620
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11a/b/g/n
+|{{Yes}}
+|Rear: 13{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G8341<br>G8342
+SO-01K
+SOV36
+701SO
+|2017–08
+| [[Sony Xperia XZ1|Xperia XZ1]]
+|8.0, 9
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 835|Snapdragon 835]], octa-core (4&nbsp;×&nbsp;2.35&nbsp;GHz, 4&nbsp;×&nbsp;1.9&nbsp;GHz)
+|4 GB
+|64 GB
+|5.2 FHD 1080p
+|156{{nbsp}}g
+|2700
+|[[Bluetooth#Bluetooth 5|5]]
+|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G8441
+SO-02K
+|2017–08
+| [[Sony Xperia XZ1 Compact|Xperia XZ1 Compact]]
+|8.0, 9
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 835|Snapdragon 835]], octa-core (4&nbsp;×&nbsp;2.35&nbsp;GHz, 4&nbsp;×&nbsp;1.9&nbsp;GHz)
+|4 GB
+|32 GB
+|4.6 HD 720p
+|143{{nbsp}}g
+|2700
+|[[Bluetooth#Bluetooth 5|5]]
+|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G3412<br>G3416<br>G3421<br>G3423<br>G3426
+|2017–08
+| [[Sony Xperia XA1 Plus|Xperia XA1 Plus]]
+|7.0,<ref>{{Cite web|url=https://www.gsmarena.com/sony_xperia_xa1_plus-8840.php|title=Sony Xperia XA1 Plus Specifications|website=GSMArena|access-date=26 November 2017|archive-date=31 August 2017|archive-url=https://web.archive.org/web/20170831174711/https://www.gsmarena.com/sony_xperia_xa1_plus-8840.php|url-status=live}}</ref> 8.0
+|[[List of MediaTek processors|MediaTek MT6757]], octa-core 64 bits (4&nbsp;×&nbsp;2.3&nbsp;GHz, 4&nbsp;×&nbsp;1.6&nbsp;GHz)
+|3/4 GB
+|32 GB
+|5.5 Full HD 1080p
+|189{{nbsp}}g
+|3430
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11a/b/g/n, dual-band
+|{{Yes}}
+|Rear: 23{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G2199
+|2017–10
+| [[Sony Xperia R1|Xperia R1]]
+|7.1.2
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 425, 427, 430 and 435 (2015/16)|Snapdragon 430]], octa-core 64 bits (8&nbsp;×&nbsp;1.4&nbsp;GHz)
+|2 GB
+|16 GB
+|5.2 HD 720p
+|154{{nbsp}}g
+|2620
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11b/g/n
+|{{No}}
+|Rear: 13{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|G2299
+|2017–10
+| [[Sony Xperia R1 Plus|Xperia R1 Plus]]
+|7.1.2
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 425, 427, 430 and 435 (2015/16)|Snapdragon 430]], octa-core 64 bits (8&nbsp;×&nbsp;1.4&nbsp;GHz)
+|3 GB
+|32 GB
+|5.2 HD 720p
+|154{{nbsp}}g
+|2620
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11b/g/n
+|{{No}}
+|Rear: 13{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H3311<br>H3321<br>H4311<br>H4331
+|2018-01
+| [[Sony Xperia L2|Xperia L2]]
+|7.1.1
+|[[List of MediaTek processors|MediaTek MT6737T]], quad-core 64 bits (4&nbsp;×&nbsp;1.5&nbsp;GHz)
+|3 GB
+|32 GB
+|5.5 HD 720p
+|178{{nbsp}}g
+|3300
+|[[Bluetooth#Bluetooth 4.2|4.2]]
+|802.11a/b/g/n|802.11a/b/g/n
+|{{Yes}}
+|Rear: 13{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H3113<br>H4113
+|2018-01
+| [[Sony Xperia XA2|Xperia XA2]]
+|8.0, 9
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 630, 636 and 660 (2017)|Snapdragon 630]], octa-core (2.2&nbsp;GHz + 1.8&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|3 GB
+|32 GB
+|5.2 Full HD 1080p
+|171{{nbsp}}g
+|3300
+|[[Bluetooth#Bluetooth 5|5]]
+|802.11a/b/g/n|802.11a/b/g/n
+|{{Yes}}
+|Rear: 23{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H3213<br>H4213
+|2018-01
+| [[Sony Xperia XA2 Ultra|Xperia XA2 Ultra]]
+|8.0, 9
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 630, 636 and 660 (2017)|Snapdragon 630]], octa-core (2.2&nbsp;GHz + 1.8&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|4 GB
+|32/64 GB
+|6.0 Full HD 1080p
+|221{{nbsp}}g
+|3580
+|[[Bluetooth#Bluetooth 5|5]]
+|802.11a/b/g/n, dual-band|802.11a/b/g/n
+|{{Yes}}
+|Rear: 23{{nbsp}}MP<br />Front: 16{{nbsp}}MP + 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H8216<br>H8266<br>H8276<br>H8296<br>SO-03K<br>SOV37<br>702SO
+|2018-02
+| [[Sony Xperia XZ2|Xperia XZ2]]
+|8.0, 9, [[Android 10|10]]<ref name=":0">{{Cite web|url=http://www.xperiablog.net/2020/01/06/android-10-arrives-on-the-xperia-xz2-xz3-series/|title=Android 10 arrives on the Xperia XZ2 / XZ3 series {{!}} Xperia Blog|website=www.xperiablog.net|date=6 January 2020|access-date=9 February 2020|archive-date=8 February 2020|archive-url=https://web.archive.org/web/20200208195231/http://www.xperiablog.net/2020/01/06/android-10-arrives-on-the-xperia-xz2-xz3-series/|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon systems-on-chip|Snapdragon 845]], octa-core (4&nbsp;×2.8&nbsp;GHz + 4&nbsp;×1.8&nbsp;GHz)
+|4/6 GB
+|64 GB
+|5.7 Full HD+
+1080p
+|198{{nbsp}}g
+|3180
+|5
+|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H8314<br>H8324<br>SO-05K
+|2018-02
+| [[Sony Xperia XZ2 Compact|Xperia XZ2 Compact]]
+|8.0, 9, 10.0<ref name=":0" />
+|[[List of Qualcomm Snapdragon systems-on-chip|Snapdragon 845]], octa-core (4&nbsp;×2.8&nbsp;GHz + 4&nbsp;×1.8&nbsp;GHz)
+|4 GB
+|64 GB
+|5.0 Full HD+ 1080p
+|168{{nbsp}}g
+|2870
+|5
+|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H8116<br>H8166<br>SO-04K<br>SOV38
+|2018-04
+|[[Sony Xperia XZ2 Premium|Xperia XZ2 Premium]]
+|8.0, 9.0, 10.0<ref name=":0" />
+|[[List of Qualcomm Snapdragon systems-on-chip|Snapdragon 845]], octa-core (4&nbsp;×2.8&nbsp;GHz + 4&nbsp;×1.8&nbsp;GHz)
+|6 GB
+|64 GB
+|5.8 4K HDR
+|236{{nbsp}}g
+|3540
+|5
+|802.11a/b/g/n/ac, dual-band, MIMO|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H3413<br>H4413<br>H4493
+|2018-07
+|Xperia XA2 Plus
+|8.0, 9.0
+|[[List of Qualcomm Snapdragon systems-on-chip#Snapdragon 630, 636 and 660 (2017)|Snapdragon 630]], octa-core (2.2&nbsp;GHz + 1.8&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|4/6 GB
+|32/64 GB
+|6.0 Full HD+ 1080p
+|204{{nbsp}}g
+|3580
+|5
+|802.11a/b/g/n
+|{{Yes}}
+|Rear: 23{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|H8416<br>H9436<br>H9493<br>SO-01L<br>SOV39<br>801SO
+|2018-08
+|[[Sony Xperia XZ3|Xperia XZ3]]
+|9.0, 10.0<ref name=":0" />
+|[[List of Qualcomm Snapdragon systems-on-chip|Snapdragon 845]], octa-core (4&nbsp;×2.8&nbsp;GHz + 4&nbsp;×1.8&nbsp;GHz)
+|4/6 GB
+|64 GB
+|6.0 QHD+ P-OLED
+|193{{nbsp}}g
+|3330
+|5
+|802.11a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 19{{nbsp}}MP<br />Front: 13{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|I3312<br>I4312<br>I4332
+|2019-02
+|[[Sony Xperia L3|Xperia L3]]<ref>{{Cite web|url=https://bgr.com/2019/02/25/xperia-10-plus-vs-xperia-l3-release-date-specs-and-prices/|title=Sony's big screen Android phones won't break the bank|work=[[Boy Genius Report|BGR]]|last=Smith|first=Chris|date=25 February 2019|access-date=25 February 2019|archive-date=25 February 2019|archive-url=https://web.archive.org/web/20190225202719/https://bgr.com/2019/02/25/xperia-10-plus-vs-xperia-l3-release-date-specs-and-prices/|url-status=live}}</ref><ref>{{Cite web|url=https://www.gsmarena.com/sony_xperia_l3-9592.php|title=Sony Xperia L3 – Full phone specifications|website=gsmArena|access-date=25 February 2019|archive-date=23 March 2022|archive-url=https://web.archive.org/web/20220323220016/https://www.gsmarena.com/sony_xperia_l3-9592.php|url-status=live}}</ref>
+|8.0
+|[[List of MediaTek processors|MediaTek Helio P22]], octa-core (2.0&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|3 GB
+|32 GB
+|5.7 HD 720p IPS LCD
+|156{{nbsp}}g
+|3300
+|5
+|802.11a/b/g/n, dual-band
+|{{Yes}}
+|Rear: 13{{nbsp}}MP + 2{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|I3113<br>I3123<br>I4113<br>I4193
+|2019-02
+|[[Sony Xperia 10|Xperia 10]]<ref>{{Cite web|url=https://www.digitaltrends.com/mobile/sony-xperia-1-xperia-10-xperia-10-plus-mwc-2019/|title=Sony's super-tall Xperia 1 is the first smartphone with a 4K OLED display|work=[[Digital Trends]]|last=de Looper|first=Christian|date=25 February 2019|access-date=25 February 2019|archive-date=25 February 2019|archive-url=https://web.archive.org/web/20190225131732/https://www.digitaltrends.com/mobile/sony-xperia-1-xperia-10-xperia-10-plus-mwc-2019/|url-status=live}}</ref><ref>{{Cite web|url=https://www.gsmarena.com/sony_xperia_10-9353.php|title=Sony Xperia 10 – Full phone specifications|website=gsmArena|access-date=25 February 2019|archive-date=24 August 2020|archive-url=https://web.archive.org/web/20200824004523/https://www.gsmarena.com/sony_xperia_10-9353.php|url-status=live}}</ref>
+| rowspan="2"|9.0
+|[[List of Qualcomm Snapdragon systems-on-chip#600 series|Snapdragon 630]], octa-core (2.2&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|3 GB <br /> 4 GB (China only)
+| rowspan="2"|64 GB
+|6.0 Full HD+ 1080p IPS LCD
+|162{{nbsp}}g
+|2870
+| rowspan="2"|5
+| rowspan="2"|802.11a/b/g/n/ac, dual-band
+|{{Yes}}
+|Rear: 13{{nbsp}}MP + 5{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+| rowspan="2"|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|I3213<br>I3223<br>I4213<br>I4293
+|2019-02
+|[[Sony Xperia 10 Plus|Xperia 10 Plus]]<ref>{{Cite web|url=https://www.gsmarena.com/sony_xperia_10_plus-9591.php|title=Sony Xperia 10 Plus – Full phone specifications|website=gsmArena|access-date=25 February 2019|archive-date=23 March 2022|archive-url=https://web.archive.org/web/20220323094533/https://www.gsmarena.com/sony_xperia_10_plus-9591.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon systems-on-chip#600 series|Snapdragon 636]], octa-core (1.8&nbsp;GHz [[Kryo#Kryo 260|Kryo 260]])
+|4 GB <br /> 6 GB (China only)
+|6.5 Full HD+ 1080p IPS LCD
+|180{{nbsp}}g
+|3000
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 8{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|-
+|J8110<br>J8170<br>J9110<br>SO-03L<br>SOV40<br>802SO<br>J9150
+|2019-05
+|[[Sony Xperia 1|Xperia 1]]<br>Xperia 1 Professional Edition
+|9.0, 10.0,<ref name=":2">{{Cite web|url=http://www.xperiablog.net/2019/12/05/android-10-hits-the-xperia-1-and-xperia-5-55-1-a-0-748/|title=Android 10 hits the Xperia 1 and Xperia 5 (55.1.A.0.748) {{!}} Xperia Blog|website=www.xperiablog.net|date=5 December 2019|access-date=9 February 2020|archive-date=4 February 2020|archive-url=https://web.archive.org/web/20200204060536/http://www.xperiablog.net/2019/12/05/android-10-hits-the-xperia-1-and-xperia-5-55-1-a-0-748/|url-status=live}}</ref> [[Android 11|11]]
+|[[List of Qualcomm Snapdragon systems-on-chip#800 series|Snapdragon 855]], octa-core (1&nbsp;×2.84&nbsp;GHz + 3&nbsp;×2.42&nbsp;GHz + 4&nbsp;×1.8&nbsp;GHz [[Kryo#Kryo 485|Kryo 485]])
+|6 GB
+|64/128 GB
+|6.5 CinemaWide™ 4K HDR OLED
+|178{{nbsp}}g
+|3330
+|5
+|802.11 a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|J3173<br>SO-02L
+|2019-06
+|[[jp:Xperia Ace|Xperia Ace]]
+|9.0, 10.0
+|[[List of Qualcomm Snapdragon systems-on-chip#600 series|Snapdragon 630]], octa-core (2.2&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|4 GB
+|64 GB
+|5.0 Full HD+ IPS LCD
+|154{{nbsp}}g
+|2700
+| 5
+|802.11a/b/g/n/ac, dual-band
+|{{Yes}}
+|Rear: 12{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|J8210<br>J8270<br>J9210<br>J9260<br>SO-01M<br>SOV41<br>901SO
+|2019-09
+|[[Sony Xperia 5|Xperia 5]]<ref>{{Cite web|url=https://www.theverge.com/2019/9/5/20850734/sonys-xperia-5-release-date-news-features-compact-smartphone|title=The Xperia 5 is Sony's return to compact phones|work=[[The Verge]]|last=Porter|first=Jon|date=5 September 2019|access-date=5 September 2019|archive-date=5 September 2019|archive-url=https://web.archive.org/web/20190905133557/https://www.theverge.com/2019/9/5/20850734/sonys-xperia-5-release-date-news-features-compact-smartphone|url-status=live}}</ref>
+|9.0, 10.0,<ref name=":2" /> 11.0
+|[[List of Qualcomm Snapdragon systems-on-chip#800 series|Snapdragon 855]], octa-core (1&nbsp;×2.84&nbsp;GHz + 3&nbsp;×2.42&nbsp;GHz + 4&nbsp;×1.8&nbsp;GHz [[Kryo#Kryo 485|Kryo 485]])
+|6 GB
+|64/128 GB
+|6.1 Full HD+ 1080p HDR OLED
+|164{{nbsp}}g
+|3140
+|5
+|802.11 a/b/g/n/ac, dual-band, MIMO
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|SOV42<br>902SO<br>J3273
+|2019-10
+|[[Sony Xperia 8|Xperia 8]]<ref>{{Cite web|url=https://www.techradar.com/news/sony-xperia-8-announced-with-water-resistance-and-a-219-screen|title=Sony Xperia 8 announced with water resistance and a 21:9 screen|work=[[TechRadar]]|last=Rogerson|first=James|date=7 October 2019|access-date=7 October 2019|archive-date=7 October 2019|archive-url=https://web.archive.org/web/20191007130206/https://www.techradar.com/news/sony-xperia-8-announced-with-water-resistance-and-a-219-screen|url-status=live}}</ref><br>Xperia 8 Lite
+|9.0, 10.0
+|[[List of Qualcomm Snapdragon systems-on-chip#600 series|Snapdragon 630]], octa-core (2.2&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|4 GB
+|64 GB
+|6.0 Full HD+ 1080p IPS LCD
+|170{{nbsp}}g
+|2760 (8)<br>2870 (8 Lite)
+|5
+|802.11a/b/g/n/ac, dual-band
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 8{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|XQ-AD51<br>XQ-AD52
+|2020-02
+|[[Sony Xperia L4|Xperia L4]]<ref>{{Cite news|url=https://www.techradar.com/news/sony-xperia-l4-budget-phone-announced-with-219-screen-and-triple-lens-camera|title=Sony Xperia L4 budget phone announced with 21:9 screen and triple-lens camera|work=[[TechRadar]]|last=Rogerson|first=James|date=20 February 2020|access-date=20 February 2020|archive-date=20 February 2020|archive-url=https://web.archive.org/web/20200220151155/https://www.techradar.com/news/sony-xperia-l4-budget-phone-announced-with-219-screen-and-triple-lens-camera|url-status=live}}</ref>
+|9.0
+|[[List of MediaTek processors|MediaTek Helio P22]], octa-core (2.0&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]])
+|3 GB 
+|64 GB
+|6.2 HD 720p IPS LCD
+|178{{nbsp}}g
+|3580
+|5
+|802.11a/b/g/n, dual-band
+|{{Yes}}
+|Rear: 13{{nbsp}}MP + 5{{nbsp}}MP + 2{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|XQ-AT42<br>XQ-AT51<br>XQ-AT52<br>XQ-AT72<br>SO-51A<br>SOG01
+|2020-02
+|[[Sony Xperia 1 II|Xperia 1 II]]
+|10, 11, [[Android 12|12]]
+|[[List of Qualcomm Snapdragon processors|Snapdragon 865]]
+|8/12 GB
+|128/256 GB
+|6.5 CinemaWide™ 4K HDR OLED
+|181{{nbsp}}g
+|4000
+|5.1
+|802.11a/b/g/n/ac/ax dual-band, MIMO 2x2|802.11a/b/g/n/ac/ax, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP + 3D iToF{{nbsp}}<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-AU42<br>XQ-AU51<br>XQ-AU52<br>SO-41A<br>SOV43<br>A001SO
+|2020-02
+|[[Sony Xperia 10 II|Xperia 10 II]]
+|10, 11, 12
+|[[List of Qualcomm Snapdragon processors|Snapdragon 665]]
+|4 GB
+|64/128 GB
+|6.0 Full HD+ OLED
+|151{{nbsp}}g
+|3600
+|5.0
+|802.11a/b/g/n/ac dual-band|802.11a/b/g/n/ac, dual-band
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 8{{nbsp}}MP + 8{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|XQ-AS42<br>XQ-AS52<br>XQ-AS62<br>XQ-AS72<br>SO-52A<br>SOG02<br>A002SO
+|2020-10
+|[[Sony Xperia 5 II|Xperia 5 II]]
+|10, 11, 12
+|[[List of Qualcomm Snapdragon processors|Snapdragon 865]]
+|8 GB
+|128/256 GB
+|6.1 Full HD+ 120Hz OLED
+|163{{nbsp}}g
+|4000
+|5.0
+|802.11a/b/g/n/ac/ax, dual-band, MIMO
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-AQ52<br>XQ-AQ62
+|2021-01
+|[[Sony Xperia PRO|Xperia PRO]]
+|10.11,12
+|[[List of Qualcomm Snapdragon processors|Snapdragon 865]]
+|12 GB
+|512 GB
+|6.5 CinemaWide™ 4K HDR OLED
+|225.1{{nbsp}}g
+|4000
+|5.1
+| 802.11a / b g n ac ax dual-band, MIMO 2x2 |802.11a/b/g/n/ac/ax, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP + 3D iToF{{nbsp}}<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6, 5G mmWave
+|-
+|XQ-BT52<br>SO-52B<br>SOG04<br>A102SO<br>XQ-BT44
+|2021-04
+|[[Sony Xperia 10 III|Xperia 10 III]]<br>Xperia 10 III Lite
+|11, 12, 13
+|[[List of Qualcomm Snapdragon processors|Snapdragon 690]]
+|6 GB
+|64 GB (10 III Lite)<br>128 GB (10 III)
+|6.0 Full HD+ HDR OLED
+|169{{nbsp}}g
+|4500
+|5.1
+| 802.11a / b g n ac dual-band, MIMO 2x2 |802.11a/b/g/n/ac, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 8{{nbsp}}MP + 8{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-BQ42<br>XQ-BQ52<br>XQ-BQ62<br>XQ-BQ72<br>SO-53B<br>SOG05<br>A103SO
+|2021-04
+|[[Sony Xperia 5 III|Xperia 5 III]]
+|11,12,13
+|[[List of Qualcomm Snapdragon processors|Snapdragon 888]]
+|8 GB
+|128/256 GB
+|6.1 Full HD+ HDR 120Hz OLED
+|169{{nbsp}}g
+|4500
+|5.2
+| 802.11a / b g n ac ax dual-band, MIMO 2x2 |802.11a/b/g/n/ac/ax, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-BC42<br>XQ-BC52<br>XQ-BC62<br>XQ-BC72<br>SO-51B<br>SOG03<br>A101SO
+|2021-04
+|[[Sony Xperia 1 III|Xperia 1 III]]
+|11,12,13
+|[[List of Qualcomm Snapdragon processors|Snapdragon 888]]
+|12 GB
+|256/512 GB
+|6.5 CinemaWide™ 4K HDR 120Hz OLED
+|187{{nbsp}}g
+|4500
+|5.2
+| 802.11a / b g n ac ax dual-band, MIMO 2x2 |802.11a/b/g/n/ac/ax, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP + 3D iToF{{nbsp}}<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6, 5G mmWave
+|-
+|SO-41B
+|2021-05
+|[[jp:Xperia Ace II|Xperia Ace II]]
+|11,12,13
+|[[List of MediaTek processors|MediaTek Helio P35]]
+|4 GB
+|64 GB
+|5.5 HD+ IPS LCD
+|159{{nbsp}}g
+|4500
+|5.0
+|802.11a/b/g/n/ac, dual-band
+|{{Yes}}
+|Rear: 13{{nbsp}}MP + depth sensor<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]]
+|-
+|XQ-BE52<br>XQ-BE62<br>XQ-BE72
+|2021-10
+|[[Sony Xperia PRO-I|Xperia PRO-I]]
+|11,12,13
+|[[List of Qualcomm Snapdragon processors|Snapdragon 888]]
+|12 GB
+|512 GB
+|6.5 CinemaWide™ 4K HDR 120Hz OLED
+|221{{nbsp}}g
+|4500
+|5.2
+|802.11a / b g n ac ax dual-band, MIMO 2x2 |802.11a/b/g/n/ac/ax, dual-band, MIMO 2x2
+|{{yes}}
+|Rear: 12{{nbsp}}MP (F2.0/F4.0 1.0-type Exmor RS) + 12{{nbsp}}MP + 12{{nbsp}}MP + 3D iToF{{nbsp}}<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-CC54<br>SO-52C<br>SOG07<br>A202SO
+|2022-06
+|[[Sony Xperia 10 IV|Xperia 10 IV]]
+|12,13,14
+|[[List of Qualcomm Snapdragon processors|Snapdragon 695]]
+|6 GB
+|128 GB
+|6.0 Full HD+ HDR OLED
+|161{{nbsp}}g
+|5000
+|5.1
+|802.11a/b/g/n/ac, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 8{{nbsp}}MP + 8{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-CT54<br>XQ-CT62<br>XQ-CT72<br>SO-51C<br>SOG06<br>A201SO
+|2022-06
+|[[Sony Xperia 1 IV|Xperia 1 IV]]
+|12,13,14
+|[[List of Qualcomm Snapdragon processors|Snapdragon 8 Gen 1]]
+|12 GB
+|256/512 GB
+|6.5 CinemaWide™ 4K HDR 120Hz OLED
+|185{{nbsp}}g
+|5000
+|5.2
+|802.11a/b/g/n/ac/ax, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP + 3D iToF{{nbsp}}<br />Front: 12{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6, 5G mmWave
+|-
+|SO-53C<br>SOG08<br>A203SO
+|2022-06
+|[[Sony Xperia Ace III|Xperia Ace III]]
+|12,13,14
+|[[List of Qualcomm Snapdragon processors|Snapdragon 480]]
+|4 GB
+|64 GB
+|5.5 HD+ IPS LCD
+|162{{nbsp}}g
+|4500
+|5.1
+|802.11a/b/g/n/ac, dual-band
+|{{Yes}}
+|Rear: 13{{nbsp}}MP<br />Front: 5{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-CQ54<br>XQ-CQ52<br>XQ-CQ72
+|2022-09
+|[[Sony Xperia 5 IV|Xperia 5 IV]]
+|12,13,14
+|[[List of Qualcomm Snapdragon processors|Snapdragon 8 Gen 1]]
+|8 GB
+|128/256 GB
+|6.1 Full HD+ HDR 120Hz OLED
+|172{{nbsp}}g
+|5000
+|5.2
+|802.11a/b/g/n/ac/ax, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 12{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 12{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-DC54<br>SO-52D<br>SOG11
+|2023-06
+|[[Sony Xperia 10 V|Xperia 10 V]]
+|13,14,15
+|[[List of Qualcomm Snapdragon processors|Snapdragon 695]]
+|6/8 GB
+|128 GB
+|6.1 Full HD+ HDR OLED
+|159{{nbsp}}g
+|5000
+|5.1
+|802.11a/b/g/n/ac, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 48{{nbsp}}MP + 8{{nbsp}}MP + 8{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-DQ54<br>XQ-DQ62<br>XQ-DQ72<br>SO-51D<br>SOG10
+|2023-06
+|[[Sony Xperia 1 V|Xperia 1 V]]
+|13,14,15
+|[[List of Qualcomm Snapdragon processors|Snapdragon 8 Gen 2]]
+|12 GB
+|256/512 GB
+|6.5 CinemaWide™ 4K HDR 120Hz OLED
+|187{{nbsp}}g
+|5000
+|5.3
+|802.11a/b/g/n/ac/6e, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 48{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 12{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6, 5G mmWave
+|-
+|XQ-DE54<br>XQ-DE72
+|2023-09
+|[[Sony Xperia 5 V|Xperia 5 V]]
+|13,14,15
+|[[List of Qualcomm Snapdragon processors|Snapdragon 8 Gen 2]]
+|8 GB
+|128/256 GB
+|6.1 Full HD+ HDR 120Hz OLED
+|182{{nbsp}}g
+|5000
+|5.3
+|802.11a/b/g/n/ac/6e, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 48{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 12{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-ES54<br>XQ-ES72
+|2024-06
+|[[Sony Xperia 10 VI|Xperia 10 VI]]
+|14,15,16
+|[[List of Qualcomm Snapdragon processors|Snapdragon 6 Gen 1]]
+|8 GB
+|128 GB
+|6.1 Full HD+ HDR OLED
+|164{{nbsp}}g
+|5000
+|5.2
+|802.11a/b/g/n/ac, dual-band, MIMO 2x2
+|{{Yes}}
+|Rear: 48{{nbsp}}MP + 8{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-EC54<br>XQ-EC72
+|2024-06
+|[[Sony Xperia 1 VI|Xperia 1 VI]]
+|14,15,16
+|[[List of Qualcomm Snapdragon processors|Snapdragon 8 Gen 3]]
+|12 GB
+|256/512 GB
+|6.5 LTPO Full HD+ HDR 120Hz OLED
+|192{{nbsp}}g
+|5000
+|5.4
+|802.11a/b/g/n/ac/ax/be, triple-band, MIMO 2x2
+|{{Yes}}
+|Rear: 48{{nbsp}}MP + 12{{nbsp}}MP + 12{{nbsp}}MP<br />Front: 12{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-FS54<br>XQ-FS72
+|2025-06
+|[[Sony Xperia 1 VII|Xperia 1 VII]]
+|15,16
+|[[List of Qualcomm Snapdragon processors|Snapdragon 8 Elite]]
+|12 GB
+|256/512 GB
+|6.5 LTPO Full HD+ HDR 120Hz OLED
+|197{{nbsp}}g
+|5000
+|6.0
+|802.11a/b/g/n/ac/ax/be, triple-band, MIMO 2x2
+|{{Yes}}
+|Rear: 48{{nbsp}}MP + 12{{nbsp}}MP + 48{{nbsp}}MP<br />Front: 12{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-FE54<br>XQ-FE72
+|2025-09
+|[[Sony Xperia 10 VII|Xperia 10 VII]]
+|15,16
+|[[List of Qualcomm Snapdragon processors|Snapdragon 6 Gen 3]]
+|8 GB
+|128 GB
+|6.1 Full HD+ HDR 120Hz OLED
+|168{{nbsp}}g
+|5000
+|5.4
+|802.11a/b/g/n/ac/ax, triple-band, MIMO 2x2
+|{{Yes}}
+|Rear: 50{{nbsp}}MP + 13{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|-
+|XQ-GE54<br>XQ-GE74
+|2026-06
+|[[Sony Xperia 1 VIII|Xperia 1 VIII]]
+|16, [https://www.sony.co.uk/electronics/support/articles/00409051 17]
+|[[List of Qualcomm Snapdragon processors|Snapdragon 8 Elite Gen 5]]
+|12GB/16GB
+|256/512/1024GB
+|6.5 LTPO Full HD+ HDR 120Hz OLED
+|200{{nbsp}}g
+|5000
+|6.0
+|802.11a/b/g/n/ac/ax/be, triple-band, MIMO 2x2
+|{{Yes}}
+|Rear: 48{{nbsp}}MP + 48{{nbsp}}MP + 48{{nbsp}}MP<br />Front: 12{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6, 5G mmWave
+|-
+|XQ-GH54
+
+XQ-GH74
+|2026-09
+|[[Sony Xperia 10 VIII|Xperia 10 VIII]]
+|16
+|[[List of Qualcomm Snapdragon systems on chips|Snapdragon 6 Gen 3]]
+|8 GB
+|128 GB
+|6.1 Full HD+ HDR 120Hz OLED
+|168 g
+|5000
+|5.4
+|802.11a/b/g/n/ac/ax, triple-band, MIMO 2x2
+|{{Yes}}
+|Rear: 50{{nbsp}}MP + 13{{nbsp}}MP<br />Front: 8{{nbsp}}MP
+|[[GSM]], [[Evolved HSPA|HSPA+]], [[LTE (telecommunication)|LTE]], 5G sub-6
+|}
+
+{{notelist
+| refs  =
+{{efn|name="dual"|The "dual" variant has dual GSM [[Subscriber identity module|SIM card]] slots.}}
+{{efn|name="Mint"|The LT30a variant of the Xperia T & the Xperia TL both have LTE capable SoCs & radios, while the LT30p variant is not LTE capable.}}
+}}
+
+== Sony Xperia tablets ==
+{| class="wikitable sortable" style="font-size:85%;"
+|-
+! Code<br />name
+! Market name
+! Release<br />date
+! [[Android (operating system)|Android<br />version]]
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display
+! Weight
+! Battery<br />([[ampere hour|mAh]])
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! Camera
+|-
+| Tsx03
+| [[Sony Xperia Tablet S| Xperia Tablet S]]<ref>{{cite web|url=http://www.sonymobile.com/global-en/products/tablets/xperia-tablet-s/|title=Sony Xperia Tablet S|website=Sony Mobile|access-date=21 October 2015|archive-date=1 October 2015|archive-url=https://web.archive.org/web/20151001205251/http://www.sonymobile.com/global-en/products/tablets/xperia-tablet-s/|url-status=live}}</ref>
+| 2012–09
+| 4.0
+| 1.3&nbsp;GHz Nvidia [[Tegra 3]] T30L, quad-core
+| 1&nbsp;GB
+| 16/32/64&nbsp;GB
+| 9.4 [[Graphics display resolution#WXGA (1280x768)|WXGA]]
+| 570&nbsp;g
+| 6000<ref name="TechRadar Tsx03">{{cite web |url=http://www.techradar.com/us/reviews/pc-mac/tablets/sony-xperia-tablet-s-1093685/review |title=Sony Xperia Tablet S review |last=Rogerson |first=James |date=18 December 2012 |website=[[TechRadar]] |access-date=3 March 2013 |archive-date=21 May 2016 |archive-url=https://web.archive.org/web/20160521133350/http://www.techradar.com/us/reviews/pc-mac/tablets/sony-xperia-tablet-s-1093685/review |url-status=dead }}</ref>
+| [[Bluetooth 3.0|3.0]]<ref name="TechRadar Tsx03" />
+| 802.11a/b/g/n
+| Rear: 8&nbsp;MP<br />Front: 1&nbsp;MP
+|-
+| Pollux
+| [[Sony Xperia Tablet Z|Xperia Tablet Z]]<ref>{{cite web |url=http://developer.sonymobile.com/products/tablets/xperia-tablet-z/ |title=Xperia Tablet Z – Developer World |website=Sony Mobile Developer World |publisher=Sony |access-date=28 August 2013 |archive-date=17 March 2014 |archive-url=https://web.archive.org/web/20140317054229/http://developer.sonymobile.com/products/tablets/xperia-tablet-z/ |url-status=dead }}</ref>
+| 2013–03<ref>{{cite web |url=http://www.nttdocomo.co.jp/info/news_release/2013/03/18_01.html |title=「ドコモ タブレット XperiaTM Tablet Z SO-03E」を発売 |date=18 March 2013 |publisher=[[NTT DoCoMo]] |access-date=5 April 2013 |language=ja |archive-date=13 April 2013 |archive-url=https://web.archive.org/web/20130413030504/http://www.nttdocomo.co.jp/info/news_release/2013/03/18_01.html |url-status=live }}</ref><ref>{{cite web |url=http://www.androidauthority.com/xperia-tablet-z-japan-176288/ |title=Sony Xperia Tablet Z debuts with LTE through NTT DoCoMo in Japan |last=Gonzales |first=David |date=22 March 2013 |publisher=Android Authority |access-date=5 April 2013 |archive-date=3 March 2016 |archive-url=https://web.archive.org/web/20160303235547/http://www.androidauthority.com/xperia-tablet-z-japan-176288/ |url-status=live }}</ref>
+| 4.1.2, 4.2.2, 4.3, 4.4.2,<ref name="4.3 Z, ZL, ZR, TabZ" /> 4.4.4, 5.0.2,<ref>{{Cite web|url=http://blogs.sonymobile.com/2015/06/04/android-5-0-lollipop-rolls-for-the-xperia-z-series-android-5-1-coming-for-xperia-m2-and-xperia-m2-aqua/|title=Android 5.0, Lollipop rolls for the Xperia Z Series, Android 5.1 coming for Xperia M2 and Xperia M2 Aqua... {{!}} Sony Smartphones|access-date=3 July 2016|date=4 June 2015|archive-date=7 June 2015|archive-url=https://web.archive.org/web/20150607030110/http://blogs.sonymobile.com/2015/06/04/android-5-0-lollipop-rolls-for-the-xperia-z-series-android-5-1-coming-for-xperia-m2-and-xperia-m2-aqua/|url-status=live}}</ref> 5.1.1<ref>{{Cite web|url=http://www.gsmarena.com/sony_pushes_android_511_update_to_xperia_z_zl_zr_and_tablet_z-news-13889.php|title=Sony pushes Android 5.1.1 update to Xperia Z, ZL, ZR, and Tablet Z|access-date=3 July 2016|archive-date=19 June 2016|archive-url=https://web.archive.org/web/20160619130248/http://www.gsmarena.com/sony_pushes_android_511_update_to_xperia_z_zl_zr_and_tablet_z-news-13889.php|url-status=live}}</ref>
+| 1.5&nbsp;GHz Qualcomm [[Snapdragon (system on chip)#Snapdragon S4|Snapdragon S4 Pro]]{{Broken anchor|date=2024-09-29|bot=User:Cewbot/log/20201008/configuration|target_link=Snapdragon (system on chip)#Snapdragon S4|reason= The anchor (Snapdragon S4) [[Special:Diff/669330671|has been deleted]].}} APQ8064, quad-core
+| 2&nbsp;GB
+| 16/32&nbsp;GB
+| 10.1 [[WUXGA]]
+| 495&nbsp;g
+| 6000
+| [[Bluetooth 4|4.0]]
+| 802.11b/g/n, dual-band
+| Rear: 8.1&nbsp;MP<br />Front: 2.2&nbsp;MP
+|-
+| Castor/PF5
+| [[Sony Xperia Z2 Tablet|Xperia Z2 Tablet]]<ref>{{cite web|url=http://www.sonymobile.com/global-en/products/tablets/xperia-z2-tablet/|title=Xperia Z2 Tablet|website=Sony Mobile|publisher=Sony|access-date=28 February 2014|archive-date=14 February 2020|archive-url=https://web.archive.org/web/20200214215041/https://www.sonymobile.com/global-en/products/tablets/xperia-z2-tablet/|url-status=live}}</ref>
+| 2014–03
+| 4.4.2, 4.4.4, 5.0.2, 5.1.1, 6.0.1
+| {{sort|2300|2.3&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 801|Snapdragon 801]] MSM8974AB, quad-core
+| 3&nbsp;GB
+| 16/32&nbsp;GB
+| 10.1 [[WUXGA]]
+| 426&nbsp;g
+| 6000
+| [[Bluetooth 4|4.0]]
+| 802.11b/g/n, dual-band
+| Rear: 8.1&nbsp;MP<br />Front: 2.2&nbsp;MP
+|-
+| Scorpion
+| [[Sony Xperia Z3 Tablet Compact|Xperia Z3 Tablet Compact]]
+| 2014–10
+| 4.4.4, 5.0.2, 5.1.1, 6.0.1
+| {{sort|2300|2.5&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 801|Snapdragon 801]] MSM8974AC, quad-core
+| 3&nbsp;GB
+| 16/32&nbsp;GB
+| 8 [[Thin-film-transistor liquid-crystal display|TFT LCD]]
+| 270&nbsp;g
+| 4500
+| [[Bluetooth 4|4.0]]
+| 802.11a/b/g/n/ac, dual-band
+| Rear: 8.1&nbsp;MP<br />Front: 2.2&nbsp;MP
+|-
+| Karin/T2II
+| [[Sony Xperia Z4 Tablet|Xperia Z4 Tablet]]<ref>{{cite web|url=http://www.sonymobile.com/global-en/products/tablets/xperia-z4-tablet/specifications/#tabs|title=Xperia™ Z4 Tablet Specification|publisher=Sony Mobile|access-date=13 March 2015|archive-date=16 February 2020|archive-url=https://web.archive.org/web/20200216063444/https://www.sonymobile.com/global-en/products/tablets/xperia-z4-tablet/specifications/#tabs|url-status=live}}</ref>
+| 2015–06
+| 5.0.2, 6.0, 6.0.1, 7.0
+| {{sort|2300|2&nbsp;GHz}} Qualcomm [[Snapdragon (system on chip)#Snapdragon 810|Snapdragon 810]], 64-bit octa-core
+| 3&nbsp;GB
+| 32&nbsp;GB
+| 10.1 [[Thin-film-transistor liquid-crystal display|TFT LCD]]
+| 389&nbsp;g
+| 6000
+| [[Bluetooth 4|4.1]]
+| 802.11a/b/g/n/ac, dual-band
+| Rear: 8.1&nbsp;MP<br />Front: 5.1&nbsp;MP
+|}
+
+== Sony Xperia smartwatches ==
+{| class="wikitable sortable" style="font-size:85%;"
+|-
+! Code<br />name
+! Model
+! Market name
+! Platform
+! Release<br />date
+! [[Android (operating system)|Android<br />version]]
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display
+! Weight
+! Battery<br />([[ampere hour|mAh]])
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! [[Near field communication|NFC]]
+|-
+| [[Sony Xperia Smartwatch 3|Brooks]]
+| SWR50
+| [[Sony Xperia Smartwatch 3|Xperia Smartwatch 3]]
+| Bcm23550
+| 2014–10
+| 4.4W.1, 4.4W.2, 5.0.1, 5.1.1, 6.0.1
+| [[Broadcom]] BCM23550, quad-core 32 bits (4&nbsp;×&nbsp;1.2&nbsp;GHz)
+| 512&nbsp;MB
+| 4&nbsp;GB
+| 1.6 TFT LCD<br>320x320
+| 76g (38g&nbsp;body)
+| 420
+| [[Bluetooth 4.0|4.0]]
+| 802.11b/g
+|{{Yes}}
+|}
+
+== Sony Xperia projectors ==
+{| class="wikitable sortable" style="font-size:85%;"
+|-
+! Code<br />name
+! Model
+! Market name
+! Platform
+! Release<br />date
+! [[Android (operating system)|Android<br />version]]
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display
+! Weight
+! Battery<br />([[ampere hour|mAh]])
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! [[Near field communication|NFC]]
+! Camera
+|-
+| [[Sony Xperia Touch|Blanc]]
+| G1109
+| [[Sony Xperia Touch|Xperia Touch]]
+| Loire Smart<br>(BlancBright)
+| 2017–02
+| 7.0, 8.0
+| [[Qualcomm]] APQ8056, hexa-core 64 bits (2&nbsp;×&nbsp;1.8&nbsp;GHz, 4&nbsp;×&nbsp;1.4&nbsp;GHz)
+| 3&nbsp;GB
+| 32&nbsp;GB
+| SXRD LCD<br>[[Graphics display resolution#1366_×_768_and_similar_(WXGA)|WXGA]]
+| 932&nbsp;g
+| 1200
+| [[Bluetooth 4.2|4.2]]
+| 802.11a/b/g/n/ac
+|{{Yes}}
+| Front: 13&nbsp;MP
+|}
+
+== Sony Xperia robotic assistants ==
+{| class="wikitable sortable" style="font-size:85%;"
+|-
+! Code<br />name
+! Model
+! Market name
+! Platform
+! Release<br />date
+! [[Android (operating system)|Android<br />version]]
+! [[System on chip]]
+! [[Random-access memory|RAM]]
+! [[Read-only memory|ROM]]
+! Display
+! Weight
+! Battery<br />([[ampere hour|mAh]])
+! [[Bluetooth]]
+! [[Wi-Fi]]
+! [[Near field communication|NFC]]
+! Camera
+|-
+| [[Sony Xperia Hello!|Bright]]
+| G1209
+| [[Sony Xperia Hello!|Xperia Hello!/Xperia Agent/Xperia Agent Concept]]
+| Loire Smart<br>(BlancBright)
+| 2017–10
+| 7.1
+| [[Qualcomm]] APQ8056, hexa-core 64 bits (2&nbsp;×&nbsp;1.8&nbsp;GHz, 4&nbsp;×&nbsp;1.4&nbsp;GHz)
+| 3&nbsp;GB
+| 32&nbsp;GB
+| 4.55 LCD<br>[[Graphics display resolution#1280_×_720_(HD)|720p]]
+| 1085&nbsp;g
+| 2300
+| [[Bluetooth 4.2|4.2]]
+| 802.11a/b/g/n/ac
+|{{Yes}}
+| Front: 13&nbsp;MP
+|}
+
+==See also==
+*[[Sony Xperia Z series]]
+
+==References==
+{{Reflist|40em}}
+
+==External links==
+*[http://www.sonymobile.com/ Sony Mobile.com] – Sony Mobile official website
+*[http://developer.sonymobile.com/ Developer World] {{Webarchive|url=https://web.archive.org/web/20180224071402/http://developer.sonymobile.com/ |date=24 February 2018 }}
+*[http://www.sonymobile.com/global-en/support Xperia Care – Global support]
+*{{Github|sonyxperiadev}}
+
+{{Sony Corp}}
+{{Sony phones}}
+{{Sony tablet}}
+{{Sony Ericsson phones}}
+{{Android tablets}}
+
+[[Category:Products introduced in 2008]]
+[[Category:Sony Ericsson mobile phones|Xperia]]
+[[Category:Sony mobile phones| ]]
+[[Category:Sony products|Xperia]]
+[[Category:Sony smartphones]]

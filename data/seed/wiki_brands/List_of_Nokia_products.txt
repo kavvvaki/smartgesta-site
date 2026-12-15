@@ -1,0 +1,2171 @@
+{{Short description|none}}
+{{Use dmy dates|date=August 2024}}
+[[File:Nokia mobile phones.jpg|thumb|250px|Various Nokia phones from the early to mid-2000s]]
+The following is a '''list of products''' branded by [[Nokia]].<ref name="Nokia Megapixle 2007">{{cite web|url=http://www.nokia.com/NOKIA_COM_1/About_Nokia/Sidebars_new_concept/Broschures/TowardsTelecomms.pdf|title=Nokia – Towards Telecommunications|date=August 2000|publisher=Nokia Corporation|access-date=27 August 2009|url-status=dead|archive-url=https://web.archive.org/web/20090710011202/http://www.nokia.com/NOKIA_COM_1/About_Nokia/Sidebars_new_concept/Broschures/TowardsTelecomms.pdf|archive-date=10 July 2009}}</ref>
+
+==Current products and services==
+
+===Products by Nokia Technologies===
+
+====Watches====
+* Nokia 8580 pocket watch (NP-240005). Release Year: 2002. 
+Chrome clamshell- style luxury design. 
+Batteries needs: CR2025 and LR1130
+
+====Wi-Fi routers====
+* Nokia Wi-Fi Beacon 1<ref>{{Cite web|url=https://www.nokia.com/wifi/beacon-1/|title=Nokia WiFi Beacon 1}}</ref>
+* Nokia Wi-Fi Beacon 3<ref>{{Cite web|url=https://www.nokia.com/wifi/beacon-3/|title=Nokia WiFi Beacon 3}}</ref>
+
+====Digital audio====
+* [[Nokia OZO]] Audio
+
+====Smart TVs====
+Nokia markets [[smart TV]]s that run on [[Android TV]].
+* Nokia Smart TV 55 inch<ref>{{Cite web|title=Nokia Smart TV 55 inch|url=https://prod-shop.nokia.com/en_in/smart-tvs/nokia-smart-tv-55-inch|access-date=2020-06-03|website=Nokia}}</ref>
+* Nokia Smart TV 43 inch<ref>{{Cite web|title=Nokia 43-inch smart TV specs teased on Flipkart|url=https://tech.hindustantimes.com/tv/news/nokia-43-inch-smart-tv-specs-teased-on-flipkart-71591097805122.html|access-date=2020-06-03|website=The Hindustan Times Tech|date=2 June 2020}}</ref>
+
+===Products by Nokia Networks===
+[[Nokia Networks]] is a [[Multinational corporation|multinational]] data networking and [[telecommunications equipment]] company headquartered in [[Espoo]], [[Finland]] and wholly owned subsidiary of Nokia Corporation.
+
+=== HMD Global products ===
+{{Main|List of HMD Global products}}
+[[HMD Global|HMD]] develops mobile devices under the ''Nokia'' brand since 2016. The company has signed an exclusive deal with Nokia allowing it to use the Nokia brand for its devices. All ''Nokia'' branded devices made by HMD are listed in the article linked above.
+
+==Past products and services==
+===Mobile phones===
+Note:
+* Phones in boldface are smartphones
+* Status: D = discontinued; P = in production; C = cancelled
+* DCT1-DCT4 = Nokia Digital Core Technology
+* BB5.0 = Base Band 5 – Successor to DCT
+* [[KaiOS]] = Mobile Linux distribution for keypad feature phones
+* [[S60 (software platform)|S60]] = Software platform for smartphones
+
+====The Mobira/Nokia series (1982–1990)====
+The earliest phones produced by Nokia. These all use [[1G]] networks.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Generation !! [[Mobile phone form factors|Form factor]]
+|-
+| Mobira Senator || rowspan="16" | Monochrome || 1982 January || rowspan="16" |D|| rowspan="8" | [[Nordic Mobile Telephone|NMT-450]] || Unknown || rowspan="4" | Car phone
+|-
+| [[Nokia Actionman]] || 1984 January || Unknown 
+|-
+| [[Nokia Actionman II]] || 1984 May || Unknown 
+|-
+| [[Nokia Talkman 320F]] || 1984 August || Unknown 
+|-
+| [[Nokia Talkman 520]] || 1984 October || Unknown || rowspan="2" | Portable Phone
+|-
+| [[Nokia Talkman 620]] || 1992 ? || Unknown 
+|-
+| [[Nokia Mobira Talkman]]|| 1985 May || Unknown || Car phone
+|-
+| [[Mobira Talkman 450]] || 1985 || Unknown || rowspan="9" | Brick
+|-
+| Mobira Talkman 900 || 1987 || [[Nordic Mobile Telephone|NMT-900]] || Unknown 
+|-
+| [[Nokia Talkman 510]] || 1989 || [[Nordic Mobile Telephone|NMT-450]] || Unknown 
+|-
+| [[Nokia Cityman 100]] || rowspan="2" | 1990 || rowspan="2" | [[ETACS]]|| Unknown 
+|-
+| [[Nokia Cityman 190]]|| Unknown 
+|-
+| [[Mobira Cityman 150]]|| 1989 || [[Nordic Mobile Telephone|NMT-900]] || Unknown 
+|-
+| [[Società Idroelettrica Piemontese|SIP]]/[[Nokia Cityman 300]]|| 1992 || [[TACS]] || Unknown 
+|-
+| [[Mobira Cityman 900]] || 1987 || [[Nordic Mobile Telephone|NMT-900]] || Unknown 
+|-
+| [[Mobira/Nokia Cityman 1320]]|| 1987 || [[TACS]] || Unknown 
+|}
+
+====Original series (1992–2003)====
+Including the last [[1G]] phones by Nokia.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Chipset, HW platform !! Form factor
+|-
+| [[Nokia 100 (1993)|Nokia 100]] || rowspan="36" | Monochrome || 1993 ||D|| rowspan="2" | [[Advanced Mobile Phone System|AMPS]]/[[ETACS]] || Unknown || rowspan="14" | Bar
+|-
+| [[Nokia 101 (1992)|Nokia 101]] || rowspan="2" | 1992 ||D|| Unknown 
+|-
+| [[Nokia 104]] ||D|| rowspan="3" | [[Advanced Mobile Phone System|AMPS]] || Unknown 
+|-
+| [[Nokia 105 (1993)|Nokia 105]] || 1993 ||D|| Unknown 
+|-
+| [[Nokia 107 (1992)|Nokia 107]] || rowspan="3" | 1992 ||D|| Unknown 
+|-
+| [[Nokia 116]] ||D|| Unknown || Unknown 
+|-
+| [[Nokia 121]] ||D|| [[TACS]]/[[ETACS]]/[[Nordic Mobile Telephone|NMT-450]] || Unknown 
+|-
+| [[Nokia 130 (1993)|Nokia 130]] || rowspan="3" | 1993 ||D|| Unknown || Unknown 
+|-
+| [[Nokia 150 (1993)|Nokia 150]] ||D|| [[Nordic Mobile Telephone|NMT-450]] || Unknown 
+|-
+| [[Nokia 180]] ||D|| Unknown || Unknown 
+|-
+| [[Nokia 191]] || 1992 ||D|| [[Advanced Mobile Phone System|AMPS]] || Unknown 
+|-
+| [[Nokia 203 (1995)|Nokia 203]] || 1995 ||D|| [[ETACS]] || Unknown 
+|-
+| [[Nokia 211]] || 1992 ||D|| [[Advanced Mobile Phone System|AMPS]] || Unknown 
+|-
+| [[Nokia 232]]|| rowspan="2" | 1994 ||D|| [[Advanced Mobile Phone System|AMPS]]/[[TACS]] || Unknown 
+|-
+| [[Nokia 239]] ||D|| [[Advanced Mobile Phone System|AMPS]] || Unknown || Flip
+|-
+| [[Nokia 250]] || 1995 ||D|| [[Nordic Mobile Telephone|NMT-450]] || Unknown || rowspan="2" | Bar
+|-
+| [[Nokia 252]]|| rowspan="2" | 1998 ||D|| rowspan="2" | [[Advanced Mobile Phone System|AMPS]]/[[N-AMPS]] || Unknown 
+|-
+| [[Nokia 282]]||D|| Unknown || Flip
+|-
+| [[Nokia 340]] || rowspan="2" | 1995 ||D||Unknown || Unknown || rowspan="9" | Bar
+|-
+| [[Nokia 350]] ||D|| rowspan="4" | [[Nordic Mobile Telephone|NMT-450]] || Unknown 
+|-
+| [[Nokia 450]] || 1996 ||D|| Unknown 
+|-
+| [[Nokia 540]] || rowspan="2" | 1997 ||D|| Unknown 
+|-
+| [[Nokia 550]] ||D|| Unknown 
+|-
+| [[Nokia 636]]|| 1995 ||D|| rowspan="2" | [[Advanced Mobile Phone System|AMPS]] || Unknown 
+|-
+| [[Nokia 638]]|| 1996 ||D|| Unknown 
+|-
+| [[Nokia 640]]|| 1999 ||D|| rowspan="2" | [[Nordic Mobile Telephone|NMT-450]] || Unknown 
+|-
+| [[Nokia 650]]|| 1998 ||D|| Unknown
+|-
+| Nokia 810 (car phone) || 2003 ||D|| [[GSM]] || Unknown || Car phone
+|-
+| [[Nokia 909]]|| 1995 ||D|| [[ETACS]] || Unknown || rowspan="8" | Bar
+|-
+| [[Nokia 918]]|| 1996 ||D|| [[Advanced Mobile Phone System|AMPS]] || Unknown 
+|-
+| [[Nokia 1000]]|| 1992 ||D|| [[Advanced Mobile Phone System|AMPS]]/[[ETACS]]/[[TACS]] || DCT1 
+|-
+| [[Nokia Family Link]] || 1992 ||D|| [[ETACS]] || Unknown 
+|-
+| [[Nokia Ringo]] || 1995 ||D|| [[Nordic Mobile Telephone|NMT-900]] || rowspan="4" | DCT1 
+|-
+| [[Nokia rinGo|Nokia Ringo 2]] || 1997 ||D|| rowspan="2" | [[ETACS]] 
+|-
+| [[Nokia rinGo|Nokia Ringo 3]] || 1998 ||D
+|-
+|[[Nokia D.I.N.O]]|| 1996 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]]
+|}
+
+====4-digit series====
+
+=====Nokia 1xxx (1992–2010)=====
+The Nokia 1000 series was previously referred to as the 'Ultrabasic' offering. It included Nokia's most affordable phones with [[2G]] network. They are mostly targeted towards developing countries and users who do not require advanced features beyond making calls and [[Short Message Service|SMS text messages]], [[alarm clock]], [[calendar]], and reminders. Several later models of the 1000 series features an [[FM radio]] and a built-in [[Flashlight|LED flashlight]].
+
+The 1000 series traditionally lacks [[camera phone|camera]]s, with the exception of [[Nokia 1680 classic]] being the only one in the lineup to feature a camera.
+
+Most phones released after 2002 and based on the DCT4 platform, used the Series 30 software platform.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera !! Notes 
+|-
+| [[Nokia 1006]] || 128x160px 18-bit (262,144) Color || 2009 ||D|| [[CDMA2000|CDMA]] || || Qualcomm QSC6055 || Bar || None || 
+|-
+| [[Nokia 1011]] || Monochrome alphanumeric || 1992 ||D|| rowspan="14" | [[GSM]] || || Unknown, DCT1 || Bar || None || First GSM phone
+|-
+| [[Nokia 1100]] || 96x65 Monochrome || 2003 ||D|| rowspan="18"| [[Nokia Series 30|Series 30]] || rowspan="3" | Nokia UPP2M, DCT4 || Bar || None || [[List of best-selling mobile phones|best-selling phone]] along with [[Nokia 1110|1110]]
+|-
+| [[Nokia 1101]] || 96x65 Monochrome || rowspan="3" | 2005 ||D|| Bar || None || 
+|-
+| [[Nokia 1108]] || 96x65 Monochrome ||D|| Bar || None || 
+|-
+| [[Nokia 1110]] || 96x68 Monochrome ||D|| rowspan="4" | Nokia UPP4M, DCT4 || Bar || None || [[list of best-selling mobile phones|best-selling phone]] along with [[Nokia 1100|1100]]
+|-
+| [[Nokia 1110i]] || 96x68 Inverse Monochrome || rowspan="3" | 2006 ||D|| Bar || None || 
+|-
+| [[Nokia 1112]] || 96x68 Monochrome ||D|| Bar || None || 
+|-
+| Nokia 1116 || 96x68 Monochrome ||D|| Bar || None || 
+|-
+| [[Nokia 1200]] || 96x68 Monochrome || 2007 ||D|| Nokia UPPCosto, BB4.1 || Bar || None || 
+|-
+| [[Nokia 1202]] || 96x68 Monochrome || rowspan="2" | 2009 ||D|| rowspan="2" | Infineon, DCT4+ || Bar || None || 
+|-
+| [[Nokia 1203]]|| 96x68 Monochrome ||D|| Bar || None || 
+|-
+| [[Nokia 1207]] || 96x68 16-bit (65,536) Color || 2007 ||D|| Unknown, DCT4+ || Bar || None || 
+|-
+| [[Nokia 1208]] || 96x68 16-bit (65,536) Color || rowspan="2" | 2008 ||D|| rowspan="2" | Nokia UPPCosto, BB4.1 (DCT4+) || Bar || None || 
+|-
+| Nokia 1209|| 96x68 16-bit (65,536) Color ||D|| Bar || None || 
+|-
+| Nokia 1220|| 84x48 Monochrome || 2002 ||D|| rowspan="2" | [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="2" | Unknown, DCT4 || Bar || None || 
+|-
+| Nokia 1221|| 84x48 Monochrome || 2003 ||D|| Bar || None || 
+|-
+| [[Nokia 1255]] || 96x65 Monochrome || 2005 ||D|| [[CDMA2000|CDMA]] || Qualcomm MSM6000 || Bar || None || 
+|-
+| Nokia 1260|| 84x48 Monochrome || 2002 ||D|| rowspan="2" | [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="2" | Unknown, DCT4 || Bar || None || 
+|-
+| Nokia 1261|| 84x48 Monochrome || 2003 ||D|| Bar || None || 
+|-
+| [[Nokia 1265]] || 96x64 Monochrome || 2006 ||D|| [[CDMA2000|CDMA]] || || Qualcomm QSC6010 || Bar || None || 
+|-
+| [[Nokia 1280]] || 96x68 Monochrome || rowspan="2" | 2010 ||D|| rowspan="2" | [[GSM]] || rowspan="2"| [[Nokia Series 30|Series 30]] || Infineon X-GOLD 110 PMB7900, DCT4+ || Bar || None || 
+|-
+| [[Nokia 1282]] || 96x68 Monochrome ||D|| Infineon X-GOLD 110 PMB7900, DCT4+ || Bar || None || 
+|-
+| Nokia 1315 || 96x64 12-bit (4096) Color || rowspan="2" | 2006 ||D|| rowspan="5" | [[CDMA2000|CDMA]] || || Qualcomm MSM6000 || Bar || None || 
+|-
+| [[Nokia 1325]] || 96x64 16-bit (65,536) Color ||D|| || Qualcomm QSC6010 || Bar || None || 
+|-
+| [[Nokia 1506]] || 96x64 16-bit (65,536) Color || 2009 ||D|| || rowspan="3" | VIA Telecom CBP5.0 || Bar || None || 
+|-
+| [[Nokia 1508]] || 96x64 16-bit (65,536) Color || rowspan="2" | 2008 ||D|| || Bar || None || 
+|-
+| [[Nokia 1508i]] || 96x64 16-bit (65,536) Color ||D|| || Bar || None || 
+|-
+| [[Nokia 1600]] || 96x68 16-bit (65,536) Color || 2005 ||D|| [[GSM]] || [[Nokia Series 30|Series 30]] || Nokia UPP2M, DCT4 || Bar || None || 
+|-
+| [[Nokia 1606]] || 128x160 18-bit (262,144) Color || 2008 ||D|| [[CDMA2000|CDMA]] || || Unknown || Flip || None || 
+|-
+| [[Nokia 1610]] || Monochrome alphanumeric || 1996 ||D|| rowspan="15" | [[GSM]] || || rowspan="3" | Hitachi H8, DCT1 || Bar || None || 
+|-
+| [[Nokia 1610 Plus]] || Monochrome alphanumeric || 1997 ||D|| || Bar || None || 
+|-
+| [[Nokia 1611]] || Monochrome alphanumeric || 1997 ||D|| || Bar || None || 
+|-
+| [[Nokia 1616]] || 128x160 (65,536) Color || rowspan="2" | 2010 ||D|| rowspan="2"| [[Nokia Series 30|Series 30]] || rowspan="2" | Infineon X-GOLD 110 PMB7900, DCT4+ || Bar || None || 
+|-
+| [[Nokia 1618]] || 128x160 (65,536) Color ||D|| Bar || None || 
+|-
+| Nokia 1620|| Monochrome || 1997 ||D|| || rowspan="3" | Hitachi H8, DCT1 || Bar || None || 
+|-
+| Nokia 1630|| Monochrome || rowspan="2" | 1998 ||D|| || Bar || None || 
+|-
+| [[Nokia 1631]]|| Monochrome ||D|| || Bar || None || 
+|-
+| Nokia 1650 || 128x160 (65,536) Color || 2007 ||D|| rowspan="3"| [[Nokia Series 30|Series 30]] || Nokia UPPCosto, BB4.1 (DCT4+) || Bar || None || 
+|-
+| [[Nokia 1661]] || 128x160 (65,536) Color || rowspan="2" | 2009 ||D|| rowspan="2" | Infineon X-GOLD 110 PMB7900, DCT4+ || Bar || None || 
+|-
+| [[Nokia 1662]]|| 128x160 (65,536) Color ||D|| Bar || None || 
+|-
+| [[Nokia 1680 classic]] || 128x160 (65,536) Color || rowspan="3" | 2008 ||D|| rowspan="3"| [[Series 40|S40 5th Edition]] || rowspan="3" | Nokia UPP8M, DCT4+ || Bar || VGA 0.3 MP || 
+|-
+| [[Nokia 1681 classic]] || 128x160 (65,536) Color ||D|| Bar || rowspan="3" | None || 
+|-
+| [[Nokia 1682 classic]] || 128x160 (65,536) Color ||D|| Bar ||
+|-
+| [[Nokia 1800]] || 128x160 (65,536) Color || 2010 ||D|| [[Nokia Series 30|Series 30]] || Infineon X-GOLD 110 PMB7900, DCT4+ || Bar ||
+|}
+
+=====Nokia 2xxx (1994–2010, 2019–2022)=====
+Previously marketed as the 'Basic' line. Like the 1000 series, the 2000 series are entry-level phones. However, the 2000 series generally contain more advanced features than the 1000 series, with many featuring color screens. Several newer models included camera, [[Bluetooth]], [[SD card|microSD]] card slot, and even [[GPS]], such as in the case of the Nokia 2710.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Chipset, HW platform !! Form factor !! Camera !! Notes 
+|-
+| [[Nokia 2010]] || rowspan="2" | Monochrome || 1994 ||D|| rowspan="4" | [[GSM]] || Unknown, DCT1 || rowspan="30" | Bar || rowspan="30" | None || 
+|-
+| [[Nokia 2100]] || 2003 ||D|| Nokia MAD2WD1, DCT3 ||
+|-
+| [[Nokia 2110]] || rowspan="2" | Monochrome alphanumeric 4x13<ref name="cntr.salford.ac.uk">[http://www.cntr.salford.ac.uk/comms/gsm_mobiles.php Computer Networking and Telecommunications Research, University of Salford – GSM Mobiles – 2G]</ref> || 1994 ||D|| rowspan="2" | Hitachi H8/536, DCT1 ||
+|-
+| [[Nokia 2110i]] || 1995 ||D||
+|-
+| Nokia 2112|| 96x65 Monochrome || 2004 ||D|| rowspan="6" | [[CDMA2000|CDMA]] || Unknown, DCT4 ||
+|-
+| [[Nokia 2115]]|| 96x65 Monochrome || rowspan="5" | 2005 ||D|| rowspan="5" | Nokia UPP8M, DCT4 ||
+|-
+| [[Nokia 2115i]] || 96x65 Monochrome ||D||
+|-
+| [[Nokia 2116]] || 96x65 Monochrome ||D||
+|-
+| [[Nokia 2116i]] || 96x65 Monochrome ||D||
+|-
+| Nokia 2118|| 96x65 Monochrome ||D||
+|-
+| [[Nokia 2120]]|| Monochrome || 1995 ||D|| rowspan="2" | [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="2" | Hitachi H8/536, DCT1 ||
+|-
+| [[Nokia 2120 Plus]]|| Monochrome || 1996 ||D||
+|-
+| Nokia 2125|| 96x65 16-bit (65,536) Color || rowspan="6" | 2005 ||D|| [[CDMA2000|CDMA]] || rowspan="6" | Unknown, DCT4 ||
+|-
+| Nokia 2125i|| 96x65 16-bit (65,536) Color ||D|| [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] ||
+|-
+| [[Nokia 2126]]|| 96x65 16-bit (65,536) Color ||D|| rowspan="5" | [[CDMA2000|CDMA]] ||
+|-
+| Nokia 2126i|| 96x65 16-bit (65,536) Color ||D||
+|-
+| [[Nokia 2128]]|| 96x65 16-bit (65,536) Color ||D||
+|-
+| Nokia 2128i|| 96x65 16-bit (65,536) Color ||D||
+|-
+| Nokia 2135|| 96x65 24-bit (16M) Color || 2007 ||D|| Qualcomm MSM6125 ||
+|-
+| [[Nokia 2140]]|| Monochrome || 1995 ||D|| rowspan="4" | [[GSM]] || rowspan="10" | Hitachi H8/536, DCT1 ||
+|-
+| [[Nokia 2146]]|| Monochrome || 1994 ||D||
+|-
+| [[Nokia 2148]]|| Monochrome || rowspan="2" | 1995 ||D||
+|-
+| [[Nokia 2148i]]|| Monochrome ||D||
+|-
+| [[Nokia 2160]]|| Monochrome || 1996 ||D|| rowspan="3" | [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] ||
+|-
+| [[Nokia 2160i]]|| Monochrome || rowspan="2" | 1997 ||D||
+|-
+| Nokia 2168|| Monochrome ||D||
+|-
+| [[Nokia 2170]]|| Monochrome || 1998 ||D|| [[CDMA2000|CDMA]] ||
+|-
+| [[Nokia 2180]]|| Monochrome || rowspan="2" | 1997 ||D|| [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] ||
+|-
+| [[Nokia 2190]]|| Monochrome ||D|| [[GSM]]||
+|-
+| Nokia 2220 || 84x48 Monochrome || 2003 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="2" | Nokia UPP8M, DCT4 || Exclusive only to Canadian Market
+|-
+| Nokia 2220 slide || 128x160 16-bit (65,536) Color || 2010 ||D|| [[GSM]] || Slider || VGA 0.3 MP
+|-
+| [[Nokia 2228]]|| 240x320 18-bit (262,144) Color || 2009 ||D|| rowspan="2" | [[CDMA2000|CDMA]] || Qualcomm QSC6080 || Bar || 1.3 MP || 
+|-
+| Nokia 2255|| 128x128 16-bit (65,536) Color || 2005 ||D|| Unknown || Flip || rowspan="12" | None || 
+|-
+| Nokia 2260|| 84x48 Monochrome || rowspan="2" | 2003 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="7" | Nokia UPP8M, DCT4 || rowspan="12" | Bar || Exclusive only to American Market
+|-
+| Nokia 2270|| 96x65 Monochrome ||D|| [[CDMA2000|CDMA]] ||
+|-
+| [[Nokia 2272]]|| 96x65 Monochrome || 2006 ||D|| [[CDMA2000|CDMA]]/[[GSM]]||
+|-
+| [[Nokia 2275]]|| 96x65 Monochrome || rowspan="4" | 2003 ||D|| rowspan="3" | [[CDMA2000|CDMA]] ||
+|-
+| Nokia 2280|| 96x65 Monochrome ||D||
+|-
+| Nokia 2285|| 96x65 Monochrome ||D||
+|-
+| [[Nokia 2300]] || 96x65 Monochrome ||D|| rowspan="6" | [[GSM]] ||
+|-
+| [[Nokia 2310]] || 96x68 16-bit (65,536) Color || 2006 ||D|| rowspan="5" | Nokia UPP2M, DCT4+ ||
+|-
+| Nokia 2320 classic || 128x160 16-bit (65,536) Color || rowspan="4" | 2009 ||D||
+|-
+| Nokia 2322 classic || 128x160 16-bit (65,536) Color ||D||
+|-
+| [[Nokia 2323 classic]] || 128x160 16-bit (65,536) Color ||D||
+|-
+| [[Nokia 2330 classic]]|| 128x160 16-bit (65,536) Color ||D|| VGA 0.3 MP
+|-
+| [[Nokia 2365]]|| 128x160 16-bit (65,536) Color || rowspan="4" | 2006 ||D|| rowspan="5" | [[CDMA2000|CDMA]] || rowspan="4" | Unknown || rowspan="5" | Flip || rowspan="6" | None || 
+|-
+| [[Nokia 2365i]]|| 128x160 16-bit (65,536) Color ||D||
+|-
+| [[Nokia 2366]]|| 128x160 16-bit (65,536) Color ||D||
+|-
+| Nokia 2366i|| 128x160 16-bit (65,536) Color ||D||
+|-
+| [[Nokia 2505]]|| 128x160 16-bit (65,536) Color || 2007 ||D|| Qualcomm QSC6010 ||
+|-
+| [[Nokia 2600]] || 128x128 12-bit (4096) Color || 2004 ||D|| rowspan="2" | [[GSM]] || Nokia UPP8M, DCT4 || rowspan="2" | Bar ||
+|-
+| [[Nokia 2600 classic]] || 128x160 16-bit (65,536) Color || rowspan="2" | 2008 ||D|| Nokia UPP8M, DCT4+ || rowspan="2" | VGA 0.3 MP ||
+|-
+| [[Nokia 2605 Mirage]]|| 128x160 18-bit (262,144) Color ||D|| rowspan="2" | [[CDMA2000|CDMA]] || Unknown || rowspan="2" | Flip ||
+|-
+| [[Nokia 2608]]|| 128x160 18-bit (262,144) Color || 2009 ||D|| Qualcomm QSC6020 || rowspan="3" | None ||
+|-
+| [[Nokia 2610]] || 128x128 16-bit (65,536) Color || rowspan="2" | 2006 ||D|| rowspan="6" | [[GSM]] || rowspan="3" | Nokia UPP4M, DCT4+ || rowspan="3" | Bar ||
+|-
+| Nokia 2626|| 128x128 16-bit (65,536) Color ||D||
+|-
+| [[Nokia 2630]] || 128x160 16-bit (65,536) Color || 2007 ||D|| VGA 0.3 MP || 
+|-
+| [[Nokia 2650]] || 128x128 12-bit (4096) Color || rowspan="2" | 2004 ||D|| rowspan="3" | Nokia UPP8M, DCT4 || rowspan="5" | Flip || rowspan="4" | None ||
+|-
+| [[Nokia 2651]] || 128x128 12-bit (4096) Color ||D||
+|-
+| [[Nokia 2652]]|| 128x128 12-bit (4096) Color || 2005 ||D||
+|-
+| Nokia 2660|| 128x160 16-bit (65,536) Color || 2007 ||D|| [[E-GSM|EGSM]] || Nokia UPP8M, DCT4+ ||
+|-
+| [[Nokia 2660 Flip]]|| 240x320 24-bit (16M) Color || 2022 ||P|| [[GSM]]/[[High Speed Packet Access|HSPA]]/[[LTE (telecommunication)|LTE]] || Unisoc T107 || 0.3 MP || 
+|-
+| Nokia 2680 slide || 128x160 16-bit (65,536) Color || 2008 ||D|| rowspan="3" | [[GSM]] || Nokia UPP8M, DCT4+ || Slider || rowspan="3" | VGA 0.3 MP || 
+|-
+| [[Nokia 2690]] || 128x160 18-bit (262,144) Color || rowspan="2" | 2010 ||D|| rowspan="3" | Nokia RAPGSM, BB5.0 || rowspan="3" | Bar ||
+|-
+| [[Nokia 2692]] || 128x160 18-bit (262,144) Color ||D||
+|-
+| [[Nokia 2700 classic]] || 240x320 18-bit (262,144) Color || rowspan="4" | 2009 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || 2.0 MP || 
+|-
+| [[Nokia 2705 Shade]]|| 128x160 18-bit (262,144) Color ||D|| [[CDMA2000|CDMA]] || Qualcomm QSC6055 || Flip || 1.3 MP || 
+|-
+| [[Nokia 2710 Navigation Edition]] || 240x320 18-bit (262,144) Color ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Broadcom BCM21351, BB5.0 || Bar || 2.0 MP || 
+|-
+| Nokia 2720 fold || 128x160 16-bit (65,536) Color ||D|| [[GSM]] || Nokia UPP8M, BB5.0 || rowspan="2" | Flip || 1.3 MP || 
+|-
+| [[Nokia 2720 Flip]] || 240x320 24-bit (16M) Color || 2019 ||D|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Qualcomm MSM8905 Snapdragon 205 || rowspan="2" | 2.0 MP ||
+|-
+| [[Nokia 2730 classic]] || 240x320 18-bit (262,144) Color || 2009 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[UMTS]] || Nokia RAP3GS, BB5.0 || Bar ||
+|-
+| [[Nokia 2760]] || 128x160 16-bit (65,536) Color || 2007 ||D|| [[GSM]] || Nokia UPP8M, DCT4+ || rowspan="5" | Flip || VGA 0.3 MP || 
+|-
+|[[Nokia 2760 Flip]]
+|240x320 24-bit (16M) Color
+| rowspan="2" |2022
+|P
+| rowspan="2" |[[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]]
+|Unknown
+| rowspan="2" |5.0 MP
+|
+|-
+|[[Nokia 2780 Flip]]
+|240x320 24-bit (16M) Color
+|P
+|Qualcomm QM215 Snapdragon 215
+|
+|-
+| [[Nokia 2855]]|| 128x160 18-bit (262,144) Color || rowspan="5" | 2006 ||D|| rowspan="2" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="2" | Unknown || rowspan="4" | None ||
+|-
+| [[Nokia 2855i]]|| 128x160 18-bit (262,144) Color ||D||
+|-
+| [[Nokia 2865]]|| 128x160 18-bit (262,144) Color ||D|| rowspan="3" | [[CDMA2000|CDMA]] || rowspan="3" | Nokia TIKU, DCT4.5 || rowspan="3" | Bar ||
+|-
+| Nokia 2865i|| 128x160 18-bit (262,144) Color ||D||
+|-
+| [[Nokia 2875]]|| 128x160 18-bit (262,144) Color ||D|| 1.3 MP || 
+|}
+
+=====Nokia 3xxx (1997–2009, 2017–present)=====
+The Nokia 3000 series was originally referred to as the 'Expression' line. They were originally mostly mid-range phones targeted towards the youth market. Many of these models included visually attractive designs to appeal to the younger demographic, unlike the 6000-series which were more conservatively styled to appeal to business users, and the 7000-series which targeted the fashion-conscious.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Chipset, HW platform !! Form factor !! Camera !! Notes 
+|-
+| [[Nokia 3100]] || 128x128 12-bit (4096) Color || rowspan="3" | 2003 ||D|| [[GSM]] || rowspan="3" | Nokia UPP8M, DCT4 || rowspan="10" | Bar || rowspan="5" | None || 
+|-
+| [[Nokia 3105]] || 128x128 12-bit (4096) Color ||D|| [[CDMA2000|CDMA]] ||
+|-
+| Nokia 3108|| 128x128 12-bit (4096) Color ||D|| [[GSM]] ||
+|-
+| [[Nokia 3109 classic]]|| 128x160 18-bit (262,144) || 2007 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[HSCSD]]|| Nokia RAPGSM, BB5.0 ||
+|-
+| [[Nokia 3110]] ||  83x41 + icons Monochrome || 1997 ||D|| [[GSM]] || Unknown, DCT2 ||
+|-
+| [[Nokia 3110 classic]] || 128x160 18-bit (262,144) || 2007 ||D|| rowspan="2" | [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[HSCSD]]|| rowspan="2" | Nokia RAPGSM, BB5.0 || rowspan="2" | 1.3 MP ||
+|-
+| [[Nokia 3110 Evolve]]|| 128x160 18-bit (262,144) || 2008 ||D||
+|-
+| [[Nokia 3120]] || 128x128 12-bit (4096) Color || 2004 ||D|| [[GSM]] || Nokia UPP8M, DCT4 || None || 
+|-
+| [[Nokia 3120 classic]] || 240x320 (16M) Color || 2008 ||D|| [[WCDMA]]/[[GSM]] || Nokia RAP3GS, BB5.0 || 2.0 MP ||
+|-
+| [[Nokia 3125]]|| 128x128 12-bit (4096) Color || 2004 ||D|| [[CDMA2000|CDMA]] || Nokia UPP8M, DCT4 || rowspan="6" | None ||
+|-
+| Nokia 3128|| 128x160 18-bit (65,536) Color<br />96x64 16-bit (4,096) Color (external) || 2004 ||D|| rowspan="2" | [[GSM]] || rowspan="2" | Unknown, DCT4 || rowspan="5" | Flip || rowspan="2" | Exclusive only to Chinese Market
+|-
+| [[Nokia 3129]]|| 128x160 18-bit (65,536) Color<br />96x64 16-bit (4,096) Color (external) || 2004 ||D
+|-
+| Nokia 3152|| 128x160 18-bit (262,144) Color<br />96x65 Monochrome (external) || 2005 ||D|| rowspan="3" | [[CDMA2000|CDMA]] || rowspan="3" | Nokia TIKUEDGE, DCT4.5 ||
+|-
+| Nokia 3155 || 128x160 18-bit (262,144) Color<br />96x65 Monochrome (external) || 2005 ||D||
+|-
+| Nokia 3155i || 128x160 18-bit (262,144) Color<br />96x65 Monochrome (external) || 2005 ||D||
+|
+|-
+| [[Nokia 3200]] || 128x128 12-bit (4096) Color || 2003 ||D|| [[GSM]] || rowspan="2" | Nokia UPP8M, DCT4 || rowspan="7" | Bar || 0.1 MP || 
+|-
+| [[Nokia 3205]] || 128x128 12-bit (4096) Color || 2004 ||D|| [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || 0.3 MP || 
+|-
+| [[Nokia 3208 classic]]|| 240x320 18-bit (262,144) Color|| 2009 ||D|| [[GSM]] || Nokia RAPGSM, BB5.0 || 2.0 MP || 
+|-
+| [[Nokia 3210]] || 84x48 Monochrome || 1999 ||D|| [[GSM]] || Texas Instruments MAD2PR1, DCT3 || None || 
+|-
+| [[Nokia 3210 (2024)]] || 320x240 24-bit (16M) Color || 2024 ||P|| [[LTE (telecommunication)|LTE]]/[[High Speed Packet Access|HSPA]]/[[GSM]] || 	Unisoc T107 || 2.0 MP || 
+|-
+| [[Nokia 3220]] || 128x128 16-bit (65,536) Color || 2004 ||D|| rowspan="4" | [[GSM]] || Nokia UPP8M, DCT4 || VGA 0.3 MP || 
+|-
+| '''[[Nokia 3230]]''' || 176x208 16-bit (65,536) Color || rowspan="2" | 2005 ||D|| Nokia UPP_WD2, DCT4 || 1.3 MP || 
+|-
+| '''[[Nokia 3250]]''' || 176x208 18-bit (262,144) Color ||D|| rowspan="2" | Nokia RAPGSM, BB5.0 || rowspan="2" | Swivel || rowspan="2" | 2.0 MP ||
+|-
+| '''[[Nokia 3250|Nokia 3250 XpressMusic]]''' || 176x208 18-bit (262,144) Color || 2006 ||D||
+|-
+| Nokia 3280|| 84x48 Monochrome || rowspan="2" | 2001 ||D|| rowspan="2" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="2" | Unknown, DCT3 || Bar || rowspan="4" | None || 
+|-
+| Nokia 3285|| 84x48 Monochrome ||D|| Bar ||
+|-
+| [[Nokia 3300]] || 128x128 12-bit (4096) Color || 2003 ||D|| rowspan="3" | [[GSM]] || Nokia UPP8M, DCT4 || Bar ||
+|-
+| [[Nokia 3310]] || 84x48 Monochrome || 2000 ||D|| Texas Instruments MAD2WD1, DCT3 || Bar ||
+|-
+| [[Nokia 3310 (2017)]] || rowspan="3" | 240x320 18-bit (262,144) Color || rowspan="3" | 2017 ||D|| MediaTek MT6260CA || Bar || rowspan="3" | 2.0 MP || 
+|-
+| [[Nokia 3310 3G]] ||D|| [[GSM]]/[[High Speed Packet Access|HSPA]] || Spreadtrum SC7701B || Bar ||
+|-
+| [[Nokia 3310 4G]] ||D|| [[GSM]]/[[High Speed Packet Access|HSPA]]/[[LTE (telecommunication)|LTE]] || Spreadtrum SC9820 || Bar ||
+|-
+| [[Nokia 3315]] || 84x48 Monochrome || 2002 ||D|| [[GSM]] || rowspan="8" | Texas Instruments MAD2WD1, DCT3 || Bar || rowspan="8" | None || 
+|-
+| [[Nokia 3320]] || 84x48 Monochrome || rowspan="3" | 2001 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Bar ||
+|-
+| [[Nokia 3330]] || 84x48 Monochrome ||D|| rowspan="2" | [[GSM]] || Bar ||
+|-
+| [[Nokia 3350]] || 96x65 Monochrome ||D|| Bar ||
+|-
+| [[Nokia 3360]] || 84x48 Monochrome || 2002 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Bar ||
+|-
+| [[Nokia 3390]] || 84x48 Monochrome || 2001 ||D|| rowspan="3" | [[GSM]] || Bar ||
+|-
+| [[Nokia 3395]] || 84x48 Monochrome || rowspan="2" | 2002 ||D|| Bar ||
+|-
+| [[Nokia 3410]] || 96x65 Monochrome ||D|| Bar ||
+|-
+| [[Nokia 3500 classic]] || 128x160 18-bit (262,144) Color || 2007 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] || Nokia RAPGSM, BB5.0 || Bar || 2.0 MP || 
+|-
+| [[Nokia 3510]] || 96x65 Monochrome || rowspan="2" | 2002 ||D|| [[GSM]] || rowspan="4" | Nokia UPP8M, DCT4 || Bar || rowspan="4" | None || 
+|-
+| [[Nokia 3510i]] || 96x65 12-bit (4096) Color ||D|| [[GSM]] || Bar ||
+|-
+| Nokia 3520|| 96x65 12-bit (4096) Color || 2004 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Bar ||
+|-
+| [[Nokia 3530]] || 96x65 12-bit (4096) Color || 2003 ||D|| [[GSM]] || Bar ||
+|-
+| Nokia 3555|| 128x160 18-bit (262,144) Color || 2008 ||D|| [[GSM]]/[[WCDMA]] [[EGPRS]] [[HSCSD]] || Unknown || Flip || VGA 0.3 MP || 
+|-
+| [[Nokia 3560]] || 96x65 12-bit (4096) Color || rowspan="2" | 2003 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="12" | Nokia UPP8M, DCT4 || rowspan="12" | Bar || rowspan="12" | None || 
+|-
+| Nokia 3570|| 96x65 Monochrome ||D|| [[CDMA2000|CDMA]] ||
+|-
+| [[Nokia 3585]]|| 96x65 Monochrome || 2002 ||D|| rowspan="8" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] ||
+|-
+| [[Nokia 3585i]]|| 96x65 Monochrome || rowspan="10" | 2003 ||D||
+|-
+| [[Nokia 3586]]|| 96x65 12-bit (4096) Color ||D||
+|-
+| Nokia 3586i|| 96x65 12-bit (4096) Color ||D||
+|-
+| [[Nokia 3587]]|| 96x65 12-bit (4096) Color ||D||
+|-
+| Nokia 3587i|| 96x65 12-bit (4096) Color ||D||
+|-
+| Nokia 3588i|| 96x65 12-bit (4096) Color ||D||
+|-
+| Nokia 3589i|| 96x65 12-bit (4096) Color ||D||
+|-
+| [[Nokia 3590]] || 96x65 Monochrome ||D|| rowspan="4" | [[GSM]] ||
+|-
+| [[Nokia 3595]] || 96x65 12-bit (4096) Color ||D||
+|-
+| '''[[Nokia 3650|Nokia 3600]]''' || 176x208 12-bit (4096) Color ||D|| Nokia UPP_WD2, DCT4 || Bar || VGA 0.3 MP || 
+|-
+| [[Nokia 3600 slide]] || 240x320 24-bit (16M) Color || 2008 ||D|| rowspan="2" | Nokia RAP3GS, BB5.0 || rowspan="2" | Slider || rowspan="2" | 3.2 MP ||
+|-
+| [[Nokia 3602 slide]] || 240x320 16-bit (65,536) Color || 2008 ||D|| [[GSM]]/[[High Speed Packet Access|HSPA]] ||
+|-
+| [[Nokia 3606]]|| 176x220 18-bit (262,144) Color || 2008 ||D|| rowspan="2" | [[CDMA2000|CDMA]] || Unknown || rowspan="2" | Flip || rowspan="2" | 1.3 MP || 
+|-
+| [[Nokia 3608]]|| 176x220 18-bit (262,144) Color || 2008 ||D|| Unknown ||
+|-
+| [[Nokia 3610]] || 96x65 Monochrome || 2002 ||D|| rowspan="5" | [[GSM]] || Texas Instruments MAD2WD1, DCT3 || Bar || None || 
+|-
+| Nokia 3610 Fold|| 176x220 18-bit (262,144) Color || 2008 ||D|| Nokia RAP3GS, BB5.0 || Flip || 1.3 MP || 
+|-
+| '''[[Nokia 3620]]''' || 176x208 16-bit (65,536) Color || rowspan="3" | 2003 ||D|| rowspan="3" | Nokia UPP_WD2, DCT4 || Bar || rowspan="3" | VGA 0.3 MP || 
+|-
+| '''[[Nokia 3650]]''' || 176x208 12-bit (4096) Color ||D|| Bar ||
+|-
+| '''[[Nokia 3660]]''' || 176x208 16-bit (65,536) Color ||D|| Bar ||
+|-
+| [[Nokia 3710 fold]] || 240x320 24-bit (16M) Color || 2009 ||D|| [[GSM]]/[[UMTS]] || rowspan="2" | Unknown, BB5.0 || rowspan="2" | Flip || rowspan="2" | 3.2 MP || 
+|-
+| [[Nokia 3711]] || 240x320 24-bit (16M) Color || 2009 ||D|| [[GSM]]/[[High Speed Packet Access|HSPA]] ||
+|-
+| [[Nokia 3720 classic]] || 240x320 24-bit (16M) Color || 2009 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Nokia RAPGSM, BB5.0 || rowspan="3" | Bar || VGA + 2.0 MP || 
+|-
+| [[Nokia 3806]]|| 240x320 18-bit (262,144) Color || 2010 ||D|| [[CDMA2000|CDMA]] || Qualcomm QSC1110 || 2.0 MP || 
+|-
+| [[Nokia 3810]]|| Monochrome || 1997 ||D|| [[GSM]] || Unknown, DCT3 || None || 
+|}
+
+=====<span class="anchor" id="Nokia 5000 series – Active series"></span>Nokia 5xxx (1998–2010, 2020–present)=====
+<!-- This Anchor tag serves to provide a permanent target for incoming section links. Please do not move it out of the section heading, even though it disrupts edit summary generation (you can manually fix the edit summary before you save your changes). Please do not modify it, even if you modify the section title. It is always best to anchor an old section header that has been changed so that links to it won't be broken. See [[Template:Anchor]] for details. (This text: [[Template:Anchor comment]]) -->
+The Nokia 5000 series, previously referred to as the 'Active' line, was similar in features to the 3000 series, but often contained more features geared toward active individuals. Many of the 5000 series phones feature a rugged construction or contain extra features for music playback. The [[XpressMusic|Nokia XpressMusic]] lineup forms a majority of the 5000 series from 2006 to 2010, before being superseded by the [[Nokia Xseries]].
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Chipset, HW platform !! Form factor !! Camera
+|-
+| Nokia 5000 || 240x320 (65,000) Color || 2008 || rowspan="39" |D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Nokia UPP8M, DCT4+ || rowspan="23" | Bar || 1.3 MP
+|-
+| Nokia 5030 XpressRadio|| 128x160 16-bit (65,536) Color || 2009 || rowspan="5" | [[GSM]]|| Unknown, DCT4+ || None
+|-
+| [[Nokia 5070]] || 128x160 16-bit (65,536) Color || 2007 || Nokia UPP8M, DCT4+ || VGA 0.3 MP
+|-
+| [[Nokia 5100]] || 128x128 12-bit (4096) Color || 2003 || Nokia UPP8M, DCT4 || rowspan="6" | None
+|-
+| [[Nokia 5110]] || 84x48 Monochrome || rowspan="5" | 1998 || rowspan="5" | Texas Instruments MAD2, DCT3 
+|-
+| [[Nokia 5110i]] || 84x48 Monochrome 
+|-
+| [[Nokia 5120]]|| 84x48 Monochrome || rowspan="2" | [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]]
+|-= 8
+| [[Nokia 5125]]|| 84x48 Monochrome 
+|-
+| [[Nokia 5110#Variants|Nokia 5130]]|| 84x48 Monochrome || [[GSM]] 
+|-
+| [[Nokia 5130 XpressMusic]] || 240x320 (256,000) Color || 2009 || [[GSM]], [[EDGE (telecommunication)|EDGE]] || Nokia RAPGSM, BB5.0 || 2.0 MP
+|-
+| [[Nokia 5140]] || 128x128 12-bit (4096) Color || 2004 || rowspan="3" | [[GSM]]|| rowspan="2" | Nokia UPP8M, DCT4 || None
+|-
+| [[Nokia 5140i]] || 128x128 16-bit (65,536) Color || 2005 || VGA 0.3 MP
+|-
+| [[Nokia 5146]] || 84x48 Monochrome || rowspan="3" | 1998 || rowspan="11" | Texas Instruments MAD2, DCT3 || rowspan="11" | None
+|-
+| [[Nokia 5160]] || 84x48 Monochrome || rowspan="3" | [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]]
+|-
+| [[Nokia 5160i]] || 84x48 Monochrome 
+|-
+| [[Nokia 5165]]|| 84x48 Monochrome || 2000 
+|-
+| [[Nokia 5170]]|| 84x48 Monochrome || rowspan="2" | 1999 || rowspan="2" | [[CDMA2000|CDMA]]
+|-
+| [[Nokia 5170i]]|| 84x48 Monochrome 
+|-
+| [[Nokia 5180]]|| 84x48 Monochrome || rowspan="4" | 2000 || rowspan="4" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]]
+|-
+| [[Nokia 5180i]]|| 84x48 Monochrome 
+|-
+| [[Nokia 5185]]|| 84x48 Monochrome 
+|-
+| [[Nokia 5185i]]|| 84x48 Monochrome 
+|-
+| [[Nokia 5190]] || 84x48 Monochrome || 1998 || [[GSM]] 
+|-
+| [[Nokia 5200]] || 128x160 18-bit (262,144) Color || 2006 || [[GSM]], [[EDGE (telecommunication)|EDGE]] || Nokia RAPGSM, BB5.0 || rowspan="2" | Slider || rowspan="2" | VGA 0.3 MP
+|-
+| [[Nokia 5208]] || 128x160 18-bit (262,144) Color || 2008 || rowspan="2" | [[GSM]]|| Nokia RAPGSM, BB5.0 
+|-
+| [[Nokia 5210]] || 84x48 Monochrome || 2002 || Texas Instruments MAD2WD1, DCT3 || rowspan="3" | Bar || None
+|-
+| [[Nokia 5220|Nokia 5220 XpressMusic]] || 240x320 18-bit (262,144) Color || 2008 || rowspan="2" | [[GSM]], [[EDGE (telecommunication)|EDGE]] || Unknown, BB5.0 || rowspan="10" | 2.0 MP
+|-
+| '''[[Nokia 5228]]''' || 360x640 IU 24-bit (16M) Color || 2010 || rowspan="9" | Nokia RAPIDO (Freescale MXC300-30), BB5.0
+|-
+| '''[[Nokia 5230]]''' || 360x640 IU 24-bit (16M) Color || rowspan="2" | 2009 || rowspan="2" | [[UMTS]] / [[GSM]] / [[EDGE (telecommunication)|EDGE]] / [[High-Speed Downlink Packet Access|HSDPA]] / [[High-Speed Uplink Packet Access|HSUPA]] / [[WLAN]] || rowspan="8"|Slate
+|-
+| '''[[Nokia 5230 Nuron]]''' || 360x640 IU 24-bit (16M) Color
+|-
+| '''Nokia 5232''' || 360x640 24-bit (16M) Color || rowspan="6" | 2010 || rowspan="2" | [[GSM]] / [[EDGE (telecommunication)|EDGE]] / [[WLAN]]
+|-
+| '''[[Nokia 5233]]''' || 360x640 24-bit (16M) Color
+|-
+| '''[[Nokia 5235 Comes With Music]]''' || 360x640 24-bit (16M) Color || [[GSM]] / [[EDGE (telecommunication)|EDGE]] / [[High-Speed Downlink Packet Access|HSDPA]] / [[WLAN]] 
+|-
+| '''Nokia 5236''' || 360x640 24-bit (16M) Color || rowspan="2" | [[GSM]] / [[EDGE (telecommunication)|EDGE]] / [[WLAN]]
+|-
+| '''Nokia 5238''' || 360x640 24-bit (16M) Color 
+|-
+| '''[[Nokia 5250]]''' || 360x640 24-bit (16M) Color || rowspan="5" | [[GSM]] / [[EDGE (telecommunication)|EDGE]]
+|-
+| [[Nokia 5300]] || 240x320 18-bit (262,144) Color || 2006 || rowspan="2" | Nokia RAPGSM, BB5.0 || Slider || 1.3 MP
+|-
+| [[Nokia 5310|Nokia 5310 XpressMusic]] || 240x320 24-bit (16M) Color || 2007 || rowspan="4" | Bar || rowspan="3" | 2.0 MP
+|-
+| [[Nokia 5310 (2020)]] || 240x320 18-bit (262,144) Color || 2020 || Mediatek MT6260A 
+|-
+| [[Nokia 5310 (2024)]] || 240x320 Color || 2024 ||P|| Unisoc 6531F 
+|-
+| [[Nokia 5320 XpressMusic]] || 240x320 (16M) Color || 2008 || rowspan="10" |D|| [[GSM]] / [[GPRS]] / [[EDGE (telecommunication)|EDGE]] / [[UMTS]] / [[High Speed Packet Access|HSPA]] || Nokia RAPIDO, BB5.0 || 2.0 MP + [[Common Intermediate Format|CIF]] Video Call Camera
+|-
+| [[Nokia 5330 Mobile TV Edition]] || 240x320 24-bit (16M) Color || rowspan="2" | 2009 || [[GSM]] / [[GPRS]] / [[UMTS]] / [[DVB-H]] || rowspan="2" | Nokia RAP3GS, BB5.0 || rowspan="2" | Slider || rowspan="2" | 3.2 MP
+|-
+| [[Nokia 5330 Mobile TV Edition|Nokia 5330 XpressMusic]] || 240x320 24-bit (16M) Color || [[GSM]] / [[UMTS]] 
+|-
+| '''[[Nokia 5500 Sport]]''' || 208x208 18-bit (262,144) Color || rowspan="2" | 2006 || rowspan="3" | [[GSM]]|| rowspan="2" | Nokia RAPGSM, BB5.0 || rowspan="3" | Bar || rowspan="2" | 2.0 MP
+|-
+| '''[[Nokia 5500 Sport|Nokia 5500 Sport Music Edition]]''' || 208x208 18-bit (262,144) Color 
+|-
+| [[Nokia 5510]] || 84x48 Monochrome || 2001 || Texas Instruments MAD2WD1, DCT3 || None
+|-
+| '''[[Nokia 5530 XpressMusic]]''' || 360x640 24-bit (16M) Color || 2009 || [[GSM]]/[[EDGE (telecommunication)|EDGE]]/[[WLAN]] || Unknown, BB5.0 || Slate || 3.2 MP + [[Video Graphics Array|VGA]] Video Call Camera
+|-
+| [[Nokia 5610 XpressMusic]] || 240x320 24-bit (16M) Color || 2007 || rowspan="3" | [[GSM]]/[[EDGE (telecommunication)|EDGE]]/[[UMTS]]|| Nokia RAP3GS, BB5.0 || Slider || 3.2 MP + [[Trap focus|CIF]] Video Call Camera
+|-
+| '''[[Nokia 5630 XpressMusic]]''' || 240x320 24-bit (16M) Color || 2009 || Nokia RAPUYAMA (Samsung K5W4G2GACA – AL54), BB5.0 || Bar || 3.2 MP + [[Video Graphics Array|VGA]] Video Call Camera
+|-
+| '''[[Nokia 5700 XpressMusic]]''' || 240x320 24-bit (16M) Color || 2007 || Nokia RAPIDO, BB5.0 || Swivel || 2.0 MP
+|-
+|Nokia 5710 XpressAudio
+|240x320 24-bit (16M) Color
+|2022
+|P
+|[[GSM]], [[GPRS]], [[(E)GPRS]], [[High-Speed Downlink Packet Access|HSDPA]], [[High-Speed Uplink Packet Access|HSUPA]] [[Evolved High Speed Packet Access|HSPA+]], [[LTE (telecommunication)|LTE]]
+|Unisoc T107
+|Bar
+|0.3 MP
+|-
+| '''[[Nokia 5730 XpressMusic]]''' || 240x320 24-bit (16M) Color || 2009 || rowspan="3" |D|| [[GSM]] / [[GPRS]] / [[(E)GPRS]] / [[UMTS]] / [[High-Speed Downlink Packet Access|HSDPA]] / [[High-Speed Uplink Packet Access|HSUPA]] / [[WLAN]] || Nokia RAPIDOYAWE (Freescale MXC300-30), BB5.0 || QWERTY slider || 3.2 MP + [[Video Graphics Array|VGA]] Video Call Camera
+|-
+| '''[[Nokia 5800 Navigation Edition]]'''  || 360x640 24-bit (16M) Color || 2008 || rowspan="2" | [[UMTS]]/[[GSM]]/[[EDGE (telecommunication)|EDGE]]/[[HSDPA]]|| rowspan="2" | Nokia RAPIDO, BB5.0 || rowspan="2" | Slate || rowspan="2" | 3.2 MP, [[Autofocus|AF]] + [[Video Graphics Array|VGA]] Video Call Camera
+|-
+| '''[[Nokia 5800 XpressMusic]]'''  || 360x640 24-bit (16M) Color || 2009 
+|}
+
+=====Nokia 6xxx (1995–2010, 2020–2024)=====
+The Nokia 6000 series is Nokia's largest family of phones. Originally they were the 'Classic Business' range,<ref>{{Cite news |title=Nokia ditches letters for all-number names |url=https://www.theregister.com/2011/08/02/nokia_numbered/ |archive-url=https://web.archive.org/web/20250324180200/https://www.theregister.com/2011/08/02/nokia_numbered/ |archive-date=24 March 2025 |access-date=2025-06-01 |language=en |url-status=live }}</ref> notable for their conservative, unisex designs, which made them popular among business users. Some of these are [[smartphone]]s running [[Symbian OS|Symbian]]. After 2007, it consists mostly of mid-rangers with broad appeal, using the 'classic' ([[Candybar (phone)|candybar]]), 'slide' ([[Slider phone|slider]]) and 'fold' ([[Clamshell design|clamshell]]) names with a balance between price, functionality and style.<ref>{{Cite web |date=2007 |title=Form |url=https://www.nokia.com/system/files/files/form20-f-06-pdf.pdf |archive-url=https://web.archive.org/web/20240611001548/https://www.nokia.com/system/files/files/form20-f-06-pdf.pdf |archive-date=11 June 2024 |access-date=2025-06-01 |website=www.nokia.com |url-status=live}}</ref>
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera
+|-
+| [[Nokia 6010]] || 96x65 12-bit (4096) Color || rowspan="7" | 2004 ||D|| [[GSM]] || [[Series 40|S40 1st Edition]] || Nokia UPP8M, DCT4 || rowspan="10" | [[bar (form)|Bar]] || rowspan="7" | None
+|-
+| Nokia 6011i || 96x65 12-bit (4096) Color ||D|| [[CDMA2000|CDMA]] || || Unknown 
+|-
+| Nokia 6012 || 96x65 12-bit (4096) Color ||D|| rowspan="5" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="5"| [[Series 40|S40 1st Edition]] || rowspan="5" | Unknown, DCT4 
+|-
+| Nokia 6015 || 96x65 12-bit (4096) Color ||D
+|-
+| Nokia 6015i || 96x65 12-bit (4096) Color ||D
+|-
+| Nokia 6016i || 96x65 12-bit (4096) Color ||D
+|-
+| Nokia 6019i || 96x65 12-bit (4096) Color ||D
+|-
+| [[Nokia 6020]] || 128x128 16-bit (65,536) Color || rowspan="8" | 2005 ||D|| rowspan="8" | [[GSM]] || rowspan="8"| [[Series 40|S40 2nd Edition]] || rowspan="2" | Nokia UPP8M, DCT4 || 0.3 MP
+|-
+| [[Nokia 6021]] || 128x128 16-bit (65,536) Color ||D|| rowspan="7" | None
+|-
+| [[Nokia 6030]] || 128x128 16-bit (65,536) Color ||D|| rowspan="5" | Nokia UPP4M, DCT4 
+|-
+| Nokia 6060 || 128x160 16-bit (65,536) Color ||D|| rowspan="6" | Flip 
+|-
+| [[Nokia 6060i]] || 128x160 16-bit (65,536) Color ||D
+|-
+| Nokia 6061 || 128x160 16-bit (65,536) Color ||D
+|-
+| [[Nokia 6061i]] || 128x160 16-bit (65,536) Color ||D
+|-
+| [[Nokia 6062]] || 128x160 16-bit (65,536) Color ||D|| Unknown, DCT4 
+|-
+| [[Nokia 6066]] || 128x160 16-bit (65,536) Color || 2007 ||D|| [[CDMA2000|CDMA]] || || Unknown || rowspan="3" | 0.3 MP
+|-
+| [[Nokia 6070]] || 128x160 16-bit (65,536) Color || rowspan="2" | 2006 ||D|| rowspan="5" | [[GSM]] || rowspan="2"| [[Series 40|S40 2nd Edition]] || Nokia UPP8M, DCT4+ || rowspan="4" | Bar 
+|-
+| Nokia 6080 || 128x160 16-bit (65,536) Color ||D|| Nokia UPP8M, DCT4 
+|-
+| [[Nokia 6080 (car phone)|Nokia 6080]] (car phone) || rowspan="2" | 84x48 Monochrome || 1995 ||D|| || rowspan="2" | Unknown, DCT2 || rowspan="2" | None
+|-
+| [[Nokia 6081]] (car phone) || 1997 ||D
+|-
+| Nokia 6085 || rowspan="2" | 128x160 18-bit (262,144) Color || 2006 ||D|| rowspan="2"| [[Series 40|S40 3rd Edition Feature Pack 2]] || Nokia RAPGSM, BB5.0 || rowspan="2" | Flip || rowspan="2" | 0.3 MP
+|-
+| Nokia 6086 || rowspan="2" | 2007 ||D|| [[GSM]]/[[Generic Access Network|UMA]] ([[VoIP]]) || Nokia RAPGSM, DCT4 
+|-
+| [[Nokia 6088]] || 128x160 16-bit (65,536) Color ||D|| [[CDMA2000|CDMA]] || || Unknown || rowspan="4" | Bar || rowspan="4" | None
+|-
+| Nokia 6090 (car phone) || 84x48 Monochrome || rowspan="2" | 1999 ||D|| rowspan="9" | [[GSM]] || || rowspan="2" | Unknown, DCT3 
+|-
+| [[Nokia 6091]] (car phone) || 84x48 Monochrome ||D
+|-
+| [[Nokia 6100]] || 128x128 12-bit (4096) Color || 2002 ||D|| [[Series 40|S40 1st Edition]] || rowspan="6" | Nokia UPP8M, DCT4
+|-
+| [[Nokia 6101]] || 128x160 16-bit (65,536) Color || 2004 ||D|| rowspan="4"| [[Series 40|S40 2nd Edition]] || rowspan="4" | Flip || rowspan="4" | 0.3 MP
+|-
+| [[Nokia 6102]] || 128x160 16-bit (65,536) Color || 2005 ||D
+|-
+| [[Nokia 6102i]] || 128x160 16-bit (65,536) Color || rowspan="2" | 2006 ||D
+|-
+| [[Nokia 6103]] || 128x160 16-bit (65,536) Color ||D
+|-
+| Nokia 6108 || 128x128 12-bit (4096) Color || 2003 ||D|| [[Series 40|S40 1st Edition]] || rowspan="2" | Bar || rowspan="2" | None
+|-
+| [[Nokia 6110]] || 84x48 Monochrome || 1997 ||D|| Series 20 || Texas Instruments MAD2, DCT3 
+|-
+| '''[[Nokia 6110 Navigator]]''' || 240x320 24-bit (16M) Color || 2007 ||D|| [[HSDPA]]/[[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || rowspan="2" | Slider || 2.0 MP w/flash
+|-
+| [[Nokia 6111]] || 128x160 18-bit (262,144) Color || 2005 ||D|| [[GSM]] || [[Series 40|S40 3rd Edition]] || Nokia TIKUEDGE, DCT4.5 || 1.0 MP
+|-
+| [[Nokia 6120]] || 84x48 Monochrome || 1998 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Series 20 || Texas Instruments MAD2, DCT3 || rowspan="5" | Bar || None
+|-
+| '''[[Nokia 6120 Classic]]''' || 240x320 24-bit (16M) Color || rowspan="2" | 2007 ||D|| rowspan="2" | [[HSDPA]]/[[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] || rowspan="4"| [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || rowspan="4" | Nokia RAPIDOYAWE, BB5.0 || rowspan="4" | 2.0 MP
+|-
+| '''[[Nokia 6121 Classic]]''' || 240x320 24-bit (16M) Color ||D
+|-
+| '''[[Nokia 6122 Classic]]''' || 240x320 24-bit (16M) Color || rowspan="2" | 2008 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] 
+|-
+| '''[[Nokia 6124 Classic]]''' || 240x320 24-bit (16M) Color ||D|| [[HSDPA]]/[[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] 
+|-
+| [[Nokia 6125]] || 128x160 18-bit (262,144) Color || rowspan="2" | 2006 ||D|| rowspan="5" | [[GSM]] || rowspan="2"| [[Series 40|S40 3rd Edition Feature Pack 1]] || rowspan="2" | Nokia RAPGSM, BB5.0 || rowspan="2" | Flip || rowspan="2" | 1.3 MP
+|-
+| [[Nokia 6126]] || 128x160 24-bit (16M) Color ||D
+|-
+| Nokia 6130 || 84x48 Monochrome || 1997 ||D|| Series 20 || Texas Instruments MAD2, DCT3 || Bar || None
+|-
+| [[Nokia 6131]] || 320x240 24-bit (16M) Color|| rowspan="2" | 2006 ||D|| rowspan="2"| [[Series 40|S40 3rd Edition Feature Pack 1]] || rowspan="2" | Nokia RAPGSM, BB5.0 || rowspan="4" | Flip || rowspan="2" | 1.3 MP
+|-
+| [[Nokia 6133]] || 320x240 24-bit (16M) Color||D
+|-
+| [[Nokia 6135]] || 128x160 16-bit (65,536) Color || 2005 ||D|| [[CDMA2000|CDMA]] || || Unknown, BB5.0 || 0.3 MP
+|-
+| [[Nokia 6136]] || 128x160 18-bit (262,144) Color || 2006 ||D|| [[GSM]]/[[Generic Access Network|UMA]] ([[VoIP]]) || [[Series 40|S40 3rd Edition Feature Pack 1]] || Nokia RAPGSM, BB5.0 || 1.3 MP
+|-
+| Nokia 6138|| rowspan="2" | 84x48 Monochrome || 1997 || rowspan="3" |D|| rowspan="2" | [[GSM]] || rowspan="2"| Series 20 || rowspan="2" | Texas Instruments MAD2, DCT3 || rowspan="3" | Bar || rowspan="2" | None
+|-
+| [[Nokia 6150]] || 1998 
+|-
+| Nokia 6151 || 128x160 (262,144) Color || 2006 || [[GSM]]/[[WCDMA]] || [[Series 40|S40 3rd Edition Feature Pack 1]] || Nokia RAP3G, BB5.0 || 1.3 MP
+|-
+| [[Nokia 6152]]|| 128x160 18-bit (262,144) Color<br />96x65 16-bit (65,536) Color (external) || 2006 ||D|| rowspan="3" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || || rowspan="3" | Unknown, DCT4 || rowspan="3" | Flip || rowspan="11" | None
+|-
+| Nokia 6155|| 128x160 18-bit (262,144) Color<br />96x65 16-bit (65,536) Color (external) || rowspan="2" | 2005 ||D
+|-
+| [[Nokia 6155i]]|| 128x160 18-bit (262,144) Color<br />96x65 16-bit (65,536) Color (external) ||D
+|-
+| [[Nokia 6160]]|| 84x48 Monochrome || rowspan="6" | 1998 ||D|| rowspan="6" | [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="6"| Series 20 || rowspan="6" | Texas Instruments MAD2, DCT3 || rowspan="2" | Bar 
+|-
+| [[Nokia 6160i]]|| 84x48 Monochrome ||D
+|-
+| Nokia 6161|| 84x48 Monochrome  ||D|| rowspan="4" | Flip
+|-
+| Nokia 6161i|| 84x48 Monochrome  ||D
+|-
+| Nokia 6162|| 84x48 Monochrome  ||D
+|-
+| Nokia 6162i|| 84x48 Monochrome  ||D
+|-
+| Nokia 6165i|| 128x160 18-bit (262,144) Color<br />96x65 16-bit (65,536) Color (external) || 2005 ||D|| [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || || Unknown || Flip 
+|-
+| [[Nokia 6170]] || 128x160 16-bit (65,536) Color || 2004 ||D|| [[GSM]] || [[Series 40|S40 2nd Edition]] || Nokia TIKUEDGE, DCT4.5 || Flip 
+|-
+| [[Nokia 6175i]] || 128x160 18-bit (262,144) Color || 2004 ||D|| rowspan="4" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || || Unknown || Flip || 1.3 MP
+|-
+| [[Nokia 6185]]|| Monochrome || rowspan="3" | 1999 ||D|| rowspan="4"| Series 20 || rowspan="4" | Texas Instruments MAD2, DCT3 || rowspan="5" | Bar || rowspan="5" | None
+|-
+| [[Nokia 6185i]]|| Monochrome ||D
+|-
+| Nokia 6188|| Monochrome ||D
+|-
+| Nokia 6190 || 84x48 Monochrome || 1997 ||D|| rowspan="2" | [[GSM]] 
+|-
+| Nokia 6200|| 128x128 12-bit (4096) Color || 2003 ||D|| [[Series 40|S40 1st Edition]] || Nokia UPP8M, DCT4 
+|-
+| [[Nokia 6205]] || 128x128 18-bit (262,144) Color || rowspan="2" | 2008 ||D|| rowspan="2" | [[CDMA2000|CDMA]] || || rowspan="2" | Unknown || rowspan="2" | Flip || rowspan="2" | 1.2 MP
+|-
+| [[Nokia 6206]] || 128x128 18-bit (262,144) Color ||D
+|-
+| [[Nokia 6208 classic]] || 24-bit (16M) Color || 2009 || C || rowspan="2" | [[GSM]] || [[Series 40|S40 5th Edition Feature Pack 1]] || Unknown, BB5.0 || rowspan="2" | Bar || 3.2 MP
+|-
+| [[Nokia 6210]] || 96x60 Monochrome || 2000 ||D|| Series 20 || Texas Instruments MAD2WD1, DCT3 || None
+|-
+| '''[[Nokia 6210 Navigator]]''' || 240x320 24-bit (16M) Color || 2008 ||D|| [[GSM]] / [[GPRS]] / [[(E)GPRS]] / [[UMTS]] / [[High-Speed Downlink Packet Access|HSDPA]] / [[High-Speed Uplink Packet Access|HSUPA]] / [[GPS]] / [[A-GPS]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || rowspan="2" | Unknown, BB5.0 || Slider || 3.2 MP
+|-
+| Nokia 6212 classic || 24-bit (16M) Color || 2009 || D || [[GSM]]/[[UMTS]] || [[Series 40|S40 5th Edition Feature Pack 1]] || Bar || 2.0 MP
+|-
+| Nokia 6215i || 128x128 18-bit (262,144) Color || 2006 ||D|| [[CDMA2000|CDMA]] || || Unknown || Flip || None
+|-
+| Nokia 6216 classic || 24-bit (16M) Color || 2009 || C || [[GSM]]/[[UMTS]]  || [[Series 40|S40 5th Edition Feature Pack 1]] || Unknown, BB5.0 || Bar || 2.0 MP
+|-
+| Nokia 6220 || 128x128 12-bit (4096) Color || 2003 ||D|| [[GSM]] || [[Series 40|S40 1st Edition]] || Nokia UPP8M, DCT4 || Bar || 0.3 MP
+|-
+| '''[[Nokia 6220 classic]]''' || 240x320 24-bit (16M) Color 2.2" || 2008 ||D|| [[GSM]] / [[GPRS]] / [[UMTS]] / [[High-Speed Downlink Packet Access|HSDPA]] / [[High-Speed Uplink Packet Access|HSUPA]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Unknown, BB5.0 || Bar || 5.0 MP, [[Carl Zeiss]] lens, [[Xenon Flash]]
+|-
+| Nokia 6225 || 128x128 12-bit (4096) Color || rowspan="2" | 2004 ||D|| [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || [[Series 40|S40 1st Edition]] || Unknown, DCT4 || Bar || rowspan="2" | 0.3 MP
+|-
+| [[Nokia 6230]] || 128x128 16-bit (65,536) Color ||D|| rowspan="2" | [[GSM]] || rowspan="2"| [[Series 40|S40 2nd Edition]] || rowspan="2" | Nokia TIKUEDGE, DCT4.5 || Bar 
+|-
+| [[Nokia 6230i]] || 208x208 16-bit (65,536) Color || 2005 ||D|| Bar || 1.3 MP
+|-
+| [[Nokia 6233]] || 320x240 18-bit (262,144) Color || rowspan="2" | 2006 ||D|| rowspan="2" | [[UMTS]]/[[GSM]] || rowspan="2"| [[Series 40|S40 3rd Edition Feature Pack 1]] || rowspan="2" | Nokia RAP3G, BB5.0 || Bar || rowspan="2" | 2.0 MP
+|-
+| [[Nokia 6234]] || 320x240 18-bit (262,144) Color ||D|| Bar 
+|-
+| Nokia 6235 || 128x128 16-bit (65,536) Color || rowspan="3" | 2005 ||D|| [[CDMA2000|CDMA]] || rowspan="3"| [[Series 40|S40 2nd Edition]] || rowspan="3" | Nokia TIKUEDGE, DCT4.5 || Bar || rowspan="3" | 0.3 MP
+|-
+| [[Nokia 6235i]] || 128x128 16-bit (65,536) Color ||D|| rowspan="2" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || Bar 
+|-
+| [[Nokia 6236i]] || 128x128 16-bit (65,536) Color ||D|| Bar 
+|-
+| [[Nokia 6250]] || 96x65 Monochrome || 2000 ||D|| [[GSM]] || Series 20 || Texas Instruments MAD2WD1, DCT3 || Bar || None
+|-
+| [[Nokia 6255]] || 128x160 16-bit (65,536) Color || rowspan="4" | 2004 ||D|| rowspan="3" | [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="3"| [[Series 40|S40 2nd Edition]] || rowspan="3" | Nokia TIKUEDGE, DCT4.5 || rowspan="4" | Flip || rowspan="4" | 0.3 MP
+|-
+| Nokia 6255i || 128x160 16-bit (65,536) Color ||D
+|-
+| [[Nokia 6256i]] || 128x160 16-bit (65,536) Color ||D
+|-
+| Nokia 6260|| 176x208 16-bit (65,536) Color ||D|| [[GSM]] || [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 1]] || Nokia UPP_WD2, DCT4 
+|-
+| [[Nokia 6260 Slide]] || 320x480 24-bit (16M) Color || rowspan="2" | 2008 ||D|| [[GSM]]/[[WCDMA]]/[[HSDPA]]/[[HSUPA]]/[[VoIP]] || [[Series 40|S40 6th Edition]] || Unknown, BB5.0 || Slider || 5.0 MP
+|-
+| Nokia 6263 || 240x320 24-bit (16M) Color ||D|| [[GSM]]/[[WCDMA]] [[EGPRS]] [[HSCSD]] || [[Series 40|S40 5th Edition]] || Nokia RAP3GS, BB5.0 || Flip || 1.0 MP
+|-
+| Nokia 6265 || 320x240 18-bit (262,144) Color || 2005 ||D|| [[CDMA2000|CDMA]] || [[Series 40|S40 3rd Edition]] || Unknown || Slider || rowspan="12" | 2.0 MP
+|-
+| Nokia 6267|| 320x240 24-bit (16M) Color || 2007 ||D|| [[UMTS]]/[[GSM]] || [[Series 40|S40 5th Edition]] || Nokia RAP3GS, BB5.0 || Flip 
+|-
+| [[Nokia 6268]] || 320x240 18-bit (262,144) Color || rowspan="2" | 2005 ||D|| [[CDMA2000|CDMA]] || || Unknown || rowspan="2" | Slider 
+|-
+| [[Nokia 6270]] || 320x240 18-bit (262,144) Color ||D|| [[GSM]] || [[Series 40|S40 3rd Edition]] || Nokia RAPGSM, BB5.0 
+|-
+| Nokia 6275 || 320x240 18-bit (262,144) Color || rowspan="2" | 2006 ||D|| [[CDMA2000|CDMA]] || rowspan="2"| [[Series 40|S40 3rd Edition]] || Unknown || rowspan="2" | Bar 
+|-
+| [[Nokia 6275i]] || 320x240 18-bit (262,144) Color ||D|| [[CDMA2000|CDMA]] || Unknown 
+|-
+| [[Nokia 6280]] || 320x240 18-bit (262,144) Color || rowspan="2" | 2005 ||D|| rowspan="4" | [[UMTS]]/[[GSM]] || rowspan="3"| [[Series 40|S40 3rd Edition]] || Nokia RAP3G, BB5.0 || rowspan="3" | Slider 
+|-
+| Nokia 6282 || 320x240 18-bit (262,144) Color ||D|| Nokia RAP3G, BB5.0 
+|-
+| [[Nokia 6288]] || 320x240 18-bit (262,144) Color || rowspan="3" | 2006 ||D|| Nokia RAP3G, BB5.0 
+|-
+| '''[[Nokia 6290]]''' || 240x320 24-bit (16M) Color<br />128x160 16-bit (262,144) Color (external) ||D|| [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || Flip 
+|-
+| Nokia 6300 || 320x240 24-bit (16M) Color ||D|| [[GSM]] || [[Series 40|S40 3rd Edition Feature Pack 2]] || Nokia RAPGSM, BB5.0 || Bar 
+|-
+| [[Nokia 6300i]] || 320x240 24-bit (16M) Color || 2008 ||D|| [[GSM]] and [[VoIP]] || [[Series 40|S40 5th Edition Feature Pack 1]] || Nokia RAPGSM, BB5.0 || Bar 
+|-
+|id="Nokia_6300_4G"| [[Nokia 6300 4G]] || 240x320 24-bit (16M) Color || 2020 ||D|| [[LTE (telecommunication)|LTE]]/[[High Speed Packet Access|HSPA]]/[[GSM]] || KaiOS || Qualcomm QC8909 Snapdragon 210 || Bar || VGA
+|-
+| [[Nokia 6301]] || 320x240 24-bit (16M) Color || 2008 ||D|| [[GSM]]/[[Generic Access Network|UMA]]/[[WLAN]] (through mobile data) || [[Series 40|S40 5th Edition Feature Pack 1]] || Nokia RAPGSM, BB5.0 || Bar || 2.0 MP
+|-
+| [[Nokia 6303 classic]] || 320x240 32-bit (16M) colour || 2009 ||D|| rowspan="2" | [[GSM]] || rowspan="2"| [[Series 40|S40 6th Edition]] || Nokia RAPGSM, BB5.0 || Bar || rowspan="2" | 3.2 MP
+|-
+| [[Nokia 6303i classic]] || 320x240 32-bit (16M) colour || 2010 ||D|| Nokia RAPGSM, BB5.0 || Bar 
+|-
+| [[Nokia 6305i]] || 320x240 18-bit (262,144) Color || 2006 ||D|| [[CDMA2000|CDMA]] || || Unknown || Slider || 2.0 MP
+|-
+| [[Nokia 6310]] || 96x65 Monochrome || 2001 ||D|| rowspan="4" | [[GSM]] || rowspan="2"| [[Nokia Series 30|Series 30]] || rowspan="2" | Nokia UPP8M, DCT4 || rowspan="2" | Bar || rowspan="2" | None
+|-
+| [[Nokia 6310i]] || 96x65 Monochrome || 2002 ||D
+|-
+| [[Nokia 6310 (2021)]] || 320x240 18-bit (262,144) Color || 2021 || rowspan="2" |P|| rowspan="2"| [[Series 30+]] || rowspan="2" | Unisoc 6531F || Bar || rowspan="2" | VGA
+|-
+| [[Nokia 6310 (2024)]] || 320x240 24-bit (16M) Color || 2024 || Bar 
+|-
+| Nokia 6315i || 128x160 18-bit (262,144) Color || 2006 ||D|| rowspan="2" | [[CDMA2000|CDMA]] || || Qualcomm MSM6500 || Flip || None
+|-
+| [[Nokia 6316 Slide]] || 320x240 18-bit (262,144) Color || 2010 ||D|| || Qualcomm QSC6085 || Slider || 2.0 MP
+|-
+| [[Nokia 6340]]|| 96x65 Monochrome || 2003 ||D|| rowspan="2" | [[GSM]]/[[Digital AMPS|TDMA]] || rowspan="2"| [[Nokia Series 30|Series 30]] || rowspan="2" | Nokia UPP8M, DCT4 || rowspan="2" | Bar || rowspan="2" | None
+|-
+| [[Nokia 6340i]]|| 96x65 Monochrome || 2002 ||D
+|-
+| [[Nokia 6350]]|| 240x320 16-bit (65,536) Color || 2009 ||D|| [[HSDPA]] || [[Series 40|S40 6th Edition]] || Unknown || Flip || 2.0 MP
+|-
+| [[Nokia 6360]] || 96x65 Monochrome || 2001 ||D|| [[Digital AMPS|TDMA]] || rowspan="3"| [[Nokia Series 30|Series 30]] || rowspan="4" | Nokia UPP8M, DCT4 || rowspan="3" | Bar || rowspan="4" | None
+|-
+| Nokia 6370|| 96x65 Monochrome || rowspan="3" | 2002 ||D|| [[CDMA2000|CDMA]] 
+|-
+| Nokia 6385|| 96x65 Monochrome ||D|| [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] 
+|-
+| [[Nokia 6500 (original)|Nokia 6500]] || 96x65 Monochrome ||D|| [[GSM]] || [[Nokia Series 30|Series 30]] || Slider
+|-
+| [[Nokia 6500 classic]] || 240x320 24-bit (16M) Color || rowspan="2" | 2007 ||D|| rowspan="2" | [[GSM]]/[[UMTS]] || rowspan="2"| [[Series 40|S40 5th Edition Feature Pack 1]] || rowspan="2" | Nokia RAP3GS, BB5.0 || Bar || 2.0 MP
+|-
+| [[Nokia 6500 slide]] || 240x320 24-bit (16M) Color ||D|| Slider || 3.2 MP
+|-
+| [[Nokia 6510]] || 96x65 Monochrome || 2002 ||D|| [[GSM]] || [[Nokia Series 30|Series 30]] || Nokia UPP8M, DCT4 || Bar || None
+|-
+| [[Nokia 6555]] || 240x320 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[UMTS]] || [[Series 40|S40 5th Edition]] || Unknown, BB5.0 || Flip || 1.3 MP
+|-
+| [[Nokia 6560]] || 128x128 12-bit (4096) Color || rowspan="2" | 2003 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || rowspan="2"| [[Series 40|S40 1st Edition]] || rowspan="4" | Nokia UPP8M, DCT4 || rowspan="5" | Bar || rowspan="4" | None
+|-
+| [[Nokia 6585]]|| 128x128 12-bit (4096) Color ||D|| [[CDMA2000|CDMA]]/[[Advanced Mobile Phone System|AMPS]] 
+|-
+| [[Nokia 6590]]|| 96x65 Monochrome || 2002 ||D|| rowspan="3" | [[GSM]] || rowspan="2"| [[Nokia Series 30|Series 30]]
+|-
+| [[Nokia 6590i]]|| 96x65 Monochrome || rowspan="2" | 2003 ||D
+|-
+| '''[[Nokia 6600]]''' || 176x208 16-bit (65,536) Color ||D|| [[S60 (software platform)#S60 editions|S60 2nd Edition]] || Nokia UPP_WD2, DCT4 || 0.3 MP
+|-
+| [[Nokia 6600 fold]] || 240x320 24-bit (16M) Color || rowspan="2" | 2008 ||D|| rowspan="3" | [[UMTS]]/[[GSM]] || rowspan="3"| [[Series 40|S40 5th Edition Feature Pack 1]] || Unknown, BB5.0 || Flip || 2.0 MP
+|-
+| [[Nokia 6600 slide]] || 240x320 24-bit (16M) Color ||D|| rowspan="2" | Nokia RAP3G, BB5.0 || rowspan="2" | Slider || 3.2 MP
+|-
+| [[Nokia 6600i slide]] || 240x320 24-bit (16M) Color || 2009 ||D|| 5.0 MP
+|-
+| [[Nokia 6610]] || 128x128 12-bit (4,096) Color || 2002 ||D|| rowspan="3" | [[GSM]] || rowspan="2"| [[Series 40|S40 1st Edition]] || rowspan="3" | Nokia UPP8M, DCT4 || Bar || None
+|-
+| [[Nokia 6610i]] || 128x128 12-bit (4,096) Color || 2004 ||D|| Bar || 0.1 MP
+|-
+| '''[[Nokia 6620]]''' || 176x208 16-bit (65,536) Color || 2005 ||D|| [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 1]] || rowspan="4" | Bar || 2.0 MP
+|-
+| '''[[Nokia 6630]]''' || 176x208 16-bit (65,536) Color || rowspan="2" | 2004 ||D|| [[UMTS]]/[[GSM]] || rowspan="2"| [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 2]] || rowspan="2" | Nokia RAP3G, BB5.0 || 1.3 MP
+|-
+| '''[[Nokia 6638]]''' || 176x208 16-bit (65,536) Color ||C|| [[CDMA2000|CDMA]]/[[GSM]]|| 1.2 MP
+|-
+| [[Nokia 6650]] || 128x160 12-bit (4096) Color || 2003 ||D|| [[UMTS]]/[[GSM]] || [[Series 40|S40 1st Edition]] || Nokia TIKU, DCT4.5 || None
+|-
+| '''[[Nokia 6650 fold]]''' || 240x320 18-bit (262,144) Color || 2008 ||D|| [[HSDPA]]/[[GSM]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Freescale MXC300-30, BB5.0 || Flip || 2.0 MP
+|-
+| [[Nokia 6651]]|| 128x160 12-bit (4096) Color || rowspan="2" | 2004 ||D|| [[UMTS]]/[[GSM]] || [[Series 40|S40 1st Edition]] || Nokia TIKU, DCT4.5 || rowspan="6" | Bar || None
+|-
+| '''[[Nokia 6670]]''' || 176x208 16-bit (65,536) Color ||D|| [[GSM]] || [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 1]] || Nokia UPP_WD2, DCT4 || 1.0 MP
+|-
+| '''[[Nokia 6680]]''' || 176x208 18-bit (262,144) Color || rowspan="3" | 2005 ||D|| [[UMTS]]/[[GSM]] || rowspan="3"| [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 2]] || rowspan="3" | Nokia RAP3G, BB5.0 || 1.3 MP + VGA
+|-
+| '''[[Nokia 6681]]''' || 176x208 18-bit (262,144) Color ||D|| rowspan="2" | [[GSM]] || rowspan="2" | 1.3 MP
+|-
+| '''[[Nokia 6682]]''' || 176x208 18-bit (262,144) Color ||D
+|-
+| [[Nokia 6700 classic]] || 240x320 24-bit (16M) Color || 2009 ||D|| rowspan="2" | [[HSDPA]]/[[GSM]] || [[Series 40|S40 6th Edition]] || rowspan="2" | Nokia RAPUYAMA, BB5.0 || rowspan="2" | 5.0 MP
+|-
+| [[Nokia 6700 slide]] || 240x320 24-bit (16M) Color || 2010 ||D|| [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Slider 
+|-
+| '''Nokia 6708''' || 208x320 16-bit (65K) Color || 2005 ||D|| [[GPRS]]/[[GSM]] || [[UIQ#List of UIQ 2.x phones|UIQ 2.1]] || Unknown, BB5.0 || Bar || 1.3 MP
+|-
+| '''[[Nokia 6710 Navigator]]''' || 240x320 24-bit (16M) Color || rowspan="8" | 2009 ||D|| [[HSDPA]]/[[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] || rowspan="3"| [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || rowspan="3" | Nokia RAPUYAMA, BB5.0 || Slider || rowspan="2" | 5.0 MP
+|-
+| '''[[Nokia 6720 classic]]''' || 240x320 24-bit (16M) Color ||D|| [[HSDPA]]/[[GSM]] || Bar 
+|-
+| '''Nokia 6730 classic''' || 240x320 24-bit (16M) Color ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]] || Bar || 3.2 MP
+|-
+| [[Nokia 6750 Mural]]|| 240x320 24-bit (16M) Color ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[HSCSD]]/[[HSDPA]] || [[Series 40|S40 6th Edition]] || Unknown, BB5.0 || Flip|| 2.0 MP
+|-
+| '''[[Nokia 6760 Slide]]''' || 320x240 24-bit (16M) Color ||D|| [[HSDPA]]/[[GSM]] || rowspan="4"| [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Nokia RAPIDO, BB5.0 || rowspan="4" | Slider || 3.2 MP
+|-
+| '''[[Nokia 6788]]''' || 240x320 24-bit (16M) Color ||D|| rowspan="2" | [[GSM]] || rowspan="2" | Unknown, BB5.0 || rowspan="2" | 5.0 MP
+|-
+| '''[[Nokia 6788i]]''' || 240x320 24-bit (16M) Color ||D
+|-
+| '''[[Nokia 6790 Surge]]''' || 320x240 24-bit (16M) Color ||D|| [[HSDPA]]/[[GSM]] || Nokia RAPIDO, BB5.0 || 3.2 MP
+|-
+| [[Nokia 6800]] || 128x128 12-bit (4096) Color || 2003 ||D|| rowspan="4" | [[GSM]] || rowspan="3"| [[Series 40|S40 1st Edition]] || rowspan="4" | Nokia UPP8M, DCT4 || rowspan="4" | Bar/flip || rowspan="4" | None
+|-
+| [[Nokia 6810]] || 128x128 12-bit (4096) Color || rowspan="2" | 2004 ||D
+|-
+| [[Nokia 6820]] || 128x128 12-bit (4096) Color ||D
+|-
+| [[Nokia 6822]] || 128x128 16-bit (65,536) Color || 2005 ||D|| [[Series 40|S40 2nd Edition]]
+|}
+
+Nokia 6136 UMA is the first mobile phone to include [[Generic Access Network|Unlicensed Mobile Access]]. Nokia 6131 NFC is the first mobile phone to include [[Near Field Communication]].
+
+=====Nokia 7xxx – Fashion and Experimental series (1999–2010)=====
+The Nokia 7000 series is a family of Nokia phones with two uses. Most phones in the 7000 series are targeted towards fashion-conscious users, often with feminine styling to appeal to women. Some phones in this family also test features. The 7000 series are considered to be a more consumer-oriented family of phones when contrasted to the business-oriented 6000 series. The family is also distinguished from the 3000-series phones as being more mature and female-oriented, while the 3000-series was largely targeted towards the youth market.
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !! Status !! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera
+|-
+| Nokia 7020 || 240x320 18-bit (262,144) Color || 2009 || rowspan="22" |D|| rowspan="2" | [[GSM]] || [[Series 40|S40 6th Edition]] || Unknown, BB5.0 || rowspan="2" | [[Flip (form)|Flip]] || 2.0 MP
+|-
+| [[Nokia 7070 Prism]] || 128x160 16-bit (65,536) Color || 2008 || [[Series 40|S40 5th Edition]] || Nokia UPP8M, DCT4+ || None
+|-
+| [[Nokia 7088]] || 128x160 16-bit (65,536) Color || 2007 || [[CDMA2000|CDMA]] || || Unknown || rowspan="2" | Slider || None
+|-
+| Nokia 7100 Supernova || 240x320 16-bit (65,536) Color || 2008 || rowspan="2" | [[GSM]]|| [[Series 40|S40 5th Edition Feature Pack 1]] || Nokia UPP8M, DCT4+ || 1.3 MP
+|-
+| [[Nokia 7110]] || 96x65 Monochrome || 1999 || rowspan="3"| Series 20 || rowspan="3" | Nokia MAD2PR1, DCT3 || rowspan="3" | Slider || None
+|-
+| [[Nokia 7160]] || 96x65 Monochrome || rowspan="2" | 2000 || [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || None
+|-
+| [[Nokia 7190]] || 96x65 Monochrome || rowspan="2" | [[GSM]]|| None
+|-
+| Nokia 7200|| 128x128 16-bit (65,536) Color || 2004 || [[Series 40|S40 1st Edition]] || Nokia UPP8M, DCT4 || rowspan="3" | [[Flip (form)|Flip]] || 0.3 MP
+|-
+| [[Nokia 7205 Intrigue]] || 240x320 18-bit (262,144) Color || 2009 || rowspan="2" | [[CDMA2000|CDMA]] || || rowspan="2" | Unknown || 2.0 MP
+|-
+| [[Nokia 7208]] || 240x320 18-bit (262,144) Color || 2009 || || 2.0 MP
+|-
+| [[Nokia 7210]] || 128x128 12-bit (4096) Color || 2002 || rowspan="2" | [[GSM]] || [[Series 40|S40 1st Edition]] || Nokia UPP8M, DCT4 || rowspan="2" | [[Bar (form)|Bar]] || None
+|-
+| Nokia 7210 Supernova|| 240x320 18-bit (262,144) Color || 2008 || [[Series 40|S40 5th Edition Feature Pack 1]] || Nokia RAPGSM, BB5.0 || 2.0 MP
+|-
+| [[Nokia 7230]] || 240x320 18-bit (262,144) Color || 2010 || [[GSM]], [[UMTS]] || [[Series 40|S40 6th Edition]] || Nokia RAP3GS, BB5.0 || [[Slider (mobile phones)|Slider]] || 3.2 MP
+|-
+| [[Nokia 7250]] || 128x128 12-bit (4096) Color || rowspan="2" | 2003 || rowspan="9" | [[GSM]] || rowspan="2"| [[Series 40|S40 1st Edition]] || rowspan="3" | Nokia UPP8M, DCT4 || rowspan="3" | Bar || rowspan="2" | 0.1 MP
+|-
+| [[Nokia 7250i]] || 128x128 12-bit (4096) Color 
+|-
+| [[Nokia 7260]]|| 128x128 16-bit (65,536) Color || rowspan="3" | 2004 || rowspan="3" | [[Series 40|S40 2nd Edition]] || rowspan="3" | 0.3 MP
+|-
+| Nokia 7270|| 128x160 16-bit (65,536) Color || rowspan="2" | Nokia TIKUEDGE, DCT4 || Flip 
+|-
+| [[Nokia 7280]] || 104x208 16-bit (65,536) Color || Slider
+|-
+| Nokia 7310 Supernova || 240x320 24-bit (16M) Color || 2008 || [[Series 40|S40 5th Edition Feature Pack 1]] || Nokia RAP3GS, BB5.0 || rowspan="2" | [[Bar (form)|Bar]] || 2.0 MP
+|-
+| [[Nokia 7360]] || 128x160 16-bit (65,536) Color || 2005 || [[Series 40|S40 2nd Edition]] || Nokia UPP8M, DCT4 || 0.3 MP
+|-
+| [[Nokia 7370]] || 240x320 18-bit (262,144) Color || rowspan="5" | 2006 || [[Series 40|S40 3rd Edition]] || rowspan="2" | Nokia RAPGSM, BB5.0 || rowspan="2" | [[Swivel]]|| 1.3 MP
+|-
+| [[Nokia 7373]] || 240x320 18-bit (262,144) Color || [[Series 40|S40 3rd Edition Feature Pack 2]] || 2.0 MP
+|-
+| [[Nokia 7376]] || 240x320 24-bit (16M) Color ||C|| [[GSM]]/[[UMTS]] || || Nokia RAPGSM(?), BB5.0 || Flip || 3.2 MP
+|-
+| [[Nokia 7380]] || 104x208 16-bit (65,536) Color || rowspan="8" |D|| [[GSM]] || [[Series 40|S40 2nd Edition]] || Unknown, DCT4 || Bar || 2.0 MP
+|-
+| [[Nokia 7390]] || 240x320 24-bit (16M) Color || [[GSM]]/[[UMTS]] || [[Series 40|S40 3rd Edition Feature Pack 2]] || Nokia RAP3G, BB5.0 || Flip || 3.0 MP
+|-
+| [[Nokia 7500 Prism]] || 240x320 24-bit (16M) Color || 2007 || [[GSM]] || [[Series 40|S40 5th Edition]] || Nokia RAPGSM, BB5.0 || Bar || rowspan="2" | 2.0 MP
+|-
+| [[Nokia 7510 Supernova]] || 240x320 24-bit (16M) Color || 2009 || [[GSM]]/[[Unlicensed Mobile Access|UMA]] || [[Series 40|S40 6th Edition]] || Nokia RAP3GS, BB5.0 || Flip 
+|-
+| [[Nokia 7600]] || 128x160 16-bit (65,536) Color || 2003 || [[GSM]]/[[UMTS]] || [[Series 40|S40 1st Edition]] || Nokia TIKU, DCT4.5 || Bar || 0.3 MP
+|-
+| '''[[Nokia 7610]]''' || 176x208 16-bit (65,536) Color || 2004 || rowspan="4" | [[GSM]] || [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 1]] || Nokia UPP_WD2, DCT4 || Bar || 1.0 MP
+|-
+| Nokia 7610 Supernova || 240x320 24-bit (16M) Color || 2008 || [[Series 40|S40 5th Edition Feature Pack 1]] || Nokia RAP3GS, BB5.0 || rowspan="2" | Slider || 3.2 MP
+|-
+| '''[[Nokia 7650]]''' || 176x208 12-bit (4096) Color || 2002 || [[S60 (software platform)#S60 editions|S60 1st Edition]] || Nokia UPP_WD2, DCT4 || rowspan="2" | 0.3 MP
+|-
+| '''[[Nokia 7700]]''' || 640x320 16-bit (65,536) Color || 2004 ||C|| [[Series 90 (software platform)|Series 90]] ||Texas Instruments OMAP 1510 ||
+|-
+| [[Nokia 7705 Twist]]|| 320x240 18-bit (262,144) Color || 2009 || rowspan="4" |D|| [[CDMA2000|CDMA]] || || Qualcomm QSC6075 || Swivel || 3.0 MP
+|-
+| '''[[Nokia 7710]]''' || 640x320 16-bit (65,536) Color || 2005 || [[GSM]] || [[Series 90 (software platform)|Series 90]] || Nokia UPP8M, DCT4 || Slate || 1.0 MP
+|-
+| [[Nokia 7900 Prism]] || 240x320 24-bit (16M) Color || 2007 || rowspan="2" | [[GSM]], [[GPRS]], [[EDGE (telecommunication)|EDGE]], [[UMTS]]|| rowspan="2"| [[Series 40|S40 5th Edition Feature Pack 1]] || rowspan="2" | Nokia RAP3GS, BB5.0 || rowspan="2"| Bar || rowspan="2" | 2.0 MP
+|-
+| [[Nokia 7900 Crystal Prism]] || 240x320 24-bit (16M) Color || 2008 
+|}
+
+The 7110 was the first Nokia phone with a [[Wireless Application Protocol|WAP]] browser. WAP was significantly hyped up during the 1998–2000 Internet boom. However WAP did not meet these expectations and uptake was limited. Another industry first was the flap, which slid from beneath the phone with a push from the release button. Unfortunately the cover was not too durable. The 7110 was also the only phone to feature a navi-roller key.
+
+The 7250i was a slightly improved version of the Nokia 7250. It includes [[XHTML]] and OMA Forward lock [[digital rights management]]. The phone has exactly the same design as the 7250. This phone is far more popular than the 7250 and has been made available on pre-paid packages and therefore it is very popular amongst youths in the UK and other European countries.
+
+The 7510 Supernova was a phone exclusive to [[T-Mobile USA]]. Only some units of this model have Wi-Fi chips with [[Unlicensed Mobile Access|UMA]]. The Wi-Fi adapter on this phone supports up to [[Wi-Fi Protected Access|WPA2]] encryption if present. This phone uses Xpress-On Covers.
+
+The 7650 was the first [[Series 60]] [[smartphone]] of Nokia. It was quite basic compared to smartphones, it didn't have [[MultiMediaCard|MMC]] slot, but it had a camera.
+
+The 7610 was Nokia's first smartphone featuring a [[megapixel]] camera (1,152x864 pixels), and is targeted towards the fashion conscious individual. [[End-user]]s can also use the 7610 with [[Nokia Lifeblog]]. Other pre-installed applications include the [[Opera (web browser)|Opera]] and Kodak Photo Sharing. It is notable for its looks, having opposite corners rounded off. It comes with a 64&nbsp;MB [[Multi Media Card|Reduced Size MMC]]. The main [[Central processing unit|CPU]] is an [[ARM architecture|ARM]] compatible chip (ARM4T architecture) running at 123&nbsp;MHz.
+
+The 7710's 640x320 screen was a touch screen phone.
+
+=====Nokia 8xxx (1996–2007, 2018–present)=====
+The Nokia 8000 series was originally referred to as the company's 'Premium' range of handsets including luxury phones.<ref>{{Cite web |title=Nokia 8800 announced |url=https://www.gsmarena.com/nokia_8800_announced-news-117.php |access-date=2025-06-01 |website=GSMArena.com |language=en-US}}</ref> This series is characterized by ergonomics and attractiveness. The internals of the phone are similar to those in different series and so on that level offer nothing particularly different, however the physical handset itself offers a level of functionality which appeals to users who focus on ergonomics. The front slide keypad covers offered a pseudo-flip that at the time Nokia were unwilling to make. Materials used increased the cost and hence exclusivity of these handsets.
+
+The only exception to the rule (there are many in different series) is the 82xx and 83xx which were very small and light handsets.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera !! Notes
+|-
+| Nokia 8000 4G|| 320x240 24-bit (16M) Color || 2021 ||D|| [[LTE (telecommunication)|LTE]]/[[High Speed Packet Access|HSPA]]/[[GSM]] || [[KaiOS]] ||Qualcomm MSM8909 Snapdragon 210 || Bar || 2 MP ||
+|-
+| [[Nokia 8110]] || 84x48 Monochrome || 1996 ||D|| [[GSM]] || || Unknown, DCT2 || Slider || None ||
+|-
+| [[Nokia 8110i]] || 84x48 Monochrome || 1997 ||D|| [[GSM]] || || Unknown, DCT2 || Slider || None ||
+|-
+| [[Nokia 8110 4G]] || 240x320 18-bit (262,144) Color || 2018||D|| [[LTE (telecommunication)|LTE]]/[[High Speed Packet Access|HSPA]]/[[GSM]] || KaiOS || Qualcomm MSM8905 Snapdragon 205 || Slider || 2 MP ||
+|-
+| [[Nokia 8146]]|| 84x48 Monochrome || 1998 ||D|| [[GSM]] || || Unknown, DCT2 || Slider || None ||
+|-
+| [[Nokia 8148]]|| 84x48 Monochrome || 1998 ||D|| [[GSM]] || || Unknown, DCT2 || Slider || None ||
+|-
+| [[Nokia 8148i]]|| 84x48 Monochrome || 1998 ||D|| [[GSM]] || || Unknown, DCT2 || Slider || None ||
+|-
+| [[Nokia 8208]] || 320x240 24-bit (16M) Color || 2009 ||D|| [[CDMA2000|CDMA]] || || Qualcomm QSC6085 || Slider || 3.2 MP || 
+|-
+| [[Nokia 8210]] || 84x48 Monochrome || 1999 ||D|| [[GSM]] || Series 20 || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8210 4G]] || 240x320 18-bit (262,144) Color || 2022 ||D|| [[LTE (telecommunication)|LTE]], [[HSDPA]]/ [[HSUPA]], [[GSM]] || [[Series 30+]] || Unisoc T107 || Bar || 0.3 MP ||
+|-
+| [[Nokia 8250]] || 84x48 Monochrome || 2001 ||D|| [[GSM]] || rowspan="9"| Series 20 || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8260]] || 84x48 Monochrome || 2000 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8265]] || 84x48 Monochrome || 2002 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8265i]] || 84x48 Monochrome || 2002 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8270]] || 84x48 Monochrome || 2002 ||D|| [[CDMA2000|CDMA]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8277]] || 84x48 Monochrome || 2002 ||D|| [[CDMA2000|CDMA]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8280]]|| 96x65 Monochrome || 2002 ||D|| [[CDMA2000 1x]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8280i]]|| 96x65 Monochrome || 2002 ||D|| [[CDMA2000 1x]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8290]] || 84x48 Monochrome || 2001 ||D|| [[GSM]] || Texas Instruments MAD2WD1, DCT3 || Bar || None ||
+|-
+| [[Nokia 8310]] || 84x48 Monochrome || 2001 ||D|| [[GSM]] || rowspan="2"| [[Nokia Series 30|Series 30]] || Nokia UPP8M, DCT4 || Bar || None ||
+|-
+| [[Nokia 8390]] || 84x48 Monochrome || 2002 ||D|| [[GSM]] || Nokia UPP8M, DCT4 || Bar || None ||
+|-
+| Nokia 8587 || 120x160 12-bit (4096) Color || 2002 ||D|| [[CDMA2000|CDMA]] || || Qualcomm MSM5100 || Flip || None || Exclusive only to Korean Market
+|-
+| [[Nokia 8600 Luna]] || 320x240 24-bit (16M) Color || 2007 ||D|| [[GSM]] || [[Series 40|S40 3rd Edition Feature Pack 1]] || Nokia RAPGSM, BB5.0 || Slider || 2.0 MP ||
+|-
+| [[Nokia 8800]] || 208x208 18-bit (262,144) Color || 2005 ||D|| [[GSM]] || [[Series 40|S40 2nd Edition]] || Nokia TIKUEDGE, DCT4.5 || Slider || SVGA ||
+|-
+| [[Nokia 8800 Arte]] || 320x240 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[UMTS]] || rowspan="4"| [[Series 40|S40 5th Edition Feature Pack 1]] || Nokia RAP3G, BB5.0 || Slider || 3.15 MP ||
+|-
+| [[Nokia 8800 Arte|Nokia 8800 Carbon Arte]] || 320x240 24-bit (16M) Color || 2008 ||D|| [[GSM]]/[[UMTS]] || Nokia RAP3G, BB5.0 || Slider || 3.15 MP ||
+|-
+| [[Nokia 8800 Arte|Nokia 8800 Gold Arte]] || 320x240 24-bit (16M) Color || 2008 ||D|| [[GSM]]/[[UMTS]] || Nokia RAP3G, BB5.0 || Slider || 3.15 MP ||
+|-
+| [[Nokia 8800 Arte|Nokia 8800 Sapphire Arte]] || 320x240 24-bit (16M) Color || 2008 ||D|| [[GSM]]/[[UMTS]] || Nokia RAP3G, BB5.0 || Slider || 3.15 MP ||
+|-
+| [[Nokia 8800 Sirocco Edition]] || 208x208 18-bit (262,144) Color || 2006 ||D|| [[GSM]] || [[Series 40|S40 3rd Edition Feature Pack 1]] || Nokia TIKUEDGE, DCT4 || Slider || 2.0 MP ||
+|-
+| [[Nokia 8801]] || 208x208 18-bit (262,144) Color || 2005 ||D|| [[GSM]] || [[Series 40|S40 2nd Edition]] || Nokia TIKUEDGE, DCT4 || Slider || SVGA ||
+|-
+| [[Nokia 8810]] || 84x48 Monochrome || 1998 ||D|| [[GSM]] || rowspan="4"| Series 20 || Texas Instruments MAD2, DCT3 || Slider || None ||
+|-
+| [[Nokia 8850]] || 84x48 Monochrome || 1999 ||D|| [[GSM]] || Texas Instruments MAD2WD1, DCT3 || Slider || None ||
+|-
+| [[Nokia 8855]]|| 84x48 Monochrome || 2001 ||D|| [[GSM]] || Texas Instruments MAD2WD1, DCT3 || Slider || None ||
+|-
+| [[Nokia 8860]]|| 84x48 Monochrome || 1999 ||D|| [[Digital AMPS|TDMA]]/[[Advanced Mobile Phone System|AMPS]] || Texas Instruments MAD2, DCT3 || Slider || None ||
+|-
+| [[Nokia 8887|Nokia 8877]] || Monochrome || 2001 ||D|| [[General Packet Radio Service|GPRS]], [[Enhanced Data Rates for GSM Evolution|EDGE]], [[CDMA2000|CDMA]] || || Qualcomm MSM5105 || Flip || None || Exclusive only to Korean Market
+|-
+| [[Nokia 8887]] || Monochrome || 2001 ||D|| [[General Packet Radio Service|GPRS]], [[Enhanced Data Rates for GSM Evolution|EDGE]], [[CDMA2000|CDMA]] || || Qualcomm MSM5105 || Flip || None || Exclusive only to Korean Market
+|-
+| [[Nokia 8890]] || 84x48 Monochrome || 2000 ||D|| [[GSM]] || Series 20 || Texas Instruments MAD2WD1, DCT3 || Slider || None ||
+|-
+| [[Nokia 8910]] || 84x48 Monochrome || 2002 ||D|| [[GSM]] || [[Nokia Series 30|Series 30]] || Nokia UPP8M, DCT4 || Slider || None ||
+|-
+| [[Nokia 8910i]] || 96x65 12-bit (4096) Color || 2003 ||D|| [[GSM]] || [[Series 40|S40 1st Edition]] || Nokia UPP8M, DCT4 || Slider || None ||
+|}
+
+=====Nokia 9xxx – Communicator series (1996–2007)=====
+{{Main|Nokia Communicator}}
+
+The Nokia 9000 series was reserved for the Communicator series, but the last Communicator, the [[Nokia E90 Communicator|E90 Communicator]], was an [[Nokia Eseries|Eseries]] phone.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera !! Images
+|-
+| [[Nokia 9000 Communicator]] || 640x200 Monochrome || 1996 ||D|| [[GSM]] || rowspan="3"|/[[GEOS (16-bit operating system)|GEOS]] || Unknown, DCT1 || Flip || None |||
+|-
+| [[Nokia 9000i Communicator]] || 640x200 Monochrome || 1997 ||D|| [[GSM]] || Unknown, DCT1 || Flip || None || 
+|-
+| [[Nokia 9000iL Communicator]] || 640x200 Monochrome || 1997 ||D|| [[GSM]] || Unknown, DCT1 || Flip || None || 
+|-
+| [[Nokia 9110 Communicator]] || 640x200 Monochrome || 1998 ||D|| [[GSM]] || rowspan="2"| Series 20/[[GEOS (16-bit operating system)|GEOS]] || Texas Instruments MAD2, DCT3 || Flip || None || 
+|-
+| [[Nokia 9110i Communicator]] || 640x200 Monochrome || 2000 ||D|| [[GSM]] || Texas Instruments MAD2, DCT3 || Flip || None ||
+|-
+| [[Nokia 9210 Communicator]] || 640x200 12-bit (4096) Color || 2001 ||D|| [[GSM]] || rowspan="3"| Series 20/[[Series 80 (software platform)|S80 1st Edition]] || Nokia MADLinda, DCT3 || Flip || None || 
+|-
+| [[Nokia 9210i Communicator]] || 640x200 12-bit (4096) Color || 2002 ||D|| [[GSM]] || Nokia MADLinda, DCT3  || Flip || None || 
+|-
+| [[Nokia 9290 Communicator]] || 640x200 12-bit (4096) Color || 2002 ||D|| [[GSM]] || Nokia MADLinda, DCT3 || Flip || None || 
+|-
+| [[Nokia 9300]] || 640x200 16-bit (65,536) Color || 2004 ||D|| [[GSM]] || rowspan="3"|[[Series 80 (software platform)|S80 2nd Edition]] || Unknown, DCT4 || Flip || None || 
+|-
+| [[Nokia 9300i]] || 640x200 16-bit (65,536) Color || 2006 ||D|| [[GSM]] || Unknown, DCT4 || Flip || None || 
+|-
+| [[Nokia 9500 Communicator]] || 640x200 16-bit (65,536) Color || 2004 ||D|| [[GSM]] || Nokia UPP8M, DCT4 || Flip || VGA || 
+|}
+
+====Lettered series: C/E/N/X (2005–2011)====
+
+=====Cseries (2010–2011)=====
+
+The Nokia Cseries is a budget and mid-range lineup optimized for social media, networking and multimedia. The range includes a mix of feature phones running [[Series 40]] and some smartphones running [[Symbian]]. The Series 40 models serve as successors to the previous lower-end numbered series (1xxx to 5xxx), while the Symbian models shares many similarities to the [[Nokia Nseries|Nseries]] for its focus on multimedia, combined with the networking capabilities of the [[Nokia Eseries|Eseries]].
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !! Status !! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera !! Internal Memory || Images
+|-
+| Nokia C1-00 || 128x160 pixels (65K) ||2010 || D || [[GSM]] || [[Nokia Series 30|Series 30]] || Infineon X-GOLD 110 PMB7900, DCT4+ || Bar || None || || 
+|-
+| [[Nokia C1-01]] || 128x160 pixels (65K) ||2011 Q2 || D || [[GSM]] [[GPRS]] [[EDGE (telecommunication)|EDGE]] || rowspan="4" | [[Series 40|S40 6th Edition Lite]] || Infineon PMB8810, BB5.0 || Bar || VGA (0.3 MP) || 16 MB || [[File:Nokia C1-01.png|30px]]
+|-
+| [[Nokia C1-02]] || 128x160 pixels (65K) || 2011 Q4 || D || [[GSM]] [[GPRS]] || Infineon PMB8810, BB5.0 || Bar || None || || [[File:Nokia C1-02-91938.jpg|30px]]
+|-
+| [[Nokia C1-03]]|| 128x160 pixels (65K) || rowspan="2" |2011 Q2 || D || [[GSM]] [[GPRS]] || Infineon PMB8810, BB5.0 || Bar || VGA (0.3 MP) || 32 MB ||
+|-
+| [[Nokia C2-00]] || 128x160 pixels (65K) || D || [[GSM]] [[GPRS]] [[EDGE (telecommunication)|EDGE]] || Infineon PMB8810, BB5.0 || Bar || VGA (0.3&nbsp;MP) || || [[File:Nokia-C2-00.png|30px]]
+|-
+| [[Nokia C2-01]] || 240x320 pixels (256K) || 2010 || D || [[GSM]] [[EDGE (telecommunication)|EDGE]] [[UMTS]] || [[Series 40|S40 6th Edition]] || Nokia RAP3GS2, BB5.0 || Bar || 3.2 MP || || [[File:Nokia C2-01.JPG|30px]]
+|-
+| [[Nokia C2-02]] || 240x320 pixels (262K) || 2011 Q3 || D || [[GSM]] [[GPRS]] [[EDGE (telecommunication)|EDGE]] || rowspan="4" | [[Series 40|S40 6th Edition Feature Pack 1]] || Unknown, BB5.0 || Slider || 2.0 MP || || [[File:Nokia C2-02.jpg|35px]]
+|-
+| [[Nokia C2-03]] || 240x320 pixels (262K) || 2011 Q3 || D || [[GSM]] [[GPRS]] [[EDGE (telecommunication)|EDGE]] || Unknown, BB5.0 || Slider || 2.0 MP || || [[File:Nokia C2-03.JPG|35px]]
+|-
+| [[Nokia C2-05]] || 240x320 pixels (65K) || 2011 Q4 || D || [[GSM]] [[GPRS]] [[EDGE (telecommunication)|EDGE]] || Infineon X-Gold213 XMM2130, BB5.0 || Slider || VGA (0.3 MP) || || [[File:Nokia C2-05 black.JPG|35px]]
+|-
+| [[Nokia C2-06]] || 240x320 pixels (262K) || 2011 Q3 || D || [[GSM]] [[GPRS]] [[EDGE (telecommunication)|EDGE]] || Unknown, BB5.0 || Slider || 2.0 MP || ||
+|-
+| [[Nokia C3-00]] || 320x240 pixels (256K) Color TFT || 2010 Q2 ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] [[WLAN]] || [[Series 40|S40 6th Edition]] || Broadcom BCM21351, BB5.0 || Keyboard bar || 2.0 MP || || [[File:NokiaC3.jpg|40px]]
+|-
+| [[Nokia C3 Touch and Type|Nokia C3-01]] || rowspan="3"| 240x320 (256K) [[TFT LCD|TFT]] Color || 2010 Q4 ||D|| rowspan="3" | [[GSM]] [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]] || rowspan="3" | [[Series 40|S40 6th Edition Feature Pack 1]]|| Nokia RAPUYAMA, BB5.0 || rowspan="3"| Bar || rowspan="3"| 5.0 MP || || [[File:Nokia C3-01.jpg|35px]]
+|-
+| [[Nokia C3 Touch and Type|Nokia C3-01.5]] || rowspan="2"| 2011 Q3 ||D|| rowspan="2"| Nokia RAPUYAMA v2, BB5.0 || ||
+|-
+| [[Nokia C3 Touch and Type|Nokia C3-01 Gold Edition]] (Touch and Type)||D|| ||
+|-
+| '''[[Nokia C5-00]]''' || 240x320 pixels (16M) Color TFT || 2010 Q2 ||D|| [[GSM]]/[[UMTS]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Nokia RAPUYAMA, BB5.0 || Bar || 5.0 MP || || [[File:Nokia C5-00.png|30px]]
+|-
+| '''[[Nokia C5-03]]''' || 640x360 pixels (16M) transmissive || 2010 Q4 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[WLAN]] [[WCDMA]]/[[HSDPA]] [[E-GSM|EGSM]] || rowspan="2" |[[S60 (software platform)#S60 editions|S60 5th Edition]] || Nokia RAPUYAMA, BB5.0 || Slate || 5.0 MP || || [[File:Nokia C5-03.png|30px]]
+|-
+| '''[[Nokia C6-00]]''' || 640x360 pixels (16M) || 2010 Q2 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[WLAN]] [[WCDMA]]/[[HSDPA]] [[E-GSM|EGSM]] || Nokia RAPIDOYAWE, BB5.0 || QWERTY slider || 5.0 MP || || [[File:Nokia C6-00 Black.png|30px]]
+|-
+| '''[[Nokia C6-01]]''' || 640x360 pixels (16M) || 2010 Q4 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[WLAN]] [[WCDMA]]/[[HSDPA]] [[E-GSM|EGSM]] || rowspan="2"| [[S60 (software platform)#Symbian^3|Symbian^3]] || Nokia RAPUYAMA, BB5.0 || Slate || rowspan="2" | 8.0 MP (720p HD) || ||
+|-
+| '''[[Nokia C7-00]]''' || 640x360 pixels (16M) || 2010 Q4 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[WLAN]] [[WCDMA]]/[[HSDPA]] [[E-GSM|EGSM]] || Nokia RAPUYAMA, BB5.0 || Slate || || [[File:Nokia C7 with Nokia Belle.jpg|40px]]
+|}
+
+C1-00 and C2-00 are [[dual SIM]] phones, but with Nokia C1-00 both SIM cards cannot be utilized at the same time.
+
+=====Eseries (2006–2011)=====
+{{Main|Nokia Eseries}}
+
+The Nokia Eseries is an enterprise-class smartphones running [[Symbian]], with business-optimized products focusing on [[email]] and [[Internet]].
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera || Images
+|-
+| '''[[Nokia E50]]''' || 240x320 18-bit (262,144) Color || 2006 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] || [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAPGSM, BB5.0 || Bar || 1.3&nbsp; megapixels || [[File:Nokia e50.jpg|25px]]
+|-
+| '''[[Nokia E51]]''' || 240x320 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[High-Speed Downlink Packet Access|HSDPA]]/[[3G]]/[[Wireless LAN|WLAN]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDOYAWE, BB5.0 || Bar || 2&nbsp; megapixels || [[File:Nokia E51 Black.jpg|40px]]
+|-
+| '''[[Nokia E52]]''' || 320x240 24-bit (16M) Color || rowspan="2" | 2009 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[High-Speed Downlink Packet Access|HSDPA]]/[[3G]]/[[Wireless LAN|WLAN]] || rowspan="2" | [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Nokia RAPUYAMA, BB5.0 || Bar || 3.2&nbsp; megapixels || [[File:Nokia E52 2.jpg|25px]]
+|-
+| '''[[Nokia E55]]''' || 320x240 24-bit (16M) Color ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[High-Speed Downlink Packet Access|HSDPA]]/[[3G]]/[[Wireless LAN|WLAN]] || Nokia RAPUYAMA, BB5.0 || Bar || 3.2&nbsp; megapixels || [[File:Nokia E55 01.jpg|25px]]
+|-
+| '''[[Nokia E60]]''' || 352x416 24-bit (16M) Color || rowspan="2" | 2006 ||D|| [[GSM]]/[[UMTS]]/[[Wireless LAN|WLAN]] || rowspan="4" | [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAP3G, BB5.0 || Bar || None || [[File:Nokia E60.jpg|20px]]
+|-
+| '''[[Nokia E61]]''' || 320x240 24-bit (16M) Color ||D|| [[GSM]]/[[UMTS]]/[[Wireless LAN|WLAN]] || Nokia RAP3GS, BB5.0 || Keyboard bar || VGA || [[File:Nokia E61 pl.png|25px]]
+|-
+| '''[[Nokia E61i]]''' || 320x240 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[Wireless LAN|WLAN]] || Nokia RAP3GS, BB5.0 || Keyboard bar || 2&nbsp; megapixels || [[File:Nokia E61i.jpg|30px]]
+|-
+| '''[[Nokia E62]]''' || 320x240 24-bit (16M) Color || 2006 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]] || Nokia RAP3GS, BB5.0 || Keyboard bar || VGA || [[File:Nokia E62.jpg|40px]]
+|-
+| '''[[Nokia E63]]''' || 320x240 24-bit (16M) Color || 2008 ||D|| [[3G]]/[[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[Wireless LAN|WLAN]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || Keyboard bar || 2&nbsp; megapixels || 
+|-
+| '''[[Nokia E65]]''' || 240x320 24-bit (16M) Color || rowspan="2" | 2007 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[Wireless LAN|WLAN]] || rowspan="2" | [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAP3GS, BB5.0 || Slider || 2&nbsp; megapixels || [[File:Nokia e65.jpg|20px]]
+|-
+| '''[[Nokia E65|Nokia E65 Internet Limited Edition]]''' || 240x320 24-bit (16M) Color ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[Wireless LAN|WLAN]] || Nokia RAP3GS, BB5.0 || Slider || 2&nbsp; megapixels || [[File:Nokia e65.jpg|20px]]
+|-
+| '''[[Nokia E66]]''' || 240x320 24-bit (16M) Color || 2008 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[Wireless LAN|WLAN]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || Slider || 3.15 megapixels || [[File:E66 vertikalne.jpg|20px]]
+|-
+| '''[[Nokia E70]]''' || 352x416 24-bit (16M) Color  || 2006 ||D|| [[GSM]]/[[Wireless LAN|WLAN]]/[[UMTS]] (Europe/Asia) || [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Unknown, BB5.0 || Bar/flip || 2&nbsp; megapixels || [[File:Nokia e70.jpg|40px]]
+|-
+| '''[[Nokia E71]]''' || 320x240 24-bit (16M) Color || 2008 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[Wireless LAN|WLAN]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || Keyboard bar || 3.2 megapixels || [[File:Nokia E71.JPG|25px]]
+|-
+| '''[[Nokia E72]]''' || 320x240 24-bit (16M) Color || 2009 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[High-Speed Downlink Packet Access|HSDPA]]/[[High-Speed Uplink Packet Access|HSUPA]]/[[Wireless LAN|WLAN]] || rowspan="4" | [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Nokia RAPUYAMA, BB5.0 || Keyboard bar || 5.0&nbsp;megapixels || [[File:Nokia e72-1.jpg|25px]]
+|-
+| '''[[Nokia E73 Mode]]''' || 320x240 24-bit (16M) Color || 2010 ||D|| [[GSM]]/[[UMTS]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[HSUPA]], [[3.5G]], [[WLAN]] || Nokia RAPUYAMA, BB5.0 || Keyboard bar || 5.0 megapixels ||
+|-
+| '''[[Nokia E75]]''' || 320x240 24-bit (16M) Color || 2009 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[UMTS]]/[[3G]]/[[Wireless LAN|WLAN]]  || Nokia RAPIDOYAWE, BB5.0 || QWERTY slider || 3.2&nbsp; megapixels || [[File:Nokia E75 (open)-3284596583 063f9ce1d0 o.jpg|40px]]
+|-
+|''' [[Nokia E5-00]]''' || 320x240 24-bit (16M) Color || 2010 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[High-Speed Downlink Packet Access|HSDPA]]/[[3G]] || Nokia RAPUYAMA, BB5.0 || Keyboard bar  || 5.0&nbsp;megapixels  || [[File:Nokia E5.png|40px]]
+|-
+| '''[[Nokia E6-00]]''' || 640x480 24-bit (16M) Color || rowspan="2" | 2011 ||D|| [[GSM]]/[[EDGE (telecommunication)|EDGE]]/[[UMTS]]/[[High Speed Packet Access|HSPA]] || [[S60 (software platform)#Symbian Anna|Symbian Anna]] || Nokia RAPUYAMA, BB5.0 || Keyboard bar || 8.0 megapixels || [[File:Nokia e6 biala.jpg|40px]]
+|-
+| ''' [[Nokia E7-00]]''' || 640x360 24-bit (16M) Color ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[High-Speed Downlink Packet Access|HSDPA]]/[[3G]] || [[S60 (software platform)#Symbian^3|Symbian^3]] || Nokia RAPUYAMA, BB5.0  || QWERTY slider || 8.0&nbsp;megapixels || [[File:NokiaE7 1.JPG|40px]]
+|-
+| '''[[Nokia E90 Communicator]]''' || 800x352 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[Enhanced Data Rates for GSM Evolution|EDGE]]/[[3G]]/[[Wireless LAN|WLAN]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || Flip || 3.15&nbsp; megapixels || [[File:Nokia-E90-3.jpg|40px]]
+|}
+
+=====Nseries (2005–2011)=====
+{{Main|Nokia Nseries}}
+{{Distinguish|Nokia N1}}
+
+The Nseries are multimedia-focused [[Symbian]] smartphones featuring advanced cameras and other multimedia capabilities including music, video, and [[mobile game|gaming]]. All of Nokia's flagship Symbian smartphones are part of the Nseries.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera || Images
+|-
+| '''[[Nokia N70]]''' || 176x208 18-bit (262,144) Color || 2005 ||D|| [[GSM]]/[[EDGE (telecommunication)|EDGE]]/[[UMTS]] || rowspan="2"|[[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 3]] || Nokia RAP3G, BB5.0 || Bar || rowspan="4" | 2.0&nbsp;megapixels || [[File:Nokia N70 (53104671).jpg|30px]]
+|-
+| '''[[Nokia N70 Music Edition]]''' || 176x208 18-bit (262,144) Color || rowspan="4" | 2006 ||D|| [[GSM]]/[[UMTS]] || Nokia RAP3G, BB5.0 || Bar ||
+|-
+| '''[[Nokia N71]]''' || 320x240 18-bit (262,144) Color ||D|| [[GSM]]/[[UMTS]] || [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAP3G, BB5.0 || Flip || [[File:804NK(Nokia-N71) 01.JPG|30px]]
+|-
+| '''[[Nokia N72]]''' || 176x208 18-bit (262,144) Color ||D|| [[GSM]] || [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 3]] ||  Nokia RAP3G, BB5.0 || Bar || [[File:Nokia N72 large.jpg|30px]]
+|-
+| '''[[Nokia N73]]''' || rowspan="2" | 320x240 18-bit (262,144) Color ||D|| [[GSM]]/[[EDGE (telecommunication)|EDGE]]/[[UMTS]] || rowspan="3"| [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAP3GS, BB5.0 || Bar || rowspan="2" | 3.2&nbsp;megapixels || [[File:Nokia N73.jpg|30px]]
+|-
+| '''[[Nokia N73 Music Edition]]''' || 2007 ||D|| [[GSM]]/[[EDGE (telecommunication)|EDGE]]/[[UMTS]] || Nokia RAP3GS, BB5.0 || Bar
+|-
+| '''[[Nokia N75]]''' || 320x240 24-bit (16M) Color || 2006 ||D|| [[GSM]]/[[UMTS]] || Texas Instruments OMAP 1710, BB5.0 || Flip || 2.0&nbsp;megapixels || 
+|-
+| '''[[Nokia N76]]''' || 320x240 24-bit (16M) Color || rowspan="2" | 2007 ||D|| [[GSM]]/[[UMTS]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || Flip || 2.0&nbsp;megapixels || [[File:N76.jpg|30px]]
+|-
+| '''[[Nokia N77]]''' || 329x240 24-bit (16M) Color ||D|| [[GSM]]/[[UMTS]] [[DVB-H]] || [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAP3G, BB5.0 || Bar || 2.0&nbsp;megapixels ||
+|-
+| '''[[Nokia N78]]''' || 320x240 24-bit (16M) Color || rowspan="2" | 2008 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wi-Fi]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || rowspan="2"| [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Nokia RAPIDO, BB5.0 || Bar || 3.2&nbsp;megapixels || [[File:SmartPhone nokia N78.JPG|35px]]
+|-
+| '''[[Nokia N79]]''' || 320x240 24-bit (16M) Color ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wi-Fi]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || Nokia RAPIDO, BB5.0 || Bar || 5.0&nbsp;megapixels || [[File:NokiaN79.jpg|35px]]
+|-
+| '''[[Nokia N8]]'''|| 360x640 (16M) Capacitive [[AMOLED]] touchscreen || 2010 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || [[S60 (software platform)#Symbian^3|Symbian^3]] || Nokia RAPUYAMA, BB5.0 || Slate || 12.0&nbsp;megapixels<br />(720p HD) || [[File:Nokia N8.png|35px]]
+|-
+| '''[[Nokia N80]]''' || 352x416 18-bit (262,144) Color || 2006 ||D|| [[GSM]]/[[UMTS]] || [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAP3G, BB5.0 || Slider || 3.2 megapixels || [[File:N80.jpg|30px]]
+|-
+| '''[[Nokia N81]]''' || 240x320 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[UMTS]]/[[Wireless LAN|WLAN]] || rowspan="3"|[[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || Slider || 2.0&nbsp;megapixels || [[File:NokiaN81.jpg|30px]]
+|-
+| '''[[Nokia N81 8GB]]''' || 240x320 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[UMTS]]/[[Wi-Fi]] || Nokia RAPIDO, BB5.0 || Slider || 2.0&nbsp;megapixels ||
+|-
+| '''[[Nokia N82]]''' || 240x320 24-bit (16M) Color || 2007 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wi-Fi]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]]  || Nokia RAPIDO, BB5.0 || Bar || 5.0 &nbsp;megapixels || [[File:Nokia N82 (front view).jpg|30px]]
+|-
+| '''[[Nokia N85]]''' || 240x320 24-bit (16M) Color || 2008 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wi-Fi]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]]  || rowspan="2"|[[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Nokia RAPIDOYAWE, BB5.0 || 2-way slider || 5.0 &nbsp;megapixels || [[File:Nokia N85 Aperto 1.jpg|30px]]
+|-
+| '''[[Nokia N86 8MP]]''' || 240x320 24-bit (16M) Color || 2009 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wi-Fi]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]]  || Nokia RAPIDOYAWE, BB5.0 || 2-way slider || 8.0 &nbsp;megapixels || [[File:Nokia N86 8MP.JPG|30px]]
+|- 
+| '''[[Nokia N9]]'''|| 854x480 (16M) Capacitive [[AMOLED]] touchscreen || 2011 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wi-Fi]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || [[MeeGo]] 1.2 Harmattan || Texas Instruments TMS320C64x || Slate || 8.0&nbsp;megapixels || [[File:Nokia N9.jpg|35px]]
+|-
+| '''[[Nokia N90]]''' || 352x416 18-bit (262,144) Color || 2005 ||D|| [[GSM]]/[[UMTS]] || [[S60 (software platform)#S60 editions|S60 2nd Edition Feature Pack 3]] || Nokia RAP3G, BB5.0 || Flip/swivel || 2.0&nbsp;megapixels || [[File:Nokia N90 Camera flickr 178946625.jpg|30px]]
+|-
+| '''[[Nokia N900]]'''|| 800x480 24-bit (16M) Resistive touchscreen || 2009 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || [[Maemo]] 5 || Texas Instruments OMAP 3430 || QWERTY slider || 5.0&nbsp;megapixels || [[File:Nokia N900, type RX-51-7969.jpg|30px]]
+|-
+| '''[[Nokia N91]]''' || 176x208 18-bit (262,144) Color || 2005 ||D|| [[GSM]]/[[UMTS]] || rowspan="4"| [[S60 (software platform)#S60 editions|S60 3rd Edition]] || Nokia RAP3G, BB5.0 || Slider || 2.0&nbsp;megapixels || [[File:N91 8gb.jpg|30px]]
+|-
+| '''[[Nokia N92]]''' || 240x320 24-bit (16M) Color || 2007 ||D|| [[GSM]]/[[UMTS]] || Unknown, BB5.0 || Flip/swivel || 2.0&nbsp;megapixels ||
+|-
+| '''[[Nokia N93]]''' || 240x320 18-bit (262,144) Color || 2006 ||D|| [[GSM]]/[[UMTS]] || Nokia RAP3GS, BB5.0 || Flip/swivel || 3.2&nbsp;megapixels || [[File:Nokia n93-1.png|30px]]
+|-
+| '''[[Nokia N93i]]''' || 240x320 24-bit (16M) Color || 2007 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || Nokia RAP3GS, BB5.0 || Flip/swivel || 3.2&nbsp;megapixels || [[File:Nokia N93i Closed.JPG|30px]]
+|-
+| '''[[Nokia N95]]''' || 240x320 24-bit (16M) Color 2.6in || 2006 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || rowspan="2"| [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 1]] || Nokia RAPIDO, BB5.0 || 2-way slider || 5.0&nbsp;megapixels || [[File:Nokia N95 Front 1.jpg|30px]]
+|-
+| '''[[Nokia N95 8GB]]''' || 240x320 24-bit (16M) Color 2.8in || 2007 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wi-Fi]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || Nokia RAPIDO, BB5.0 || 2-way slider || 5.0&nbsp;megapixels || [[File:Nokia N95 8GB.JPG|30px]]
+|-
+| '''[[Nokia N950]]'''|| 854x480 24-bit (16M) Capacitive touchscreen || 2011 || Not released to market || [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || [[MeeGo]] 1.2 Harmattan  || Unknown || QWERTY slider || 8.0&nbsp;megapixels || [[File:Nokia N950.jpg|30px]]
+|-
+| '''[[Nokia N96]]''' || 240x320 24-bit (16M) Color || 2008 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] [[DVB-H]] || [[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Nokia RAPIDO, BB5.0 || 2-way slider || 5.0&nbsp;megapixels || [[File:Nokia N96 screen landscape.jpg|30px]]
+|-
+| '''[[Nokia N97]]''' || 640x360 24-bit (16M) Color || 2009 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || rowspan="2"| [[S60 (software platform)#S60 editions|S60 5th Edition]] || Nokia RAPIDOYAWE, BB5.0 || QWERTY slider || 5.0&nbsp;megapixels || [[File:Nokian97.png|30px]]
+|-
+| '''[[Nokia N97 mini]]'''|| 360x640 24-bit (16M) Color || 2009 ||D|| [[GSM]] [[EGPRS]] [[UMTS]] [[Wireless LAN|WLAN]] [[WCDMA]] [[HSDPA]] [[E-GSM|EGSM]] || Nokia RAPIDOYAWE, BB5.0 || QWERTY slider || 5.0&nbsp;megapixels ||
+|}
+
+'''Note:'''
+* Although part of the Nseries, the Nokia '''[[N800]]''' and '''[[N810]]''' Internet Tablets did not include phone functionality. See the [[#Internet Tablets|Internet Tablets]] section.
+* The [[Nokia N950]] was meant to be the [[Nokia N9]] with the old [[Nokia N9]] 'Lankku' being N9-01, however the N9-00 model number was used for the all touch 'Lankku' with the original design being the MeeGo developer-only N950.
+
+=====[[Nokia Xseries|Xseries]] (2009–2011)=====
+{{Main|Nokia Xseries}}
+{{Distinguish|Nokia X family}}
+
+The [[Nokia Xseries]] targets a young audience with a focus on music and entertainment, succeeding the [[XpressMusic]] family and incorporating the multimedia features of the Nseries. Like the Cseries, it is a mix of both Series 30/40 feature phones and Series 60 Symbian smartphones.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Platform !! Chipset, HW platform !! Form factor !! Camera || Images
+|-
+| [[Nokia X1-00]] || 128x160 [[TFT LCD|TFT]] Color || rowspan="2" | 2011 ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] || rowspan="2" | [[Nokia Series 30|Series 30]] || Unknown || rowspan="3" | Bar || N/A ||
+|-
+| [[Nokia X1-01]] || 128x160 [[TFT LCD|TFT]] Color ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] || Unknown || N/A || [[File:Nokia X1-01 (used).jpg|30px]]
+|-
+| [[Nokia X2-00]] || 240x320 (256K) [[TFT LCD|TFT]] Color || 2010 ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] || rowspan="4" | [[Series 40|S40 6th Edition]] || Broadcom BCM21351, BB5.0 || 5 MP ||
+|-
+| [[Nokia X2-01]] || 320x240 (256K) [[TFT LCD|TFT]] Color || 2010 ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] || Broadcom BCM21351, BB5.0 || Keyboard bar || 0.3 MP || [[File:Nokia x2-01.jpg|35px]]
+|-
+| [[Nokia X2-02]] || 320x240 (65K) [[TFT LCD|TFT]] Color || 2011||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] || Infineon X-GOLD 213 PMB8810, BB5.0 || Bar || 2 MP || [[File:Nokia X2-02.jpg|35px]]
+|-
+| [[Nokia X3-00]] || 240x320 (256K) [[TFT LCD|TFT]] Color || 2009 ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] || Unknown, BB5.0 || Slider || 3.2 MP || [[File:Nokia X3-00-1106.jpg|30px]]
+|-
+| [[Nokia X3 Touch and Type|Nokia X3-02]] (Touch and Type) || rowspan="2"| 240x320 (256K) [[TFT LCD|TFT]] Color || 2010 ||D|| rowspan="2"| [[GSM]] [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]] || rowspan="2"| [[Series 40|S40 6th Edition Feature Pack 1]] || Nokia RAPUYAMA, BB5.0 || rowspan="3" | Bar || rowspan="5" | 5 MP ||
+|-
+| [[Nokia X3 Touch and Type|Nokia X3-02.5]] (Touch and Type) || 2011 ||D|| Nokia RAPUYAMA v2, BB5.0 ||
+|-
+| [[Nokia X5|Nokia X5-00]] || 320x240 (16M) [[TFT LCD|TFT]] Color|| 2010 ||D|| [[TD-SCDMA]], [[GSM]], [[UMTS]], [[WLAN]] || rowspan="2"|[[S60 (software platform)#S60 editions|S60 3rd Edition Feature Pack 2]] || Unknown, BB5.0 ||
+|-
+| [[Nokia X5|Nokia X5-01]] || 320x240 (16M) [[TFT LCD|TFT]] Color|| 2010 ||D|| [[GSM]], [[UMTS]], [[WLAN]]|| Nokia RAPUYAMA, BB5.0 || Slider ||
+|-
+| '''[[Nokia X6-00]]''' || 640x360 ([[List of common resolutions|nHD]]) (16M) Color ([[Capacitive]] touchscreen) || 2009<br /><small>(Comes With Music/32GB)</small><br />2010<br /><small>(16GB, 8 GB)</small> ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] [[UMTS]] [[WLAN]]|| [[S60 (software platform)#S60 editions|S60 5th Edition]] || Nokia RAPIDOYAWE, BB5.0 || Bar || [[File:Nokia x6 16gb.jpg|40px]]
+|-
+| '''[[Nokia X7-00]]''' || 640x360 AMOLED (16M) Color ([[Capacitive]] touchscreen) || 2011 ||D|| [[GSM]] [[EDGE (telecommunication)|EDGE]] [[UMTS]] [[WLAN]] || [[S60 (software platform)#Symbian Anna|Symbian Anna]] || Nokia RAPUYAMA, BB5.0 || Bar || 8 MP || [[File:Nokia X7.jpg|40px]]
+|}
+
+====3-digit series Symbian phones (2011–2012)====
+Since the [[Nokia 500]], [[Nokia]] has changed the nomenclature for Symbian^3 phones.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Chipset, HW platform !! Operating system !! Form factor !! Camera || Images
+|-
+| '''[[Nokia 500]]''' || 360x640 || rowspan="5" | 2011 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]], [[WLAN]] || Nokia RAPUYAMA v2 (Samsung K5W2G1GACT – AP50), BB5.0 || [[S60 (software platform)#Symbian Anna|Symbian Anna]] || rowspan="6" | Slate || rowspan="4" | 5.0 MP || [[File:Nokia500.jpg|35px]]
+|-
+| '''[[Nokia 600]]''' || 360x640 ||C|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]], [[WLAN]] || Nokia RAPUYAMA v2, BB5.0 || rowspan="4"| [[S60 (software platform)#Nokia Belle|Nokia Belle]] ||
+|-
+| '''[[Nokia 603]]''' || 360x640 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]], [[WLAN]] || Nokia RAPUYAMA v2, BB5.0 || [[File:Nokia 603.jpg|35px]]
+|-
+| '''[[Nokia 700]]''' || 360x640 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]], [[WLAN]] || Nokia RAPUYAMA v2, BB5.0 || [[File:Nokia 700.jpg|35px]]
+|-
+| '''[[Nokia 701]]''' || 360x640 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]], [[WLAN]] || Nokia RAPUYAMA v2, BB5.0 || 8.0 MP ||
+|-
+| '''[[Nokia 808 PureView]]''' || 360x640 ||  2012 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]], [[WLAN]] || Nokia RAPUYAMA v2, BB5.0 || [[S60 (software platform)#Nokia Belle|Nokia Belle Feature Pack 1]] || 41 MP || [[File:Nokia 808 PureView front and back view.JPG|50px]] 
+|}
+
+====Worded series: Asha/Lumia/X (2011–2014)====
+
+=====[[Asha]] (2011–2014)=====
+{{Main|Nokia Asha series}}
+
+The [[Nokia Asha series]] is an affordable feature phone range optimized for social networking and sharing, meant for first time users and [[emerging market]]s. This range run [[Series 40]] except [[Asha 230]], 310, 311 and 50x models, which run on the [[Nokia Asha platform]].
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !! Status !! Technology !! Platform !! Form factor !! Camera || Images
+|-
+| [[Nokia Asha 200/201]] || 320x240 pixels (256K) || 2011 Q4 ||D|| rowspan="3" | [[GSM]] [[GPRS]] [[EGPRS]] || rowspan="8" | [[Series 40|S40 6th Edition Feature Pack 1]] || Keyboard bar || rowspan="3" | 2.0 MP || [[File:Nokia Asha 200.png|30px]]
+|-
+| [[Nokia Asha 202]] || 240x320 pixels (256K) || rowspan="2" | 2012 Q2 ||D|| rowspan="2" | Bar ||
+|-
+| [[Nokia Asha 203]] || 240x320 pixels (256K) ||D||
+|-
+| [[Nokia Asha 205]] || 320x240 pixels (56K) || 2012 Q4 ||D|| [[GSM]] [[WCDMA]] [[GPRS]] [[EGPRS]] || Keyboard bar || 0.3 MP || [[File:Nokia Asha 205 (white).jpg|30px]]
+|-
+| [[Nokia Asha 210]] || 320x240 pixels || 2013 Q2 ||D|| [[GSM]] [[GPRS]] [[EDGE (telecommunication)|EDGE]] [[WLAN]] || Keyboard bar || 2 MP || [[File:NokiaAsha210(front).jpg|30px]]
+|-
+| [[Nokia Asha 300]] || 240x320 pixels (256K) || 2011 Q4 ||D|| [[GSM]] [[WCDMA]] [[GPRS]] [[EGPRS]] [[HSDPA]] || Bar || 5 MP || [[File:Nokia Asha 300 (20190930).jpg|30px]]
+|-
+| [[Nokia Asha 302]] || 240x320 pixels (256K) || 2012 Q1 ||D|| [[GSM]] [[WCDMA]] [[GPRS]] [[EGPRS]] [[HSDPA]] [[HSUPA]] [[WLAN]] || rowspan="2" | Keyboard bar || 3.2 MP || [[File:Nokia Asha 302.png|35px]]
+|-
+| [[Nokia Asha 303]] || 240x320 pixels (256K) || 2011 Q4 ||D|| [[GSM]] [[WCDMA]] [[GPRS]] [[EGPRS]] [[HSDPA]] [[HSUPA]] [[WLAN]] || 3.2 MP || [[File:Nokia Asha 303.png|30px]]
+|-
+| [[Nokia Asha 305]] || 240x400 pixels (65K) || 2012 Q3 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] || rowspan="6"| [[Series 40|S40 Developer Platform 2.0]] || rowspan="11" |Slate || rowspan="5" | 2 MP || [[File:Nokia Asha 305.jpg|30px]]
+|-
+| [[Nokia Asha 306]] || 240x400 pixels (65K) || 2012 Q3 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WLAN]] ||
+|-
+| [[Nokia Asha 308]] || 240x400 pixels (56K) || 2012 Q4 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] || [[File:Nokia Asha 308 home screen.jpg|35px]]
+|-
+| [[Nokia Asha 309]] || 240x400 pixels (56K) || 2012 Q4 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WLAN]] ||
+|-
+| [[Nokia Asha 310]] || 240x400 pixels (65K) || 2013 Q1 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WLAN]] ||
+|-
+| [[Nokia Asha 311]] || 240x400 pixels (65K) || 2012 Q3 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WCDMA]] [[HSDPA]] [[HSUPA]] [[WLAN]] || 3.2 MP || [[File:Nokia Asha 311-White.jpg|30px]]
+|-
+| [[Nokia Asha 230]] || 320x240 pixels (262K) || 2014 Q2 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] || [[Nokia Asha platform]] 1.1 || 1.3 MP ||
+|-
+| [[Nokia Asha 500]] || 320x240 pixels (262K) || 2012 Q4 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WLAN]] || [[Nokia Asha platform]] 1.1.1 || 2 MP ||
+|-
+| [[Nokia Asha 501]] || 320x240 pixels || 2013 Q2 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WLAN]] || [[Nokia Asha platform]] 1.0 || 3.2 MP || [[File:Nokia Asha 501.png|35px]]
+|-
+| [[Nokia Asha 502]] || 320x240 pixels (262K) || 2013 Q4 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WLAN]] || [[Nokia Asha platform]] 1.1 || rowspan="2" | 5 MP w/ flash ||
+|-
+| [[Nokia Asha 503]] || 320x240 pixels (262K) || 2013 Q4 ||D|| [[GSM]] [[GPRS]] [[EGPRS]] [[WCDMA]] [[HSDPA]] [[HSUPA]] [[WLAN]] || [[Nokia Asha platform]] 1.2 ||
+|}
+
+=====Lumia (2011–2014)=====
+{{Main|Microsoft Lumia}}
+Lumia is a series of smartphones running [[Windows Phone]]. It also includes the [[Nokia Lumia 2520]], a [[Windows RT]]-powered [[tablet computer]]. The series was sold to [[Microsoft]] in 2014 who branded these products under the name [[Microsoft Mobile|Microsoft]].
+
+Devices with Microsoft branding are not listed here.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !! Technology !!Status!! Operating system !! Chipset !! Camera !! Codename
+|-
+| '''[[Nokia Lumia 505]]''' || 3.7" AMOLED  || 2013 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 7.8 || Qualcomm MSM7227A Snapdragon S1 || 8MP || Glory
+|-
+| '''[[Nokia Lumia 510]]''' || 4" TFT  || 2012 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 7.5 (Mango) || Qualcomm MSM7227A Snapdragon S1 || 5MP || Glory
+|-
+| '''[[Nokia Lumia 520]]''' || 4" IPS  || 2013 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 8 || Qualcomm MSM8227 || 5MP || Fame
+|- 
+| '''[[Nokia Lumia 525]]''' || 4" IPS || 2013 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 8 || Qualcomm MSM8227 || 5MP || Glee
+|-
+| '''[[Nokia Lumia 530]]''' || 4" IPS || 2014 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 8.1 || 	Qualcomm Snapdragon 200 || 5MP || Rock
+|-
+| '''[[Nokia Lumia 610]]''' || 3.7" TFT || 2012 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]] ||D|| [[Windows Phone]] 7.5 (Mango) || Qualcomm MSM7227A Snapdragon S1 || 5MP || Cliff
+|-
+| '''[[Nokia Lumia 620]]''' || 3.8" IPS || 2013 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 8 || 	Qualcomm Snapdragon S4 || 5MP || Sand
+|-
+| '''[[Nokia Lumia 625]]''' || 4.7" IPS || 2013 || [[GSM]], [[LTE (telecommunication)|LTE]] ||D|| [[Windows Phone]] 8 || Qualcomm MSM8930 Snapdragon 400 || 5MP || Max
+|-
+| '''[[Nokia Lumia 630]]''' || 4.5" IPS || Build 2014 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSPDA]], [[WLAN]], [[LTE (telecommunication)|LTE]] ||D|| [[Windows Phone]] 8.1 || Qualcomm Snapdragon 400 || 5MP || Moneypenny
+|-
+| '''[[Nokia Lumia 635]]''' || 4.5" IPS || Build 2014 || [[LTE (telecommunication)|LTE]] ||D || [[Windows Phone]] 8.1 || Qualcomm Snapdragon 400 || 5MP || Moneypenny
+|-
+| '''[[Nokia Lumia 636]]''' || 4.5" IPS || Build 2014 || [[LTE-FDD]], [[LTE-TDD]] ||D || [[Windows Phone]] 8.1 || Qualcomm Snapdragon 400 || 5MP || Moneypenny
+|-
+| '''[[Nokia Lumia 638]]''' || 4.5" IPS || Build 2014 || [[LTE-FDD]], [[LTE-TDD]] ||D || [[Windows Phone]] 8.1 || Qualcomm Snapdragon 400 || 5MP || Moneypenny
+|-
+| '''[[Nokia Lumia 710]]''' || 3.7" AMOLED || Nokia World 2011 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]] ||D|| [[Windows Phone]] 7.5 (Mango) || Qualcomm MSM8255 Snapdragon S2 || 5MP || Sabre
+|-
+| '''[[Nokia Lumia 720]]''' || 4.3" IPS || 2013 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 8 || Qualcomm MSM8227 || 6.7MP || Zeal
+|-
+| '''[[Nokia Lumia 730]]''' || 4.7" AMOLED || IFA 2014 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSPDA]] ||D|| [[Windows Phone 8.1]] || Qualcomm Snapdragon 400 || 6.7MP || Superman
+|-
+| '''[[Nokia Lumia 735]]''' || 4.7" AMOLED || IFA 2014 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSPDA]], [[LTE (telecommunication)|LTE]] ||D|| [[Windows Phone 8.1]] || 	Qualcomm Snapdragon 400 || 6.7MP || Superman
+|-
+| '''[[Nokia Lumia 800]]''' || 3.7" AMOLED || Nokia World 2011 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]] ||D|| [[Windows Phone]] 7.5 (Mango) || 	Qualcomm MSM8255 Snapdragon S2 || 8.7MP || Searay
+|-
+| '''[[Nokia Lumia 810]]''' || 4.3" AMOLED || 2012 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] || D<ref>[http://www.wpcentral.com/t-mobile-eols-lumia-810-getting-lumia-521-april-24th Out with the old, in with the new: T-Mobile EOLs Lumia 810, getting Lumia 521 April 24 | Windows Phone Central]. Wpcentral.com (18 April 2013).</ref> || [[Windows Phone]] 8 || Qualcomm MSM8960 Snapdragon S4 Plus || 8.7MP || Torpedo
+|-
+| '''[[Nokia Lumia 820]]''' || 4.3" AMOLED || Nokia World 2012 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]], [[4G LTE]] – LTE 800, 900, 1800, 2100 & 2600 ||D|| [[Windows Phone 8]] || 	Qualcomm MSM8960 Snapdragon S4 Plus || 8.7MP || Arrow
+|-
+| '''[[Nokia Lumia 822]]''' || 4.3" AMOLED || 2012 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSDPA]], [[WLAN]] ||D|| [[Windows Phone]] 8 || Qualcomm MSM8960 Snapdragon S4 Plus || 8.7MP || Atlas
+|-
+| '''[[Nokia Lumia 830]]''' || 5" IPS || 2014 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSPDA]], [[LTE (telecommunication)|LTE]] ||D|| [[Windows Phone 8.1]] || Qualcomm Snapdragon 400 || 10MP || Tesla
+|-
+| '''[[Nokia Lumia 900]]''' || 4.3" AMOLED || CES 2012 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]], [[4G LTE]] – LTE 700 & 1700 ||D|| [[Windows Phone]] 7.5 (Mango) || Qualcomm APQ8055 Snapdragon S2 || 8.7MP || Ace
+|-
+| '''[[Nokia Lumia 920]]''' || 4.5" IPS || Nokia World 2012 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[UMTS]], [[WLAN]], [[4G]] – LTE 800, 900, 1800, 2100 & 2600<br />[[TD-SCDMA]] (China only) ||D|| [[Windows Phone 8]] || Qualcomm MSM8960 Snapdragon S4 Plus || 8.7MP || Phi
+|-
+| '''[[Nokia Lumia 925]]''' || 4.5" AMOLED || 2013 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSPDA]], [[LTE (telecommunication)|LTE]], [[WLAN]] ||D|| [[Windows Phone 8]] || Qualcomm MSM8960 Snapdragon S4 Plus || 8.7MP || Catwalk
+|-
+| '''[[Nokia Lumia 928]]''' || 4.5" AMOLED || 2013|| ||D|| [[Windows Phone 8]] || Qualcomm MSM8960 Snapdragon S4 Plus || 8.7MP || Laser
+|-
+| '''[[Nokia Lumia 930]]''' || 5" AMOLED || Build 2014 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSPDA]], [[LTE (telecommunication)|LTE]], [[WLAN]] ||D || [[Windows Phone 8.1]] || Qualcomm MSM8974 Snapdragon 800 || 20MP || Martini
+|-
+| '''[[Nokia Lumia 1020]]''' || 4.5" AMOLED || 2013 || ||D|| [[Windows Phone 8]] || Qualcomm MSM8960 Snapdragon S4 Plus || 41MP || EOS
+|-
+| '''[[Nokia Lumia 1320]]''' || 6" IPS || Nokia world 2013 || ||D|| [[Windows Phone 8]] || Qualcomm MSM8230AB Snapdragon 400 (GSM), Qualcomm MSM8930AB Snapdragon 400 (LTE) || 5MP || Batman
+|-
+| '''[[Nokia Lumia 1520]]''' || 6" IPS || Nokia world 2013 || ||D|| [[Windows Phone 8]] || Qualcomm MSM8974 Snapdragon 800 || 20MP || Bandit
+|-
+| '''[[Nokia Lumia 2520]]''' || 10.1" IPS || Nokia world 2013 || ||D|| [[Windows RT]] || Qualcomm MSM8974 Snapdragon 800 || 6.7MP || Sirius
+|-
+| '''[[Nokia Lumia ICON]]''' || 5" AMOLED || 2014 || [[GSM]], [[EDGE (telecommunication)|EDGE]], [[HSPDA]], [[LTE (telecommunication)|LTE]], [[WLAN]] ||D || [[Windows Phone 8.1]] || Qualcomm Snapdragon 800 || 20MP || Vanquish
+|}
+
+=====X Family (2014)=====
+{{Distinguish|Nokia Xseries|XpressMusic}}
+The [[Nokia X family]] is a range of [[Android (operating system)|Android]] smartphones from Nokia. These were the first ever Nokia phones to run Google's Android OS.
+
+{| class="wikitable"
+|-
+! Phone Model !! Screen Type !! Released !!Status!! Technology !! Platform !! Form Factor !! Rear Camera !! Notes || Images
+|-
+| '''[[Nokia X]]''' || rowspan="2" | 4" WVGA Capacitive Touch Screen || rowspan="3" | 2014 Feb ||D|| || rowspan="3" | Nokia X software platform 1.x (Android 4.1.2) || rowspan="5" | Bar || rowspan="2" | 3.2 MP || || [[File:NokiaX 01.jpg|35px]]
+|-
+| '''[[Nokia X+]]''' ||D|| || || [[File:My green Nokia X (13582469484).jpg|35px]]
+|-
+| '''[[Nokia XL]]''' || 5" WVGA Capacitive Touch Screen ||D|| || rowspan="3" | 5 MP || || [[File:NokiaXL 1.jpg|35px]]
+|-
+| '''[[Nokia X2 (2014)|Nokia X2]]''' || 4.3" WVGA Capacitive Touch Screen || 2014 June ||D|| Clear Black Display || Nokia X software platform 2.x (Android 4.3) || || [[File:Nokia X2 Android (14309420090).jpg|35px]]
+|-
+| '''[[Nokia XL 4G]]''' || 5" WVGA Capacitive Touch Screen || 2014 July ||D|| || Nokia X software platform 1.x (Android 4.3) || China mobile version ||
+|}
+
+====3-digit series feature phones (2011–present)====
+This series serve as the continuation of Nokia's earlier Series 30/40 feature phone lineup, with a focus on long battery life. The series was sold in 2014 to Microsoft which continued branding these products under Nokia. Microsoft sold this series to [[HMD Global]] in 2016 which also continues branding these products under Nokia.
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Chipset, HW platform !! Operating system !! Form factor !! Camera || Notes || Images
+|-
+| [[Nokia 100|Nokia 100 (2011)]] || 128x160 || rowspan="2" | 2011 ||D|| rowspan="6" | [[GSM]] || rowspan="4" | Infineon X-GOLD 110 PMB7900, DCT4+ || rowspan="4"|[[Nokia Series 30|Series 30]] || Bar || None || || [[File:Nokia 100, front and back.JPG|30px]]
+|-
+| [[Nokia 101 (2011)]] || 128x160 ||D|| Bar || None || || [[File:Nokia 101 red.jpg|30px]]
+|-
+| [[Nokia 103]] || 96x68 Monochrome || 2012 ||D|| Bar || None ||
+|-
+| [[Nokia 105 (2013)]] || 128x128 || 2013 ||D|| Bar || None || || [[File:2013 Nokia 105 - 04.jpg|25px]]
+|-
+| [[Nokia 105 (2015)]] || 128x128 || 2015 ||D|| rowspan="2" | MediaTek MT6261D || rowspan="10"|[[Series 30+]] || Bar || None || || [[File:Nokia 105 (2015).png|30px]] 
+|-
+| [[Nokia 105 (2017)]] || 128x160 || 2017||D|| Bar || None || || [[File:Nokia 105 (2017).png|30px]]
+|-
+| [[Nokia 105 (2019)]] || 128x160 || 2019||D|| [[GSM]] || Spreadtrum SPD6531 || Bar || None || ||[[File:Nokia 105 (2019 4th Edn Black) (during call) (transparent).png|30px]]
+|-
+| [[Nokia 105 4G (2021)]]|| 240x320 || 2021 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunications)|LTE]] || Unknown || Bar || None ||
+|-
+| [[Nokia 105 (2022)]]|| 240x320 || 2022 ||P|| [[GSM]] || rowspan="2" | Mediatek MT6261D || Bar || None ||
+|-
+| [[Nokia 105+ (2022)]]|| 240x320 || 2022 ||P|| [[GSM]] || Bar || None ||
+|-
+| [[Nokia 105 (2023)]]|| 240x320 || 2023 ||P|| [[GSM]] || Unknown || Bar || None ||
+|-
+| [[Nokia 105 4G (2023)]]|| 240x320 || 2023 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunications)|LTE]] || Unknown || Bar || None ||
+|-
+| [[Nokia 105 (2024)]]|| 120x160 || 2023 ||P|| [[GSM]] || Unknown || Bar || None ||
+|-
+| [[Nokia 105 4G (2024)]] || 240x320 || 2024 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunications)|LTE]] || Unisoc T127 || Bar || None ||
+|-
+| [[Nokia 106]] || 128x160 || 2013 ||D|| rowspan="5" | [[GSM]] || Unknown, DCT4+ || [[Series 30]] || Bar || None ||
+|-
+| [[Nokia 106 (2018)]] || 128x160 || 2018 ||D|| Mediatek MT6261D || rowspan="2"|[[Series 30+]] || Bar || None ||
+|-
+| [[Nokia 106 (2023)]] || 128x160 || 2023 ||P|| Unknown || Bar || None ||
+|-
+| [[Nokia 107|Nokia 107 (2013)]] || 128x160 || 2013 ||D|| Unknown, DCT4+ || [[Series 30]] || Bar || None || || [[File:Nokia 107 dual sim card.jpg|30px]]
+|-
+| [[Nokia 108]] || 128x160 || 2013 ||D|| MediaTek MT6250 || rowspan="2"|[[Series 30+]] || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 108 4G]] || 240x320 || 2024 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunications)|LTE]] || Unisoc T127 || Bar || None ||
+|-
+| [[Nokia 109]] || rowspan="2" | 128x160 || rowspan="2" | 2012 || rowspan="2" |D|| rowspan="2" | [[GSM]], [[EDGE (telecommunication)|EDGE]] || rowspan="2" | Infineon PMB8810, BB5.0 || rowspan="2"|[[Series 40|S40 6th Edition Lite]] || Bar || None || Chinese version is C1-02i
+|-
+| Nokia 110 || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 110 (2019)]] || 120x160 || 2019 ||D|| [[GSM]] || Spreadtrum SC6531E || rowspan="6"|[[Series 30+]] || Bar || 0.1 MP ||
+|-
+| [[Nokia 110 4G (2021)]] || 120x160 || 2021 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunications)|LTE]] || Unknown || Bar || 0.1 MP ||
+|-
+| [[Nokia 110 (2022)]] || 120x160 || 2022 ||P|| rowspan="2" | [[GSM]] || Unknown || Bar || 0.1 MP ||
+|-
+| [[Nokia 110 (2023)]] || 120x160 || 2023 ||P|| Unknown || Bar || 0.1 MP ||
+|-
+| [[Nokia 110 4G (2023)]] || 120x160 || 2023 ||P|| rowspan="2" | [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunications)|LTE]] || Unisoc T107 || Bar || 0.1 MP ||
+|-
+| [[Nokia 110 4G (2024)]] || 120x160 || 2024 ||P|| Unisoc T127 || Bar || 0.1 MP ||
+|-
+| [[Nokia 111]] || 128x160 || 2012 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Infineon PMB8810, BB5.0 || rowspan="4"|[[Series 40|S40 6th Edition Lite]] || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 112]] || 128x160 || 2012 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Infineon PMB8810, BB5.0 || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 113]] || 128x160 || 2012 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Infineon PMB8810, BB5.0 || Bar || VGA (0.3 MP) || || [[File:Nokia 113.png|30px]]
+|-
+| [[Nokia 114]] || 128x160 || 2012 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Infineon PMB8810, BB5.0 || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 125]] || 240x320 || 2020 ||D|| [[GSM]] || MediaTek MT6261 || rowspan="10"|[[Series 30+]] || Bar || None || 
+|-
+| [[Nokia 125 4G]] || 240x320 || 2024 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunications)|LTE]] || Unknown || Bar || None ||
+|-
+| [[Nokia 130|Nokia 130 (2014)]] || 128x160 || 2014 ||D|| [[GSM]] || Unknown || Bar || None || || [[File:Nokia 130.png|30px]]
+|-
+| [[Nokia 130 (2017)]] || 128x160 || 2017 ||D|| [[GSM]] || Unknown || Bar || VGA (0.3 MP) || || [[File:Nokia 130 (2017).png|30px]]
+|-
+| [[Nokia 130 (2023)]] || 240x320 || 2023 ||P|| [[GSM]] || Unknown || Bar || None ||
+|-
+| [[Nokia 130 Music]] || 240x320 || 2025 ||P|| [[GSM]] || Unisoc 6531F || Bar || None ||
+|-
+| [[Nokia 150|Nokia 150 (2016)]] || 128x160 || 2016 ||D|| [[GSM]] || MediaTek MT6261 || Bar || None || || [[File:Nokia 150.png|30px]]
+|-
+| Nokia 150 (2020) || 240x320 || 2020 ||D|| [[GSM]] || Unknown || Bar || VGA (0.3 MP) || || [[File:Nokia 150 (2020).png|30px]]
+|-
+| [[Nokia 150 (2023)]] || 240x320 || 2023 ||P|| [[GSM]] || Unknown || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 150 Music]] || 240x320 || 2025 ||P|| [[GSM]] || Unisoc 6531F || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 206]] || 240x320 || 2013 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Unknown || [[Series 40|S40 6th Edition]] || Bar || 1.3 MP || || [[File:Nokia 206.png|30px]]
+|-
+| [[Nokia 207]] || 240x320 || 2013 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]] || Unknown || rowspan="2"|[[Series 40|S40 6th Edition Feature Pack 1]] || Bar || None ||
+|-
+| [[Nokia 208]] || 240x320 || 2013 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]]  || Unknown || Bar || 1.3 MP ||
+|-
+| [[Nokia 210 (2019)|Nokia 210]] || 240x320 || 2019 ||D|| [[GSM]] || Mediatek MT6260A || rowspan="15"|[[Series 30+]] || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 215]] || 240x320 || 2015 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]]  || MediaTek MT6260A || Bar || VGA (0.3 MP) || || [[File:Nokia215front 3530.jpg|30px]]
+|-
+| Nokia 215 4G (2020) || 240x320 || 2020 ||D|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Unisoc UMS9117 || Bar || None ||
+|-
+| [[Nokia 215 4G (2024)]] || 240x320 || 2024 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Unisoc T107 || Bar || None ||
+|-
+| [[Nokia 216]] || 240x320 || 2016 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]]  || 	MediaTek MT6260 || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 220]] || 240x320 || 2014 ||D|| [[GSM]], [[GPRS]] || MediaTek MT6250A || Bar || 2.0 MP || || [[File:Nokia 220.png|30px]]
+|-
+| Nokia 220 4G (2019) || 240x320 || 2019 ||D|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Unknown || Bar || 2.0 MP ||
+|-
+| [[Nokia 220 4G (2024)]] || 240x320 || 2024 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Unisoc T107 || Bar || 2.0 MP ||
+|-
+| [[Nokia 222]] || 240x320 || 2015 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || Unknown || Bar || 2.0 MP || || [[File:Nokia 222 front.jpg|30px]]
+|-
+| [[Nokia 225]] || 240x320 || 2014 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || 	MediaTek MT6260 || Bar || 2.0 MP || || [[File:Nokia 225.jpg|30px]]
+|-
+| [[Nokia 225 4G (2020)]] || 240x320 || 2020 ||D|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Unisoc UMS9117 || Bar || VGA (0.3 MP) ||
+|-
+| [[Nokia 225 4G (2024)]] || 240x320 || 2024 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Unisoc T107 || Bar || None ||
+|-
+| [[Nokia 230]] || 240x320 || 2015 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]] || 	MediaTek MT6260CA || Bar || 2.0 MP || || [[File:Nokia 230 - Front.jpg|30px]]
+|-
+| [[Nokia 230 (2024)]] || 240x320 || 2024 ||P|| [[GSM]] || Unisoc 6531F || Bar || 2.0 MP ||
+|-
+| [[Nokia 235 4G]] || 240x320 || 2024 ||P|| [[GSM]], [[High Speed Packet Access|HSPA]], [[LTE (telecommunication)|LTE]] || Unisoc T107 || Bar || 2.0 MP || || [[File:Nokia 235 4G.jpg|30px]]
+|-
+|{{anchor|Nokia_301}} Nokia 301<!--This link is a redirect to here--> || 240x320 || 2013 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]]  || Infineon PMB9803 X-GOLD614, BB5.0 || rowspan="2"|[[Series 40|S40 6th Edition Feature Pack 1]] ||  Bar || 3.2 MP || || [[File:Nokia 301.png|30px]]
+|-
+| [[Nokia 515]] || 240x320 || 2013 ||D|| [[GSM]], [[EDGE (telecommunication)|EDGE]], [[WCDMA]], [[HSDPA]], [[HSUPA]] || Unknown, BB5.0 || Bar || 5.0 MP || || [[File:Nokia 515.png|30px]]
+|}
+
+====Other phones====
+
+=====N-Gage – Mobile gaming devices (2003–2004)=====
+{{Main|N-Gage (device)}}
+
+{| class="wikitable sortable"
+|-
+! Phone model !! Screen type !! Released !!Status!! Technology !! Chipset, HW platform !! Form factor || Images
+|-
+| '''[[N-Gage (device)|N-Gage]]''' || rowspan="2" | 176x208 12-bit (4096) Color || 2003 ||D|| rowspan="2" | [[GSM]] || rowspan="2" | Nokia UPP_WD2, DCT4 || rowspan="2" | Bar || [[File:Nokia-NGage-LL.jpg|45px]]
+|-
+| '''[[N-Gage QD]]''' || 2004 ||D|| [[File:Nokia-NGage-QD.jpg|45px]]
+|}
+
+=====PCMCIA Cardphones (1997–2003)=====
+{| class="wikitable sortable"
+|-
+! Phone model !! Released !!Status!! Technology !! Generation !! Form factor !! Images
+|-
+| Cardphone|| 1997 ||D|| rowspan="2" | [[GSM]] || rowspan="2" | DCT3 || rowspan="4" | [[PC card]]
+|-
+| Cardphone 2.0 || 1999 ||D|| [[File:Nokia CardPhone 2.0.jpg|45px]]
+|-
+| D211 || 2001 ||D|| rowspan="2" | [[GSM]]/[[Wireless LAN|WLAN]] || rowspan="2" | DCT4 
+|-
+| D311 || 2003 ||D
+|}
+
+=====Concept phones=====
+Nokia developed a phone concept, never realised as a working device, in the 2008 Nokia Morph.
+
+===Tablets===
+* [[Nokia N1]]
+
+===VR cameras===
+* [[Nokia OZO]]
+'''<big>Power Bank Phones</big>'''
+
+* [https://www.hmd.com/en_int/nokia-300-charge?sku=AHM2490ARGCCC4B Nokia 300 Charge]
+
+===Health===
+The Digital Health division of Nokia Technologies bought the following personal health devices from [[Withings]] in 2016. The division was sold back to Withings in 2018.<ref name=":0">{{cite web|url=https://venturebeat.com/entrepreneur/withings-cofounder-eric-carreel-finalizes-deal-to-regain-control-from-nokia|title=Withings cofounder Éric Carreel finalizes deal to regain control from Nokia|last=O'Brien|first=Chris|date=31 May 2018|publisher=VentureBeat|access-date=23 October 2018|archive-date=18 September 2021|archive-url=https://web.archive.org/web/20210918170809/https://venturebeat.com/2018/05/31/withings-cofounder-eric-carreel-finalizes-deal-to-regain-control-from-nokia/|url-status=live}}</ref>
+
+*[[Nokia Steel]]
+*[[Nokia Steel HR]]
+*[[Nokia Body]]/Body+/Body Cardio
+*[[Nokia Go]]
+*[[Nokia Sleep]]
+*[[Nokia BPM]]/BPM+
+*[[Nokia Thermo]]
+*[[Nokia Home]]
+
+===Services===
+After the sale of its mobile devices and services division to [[Microsoft Mobile|Microsoft]], all of the below services were either discontinued or spun off.
+
+====Consumer services====
+{{div col|colwidth=22em}}
+* [[Accounts & SSO]]
+* [[Club Nokia]]
+* [[Maliit]]
+* [[Mobile Web Server]]
+* [[MOSH (Nokia)|MOSH]]
+* [[Nokia Accessibility]]
+* [[Nokia Browser for Symbian]]
+* [[Nokia Car App]]
+* [[Nokia Care]]
+* [[Nokia Conference]]
+* [[Nokia Business Center]]
+* [[Nokia Download!]]
+* [[Nokia Life]]
+* [[Nokia Lifeblog]]
+* [[Nokia Mail and Nokia Chat]]
+* [[Nokia MixRadio]]
+* [[Nokia Motion Data]]
+* [[Nokia Motion Monitor]]
+* [[Nokia network monitor]]
+* [[Nokia Pure]]
+* [[Nokia Sensor]]
+* [[Nokia Sports Tracker]]
+* [[Nokia Sync]]
+* [[Nokia Xpress]]
+* [[OFono]]
+* [[OTA bitmap]]
+* [[Ovi (Nokia)|Ovi]]
+* [[Plazes]]
+* [[Smart Messaging]]
+* [[Twango]]
+* [[WidSets]]
+{{div col end}}
+
+====Nokia imaging apps====
+{{div col|colwidth=22em}}
+* [[Nokia Camera]]
+* [[Nokia Cinemagraph]]
+* [[Nokia Creative Studio]] 
+* [[Nokia Glam Me]]
+* [[Nokia Panorama]]
+* [[Nokia Refocus]]
+* [[Nokia Share]]
+* [[Nokia Smart Shoot]]
+* [[Nokia Storyteller]]
+* [[Nokia PhotoBeamer]]
+* [[Nokia Play To]]
+* [[Nokia Storyteller]]
+* [[Nokia Video Director]]
+* [[Nokia Video Trimmer]]
+* [[Nokia Video Tuner]]
+* [[Nokia Video Upload]]
+{{div col end}}
+
+====Navigation apps====
+{{div col|colwidth=22em}}
+* [[Boston University JobLens]]
+* [[HERE.com]]
+* [[HERE Maps]]
+* [[HERE Map Creator]]
+* [[HERE Drive]]
+* [[HERE Transit]]
+* [[HERE City Lens]]
+* [[Nokia Internships Lens]]
+* [[Nokia JobLens]]
+* [[Nokia Point & Find]]
+{{div col end}}
+
+====Desktop apps====
+{{col-begin}}
+{{col-break}}
+* [[Nokia Software Recovery Tool]]
+* [[Nokia Software Updater]]
+{{col-break}}
+* [[Nokia Suite]]
+* [[Nokia PC Suite]]
+{{col-end}}
+
+====Humanitarian services====
+{{col-begin}}
+{{col-break}}
+* [[Nokia Data Gathering]]
+* [[Nokia Education Delivery]]
+* [[Nokia Mobile-Mathematics]]
+{{col-end}}
+
+====Developer tools====
+{{col-begin}}
+{{col-break}}
+* [[Nokia DVLUP]]
+* [[Python (programming language)|Python]]
+{{col-end}}
+
+====Websites====
+{{div col|colwidth=22em}}
+* [[Dopplr]]
+* [[Nokia Beta Labs]]
+* [[Nokia Conversations]]
+* [[Nokia Discussions]]
+* [[Noknok.tv]]
+{{div col end}}
+
+====Video gaming====
+{{div col|colwidth=22em}}
+* [[Bounce (video game series)|Bounce]]
+* [[N-Gage (service)|N-Gage]]
+* [[Nokia Climate Mission]]
+* [[Nokia Climate Mission 3D]]
+* [[Nokia Game]]
+* [[Nokia Modern Mayor]]
+* [[Snake (1998 video game)|Snake]]
+* [[Space Impact]]
+{{div col end}}
+
+===Operating systems===
+* [[Series 30]]
+* [[Series 30+]]
+* [[Series 40]]
+* [[Symbian]]
+** [[S60 (software platform)|S60]], formerly ''Series 60''
+** [[Series 80 (software platform)|Series 80]]
+** [[Series 90 (software platform)|Series 90]]
+* [[Linux]]
+** Debian • [[Maemo]] 1-5 • [[MeeGo]] 1-1.2 
+** JAVASmarter • [[Nokia Asha platform]] 
+** Android • [[Nokia X platform]] 
+
+===Security===
+IP appliances run [[Nokia IPSO]] [[FreeBSD]] based [[operating system]], work with [[Check Point]]'s [[firewall (networking)|firewall]] and [[VPN]] products.
+
+{{div col|colwidth=22em}}
+* Nokia IP 40
+* Nokia IP 130
+* Nokia IP 260
+* Nokia IP 265
+* Nokia IP 330
+* Nokia IP 350
+* Nokia IP 380
+* Nokia IP 390 (EU Only)
+* Nokia IP 530
+* Nokia IP 710
+* Nokia IP 1220
+* Nokia IP 1260
+* Nokia IP 2250
+* Nokia Horizon Manager
+* Nokia Network Voyager
+{{div col end}}
+
+In 2004, Nokia began offering their own SSL VPN appliances based on IP Security Platforms and the pre-hardened Nokia IPSO operating system. Client integrity scanning and endpoint security technology was licensed from Positive Networks.{{Citation needed|date=April 2026}}
+
+* Nokia 50s
+* Nokia 105s
+* Nokia 500s
+
+===Internet Tablets===
+{{See also|Internet tablet}}
+Nokia's Internet Tablets were designed for wireless Internet browsing and e-mail functions and did not include phone capabilities. The Nokia N800 and N810 Internet Tablets were also marketed as part of [[Nokia Nseries|Nseries]]. See the [[#Nokia Nseries – Mobile Computer series|Nseries section]].
+
+{{div col|colwidth=22em}}
+* [[Nokia 770 Internet Tablet]]
+* [[Nokia N800|Nokia N800 Internet Tablet]]
+* [[Nokia N810|Nokia N810 Internet Tablet]]
+* [[Nokia N810#Nokia N810 WiMAX Edition|Nokia N810 WiMAX Edition]]
+{{div col end}}
+<!-- [[Nokia N900]] is not marketed as an Internet Tablet -->
+
+The [[Nokia N900]], the successor to the N810, has phone capabilities and is not officially marketed as an Internet Tablet, but rather as an actual Nseries smartphone.
+
+===ADSL modems===
+{{See also|Asymmetric Digital Subscriber Line}}
+{{div col|colwidth=22em}}
+* Nokia M10
+* Nokia M11
+* [[Nokia M1122]]
+* [[Nokia MW1122]]
+* Nokia M5112
+* Nokia M5122
+* Nokia Ni200<ref>
+{{Cite web |url=http://dsl.nokia.co.nz/ni200/index.htm |title=Nokia ADSL – Fast Internet Made Easy |access-date=1 October 2007 |archive-url=https://web.archive.org/web/20060829223240/http://dsl.nokia.co.nz/ni200/index.htm |archive-date=29 August 2006 |url-status=dead }}
+</ref>
+* Nokia Ni500<ref>
+{{Cite web |url=http://dsl.nokia.co.nz/ni500/index.htm |title=Nokia ADSL – Fast Internet Made Easy |access-date=1 October 2007 |archive-url=https://web.archive.org/web/20060829223201/http://dsl.nokia.co.nz/ni500/index.htm |archive-date=29 August 2006 |url-status=dead }}
+</ref>
+{{div col end}}
+
+===GPS products===
+{{See also|Global Positioning System}}
+
+* Nokia GPS module LAM-1 for 9210(i)/9290 Communicator 
+{{col-begin}}
+{{col-break}}
+* Nokia 5140 GPS Cover
+* Nokia Bluetooth GPS module LD-1W<ref>{{Cite web | url=https://fcc.report/FCC-ID/PYALD-1W/494861.pdf | title=User's Guide for the Nokia Wireless GPS Module (LD-1W) | website=fcc.report}}</ref>
+* Nokia Bluetooth GPS module LD-3W*<ref>{{Cite web| title=FORM 6-K - Report of Foreign Private Issuer - Nokia Corporation | url=https://www.sec.gov/Archives/edgar/data/924613/000110465906013127/a06-6065_16k.htm | archive-url=https://web.archive.org/web/20250418115551/https://www.sec.gov/Archives/edgar/data/924613/000110465906013127/a06-6065_16k.htm | archive-date=2025-04-18}}</ref>
+* Nokia Bluetooth GPS Module LD-4W
+{{col-break}}
+* Navigation Kit for Nokia 770 Internet Tablet, including LD-3W GPS receiver and software
+* Nokia 330 Navigator, that supports an external [[Traffic Message Channel|TMC]] module.
+* Nokia 500 Navigator
+{{col-end}}
+
+===WLAN products===
+{{See also|Wireless LAN}}
+
+{{col-begin}}
+{{col-break}}
+* Nokia A020 [[WLAN access point]]
+* Nokia A021 WLAN access point/router
+* Nokia A032 WLAN access point<ref>
+{{Cite web |url=http://www.europe.nokia.com/nokia/0,,2375,00.html |title=Way Finder |website=Nokia |archive-url=https://web.archive.org/web/20070407102643/http://europe.nokia.com/nokia/0,,2375,00.html |archive-date=2007-04-07 |access-date=2019-02-27}}
+</ref>
+* Nokia C020 [[PC card]] [[IEEE 802.11]] 2&nbsp;Mbit/s, [[Direct-sequence spread spectrum|DSSS]] (produced by [[Samsung]])
+* Nokia C021 PC card, with external antenna
+{{col-break}}
+* Nokia C110 PC card [[IEEE 802.11b]] 11&nbsp;Mbit/s
+* Nokia C111 PC card, with external antennas
+* [[Nokia MW1122]] ADSL modem with wireless interface
+* Nokia D211 WLAN/[[GPRS]] PC card
+{{col-end}}
+
+===Digital television===
+{{See also|Digital television}}
+
+{{div col|colwidth=22em}}
+* Nokia DBox
+* Nokia [[DBox2]]
+* Nokia Mediamaster 9200 S
+* Nokia Mediamaster 9500 S
+* Nokia Mediamaster 9500 C
+* Nokia Mediamaster 9600 S
+* Nokia Mediamaster 9600 C
+* Nokia Mediamaster 9610 S
+* Nokia Mediamaster 9800 S
+* Nokia Mediamaster 9850 T
+* Nokia Mediamaster 9900 S
+* Nokia Mediamaster 110 T
+* Nokia Mediamaster 210 T
+* Nokia Mediamaster 221 T
+* Nokia Mediamaster 230 T
+* Nokia Mediamaster 260 T
+* Nokia Mediamaster 260 C
+* Nokia Mediamaster 310 T
+{{div col end}}
+
+===Military communications and equipment===
+Nokia developed the Sanomalaitejärjestelmä ("Message device system") for the [[Finnish Defence Forces]]. It includes:
+
+* [[Sanomalaite M/90]]
+* Partiosanomalaite
+* Keskussanomalaite
+
+For the Finnish Defence force, Nokia also manufactured:
+
+* [[AN/PRC-77]] portable combat-net radio transceiver (under licence, designated LV 217<ref>[[:fi:LV 217]]</ref>)
+* M61 gas mask<ref name="Atlantic">{{cite web |last1=Garber |first1=Megan |title=Remember When Nokia Also Made Paper, Galoshes, and Gas Masks? |url=https://www.theatlantic.com/technology/archive/2013/09/remember-when-nokia-also-made-paper-galoshes-and-gas-masks/279265/ |website=[[The Atlantic]] |publisher=The Atlantic Monthly Group |access-date=10 May 2025 |archive-url=https://web.archive.org/web/20130904121303/https://www.theatlantic.com/technology/archive/2013/09/remember-when-nokia-also-made-paper-galoshes-and-gas-masks/279265/ |archive-date=4 September 2013 |date=3 September 2013 |url-status=live}}</ref>
+
+===Telephone switches===
+{{See also|Telephone exchange}}
+
+{{col-begin}}
+{{col-break}}
+* [[Nokia DX 200]]
+* [[Nokia DX 220]]
+{{col-break}}
+* [[Nokia DX 220 Compact]]
+{{col-end}}
+
+===Computers===
+
+====Minicomputers====
+Nokia designed and manufactured a series of [[minicomputer]]s starting in the 1970s. These included the Mikko series of minicomputers intended for use in the finance and banking industry, and the MPS-10 minicomputer (with an [[Operating system|OS]] programmed in the [[Ada (programming language)|Ada programming language]]<ref name="Ada Europe">{{cite web|url=https://www.ada-europe.org/archive/auj/auj-41-3-news.pdf|title=Ada User Journal, Volume 31, #3|date=September 2020|publisher=Ada-Europe}}</ref>) which was widely used in major Finnish banks in the late 1980s.
+
+====Personal computers====
+In the 1980s, Nokia's personal computer division Nokia Data manufactured a series of personal computers by the name of [[MikroMikko]]. The MikroMikko series included the following products and product series.
+
+{|class="wikitable sortable"
+|-
+! Name !! CPU !! Memory !! Operating system !! Year
+|-
+| Mikromikko 1 || [[Intel 8085]] || 64 KB || [[CP/M 2.2]] || 1981
+|-
+| Mikromikko 2 || [[Intel 80186]] || 128-768 KB || Nokia [[MS-DOS]] || 1983
+|-
+| Mikromikko 3 || [[Intel 80286]] || 1–4 MB|| [[MS-DOS]] 3.2, 5.0 || 1986–1990
+|-
+| Mikromikko 4 || [[Intel 80386]] || 2–64 MB || MS-DOS 3.3, 4.01, OS/2 || 1989–?
+|}
+
+Nokia's PC division was sold to the British computer company [[International Computers Limited|ICL]] in 1991. In 1990, Fujitsu had acquired 80% of ICL plc, which throughout the decade became wholly part of [[Fujitsu]].<ref>{{cite web|url=http://www.fujitsu.com/fi/about/history/1991/ |title=Historia: 1991–1999 |language=fi |publisher=Fujitsu Services Oy, Finland |access-date=22 September 2010 |url-status=dead |archive-url=https://web.archive.org/web/20081008043049/http://www.fujitsu.com/fi/about/history/1991/ |archive-date=8 October 2008 }}</ref> Personal computers and servers were marketed under the ICL brand; the Nokia [[MikroMikko]] line of compact desktop computers continued to be produced at the [[Kilo, Espoo|Kilo]] factories in [[Espoo, Finland]]. Components, including motherboards and Ethernet network adapters were manufactured locally, until production was moved to [[Taiwan]]. Internationally the MikroMikko line was marketed by Fujitsu as the ErgoPro.
+
+In 1999, [[Fujitsu Siemens Computers]] was formed as a joint venture between Fujitsu Computers Europe and Siemens Computer Systems, wherein all of ICL's hardware business (except VME mainframes) was absorbed into the joint venture. On 1 April 2009, Fujitsu bought out Siemens' share of the joint venture, and Fujitsu Siemens Computers became [[Fujitsu Technology Solutions]]. Fujitsu continues to manufacture computers in Europe,<ref>{{cite press release |title=Fujitsu's New 'Made in Germany' Celsius Workstations and ESPRIMO PCs Showcase Reliability |publisher=Fujitsu Technology Solutions |date=3 June 2013 |url= http://www.fujitsu.com/fts/about/resources/news/press-releases/2013/Fujitsu-s-New--Made-in-Germany--CELSIUS-Workstations-and.html}}</ref> including PC mainboards developed and manufactured in-house.
+
+====Mini laptops====
+{{Main|Nokia Booklet 3G}}
+On 24 August 2009, Nokia announced that they will be re-entering the PC business with a high-end [[netbook|mini laptop]] called the [[Nokia Booklet 3G]].<ref>{{cite press release|url=http://www.nokia.com/press/press-releases/showpressrelease?newsid=1336683|title=Nokia Booklet 3G brings all day mobility to the PC world|date=24 August 2009|publisher=Nokia Corporation|access-date=26 August 2009}}</ref> It was discontinued a few years later.
+
+===Computer displays===
+Nokia produced [[Cathode-ray tube|CRT]] and early [[Thin film transistor liquid crystal display|TFT LCD]] Multigraph displays for PC and larger systems application. The Nokia Display Products' branded business was sold to [[ViewSonic]] in 2000.<ref>{{cite press release|url=http://press.nokia.com/PR/200001/775025_5.html|title=ViewSonic Corporation Acquires Nokia Display Products' Branded Business|date=17 January 2000|publisher=Nokia Corporation|access-date=22 March 2009|archive-url=https://web.archive.org/web/20081209090630/http://press.nokia.com/PR/200001/775025_5.html|archive-date=9 December 2008|url-status=dead}}</ref><ref name="Compare Phones">{{Cite news|url=https://www.comparephones.org/2018/10/nokia-7.1-review.html/|title=Nokia 7.1 Review|date=31 August 2017|first=Compare|last=Phones|work=Compare Phones|access-date=5 October 2018}}{{Dead link|date=January 2026 |bot=InternetArchiveBot }}</ref>
+
+===Others===
+During the 1990s, Nokia divested itself of the industries listed below to focus solely on telecommunications.<ref name="Nokia Megapixle 2007" />
+
+{{div col|colwidth=22em}}
+* [[Aluminium]]
+* [[Electrical cable|Communications cables]]
+* [[Capacitor]]s
+* [[Chemical substance|Chemicals]]
+* [[Electricity generation]] machinery
+* [[Footwear]] (including [[Wellington boot]]s)
+* [[Military technology and equipment]]
+* [[Paper]] products
+* [[Personal computer]]s
+* [[Plastic]]s
+* [[Robotics]]
+* [[Televisions]]
+* [[Tire]]s ([[Automobile|car]] and [[bicycle]])
+{{div col end}}
+
+==See also==
+*[[Nokian Footwear]]
+*[[Nokian Tyres]]
+**[[History of mobile phones]]
+*[[List of Motorola products]]
+*[[List of Sony Ericsson products]]
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://web.archive.org/web/20061014212208/http://www.nokia.co.uk/nokia/0,1522,,00.html?orig=%2Fsoftwareupdate Nokia – Phone Software Update] (archived 14 October 2006)
+
+{{Nokia}}
+{{Nokia devices|1000 series=yes|2000 series=yes|3000 series=yes|5000 series=yes|6000 series=yes|7000 series=yes|8000 series=yes|9000 series=yes|3-digit series=yes|asha=yes|cseries=yes|eseries=yes|nseries=yes|xseries=yes|3-digit symbian=yes|lumia=yes|internet=yes|n-gage=yes|x family=yes|android=yes|originals=yes|c series=yes|g series=yes|x series=yes|miscellaneous=yes|below=yes}}
+{{Nokia services}}
+
+{{DEFAULTSORT:List of Nokia Products}}
+[[Category:Nokia]]
+[[Category:Nokia services]]
+[[Category:Nokia mobile phones|*]]
+[[Category:Lists of mobile phones|Nokia]]
+[[Category:Lists of products|Nokia]]
+[[Category:Lists of mobile computers|Nokia]]
+
+Nokia 282 photo: [https://pin.it/5pFSJrqTB Nokia 282 (1998)]

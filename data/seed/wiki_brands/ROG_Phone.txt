@@ -1,0 +1,78 @@
+{{Short description|Asus smartphone}}
+{{Infobox mobile phone
+| name = Asus ROG Phone
+| codename = 
+| logo = ROG Phone Wordmark.png
+| logo_size = <!-- include "px" - Uses users default image size if omitted -->
+| image = Rog_Phone,_Gaming_phone_of_Asus.jpg
+| image_size = <!-- include "px" - Uses users default image size if omitted -->
+| alt = 
+| caption = The ROG Phone with its detachable external "AeroActive Cooler" accessory
+| brand = [[Asus Rog|Asus ROG]]
+| manufacturer = [[Asus]]
+| slogan = <!-- Phone-specific slogan; must cite source -->
+| series = 
+| model_number = 
+| networks = 2G, 3G, 4G, 5G
+| released = October 18, 2018
+| available = <!-- Country {{Start date|YYYY|MM|DD}} (Retailer) -->
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| units_sold = 
+| units_shipped = 
+| predecessor = 
+| successor = [[ROG Phone II]]
+| related = 
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = <!-- {{convert|158.83|mm|in|abbr=on}} H <br /> {{convert|76.16|mm|in|abbr=on}} W <br /> {{convert|8.65|mm|in|abbr=on}} D -->
+| weight = <!-- {{convert|200|g|oz|abbr=on}} -->
+| os = '''Original:''' [[Android (operating system)|Android]] [[Android Oreo|8.1 "Oreo"]]
+| soc = [[Qualcomm]] [[Qualcomm Snapdragon|Snapdragon]] [[List_of_Qualcomm_Snapdragon_systems-on-chip#Snapdragon_835_and_845|845]]
+| cpu = Octa-core (4x2.96 GHz & 4x1.7 GHz) [[Kryo (microarchitecture)|Kryo]] 385
+| gpu = [[Qualcomm Adreno]] 630
+| modem = 
+| memory = 8 GB [[Mobile DDR#LPDDR4|LPDDR4]] [[Random Access Memory|RAM]]
+| storage = UFS2.1 128GB / 512GB
+| battery = 4000 [[ampere hour|mAh]] [[Lithium polymer battery|Li-Po]], non removable
+| input = Fingerprint (rear-mounted), accelerometer, gyro, proximity, compass, hall-effect sensor, barometer
+| display = {{convert|6.0|in|mm|0|abbr=on}} 1080×2160 FHD+ [[AMOLED]]
+| external_display = 
+| rear_camera = 13 MP (f/1.8, 4-axis) + 8 MP, active autofocus, LED flash
+2160p@30fps, HDR
+| front_camera = 8 MP, f/2.0
+| sound = Stereo dual front-facing speakers
+| connectivity = [[USB-C]] 1.0 reversible connector + 802.11 a/b/g/n/ac/ad Wi-fi, dual-band + Bluetooth 5.0 + NFC + Radio + GPS
+| other = 
+| sar = 
+| hac = 
+| website = {{URL|https://www.asus.com/us/Phone/ROG-Phone/}}
+| references = 
+| logo_alt =
+}}
+The '''ROG Phone''' is an [[Android (operating system)|Android]] [[gamer|gaming]] smartphone made by [[Asus]] and the first generation of the [[Asus Rog|ROG]] smartphone series. It was announced on June 8, 2018 at the [[Computex]] computer expo,<ref>{{Cite news|url=https://www.theverge.com/2018/6/7/17436168/android-gaming-rog-phone-computex-2018|title=Android gaming phones have a lot of growing up to do|work=The Verge|access-date=2018-06-21}}</ref> being the first Asus smartphone to be targeted mainly to gamers. It competes with the [[Razer Phone]], [[Xiaomi]] Black Shark, and [[ZTE]] Nubia Red Magic.<ref>{{Cite news|url=https://www.cnet.com/products/asus-rog-phone-preview/|title=ROG Phone has some crazy features for gamers|date=2018-06-05|work=CNET|access-date=2018-06-21|language=en}}</ref><ref>{{Cite news|url=https://www.hindustantimes.com/tech/rog-phone-asus-new-gaming-phone-takes-on-xiaomi-black-shark-razer-phone/story-SVoQRYAKKjR0HSt9P0zMWI.html|title=ROG Phone: Asus' new gaming phone takes on Xiaomi Black Shark, Razer Phone|date=2018-06-04|work=Hindustan Times|access-date=2018-06-20|language=en}}</ref><ref>{{Cite news|url=https://www.engadget.com/2018/06/09/a-brief-and-depressing-history-of-gaming-phones/|title=A brief (and depressing) history of gaming phones|work=Engadget|access-date=2018-06-21|language=en-US}}</ref>
+
+== Specifications ==
+
+===Hardware===
+The ROG Phone has a metal chassis with a glass backplate.<ref>{{Cite web|url=https://rog.asus.com/articles/smartphones/announcing-the-rog-phone-changing-the-game-for-mobile/|title=Announcing the ROG Phone: changing the game for mobile {{!}} ROG - Republic of Gamers Global|website=Asus ROG|language=en|access-date=2018-06-21}}</ref> The back of the device features an RGB-illuminated logo (In X-Mode or Gaming Mode and also adjusted manually), which can be user-customised to show different colours, similar to the notification lights found in the mainstream smartphone market. The phone is equipped with a [[Qualcomm Snapdragon]] 845 [[System on a chip|SoC]] with a 3 GHz + 1.7 GHz octa-core (4+4) [[Kryo]] 385 CPU and an [[Adreno]] 630 GPU.<ref>{{cite web|url=https://www.androidauthority.com/asus-rog-phone-872272/|title=Asus ROG Phone is yet another gaming smartphone, but is it a gimmick?|date=4 June 2018}}</ref> The memory is 8 GB in size ([[Mobile DDR#LPDDR4|LPDDR4]]), the internal storage can be chosen to be either 128 GB or 512 GB [[Flash Memory|UFS]] 2.1. The display is a 6.0-inch [[AMOLED]], supported by a [[Corning Gorilla Glass]] 6 panel, with a 1080x2160 (402 ppi) resolution, a 1ms response time and a refresh rate of 90Hz. The [[USB-C]] port and 3.5mm [[audio jack]] have been installed to the side of the device to allow a more comfortable gaming experience when using the device in landscape mode. It also features a 'vapor-chamber' cooling technology named GameCool which dissipates heat to keep the motherboard cool.<ref>{{Cite news|url=https://www.engadget.com/2018/06/04/asus-rog-gaming-phone-hands-on/|title=ASUS ROG built a ridiculously high-spec gaming phone|work=Engadget|access-date=2018-06-21|language=en-US}}</ref> The ROG Phone has IPX4 splash resistance and a custom double USB-C port which is used to connect the phone to its accessories.{{cn|date=June 2023}}
+
+===Software===
+The phone OS is Android [[Android Oreo|8.1 Oreo]] with a modified Asus skin on top. The built-in sensors are a fingerprint scanner, an accelerometer, a gyroscope, and a barometer. Some areas of the edge are touch-sensitive and can be configured to mimic the additional keys found on traditional game controllers. The device also features a Nano SIM slot.<ref>{{Cite news|title=Asus ROG Phone|work=kingdomtaurusnews.com|url=https://www.kingdomtaurusnews.com/2018/12/13/8714/gaharnya-spesifikasi-asus-rog-phone-resmi-di-indonesia-dengan-harga-segini/}}</ref> The ROG phone features a so-called "X Mode", which optimizes gaming performance and restricts background apps.{{cn|date=June 2023}}
+
+== Accessories ==
+A line of unique gaming accessories were unveiled alongside the phone itself.<ref>{{Cite news|url=https://www.bbc.com/news/technology-44371071|title=Gaming phone has clip-on cooling fan|date=2018-06-05|work=BBC News|access-date=2018-06-21|language=en-GB}}</ref> The "AeroActive Cooler", which is attached to the back of the device, helps keeping the device cool by acting as an external cooling fan.<ref>{{Cite news|url=https://www.digitaltrends.com/mobile/asus-rog-phone-news/|title=Asus ROG Phone shrinks your gaming PC and puts it in your pocket|date=2018-06-04|work=Digital Trends|access-date=2018-06-21|language=en-US}}</ref> The "TwinView Dock" is a handheld dock which provides a [[Dual-touchscreen|secondary screen]] for the device and the dock has a memory card slot that support SD cards up to 512GB, though mini or micro SD cards require a full-size SD adapter to fit into the slot.<ref>{{Cite news|url=https://www.techradar.com/news/asus-rog-phone-aims-to-be-the-ultimate-gaming-smartphone|title=Asus ROG Phone aims to be the ultimate gaming smartphone|work=TechRadar|access-date=2018-06-21|language=en}}</ref> Other accessories include a mobile desktop dock, the Gamevice controller that gives the phone physical controls and a WiGig dock for wireless screen casting to TVs without built-in screen casting.<ref>{{Cite news|url=https://www.theverge.com/2018/6/4/17424144/asus-rog-phone-gaming-android-specs-modular-computex-2018|title=This is the highest-spec Android phone ever|work=The Verge|access-date=2018-06-21}}</ref><ref>{{Cite news|url=https://9to5google.com/2018/06/04/asus-rog-gaming-phone-accessories-specs/|title=Asus' ROG Phone is a gaming phone w/ crazy accessories, 90Hz OLED, 'vapor cooling,' and RGB backlighting|date=2018-06-04|work=[[9to5Google]]|access-date=2018-06-21|language=en-US}}</ref>
+
+==Reception==
+The Asus ROG Phone received positive reviews from critics. According to ''[[Business Insider]]'', the phone was a great success due to high-end specifications causing gamers to use it for playing ''[[Mobile Legends]]'' without lagging.<ref>{{Cite news|url=http://www.businessinsider.com/asus-rog-phone-price-release-date-specs-features-2018-6|title=This crazy new phone has more power than any other Android phone you can buy and comes with a fan to keep it cool|work=Business Insider|access-date=2018-06-21}}</ref>
+
+It has gained some publicity for being the first smartphone with an external cooling fan.{{cn|date=June 2023}}
+
+==References==
+{{reflist}}
+
+{{Asus|computers=yes|tablets=yes|phones=yes|other1=yes|other2=yes|below=yes}}
+[[Category:Asus smartphones]]
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2018]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]

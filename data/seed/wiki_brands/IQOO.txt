@@ -1,0 +1,1164 @@
+{{short description|Chinese consumer electronics manufacturer, a subsidiary of Vivo}}
+{{lowercase title}}
+{{distinguish|IQOS}}
+{{Promotional|date=July 2026}}
+{{Use dmy dates|date=January 2023}}
+{{Infobox company
+| name        = iQOO Communication Technology Co. Ltd.
+| logo        = IQOO logo.svg
+| type        = [[Subsidiary]]
+| industry    = [[Consumer electronics]]
+| founded     = {{start date and age|2019|01|30|df=y|p=y}}
+| headquarters_location = [[Dongguan]], Guangdong, China
+| area_served = Worldwide
+| key_people  = {{plainlist|
+* Feng Yufei (CEO)
+}}
+| products    = * [[Smartphone]]
+* [[Battery charger|Charger]]
+* [[Earphone]]
+* [[USB|Data cable]]
+| parent      = [[Vivo (technology company)|Vivo]]
+| website     = {{URL|https://www.iqoo.com/en|iqoo.com}}
+}}
+
+'''iQOO Communication Technology Co. Ltd.''' ({{ipa|en|aɪ̯ˈk(j)uː|lang}}) is a Chinese [[consumer electronics]] manufacturer headquartered in [[Dongguan]], Guangdong.<ref>{{Cite web|title=About iQOO {{!}} iQOO India|url=https://www.iqoo.com/in/activity/about-iqoo|access-date=2021-03-24|website=www.iqoo.com|archive-date=5 February 2023|archive-url=https://web.archive.org/web/20230205233039/https://www.iqoo.com/in/activity/about-iqoo|url-status=live}}</ref> The company was founded on 30 January 2019<ref>{{Cite web|last=mohit|date=24 August 2020|title=BBK Electronics – The real mastermind behind Oppo, Vivo, One Plus, Realme and iQOO {{!}} TechMobie|url=https://mobie.tech//company-behind-oppo-vivo-oneplus-realme-and-iqoo/|access-date=2021-03-24|website=TechMobie {{!}} Mobie Tech {{!}} Mobie.Tech|language=en|archive-date=4 March 2021|archive-url=https://web.archive.org/web/20210304062453/https://mobie.tech/company-behind-oppo-vivo-oneplus-realme-and-iqoo/|url-status=live}}</ref> as a subsidiary of the consumer electronics manufacturer [[Vivo (technology company)|Vivo]] based in the same city.<ref>{{Cite news|title=Vivo's sub brand, iQOO set to enter India with 5G smartphone|work=The Economic Times|url=https://economictimes.indiatimes.com/industry/telecom/telecom-news/vivos-sub-brand-iqoo-set-to-enter-india-with-5g-smartphone/articleshow/73554040.cms?from=mdr|access-date=2021-09-21|archive-date=14 May 2021|archive-url=https://web.archive.org/web/20210514072922/https://economictimes.indiatimes.com/industry/telecom/telecom-news/vivos-sub-brand-iqoo-set-to-enter-india-with-5g-smartphone/articleshow/73554040.cms?from=mdr|url-status=live}}</ref><ref>{{Cite web|title=iQOO: The New Sub-Brand By Vivo From BBK Electronics {{!}} Cashify Blog|url=https://www.cashify.in/iqoo-the-new-sub-brand-by-vivo-from-bbk-electronics|access-date=2021-03-24|website=www.cashify.in|language=en|archive-date=9 November 2021|archive-url=https://web.archive.org/web/20211109095346/https://www.cashify.in/iqoo-the-new-sub-brand-by-vivo-from-bbk-electronics|url-status=live}}</ref> The brand name '''iQOO''' stands for '''I Quest On and On'''.
+
+iQOO focuses on producing smartphones with high-performance specifications and a range of features at relatively low prices.<ref>{{Cite web |title=Best flagship killers 2025 - buyer's guide |url=https://www.gsmarena.com/best_flagship_killers_buyers_guide-review-2039.php |access-date=2025-07-12 |website=GSMArena.com |language=en-US}}</ref> Some models are released in limited editions with distinctive colors and back-panel designs.<ref>{{Cite web |title=HomePage {{!}} iQOO India |url=https://www.iqoo.com/in |access-date=2025-07-12 |website=www.iqoo.com}}</ref><ref>{{Cite web |title=iQOO Neo10 Pro+ - vivo智能手机官方网站 |url=https://www.vivo.com.cn/vivo/iqooneo10proplus/ |access-date=2025-07-12 |website=www.vivo.com.cn}}</ref>
+
+== History ==
+In March 2019, the world's second largest smartphone manufacturer, [[BBK Electronics]],<ref>{{Cite web|date=19 January 2020|title=Who is BBK, the world's second largest phone manufacturer?|url=https://www.androidauthority.com/bbk-phone-manufacturer-808839/|access-date=2021-02-25|website=Android Authority|language=en-US|archive-date=30 December 2019|archive-url=https://web.archive.org/web/20191230183159/https://www.androidauthority.com/bbk-third-biggest-phone-manufacturer-808839/|url-status=live}}</ref> announced iQOO as a sub-brand of [[Vivo (technology company)|Vivo]] as its newest member to its smartphone brand lineup along with [[Oppo]], Vivo, [[Realme]] and [[OnePlus]].<ref>{{Cite web|last=Byford|first=Sam|date=17 April 2020|title=The iQOO 3 5G is a gaming phone that doesn't look like a gaming phone|url=https://www.theverge.com/2020/4/17/21224697/iqoo-3-5g-gaming-phone-specs-price-india|access-date=2021-02-25|website=The Verge|language=en|archive-date=27 February 2021|archive-url=https://web.archive.org/web/20210227115315/https://www.theverge.com/2020/4/17/21224697/iqoo-3-5g-gaming-phone-specs-price-india|url-status=live}}</ref> The brand was introduced in India in February 2020.<ref>{{Cite web|title=BBK Group unveils 5G-ready iQOO smartphone brand in India|url=https://www.outlookindia.com/newsscroll/bbk-group-unveils-5gready-iqoo-smartphone-brand-in-india/1715970|access-date=2021-02-25|website=www.outlookindia.com|archive-date=14 May 2021|archive-url=https://web.archive.org/web/20210514072923/https://www.outlookindia.com/newsscroll/bbk-group-unveils-5gready-iqoo-smartphone-brand-in-india/1715970|url-status=dead}}</ref><ref>{{Cite web|date=5 February 2020|title=Have you heard of BBK Electronics, India's largest smartphone company?|url=https://indianexpress.com/article/technology/mobile-tabs/bbk-group-oppo-vivo-realme-parent-vs-xiaomi-india-numbers-6248421/|access-date=2021-02-25|website=The Indian Express|language=en|archive-date=4 March 2021|archive-url=https://web.archive.org/web/20210304045723/https://indianexpress.com/article/technology/mobile-tabs/bbk-group-oppo-vivo-realme-parent-vs-xiaomi-india-numbers-6248421/|url-status=live}}</ref> iQOO is also a performance focused sub-brand giving more importance to build and market their phones specifically for gaming and other performance intense tasks, rather than their Vivo phones focusing mainly on camera and sound quality. The smartphone iQOO 3 introduced on 25 February 2020 is their first smartphone with [[List of Qualcomm Snapdragon systems on chips|Snapdragon 865]].<ref>{{Cite web|title=iQoo 3 Price in India, Specifications, Comparison (25th February 2021)|url=https://gadgets.ndtv.com/iqoo-3-price-in-india-91549|access-date=2021-02-25|website=NDTV Gadgets 360|language=en|archive-date=25 February 2021|archive-url=https://web.archive.org/web/20210225235258/https://gadgets.ndtv.com/iqoo-3-price-in-india-91549|url-status=live}}</ref> The smartphones are sold online initially.<ref>{{Cite web|title=After Xiaomi's POCO, BBK Group launches iQOO brand in India|url=https://www.cnbctv18.com/smart-tech/after-xiaomis-poco-bbk-group-launches-iqoo-brand-in-india-5120021.htm|access-date=2021-02-25|website=cnbctv18.com|date=23 January 2020|language=en-US|archive-date=23 December 2021|archive-url=https://web.archive.org/web/20211223144936/https://www.cnbctv18.com/smart-tech/after-xiaomis-poco-bbk-group-launches-iqoo-brand-in-india-5120021.htm|url-status=live}}</ref>
+
+During 2020–2021, the iQOO introduced six smartphones in the Chinese market<ref>{{Cite web|title=iQOO Mobile Phones: Latest & New Mobile Phones List 25th February 2021|url=https://gadgets.ndtv.com/mobiles/iqoo-phones|access-date=2021-02-25|website=NDTV Gadgets 360|language=en|archive-date=26 February 2021|archive-url=https://web.archive.org/web/20210226065737/https://gadgets.ndtv.com/mobiles/iqoo-phones|url-status=live}}</ref> and three smartphones in the Indian market, as of May 2021.<ref>{{Cite web|title=iQOO手机官方网站-iQOO 7全感操控，激发潜能|url=https://www.iqoo.com/cn/|access-date=2021-02-25|website=www.iqoo.com|archive-date=24 January 2021|archive-url=https://web.archive.org/web/20210124120124/https://www.iqoo.com/cn/|url-status=live}}</ref>
+
+* '''iQOO U3''' with [[MediaTek]] Dimensity 800U processor<ref>{{Cite web|title=vivo iQOO U3 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_u3-10639.php|access-date=2021-02-25|website=www.gsmarena.com|archive-date=17 January 2021|archive-url=https://web.archive.org/web/20210117102448/https://www.gsmarena.com/vivo_iqoo_u3-10639.php|url-status=live}}</ref>
+* '''iQOO U1x''' with [[List of Qualcomm Snapdragon systems on chips|Snapdragon 662]] processor and 5000&nbsp;mAh battery<ref>{{Cite web|title=iQoo U1x With Snapdragon 662 SoC, Triple Rear Camera Setup Launched|url=https://gadgets.ndtv.com/mobiles/news/iqoo-u1x-price-cny-899-launch-specifications-november-1-release-date-2313509|access-date=2021-02-25|website=NDTV Gadgets 360|date=21 October 2020|language=en|archive-date=26 January 2021|archive-url=https://web.archive.org/web/20210126140650/https://gadgets.ndtv.com/mobiles/news/iqoo-u1x-price-cny-899-launch-specifications-november-1-release-date-2313509|url-status=live}}</ref>
+* '''iQOO Neo3''' with [[List of Qualcomm Snapdragon systems on chips|Snapdragon 865]] processor and 144&nbsp;Hz refresh rate display<ref>{{Cite web|title=Vivo iQOO Neo 3 Price in India, Full Specifications, Reviews, Comparison & Features {{!}} 91mobiles.com|url=https://www.91mobiles.com/vivo-iqoo-neo-3-price-in-india|access-date=2021-02-25|website=91mobiles|archive-date=27 February 2021|archive-url=https://web.archive.org/web/20210227184847/https://www.91mobiles.com/vivo-iqoo-neo-3-price-in-india|url-status=live}}</ref>
+* '''iQOO 5''' with [[List of Qualcomm Snapdragon systems on chips|Snapdragon 865]] processor and 55&nbsp;W fast charging<ref>{{Cite web|title=vivo iQOO 5 5G – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_5_5g-10373.php|access-date=2021-02-25|website=www.gsmarena.com|archive-date=28 January 2021|archive-url=https://web.archive.org/web/20210128112653/https://www.gsmarena.com/vivo_iqoo_5_5g-10373.php|url-status=live}}</ref>
+* '''iQOO 7 (International)''' with latest [[List of Qualcomm Snapdragon systems on chips|Snapdragon 888]] processor and 66&nbsp;W fast charging<ref>{{Cite web|date=12 January 2021|title=iQOO 7 with Snapdragon 888, triple rear cameras launched|url=https://www.zeebiz.com/world/news-iqoo-7-with-snapdragon-888-triple-rear-cameras-launched-145781|access-date=2021-02-25|website=Zee Business|archive-date=30 June 2023|archive-url=https://web.archive.org/web/20230630125556/https://www.zeebiz.com/world/news-iqoo-7-with-snapdragon-888-triple-rear-cameras-launched-145781|url-status=live}}</ref>
+* '''iQOO 9 Pro''', launched in 2022 with the latest [[List of Qualcomm Snapdragon systems on chips|Snapdragon 8 Gen 1 (2022)]] processor, 1500 nits of brightness and 120w fast charging.<ref>{{Cite web|date=5 January 2022|title=vivo iQOO 9 Pro - Full phone specitfications|url=https://www.gsmarena.com/vivo_iqoo_9_pro-11309.php|website=GSMArena}}</ref>
+* '''iQOO 11''' launched on 10 January 2023 with the latest [[List of Qualcomm Snapdragon systems on chips|Snapdragon 8 Gen 2]] processor, and 120 W Fast Charging<ref>{{Cite web|date=31 October 2022|title=vivo iQOO 11 - Full phone specitfications|url=https://www.gsmarena.com/vivo_iqoo_11-11960.php|website=GSMArena}}</ref>
+*'''iQOO Z6 Lite 5G''' is equipped with World's First [https://digitlife.in/iqoo-z6-lite-5g-review/ Snapdragon 4 Gen 1] with efficient 6&nbsp;nm process, 120&nbsp;Hz screen refresh rate, along with 5000mAh battery.
+*'''iQOO Z7 5G''' launched on 21 March 2023 with the latest [[MediaTek]] Dimensity 920 processor, 1300 nits of brightness and 44 W fast charging.
+
+== Products ==
+
+=== Smartphones ===
+
+==== iQOO 3 5G ====
+iQOO 3 is a 5G smartphone launched in 2020 with [[List of Qualcomm Snapdragon systems on chips|Snapdragon 865]] processor and iQOO UI 1.0 based on [[Android 10]]. The phone has a [[AMOLED]] display with support for [[HDR10+]] and [[Gorilla Glass|Corning Gorilla Glass 6]],<ref>{{Cite web|title=vivo iQOO 3 5G – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_3_5g-10075.php|access-date=2021-02-24|website=www.gsmarena.com|archive-date=24 January 2021|archive-url=https://web.archive.org/web/20210124041533/https://www.gsmarena.com/vivo_iqoo_3_5g-10075.php|url-status=live}}</ref> an aluminium frame with a glass back, and [[Universal Flash Storage|UFS 3.1]] storage technology. It comes with a quad camera on the back with a 48MP primary sensor capable of recording at [[4K resolution|4K]]@60fps.<ref>{{Cite web|title=iQOO 3 (128 GB Storage, 8 GB RAM) Online at Best Price on Flipkart.com|url=https://www.flipkart.com/iqoo-3-tornado-black-128-gb/p/itm7d075bc17be11|access-date=2021-02-24|website=Flipkart.com|language=en|archive-date=27 February 2021|archive-url=https://web.archive.org/web/20210227045457/https://www.flipkart.com/iqoo-3-tornado-black-128-gb/p/itm7d075bc17be11|url-status=live}}</ref> It also has an in-display fingerprint scanner, [[Wi-Fi 6]]<ref>{{Cite web|title=iQOO 3 – Monster Inside – Price, Reviews & Specs {{!}} iQOO India|url=https://www.iqoo.com/in/products/iqoo3|access-date=2021-02-24|website=www.iqoo.com|archive-date=1 March 2021|archive-url=https://web.archive.org/web/20210301183235/https://www.iqoo.com/in/products/iqoo3|url-status=live}}</ref> and a 55 W fast charging capable of charging the 4400 [[Ampere-hour|mAh]] battery to 50% in 15 minutes.
+
+=== iQOO series ===
+ {| class="wikitable"
+ !Model
+ !SoC
+ !CPU and specifications
+ !GPU
+ !RAM specifications
+ !Storage specifications
+ !Underlying operating system
+ !UI
+ !Size
+ !Weight
+ !Battery capacity
+ !Charging power
+ !Screen specifications
+ !Rear camera
+ !Front camera
+ !Fingerprint recognition
+ !Face recognition
+ !Screen form
+|-
+|'''iQOO 11S'''
+| rowspan="2" |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2]]
+| rowspan="2" |Eight cores,
+ Octa core (3.2&nbsp;GHz, Single core, Cortex X3 + 2.8&nbsp;GHz, Quad core, Cortex A715 + 2&nbsp;GHz, Tri core, Cortex A510
+| rowspan="2" |Adreno 740
+|12/16 GB LPDDR5X
+|256/512 GB
+UFS 4.0
+| rowspan="2" |[[Android 13]]
+| rowspan="2" |OriginOS 3.0
+| rowspan="2" |164.9 × 77.1 × 8.7&nbsp;mm
+| rowspan="2" |208g
+|4700mAh
+|USB-C 200W
+| rowspan="2" |6.78", 1440×3200, AMOLED, 144&nbsp;Hz, E6 LTPO 4.0
+|Three lenses at the rear,
+ 50 MP main camera (VCS IMX866) + 13 MP telephoto + 8 MP ultra wide angle
+| rowspan="2" |16MP
+| rowspan="2" |Under-screen optical fingerprint
+| rowspan="2" |Support
+| rowspan="2" |Hole punch screen in the center
+|-
+|'''iQOO 11{{Citation needed|date=January 2023}}'''
+|8/12/16 GB LPDDR5X
+|128/256/512 GB
+ UFS 3.1 (128GB) UFS 4.0 (256GB/512GB)
+|5000 mAh
+|USB-C 120W
+|Three lenses at the rear,
+ 50 MP main camera (S5KGN5) + 13 MP telephoto + 8 MP ultra wide angle
+|-
+|'''iQOO 10'''<ref>{{Cite web|title=vivo iQOO 10 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_10-11703.php|access-date=2022-07-25|website=www.gsmarena.com|archive-date=15 August 2022|archive-url=https://web.archive.org/web/20220815112823/https://www.gsmarena.com/vivo_iqoo_10-11703.php|url-status=live}}</ref>
+| rowspan="2" |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8+ Gen1 (''SM8475'')]]
+| rowspan="2" |Eight cores,
+ Cortex-X2 (3.19&nbsp;GHz) + 3x Cortex-A710 (2.75&nbsp;GHz) + 4× Cortex-A510 (1.80&nbsp;GHz)
+| rowspan="2" |Adreno 730
+| rowspan="2" |8/12 GB LPDDR5
+|128/256/512 GB
+ UFS 3.1
+| rowspan="2" |[[Android 12]]
+|OriginOS 2.0 (Ocean)
+|164.5 × 77.1 × 8.4&nbsp;mm
+| rowspan="2" |206 g (7.27&nbsp;oz)
+| rowspan="2" |4700 mAh
+| rowspan="2" |USB-C 2.0, 120W
+|6.78", 2400×1080, Super AMOLED, HDR, 120&nbsp;Hz, 1500 nits of peak brightness
+| rowspan="2" |Three lenses at the rear,
+ 50 MP main camera with [[Optical image stabilization|OIS]] + 12 MP 2× telephoto with PDAF + 13 MP ultra wide angle (all support gyro-[[Electronic image stabilization|EIS]] camera support
+| rowspan="2" |16MP
+| rowspan="2" |Under-display ultrasonic fingerprint support
+| rowspan="2" |Support
+| rowspan="2" |Hole punch screen in the center
+|-
+|'''iQOO 9T'''<ref>{{Cite web|title=vivo iQOO 9T – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_9t-11658.php|access-date=2022-08-02|website=www.gsmarena.com|archive-date=2 August 2022|archive-url=https://web.archive.org/web/20220802102526/https://www.gsmarena.com/vivo_iqoo_9t-11658.php|url-status=live}}</ref>
+|128/256 GB
+ UFS 3.1
+|Funtouch 12
+|165 × 77 × 8&nbsp;mm
+|6.78", 2400×1080, AMOLED, HDR10+, 120&nbsp;Hz, 1500 nits of peak brightness
+|-
+|'''iQOO 9 SE{{efn|'''SE''' is an [[initialism]] for ''Soft Edition'' (also known as Lite Edition).}}''' ''(known as '''iQOO Neo5S''' in China)''<ref>{{Cite web|title=vivo iQOO 9 SE – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_9-11374.php|access-date=2022-03-02|website=www.gsmarena.com|archive-date=30 June 2023|archive-url=https://web.archive.org/web/20230630125537/https://www.gsmarena.com/vivo_iqoo_9_se-11374.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|Eight cores,
+ Kryo 680, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 660
+|8/12 GB LPDDR5
+|128/256 GB
+ UFS 3.1
+|[[Android 12]]
+|FuntouchOS 12
+|163.2 × 76.4 × 8.4&nbsp;mm
+|196g
+|4500 mAh
+|USB-C 66W
+|6.62", 2400×1080, Super AMOLED, 120&nbsp;Hz, 1200 nits of peak brightness
+|Three lenses at the rear,
+ 48 MP main camera with [[Optical image stabilization|OIS]] + 13 MP ultra wide angle + 2 MP depth sensor
+|16MP
+|Under-display optical fingerprint support
+|Support
+|Hole punch screen in the center
+|-
+|'''iQOO 9''' ''(Global)''<ref>{{Cite web|title=vivo iQOO 9 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_9-11375.php|access-date=2022-03-02|website=www.gsmarena.com|archive-date=14 March 2022|archive-url=https://web.archive.org/web/20220314054012/https://www.gsmarena.com/vivo_iqoo_9-11375.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888+]]
+|Eight cores,
+ Kryo 680, 1 + 3 + 4 cores (2.99&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 660
+|8/12 GB LPDDR5
+|128/256 GB
+ UFS 3.1
+|[[Android 12]]
+|FuntouchOS 12
+|159.1 × 75.1 × 8.6 (or 8.7)&nbsp;mm
+|200g or 202g (depending on the height)
+|4350 mAh
+|USB-C 120W
+|6.56", 2400×1080, AMOLED, 120&nbsp;Hz, 1200 nits{{efn|The '''[[Candela per square metre|nit]]''' (known as ''Candela per square metre'', cd/m<sup>2</sup>) is the [[International System of Units|SI]] [[unit of measurement|measurement unit]] of [[luminance]], used to describe the various sources of light, like the brightness of the television, [[smartphones]] and [[computer monitor]]. The higher rating, the brighter the display is.}} of peak brightness
+|Three lenses at the rear,
+ 48 MP main camera with [[Optical image stabilization|OIS]] + 13 MP 2× telephoto + 13 MP ultra wide angle
+|16MP
+|Under-display optical fingerprint support
+|Support
+|Hole punch screen in the center
+|-
+|'''iQOO 9''' ''(China)''<ref>{{Cite web|title=vivo iQOO 9 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_9-11310.php|access-date=2022-01-12|website=www.gsmarena.com|archive-date=18 January 2022|archive-url=https://web.archive.org/web/20220118183031/https://www.gsmarena.com/vivo_iqoo_9-11310.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen1 (''SM8450'')]]
+|Eight cores,
+ Cortex-X2 (3.00&nbsp;GHz) + 3× Cortex-A710 (2.50&nbsp;GHz) + 4× Cortex-A510 (1.80&nbsp;GHz)
+|Adreno 730
+|8/12 GB LPDDR5
+|128/256/512 GB
+ UFS 3.1
+|[[Android 12]]
+|OriginOS 2.0 (Ocean)
+|164.5 × 76.7 × 8.4&nbsp;mm
+|206g
+|4700 mAh
+|USB-C 120W + 10W reverse wireless charging
+|6.78", 2400×1080, AMOLED, 120&nbsp;Hz, 1500 nits of peak brightness
+|Three lenses at the rear,
+ 50 MP main camera with [[Optical image stabilization|OIS]] + 12 MP 2× telephoto + 13 MP ultra wide angle (all support gyro-[[Electronic image stabilization|EIS]] camera support
+|16MP
+|Under-display optical fingerprint support
+|Support
+|Hole punch screen in the center
+|-
+|'''iQOO 8'''<ref>{{Cite web|title=vivo iQOO 8 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_8-11058.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=17 August 2021|archive-url=https://web.archive.org/web/20210817182934/https://www.gsmarena.com/vivo_iqoo_8-11058.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|Eight cores,
+ Kryo 680, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 660
+|8/12 GB LPDDR5
+|128/256 GB
+ UFS 3.1
+|[[Android 11]]
+|OriginOS 1.0
+|159 × 75.1 × 8.6&nbsp;mm
+|200g
+|4350 mAh
+|USB-C 120W
+|6.56", 2400×1080, AMOLED, 120&nbsp;Hz
+|Three lenses at the rear,
+ 48 MP main camera with OIS + 13 MP telephoto + 13 MP ultra wide angle
+|16MP
+|Under-screen optical fingerprint
+|Support
+|Hole punch screen in the center
+|-
+|'''iQOO 7''' ''(India)''<ref>{{Cite web|title=vivo iQOO 7 (India) – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_7_(india)-10859.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=14 March 2022|archive-url=https://web.archive.org/web/20220314055731/https://www.gsmarena.com/vivo_iqoo_7_(india)-10859.php|url-status=live}}</ref> ''(known as '''iQOO Neo5''' in China)''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 870]]
+|Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (3.20&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 650
+|8/12 GB LPDDR4
+|128/256 GB
+ UFS 3.1
+|[[Android 11]]
+|FuntouchOS 11.1
+|162.2 × 75.8 × 8.7&nbsp;mm
+|209.5g
+|4000 mAh
+|USB-C 66W
+|6.62", 2400×1080, AMOLED, 120&nbsp;Hz
+|Three lenses at the rear,
+ 48 MP main camera + 13 MP ultra wide angle + 2 MP depth sensor
+|16MP
+|Under-screen optical fingerprint
+|Support
+|Hole punch screen in the center
+|-
+|'''iQOO 7''' ''(International)''<ref>{{Cite web|title=vivo iQOO 7 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_7-10674.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=19 July 2021|archive-url=https://web.archive.org/web/20210719183754/https://www.gsmarena.com/vivo_iqoo_7-10674.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|Eight cores,
+ Kryo 680, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 660
+|8/12 GB LPDDR4
+|128/256 GB
+ UFS 3.1
+|[[Android 11]]
+|FuntouchOS 11.1 (Global)
+
+OriginOS 1.0 (China)
+|162.2 × 75.8 × 8.7&nbsp;mm
+|209.5g
+|4000 mAh
+|USB-C
+
+66W (Global)
+
+120W (China)
+|6.62", 2400×1080, AMOLED, 120&nbsp;Hz
+|Three lenses at the rear,
+ 48 MP main camera + 13 MP telephoto + 13 MP ultra wide angle
+|16MP
+|Under-screen optical fingerprint
+|Support
+|Hole punch screen in the center
+|-
+|'''iQOO 5'''<ref>{{Cite web|title=vivo iQOO 5 5G – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_5_5g-10373.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=28 January 2021|archive-url=https://web.archive.org/web/20210128112653/https://www.gsmarena.com/vivo_iqoo_5_5g-10373.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 865]]
+|Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 650
+|8/12 GB LPDDR5
+|128/256 GB
+ UFS 3.1
+|[[Android 10]]
+|[[Mobile operating system#iQOO UI|IQOO UI]]
+|160 × 75.6 × 8.3&nbsp;mm
+|197g
+|4500 mAh
+|USB-C, 55W
+|6.56", 2400×1080, AMOLED, 120&nbsp;Hz
+|Three lenses at the rear,
+ 50 MP main camera + 13 MP telephoto + 13 MP ultra wide angle
+|16MP
+|Under-screen optical fingerprint
+|Support
+|Hole punch screen in the upper left corner
+|-
+ |'''iQOO 3 5G'''<ref>{{Cite web|title=vivo iQOO 3 5G – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_3_5g-10075.php|access-date=2021-03-01|website=www.gsmarena.com|archive-date=24 January 2021|archive-url=https://web.archive.org/web/20210124041533/https://www.gsmarena.com/vivo_iqoo_3_5g-10075.php|url-status=live}}</ref>
+ |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 865]]
+ |Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+ |Adreno 650
+ |6/8/12 GB LPDDR5
+ |128/256 GB
+ UFS 3.1
+ |[[Android 10]]
+ |[[Mobile operating system#iQOO UI|IQOO UI]]
+ |158.5 × 74.8 × 9.1&nbsp;mm
+ |214g
+ |4440 mAh
+ |USB-C, 55W
+ |6.44", 2400×1080, AMOLED
+ | Four lenses at the rear,
+ 48 MP main camera + 13 MP ultra wide angle + 13 MP portrait + 2 MP depth of field
+ |16MP
+ |Under-screen optical fingerprint
+ |Support
+ |Hole punch screen in the upper right corner
+ |-
+ |'''iQOO'''<ref>{{Cite web|title=vivo iQOO – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo-9613.php|access-date=2019-03-17|website=www.gsmarena.com|archive-date=18 January 2022|archive-url=https://web.archive.org/web/20220118121847/https://www.gsmarena.com/vivo_iqoo-9613.php|url-status=live}}</ref><ref>{{Cite web|title=Vivo iQoo Price in India, Specifications, Comparison (1st March 2021)|url=https://gadgets.ndtv.com/vivo-iqoo-12227|access-date=2021-03-01|website=NDTV Gadgets 360|language=en|archive-date=19 April 2021|archive-url=https://web.archive.org/web/20210419134525/https://gadgets.ndtv.com/vivo-iqoo-12227|url-status=live}}</ref>
+ |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855]]
+ |Eight cores,
+ Kryo 485, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+ |Adreno 640
+ |6/8/12 GB
+ |128/256 GB
+ |[[Android Pie|Android 9.0 "Pie"]]
+ |FuntouchOS 9
+ |157.7 × 75.2 × 8.5&nbsp;mm
+ |196g
+ |4000 mAh
+ |USB-C, 22.5W(6+128) /44W
+ |6.4", 2340×1080, AMOLED
+ |Three lenses at the rear,
+ 12 MP main camera + 13 MP wide angle + 2 MP secondary camera
+ |12MP
+ |Under-screen optical fingerprint
+ |Support
+ |Dew drop screen
+ |}
+
+=== iQOO Z series ===
+ {| class="wikitable"
+ !Model
+ !SoC
+ !CPU and specifications
+ !GPU
+ !RAM specifications
+ !Storage specifications
+ !Underlying operating system
+ !UI
+ !Size
+ !Weight
+ !Battery capacity
+ !Charging power
+ !Screen specifications
+ !Rear camera
+ !Front camera
+ !Fingerprint recognition
+ !Face recognition
+ !Screen form
+|-
+|'''iQOO Z7 5G'''
+|[[MediaTek]] [[List of MediaTek processors|Dimensity 920]]
+|Eight cores,
+ 2× Cortex A78 + 6× Cortex A55 cores (2.5&nbsp;GHz + 2.0&nbsp;GHz)
+|Mali-G68 MC4
+|6/8 GB
+ LPDDR4X
+|128 GB
+ UFS 2.2
+|[[Android 13]]
+|Funtouch OS 13
+|158.9 × 75.5 × 7.8&nbsp;mm
+|173g
+|4500 mAh
+|USB-C, 44 W
+|6.38", 2400×1080, 90&nbsp;Hz AMOLED
+|64 MP primary camera + 2 MP depth camera
+|16 MP
+|Under display fingerprint
+|Support
+|Waterdrop notch display
+|-
+|'''iQOO Z6 Pro''' ''(also known as '''[[vivo T1]] Pro''' and Malaysian '''[[vivo T1]]''')''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 778G]]
+|Eight cores,
+ 2 + 6 Kryo 670 cores (2.4&nbsp;GHz + 2.0&nbsp;GHz)
+|Adreno 642L
+|6/8/12 GB
+|128/256 GB
+ UFS 2.2
+|[[Android 12]]
+|FuntouchOS 12
+|159.7 × 73.6 × 8.5&nbsp;mm
+|180g
+|4700 mAh
+|USB-C, 66 W
+|6.44", 2404×1080, 90&nbsp;Hz AMOLED, HDR10+
+|Three lenses at the rear,
+ 50 MP main camera + 8 MP ultrawide + 2 MP macro
+|16MP
+|Under display fingerprint
+|Support
+|Infinity-U display
+|-
+|'''iQOO Z6 44W <small>(4G)</small>''' ''(also known as '''[[vivo T1]] 44W''')''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 680]]
+|Eight cores,
+ 4× Kryo 265G + 4× Kryo 265S cores (2.4&nbsp;GHz + 1.9&nbsp;GHz)
+|Adreno 620
+|4/6/8 GB
+|128 GB
+ UFS 2.2
+|[[Android 12]]
+|FuntouchOS 12
+|160.8 × 73.8 × 8.4&nbsp;mm
+|182g
+|5000 mAh
+|USB-C, 44 W
+|6.44", 2400×1080, AMOLED
+|Three lenses at the rear,
+ 50 MP main camera + 2 MP macro + 2 MP depth sensor
+|16MP
+|Under display fingerprint
+|Support
+|Infinity-U display
+|-
+|'''iQOO Z6''' ''(rebranded '''[[vivo T1]]''' in India'')
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 695]]
+|Eight cores,
+ 2× Kryo 660G + 6× Kryo 660S cores (2.2&nbsp;GHz + 1.7&nbsp;GHz)
+|Adreno 620
+|4/6/8 GB
+|128 GB
+ UFS 2.1
+|[[Android 12]]
+|FuntouchOS 12
+|164 × 75.8 × 8.3&nbsp;mm
+|185g
+|5000 mAh
+|USB-C, 18 W
+|6.58", 2408×1080, 120&nbsp;Hz IPS LCD
+|Three lenses at the rear,
+ 50 MP main camera + 2 MP macro + 2 MP depth sensor
+|16MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO Z5x{{efn|'''x''' is an [[initialism]] for ''Lite Edition''.}}''' ''(also known as '''[[vivo T1]]x''' with 64MP camera)''
+|[[MediaTek]] [[List of MediaTek processors|Dimensity 900]]
+|Eight cores,
+ 2 + 6 cores (2.4&nbsp;GHz + 2.0&nbsp;GHz)
+|Mali-G68 MC4
+|6/8 GB
+|128/256 GB
+ UFS 2.2
+| rowspan="2" |[[Android 11]]
+|OriginOS 1.0 (China)
+|164 × 75.3 × 8.5&nbsp;mm
+|189g
+| rowspan="2" |5000 mAh
+| rowspan="2" |USB-C, 44 W
+|6.58", 2408×1080, 120&nbsp;Hz IPS LCD
+|Three lenses at the rear,
+ 50 MP main camera + 2 MP macro
+|8MP
+| rowspan="2" |Side mounted fingerprint
+| rowspan="2" |Support
+|Dew drop screen
+|-
+|'''iQOO Z5''' ''(also known as '''[[vivo T1]]''')''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 778G]]
+|Eight cores,
+ Kryo 670, 4 + 4 cores (2.4&nbsp;GHz + 1.8&nbsp;GHz)
+|Adreno 642L
+|8/12 GB
+|128/256 GB
+ UFS 3.1
+|FuntouchOS 12 (Global)
+OriginOS 1.0 (China)
+|164.7 × 76.7 × 8.5&nbsp;mm
+|193g
+|6.67", 2400×1080, 120&nbsp;Hz IPS LCD
+|Three lenses at the rear,
+ 64 MP main camera + 8 MP ultra wide angle + 2 MP macro
+|16MP
+|Hole-punch screen at the center
+|-
+|'''iQOO Z3'''<ref>{{Cite web|title=vivo iQOO Z3 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_z3-10811.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=17 August 2021|archive-url=https://web.archive.org/web/20210817182934/https://www.gsmarena.com/vivo_iqoo_z3-10811.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 768G]]
+|Eight cores,
+ Kryo 475, 1 + 1 + 6 cores (2.8&nbsp;GHz + 2.2&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 620
+|6/8/12 GB
+|128/256 GB
+ UFS 2.2
+|[[Android 11]]
+|FuntouchOS 11.1 (Global)
+OriginOS 1.0 (China)
+|164 × 75.3 × 8.5&nbsp;mm
+|185.5g
+|4400 mAh
+|USB-C, 55 W
+|6.58", 2408×1080, 120&nbsp;Hz IPS LCD
+|Three lenses at the rear,
+ 64 MP main camera + 8 MP ultra wide angle + 2 MP macro
+|16MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO Z1x'''<ref>{{Cite web|title=vivo iQOO Z1x – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_z1x-10311.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=17 August 2021|archive-url=https://web.archive.org/web/20210817182936/https://www.gsmarena.com/vivo_iqoo_z1x-10311.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 765G]]
+|Eight cores,
+ Kryo 475, 1 + 1 + 6 cores (2.4&nbsp;GHz + 2.2&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 620
+| rowspan="2" |6/8 GB
+|128/256 GB
+ UFS 2.1
+| rowspan="2" |[[Android 10]]
+| rowspan="2" |[[Mobile operating system#iQOO UI|IQOO UI]]
+|164.2 × 76.5 × 9.1&nbsp;mm
+|199.5g
+|5000 mAh
+|USB-C, 33 W
+|6.57", 2408×1080, IPS LCD
+|Three lenses at the rear,
+ 48 MP main camera + 2 MP macro + 2 MP depth of field
+| rowspan="2" |16MP
+| rowspan="2" |Side mounted fingerprint
+| rowspan="2" |Support
+| rowspan="2" |Punch hole screen in the upper right corner
+|-
+ |'''iQOO Z1'''<ref>{{Cite web|title=vivo iQOO Z1 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_z1-10251.php|access-date=2021-03-01|website=www.gsmarena.com|archive-date=27 February 2021|archive-url=https://web.archive.org/web/20210227092722/https://www.gsmarena.com/vivo_iqoo_z1-10251.php|url-status=live}}</ref>
+ |[[MediaTek]] [[List of MediaTek processors|Dimensity 1000+]]
+ |Eight core,
+ 4× Cortex-A77 + 4× Cortex-A55 cores (2.6&nbsp;GHz + 2.0&nbsp;GHz)
+ |Mali-G77 MC9
+ |128/256 GB 
+ UFS 2.2 Write Booster
+ |163.9 × 75.5 × 8.9&nbsp;mm
+ |194g
+ |4500 mAh
+ |USB-C, 44 W
+ |6.57", 2408×1080, 144&nbsp;Hz IPS LCD
+ |Three lenses at the rear,
+ 48 MP main camera + 8 MP ultra wide angle + 2 MP macro
+ |}
+
+=== iQOO U series ===
+ {| class="wikitable"
+ !Model
+ !SoC
+ !CPU and specifications
+ !GPU
+ !RAM specifications
+ !Storage specifications
+ !Underlying operating system
+ !UI
+ !Size
+ !Weight
+ !Battery capacity
+ !Charging power
+ !Screen specifications
+ !Rear camera
+ !Front camera
+ !Fingerprint recognition
+ !Face recognition
+ !Screen form
+|-
+|'''iQOO U5e''' ''(known as '''vivo Y33e''')''
+|[[MediaTek]] [[List of MediaTek processors|Dimensity 700]]
+|Eight cores,
+ 2× Cortex-A76 + 6× Cortex-A55 cores (2.2&nbsp;GHz + 2.0&nbsp;GHz)
+|Mali-G57 MC2
+|4/6 GB LPDDR5
+|128 GB
+ UFS 2.1
+|[[Android 12]]
+|OriginOS 2.0 (Ocean)
+|164 × 75.8 × 8.3&nbsp;mm
+|193g
+|5000 mAh
+|USB-C 2.0, 18W
+|6.51", 1600×720, IPS LCD
+|Two lenses at the rear,
+ 13 MP main camera + 2 MP depth
+|8 MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO U5x Standard Edition''' ''(also known as '''iQOO U5x 4G''')''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 680]]
+|Eight cores,
+ 4 × 2.4&nbsp;GHz Kryo 265 Gold & 4 × 1.9&nbsp;GHz Kryo 265 Silver
+|Adreno 610
+|4/8 GB LPDDR5
+|128 GB
+ UFS 2.2
+|[[Android 12]]
+|OriginOS 2.0 (Ocean)
+|164 × 75.8 × 8.3&nbsp;mm
+|179g
+|5000 mAh
+|microUSB 2.0, 18W
+|6.51", 1600×720, IPS LCD
+|Two lenses at the rear,
+ 13 MP main camera + 2 MP macro
+|8 MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO U5'''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 695]]
+|Eight cores,
+ 2× Kryo 660G + 6× Kryo 660S cores (2.2&nbsp;GHz + 1.7&nbsp;GHz)
+|Adreno 619
+|4/6/8 GB LPDDR5
+|64/128 GB
+ UFS 2.2
+|[[Android 12]]
+|OriginOS 2.0 (Ocean)
+|164 × 75.8 × 8.3&nbsp;mm
+|185g
+|5000 mAh
+|USB-C 18W
+|6.58", 2408×1080, 120&nbsp;Hz IPS LCD
+|Two lenses at the rear,
+ 50 MP main camera + 2 MP depth
+|8 MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO U3x Standard Edition''' ''(also known as '''iQOO U3x 4G''')''
+|[[MediaTek]] [[List of MediaTek processors|Helio G80]]
+|Eight cores,
+ 2× Cortex-A75 + 6× Cortex-A55 cores (2.0&nbsp;GHz + 1.8&nbsp;GHz)
+|Mali-G52 MC2
+|4/6 GB LPDDR5
+|128 GB
+ eMMC 5.1
+|[[Android 11]]
+|OriginOS 1.0 for iQOO
+|164.4 × 76.3 × 8.4&nbsp;mm
+|191.4g
+|5000 mAh
+|microUSB 2.0, 18W
+|6.51", 1600×720, IPS LCD
+|Two lenses at the rear,
+ 13 MP main camera + 2 MP depth
+|8 MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO U3x 5G'''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 480]]
+|Eight cores,
+ Kryo 460, 2 + 6 cores (2.0&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 618
+|4/6/8 GB LPDDR5
+|64/128 GB
+ UFS 2.2
+|[[Android 11]]
+|OriginOS 1.0 for iQOO
+|164.2 × 75.4 × 8.4&nbsp;mm
+|185.5g
+|5000 mAh
+|USB-C 18W
+|6.58", 2408×1080, 90&nbsp;Hz IPS LCD
+|Two lenses at the rear,
+ 13 MP main camera + 2 MP depth
+|8 MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO U3 5G'''
+|[[MediaTek]] [[List of MediaTek processors|Dimensity 800U]]
+|Eight cores,
+ 2× Cortex-A76 + 6× Cortex-A55 cores (2.4&nbsp;GHz + 2.0&nbsp;GHz)
+|Mali-G57 MC3
+|6/8 GB LPDDR5
+|64/128 GB
+ UFS 2.2
+|[[Android 10]]
+|[[Mobile operating system#iQOO UI|IQOO UI 1.5]]
+|164.2 × 75.4 × 8.4&nbsp;mm
+|185.5g
+|5000 mAh
+|USB-C 18W
+|6.58", 2408×1080, 90&nbsp;Hz IPS LCD
+|Two lenses at the rear,
+ 48 MP main camera + 2 MP depth
+|8 MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO U1x'''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 662]]
+|Eight cores,
+ 4× Kryo 260G + 4× Kryo 260S cores (2.0&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 610
+|4/6 GB LPDDR5
+|64/128 GB
+ UFS 2.1
+|[[Android 10]]
+|[[Mobile operating system#iQOO UI|IQOO UI]]
+|164.4 × 76.3 × 8.4&nbsp;mm
+|190g
+|4500 mAh
+|microUSB 2.0, 18W
+|6.51", 1600×720, IPS LCD
+|Three lenses at the rear,
+ 13 MP main camera + 2 MP macro + 2 MP depth sensor
+|8 MP
+|Side mounted fingerprint
+|Support
+|Dew drop screen
+|-
+|'''iQOO U1'''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 720G]]
+|Eight cores,
+ 2× Kryo 465G + 6× Kryo 465S cores (2.30&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 618
+|6/8 GB LPDDR5
+|64/128 GB
+ UFS 2.1
+|[[Android 10]]
+|[[Mobile operating system#iQOO UI|IQOO UI]]
+|162.1 × 76.6 × 8.5&nbsp;mm
+|190g
+|4500 mAh
+|microUSB 2.0, 18W
+|6.53", 2340×1080, IPS LCD
+|Three lenses at the rear,
+ 48 MP main camera + 2 MP macro + 2 MP depth sensor
+|8 MP
+|Side mounted fingerprint
+|Support
+|Hole punch screen in the upper left corner
+|-
+ |}
+
+=== iQOO Pro series ===
+ {| class="wikitable"
+ !Model
+ !SoC
+ !CPU and specifications
+ !GPU
+ !RAM specifications
+ !Storage specifications
+ !Underlying operating system
+ !UI
+ !Size
+ !Weight
+ !Battery capacity
+ !Charging power
+ !Screen specifications
+ !Rear camera
+ !Front camera
+ 
+!Fingerprint recognition
+ 
+!Screen form
+ 
+|-
+|'''iQOO 11 Pro'''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2]]
+|Eight cores,
+ Octa core (3.2&nbsp;GHz, Single core, Cortex X3 + 2.8&nbsp;GHz, Quad core, Cortex A715 + 2&nbsp;GHz, Tri core, Cortex A510
+|Adreno 740
+|8/12/16 GB LPDDR5X
+|256/512 GB
+ UFS 4.0
+|[[Android 13]]
+|OriginOS 3.0
+|164.76 × 75.3 × 8.89&nbsp;mm
+|213g
+|4700 mAh
+|USB-C 200W
+|6.78", 3200×1440, E6 LTPO 4.0 AMOLED, HDR10+, 120&nbsp;Hz, 1800 nits of peak brightness
+|Three lenses at the rear,
+ 50 MP main camera with [[Optical image stabilization|OIS]] + 13 MP 2× telephoto with PDAF + 50 MP ultra wide angle with autofocus (all support gyro-[[Electronic image stabilization|EIS]] camera support
+| rowspan="2" |16MP
+| rowspan="4" |3D Sonic Max 
+Under-display Ultrasonic fingerprint support
+| rowspan="4" |Hole punch screen in the center
+|-
+|'''iQOO 10 Pro'''<ref>{{Cite web|title=vivo iQOO 10 Pro – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_10_pro-11701.php|access-date=2022-07-25|website=www.gsmarena.com|archive-date=15 August 2022|archive-url=https://web.archive.org/web/20220815112016/https://www.gsmarena.com/vivo_iqoo_10_pro-11701.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8+ Gen1 (''SM8475'')]]
+|Eight cores,
+ Cortex-X2 (3.19&nbsp;GHz) + 3× Cortex-A710 (2.75&nbsp;GHz) + 4× Cortex-A510 (1.80&nbsp;GHz)
+|Adreno 730
+|8/12 GB LPDDR5
+|256/512 GB
+ UFS 3.1 v6
+|[[Android 12]]
+|Funtouch 12 ''(International)''
+OriginOS 2.0 (Ocean) ''(China)''
+|164.9 × 75.5 × 9.5&nbsp;mm
+|215.4g or 216.2g (depending on the back)
+|4700 mAh
+|USB-C 2.0, 200W with vivo FlashCharge or ~14W with USB PD + 10W reverse wireless charging + 50W fast wireless charging
+|6.78", 3200×1440, E5 LTPO 3.0 AMOLED, HDR10+, 120&nbsp;Hz, 1500 nits of peak brightness
+|Three lenses at the rear,
+ 50 MP main camera with [[Optical image stabilization|OIS]] + 14.6 MP 2.5× telephoto with PDAF and OIS + 50 MP ultra wide angle with autofocus (all support gyro-[[Electronic image stabilization|EIS]] camera support
+|-
+|'''iQOO 9 Pro'''<ref>{{Cite web|title=vivo iQOO 9 Pro – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_9_pro-11309.php|access-date=2022-01-12|website=www.gsmarena.com|archive-date=14 March 2022|archive-url=https://web.archive.org/web/20220314053225/https://www.gsmarena.com/vivo_iqoo_9_pro-11309.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen1 (''SM8450'')]]
+|Eight cores,
+ Cortex-X2 (3.00&nbsp;GHz) + 3× Cortex-A710 (2.50&nbsp;GHz) + 4× Cortex-A510 (1.80&nbsp;GHz)
+|Adreno 730
+|8/12 GB LPDDR5
+|128/256/512 GB
+ UFS 3.1
+|[[Android 12]]
+|Funtouch 12 ''(International)''
+OriginOS 2.0 (Ocean) ''(China)''
+|164.8 × 75.2 × 8.8&nbsp;mm
+|204g or 210g (depending on the back)
+|4700 mAh
+|USB-C 2.0, 120W + 10W reverse wireless charging + 50W fast wireless charging
+|6.78", 2400×1080, LTPO2 AMOLED, 120&nbsp;Hz, 1500 nits of peak brightness
+|Three lenses at the rear,
+ 50 MP main camera with [[Optical image stabilization|OIS]] + 16 MP 2.5× telephoto + 50 MP ultra wide angle with autofocus (all support gyro-[[Electronic image stabilization|EIS]] camera support
+|16MP
+|-
+|'''iQOO 8 Pro'''<ref>{{Cite web|title=vivo iQOO 8 Pro – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_8_pro-11057.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=14 March 2022|archive-url=https://web.archive.org/web/20220314052241/https://www.gsmarena.com/vivo_iqoo_8_pro-11057.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888+]]
+|Eight cores,
+ Kryo 680, 1 + 3 + 4 cores (2.99&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 660
+|8/12 GB LPDDR5
+|128/256/512 GB
+ UFS 3.1
+|[[Android 11]]
+|OriginOS 1.0
+|165 × 75.2 × 9.2&nbsp;mm
+|205g
+|4500 mAh
+|7
+|6.78", 3200×1440, LTPO AMOLED, 120&nbsp;Hz
+|Three lenses at the rear,
+ 50 MP main camera + 13 MP telephoto + 48 MP ultra wide angle
+|16MP
+|-
+|'''iQOO 5 Pro 5G'''<ref>{{Cite web|title=vivo iQOO 5 Pro 5G – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_5_pro_5g-10372.php|access-date=2021-08-17|website=www.gsmarena.com|archive-date=14 March 2022|archive-url=https://web.archive.org/web/20220314052147/https://www.gsmarena.com/vivo_iqoo_5_pro_5g-10372.php|url-status=live}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 865]]
+|Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 650
+|8/12 GB LPDDR5
+|256 GB
+ UFS 3.1
+|[[Android 10]]
+|[[Mobile operating system#iQOO UI|IQOO UI 1.5]]
+|159.6 × 73.3 × 8.9&nbsp;mm
+|198g
+|4000 mAh
+|USB-C, 120W
+|6.56", 2376×1080, AMOLED, 120&nbsp;Hz
+|Three lenses at the rear,
+ 50 MP main camera + 8 MP periscope telephoto + 13 MP ultra wide angle
+|16MP
+|Under-screen optical fingerprint
+|Hole punch screen in the upper left corner
+|-
+ |'''iQOO Pro'''<ref>{{Cite web|title=vivo iQOO Pro – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_pro-9807.php|access-date=2021-03-01|website=www.gsmarena.com|archive-date=28 February 2021|archive-url=https://web.archive.org/web/20210228194941/https://www.gsmarena.com/vivo_iqoo_pro-9807.php|url-status=live}}</ref>
+ | rowspan="2" |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855+]]
+ | rowspan="2" |Eight cores,
+ Kryo 485, 1 + 3 + 4 cores (2.96&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+ | rowspan="2" |Adreno 640
+ | rowspan="2" |8/12 GB
+ |128 GB
+ | rowspan="2" |[[Android Pie|Android 9.0 "Pie"]]
+ | rowspan="2" |iQOO Monster UI based on Funtouch OS 9.1
+ | rowspan="2" |158.8 × 75.7 × 9.3&nbsp;mm
+ |215g
+ | rowspan="2" |4500 mAh
+ | rowspan="2" |USB-C, 44W
+ | rowspan="2" |6.4", 2340×1080, AMOLED
+ | rowspan="2" |Three lenses at the rear,
+ 48 MP main camera + 13 MP wide angle + 2 MP depth of field
+ | rowspan="2" |12MP
+ | rowspan="2" |Under-screen optical fingerprint
+ | rowspan="2" |Dew drop screen
+ |-
+ |'''iQOO Pro 5G'''<ref>{{Cite web|title=vivo iQOO Pro 5G – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_pro_5g-9794.php|access-date=2021-03-01|website=www.gsmarena.com|archive-date=20 January 2021|archive-url=https://web.archive.org/web/20210120073342/https://www.gsmarena.com/vivo_iqoo_pro_5g-9794.php|url-status=live}}</ref>
+ |128/256 GB
+ |217g
+ |}
+
+=== iQOO Neo series ===
+ {| class="wikitable"
+ !Model
+ !SoC
+ !CPU and specifications
+ !GPU
+ !RAM specifications
+ !Storage specifications
+ !Underlying operating system
+ !UI
+ !Size
+ !Weight
+ !Battery capacity
+ !Charging power
+ !Screen specifications
+ !Rear camera
+ !Front camera
+ 
+!Fingerprint recognition
+ 
+!Screen form
+|-
+|iQOO Neo8 Pro
+|Mediatek Dimensity 9200+
+|
+|
+|
+|
+| rowspan="3" |Android 13
+| rowspan="2" |OriginOS 3.0
+|
+|
+| rowspan="4" |5000 mAh
+| rowspan="4" |USB-C 120W
+|
+|
+|
+| rowspan="6" |Under-display optical fingerprint support
+|
+|-
+|iQOO Neo8
+| rowspan="2" |Qualcomm Snapdragon 8+ Gen 1
+|Eight cores,
+1× Cortex-X2 ( 3.0&nbsp;GHz ) + 3× Cortex-A710 (2.5&nbsp;GHz) + 4× Cortex-A510 ( 1.8&nbsp;GHz )
+| rowspan="2" |Adreno 730
+|
+|
+|
+|
+|
+|
+|
+|
+|-
+|'''iQOO Neo7 Pro'''
+|Eight cores,
+1× Cortex-X2 ( 3.19&nbsp;GHz ) + 3× Cortex-A710 (2.75&nbsp;GHz) + 4× Cortex-A510 ( 2.0&nbsp;GHz )
+|8/12 GB LPDDR5
+|128/256 GB
+UFS 3.1
+|Funtouch 13
+|164.8 × 76.9 × 8.5&nbsp;mm or 8.9&nbsp;mm
+|197 g or 202 g
+|6.78″ inches
+AMOLED, HDR 10+ 120&nbsp;Hz with 1200&nbsp;Hz touch sampling rate, 1300 Nits Brightness Display
+|Three lenses at the rear,
+50 MP main camera with OIS, PDAF + 8 MP Ultrawide + 2 MP macro
+|16 MP
+|Punch hole [ center of the screen ] Display
+|-
+|'''iQOO Neo7'''
+|Mediatek Dimensity 8200
+|Eight cores,
+Cortex-A78 
+( 3.1&nbsp;GHz ) + 
+3× Cortex-A78 (3.0&nbsp;GHz) + 4×  Cortex-A55 ( 2.0&nbsp;GHz ) 
+|Mali-G610 MC6
+|8/12 GB LPDDR5
+|UFS 3.1
+|[[Android 13]]
+|FuntouchOS 13
+
+|164.8 × 76.9 × 8.6&nbsp;mm
+|194g 
+|6.76″ inches
+Amoled, HDR 10+ 120&nbsp;Hz with 1200&nbsp;Hz touch sampling rate, 1300 Nits Brightness Display
+|Three lenses at the rear,
+ 64 MP main camera with [[Optical image stabilization|OIS]] + 2 MP Macro + 2 MP Depth
+|16 MP [f/2.5]
+|Punch hole [ center of the screen ] Display
+|-
+|'''iQOO Neo6'''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 870 ''(SM8450)'']]
+|Eight cores,
+ Cortex-X2 (3.00&nbsp;GHz) + 3× Cortex-A710 (2.50&nbsp;GHz) + 4× Cortex-A510 (1.80&nbsp;GHz)
+|Adreno 730
+| rowspan="2" |8/12 GB LPDDR5
+| rowspan="2" |128/256 GB
+ UFS 3.1
+| rowspan="2" |[[Android 12]]
+| rowspan="2" |OriginOS 2.0 (Ocean) ''(China)''
+FuntouchOS 12 ''(International)''
+|163 × 76.2 × 8.5 (or 8.9, depending on the back) mm
+|194 or 197.2 g (depending on the thickness)
+| rowspan="2" |4700 mAh
+| rowspan="2" |USB-C 80W
+| rowspan="2" |6.62", 2400×1080, E4 Super AMOLED, 120&nbsp;Hz, HDR10+, 1300 nits of peak brightness
+|Three lenses at the rear,
+ 64 MP main camera with [[Optical image stabilization|OIS]] + 12 MP ultra wide angle + 2 MP depth sensor
+| rowspan="2" |16MP
+| rowspan="2" |Hole punch screen in the center
+|-
+|'''iQOO Neo6 SE''' ''(also known as '''[[vivo T2]]''' and Indian '''iQOO Neo6''')''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 870]]
+|Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (3.20&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 650
+|163 × 76.2 × 8.5&nbsp;mm
+|190 g
+|Three lenses at the rear,
+ 64 MP main camera with [[Optical image stabilization|OIS]] + 8 MP ultra wide angle + 2 MP macro
+|-
+|'''iQOO Neo5 SE''' ''(rebrand of '''iQOO Neo5 Lite''')''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 870]]
+|Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (3.20&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 650
+| rowspan="2" |8/12 GB LPDDR5
+| rowspan="2" |128/256 GB
+ UFS 3.1
+| rowspan="2" |[[Android 11]]
+| rowspan="2" |OriginOS 2.0 (Ocean)
+|164.7 × 76.7 × 8.54&nbsp;mm
+|189g
+| rowspan="2" |4500 mAh
+| rowspan="2" |USB-C 66W
+|6.67", 2400×1080, IPS LCD, 144&nbsp;Hz
+|Three lenses at the rear,
+ 50 MP main camera + 8 MP ultra wide angle + 2 MP macro
+| rowspan="2" |16MP
+|Side-mounted fingerprint support
+| rowspan="2" |Hole punch screen in the center
+|-
+|'''iQOO Neo5S''' ''(also known as '''iQOO 9 SE''' outside China, rebrand of '''iQOO Neo5''')''
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|Eight cores,
+ Kryo 680, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 660
+|163.2 × 76.4 × 8.4&nbsp;mm
+|196g
+|6.62", 2400×1080, AMOLED, 120&nbsp;Hz, 1200 nits of peak brightness
+|Three lenses at the rear,
+ 48 MP main camera with [[Optical image stabilization|OIS]] + 13 MP ultra wide angle + 2 MP depth sensor
+|Under-display optical fingerprint support
+|-
+|'''iQOO Neo5 Lite'''
+| rowspan="2" |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 870]]
+| rowspan="2" |Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (3.2&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+| rowspan="2" |Adreno 650
+| rowspan="2" |8/12 GB LPDDR4x
+| rowspan="2" |128/256 GB
+ UFS 3.1
+| rowspan="2" |[[Android 11]]
+| rowspan="2" |OriginOS for iQOO
+|163.7 × 75.5 × 8.9&nbsp;mm
+|198.3 g
+|4500 mAh
+|USB-C, 44 W
+|6.57", 2408×1080, 144&nbsp;Hz IPS LCD
+|Three lenses at the rear,
+ 48 MP main camera + 8 MP ultra wide angle + 2 MP macro
+| rowspan="2" |16MP
+|Side mounted fingerprint
+|Hole punch screen in the upper right corner
+|-
+|'''iQOO Neo5''' ''(also known as '''iQOO 7''' in India)''
+|163.3 × 76.4 × 8.4&nbsp;mm
+|196 g
+|4400 mAh
+|USB-C, 66 W
+|6.62", 2400×1080, 120&nbsp;Hz AMOLED
+|Three lenses at the rear,
+ 48 MP main camera + 13 MP ultra wide angle + 2 MP depth of field
+|Under-screen optical fingerprint
+|Hole punch screen in the center
+|-
+ |'''iQOO Neo3'''
+ |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 865]]
+ |Eight cores,
+ Kryo 585, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+ |Adreno 650
+ |6/8/12 GB LPDDR4x
+ |128/256 GB
+ UFS 3.1
+ |[[Android 10]]
+ |[[Mobile operating system#iQOO UI|IQOO UI]]
+ |163.7 × 75.5 × 8.9&nbsp;mm
+ |198.1 g
+ |4500 mAh
+ |USB-C, 44 W
+ |6.57", 2408×1080, 144&nbsp;Hz IPS LCD
+ |Three lenses at the rear,
+ 48 MP main camera + 8 MP ultra wide angle + 2 MP macro
+ |16MP
+ 
+|Side mounted fingerprint
+ 
+|Hole punch screen in the upper right corner
+ 
+|-
+ |'''iQOO Neo'''<ref>{{Cite web|title=vivo iQOO Neo – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_neo-9750.php|access-date=2021-03-01|website=www.gsmarena.com|archive-date=12 November 2020|archive-url=https://web.archive.org/web/20201112033409/https://www.gsmarena.com/vivo_iqoo_neo-9750.php|url-status=live}}</ref>
+ |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 845]]
+ |Eight cores,
+ Kryo 385, 4 + 4 cores (2.8&nbsp;GHz + 1.8&nbsp;GHz)
+ |Adreno 630
+ |6/8 GB
+ |64/128 GB
+ | rowspan="3" |[[Android Pie|Android 9.0 "Pie"]]
+ |[[Mobile operating system#FuntouchOS|Funtouch OS 9]]
+ | rowspan="3" |159.5 × 75.2 × 8.1&nbsp;mm
+ | rowspan="3" |199g
+ | rowspan="3" |4500 mAh
+ | rowspan="2" |USB-C, 22.5W
+ | rowspan="3" |6.4", 2340×1080, AMOLED
+ | rowspan="3" |Three lenses at the rear,
+ 12 MP main camera + 8 MP wide angle + 2 MP secondary camera
+ |12MP
+ 
+| rowspan="3" |Under-screen optical fingerprint
+ 
+| rowspan="3" |Dew drop screen
+ 
+|-
+ |'''iQOO Neo''' ''855 version''<ref>{{Cite web|title=vivo iQOO Neo 855 – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_neo_855-9934.php|access-date=2021-03-01|website=www.gsmarena.com|archive-date=27 November 2020|archive-url=https://web.archive.org/web/20201127092158/https://www.gsmarena.com/vivo_iqoo_neo_855-9934.php|url-status=live}}</ref>
+ |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855]]
+ |Eight cores,
+ Kryo 485, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+ | rowspan="2" |Adreno 640
+ |6/8 GB
+ |64/128/256 GB
+ | rowspan="2" |iQOO Monster UI based on Funtouch OS 9
+ | rowspan="2" |16MP
+ |-
+ |'''iQOO Neo''' ''855 Racing Edition''<ref>{{Cite web|title=vivo iQOO Neo 855 Racing – Full phone specifications|url=https://www.gsmarena.com/vivo_iqoo_neo_855_racing-9987.php|access-date=2021-03-01|website=www.gsmarena.com|archive-date=20 January 2021|archive-url=https://web.archive.org/web/20210120231901/https://www.gsmarena.com/vivo_iqoo_neo_855_racing-9987.php|url-status=live}}</ref>
+ |[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855+]]
+ |Eight cores,
+ Kryo 485, 1 + 3 + 4 cores (2.96&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+ |8/12 GB
+ |128 GB
+ |USB-C, 33W
+ |}
+
+=== Custom UI ===
+While introducing iQOO 3, along with it [[Mobile operating system#iQOO UI|iQOO UI]] 1.0 is also introduced as its custom UI of iQOO on top of [[Android 10]]<ref>{{Cite web|title=iQOO UI {{!}} iQOO India|url=https://www.iqoo.com/in/iqooui|access-date=2021-02-25|website=www.iqoo.com|archive-date=13 November 2021|archive-url=https://web.archive.org/web/20211113094405/https://www.iqoo.com/in/iqooui|url-status=live}}</ref> for its smartphone lineup with customisable 'Always on' display and gaming focus features.<ref>{{Cite news|last=Sudarshan|date=5 June 2020|title=The first-ever iQOO smartphone is finally receiving iQOO UI Android 10 update|url=https://www.gizmochina.com/2020/06/05/the-first-ever-iqoo-smartphone-is-finally-receiving-iqoo-ui-android-10-update/|access-date=2021-02-25|website=Gizmochina|language=en-US|archive-date=26 June 2020|archive-url=https://web.archive.org/web/20200626061736/https://www.gizmochina.com/2020/06/05/the-first-ever-iqoo-smartphone-is-finally-receiving-iqoo-ui-android-10-update/|url-status=live}}</ref>
+
+== Notes ==
+{{Notelist}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website|https://www.iqoo.com/en}}
+{{Electronics industry in China}}
+
+[[Category:Vivo (technology company)]]
+[[Category:Chinese brands]]
+[[Category:Electronics companies of China]]
+[[Category:Mobile phone companies of China]]
+[[Category:Mobile phone manufacturers]]

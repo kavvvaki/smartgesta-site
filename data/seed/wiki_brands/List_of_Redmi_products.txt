@@ -1,0 +1,6268 @@
+{{short description|none}}
+[[File: REDMI logo.svg|200px|right|class=skin-invert]]
+[[Redmi]] is a subsidiary company owned by the Chinese electronics company [[Xiaomi]]. Redmi's line of products ranges from smartphones and [[Battery charger#Power bank|power banks]] to laptops, [[Smart TV]]s, and [[Earphone|wireless earbuds]], typically sold at a price lower than Xiaomi-branded ones.
+
+This list is made according to Chinese names if the device has multiple names. The different models of each device model have differing details for different regions, in particular supporting a different range of frequency bands. Models have code names which relate to their firmware; only firmware with the right code is compatible. For example, the Redmi 10C, Indian version of Redmi 10 and Redmi 10 Power have interchangeable firmware (''fog''), but are not compatible with the Redmi 10 2022 (''selenes'').
+
+== Phones ==
+[https://www.spgsm.com/xiaomi/xiaomi-redmi-k100-pro-max-specs.html Xiaomi Redmi K100 Pro Max] 
+
+=== Redmi Series ===
+{{sticky header}}
+{{mw-datatable}}
+{|class="wikitable sortable mw-collapsible mw-datatable sticky-header-multi" style="text-align:center"
+!rowspan="2"|Model
+!rowspan="2"|codename
+!rowspan="2"|Model number
+!rowspan="2"|Release date <!-- do not confuse announced date and release date -->
+!rowspan="2"|Display type
+!rowspan="2"|Display size
+!rowspan="2"|[[Display resolution]]
+!rowspan="2"|[[5G]] support
+!rowspan="2"|[[System on a chip|SoC]]
+!rowspan="2"|[[Graphics processing unit|GPU]]
+!rowspan="2"|[[RAM]]
+!rowspan="2"|Internal storage
+!colspan="2"|[[Camera]]
+!rowspan="2"|[[Electric battery|Battery]]
+!colspan="2"|[[Operating system]]
+!rowspan="2"|Colors
+|-
+!Rear
+!Front
+!Initial
+!Current<!-- Newest available whether it's China or global variant -->
+|-
+|[[Redmi (phone)|Redmi]]<ref>{{Cite web|url=http://www.mi.com/en/redmi#param|archive-url=https://web.archive.org/web/20150607033548/http://www.mi.com/en/redmi#param|url-status=dead|archive-date=2015-06-07|title=Redmi - mi.com|date=2015-06-07|access-date=2017-06-18}}</ref>
+|'''''HM2013023'''''
+|HM2013022
+HM2013023
+|{{Date table sorting|2013|07}}
+|[[IPS panel|IPS LCD]]
+|rowspan="3"|4.7"
+|rowspan="3"|720 x 1280 px
+<small>(HD, ~312 [[Pixel density|ppi]])</small>
+|rowspan="3"|No
+|[[MediaTek]] MT6589T
+4x 1.5&nbsp;GHz Cortex-A7
+|[[PowerVR]] SGX544
+@357&nbsp;MHz
+|1 GB
+<small>([[LPDDR|LPDDR2]])</small>
+|4 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 2.0)</small>
+|rowspan="3"|8 MP, f/2.2
+|1.3 MP
+|rowspan="2"|2000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Jelly Bean|Android 4.2.2]]
+([[MIUI]] V5)
+|[[Android KitKat|Android 4.4.2]]
+([[MIUI]] 9)
+|rowspan="3"|Black, Chinese Red, Metallic Gray
+|-
+|[[Redmi 1S]]<ref>{{Cite web|url=https://www.mi.com/in/redmi1s/|archive-url=https://web.archive.org/web/20160922120027/https://www.mi.com/in/redmi1s/|url-status=dead|archive-date=2016-09-22|title=Buy Xiaomi Redmi 1S Online - Mi India|date=2016-09-22|access-date=2018-07-02}}</ref>
+|'''''armani'''''
+|2013028
+2013029
+|{{Date table sorting|2014|05}}
+|[[IPS panel|IPS LCD]]
+<small>Asahi Dragontrail Glass</small>
+|[[Qualcomm Snapdragon]] 400
+4x 1.6&nbsp;GHz Cortex-A7<ref>{{Cite web|url=https://www.qualcomm.com/products/snapdragon-processors-400|title=Snapdragon 400 Processor &#124; Qualcomm|access-date=2021-06-10|archive-date=2018-06-30|archive-url=https://web.archive.org/web/20180630141805/https://www.qualcomm.com/products/snapdragon/processors/400|url-status=live }}</ref>
+|[[Adreno]] 305
+@400&nbsp;MHz
+|rowspan="2"|1 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|8 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 4.2)</small>
+|rowspan="2"|1.6 MP
+|[[Android Jelly Bean|Android 4.3]]
+([[MIUI]] V5)
+|[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 9)
+|-
+|Redmi 1S 4G<ref>{{Cite web|url=http://www.mi.com/hongmi1s4g/|archive-url=https://web.archive.org/web/20160305064511/http://www.mi.com/hongmi1s4g/|url-status=dead|archive-date=2016-03-05|title=4G版红米1S——小米手机官网|date=2016-03-05|access-date=2018-07-02}}</ref>
+|'''''2014501'''''
+|2014011
+2014012
+|{{Date table sorting|2014|08}}
+|[[IPS panel|IPS LCD]]
+|[[MediaTek]] MT6582
+4x 1.3&nbsp;GHz Cortex-A7<ref>{{Cite web|url=https://www.mediatek.com/products/smartphones/mt6582|title=MediaTek &#124; MT6582|access-date=2021-06-10|archive-date=2021-06-10|archive-url=https://web.archive.org/web/20210610204704/https://www.mediatek.com/products/smartphones/mt6582|url-status=live }}</ref>
+|[[Mali (GPU)|Mali]]-400 MP2
+@500&nbsp;MHz
+|2200 [[Ampere hour|mAh]]
+|[[Android KitKat|Android 4.4.2]]
+([[MIUI]] V5)
+|[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 9)
+|-
+!colspan="18"|
+|-
+|[[Xiaomi Redmi 2|Redmi 2]]<ref>{{Cite web|url=http://www.mi.com/en/redmi2/specs/|title=Redmi 2 Specification - Mi Global Home|website=www.mi.com|language=en-EN|access-date=2017-01-29|archive-date=2015-07-12|archive-url=https://web.archive.org/web/20150712105657/http://www.mi.com/en/redmi2/specs/|url-status=live}}</ref>
+|
+|2014817<br>2014818
+|{{Date table sorting|2015|01}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 2</small>
+|rowspan="4"|4.7"
+|rowspan="4"|720 x 1280 px
+<small>(HD, ~312 [[Pixel density|ppi]])</small>
+|rowspan="4"|No
+|[[Qualcomm Snapdragon]] 410
+4x 1.2&nbsp;GHz Cortex-A53<ref name="Archived copy">{{Cite web|url=https://www.qualcomm.com/products/snapdragon-processors-410|title=Snapdragon 410 Processor &#124; Qualcomm|access-date=2021-06-10|archive-date=2021-05-06|archive-url=https://web.archive.org/web/20210506232626/https://www.qualcomm.com/products/snapdragon-processors-410|url-status=live }}</ref>
+|[[Adreno]] 306
+@450&nbsp;MHz
+|1 GB<br>2&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|8 GB<br>16&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 4.5)</small>
+|rowspan="4"|8 MP, f/2.2
+|rowspan="4"|2 MP
+|2200 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="4"|[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 6)
+| rowspan="3" |[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 9)
+|Black, White, Yellow, Pink, Green
+|-
+|Redmi 2A<ref>{{Cite web|url=http://www.mi.com/hongmi2a/specs/|title=红米手机2A 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2017-06-18|archive-date=2018-06-13|archive-url=https://web.archive.org/web/20180613040730/https://www.mi.com/hongmi2a/specs/|url-status=live}}</ref>
+|'''''lte26007'''''
+|2014502
+|{{Date table sorting|2015|04}}
+|rowspan="3"|[[IPS panel|IPS LCD]]
+|rowspan="2"|[[Leadcore Technology|Leadcore]] LC1860C
+4x 1.5&nbsp;GHz Cortex-A7<ref>{{Cite web|url=http://www.leadcoretech.com/LC1860C-LTE-SoC.htm|title=联芯科技有限公司|access-date=2021-06-10|archive-date=2021-06-10|archive-url=https://web.archive.org/web/20210610204755/http://www.leadcoretech.com/LC1860C-LTE-SoC.htm|url-status=live }}</ref>
+|rowspan="2"|[[Mali (GPU)|Mali]]-T628 MP2
+@600&nbsp;MHz
+|1 GB
+|8 GB
+|rowspan="2"|2200 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|rowspan="2"|Black, Green, Yellow, Pink
+|-
+
+|Redmi 2A Enhanced Edition
+|'''''hermes'''''
+|2014512
+2014055
+|rowspan="2"|{{Date table sorting|2015|08}}
+|rowspan="2"|2 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|16 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|-
+|Redmi 2 Prime
+|'''''wt88047'''''
+|2014818
+|[[Qualcomm Snapdragon]] 410
+4x 1.2&nbsp;GHz Cortex-A53<ref name="Archived copy"/>
+|[[Adreno]] 306
+@450&nbsp;MHz
+|2200 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Lollipop|Android 5.1.1]]
+([[MIUI]] 9)
+|White, Dark Gray
+|-
+!colspan="18"|
+|-
+|[[Redmi 3]]<ref name=":0">{{Cite web|url=http://www.mi.com/hongmi3/specs/|title=红米手机3 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2017-06-18|archive-date=2019-09-17|archive-url=https://web.archive.org/web/20190917012952/https://www.mi.com/hongmi3/specs|url-status=live}}</ref>
+|rowspan="2"|'''''ido'''''
+|2015810
+2015812
+2015811
+2015815
+2015816
+|rowspan="2"|{{Date table sorting|2016|01}}
+|rowspan="5"|[[IPS panel|IPS LCD]]
+|rowspan="5"|5"
+|rowspan="5"|720 x 1280 px
+<small>(HD, ~294 [[Pixel density|ppi]])</small>
+|rowspan="5"|No
+|rowspan="2"|[[Qualcomm Snapdragon]] 616
+4x 1.7&nbsp;GHz Cortex-A53 +<br>4x 1.2&nbsp;GHz Cortex-A53<ref>{{cite web|title=Snapdragon 616 Processor|website=Qualcomm|url=https://www.qualcomm.com/products/snapdragon-processors-616|archive-url=https://web.archive.org/web/20210427191557/https://www.qualcomm.com/products/snapdragon-processors-616|archive-date=27 April 2021|url-status=live|access-date=26 May 2023}}</ref>
+|rowspan="2"|[[Adreno]] 405
+@550&nbsp;MHz
+|2 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 4.5)</small>
+|rowspan="5"|13 MP, f/2.0
+|rowspan="5"|5 MP, f/2.2
+|rowspan="5"|4100 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|rowspan="2"|[[Android Lollipop|Android 5.1.1]]
+([[MIUI]] 7)
+|rowspan="2"|[[Android Lollipop|Android 5.1.1]]
+([[MIUI]] 9)
+|Gold, Dark Gray, Silver, Classic Gold
+|
+|-
+|Redmi 3 Prime<ref name=":0" />
+|2015817
+2015818
+2015819
+|3 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB
+|rowspan="4"|Dark Gray, Silver, Gold
+|
+|-
+|Redmi 3S<ref name=":1">{{Cite web|url=http://www.mi.com/en/redmi3s/specs/|title=Red Mi 3s Specs - Mi Global Home|website=www.mi.com|language=en-EN|access-date=2017-01-24|archive-date=2018-04-19|archive-url=https://web.archive.org/web/20180419084759/http://www.mi.com/en/redmi3s/specs/|url-status=live}}</ref>
+|rowspan="3"|'''''land'''''
+|2016030 
+2016031
+2016037
+|{{Date table sorting|2016|06}}
+|rowspan="3"|[[Qualcomm Snapdragon]] 430
+8x 1.4&nbsp;GHz Cortex-A53
+|rowspan="3"|[[Adreno]] 505
+@450&nbsp;MHz
+|rowspan="2"|2 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="3"|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 7)
+|rowspan="3"|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 10)
+|-
+|Redmi 3X<ref>{{Cite web|url=http://www.mi.com/hongmi3x/specs/|title=红米手机3X-小米商城|website=www.mi.com|access-date=2016-10-02|archive-date=2019-05-25|archive-url=https://web.archive.org/web/20190525072255/https://www.mi.com/hongmi3x/specs/|url-status=live}}</ref>
+|2016033
+2016036
+|{{Date table sorting|2016|07}}
+|rowspan="2"|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|-
+|Redmi 3S Prime<ref name=":1" />
+|2016032
+2016037
+|{{Date table sorting|2016|08}}
+|3 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|-
+!colspan="18"|
+|-
+|Redmi Pro
+|'''''omega'''''
+|2016020
+2016021
+|{{Date table sorting|2016|08}}
+|[[AMOLED]]
+|5.5"
+|1080 x 1920 px
+<small>(Full HD, ~401 [[Pixel density|ppi]])</small>
+||No
+|[[MediaTek]] Helio X20 / Helio X25
+Helio x20:<br>2x 2.1&nbsp;GHz Cortex-A72 +<br>4x 1.85&nbsp;GHz Cortex-A53 +<br>4x 1.4&nbsp;GHz Cortex-A53<ref name="mediatek.com">{{Cite web|url=https://www.mediatek.com/products/smartphones/mt6797-helio-x20|title=MediaTek &#124; MediaTek Helio X20|access-date=2021-06-10|archive-date=2021-06-10|archive-url=https://web.archive.org/web/20210610204659/https://www.mediatek.com/products/smartphones/mt6797-helio-x20|url-status=live }}</ref>
+Helio x25:<br>2x 2.5&nbsp;GHz Cortex-A72 +<br>4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.55&nbsp;GHz Cortex-A53<ref name="ReferenceA">{{Cite web|url=https://www.mediatek.com/products/smartphones/mt6797t-helio-x25|title=MediaTek &#124; MediaTek Helio X25|access-date=2021-06-10|archive-date=2021-06-10|archive-url=https://web.archive.org/web/20210610204702/https://www.mediatek.com/products/smartphones/mt6797t-helio-x25|url-status=live }}</ref>
+|[[Mali (GPU)|Mali]]-T880 MP4
+@780&nbsp;MHz (x20)<ref name="mediatek.com"/><br>@850&nbsp;MHz (x25)<ref name="ReferenceA"/>
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB<br>64&nbsp;GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.0 +
+5 MP, f/2.4 <small>(depth)</small>
+|5 MP, f/2.0
+|4050 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 8)
+|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 10)
+|Silver, Gold, Gray
+|-
+!colspan="18"|
+|-
+|Redmi 4A<ref>{{Cite web|url=http://www.mi.com/sg/redmi4a/specs/|title=Mi Singapore|website=www.mi.com|language=en-SG|access-date=2017-05-22|archive-date=2019-02-13|archive-url=https://web.archive.org/web/20190213123731/https://www.mi.com/sg/redmi4a/specs/|url-status=live}}</ref>
+|'''''rolex'''''
+|2016111
+2016112
+2016116
+2016117
+|rowspan="3"|{{Date table sorting|2016|11}}
+|rowspan="3"|[[IPS panel|IPS LCD]]
+|rowspan="5"|5"
+|rowspan="2"|720 x 1280 px
+<small>(HD, ~296 [[Pixel density|ppi]])</small>
+|rowspan="5"|No
+|[[Qualcomm Snapdragon]] 425
+4x 1.4&nbsp;GHz Cortex-A53
+|[[Adreno]] 308
+@500&nbsp;MHz
+|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="3"|13 MP, f/2.2
+|rowspan="5"|5 MP, f/2.2
+|3120 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|rowspan="5"|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 8)
+| rowspan="3" |[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 10)
+|Gold, Rose Gold, Dark Gray
+|-
+
+|Redmi 4<ref>{{Cite web|url=http://www.mi.com/redmi4/specs/|title=红米4 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2017-06-18|archive-date=2019-02-13|archive-url=https://web.archive.org/web/20190213123635/https://www.mi.com/redmi4/specs/|url-status=live}}</ref>
+|'''''prada'''''
+|2016090
+|[[Qualcomm Snapdragon]] 430
+8x 1.4&nbsp;GHz Cortex-A53
+|[[Adreno]] 505
+@450&nbsp;MHz
+|2 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="4"|4100 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|Gold, Dark Gray, Silver
+|-
+
+|Redmi 4 Pro/Prime
+|'''''markw'''''
+|2016060
+|1080 x 1920 px
+<small>(Full HD, ~441 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 625
+8x 2.0&nbsp;GHz Cortex-A53
+|[[Adreno]] 506
+@650&nbsp;MHz
+|3 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|-
+
+|Redmi 4X<ref>{{Cite web|url=http://www.mi.com/sg/redmi4x/specs/|title=Mi Singapore|website=www.mi.com|language=en-SG|access-date=2017-05-22|archive-date=2018-07-02|archive-url=https://web.archive.org/web/20180702204832/https://www.mi.com/sg/redmi4x/specs/|url-status=live}}</ref>
+|rowspan="2"|'''''santoni'''''
+|MAG138
+MAE136
+MAT136
+|{{Date table sorting|2017|03}}
+|rowspan="2"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]]</small>
+|rowspan="2"|720 x 1280 px
+<small>(HD, ~294 [[Pixel density|ppi]])</small>
+|rowspan="2"|[[Qualcomm Snapdragon]] 435
+8x 1.4&nbsp;GHz Cortex-A53
+|rowspan="2"|[[Adreno]] 505
+@450&nbsp;MHz
+|rowspan="2"|2 GB<br>3&nbsp;GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|16 GB<br>32&nbsp;GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|13 MP, f/2.0
+|rowspan="2"|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 11)
+|rowspan="2"|Gold, Rose Gold, Black
+|-
+|Redmi 4 (India)
+|MAI132
+|{{Date table sorting|2017|05}}
+|-
+
+!colspan="18"|
+|-
+
+|Redmi 5A<ref>{{Cite web|url=http://www.mi.com/sg/redmi-5a/specs/|title=Mi Singapore|website=www.mi.com|language=en-SG|access-date=2018-03-23|archive-date=2018-07-27|archive-url=https://web.archive.org/web/20180727115342/https://www.mi.com/sg/redmi-5a/specs/|url-status=live}}</ref>
+|'''''riva'''''
+|MCE3B
+MCG3B
+MCI3B
+MCT3B
+|rowspan="2"|{{Date table sorting|2017|12}}
+|[[IPS panel|IPS LCD]]
+|5"
+|720 x 1280 px
+<small>(HD, ~296 [[Pixel density|ppi]])</small>
+|rowspan="3"|No
+|[[Qualcomm Snapdragon]] 425
+4x 1.4&nbsp;GHz Cortex-A53
+|[[Adreno]] 308
+@500&nbsp;MHz
+|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2
+|rowspan="3"|5 MP
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|rowspan="3"|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 9)
+|rowspan="3"|[[Android Oreo|Android 8.1]]
+([[MIUI]] 11)
+|Gold, Dark Gray, Rose Gold, Blue
+|-
+
+|[[Redmi 5]]<ref>{{Cite web|url=http://www.mi.com/sg/redmi-5/specs/|title=Mi Singapore|website=www.mi.com|language=en-SG|access-date=2018-03-23|archive-date=2018-07-27|archive-url=https://web.archive.org/web/20180727115329/https://www.mi.com/sg/redmi-5/specs/|url-status=live}}</ref>
+|'''''rosy'''''
+|MDE1
+MDG1<br>MDI1
+MDT1
+|rowspan="2"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]]</small>
+|5.7"
+|720 x 1440 px
+<small>(HD+, ~282 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 450
+8x 1.8&nbsp;GHz Cortex-A53
+|[[Adreno]] 506
+@600&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|12 MP, f/2.2
+|3300 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|Black, Gold, Blue, Rose Gold
+|-
+
+|[[Redmi 5|Redmi 5 Plus]]<ref>{{Cite web|url=http://www.mi.com/sg/redmi-5-plus/specs/|title=Mi Singapore|website=www.mi.com|language=en-SG|access-date=2018-03-23|archive-date=2018-07-27|archive-url=https://web.archive.org/web/20180727115132/https://www.mi.com/sg/redmi-5-plus/specs/|url-status=live}}</ref><br><small>''India: Redmi Note 5''</small>
+|'''''vince'''''
+|MEE7
+MEG7
+MET7
+|{{Date table sorting|2018|02}}
+|5.99"
+|1080 x 2160 px
+<small>(Full HD+, ~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 625
+8x 2.0&nbsp;GHz Cortex-A53
+|[[Adreno]] 506
+@650&nbsp;MHz
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+!colspan="18"|
+|-
+
+|Redmi S2<ref>{{Cite web|url=http://www.mi.com/redmis2/specs/|title=红米自拍手机 S2 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2018-05-16|archive-date=2018-08-01|archive-url=https://web.archive.org/web/20180801084904/https://www.mi.com/redmis2/specs/|url-status=live}}</ref>
+|rowspan="2"|'''''ysl'''''
+|M1803E6C
+M1803E6E
+M1803E6G<br>M1803E6H
+
+M1803E6T
+|rowspan="2"|{{Date table sorting|2018|05}}
+|rowspan="2"|[[IPS panel|IPS LCD]]
+|rowspan="2"|5.99"
+|rowspan="2"|720 x 1440 px
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|rowspan="2"|No
+|rowspan="2"|[[Qualcomm Snapdragon]] 625
+8x 2.0&nbsp;GHz Cortex-A53
+|rowspan="2"|[[Adreno]] 506
+@650&nbsp;MHz
+|rowspan="2"|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|12 MP, f/2.2 +
+5 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|16 MP, f/2.0
+|rowspan="2"|3080 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+|rowspan="2"|[[Android Pie|Android 9]]
+([[MIUI]] 12)
+|rowspan="2"|Gray, Gold, Rose Gold, Mesmerising Blue, Stunning Black
+|-
+|Redmi Y2
+|M1803E6I
+|-
+
+!colspan="18"|
+|-
+
+|Redmi 6<ref>{{Cite web|url=https://www.mi.com/redmi6/specs/|title=红米6 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2018-06-17|archive-date=2019-04-08|archive-url=https://web.archive.org/web/20190408085303/https://www.mi.com/redmi6/specs/|url-status=live}}</ref>
+|'''''cereus'''''
+|M1804C3DC
+M1804C3DE
+M1804C3DG<br>M1804C3DH<br>M1804C3DI
+
+M1804C3DT
+|rowspan="4"|{{Date table sorting|2018|06}}
+|rowspan="4"|[[IPS panel|IPS LCD]]
+|rowspan="2"|5.45"
+|rowspan="2"|720 x 1440 px
+<small>(HD+, ~295 [[Pixel density|ppi]])</small>
+|rowspan="4"|No
+|[[MediaTek]] Helio P22
+8x 2.0&nbsp;GHz Cortex-A53
+|rowspan="2"|[[PowerVR]] GE8320
+@650&nbsp;MHz
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/2.2 +
+5 MP, f/2.2 <small>(depth)</small>
+|rowspan="4"|5 MP
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="4"|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+|rowspan="2"|[[Android Pie|Android 9]]
+([[MIUI]] 11)<br>([[MIUI]] 12 <small>China</small>)
+|rowspan="2"|Black, Grey, Blue, Gold, Rose Gold
+|-
+
+|Redmi 6A<ref>{{Cite web|url=https://www.mi.com/redmi6a/specs/|title=红米6 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2018-06-17|archive-date=2019-04-08|archive-url=https://web.archive.org/web/20190408085305/https://www.mi.com/redmi6a/specs/|url-status=live}}</ref>
+|'''''cactus'''''
+|M1804C3CC
+M1804C3CE
+M1804C3CG<br>M1804C3CH<br>M1804C3CI
+
+M1804C3CT
+|[[MediaTek]] Helio A22
+4x 2.0&nbsp;GHz Cortex-A53
+|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|-
+
+|rowspan="2"|[[Xiaomi Mi 2 Lite|Redmi 6 Pro]]<ref>{{cite web|title=红米6 Pro 参数 - 小米商城|url=https://www.mi.com/redmi6pro/specs/|agency=www.mi.com|access-date=2018-06-27|language=zh-CN|archive-date=2019-04-08|archive-url=https://web.archive.org/web/20190408090452/https://www.mi.com/redmi6pro/specs/|url-status=live}}</ref>''<br><small>Global: Xiaomi Mi A2 Lite</small>''
+|'''''sakura'''''
+|M1805D1SC
+M1805D1SE
+M1805D1ST
+|rowspan="2"|5.84"
+|rowspan="2"|1080 x 2280 px
+<small>(Full HD+, ~432 [[Pixel density|ppi]])</small>
+|rowspan="2"|[[Qualcomm Snapdragon]] 625
+8x 2.0&nbsp;GHz Cortex-A53
+|rowspan="2"|[[Adreno]] 506
+@650&nbsp;MHz
+|rowspan="2"|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|12 MP, f/2.2 +
+5 MP, f/2.2 <small>(depth)</small>
+|rowspan="2"|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android Pie|Android 9]]
+([[MIUI]] 12)
+|rowspan="2"|Black, Blue, Gold, Rose Gold, Red
+|-
+|'''''sakurain'''''
+|M1805D1SI
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi Go]]<ref>{{Cite web|title=Xiaomi announces $90 Android Go budget phone|url=https://www.theverge.com/2019/1/29/18202620/xiaomi-android-go-redmi-oreo|website=[[The Verge]]|date=29 January 2019|access-date=29 January 2019|language=EN|archive-date=30 January 2019|archive-url=https://web.archive.org/web/20190130085243/https://www.theverge.com/2019/1/29/18202620/xiaomi-android-go-redmi-oreo|url-status=live}}</ref>
+|'''''tiare'''''
+|M1903C3GG<br>M1903C3GH<br>M1903C3GI
+|{{Date table sorting|2019|02}}
+|[[IPS panel|IPS LCD]]
+|5.0"
+|720 x 1440 px
+<small>(HD+, ~296 [[Pixel density|ppi]])</small>
+||No
+|[[Qualcomm Snapdragon]] 425
+4x 1.4&nbsp;GHz Cortex-A53
+|[[Adreno]] 308
+@500&nbsp;MHz
+|1 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|8 GB<br>16&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|8 MP, f/2.0
+|5 MP, f/2.2
+|3000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]])</small>
+|colspan="2"|[[Android Oreo|Android 8.1]]
+''[[Android Go|Go Edition]]''
+|Black, Blue
+|-
+!colspan="18"|
+|-
+|[[Redmi 7]]<ref>{{cite web|title=红米7 参数 - 小米商城|url=https://www.mi.com/redmi7/specs/|agency=www.mi.com|access-date=2019-03-18|language=zh-CN|archive-date=2019-03-18|archive-url=https://web.archive.org/web/20190318115127/https://www.mi.com/redmi7/specs/|url-status=live}}</ref>
+|'''''onclite'''''
+|M1810F6LG<br>M1810F6LH<br>M1810F6LI
+|{{Date table sorting|2019|03}}
+|rowspan="2"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="2"|6.26"
+|rowspan="2"|720 x 1520 px
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|rowspan="3"|No
+|rowspan="2"|[[Qualcomm Snapdragon]] 632
+8x 1.8&nbsp;GHz Cortex-A73 / Cortex-A53
+|rowspan="2"|[[Adreno]] 506
+@650&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|12 MP, f/2.2 +
+2 MP <small>(depth)</small>
+|8 MP, f/2.0
+|rowspan="3"|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|[[Android 10]]
+([[MIUI]] 12.5)
+|Lunar Red, Eclipse Black, Comet Blue
+|-
+
+|Redmi Y3<ref>{{Cite web|url=https://www.gsmarena.com/xiaomi_launches_redmi_y3_in_india_with_32mp_selfie_cam_and_snapdragon_632-news-36724.php|title=Xiaomi launches Redmi Y3 with 32MP selfie camera alongside Redmi 7 in India|website=gsmArena|date=24 April 2019|access-date=24 April 2019|archive-date=24 April 2019|archive-url=https://web.archive.org/web/20190424102520/https://www.gsmarena.com/xiaomi_launches_redmi_y3_in_india_with_32mp_selfie_cam_and_snapdragon_632-news-36724.php|url-status=live}}</ref>
+|'''''onc'''''
+|M1810F6I
+|{{Date table sorting|2019|04}}
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|32 MP, f/2.2
+|[[Android 10]]
+([[MIUI]] 11)
+|Elegant Blue, Bold Red, Prime Black
+|-
+
+|[[Redmi 7A]]<ref>{{Cite web|url=https://www.techradar.com/news/xiaomi-reveals-redmi-7a-ahead-of-the-official-launch-on-may-28|title=Xiaomi reveals Redmi 7A ahead of the official launch on May 28|work=[[TechRadar]]|last=Chauhan|first=Siddharth|date=23 May 2019|access-date=25 May 2019|archive-date=24 May 2019|archive-url=https://web.archive.org/web/20190524124828/https://www.techradar.com/news/xiaomi-reveals-redmi-7a-ahead-of-the-official-launch-on-may-28|url-status=live}}</ref>
+|'''''pine'''''
+|MZB7995IN<br>M1903C3EG<br>M1903C3EH<br>M1903C3EI
+|{{Date table sorting|2019|06}}
+|[[IPS panel|IPS LCD]]
+|5.45"
+|720 x 1440 px
+<small>(HD+, ~295 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 439
+4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.45&nbsp;GHz Cortex-A53<ref name="Qualcomm 2018">{{cite web|title=Snapdragon 439 Mobile Platform|website=Qualcomm|url=https://www.qualcomm.com/products/snapdragon-439-mobile-platform|archive-url=https://web.archive.org/web/20180627062509/https://www.qualcomm.com/products/snapdragon-439-mobile-platform|archive-date=27 June 2018|url-status=live|access-date=26 May 2023}}</ref>
+|rowspan="2"|[[Adreno]] 505
+@450&nbsp;MHz
+|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2<br><small>''China''</small>
+12 MP, f/2.2<br><small>''Global, India''</small>
+|5 MP, f/2.2
+|[[Android 10]]
+([[MIUI]] 12.5)
+|Matte Black, Morning blue, Matte Blue, Matte Gold, Gem Red, Gem Blue
+|-
+
+!colspan="18"|
+|-
+
+|Redmi 8A
+|'''''olivelite'''''
+|M1908C3KE
+M1908C3&nbsp;kg
+M1908C3KH
+M1908C3KI
+MZB8458IN 
+|{{Date table sorting|2019|09}}
+|rowspan="3"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="3"|6.22"
+|rowspan="3"|720 x 1520 px
+<small>(HD+, ~270 [[Pixel density|ppi]])</small>
+|rowspan="3"|No
+|rowspan="3"|[[Qualcomm Snapdragon]] 439
+4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.45&nbsp;GHz Cortex-A53<ref name="Qualcomm 2018"/>
+|rowspan="3"|[[Adreno]] 505
+@450&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="3"|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.8
+|rowspan="3"|8 MP, f/2.0
+|rowspan="3"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|rowspan="3"|[[Android 10]]
+([[MIUI]] 12.5)
+|Midnight Black, Ocean Blue, Sunset Red
+|-
+
+|Redmi 8<ref>{{Cite web|url=https://www.gsmarena.com/redmi_8_unveiled_with_dual_camera_setup_snapdragon_439_soc_and_5000_mah_battery-news-39544.php|title=Redmi 8 unveiled with dual camera, Snapdragon 439 and 5,000 mAh battery|website=GSMArena|date=9 October 2019|access-date=9 October 2019|archive-date=9 October 2019|archive-url=https://web.archive.org/web/20191009100622/https://www.gsmarena.com/redmi_8_unveiled_with_dual_camera_setup_snapdragon_439_soc_and_5000_mah_battery-news-39544.php|url-status=live}}</ref>
+|'''''olive'''''
+|M1908C3IC
+M1908C3IE
+M1908C3IG
+M1908C3IH
+M1908C3II
+MZB8255IN
+|{{Date table sorting|2019|10}}
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|12 MP, f/1.8 +
+2 MP <small>(depth)</small>
+|Onyx Black, Ruby Red, Sapphire Blue, Phantom Red
+|-
+
+|Redmi 8A Dual
+<small>''Indonesia: Redmi 8A Pro''</small>
+|'''''olivewood'''''
+|M2003C3K3I
+|{{Date table sorting|2020|02}}
+|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|13 MP, f/2.2
+2 MP, f/2.4 <small>(depth)</small>
+|Sky White, Sea Blue, Midnight Grey
+|-
+
+!colspan="18"|
+|-
+
+| rowspan="2" |Redmi 9<ref>{{Cite web|url=https://www.gsmarena.com/redmi_9_arrives_on_the_global_scene_for_less_than_150-news-43694.php|title=Xiaomi Redmi 9 debuts with four cameras, Helio G80 and €150 price tag|website=GSMArena|date=10 June 2020|access-date=10 June 2020|archive-date=10 June 2020|archive-url=https://web.archive.org/web/20200610150301/https://www.gsmarena.com/redmi_9_arrives_on_the_global_scene_for_less_than_150-news-43694.php|url-status=live}}</ref>
+<small>''India: POCO M2''</small>
+|'''''lancelot'''''
+|M2004J19G<br>M2004J19C
+| rowspan="2" |{{Date table sorting|2020|06}}
+| rowspan="2" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="16" |6.53"
+| rowspan="2" |1080 x 2340 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="16" |No
+| rowspan="2" |[[MediaTek]] Helio G80
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G52 MC2
+@950&nbsp;MHz
+| rowspan="2" |3 GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="3" |32 GB<br>64&nbsp;GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |13 MP, f/2.2 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |8 MP, f/2.0
+| rowspan="2" |5020 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 10]]
+([[MIUI]] 11)
+| rowspan="2" |[[Android 12]]
+([[MIUI]] 13)
+| rowspan="2" |Carbon Gray, Sunset Purple, Ocean Green, Pink/Blue
+|-
+|'''''galahad'''''
+|M2004J19AG
+|-
+
+|Redmi 9A
+|'''''dandelion'''''
+|M2006C3LG<br>M2006C3LI<br>M2006C3LC
+|{{Date table sorting|2020|07}}
+|[[IPS panel|IPS LCD]]
+|720 x 1600 px
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Helio G25
+4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.5&nbsp;GHz Cortex-A53
+|[[PowerVR]] GE8320
+@650&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|13 MP f/2.2
+|5 MP, f/2.2
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 10]]
+([[MIUI]] 12)
+|[[Android 11]]
+([[MIUI]] 12.5)
+|Carbon Grey / Midnight Black), Sky Blue / Sea Blue, Ocean Green / Nature Green
+|-
+|Redmi 9 Prime
+|'''''lancelot'''''
+|M2004J19PI
+|rowspan="4"|{{Date table sorting|2020|08}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|1080 x 2340 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Helio G80
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+@950&nbsp;MHz
+|4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|8 MP, f/2.0
+|5020 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 10]]
+([[MIUI]] 11)
+|[[Android 12]]
+([[MIUI]] 13)
+|Space Blue, Mint Green, Matte Black, Sunrise Flare
+|-
+
+|Redmi 9C
+<small>''India: POCO C31''</small>
+|'''''angelica'''''
+|M2006C3MG<br>M2006C3MT
+|rowspan="5"|[[IPS panel|IPS LCD]]
+|rowspan="5"|720 x 1600 px
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|rowspan="3"|[[MediaTek]] Helio G35
+4x 2.3&nbsp;GHz Cortex-A53 +<br>4x 1.8&nbsp;GHz Cortex-A53
+|rowspan="5"|[[PowerVR]] GE8320
+@650&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2 +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="5"|5 MP, f/2.2
+|rowspan="5"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="12"|[[Android 10]]
+([[MIUI]] 12)
+|[[Android 10]]
+([[MIUI]] 12)
+|rowspan="2"|Midnight Grey, Sunrise Orange, Twilight Blue
+|-
+
+|Redmi 9C NFC<ref>{{Cite web|title=Indian Redmi 9 unveiled with two cameras, Helio G35|url=https://www.gsmarena.com/redmi_9_hits_india_it_is_the_redmi_9c_with_dual_cameras-news-44947.php|access-date=2020-09-07|website=GSMArena.com|language=en-US|archive-date=2021-02-08|archive-url=https://web.archive.org/web/20210208113226/https://www.gsmarena.com/redmi_9_hits_india_it_is_the_redmi_9c_with_dual_cameras-news-44947.php|url-status=live}}</ref>
+|'''''angelican'''''
+|M2006C3MNG
+|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|13 MP, f/2.2 +
+2 MP, f/2.4 <small>(macro)</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|-
+
+|Redmi 9 (India)
+|'''''cattail'''''
+|M2004C3MI
+|4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2 +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="3"|[[Android 10]]
+([[MIUI]] 12)
+|Carbon Black, Sky Blue, Sporty Orange
+|-
+
+|Redmi 9AT
+|rowspan="2"|'''''dandelion'''''
+|M2006C3LVG
+|rowspan="2"|{{Date table sorting|2020|09}}
+|rowspan="2"|[[MediaTek]] Helio G25
+4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.5&nbsp;GHz Cortex-A53
+|2 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|13 MP, f/2.2
+|Carbon Gray, Sky Blue, Ocean Green
+|-
+
+|Redmi 9i
+|M2006C3LII
+|4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|Midnight Black, Sea Blue, Nature Green
+|-
+
+|Redmi 9 Power
+<small>Global: Redmi 9T</small>
+<small>''China: Redmi Note 9 4G''</small>
+|rowspan="2"|'''''lime'''''
+|M2010J19SI
+|{{Date table sorting|2020|12}}
+|rowspan="4"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|rowspan="4"|1080 x 2340 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|rowspan="4"|[[Qualcomm Snapdragon]] 662
+4x 2.0&nbsp;GHz Cortex-A73 +<br>4x 1.8&nbsp;GHz Cortex-A53
+|rowspan="4"|[[Adreno]] 610
+@750&nbsp;MHz
+|rowspan="4"|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="4"|64 GB<br>128&nbsp;GB
+<small>[[Universal Flash Storage|UFS]] 2.1 (64&nbsp;GB)</small><br><small>[[Universal Flash Storage|UFS]] 2.2 (128&nbsp;GB)</small>
+|rowspan="4"|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|8 MP, f/2.0
+|rowspan="4"|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="4"|[[Android 12]]
+([[MIUI]] 14)
+|Mighty Black, Fiery Red, Electric Green, Blazing Blue
+|-
+
+| rowspan="3" |Redmi 9T
+<small>''China: Redmi Note 9 4G''</small>
+
+<small>India: Redmi 9 Power</small>
+|M2010J19SG <small>(Global)</small>
+M2010J19SR <small>(Japan)</small><br>M2010J19ST <small>(Thailand)</small>
+|rowspan="3"|{{Date table sorting|2021|01}}
+|rowspan="3"|8 MP, f/2.1
+|rowspan="3"|Carbon Gray, Twilight Blue, Sunrise Orange, Ocean Green
+|-
+|'''''lemon'''''
+|M2010J19SY <small>(NFC)</small>
+|-
+|'''''pomelo'''''
+|M2010J19SL <small>(Latin America)</small>
+|-
+
+|Redmi 9A Sport
+|rowspan="2"|'''''dandelion'''''
+|M2006C3LI
+|rowspan="3"|{{Date table sorting|2021|09}}
+|rowspan="3"|[[IPS panel|IPS LCD]]
+|rowspan="3"|720 x 1600
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|rowspan="3"|[[MediaTek]] Helio G25
+4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.5&nbsp;GHz Cortex-A53
+|rowspan="2"|[[PowerVR]] GE8320
+@650&nbsp;MHz
+|2 GB<br>3&nbsp;GB
+|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|13 MP, f/2.2
+|rowspan="3"|5 MP, f/2.2
+|rowspan="3"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android 10]]
+([[MIUI]] 12)
+|rowspan="2"|Carbon Black, Coral Green, Metallic Blue
+|-
+
+|Redmi 9i Sport
+|M2006C3LII
+|4 GB
+|rowspan="2"|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|-
+
+|Redmi 9 Activ
+|'''''cattail'''''
+|M2004C3MII
+|[[MediaTek]] Helio G35
+4x 2.3&nbsp;GHz Cortex-A53 +<br>4x 1.8&nbsp;GHz Cortex-A53
+|4 GB<br>6&nbsp;GB
+|13 MP, f/2.2 +
+2 MP, f/2.4 <small>(depth)</small>
+|Carbon Black, Coral Green, Metallic Purple
+|-
+
+!colspan="18"|
+|-
+
+|Redmi 10X 4G
+|'''''merlin'''''
+|M2003J15SC
+|{{Date table sorting|2020|05}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.53"
+|1080 x 2340 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+||No
+|[[MediaTek]] Helio G85
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|13 MP, f/2.3
+|5020 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android 10]]
+([[MIUI]] 11)
+|rowspan="3"|[[Android 12]]
+([[MIUI]] 13)
+|Blue, Green, White
+|-
+
+|Redmi 10X 5G
+|'''''atom'''''
+|2004J7AC
+|rowspan="2"|{{Date table sorting|2020|06}}
+|rowspan="2"|[[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="2"|6.57"
+|rowspan="2"|1080 x 2400 px
+<small>(Full HD+, ~401 [[Pixel density|ppi]])</small>
+|rowspan="2"|Yes
+|rowspan="2"|[[MediaTek]] Dimensity 820
+4x 2.6&nbsp;GHz Cortex-A76 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|rowspan="2"|[[Mali (GPU)|Mali]]-G57 MC5
+@650&nbsp;MHz
+|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|16 MP, f/2.3
+|rowspan="2"|4520 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|Blue, Gold, Pink/Blue
+|-
+
+|Redmi 10X Pro 5G
+|'''''bomb'''''
+|M2004J7BC
+|8 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|48 MP, f/1.8
+8 MP <small>([[Telephoto lens|telephoto]])</small> +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|20 MP
+|-
+
+|[[Redmi 10|Redmi 10 2021]]
+|rowspan="2"|'''''selene'''''
+|21061119AG<br>21061119DG <small>(NFC)</small><br>21061119AL
+|{{Date table sorting|2021|08}}
+|rowspan="2"|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|rowspan="2"|6.5"
+|rowspan="2"|1080 x 2400 px
+<small>(Full HD+, ~405 [[Pixel density|ppi]])</small>
+| rowspan="11" |No
+|rowspan="2"|[[MediaTek]] Helio G88
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|rowspan="2"|[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+|rowspan="2"|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|8 MP, f/2.0
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android 11]]
+([[MIUI]] 12.5)
+| rowspan="6" |[[Android 13]]
+([[MIUI]] 14)
+|Carbon Gray, Pebble White, Sea Blue
+|-
+
+|Redmi 10 Prime
+|21061119BI
+|{{Date table sorting|2021|09}}
+|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Astral White, Bifrost Blue, Phantom Black
+|-
+
+| rowspan="3" |[[Redmi 10C]]
+|'''''rain'''''
+|220333QNY <small>(NFC)</small>
+| rowspan="5" |{{Date table sorting|2022|03}}
+| rowspan="4" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="3" |6.71"
+| rowspan="3" |720 x 1650 px
+<small>(HD+, ~268 [[Pixel density|ppi]])</small>
+| rowspan="4" |[[Qualcomm Snapdragon]] 680
+4x 2.4&nbsp;GHz Cortex-A73 +<br>4x 1.9&nbsp;GHz Cortex-A55
+| rowspan="4" |[[Adreno]] 610
+| rowspan="3" |4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="4" |64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="4" |50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="6" |5 MP, f/2.2
+| rowspan="3" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="4" |[[Android 11]]
+([[MIUI]] 13)
+| rowspan="3" |Graphite Gray, Mint Green, Ocean Blue
+|-
+|'''''wind'''''
+|220333QL
+|-
+| rowspan="2" |'''''fog'''''
+|220333QAG
+|-
+
+|Redmi 10 (India)
+|220333QBI
+|6.7"
+|720 x 1650 px
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Pacific Blue, Caribbean Green
+|-
+
+|[[Redmi 10A]]
+|'''''dandelion'''''
+|220233L2C<br>220233L2G<br>220233L2I
+|[[IPS panel|IPS LCD]]
+|6.53"
+|720 x 1600 px
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Helio G25
+4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.5&nbsp;GHz Cortex-A53
+|[[PowerVR]] GE8320
+@650&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2 <small>(China/India)</small>
+13 MP, f/2.2 +
+
+2 MP, f/2.4 <small>(depth) (Global)</small>
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|[[Android 11]]
+([[MIUI]] 12.5)
+|Charcoal Black, Sea Blue, Slate Grey
+|-
+
+|Redmi 10 Power
+|'''''fog'''''
+|220333QAI
+|{{Date table sorting|2022|04}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.7"
+|720 x 1600 px
+<small>(HD+, ~262 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 680
+4x 2.4&nbsp;GHz Cortex-A73 +<br>4x 1.9&nbsp;GHz Cortex-A53
+|[[Adreno]] 610
+|8 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 13)
+|rowspan="3"|[[Android 13]]
+([[MIUI]] 14)
+|Power Black, Sporty Orange
+|-
+
+|[[Redmi 10|Redmi 10 2022]]
+|rowspan="2"|'''''selenes'''''
+|21121119SG<br>22011119UY
+22011119VL
+|rowspan="2"|{{Date table sorting|2022|05}}
+|rowspan="2"|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|rowspan="2"|6.5"
+|rowspan="2"|1080 x 2400 px
+<small>(Full HD+, ~405 [[Pixel density|ppi]])</small>
+|rowspan="2"|[[MediaTek]] Helio G88
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|rowspan="2"|[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+|rowspan="2"|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|8 MP, f/2.0
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android 11]]
+([[MIUI]] 12.5)
+|Carbon Gray, Pebble White, Sea Blue
+|-
+
+|Redmi 10 Prime 2022
+|21121119TI
+|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Astral White, Bifrost Blue, Phantom Black
+|-
+
+|[[Redmi 10A|Redmi 10A Sport]]
+|'''''dandelion'''''
+|220233L2I
+|{{Date table sorting|2022|07}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.53"
+|720 x 1600 px
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Helio G25
+4x 2.0&nbsp;GHz Cortex-A53 +<br>4x 1.5&nbsp;GHz Cortex-A53
+|[[PowerVR]] GE8320
+@650&nbsp;MHz
+|6 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP, f/2.2
+| rowspan="3" |5 MP, f/2.2
+| rowspan="3" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|Charcoal Black, Sea Blue, Slate Grey
+|-
+
+| rowspan="2" |[[Redmi 10 5G]]
+<small>''China: Redmi Note 11E''</small>
+|'''''light'''''
+|22041219G
+| rowspan="2" |{{Date table sorting|2022|09}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |6.58"
+| rowspan="2" |1080 x 2408 px
+<small>(Full HD+, ~401 [[Pixel density|ppi]])</small>
+| rowspan="2"|Yes
+| rowspan="2" |[[MediaTek]] Dimensity 700
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G57 MC2
+@950&nbsp;MHz
+| rowspan="2" |4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |[[Android 12]]
+([[MIUI]] 13)
+| rowspan="2" |[[Android 14]]
+([[HyperOS]])
+| rowspan="2" |Chrome Silver, Graphite Gray, Aurora Green
+|-
+|'''''thunder'''''
+|22041219NY
+|-
+
+!colspan="18"|
+|-
+
+|Redmi 11 Prime
+<small>''POCO M5''</small>
+|'''''rock'''''
+|22071219AI
+|rowspan="2"|{{Date table sorting|2022|09}}
+|rowspan="2"|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|rowspan="2"|6.58"
+|rowspan="2"|1080 x 2408 px
+<small>(Full HD+, ~401 [[Pixel density|ppi]])</small>
+||No
+|[[MediaTek]] Helio G99
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@1&nbsp;GHz
+|rowspan="2"|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|8 MP, f/2.2
+|rowspan="2"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android 12]]
+([[MIUI]] 13)
+|rowspan="2"|[[Android 14]]
+([[HyperOS]])
+|Playful Green, Flashy Black, Peppy Purple
+|-
+
+|[[Redmi 10 5G|Redmi 11 Prime 5G]]
+|'''''light'''''
+|22041219I
+||Yes
+|[[MediaTek]] Dimensity 700
+4x 2.2&nbsp;GHz Cortex-A76 +<br>4x 1.6&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@950&nbsp;MHz
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|Chrome Silver, Thunder Black, Meadow Green
+|-
+!colspan="18"|
+|-
+| rowspan="2" |[[Redmi 12C]]
+<small>''POCO C55''</small>
+|'''''earth'''''
+|2212ARNC4L
+22120RN86H
+
+22120RN86C
+
+22120RN86G
+
+22120RN86I
+| rowspan="2" |{{Date table sorting|2023|01}}
+| rowspan="2" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |6.71"
+| rowspan="2" |720 x 1650 px
+<small>(HD+, ~268 [[Pixel density|ppi]])</small>
+| rowspan="4" |No
+| rowspan="2" |[[MediaTek]] Helio G85
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="4" |[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+| rowspan="2" |3 GB
+4&nbsp;GB<br>6&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |32 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |50 MP, f/1.8 +
+0.08 MP <small>(depth)</small>
+| rowspan="2" |5 MP, f/2.2
+| rowspan="7" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 12]]
+([[MIUI]] 13)
+| rowspan="2" |[[Android 14]]
+([[HyperOS]])
+| rowspan="2" |Graphite Gray/Shadow Black, Dark Blue/Ocean Blue, Mint Green, Lavender Purple
+|-
+|'''''aether''''' <small>(NFC)</small>
+|22126RN91Y
+|-
+| rowspan="2" |[[Redmi 12]]
+|'''''fire'''''
+|23053RN02A
+23053RN02I
+23053RN02L
+| rowspan="2" |{{Date table sorting|2023|06}}
+| rowspan="5" |[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="5" |6.79"
+| rowspan="5" |1080 x 2460 px
+<small>(Full HD+, ~396 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[MediaTek]] Helio G88
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="2" |4 GB
+8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128 GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |8 MP, f/2.1
+| rowspan="5" |[[Android 13]]
+([[MIUI]] 14)
+| rowspan="5" |[[Android 15]]
+([[HyperOS]] 2)
+| rowspan="2" |Midnight/Jade Black, Sky/Pastel Blue, Polar/Moonstone Silver
+|-
+|'''''heat'''''
+|23053RN02Y
+|-
+|Redmi 12 5G
+|'''''river'''''
+|23077RABDC 
+23076RN8DY
+
+23076RA4BR
+
+XIG03
+
+A401XM
+| rowspan="2" |{{Date table sorting|2023|08}}
+| rowspan="3" |Yes
+| rowspan="3" |[[Qualcomm Snapdragon]] 4 Gen 2
+2x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 2&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="3" |Adreno 613
+| rowspan="2" |4 GB
+6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128 GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="3" |50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|5 MP, f/2.2
+|Midnight Black, Sky Blue, Polar Silver, Star Rock Gray, Ice Porcelain White
+|-
+|Redmi 12 5G (India)
+<small>''POCO M6 Pro 5G''</small>
+
+<small>''China: Redmi Note 12R''</small> 
+| rowspan="2" |'''''sky'''''
+|23076RN4BI
+|8 MP, f/2.0
+|Jade Black, Pastel Blue, Moonstone Silver
+|-
+|Redmi 12R
+|23076RA4BC
+|{{Date table sorting|2023|12}}
+|4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|5 MP, f/2.2
+|Obsidian Black, Smoke Green
+|-
+!colspan="18"|
+|-
+| rowspan="2" |[[Redmi 13C]]
+<small>''POCO C65''</small>
+|'''''gale'''''
+|23106RN0DA
+23100RN82L
+| rowspan="2" |{{Date table sorting|2023|11}}
+| rowspan="5" |[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]]</small>
+| rowspan="5" |6.74"
+| rowspan="5" |720 x 1600 px
+<small>(HD+, ~260 [[Pixel density|ppi]])</small>
+| rowspan="2"|No
+| rowspan="2" |[[MediaTek]] Helio G85
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+| rowspan="3" |4&nbsp;GB
+6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128 GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |50 MP, f/1.8 + 2 MP, f/2.4 <small>(macro)</small> +
+0.08 MP <small>(depth)</small>
+| rowspan="2" |8 MP, f/2.0
+| rowspan="5" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="5" |[[Android 13]]
+([[MIUI]] 14)
+| rowspan="5" |[[Android 15]]
+([[HyperOS]] 2)
+| rowspan="2" |Midnight Black, Navy Blue, Glacier White, Clover Green
+|-
+|'''''gust'''''
+|23108RN04Y
+|-
+| rowspan="2" |[[Redmi 13C|Redmi 13C 5G]]
+|'''''air'''''
+|23124RN87I
+23124RN87C
+|{{Date table sorting|2023|12}}
+| rowspan="3" |Yes
+| rowspan="3" |[[MediaTek]] Dimensity 6100+
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="3" |[[Mali (GPU)|Mali]]-G57 MC2
+| rowspan="2" |128 GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="3" |50 MP, f/1.8 + 0.08 MP <small>(depth)</small>
+| rowspan="3" |5 MP
+|Starlight Black, Startrail Green, Startrail Silver
+|-
+|'''''atmos'''''
+|23124RN87G
+|{{Date table sorting|2024|06}}
+|4&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|Starry Black, Twilight Blue, Starry Silver
+|-
+|Redmi 13R
+<small>''India: POCO M6 5G''</small>
+|'''''air'''''
+|23124RN87C
+|{{Date table sorting|2023|12}}
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|Starlight Black, Waterwave Green, Fantasy Purple
+|-
+| rowspan="2" |Redmi 13
+<small>''POCO M6''</small>
+|'''''tides'''''
+'''''moon'''''
+|2404ARN45A
+24049RN28L
+| rowspan="2" |{{Date table sorting|2024|06}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="4" |6.79"
+| rowspan="4" |1080 x 2460 px
+<small>(Full HD+, ~396 [[Pixel density|ppi]])</small>
+| rowspan="2" |No
+| rowspan="2" |[[MediaTek]] Helio G91 Ultra
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+| rowspan="4" |6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128 GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="4" |108 MP, f/1.8 +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="4" |13 MP, f/2.5
+| rowspan="4" |5030 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="4" |[[Android 14]]
+([[HyperOS]])
+| rowspan="4" |[[Android 16]]
+([[HyperOS]] 3)
+| rowspan="2" |Midnight Black, Sandy Gold, Ocean Blue, Pearl Pink
+|-
+|'''''moon'''''
+|24040RN64Y
+|-
+|Redmi 13 5G
+<small>''POCO M6 Plus''</small>
+
+<small>''China: Redmi Note 13R''</small>
+|'''''breeze'''''
+|2406ERN9CI
+|{{Date table sorting|2024|07}}
+|[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|Yes
+|[[Qualcomm Snapdragon]] 4 Gen 2 AE
+2x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 2&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|Adreno 613
+|128 GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|Black Diamond, Hawaiian Blue, Orchid Pink
+|-
+|Redmi 13x
+|'''''tides'''''
+'''''moon'''''
+|2404ARN45A
+|{{Date table sorting|2025|03}}
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|No
+|[[MediaTek]] Helio G91 Ultra
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+|128 GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|Midnight Black, Silk Gold, Silk Blue
+|-
+! colspan="18" |
+|-
+| rowspan="2" |Redmi 14C
+<small>''Redmi A3 Pro, POCO C75''</small>
+|'''''lake'''''
+'''''pond'''''
+|2409BRN2CA
+2409BRN2CI
+2409BRN2CL
+| rowspan="2" |{{Date table sorting|2024|08}}
+| rowspan="6" |[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="6" |6.88"
+| rowspan="6" |720 x 1640 px
+<small>(HD+, ~260 [[Pixel density|ppi]])</small>
+| rowspan="2" |No
+| rowspan="2" |[[MediaTek]] Helio G81 Ultra
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G52 MC2
+| rowspan="3" |4&nbsp;GB
+6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |64&nbsp;GB
+128&nbsp;GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |50 MP, f/1.8 + 0.08 MP <small>(depth)</small>
+| rowspan="2" |13 MP, f/2.0
+| rowspan="6" |5160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="6" |[[Android 14]]
+([[HyperOS]])
+| rowspan="2" |[[Android 16]]
+([[HyperOS]] 3)
+| rowspan="2" |Midnight Black, Sage Green, Dreamy Purple, Starry Blue
+|-
+|'''''lake'''''
+|2409BRN2CY <small>(NFC)</small>
+|-
+|Redmi 14R
+| rowspan="2" |'''''flame'''''
+|2411DRN47C
+|{{Date table sorting|2024|09}}
+| rowspan="3" |Yes
+| rowspan="3" |[[Qualcomm Snapdragon]] 4 Gen 2
+2x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 2&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+| rowspan="3" |Adreno 613
+|128&nbsp;GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|13 MP + 0.08 MP <small>(depth)</small>
+|5 MP
+| rowspan="4" |[[Android 15]]
+([[HyperOS]] 2)
+|Shadow Black, Olive Green, Lavender Purple, Navy Blue
+|-
+| rowspan="2" |Redmi 14C 5G
+''<small>POCO M7 5G</small>''
+|2411DRN47I <small>(India</small><small>)</small>
+| rowspan="3" |{{Date table sorting|2025|01}}
+| rowspan="2" |4&nbsp;GB
+6&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |64&nbsp;GB
+128&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |50 MP, f/1.8 + 0.08 MP <small>(depth)</small>
+| rowspan="2" |8 MP
+| rowspan="2" |Stargaze Black, Stardust Purple, Starlight Blue
+|-
+|'''''flame'''''
+'''''blaze'''''
+|2411DRN47G <small>(Global</small><small>)</small>
+2411DRN47R <small>(Japan</small><small>)</small>
+|-
+|Redmi 14C (China)
+<small>''Redmi 17C''</small>
+|'''''lake'''''
+'''''pond'''''
+|2409BRN2CC
+|No
+|[[MediaTek]] Helio G81 Ultra
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+|4&nbsp;GB
+6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB
+128&nbsp;GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP + 0.08 MP <small>(depth)</small>
+|5 MP
+|Star Rock Gray, Glacier Silver, Green
+|-
+! colspan="18" |
+|-
+|Redmi 15<ref>{{Cite web |title=Xiaomi Redmi 15 4G - Full phone specifications |url=https://www.gsmarena.com/xiaomi_redmi_15-14037.php |access-date=2025-08-26 |website=www.gsmarena.com}}</ref>
+<small>''POCO M7''</small>
+|'''''creek'''''
+|
+| rowspan="3" |{{Date table sorting|2025|08}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 144 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="5" |6.9"
+| rowspan="2" |1080 x 2460 px
+<small>(Full HD+, ~374 [[Pixel density|ppi]])</small>
+|No
+|[[Qualcomm Snapdragon]] 685
+4x 2.8&nbsp;GHz Cortex-A73 +<br>4x 1.9&nbsp;GHz Cortex-A55
+|[[Adreno]] 610
+|6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |50 MP, f/1.8 + Auxiliary lens
+| rowspan="4" |8 MP, f/2.0
+| rowspan="2" |7000 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+| rowspan="5" |[[Android 15]]
+([[HyperOS]] 2)
+|[[Android 16]]
+([[HyperOS]] 3)
+|Midnight Black, Titan Gray, Sandy Purple
+|-
+|Redmi 15 5G<ref>{{Cite web |title=Xiaomi Redmi 15 - Full phone specifications |url=https://www.gsmarena.com/xiaomi_redmi_15_5g-14036.php |access-date=2025-08-26 |website=www.gsmarena.com}}</ref>
+<small>''POCO M7 Plus''</small>
+|'''''spring'''''
+|25057RN09G <small>(Global)</small>25057RN09E <small>(Europe)</small>
+25057RN09I <small>(India)</small>
+|Yes
+|[[Qualcomm Snapdragon]] 6s Gen 3
+2x 2.3&nbsp;GHz Cortex-A78 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Adreno]] 619
+| rowspan="2" |4&nbsp;GB
+6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="4" |[[Android 15]]
+([[HyperOS]] 2)
+|Midnight Black, Titan Gray, Ripple Green
+|-
+|Redmi 15C<ref>{{Cite web |title=Xiaomi Redmi 15C 4G - Full phone specifications |url=https://www.gsmarena.com/xiaomi_redmi_15c_4g-14005.php |url-status=live |archive-url=https://web.archive.org/web/20250824091047/https://www.gsmarena.com/xiaomi_redmi_15c_4g-14005.php |archive-date=2025-08-24 |access-date=2025-08-26 |website=www.gsmarena.com |language=en-US }}</ref><small>POCO C85</small>
+|'''''dew'''''
+|25057RN09G <small>(Global)</small>
+25057RN09E <small>(Europe)</small>
+25057RN09I <small>(India)</small>
+| rowspan="3" |[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="3" |720 x 1640 px
+<small>(HD+, ~254 [[Pixel density|ppi]])</small>
+|No
+|[[MediaTek]] Helio G81 Ultra
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+|128&nbsp;GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |50 MP, f/1.8 + 0.08 MP <small>(auxiliary lens)</small>
+| rowspan="3" |6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Moonlight Blue, Mint Green, Midnight Gray, Twilight Orange
+|-
+|Redmi 15C 5G<ref>{{Cite web |title=Xiaomi Redmi 15C - Full phone specifications |url=https://www.gsmarena.com/xiaomi_redmi_15c_5g-14039.php |access-date=2025-11-10 |website=www.gsmarena.com}}</ref><small>POCO C85 5G</small>
+| rowspan="2" |'''''tornado'''''
+|2508CRN2BG <small>(Global)</small>2508CRN2BE <small>(Europe)</small>
+2508CRN2BI <small>(India)</small>2508CRN2BR <small>(Japan)</small>
+| rowspan="2" |{{Date table sorting|2025|09}}
+| rowspan="2" |Yes
+| rowspan="2" |[[MediaTek]] Dimensity 6300
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G57 MC2
+|4&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|Midnight Black, Mint Green, Dusk Purple
+|-
+|Redmi 15R<ref>{{Cite web |title=REDMI 15R 5G |url=https://www.mi.com/prod/redmi-15r-5g/specs |access-date=2025-11-10 |website=mi.com}}</ref>
+|25082RNC1C
+|4&nbsp;GB
+6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|13 MP + 0.08 MP <small>(auxiliary lens)</small>
+|5 MP
+|Star Rock Black, Lime Green, Dusk Purple, Misty White
+|-
+! colspan="18" |
+|-
+|Redmi 17C
+<small>Redmi 14C (China)</small>
+|'''''lake'''''
+'''''pond'''''
+|2409BRN2CC
+|{{Date table sorting|2026|06}}
+|[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.88"
+|720 x 1640 px
+<small>(HD+, ~260 [[Pixel density|ppi]])</small>
+|No
+|[[MediaTek]] Helio G81 Ultra
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB
+128&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|13 MP + 0.08 MP <small>(auxiliary lens)</small>
+|5 MP
+|5160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| colspan="2" |[[Android 16]]
+([[HyperOS]] 3)
+|Black,  Danxia Red,  Sea Breeze Blue
+|-
+
+!rowspan="2"|Model
+!rowspan="2"|Codename
+!rowspan="2"|Model number
+!rowspan="2"|Release date <!-- do not confuse announced date and release date -->
+!rowspan="2"|Display type
+!rowspan="2"|Display size
+!rowspan="2"|[[Display resolution]]
+!rowspan="2"|[[5G]] support
+!rowspan="2"|[[System on a chip|SoC]]
+!rowspan="2"|[[Graphics processing unit|GPU]]
+!rowspan="2"|[[RAM]]
+!rowspan="2"|Internal storage
+!Rear
+!Front
+!rowspan="2"|[[Electric battery|Battery]]
+!Initial
+!Current
+!rowspan="2"|Colors
+|-
+!colspan="2"|[[Camera]]
+!colspan="2"|[[Operating system]]
+|}
+
+=== Redmi Note Series ===
+{{sticky header}}
+{{mw-datatable}}
+{|class="wikitable sortable mw-datatable mw-collapsible sticky-header-multi"
+!rowspan="2"|Model
+!rowspan="2"|Codename
+!rowspan="2"|Model number
+!rowspan="2"|Release date <!-- do not confuse announced date and release date -->
+!rowspan="2"|Display type
+!rowspan="2"|Display size
+!rowspan="2"|[[Display resolution]]
+!rowspan="2"|[[5G]] support
+!rowspan="2"|[[System on a chip|SoC]]
+!rowspan="2"|[[Graphics processing unit|GPU]]
+!rowspan="2"|[[RAM]]
+!rowspan="2"|Internal storage
+!colspan="2"|[[Camera]]
+!rowspan="2"|[[Electric battery|Battery]]
+!colspan="2"|[[Operating system]]
+!rowspan="2"|Colors
+|-
+!Rear
+!Front
+!Initial
+!Current
+|-
+
+|Redmi Note<ref>{{Cite web|url=http://www.mi.com/en/redminote|title=Redmi Note - mi.com|date=2014-05-30|access-date=2017-01-29|url-status=dead|archive-url=https://web.archive.org/web/20140530083650/http://www.mi.com/en/redminote#param|archive-date=2014-05-30 }}</ref>
+|'''''lcsh92 wet jb9'''''
+|2013121
+2013122
+2014017
+2014018
+|{{Date table sorting|2014|03}}
+|rowspan="4"|[[IPS panel|IPS LCD]]
+|rowspan="4"|5.5"
+|rowspan="4"|720 x 1280 px
+<small>(HD, ~267 [[Pixel density|ppi]])</small>
+|rowspan="4"|No
+|[[MediaTek]] MT6592
+8x 1.7&nbsp;GHz Cortex-A7
+|[[Mali (GPU)|Mali]]-450 MP4
+@700&nbsp;MHz
+|1 GB<br>2&nbsp;GB
+<small>([[LPDDR|LPDDR2]])</small>
+|rowspan="2"|8 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 4.2)</small>
+|rowspan="4"|13 MP, f/2.2
+|rowspan="4"|5 MP
+|3200 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android Jelly Bean|Android 4.2.2]]
+([[MIUI]] V5)
+|rowspan="4"|[[Android KitKat|Android 4.4.4]]
+([[MIUI]] 9)
+|Black, White
+|-
+
+|Redmi Note 4G<ref>{{Cite web|url=http://www.mi.com/en/note4g/|title=Redmi Note 4G - Mi Global Home|date=2015-04-03|access-date=2017-01-29|url-status=dead|archive-url=https://web.archive.org/web/20150403021058/http://www.mi.com/en/note4g/#param|archive-date=2015-04-03 }}</ref>
+|'''''dior'''''
+|2014712
+2014715
+2014017
+2014021
+2014022
+|{{Date table sorting|2014|08}}
+|[[Qualcomm Snapdragon]] 400
+4x 1.6&nbsp;GHz Cortex-A7
+|[[Adreno]] 305
+@400&nbsp;MHz
+|rowspan="3"|2 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="3"|3100 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|White
+|-
+|[[Redmi Note Prime|Redmi Note 1S 4G]]
+<small>''Global: Redmi Note Prime''</small>
+|rowspan="2"|'''''gucci'''''
+|2014910
+2014911
+2014912
+2014915
+2014916
+|{{Date table sorting|2014|09}}
+|rowspan="2"|[[Qualcomm Snapdragon]] 410
+4x 1.2&nbsp;GHz Cortex-A53
+|rowspan="2"|[[Adreno]] 306
+@450&nbsp;MHz
+|rowspan="2"|16 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|[[Android KitKat|Android 4.4,2]]
+([[MIUI]] V5)
+|-
+
+|[[Redmi Note Prime]]<ref>{{Cite web|url=https://www.mi.com/in/noteprime/|archive-url=https://web.archive.org/web/20161014075522/https://www.mi.com/in/noteprime/|url-status=dead|archive-date=2016-10-14|title=Redmi Note Prime Price - Buy Redmi Note Prime Online - Mi India|date=2016-10-14|access-date=2018-07-02}}</ref><small>''China: Redmi Note 1S 4G''</small>
+|2014912
+|{{Date table sorting|2015|12}}
+|[[Android KitKat|Android 4.4,2]]
+([[MIUI]] 7)
+|-
+
+!colspan="18"|
+|-
+
+|[[Xiaomi Redmi Note 2|Redmi Note 2]]<ref>{{Cite web|url=http://www.mi.com/en/note2/specs/|title=Redmi Note 2 Specs - Mi Global Home|website=www.mi.com|language=en-EN|access-date=2017-06-18|archive-date=2018-07-20|archive-url=https://web.archive.org/web/20180720110118/https://www.mi.com/en/note2/specs/|url-status=live}}</ref>
+|rowspan="2"|'''''hermes'''''
+|2015051
+2015052
+2015055
+|rowspan="2"|{{Date table sorting|2015|08}}
+|rowspan="2"|[[IPS panel|IPS LCD]]
+|rowspan="2"|5.5"
+|rowspan="2"|1080 x 1920 px
+<small>(Full HD, ~403 [[Pixel density|ppi]])</small>
+|rowspan="2"|No
+|[[MediaTek]] Helio X10
+8x 2&nbsp;GHz Cortex-A53
+|rowspan="2"|[[PowerVR]] G6200
+@700&nbsp;MHz
+|rowspan="2"|2 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|rowspan="2"|13 MP, f/2.2
+|rowspan="2"|5 MP, f/2.0
+|rowspan="2"|3060 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android Lollipop|Android 5.0]]
+([[MIUI]] 6)
+|rowspan="2"|[[Android Lollipop|Android 5.0]]
+([[MIUI]] 9)
+|rowspan="2"|White, blue, yellow, pink, mint green
+|-
+
+|Redmi Note 2 Prime
+|2015056
+2015712
+|[[MediaTek]] Helio X10
+8x 2.2&nbsp;GHz Cortex-A53
+|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|-
+
+!colspan="18"|
+|-
+
+|[[Xiaomi Redmi Note 3|Redmi Note 3 (MediaTek)]]<ref>{{Cite web|url=http://www.mi.com/note3/specs/|title=红米Note 3 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2017-06-18|archive-date=2018-11-19|archive-url=https://web.archive.org/web/20181119173437/https://www.mi.com/note3/specs/|url-status=live}}</ref>
+|'''''henessy'''''
+|2015611
+2015617
+|{{Date table sorting|2015|11}}
+|rowspan="4"|[[IPS panel|IPS LCD]]
+|rowspan="4"|5.5"
+|rowspan="4"|1080 x 1920 px
+<small>(Full HD, ~403 [[Pixel density|ppi]])</small>
+|rowspan="4"|No
+|[[MediaTek]] Helio X10
+8x 2.0&nbsp;GHz Cortex-A53
+|[[PowerVR]] G6200
+@700&nbsp;MHz
+|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.0)</small>
+|13 MP, f/2.2
+|rowspan="4"|5 MP, f/2.0
+|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Lollipop|Android 5.0.2]]
+([[MIUI]] 7)
+|[[Android Lollipop|Android 5.0.2]]
+([[MIUI]] 9)
+|rowspan="4"|Silver, Gray, Gold
+|-
+
+|[[Redmi Note 3|Redmi Note 3 Pro]]
+|rowspan="2"|'''''kenzo'''''
+|2015112
+2015115
+|rowspan="2"|{{Date table sorting|2016|03}}
+|rowspan="3"|[[Qualcomm Snapdragon]] 650
+2x 1.8&nbsp;GHz Cortex-A72 +<br>4x 1.4&nbsp;GHz Cortex-A53
+|rowspan="3"|[[Adreno]] 510
+@600&nbsp;MHz
+|rowspan="2"|2 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|16 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="3"|16 MP, f/2.0
+|rowspan="3"|4050 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android Lollipop|Android 5.1.1]]
+([[MIUI]] 7)
+|rowspan="3"|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 10)
+|-
+|[[Redmi Note 3|Redmi Note 3 (Snapdragon)]]<ref>{{Cite web|title=Redmi Note 3 Specification|url=http://www.mi.com/sg/note3/specs/|url-status=live|archive-url=https://web.archive.org/web/20190213123825/https://www.mi.com/sg/note3/specs/|archive-date=2019-02-13|access-date=2017-01-24|website=www.mi.com|language=en-IN}}</ref>
+|2015116
+|-
+
+|Redmi Note 3 High/Special Edition<ref>{{Cite web|url=http://www.mi.com/tw/note3/specs/|title=紅米Note 3 規格 - 小米台灣官網|website=www.mi.com|language=zh-TW|access-date=2017-09-09|archive-date=2018-04-19|archive-url=https://web.archive.org/web/20180419073700/http://www.mi.com/tw/note3/specs/|url-status=live}}</ref><!-- Tiwanese version, different case, modem and rom in comparison to kenzo -->
+|'''''kate'''''
+|2015161
+|{{Date table sorting|2016|06}}
+|3 GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|-
+
+!colspan="18"|
+|-
+
+|[[Xiaomi Redmi Note 4|Redmi Note 4 (MediaTek)]]<ref>{{Cite web|url=http://www.mi.com/redminote4/specs/|title=红米Note 4 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2017-09-04|archive-date=2018-09-27|archive-url=https://web.archive.org/web/20180927085624/https://www.mi.com/redminote4/specs/|url-status=live}}</ref>
+|'''''nikel'''''
+|2016051
+|{{Date table sorting|2016|08}}
+|rowspan="3"|[[IPS panel|IPS LCD]]
+|rowspan="3"|5.5"
+|rowspan="3"|1080 x 1920 px
+<small>(Full HD, ~401 [[Pixel density|ppi]])</small>
+|rowspan="3"|No
+|[[MediaTek]] Helio X20
+2x 2.1&nbsp;GHz Cortex-A72 +<br>4x 1.85&nbsp;GHz Cortex-A53 +<br>4x 1.4&nbsp;GHz Cortex-A53
+|[[Mali (GPU)|Mali]]-T880 MP4
+@780&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="3"|13 MP, f/2.0
+|rowspan="3"|5 MP, f/2.0
+|rowspan="3"|4100 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Marshmallow|Android 6.0]]
+([[MIUI]] 8)
+|[[Android Marshmallow|Android 6.0]]
+([[MIUI]] 10)
+|Silver, Gray, Gold, Blue, Black
+|-
+
+|Redmi Note 4 (Snapdragon)
+|rowspan="2"|'''''mido'''''
+|2016100
+|{{Date table sorting|2017|01}}
+|rowspan="2"|[[Qualcomm Snapdragon]] 625
+8x 2&nbsp;GHz Cortex-A53
+|rowspan="2"|[[Adreno]] 506
+@650&nbsp;MHz
+|rowspan="2"|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|rowspan="2"|[[Android Marshmallow|Android 6.0.1]]
+([[MIUI]] 8)
+|rowspan="2"|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 11)
+|Dark Gray, Gold, Black, Lake Blue
+|-
+
+|[[Xiaomi Redmi Note 4|Redmi Note 4X]]<ref>{{Cite web|url=http://www.mi.com/redminote4x/specs/|title=红米Note 4X 参数 - 小米商城|website=www.mi.com|language=zh-CN|access-date=2017-06-18|archive-date=2019-02-13|archive-url=https://web.archive.org/web/20190213123654/https://www.mi.com/redminote4x/specs/|url-status=live}}</ref><!-- List is made according to Chinese names if the device has multiple names. The phone was sold as 4X in few regions outside China as well. -->
+|2016102
+|{{Date table sorting|2017|02}}
+|16 GB<br>32&nbsp;GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|Platinum Silver, Champagne Gold, Matte Black, Hatsune Miku, Sakura Powder
+|-
+
+!colspan="18"|
+|-
+
+|[[Xiaomi Redmi Note 5A Prime|Redmi Note 5A Prime]]<ref>{{Cite web|url=http://www.mi.com/sg/redmi-note-5a-prime/specs/|title=Mi Singapore|website=www.mi.com|language=en-SG|access-date=2017-12-28|archive-date=2018-07-20|archive-url=https://web.archive.org/web/20180720135553/https://www.mi.com/sg/redmi-note-5a-prime/specs/|url-status=live}}</ref>
+<small>''India: Redmi Y1''</small><ref>{{Cite web|url=http://www.mi.com/in/redmi-y1/specs/|title=Redmi Y1 - Mi India|website=www.mi.com|language=en|access-date=2017-11-04|archive-date=2019-07-02|archive-url=https://web.archive.org/web/20190702234336/https://www.mi.com/in/redmi-y1/specs/|url-status=live}}</ref>
+|'''''ugg'''''
+|MDE6S<br>MDG6S<br>MDT6S<br>MDI6S
+|{{Date table sorting|2017|09}}
+|rowspan="2"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|rowspan="2"|5.5"
+|rowspan="2"|720 x 1280 px
+<small>(HD, ~267 [[Pixel density|ppi]])</small>
+|rowspan="5"|No
+|[[Qualcomm Snapdragon]] 435
+8x 1.4&nbsp;GHz Cortex-A53
+|[[Adreno]] 505
+@450&nbsp;MHz
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|13 MP, f/2.2
+|16 MP, f/2.5
+|rowspan="2"|3080 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 8)
+|rowspan="2"|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 11)
+|rowspan="2"|Gold, Dark Grey, Silver, Rose Gold
+|-
+
+|[[Xiaomi Redmi Note 5A|Redmi Note 5A]]<ref>{{Cite web|url=http://www.mi.com/sg/redmi-note-5a/specs/|title=Mi Singapore|website=www.mi.com|language=en-SG|access-date=2017-12-28|archive-date=2019-02-13|archive-url=https://web.archive.org/web/20190213123620/https://www.mi.com/sg/redmi-note-5a/specs/|url-status=live}}</ref>
+<small>''India: Redmi Y1 lite''</small><ref>{{Cite web|url=http://www.mi.com/in/redmi-y1-lite/specs/|title=Redmi Y1 Lite - Mi India|website=www.mi.com|language=en|access-date=2017-11-04|archive-date=2018-06-13|archive-url=https://web.archive.org/web/20180613040741/https://www.mi.com/in/redmi-y1-lite/specs/|url-status=live}}</ref>
+|'''''ugglite'''''
+|MDE6
+MDG6<br>MDT6<br>MDI6
+|{{Date table sorting|2017|11}}
+|[[Qualcomm Snapdragon]] 425
+4x 1.4&nbsp;GHz Cortex-A53
+|[[Adreno]] 308
+@500&nbsp;MHz
+|2 GB<br>3&nbsp;GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|16 GB<br>32&nbsp;GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|5 MP,
+f/2.0
+|-
+
+|[[Redmi 5|Redmi Note 5]] (India)
+<small>''Global: Redmi 5 Plus''</small> 
+|'''''vince'''''
+|MEI7
+|rowspan="2"|{{Date table sorting|2018|02}}
+|[[IPS panel|IPS LCD]]
+|rowspan="3"|5.99"
+|rowspan="3"|1080 x 2160 px
+<small>(Full HD+, ~403 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 625
+8x 2.0&nbsp;GHz Cortex-A53
+|[[Adreno]] 506
+@650&nbsp;MHz
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR3]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/2.2
+|5 MP
+|rowspan="3"|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+|rowspan="3"|[[Android Pie|Android 9]]
+([[MIUI]] 12)
+|Black, Gold, Blue, Rose Gold
+|-
+
+|Redmi Note 5 Pro
+|rowspan="2"|'''''whyred'''''
+|MEI7S
+|rowspan="2"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]]</small>
+|rowspan="2"|[[Qualcomm Snapdragon]] 636
+4x 1.8&nbsp;GHz Cortex-A73 +<br>4x 1.6&nbsp;GHz Cortex-A53
+|rowspan="2"|[[Adreno]] 509
+@720&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/2.2 +
+5 MP, f/2.0 <small>(depth)</small>
+|20 MP, f/2.2
+|[[Android Nougat|Android 7.1.2]]
+([[MIUI]] 9)
+|Black, Champagne Gold, Rose Gold, Lake Blue
+|-
+
+|[[Redmi Note 5]]<ref>{{Cite web|title=红米 Note5 参数-小米商城|url=http://www.mi.com/redminote5/specs/|url-status=live|archive-url=https://web.archive.org/web/20180709113805/https://www.mi.com/redminote5/specs/|archive-date=2018-07-09|access-date=2018-03-16|website=www.mi.com|language=zh-CN}}</ref>
+|M1803E7SG<br>M1803E7SH<br>MEE7S<br>MET7S<br>MEC7S
+|{{Date table sorting|2018|03}}
+|3 GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.9 +
+5 MP, f/2.0 <small>(depth)</small>
+|13 MP, f/2.0
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+|Black, Gold, Rose Gold, Blue, Flame Red
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi Note 6 Pro]]
+|'''''tulip'''''
+|M1806E7TG <small>(Global)</small><br>M1806E7TH <small>(China)</small><br>M1806E7TI <small>(India)</small>
+|{{Date table sorting|2018|10}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]]</small>
+|6.26"
+|1080 x 2280 px
+<small>(Full HD+, ~403 [[Pixel density|ppi]])</small>
+||No
+|[[Qualcomm Snapdragon]] 636
+4x 1.8&nbsp;GHz Cortex-A73 +<br>4x 1.6&nbsp;GHz Cortex-A53
+|[[Adreno]] 509
+@720&nbsp;MHz
+|3 GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.9 +
+5 MP, f/2.2 <small>(depth)</small>
+|20 MP, f/2.0 +
+2 MP, f/2.2 <small>(depth)</small>
+|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android Oreo|Android 8.1]]
+([[MIUI]] 9)
+|[[Android Pie|Android 9]]
+([[MIUI]] 12)
+|Black, Blue, Rose Gold, Red
+|-
+
+!colspan="18"|
+|-
+|[[Redmi Note 7]]
+<small>India: Redmi Note 7S</small>
+|'''''lavender'''''
+|M1901F7G <small>(Global)</small>
+M1901F7H <small>(Asia–Pacific)</small>
+|{{Date table sorting|2019|01}}
+|rowspan="4"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="4"|6.3"
+|rowspan="4"|1080 x 2340 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+|rowspan="4"|No
+|rowspan="2"|[[Qualcomm Snapdragon]] 660
+4x 2.2&nbsp;GHz Cortex-A73 +<br>4x 1.84&nbsp;GHz Cortex-A53
+|rowspan="2"|[[Adreno]] 512
+@850&nbsp;MHz
+|3 GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB<br>64&nbsp;GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|48 MP, f/1.8 +
+5 MP, f/2.2 <small>(depth)</small>
+|rowspan="2"|13 MP, f/2.0
+|rowspan="4"|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="4"|[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|rowspan="4"|[[Android 10]]
+([[MIUI]] 12.5)
+|Blue, Black, Twilight Gold, White, Ruby Red
+|-
+
+|Redmi Note 7 (India)
+|'''''lavenderin'''''
+|M1901F7I
+|{{Date table sorting|2019|02}}
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|12 MP, f/1.8 +<br>5 MP, f/2.2 (depth)
+|Sapphire Blue, Onyx Black, Ruby Red
+|-
+
+|[[Redmi Note 7 Pro]]
+|'''''violet'''''
+|M1901F7BE <small>(China)</small>
+M1901F7S <small>(India)</small>
+|{{Date table sorting|2019|03}}
+|[[Qualcomm Snapdragon]] 675
+2x 2.0&nbsp;GHz Cortex-A76 +<br>6x 1.7&nbsp;GHz Cortex-A55
+|[[Adreno]] 612
+@745&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|48MP, f/1.8 +
+5 MP, f/2.4 <small>(depth)</small>
+|13 MP
+|Nebula Red, Neptune Blue, Space Black, Astro White
+|-
+
+|Redmi Note 7S<ref>{{Cite web|url=https://gadgets.ndtv.com/mobiles/news/redmi-note-7s-india-launch-may-20-specifications-xiaomi-2038401|title=Redmi Note 7S Is Xiaomi's Upcoming 48-Megapixel Camera Phone for India|website=NDTV Gadgets 360|date=17 May 2019|language=en|access-date=2019-11-27|archive-date=2019-06-30|archive-url=https://web.archive.org/web/20190630221801/https://gadgets.ndtv.com/mobiles/news/redmi-note-7s-india-launch-may-20-specifications-xiaomi-2038401|url-status=live}}</ref><small>Global: Redmi Note 7</small>
+|'''''lavender'''''
+|M1901F71
+|{{Date table sorting|2019|05}}
+|[[Qualcomm Snapdragon]] 660
+4x 2.2&nbsp;GHz Cortex-A73 +<br>4x 1.84&nbsp;GHz Cortex-A53
+|[[Adreno]] 512
+@850&nbsp;MHz
+|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB<br>64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|48 MP, f/1.8 +
+5 MP, f/2.2 <small>(depth)</small>
+|13 MP, f/2.0
+|Sapphire Blue, Onyx Black, Twilight Gold, Astro White, Ruby Red
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi Note 8]]
+|'''''ginkgo'''''
+|M1908C3JH <small>(China)</small><br>M1908C3JG <small>(Global)</small><br>M1908C3JI <small>(India)</small>
+|rowspan="2"|{{Date table sorting|2019|08}}
+|rowspan="4"|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.3"
+|1080 x 2340 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+|rowspan="4"|No
+|[[Qualcomm Snapdragon]] 665
+4x 2.0&nbsp;GHz Cortex-A73 +<br>4x 1.8&nbsp;GHz Cortex-A53
+|[[Adreno]] 610
+@950&nbsp;MHz
+|3 GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB<br>64&nbsp;GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|13 MP, f/2.0
+|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|rowspan="3"|[[Android 11]]
+([[MIUI]] 12.5)
+|Neptune Blue, Moonlight White, Space Black, Nebula Purple, Cosmic Purple
+|-
+
+|[[Redmi Note 8|Redmi Note 8 Pro]]
+|'''''begonia'''''
+|M1906G7E <small>(China)</small><br>M1906G7I <small>(India)</small><br>M1906G7G <small>(Global)</small>
+M1906G7T <small>(</small><small>China, carrier locked)</small>
+|6.53"
+|1080 x 2340 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|[[Mediatek]] Helio G90T
+2x 2.05&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G76 MC4
+@800&nbsp;MHz
+|6 GB <small>(Global)</small><br>8&nbsp;GB <small>(China exclusive)</small>
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|20 MP, f/2.0
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Mineral Grey / Shadow Black, Pearl White / Halo White, Dark Blue, Forest Green / Gamma Green, Coral Orange
+|-
+
+|[[Redmi Note 8|Redmi Note 8T]]
+|'''''willow'''''
+|M1908C3XG
+|{{Date table sorting|2019|11}}
+|rowspan="2"|6.3"
+|rowspan="2"|1080 x 2340 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 665
+4x 2.0&nbsp;GHz Cortex-A73 +<br>4x 1.8&nbsp;GHz Cortex-A53
+|[[Adreno]] 610
+@950&nbsp;MHz
+|rowspan="2"|3 GB<br>4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|32 GB<br>64&nbsp;GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|13 MP, f/2.0
+|rowspan="2"|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Starscape Blue, Moonlight White, Moonshadow Grey
+|-
+
+|Redmi Note 8 (2021)
+|'''''biloba'''''
+|M1908C3JGG
+|{{Date table sorting|2021|05}}
+|[[MediaTek]] Helio G85
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+|64 GB<br>128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|[[Android 13]]
+([[MIUI]] 14)
+|Neptune Blue, Moonlight White, Space Black
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi Note 9|Redmi Note 9 Pro (India)]]
+<small>''Global: Redmi Note 9S''</small>
+|rowspan="2"|'''''curtana'''''
+|M2003J6A1I
+|{{Date table sorting|2020|03}}
+| rowspan="6" |[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="4"|6.67"
+|rowspan="4"|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="7" |No
+|rowspan="4"|[[Qualcomm Snapdragon]] 720G
+2x 2.3&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|rowspan="4"|[[Adreno]] 618 
+@700&nbsp;MHz
+|rowspan="2"|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="4"|64 GB<br>128&nbsp;GB
+<small>[[Universal Flash Storage|UFS]] 2.1</small>
+|rowspan="2"|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="3"|16 MP, f/2.5
+| rowspan="6" |5020 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="6" |[[Android 10]]
+([[MIUI]] 11)
+|rowspan="4"|[[Android 12]]
+([[MIUI]] 14)
+|Aurora Blue, Glacier White, Interstellar Black
+|-
+
+|Redmi Note 9S
+<small>''India: Redmi Note 9 Pro''</small>
+|M2003J6A1G
+|{{Date table sorting|2020|04}}
+|Aurora Blue, Glacier White, Interstellar Grey
+|-
+
+|[[Redmi Note 9|Redmi Note 9 Pro]]
+|'''''joyeuse'''''
+|M2003J6B2G
+| rowspan="4" |{{Date table sorting|2020|05}}
+|rowspan="2"|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|Tropical Green, Glacier White, Interstellar Grey
+|-
+
+|Redmi Note 9 Pro Max
+|'''''excalibur'''''
+|M2003J6B1I
+|32 MP
+|Aurora Blue, Glacier White, Interstellar Black
+|-
+
+| rowspan="2" |[[Redmi Note 9]]
+<small>''China: Redmi 10X 4G''</small>
+|'''''merlin'''''
+|M2003J15SI <small>(India)</small><br>M2003J15SS <small>(Global)</small>
+| rowspan="4" |6.53"
+| rowspan="4" |1080 x 2340 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[MediaTek]] Helio G85
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+| rowspan="2" |3 GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |64 GB<br>128&nbsp;GB
+| rowspan="2" |48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |13 MP, f/2.3
+| rowspan="2" |[[Android 12]]
+([[MIUI]] 13)
+| rowspan="2" |Forest Green, Midnight Grey, Polar White
+|-
+|'''''merlinnfc'''''
+|M2003J15SG <small>(NFC)</small>
+|-
+
+|Redmi Note 9 4G
+|'''''lime'''''
+|M2010J19SC
+|{{Date table sorting|2020|11}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|[[Qualcomm Snapdragon]] 662
+4x 2.0&nbsp;GHz Cortex-A73 +<br>4x 1.8&nbsp;GHz Cortex-A53
+|[[Adreno]] 610
+@750&nbsp;MHz
+|rowspan="2"|4 GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="3"|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|8 MP, f/2.0
+|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="4"|[[Android 10]]
+([[MIUI]] 12)
+|rowspan="4"|[[Android 12]]
+([[MIUI]] 14)
+|Gray, Green, Blue, Orange
+|-
+
+|Redmi Note 9 5G
+|'''''cannon'''''
+|M2007J22C
+|rowspan="2"|{{Date table sorting|2020|12}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="3"|Yes
+|[[MediaTek]] Dimensity 800U
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC3
+@850&nbsp;MHz
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|13 MP, f/2.3
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Gray, Green, Violet
+|-
+
+|[[Xiaomi Mi 10T|Redmi Note 9 Pro 5G]]
+<small>''Global: Xiaomi Mi 10T Lite''</small><br><small>''India: Xiaomi Mi 10i''</small>
+|'''''gauguinpro'''''
+|M2007J17C
+|[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.67"
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 750G
+2x 2.2&nbsp;GHz Cortex-A77 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 619
+@950&nbsp;MHz
+|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|108 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|16 MP, f/2.5
+|4820 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Gray, Blue, Red/Mint
+|-
+
+|Redmi Note 9T
+|'''''cannong'''''
+|M2007J22G <small>(Global)</small><br>M2007J22R <small>(Japan)</small>
+A001XM <small>(</small><small>Japan, SoftBank)</small>
+|{{Date table sorting|2021|01}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.53"
+|1080 x 2340 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 800U
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC3
+@850&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>[[Universal Flash Storage|UFS]] 2.1 (64&nbsp;GB)</small><br><small>[[Universal Flash Storage|UFS]] 2.2 (128&nbsp;GB)</small>
+|48 MP, f/1.8 +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|13 MP, f/2.3
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Nightfall Black, Daybreak Purple
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi Note 10]]
+|'''''mojito'''''
+|M2101K7AI <small>(India)</small><br>M2101K7AG <small>(Global)</small>
+|rowspan="4"|{{Date table sorting|2021|03}}
+|Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.43"
+|1080 x 2400 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+| rowspan="7" |No
+|[[Qualcomm Snapdragon]] 678
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 1.7&nbsp;GHz Cortex-A55
+|[[Adreno]] 612
+@845&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="7" |64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|13 MP, f/2.5
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="4"|[[Android 11]]
+([[MIUI]] 12)
+|[[Android 12]]
+([[MIUI]] 14)
+|Shadow Black / Onyx Gray, Frost White / Pebble White, Aqua Green / Lake Green
+|-
+
+|[[Redmi Note 10|Redmi Note 10 Pro (India)]]
+|'''''sweetin'''''
+|M2101K6P
+|rowspan="2"|Super [[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="3"|6.67"
+|rowspan="3"|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|rowspan="3"|[[Qualcomm Snapdragon]] 732G
+2x 2.3&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|rowspan="3"|[[Adreno]] 618
+@825&nbsp;MHz
+| rowspan="6" |6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="3"|16 MP, f/2.5
+|rowspan="3"|5020 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 12]]
+([[MIUI]] 13)
+|rowspan="2"|Dark Night, Glacial Blue, Vintage Bronze
+|-
+
+|Redmi Note 10 Pro Max
+|'''''sweetin_pro'''''
+|M2101K6I
+|rowspan="2"|108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|-
+
+|Redmi Note 10 Pro
+|'''''sweetpro'''''
+|M2101K6G <small>(Global)</small>
+M2101K6T <small>(</small><small>Thailand)</small><br>M2101K6R <small>(Japan)</small>
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="9" |[[Android 13]]
+([[MIUI]] 14)
+|Onyx Gray, Glacier Blue, Gradient Bronze
+|-
+| rowspan="3" |[[Redmi Note 10|Redmi Note 10S]]
+|'''''secret'''''
+|M2101K7BG <small>(Global)</small><br>M2101K7BI <small>(India)</small>
+| rowspan="4" |{{Date table sorting|2021|04}}
+| rowspan="3" |Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="3" |6.53"
+| rowspan="3" |1080 x 2400 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+| rowspan="3" |[[Mediatek]] Helio G95
+2x 2.05&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="3" |[[Mali (GPU)|Mali]]-G76 MC4
+@900&nbsp;MHz
+| rowspan="3" |64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="3" |13 MP, f/2.5
+| rowspan="7" |5000 [[Ampere-hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="3" |[[Android 11]]
+([[MIUI]] 12.5)
+| rowspan="3" |Deep Sea Blue / Ocean Blue, Shadow Black / Onyx Gray, Frost White / Pebble White
+|-
+|'''''rosemary'''''
+|M2101K7BNY <small>(NFC)</small>
+|-
+|'''''maltose'''''
+|M2101K7BL <small>(Latin America)</small>
+|-
+
+| rowspan="2" |[[Redmi Note 10|Redmi Note 10 5G]]
+|'''''camellian'''''
+|M2103K19G <small>(Global)</small>
+| rowspan="2" |[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |6.5"
+| rowspan="2" |1080 x 2400 px
+<small>(Full HD+, ~405 [[Pixel density|ppi]])</small>
+| rowspan="5" |Yes
+| rowspan="2" |[[MediaTek]] Dimensity 700
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G57 MC2
+@950&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|48 MP, f/1.8 +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |8 MP, f/2.0
+| rowspan="2" |[[Android 11]]([[MIUI]] 12)
+|Chrome Silver, Graphite Gray, Nighttime Blue, Aurora Green
+|-
+|'''''camellia'''''
+|M2103K19C <small>(China)</small>
+|{{Date table sorting|2021|05}}
+|4 GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|48 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|Nebula Gray, Sunny Mountain Blue, Bamboo Stone Blue, Moon Shadow Silver
+|-
+
+|[[Redmi Note 10|Redmi Note 10 Pro (China)]]
+<small>''Global: Poco X3 GT''</small>
+|'''''chopin'''''
+|2104K10AC
+|{{Date table sorting|2021|06}}
+|[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.6"
+|1080 x 2400 px
+<small>(Full HD+, ~399 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 1100
+4x 2.6&nbsp;GHz Cortex-A78 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G77 MC9
+@850&nbsp;MHz
+|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|16 MP, f/2.5
+|[[Android 11]]
+([[MIUI]] 12.5)
+|Stargaze Black, Wave Blue, Cloud White
+|-
+
+|[[Redmi Note 10|Redmi Note 10T 5G]]
+|'''''camellia'''''
+|M2103K19I
+|{{Date table sorting|2021|07}}
+|rowspan="2"|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|rowspan="2"|6.5"
+|rowspan="2"|1080 x 2400 px
+<small>(Full HD+, ~405 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 700
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@950&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|rowspan="2"|48 MP, f/1.8 +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|8 MP, f/2.0
+|[[Android 11]]
+([[MIUI]] 12)
+|Chromium White, Graphite Black, Metallic Blue, Mint Green
+|-
+|[[Redmi Note 10|Redmi Note 10 JE]]
+|'''''iris'''''
+|XIG02
+|{{Date table sorting|2021|08}}
+|[[Qualcomm Snapdragon]] 480
+2x 2.0&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 619
+@825&nbsp;MHz
+|4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|4800 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|Chrome Silver, Graphite Gray
+|-
+
+|[[Redmi Note 9|Redmi Note 10 Lite]]
+<small>Indian Redmi Note 9 Pro with new Champagne Gold colour</small>
+|'''''curtana'''''
+|M2002F4LG
+|{{Date table sorting|2021|10}}
+|[[IPS panel|IPS LCD]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.67"
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+||No
+|[[Qualcomm Snapdragon]] 720G
+2x 2.3&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 618
+@700&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|48 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|16 MP, f/2.5
+|5020 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 10]]
+([[MIUI]] 12)
+|[[Android 12]]
+([[MIUI]] 14)
+|Aurora Blue, Glacier White, Interstellar Black, Champagne Gold
+|-
+
+|Redmi Note 10T (Japan)
+|'''''iris'''''
+|A101XM
+|{{Date table sorting|2022|04}}
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.5"
+|1080 x 2400 px
+<small>(Full HD+, ~405 [[Pixel density|ppi]])</small>
+||Yes
+|[[Qualcomm Snapdragon]] 480
+2x 2.0&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 619
+@825&nbsp;MHz
+|4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|8 MP, f/2.0
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 13)
+|[[Android 13]]
+([[MIUI]] 14)
+|Gray, Dark Blue, Aqua Blue colors
+|-
+
+!colspan="18"|
+|-
+|Redmi Note 11 5G
+<small>''Global: Poco M4 Pro 5G''</small>
+<small>''India: Redmi Note 11T 5G''</small>
+|'''''evergo'''''
+|21091116AC
+| rowspan="3" |{{Date table sorting|2021|11}}
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.6"
+|1080 x 2400 px
+<small>(Full HD+, ~399 [[Pixel density|ppi]])</small>
+| rowspan="3" |Yes
+|[[MediaTek]] Dimensity 810
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@950&nbsp;MHz
+|4 GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="3" |128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small>
+|16 MP, f/2.5
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="5" |[[Android 11]]
+([[MIUI]] 12.5)
+| rowspan="3" |[[Android 13]]
+([[HyperOS]])
+|Mysterious  Black, Milk y Way Blue, Mint Green
+|-
+
+|[[Redmi Note 11|Redmi Note 11 Pro (China)]]
+<small>''India: Xiaomi 11i''</small>
+| rowspan="2" |'''''pissarro'''''
+|21091116C
+| rowspan="2" |Super [[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[MediaTek]] Dimensity 920
+2x 2.5&nbsp;GHz Cortex-A78 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G68 MC4
+@900&nbsp;MHz
+| rowspan="2" |6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>([[Telephoto lens|telephoto]] macro)</small>
+| rowspan="2" |16 MP, f/2.5
+|5160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Mysterious Black<br>Forest Green<br>Timeless Purple<br>Milky Way Blue
+|-
+
+|[[Redmi Note 11|Redmi Note 11 Pro+ 5G]]
+<small>''India: Xiaomi 11i HyperCharge''</small>
+|21091116UG <small>(Global)</small>
+21091116UC <small>(China)</small> 
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Mysterious Black<br>Forest Green<br>Timeless Purple, YIBO DESIGN
+|-
+
+|[[Redmi 10|Redmi Note 11 4G]]
+|'''''selenes'''''
+|21121119SC
+|rowspan="2"|{{Date table sorting|2021|12}}
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.5"
+|1080 x 2400 px
+<small>(Full HD+, ~405 [[Pixel density|ppi]])</small>
+||No
+|[[MediaTek]] Helio G88
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro) </small>
+|8 MP, f/2.0
+| rowspan="14" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 13]]
+([[MIUI]] 14)
+|Mysterious Black Realm, Time Monologue, Dream Clear Sk
+|-
+
+|Redmi Note 11T 5G
+<small>''China: Redmi Note 11 5G''</small>
+<small>''Global: Poco M4 Pro 5G''</small>
+|'''''evergo'''''
+|21091116AI
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.6"
+|1080 x 2400 px
+<small>(Full HD+, ~399 [[Pixel density|ppi]])</small>
+||Yes
+|[[MediaTek]] Dimensity 810
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@950&nbsp;MHz
+|4 GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="8" |64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small>
+|16 MP, f/2.5
+| rowspan="10" |[[Android 13]]
+([[HyperOS]])
+|Mysterious Black<br>Milky Way Blue<br>Mint Green
+|-
+
+| rowspan="2" |[[Redmi Note 11]]
+|'''''spes'''''
+|2201117TI <small>(India)</small><br>2201117TL <small>(Latin America)</small><br>2201117TG <small>(Global)</small>
+| rowspan="7" |{{Date table sorting|2022|02}}
+| rowspan="4" |[[AMOLED]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="4" |6.43"
+| rowspan="4" |1080 x 2400 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+| rowspan="6" |No
+|rowspan="2"|[[Qualcomm Snapdragon]] 680
+4x 2.4&nbsp;GHz Cortex-A73 +<br>4x 1.9&nbsp;GHz Cortex-A55
+|rowspan="2"|[[Adreno]] 610
+|rowspan="2"|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|13 MP, f/2.4
+| rowspan="9" |[[Android 11]]
+([[MIUI]] 13)
+| rowspan="2" |Graphite Gray, Pearl White, Star Blue
+|-
+|'''''spesn'''''
+|2201117TY <small>(NFC)</small>
+|-
+
+| rowspan="2" |[[Redmi Note 11S]]
+|'''''fleur'''''
+|2201117SY
+| rowspan="4" |[[Mediatek]] Helio G96
+2x 2.05&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="4" |[[Mali (GPU)|Mali]]-G57 MC2
+| rowspan="4" |6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="4" |108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="7" |16 MP, f/2.5
+| rowspan="2" |Graphite Gray, Pearl White, Twilight Blue
+|-
+|'''''miel'''''
+|2201117SG <small>(Global)</small>
+2201117SI <small>(India)</small>
+
+2201117SL <small>(Latin America)</small>
+|-
+
+| rowspan="2" |[[Redmi Note 11 Pro]]
+|'''''viva'''''
+|2201116TG <small>(Global)</small>
+| rowspan="5" |Super [[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="5" |6.67"
+| rowspan="5" |1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="2" |Graphite Gray, Polar White, Star Blue
+|-
+|'''''vida'''''
+|2201116TI <small>(India)</small>
+|-
+
+|[[Redmi Note 11|Redmi Note 11 Pro 5G]]
+<small>''Poco X4 Pro 5G''</small>
+
+<small>''India: Redmi Note 11 Pro+ 5G''</small>
+|'''''veux'''''
+|2201116SG
+|rowspan="8"|Yes
+|rowspan="3"|[[Qualcomm Snapdragon]] 695
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 1.7&nbsp;GHz Cortex-A55
+|rowspan="3"|[[Adreno]] 619
+@950&nbsp;MHz
+|rowspan="2"|4 GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="3"|108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|Graphite Gray, Polar White, Atlantic Blue
+|-
+
+|[[Redmi Note 11|Redmi Note 11 Pro+ 5G]] (India)
+<small>''Global: Redmi Note 11 Pro 5G, Poco X4 Pro 5G''</small>
+|'''''peux'''''
+|2201116SI
+|rowspan="3"|{{Date table sorting|2022|03}}
+|64 GB<br>128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|Mirage Blue, Phantom White, Stealth Black
+|-
+
+|[[Redmi Note 11|Redmi Note 11E Pro]]
+|'''''veux'''''
+|2201116SC
+|rowspan="3"|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|Graphite Gray, Polar White, Atlantic Blue
+|-
+
+|[[Redmi 10 5G|Redmi Note 11E]]
+<small>''Global: Redmi 10 5G''</small>
+|'''''light'''''
+|22041219C
+|rowspan="3"|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.58"
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 700
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|rowspan="3"|[[Mali (GPU)|Mali]]-G57 MC2
+@950&nbsp;MHz
+|128 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|5 MP
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 14]]
+([[HyperOS]])
+|Gray, Silver, Atlantic Blue
+|-
+
+|Redmi Note 11S 5G
+|'''''opal'''''
+|22031116BG
+|{{Date table sorting|2022|04}}
+|6.6"
+|1080 x 2400 px
+<small>(Full HD+, ~399 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 810
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small>
+2 MP, f/2.4 <small>(macro)</small>
+|13 MP, f/2.4
+|[[Android 11]]
+([[MIUI]] 13)
+|[[Android 13]]
+([[HyperOS]])
+|Midnight Black, Twilight Blue, Star Blue
+|-
+
+|[[Redmi Note 10|Redmi Note 11SE]]
+<small>''Global: Poco M3 Pro''</small>
+|'''''camellia'''''
+|M2103K19C
+|rowspan="3"|{{Date table sorting|2022|05}}
+|6.5"
+|1080 x 2400 px
+<small>(Full HD+, ~405 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 700
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|4 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|48 MP, f/1.8 +
+2 MP, f/2.4 <small>(depth)</small>
+|8 MP, f/2.0
+|[[Android 11]]
+([[MIUI]] 12)
+|[[Android 13]]
+([[MIUI]] 14)
+|Shadow Black, Space Blue
+|-
+
+|Redmi Note 11T Pro
+<small>''Global: Poco X4 GT''</small><br><small>''India: Redmi K50i''</small>
+|'''''xaga'''''
+|22041216C
+|rowspan="2"|[[IPS panel|IPS LCD]], 144 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="2"|6.6"
+|rowspan="2"|1080 x 2460 px
+<small>(Full HD+, ~407 [[Pixel density|ppi]])</small>
+|rowspan="2"|[[MediaTek]] Dimensity 8100
+4x 2.85&nbsp;GHz Cortex-A78 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|rowspan="2"|[[Mali (GPU)|Mali]]-G610 MC6
+|6 GB<br>8&nbsp;GB
+12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|rowspan="2"|128 GB<br>256&nbsp;GB
+512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|rowspan="2"|64 MP +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|rowspan="2"|16 MP
+|5080 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android 12]]
+([[MIUI]] 13)
+| rowspan="2" |[[Android 14]]
+([[HyperOS]] 2)
+|Atomic Silver, Time Blue, Midnight Black
+|-
+
+|Redmi Note 11T Pro+
+|'''''xagapro'''''
+|22041216UC
+|8 GB
+<small>([[LPDDR|LPDDR5]])</small>
+|4400 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Atomic Silver, Time Blue, Midnight Black, Astro Boy Limited Edition
+|-
+
+|[[Redmi Note 10|Redmi Note 11 SE (India)]]
+|'''''secret'''''
+|22087RA4DI
+|{{Date table sorting|2022|08}}
+|Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.43"
+|1080 x 2400 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+||No
+|[[Mediatek]] Helio G95
+2x 2.05&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G76 MC4
+@900&nbsp;MHz
+|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64 GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|13 MP, f/2.5
+|rowspan="2"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|[[Android 13]]
+([[MIUI]] 14)
+|Thunder Purple, Cosmic White, Shadow Black, Bifrost Blue
+|-
+
+|[[Redmi 10 5G|Redmi Note 11R]]
+<small>''Global: Poco M4 5G''</small>
+|'''''lightcm'''''
+|22095RA98C
+|{{Date table sorting|2022|09}}
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+|6.58"
+|1080 x 2408 px
+<small>(Full HD+, ~401 [[Pixel density|ppi]])</small>
+||Yes
+|[[MediaTek]] Dimensity 700
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@900&nbsp;MHz
+|4 GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|13 MP, f/2.2 +
+2 MP, f/2.4 <small>(depth)</small>
+|5 MP, f/2.2
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 14]]
+([[HyperOS]])
+|Black, Blue, Gray
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi Note 12|Redmi Note 12 5G (China)]]
+|'''''sunstone'''''
+|22101317C
+|rowspan="4"|{{Date table sorting|2022|11}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|rowspan="10"|6.67"
+|rowspan="10"|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|rowspan="6"|Yes
+|[[Qualcomm Snapdragon]] 4 Gen 1
+2x 2.0&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 619
+|4 GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|48 MP +
+2 MP, f/2.4 <small>(depth)</small>
+|8 MP, f/2.0
+|rowspan="3"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="4"|[[Android 12]]
+([[MIUI]] 13)
+| rowspan="6" |[[Android 14]]
+([[HyperOS]] 2)
+|Midnight Black, Mirror White, Time Blue
+|-
+
+|[[Redmi Note 12 Pro|Redmi Note 12 Pro 5G]]
+|'''''ruby'''''
+|22101316C <small>(China)</small>
+22101316G <small>(Global)</small>
+
+22101316I <small>(India)</small>
+|rowspan="4"|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="3"|[[MediaTek]] Dimensity 1080
+2x 2.6&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 2.0&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|rowspan="3"|[[Mali (GPU)|Mali]]-G68 MC4
+@900&nbsp;MHz
+|6 GB<br>8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|50 MP, f/1.9 +
+8 MP, f/1.9 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|rowspan="4"|16 MP
+|Black, Blue, White, Violet
+|-
+
+|[[Redmi Note 12 Pro+]]
+|'''''rubyplus'''''
+|22101316UCP <small>(</small><small>China)</small>
+2101316UG <small>(Global)</small>
+22101316UP <small>(</small><small>India)</small>
+|8 GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|256 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|rowspan="2"|200 MP, f/1.7 +
+8 MP, f/1.9 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|Black, Blue, White, Trend edition, YIBO EDITION
+|-
+
+|[[Redmi Note 12|Redmi Note 12 Discovery]]
+|'''''rubypro'''''
+|22101316UC
+|8 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|4300 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Black
+|-
+|[[Redmi Note 12|Redmi Note 12 Pro Speed]]
+<small>''Global: Poco X5 Pro''</small>
+|'''''redwood'''''
+|22101320C
+|{{Date table sorting|2022|12}}
+|[[Qualcomm Snapdragon]] 778G
+1x 2.4&nbsp;GHz Cortex-A78 + 3x 2.2&nbsp;GHz Cortex-A78 +<br>4x 1.9&nbsp;GHz Cortex-A55
+|[[Adreno]] 642L
+|6 GB<br>8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.9 +
+8 MP, f/1.9 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="9" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] 14)
+|Midnight Black, Time Blue, Shimmer Green
+|-
+|[[Redmi Note 12|Redmi Note 12 5G]]
+|'''''sunstone'''''
+|22111317G <small>(Global)</small>
+22111317I <small>(India)</small>
+|{{Date table sorting|2023|01}}
+|rowspan="3"|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|[[Qualcomm Snapdragon]] 4 Gen 1
+2x 2.0&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 619
+@950&nbsp;MHz
+|4 GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|48 MP +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|rowspan="3"|13 MP, f/2.5
+|[[Android 12]]
+([[MIUI]] 13)
+|Matte Black, Mystique Blue, Frosted Green
+|-
+| rowspan="2" |[[Redmi Note 12]]
+|'''''tapas'''''
+|23021RAAEG <small>(Global)</small>
+23028RA60L <small>(Latin America)</small>
+|rowspan="3"|{{Date table sorting|2023|03}}
+|rowspan="2"|No
+|rowspan="2"|[[Qualcomm Snapdragon]] 685
+4x 2.8&nbsp;GHz Cortex-A73 +<br>4x 1.9&nbsp;GHz Cortex-A55
+|rowspan="2"|[[Adreno]] 610
+|rowspan="2"|4 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|64 GB
+128&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|rowspan="2"|50 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|rowspan="3"|[[Android 13]]
+([[MIUI]] 14)
+| rowspan="2" |[[Android 15]]
+([[HyperOS]] 2.2)
+| rowspan="2" |Onyx Gray, Ice Blue, Mint Green, Sunrise Gold
+|-
+|'''''topaz'''''
+|23021RAA2Y <small>(NFC)</small>
+|-
+|Redmi Note 12 Turbo
+<small>''Global: Poco F5''</small>
+|'''''marble'''''
+|23049RAD8C
+|rowspan="2"|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+||Yes
+|[[Qualcomm Snapdragon]] 7+ Gen 2
+1x 2.91&nbsp;GHz Cortex-X2 +<br>3x 2.49&nbsp;GHz Cortex-A710 +<br>4x 1.8&nbsp;GHz Cortex-A510
+|[[Adreno]] 725
+|8 GB
+12&nbsp;GB
+16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5]])</small>
+|256 GB<br>512&nbsp;GB
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|16 MP, f/2.5
+|[[Android 15]]
+([[HyperOS]]3)
+|Star Sea Blue, Carbon Fiber Black, Ice Feather White, Harry Potter Edition
+|-
+|Redmi Note 12 Pro
+|'''''sweet_k6a'''''
+|2209116AG
+| rowspan="4" |{{Date table sorting|2023|04}}
+| rowspan="3" |No
+|[[Qualcomm Snapdragon]] 732G
+2x 2.3&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 618
+@825&nbsp;MHz
+| rowspan="3" |6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="3" |128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="3" |16 MP, f/2.4
+|[[Android 11]]
+([[MIUI]] 13)
+|[[Android 13]]
+([[HyperOS]])
+|Star Blue, Graphite Gray, Polar White, Ice Blue
+|-
+| rowspan="2" |Redmi Note 12S
+|'''''ocean'''''
+|2303CRA44A <small>(Global)</small>
+2303ERA42L <small>(Latin America)</small>
+| rowspan="2" |[[AMOLED]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |6.43"
+| rowspan="2" |1080 x 2400 px
+<small>(Full HD+, ~409 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[Mediatek]] Helio G96
+2x 2.05&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Mali (GPU)|Mali]]-G57 MC2
+| rowspan="2" |108 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |[[Android 13]]
+([[MIUI]] 14)
+| rowspan="2" |[[Android 15]]
+([[HyperOS]] 2.2)
+| rowspan="2" |Onyx Black, Ice Blue, Pearl Green
+|-
+|'''''sea'''''
+|23030RC7Y <small>(NFC)</small>
+|-
+|Redmi Note 12R Pro
+|'''''sunstone'''''
+|22101317C
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.67"
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|rowspan="3"|Yes
+|[[Qualcomm Snapdragon]] 4 Gen 1
+2x 2.0&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 619
+@950&nbsp;MHz
+|12 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|256 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|48 MP +
+2 MP, f/2.4 <small>(depth)</small>
+|8 MP, f/2.0
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 14]]
+([[HyperOS]] 2)
+|Morning Light Gold, Midnight Black, Mirror White
+|-
+|Redmi Note 12T Pro
+|'''''pearl'''''
+|23054RA19C
+|rowspan="2"|{{Date table sorting|2023|06}}
+|[[IPS panel|IPS LCD]], 144 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.6"
+|1080 x 2460 px
+<small>(Full HD+, ~407 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 8200 Ultra
+1x 3.1&nbsp;GHz Cortex-A78 + 3x 3&nbsp;GHz Cortex-A78 +<br>4x 2&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G610 MC6
+|8 GB
+12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|256 GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|16 MP
+|5080 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android 13]]
+([[MIUI]] 14)
+| rowspan="2" |[[Android 15]]
+([[HyperOS]] 2.2)
+|Clear Sea Blue, Ice Fog White, Carbon Fiber Black
+|-
+|[[Redmi 12|Redmi Note 12R]]
+<small>''Also: Redmi 12 5G, Redmi 12R''</small>
+|'''''sky'''''
+|23076RA4BC
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.79"
+|1080 x 2460 px
+<small>(Full HD+, ~396 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 4 Gen 2
+2x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 2&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 613
+|4 GB
+6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(macro)</small>
+|5 MP, f/2.2
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Time Blue, Sky Fantasy
+|-
+!colspan="18"|
+|-
+|[[Redmi Note 13|Redmi Note 13 5G (China)]]
+|'''''gold'''''
+|2312DRAABC 
+|rowspan="3"|{{Date table sorting|2023|09}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="9" |6.67"
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="6" |Yes
+|[[MediaTek]] Dimensity 6080
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+|6 GB<br>8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.75 +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="9" |16 MP, f/2.45
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="9" |[[Android 13]]
+([[MIUI]] 14)
+|[[Android 15]]
+([[HyperOS]] 3)
+|Star Sand White, Midnight Black, Time Blue
+|-
+|Redmi Note 13 Pro 5G
+|'''''garnet'''''
+|2312CRAD3C <small>(China)</small>
+2312DRA50C <small>(China)</small>
+
+2312DRA50G <small>(Global)</small>
+
+2312DRA50I <small>(India)</small>
+|rowspan="2"|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|rowspan="2"|1220 x 2712 px
+<small>(Full HD+, ~446 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 7s Gen 2
+4x 2.4&nbsp;GHz Cortex-A78 +<br>4x 1.95&nbsp;GHz Cortex-A55
+|[[Adreno]] 710
+|rowspan="2"|8 GB
+12&nbsp;GB<br>16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5]])</small>
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|rowspan="2"|200 MP, f/1.65 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|5100 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 16]]
+([[HyperOS]] 3.1)
+|Midnight Black, Time Blue / Fusion Teal, Aurora / Coral Purple / Light Dream Space, Arctic / Star Sand White
+|-
+|Redmi Note 13 Pro+
+|'''''zircon'''''
+|23090RA98C <small>(China)</small>
+23090RA98G <small>(Global)</small>
+
+23090RA98I <small>(India)</small>
+|[[MediaTek]] Dimensity 7200 Ultra
+2x 2.8&nbsp;GHz Cortex-A715 +<br>6x 2&nbsp;GHz Cortex-A510
+|[[Mali (GPU)|Mali]]-G610 MC4
+|256 GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+| rowspan="8" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Fushion / Midnight Black, Moonlight / Fushion / Mirror White, Fushion Purple / Light Dream Space, Aurora Purple, Aape Edition
+|-
+|Redmi Note 13R Pro
+<small>''India: Poco X6 Neo''</small>
+|rowspan="2"|'''''gold'''''
+|2311FRAFDC
+|{{Date table sorting|2023|11}}
+| rowspan="3" |[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="6" |1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="3" |[[MediaTek]] Dimensity 6080
+2x 2.4&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="3" |[[Mali (GPU)|Mali]]-G57 MC2
+|12 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|256 GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.75 +
+2 MP, f/2.4 <small>(depth)</small>
+| rowspan="3" |[[Android 15]]
+([[HyperOS]] 3)
+|Morning Light Gold, Midnight Black, Time Blue
+|-
+| rowspan="2" |Redmi Note 13 5G
+|2312DRAABI <small>(India)</small>
+| rowspan="5" |{{Date table sorting|2024|01}}
+| rowspan="2" |6 GB<br>8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="4" |128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="4" |108 MP, f/1.75 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|Stealth Black, Prism Gold, Arctic White, Chromatic Purple
+|-
+|'''''iron'''''
+|2312DRAABG <small>(Global)</small>
+|Graphite Black, Arctic White, Ocean Teal
+|-
+|Redmi Note 13
+|'''''sapphire'''''
+|23129RAA4G
+23129RA5FL <small>(Latin America)</small>
+| rowspan="2" |[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="3" |No
+| rowspan="2" |[[Qualcomm Snapdragon]] 685
+4x 2.8&nbsp;GHz Cortex-A73 +<br>4x 1.9&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Adreno]] 610
+| rowspan="2" |6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |[[Android 15]]
+([[HyperOS]] 2.2)
+| rowspan="2" |Midnight Black, Mint Green, Ice Blue, Ocean Sunset
+|-
+|Redmi Note 13 NFC
+|'''''sapphiren'''''
+|23124RA7EO
+|-
+|Redmi Note 13 Pro
+|'''''emerald'''''
+|23117RA68G
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[MediaTek]] Helio G99 Ultra
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@1&nbsp;GHz
+|8 GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|256 GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|200 MP, f/1.65 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |[[Android 16]]
+([[HyperOS]] 3.1)
+|Midnight Black, Forest Green, Lavander Purple
+|-
+|Redmi Note 13R
+|'''''breeze'''''
+|2406ERN9CC
+|{{Date table sorting|2024|05}}
+|[[IPS panel|IPS LCD]], 90 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+|6.79"
+|1080 x 2460 px
+<small>(Full HD+, ~396 [[Pixel density|ppi]])</small>
+|Yes
+|[[Qualcomm Snapdragon]] 4 Gen 2
+2x 2.2&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 2&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 613
+|6 GB<br>8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+2 MP, f/2.4 <small>(macro)</small>
+|8 MP
+|[[Android 14]]
+([[HyperOS]])
+|
+|-
+! colspan="18" |
+|-
+|Redmi Note 14 5G (China)
+|'''''beryl'''''
+|24094RAD4C
+| rowspan="3" |{{Date table sorting|2024|09}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="10" |6.67"
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+| rowspan="4" |Yes
+|[[MediaTek]] Dimensity 7025 Ultra
+2x 2.5&nbsp;GHz Cortex-A78 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|IMG BXM-8-256
+|6&nbsp;GB<br>8&nbsp;GB
+12&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.5 + 2 MP, f/2.4 <small>(macro)</small>
+|16 MP
+|5110 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="10" |Android 14
+(HyperOS)
+| rowspan="10" |[[Android 16]]
+([[HyperOS]] 3.1)
+|Midnight Black, Starry White, Phantom Blue
+|-
+|Redmi Note 14 Pro 5G (China and India)
+<small>''Poco X7''</small>
+|'''''malachite'''''
+|24090RA29C <small>(China)</small>
+24090RA29I <small>(India)</small>
+| rowspan="2" |[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus 2</small>
+| rowspan="2" |1220 x 2712 px
+<small>(Full HD+, ~446 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 7300 Ultra
+4x 2.5&nbsp;GHz Cortex-A78 +<br>4x 2&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G615 MC2
+|8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.5 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="5" |20 MP, f/2.2
+|5500 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]] [[Research in lithium-ion batteries|Si/C]])</small>
+|Midnight / Titan  Black, Mirror Porcelain White, Phantom / Ivy Green, Twilight / Phantom Purple, Good Luck Red
+|-
+|Redmi Note 14 Pro+ (China and India)
+|'''''amethyst'''''
+|24115RA8EC <small>(China)</small>
+24115RA8EI <small>(India)</small>
+|[[Qualcomm Snapdragon]] 7s Gen 3
+1x 2.5&nbsp;GHz Cortex-A720 +
+
+3x 2.4&nbsp;GHz Cortex-A720 +<br>4x 1.8&nbsp;GHz Cortex-A520
+|[[Adreno]] 710
+@940&nbsp;MHz
+|8&nbsp;GB<br>12&nbsp;GB
+18&nbsp;GB
+<small>([[LPDDR|LPDDR4X / LPDDR5]])</small>
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2 / UFS 3.1)</small>
+|50 MP, f/1.5 +
+50 MP, f/2.0 <small>([[Telephoto lens|telephoto]])</small> +
+8 MP, f/2.2 <small>(ultrawide)</small>
+|6200 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]] [[Research in lithium-ion batteries|Si/C]])</small>
+|Midnight / Titan  Black, Mirror Porcelain White, Star Sand Green, Phantom Purple, Spectre Blue
+|-
+|Redmi Note 14 5G (India) 
+|'''''beryl'''''
+|24094RAD4I
+|{{Date table sorting|2024|12}}
+| rowspan="3" |[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="4" |1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 7025 Ultra
+2x 2.5&nbsp;GHz Cortex-A78 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|IMG BXM-8-256
+| rowspan="2" |6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.5 + 8 MP, f/2.2 <small>(ultrawide)</small> + 2 MP, f/2.4 <small>(macro)</small>
+|5110 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Titan Black, Mystique White, Phantom Purple, Ivy Green
+|-
+|Redmi Note 14
+|'''''tanzanite'''''
+|24117RN76G <small>(Global)</small>
+24117RN76E <small>(Global)</small>
+24117RN76O <small>(NFC)</small>
+24117RN76L <small>(Latin America)</small>
+| rowspan="5" |{{Date table sorting|2025|01}}
+|No
+|[[MediaTek]] Helio G99 Ultra
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@1&nbsp;GHz
+|108 MP, f/1.7 + 2 MP, f/2.4 <small>(macro)</small> + 2 MP, f/2.4 <small>(depth)</small>
+|5500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Lavender Purple, Coral Green
+|-
+|Redmi Note 14 5G
+|'''''beryl/citrine'''''
+|24094RAD4G
+|Yes
+|[[MediaTek]] Dimensity 7025 Ultra
+2x 2.5&nbsp;GHz Cortex-A78 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|IMG BXM-8-256
+|6 GB<br>8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB<br>256&nbsp;GB
+512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.7 + 8 MP, f/2.2 <small>(ultrawide)</small> + 2 MP, f/2.4 <small>(macro)</small>
+|5110 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Lavender Purple, Coral Green
+|-
+|Redmi Note 14 Pro
+|'''''obsidian'''''
+|24116RACCG
+|
+|No
+|[[MediaTek]] Helio G100 Ultra
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@1&nbsp;GHz
+| rowspan="4" |8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="4" |200 MP, f/1.65 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|32 MP, f/2.2
+|5500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Aurora Purple, Ocean Blue
+|-
+|Redmi Note 14 Pro 5G
+|'''''malachite'''''
+|24090RA29G
+| rowspan="2" |[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus 2</small>
+| rowspan="2" |1220 x 2712 px
+<small>(Full HD+, ~446 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[MediaTek]] Dimensity 7300 Ultra
+4x 2.5&nbsp;GHz Cortex-A78 +<br>4x 2&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G615 MC2
+| rowspan="2" |256&nbsp;GB
+512&nbsp;GB<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |20 MP, f/2.2
+| rowspan="2" |5110 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Lavender Purple, Coral Green 
+|-
+|Redmi Note 14 Pro+
+|'''''amethyst'''''
+|24115RA8EG
+|[[Qualcomm Snapdragon]] 7s Gen 3
+1x 2.5&nbsp;GHz Cortex-A720 +
+
+3x 2.4&nbsp;GHz Cortex-A720 +<br>4x 1.8&nbsp;GHz Cortex-A520
+|[[Adreno]] 710
+@940&nbsp;MHz
+|Midnight Black, Lavender Purple, Frost Blue, Sand Gold
+|-
+|Redmi Note 14S
+|'''''emerald_r'''''
+|2502FRA65G
+|{{Date table sorting|2025|03}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|No
+|[[MediaTek]] Helio G99 Ultra
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@1&nbsp;GHz
+|128&nbsp;GB<br>256&nbsp;GB
+512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|16 MP, f/2.45
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Aurora Purple, Ocean Blue
+|-
+! colspan="18" |
+|-
+|Redmi Note 15 5G (China)
+|
+|
+| rowspan="3" |{{Date table sorting|2025|08}}
+| rowspan="3" |[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Xiaomi Dragon Crystal Glass</small>
+|6.77"
+|1080 x 2392 px
+<small>(Full HD+, ~388 [[Pixel density|ppi]])</small>
+| rowspan="3" |Yes
+|[[Qualcomm Snapdragon]]6 Gen 3
+4x 2.4&nbsp;GHz Cortex-A78 +
+
+4x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]]
+710
+|6&nbsp;GB
+8&nbsp;GB
+
+12&nbsp;GB <small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 + 2 MP <small>(depth)</small>
+|8 MP
+|5800 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]] [[Research in lithium-ion batteries|Si/C]])</small>
+| rowspan="9" |Android 15
+(HyperOS 2.2)
+| rowspan="9" |[[Android 16]]
+([[HyperOS]] 3.1)
+|Midnight Black, Star White,  Sky Blue
+|-
+|Redmi Note 15 Pro 5G (China)
+|
+|
+| rowspan="2" |6.83"
+| rowspan="2" |1220 x 2772 px
+<small>(Full HD+, ~443 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 7400 Ultra
+4x 2.6&nbsp;GHz Cortex-A78 +
+
+4x 2&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G615 MC2
+|8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|256&nbsp;GB
+512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.5 +
+8 MP, f/2.2 <small>(ultrawide)</small> + 2 MP, f/2.4 <small>(macro)</small>
+|20 MP, f/2.2
+| rowspan="2" |7000 [[Ampere hour|mAh]]
+<small>([[Lithium-ion battery|Li-Ion]] [[Research in lithium-ion batteries|Si/C]])</small>
+| rowspan="2" |Black, White,  Purple, Blue
+|-
+|Redmi Note 15 Pro+ (China)
+|
+|
+|[[Qualcomm Snapdragon]] 7s Gen 4
+1x 2.7&nbsp;GHz Cortex-A720 +
+
+3x 2.4&nbsp;GHz Cortex-A720 +
+
+4x 1.8&nbsp;GHz Cortex-A520
+|[[Adreno]] 810
+|12&nbsp;GB
+16&nbsp;GB <small>([[LPDDR|LPDDR4X]])</small>
+|256&nbsp;GB
+512&nbsp;GB
+
+1&nbsp;TB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.6 +
+50 MP, f/2.2 <small>([[Telephoto lens|telephoto]])</small> + 8 MP, f/2.2 <small>(ultrawide)</small>
+|32 MP
+|-
+|Redmi Note 15
+|
+|
+| rowspan="5" |{{Date table sorting|2025|12}}
+| rowspan="2" |[[AMOLED]], 120 [[Hertz|Hz]]
+| rowspan="3" |6.77"
+| rowspan="3" |1080 x 2392 px
+<small>(Full HD+, ~388 [[Pixel density|ppi]])</small>
+|No
+|[[MediaTek]] Helio G100 Ultra
+2x 2.2&nbsp;GHz Cortex-A76 +
+
+6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@1&nbsp;GHz
+|6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB
+256&nbsp;GB
+
+512&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|108 MP, f/1.7 + 2 MP, f/2.4 <small>(macro)</small> + 2 MP, f/2.4 <small>(depth)</small>
+| rowspan="2" |20 MP, f/2.2
+|6000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Lavender Purple, Coral Green
+|-
+|Redmi Note 15 5G
+|
+|
+|Yes
+|[[Qualcomm Snapdragon]]6 Gen 3
+4x 2.4&nbsp;GHz Cortex-A78 +
+
+4x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]]
+710
+|6 GB
+8&nbsp;GB
+
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|108 MP, f/1.7 + 8 MP, f/2.2 <small>(ultrawide)</small> + 2 MP, f/2.4 <small>(macro)</small>
+|5520 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Lavender Purple, Coral Green
+|-
+|Redmi Note 15 Pro
+|
+|
+| rowspan="3" |[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus 2</small>
+|No
+|[[MediaTek]] Helio G200 Ultra
+2x 2.2&nbsp;GHz Cortex-A76 +
+
+6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+@1.1&nbsp;GHz
+| rowspan="3" |8&nbsp;GB
+12&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|256&nbsp;GB
+512&nbsp;GB<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="3" |200 MP, f/1.7 +
+8 MP, f/2.2 <small>(ultrawide)</small> + 2 MP, f/2.4 <small>(macro)</small>
+|32 MP, f/2.2
+|6500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Aurora Purple, Ocean Blue
+|-
+|Redmi Note 15 Pro 5G
+|
+|
+| rowspan="2" |6.83"
+| rowspan="2" |1220 x 2772 px
+<small>(Full HD+, ~443 [[Pixel density|ppi]])</small>
+| rowspan="3" |Yes
+|[[MediaTek]] Dimensity 7400 Ultra
+4x 2.6&nbsp;GHz Cortex-A78 +
+
+4x 2&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G615 MC2
+|128&nbsp;GB
+256&nbsp;GB
+
+512&nbsp;GB<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|20 MP, f/2.2
+|6580 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Lavender Purple, Coral Green
+|-
+|Redmi Note 15 Pro+
+|
+|
+|[[Qualcomm Snapdragon]] 7s Gen 4
+1x 2.7&nbsp;GHz Cortex-A720 +
+
+3x 2.4&nbsp;GHz Cortex-A720 +
+
+4x 1.8&nbsp;GHz Cortex-A520
+|[[Adreno]] 810
+|256&nbsp;GB
+512&nbsp;GB<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|32 MP, f/2.2
+|6500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Lavender Purple, Frost Blue, Sand Gold
+|-
+|Redmi Note 15 Special
+|
+|
+|{{Date table sorting|2026|04}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+|6.77"
+|1080 x 2392 px
+<small>(Full HD+, ~388 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]]6 Gen 3
+4x 2.4&nbsp;GHz Cortex-A78 +
+
+4x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]]
+710
+|6&nbsp;GB
+8&nbsp;GB
+
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+256&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8
+|20 MP, f/2.2
+|5800 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Midnight Black, Aurora Purple, Ocean Blue
+|}
+
+=== Redmi Turbo Series ===
+{{sticky header}}
+{{mw-datatable}}
+{| class="wikitable sortable mw-datatable mw-collapsible sticky-header-multi"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Model number
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[RAM]]
+! rowspan="2" |Internal storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+! rowspan="2" |Colours
+|-
+!Rear
+!Front
+!Initial
+!Current
+|-
+|Redmi Turbo 3
+<small>''Global: POCO F6''</small>
+|'''''peridot'''''
+|24069RA21C
+|{{Date table sorting|2024|04}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|6.67"
+|1220 x 2712 px
+<small>(~446 [[Pixel density|ppi]])</small>
+|Yes
+|[[Qualcomm Snapdragon]] 8s Gen 3
+1x 3.0&nbsp;GHz Cortex-X4 +<br>4x 2.8&nbsp;GHz Cortex-A720 +<br>3x 2.0&nbsp;GHz Cortex-A520
+|[[Adreno]] 735
+@1.1&nbsp;GHz
+|12 GB<br>16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256 GB<br>512&nbsp;GB<br>1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.6 +
+8 MP, f/2.2 <small>(ultrawide)</small>
+|20 MP, f/2.2
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 14]]
+([[Xiaomi HyperOS|HyperOS]])
+|[[Android 16]]
+([[Xiaomi HyperOS|HyperOS]] 3.1)
+|Ice Titanium, Green Blade, Smoky Quartz, Harry Potter Edition
+|-
+! colspan="18" |
+|-
+|Redmi Turbo 4
+<small>''Global: POCO X7 Pro''</small>
+|'''''rodin'''''
+|24129RT7CC
+|{{Date table sorting|2025|01}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 7i</small>
+|6.67"
+|1220 x 2712 px
+<small>(~446 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[MediaTek]] Dimensity 8400 Ultra
+1x 3.25&nbsp;GHz Cortex-A725 +<br>3x 3.0&nbsp;GHz Cortex-A725 +<br>4x 2.1&nbsp;GHz Cortex-A725
+|Mali-G720 MC7
+| rowspan="2" |12 GB<br>16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+|256 GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+| rowspan="2" |50 MP, f/1.5 +
+8 MP, f/2.2 <small>(ultrawide)</small>
+| rowspan="2" |20 MP, f/2.2
+|6550 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+| rowspan="2" |[[Android 15]]
+([[Xiaomi HyperOS|HyperOS]] 2)
+| rowspan="2" |[[Android 16]]
+([[HyperOS]] 3.1)
+|Shadow Black, Shallow Sea Green, Auspicious Cloud White
+|-
+|Redmi Turbo 4 Pro
+<small>''Global: POCO F7''</small>
+|'''''onyx'''''
+|25053RT47C
+|{{Date table sorting|2025|04}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+|6.83"
+|1280 x 2772 px
+<small>(~447 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8s Gen 4
+1x 3.21&nbsp;GHz Cortex-X4 +<br>3x 3.0&nbsp;GHz Cortex-A720 +<br>2x 2.8&nbsp;GHz Cortex-A720 +<br>2x 2.0&nbsp;GHz Cortex-A720
+|Adreno 825
+|256 GB<br>512&nbsp;GB<br>1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|7550 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+|Black, Green, White, Harry Potter Edition
+|-
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Model number
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[RAM]]
+! rowspan="2" |Internal storage
+!Rear
+!Front
+! rowspan="2" |[[Electric battery|Battery]]
+!Initial
+!Current
+! rowspan="2" |Colours
+|-
+! colspan="2" |[[Camera]]
+! colspan="2" |[[Operating system]]
+|}
+
+=== Redmi K Series ===
+{{sticky header}}
+{{mw-datatable}}
+{|class="wikitable sortable mw-datatable mw-collapsible sticky-header-multi"
+!rowspan="2"|Model
+!rowspan="2"|Codename
+!rowspan="2"|Model number
+!rowspan="2"|Release date <!-- do not confuse announced date and release date -->
+!rowspan="2"|Display type
+!rowspan="2"|Display size
+!rowspan="2"|[[Display resolution]]
+!rowspan="2"|[[5G]] support
+!rowspan="2"|[[System on a chip|SoC]]
+!rowspan="2"|[[Graphics processing unit|GPU]]
+!rowspan="2"|[[RAM]]
+!rowspan="2"|Internal storage
+!colspan="2"|[[Camera]]
+!rowspan="2"|[[Electric battery|Battery]]
+!colspan="2"|[[Operating system]]
+!rowspan="2"|Colours
+|-
+!Rear
+!Front
+!Initial
+!Current
+|-
+
+|[[Redmi K20 Pro|Redmi K20]]<ref name="gsmA K20">{{Cite web|url=https://www.gsmarena.com/redmi_k20_pro_arrives_with_snapdragon_855_and_48_mp_camera-news-37250.php|title=Redmi K20 Pro arrives with Snapdragon 855 and 48 MP camera|website=gsmArena|date=28 May 2019|access-date=28 May 2019|archive-date=28 May 2019|archive-url=https://web.archive.org/web/20190528102105/https://www.gsmarena.com/redmi_k20_pro_arrives_with_snapdragon_855_and_48_mp_camera-news-37250.php|url-status=live}}</ref>
+<small>''Global'': Mi 9T</small>
+|'''''davinci'''''
+|M1903F10A <small>(China)</small>
+M1903F10C <small>(China, carrier locked)</small><br>M1903F10I <small>(India)</small>
+|rowspan="2"|{{Date table sorting|2019|06}}
+|rowspan="3"|Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="3"|6.39"
+|rowspan="3"|1080 x 2340 px
+<small>(Full HD+, ~403 [[Pixel density|ppi]])</small>
+|rowspan="3"|No
+|[[Qualcomm Snapdragon]] 730
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 618 
+@825&nbsp;MHz
+|rowspan="2"|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|64 GB<br>128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|rowspan="3"|48 MP, f/1.8 +
+8 MP, f/2.4 <small>([[Telephoto lens|telephoto]])</small> +
+13 MP, f/2.4 <small>(ultrawide)</small>
+|rowspan="3"|20 MP, f/2.2
+<small>(Pop-Up)</small>
+|rowspan="3"|4000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android Pie|Android 9]]
+([[MIUI]] 10)
+|rowspan="3"|[[Android 11]]
+([[MIUI]] 12.5)
+|rowspan="3"|Carbon black, Red flame, Glacier blue, Pearl White
+|-
+
+|[[Redmi K20 Pro]]<ref name="gsmA K20" />
+<small>''Global: Mi'' 9T Pro</small>
+|rowspan="2"|'''''raphael'''''
+|M1903F11A <small>(Global)</small><br>M1903F11I <small>(India)</small>
+|[[Qualcomm Snapdragon]] 855
+1x 2.84&nbsp;GHz Cortex-A76 +<br>3x 2.42&nbsp;GHz Cortex-A76 +<br>4x 1.80&nbsp;GHz Cortex-A55
+|[[Adreno]] 640
+@585&nbsp;MHz
+|-
+
+|[[Redmi K20|Redmi K20 Pro Premium]]
+|M1903F11A
+|{{Date table sorting|2019|09}}
+|[[Qualcomm Snapdragon]] 855+
+1x 2.96&nbsp;GHz +<br>3x 2.42&nbsp;GHz +<br>4x 1.80&nbsp;GHz
+|[[Adreno]] 640
+@675&nbsp;MHz
+|8 GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi K30]]<ref name="K30">{{Cite web|url=https://www.techradar.com/in/news/xiaomi-redmi-k30-launched-in-china-to-become-the-cheapest-5g-smartphone|title=Xiaomi Redmi K30 launched in China to become the cheapest 5G smartphone|work=[[TechRadar]] India|last=Jhaveri|first=Aakash|date=10 December 2019|access-date=10 December 2019|archive-date=10 December 2019|archive-url=https://web.archive.org/web/20191210124915/https://www.techradar.com/in/news/xiaomi-redmi-k30-launched-in-china-to-become-the-cheapest-5g-smartphone|url-status=live}}</ref>
+<small>''India: POCO X2''</small>
+|'''''phoenix'''''
+|M1912G7BE<br>M1912G7BC
+|{{Date table sorting|2019|12}}
+|rowspan="2"|[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="8"|6.67"
+|rowspan="8"|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+||No
+|[[Qualcomm Snapdragon]] 730G
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 618
+@825&nbsp;MHz
+|rowspan="2"|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|64 GB<br>128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|20 MP, f/2.2 +
+2 MP, f/2.4 <small>(Depth)</small>
+|rowspan="2"|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="6"|[[Android 10]]
+([[MIUI]] 11)
+|rowspan="2"|[[Android 12]]
+([[MIUI]] 13)
+|Blue, Red, Purple
+|-
+
+|[[Redmi K30|Redmi K30 5G]]<ref name="K30"/>
+|'''''picasso'''''
+|M1912G7BE<br>M1912G7BC
+|{{Date table sorting|2020|01}}
+|rowspan="7"|Yes
+|[[Qualcomm Snapdragon]] 765G
+1x 2.4&nbsp;GHz Cortex-A76 +<br>1x 2.2&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 620
+@625&nbsp;MHz
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|Blue, Red, Purple, White
+|-
+
+|[[Redmi K30 Pro]]
+<small>''Global: POCO F2 Pro''</small>
+|rowspan="2"|'''''lmi'''''
+|M2006J10C
+|{{Date table sorting|2020|03}}
+|rowspan="2"|Super [[AMOLED]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="2"|[[Qualcomm Snapdragon]] 865
+1x 2.84&nbsp;GHz +<br>3x 2.42&nbsp;GHz +<br>4x 1.80&nbsp;GHz
+|rowspan="2"|[[Adreno]] 650
+@587&nbsp;MHz
+|6 GB<br>8&nbsp;GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.0: 128&nbsp;GB 6&nbsp;GB RAM)</small><br><small>([[Universal Flash Storage|UFS]] 3.1: 128&nbsp;GB 8/12&nbsp;GB RAM, 256&nbsp;GB 8&nbsp;GB RAM)</small>
+|64 MP, f/1.9 +
+5 MP, f/2.2 <small>([[Telephoto lens|telephoto]])</small> +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|20 MP
+<small>(Pop-Up)</small>
+|rowspan="2"|4700 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android 12]]
+([[MIUI]] 14)
+|rowspan="2"|Neon Blue, Phantom White, Electric Purple, Cyber Gray
+|-
+
+|[[Redmi K30 Pro|Redmi K30 Pro Zoom]]
+|M2001J11C
+M2001J11E
+|{{Date table sorting|2020|04}}
+|8 GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP +
+8 MP, f/2.2 <small>([[Telephoto lens|telephoto]])</small> +
+13 MP <small>(ultrawide)</small> +
+2 MP <small>(depth)</small>
+|-
+
+|[[Redmi K30|Redmi K30 5G Speed]]
+|'''''picasso'''''
+|M1912G7BE
+|{{Date table sorting|2020|05}}
+|rowspan="2"|[[IPS panel|IPS LCD]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[Qualcomm Snapdragon]] 768G
+1x 2.8&nbsp;GHz Cortex-A76 +<br>1x 2.2&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 620
+@750&nbsp;MHz
+|6 GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="2"|20 MP, f/2.2 +
+2 MP, f/2.4 <small>(depth)</small>
+|rowspan="3"|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|[[Android 12]]
+([[MIUI]] 13)
+|Mint, Blue, Red, Purple, White
+|-
+
+|[[Redmi K30|Redmi K30i 5G]] 
+|'''''picasso48m'''''
+|M2001G7AC
+|{{Date table sorting|2020|06}}
+|[[Qualcomm Snapdragon]] 765G
+1x 2.4&nbsp;GHz Cortex-A76 +<br>1x 2.2&nbsp;GHz Cortex-A76 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Adreno]] 620
+@625&nbsp;MHz
+|rowspan="2"|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.1)</small>
+|48 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small> +
+2 MP, f/2.4 <small>(depth)</small>
+|Blue, White, Red, Purple
+|-
+
+|[[Redmi K30 Pro|Redmi K30 Ultra]]
+|'''''cezanne'''''
+|M2006J10C
+|{{Date table sorting|2020|08}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[MediaTek]] Dimensity 1000+
+4x 2.6&nbsp;GHz Cortex-A77 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G77 MC9
+@850&nbsp;MHz
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|64 MP, f/1.9 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.2 <small>([[Telephoto lens|telephoto]] macro)</small> + 
+2 MP, f/2.4 <small>(depth)</small>
+|20 MP
+<small>(Pop-Up)</small>
+|rowspan="2"|[[Android 10]]
+([[MIUI]] 12)
+|rowspan="2"|[[Android 12]]
+([[MIUI]] 14)
+|Moonlight White, Midnight Black, Mint Green
+|-
+
+|[[Xiaomi Mi 10T|Redmi K30S Ultra]]
+<small>''Global: Xiaomi Mi 10T''</small>
+|'''''apollo'''''
+|M2007J3SC
+|{{Date table sorting|2020|11}}
+|[[IPS panel|IPS LCD]], 144 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[Qualcomm Snapdragon]] 865
+1x 2.84&nbsp;GHz +<br>3x 2.42&nbsp;GHz +<br>4x 1.80&nbsp;GHz
+|[[Adreno]] 650
+@587&nbsp;MHz
+|8 GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.9 +
+13 MP, f/2.4 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|20 MP, f/2.2
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Cosmic Black, Lunar Silver
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi K40]]
+<small>''Global: POCO F3''</small><br><small>''India: Mi 11X''</small>
+|'''''alioth'''''
+|M2012K11AC
+|rowspan="3"|{{Date table sorting|2021|02}}
+|rowspan="3"|Super [[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|rowspan="5"|6.67"
+|rowspan="5"|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|rowspan="5"|Yes
+|[[Qualcomm Snapdragon]] 870
+1x 3.2&nbsp;GHz +<br>3x 2.42&nbsp;GHz +<br>4x 1.80&nbsp;GHz
+|[[Adreno]] 650
+@670&nbsp;MHz
+|6 GB<br>8&nbsp;GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|rowspan="2"|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|rowspan="3"|20 MP, f/2.5
+|rowspan="3"|4520 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="3"|[[Android 11]]
+([[MIUI]] 12)
+|[[Android 13]]
+([[HyperOS]])
+|Bright Black, Dreamland, Sunny Snow
+|-
+
+|[[Redmi K40|Redmi K40 Pro]]
+|'''''haydn'''''
+| rowspan="2" |M2012K11C
+|rowspan="2"|[[Qualcomm Snapdragon]] 888
+1x 2.84&nbsp;GHz Cortex-X1 +<br>3x 2.42&nbsp;GHz Cortex-A78 +<br>4x 1.80&nbsp;GHz Cortex-A55
+|rowspan="2"|[[Adreno]] 660
+@905&nbsp;MHz
+|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |[[Android 14]]
+([[HyperOS]])
+| rowspan="2" |Ink Feather, Dreamland, Sunny Snow
+|-
+
+|[[Redmi K40|Redmi K40 Pro+]]
+<small>''Global'': Mi 11i</small><br><small>''India: Mi 11X Pro''</small>
+|'''''haydn'''''
+'''''haydnpro'''''
+|12 GB
+<small>([[LPDDR|LPDDR5]])</small>
+|256 GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+5 MP, f/2.4 <small>(macro)</small>
+|-
+
+|Redmi K40 Gaming
+<small>''India: POCO F3 GT''</small>
+|'''''ares'''''
+|M2104K10C
+|{{Date table sorting|2021|04}}
+|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[MediaTek]] Dimensity 1200
+1x 3.0&nbsp;GHz Cortex-A78 +<br>3x 2.6&nbsp;GHz Cortex-A78 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G77 MC9
+@850&nbsp;MHz
+|6 GB<br>8&nbsp;GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.65
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|16 MP
+|5065 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 11]]
+([[MIUI]] 12.5)
+|[[Android 13]]
+([[HyperOS]])
+|Cosmic Black, Celestial Silver, Lunar White
+|-
+
+|Redmi K40S
+|'''''munch'''''
+|22021211RC
+|{{Date table sorting|2022|03}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[Qualcomm Snapdragon]] 870
+1x 3.2&nbsp;GHz +<br>3x 2.42&nbsp;GHz +<br>4x 1.80&nbsp;GHz
+|[[Adreno]] 650
+@670&nbsp;MHz
+|6 GB<br>8&nbsp;GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|48 MP, f/1.8
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|20 MP
+|4500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 14]]
+([[HyperOS]])
+|Black, Gray, Blue, Green
+|-
+
+!colspan="18"|
+|-
+
+|[[Redmi K50|Redmi K50G]]
+<small>''Global: POCO F4 GT''</small>
+|'''''ingres'''''
+|21121210C
+|{{Date table sorting|2022|02}}
+|rowspan="3"|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|rowspan="3"|6.67"
+|1080 x 2400 px
+<small>(Full HD+, ~395 [[Pixel density|ppi]])</small>
+|rowspan="5"|Yes
+|[[Qualcomm Snapdragon]] 8 Gen 1
+1x 3.0&nbsp;GHz Cortex-X2 +<br>3x 2.5&nbsp;GHz Cortex-A710 +<br>4x 1.8&nbsp;GHz Cortex-A510
+|[[Adreno]] 730
+@818&nbsp;MHz
+|rowspan="3"|8 GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|rowspan="2"|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.7
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|rowspan="3"|20 MP, f/2.5
+|4700 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="5"|[[Android 12]]
+([[MIUI]] 13)
+| rowspan="4" |[[Android 14]]
+([[HyperOS]] 2)
+|Black, Gray, Blue, AMG
+|-
+
+|[[Redmi K50]]
+|'''''rubens'''''
+|22041211AC
+|rowspan="2"|{{Date table sorting|2022|03}}
+|rowspan="2"|1440 x 3200 px
+<small>(Quad HD+, ~526 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 8100
+4x 2.5&nbsp;GHz Cortex-A78 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G610 MC6
+|48 MP, f/1.8
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|5500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|rowspan="2"|Black, Gray, Blue, Green
+|-
+
+|[[Redmi K50 Pro]]
+|'''''matisse'''''
+|22011211C<br>22021211RC
+|[[MediaTek]] Dimensity 9000
+1x 3.05&nbsp;GHz Cortex-X2 +<br>3x 2.85&nbsp;GHz Cortex-A710 +<br>4x 1.8&nbsp;GHz Cortex-A510
+|[[Mali (GPU)|Mali]]-G710 MC10
+@850&nbsp;MHz
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP, f/1.9
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|-
+
+|Redmi K50i
+<small>''China: Redmi Note 11T Pro''</small>
+<small>''Global: POCO X4 GT''</small>
+|'''''xagain'''''
+|22041216I
+|{{Date table sorting|2022|07}}
+|FFS LCD, 144 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.6"
+|1080 x 2460 px
+<small>(Full HD+, ~407 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 8100
+4x 2.5&nbsp;GHz Cortex-A78 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G610 MC6
+|6 GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128 GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|64 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|16 MP, f/2.5
+|5080 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Phantom Blue, Stealth Black, Quick Silver
+|-
+
+|Redmi K50 Ultra
+|'''''diting'''''
+|22081212C
+|{{Date table sorting|2022|08}}
+|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|6.67"
+|1220 x 2712 px
+<small>(~446 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8+ Gen 1
+1x 3.2&nbsp;GHz Cortex-X2 +<br>3x 2.75&nbsp;GHz Cortex-A710 +<br>4x 2.0&nbsp;GHz Cortex-A510
+|[[Adreno]] 730
+@900&nbsp;MHz
+|8 GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|108 MP, f/1.65 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|20 MP, f/2.5
+|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 15]]
+([[HyperOS]] 3)
+|Black, Gray, Blue, Mercedes AMG
+|-
+!colspan="18"|
+|-
+|Redmi K60E
+|'''''rembrandt'''''
+|22122RK93C
+|rowspan="3"|{{Date table sorting|2022|12}}
+|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] Victus</small>
+|rowspan="4"|6.67"
+|rowspan="3"|1440 x 3200 px
+<small>(Quad HD+, ~526 [[Pixel density|ppi]])</small>
+|rowspan="4"|Yes
+|[[MediaTek]] Dimensity 8200
+4x 3.1&nbsp;GHz Cortex-A78 +<br>4x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G610 MC6
+|8 GB<br>12&nbsp;GB
+<small>([[LPDDR|LPDDR5]])</small>
+|rowspan="3"|128 GB<br>256&nbsp;GB<br>512&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 3.1)</small>
+|48 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|20 MP, f/2.5
+|rowspan="2"|5500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] 13)
+|[[Android 14]]
+([[HyperOS]] 2)
+|Ink Feather, Quiet Mango, Clear Snow
+|-
+|[[Redmi K60]]
+<small>''Global: POCO F5 Pro''</small>
+|'''''mondrian'''''
+|23013RK75C
+|rowspan="2"|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|[[Qualcomm Snapdragon]] 8+ Gen 1
+1x 3.0&nbsp;GHz Cortex-X2 +<br>3x 2.5&nbsp;GHz Cortex-A710 +<br>4x 1.8&nbsp;GHz Cortex-A510
+|[[Adreno]] 730
+@900&nbsp;MHz
+|rowspan="2"|8 GB<br>12&nbsp;GB
+16&nbsp;GB
+
+<small>([[LPDDR|LPDDR5]])</small>
+|64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|rowspan="2"|16 MP, f/2.5
+| rowspan="3" |[[Android 13]]
+([[MIUI]] 14)
+| rowspan="2" |[[Android 15]]
+([[HyperOS]] 3)
+|Plain Blue, Quiet Mango, Clear Snow, Ink Feather
+|-
+|[[Redmi K60|Redmi K60 Pro]]
+|'''''socrates'''''
+|22127RK46C
+|[[Qualcomm Snapdragon]] 8 Gen 2
+1x 3.2&nbsp;GHz Cortex-X3 +<br>2x 2.8&nbsp;GHz Cortex-A715 +<br>2x 2.8&nbsp;GHz Cortex-A710 +<br>3x 2.0&nbsp;GHz Cortex-A510
+|[[Adreno]] 740
+@980&nbsp;MHz
+|54 MP, f/1.9 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|rowspan="2"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Quiet Mango, Clear Snow, Ink Feather, Champion Edition
+|-
+|Redmi K60 Ultra
+|'''''corot'''''
+|23078RKD5C
+|{{Date table sorting|2023|08}}
+|[[OLED]], 144 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+|1220 x 2712 px
+<small>(~446 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Dimensity 9200+
+1x 3.35&nbsp;GHz Cortex-X3 +<br>3x 3.3&nbsp;GHz Cortex-A715 +<br>4x 2.0&nbsp;GHz Cortex-A510
+|Immortalis-G715 MC11
+|12 GB<br>16&nbsp;GB
+24&nbsp;GB
+
+<small>([[LPDDR|LPDDR5]])</small>
+|256 GB<br>512&nbsp;GB<br>1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.7 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|20 MP
+|[[Android 16]]
+([[HyperOS]] 3)
+|
+|-
+!colspan="18"|
+|-
+|Redmi K70E
+<small>''Global: POCO X6 Pro''</small>
+|'''''duchamp'''''
+|2311DRK48C
+|rowspan="3"|{{Date table sorting|2023|11}}
+|rowspan="3"|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 5</small>
+| rowspan="4" |6.67"
+|1220 x 2712 px
+<small>(~446 [[Pixel density|ppi]])</small>
+|rowspan="3"|Yes
+|[[MediaTek]] Dimensity 8300 Ultra
+1x 3.35&nbsp;GHz Cortex-A715 +<br>3x 3.2&nbsp;GHz Cortex-A715 +<br>4x 2.2&nbsp;GHz Cortex-A510
+|Mali-G615 MP6
+|rowspan="2"|12 GB<br>16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="4" |256 GB<br>512&nbsp;GB<br>1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|64 MP, f/1.8 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|16 MP, f/2.4
+|5500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="4" |[[Android 14]]
+([[HyperOS]])
+| rowspan="4" |[[Android 16]]
+([[HyperOS]] 3)
+|Shadow Green, Ink Feather, Clear Snow
+|-
+|Redmi K70
+<small>''Global: POCO F6 Pro''</small>
+|'''''vermeer'''''
+|23113RKC6C
+|rowspan="2"|1440 x 3200 px
+<small>(Quad HD+, ~526 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8 Gen 2
+1x 3.2&nbsp;GHz Cortex-X3 +<br>2x 2.8&nbsp;GHz Cortex-A715 +<br>2x 2.8&nbsp;GHz Cortex-A710 +<br>3x 2.0&nbsp;GHz Cortex-A510
+|[[Adreno]] 740
+@980&nbsp;MHz
+|50 MP, f/1.6 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+| rowspan="2" |16 MP
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Ink Feather, Clear Snow, Bamboo Moonlight, Light Eggplant Purple
+|-
+|Redmi K70 Pro
+|'''''manet'''''
+|23117RK66C
+|[[Qualcomm Snapdragon]] 8 Gen 3
+1x 3.3&nbsp;GHz Cortex-X4 +<br>5x 3.2&nbsp;GHz Cortex-A720 +<br>2x 2.8&nbsp;GHz Cortex-A710 +<br>2x 2.3&nbsp;GHz Cortex-A520
+|[[Adreno]] 750
+| rowspan="2" |12 GB<br>16&nbsp;GB
+24&nbsp;GB
+
+<small>([[LPDDR|LPDDR5X]])</small>
+|50 MP, f/1.6 +
+50 MP <small>([[Telephoto lens|telephoto]])</small> +
+12 MP <small>(ultrawide)</small>
+|Ink Feather, Clear Snow, Bamboo Moonlight, Green (Automobili Lamborghini SQUADRA CORSE), Yellow (Automobili Lamborghini SQUADRA CORSE)
+|-
+|[[Xiaomi 14T|Redmi K70 Ultra]]
+|'''''rothko'''''
+|2407FRK8EC
+|{{Date table sorting|2024|07}}
+|[[OLED]], 144 [[Hertz|Hz]]
+|1220 x 2712 px
+<small>(~446 [[Pixel density|ppi]])</small>
+|Yes
+|MediaTek Dimensity 9300+
+1x 3.25&nbsp;GHz Cortex-X4 +<br>3x 2.85&nbsp;GHz Cortex-X4 +<br>4x 2.0&nbsp;GHz Cortex-A720
+|Immortalis-G720 MC12
+|50 MP, f/1.7 +
+8 MP, f/2.2 <small>(ultrawide)</small> +
+2 MP, f/2.4 <small>(macro)</small>
+|20 MP
+|5500 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Ink Feather, Clear Snow, Ceramic Glaze, Orange (Supreme Champion Edition), Green (Supreme Champion Edition)
+|-
+!colspan="18"|
+|-
+|Redmi K80
+<small>''Global: POCO F7 Pro''</small>
+|'''''zorn'''''
+|24117RK2CC
+| rowspan="2" |{{Date table sorting|2024|11}}
+|[[OLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 7i</small>
+| rowspan="2" |6.67"
+| rowspan="2" |1440 x 3200 px
+<small>(Quad HD+, ~526 [[Pixel density|ppi]])</small>
+| rowspan="3" |Yes
+|[[Qualcomm Snapdragon]] 8 Gen 3
+1x 3.3&nbsp;GHz Cortex-X4 +<br>5x 3.2&nbsp;GHz Cortex-A720 +<br>2x 2.8&nbsp;GHz Cortex-A710 +<br>2x 2.3&nbsp;GHz Cortex-A520
+|[[Adreno]] 750
+|rowspan="3"|12 GB<br>16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="2" |256 GB<br>512&nbsp;GB<br>1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.0)</small>
+|50 MP, f/1.6 +
+8 MP, f/2.2 <small>(ultrawide)</small>
+| rowspan="3" |20 MP
+|6550 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+| rowspan="3" |[[Android 15]]
+([[HyperOS]] 2)
+| rowspan="3" |[[Android 16]]
+([[HyperOS]] 3)
+|Snowy White, Midnight Black, Mountain Green, Tide Moon Blue.
+|-
+|Redmi K80 Pro
+<small>''Global: POCO F7 Ultra''</small>
+|'''''miro'''''
+|24122RKC7C
+24127RK2CC <small>(Automobili Lamborghini SQUADRA CORSE)</small>
+|[[OLED]], 120 [[Hertz|Hz]]
+<small>Xiaomi Shield Glass 2.0</small>
+|[[Qualcomm Snapdragon]] 8 Elite
+2x 4.32&nbsp;GHz Oryon V2 Phoenix L +<br>6x 3.53&nbsp;GHz Oryon V2 Phoenix M
+|[[Adreno]] 830
+@1100&nbsp;MHz
+|50 MP, f/1.6 +
+50 MP, f/2.0 <small>(telephoto)</small> +
+32 MP, f/2.2 <small>(ultrawide)</small>
+|6000 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+|Midnight Black, Snowy White, Mountain Green, Light Eggplant Purple, Green (Automobili Lamborghini SQUADRA CORSE), Dark Gray (Automobili Lamborghini SQUADRA CORSE)
+|-
+|Redmi K80 Ultra
+|'''''dali'''''
+|
+|{{Date table sorting|2025|06}}
+|[[OLED]], 144 [[Hertz|Hz]]
+<small>Xiaomi Shield Glass</small>
+|6.83"
+|1280 x 2772 px
+<small>(~447 [[Pixel density|ppi]])</small>
+|MediaTek Dimensity 9400+
+1x 3.73&nbsp;GHz Cortex-X925 +<br>3x 3.3&nbsp;GHz Cortex-X4 +<br>4x 2.4&nbsp;GHz Cortex-A720
+|Immortalis-G925 MC12
+|256 GB<br>512&nbsp;GB<br>1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.6 +
+8 MP, f/2.2 <small>(ultrawide)</small>
+|7410 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+|Shale Gray, Lunar White, Spruce Green, Ice Blade Blue.
+|-
+! colspan="18" |
+|-
+|Redmi K90<ref>{{Cite web |title=Xiaomi Redmi K90 - Full phone specifications |url=https://www.gsmarena.com/xiaomi_redmi_k90_5g-14280.php |access-date=2025-12-25 |website=www.gsmarena.com}}</ref>
+<small>''Global: POCO F8 Pro''</small>
+|
+|
+| rowspan="2" |{{Date table sorting|2025|10}}
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 7i</small>
+|6.59"
+|1156 x 2510 px
+<small>(~419 [[Pixel density|ppi]])</small>
+| rowspan="2" |Yes
+|[[Qualcomm Snapdragon]] 8 Elite
+2x 4.32&nbsp;GHz Oryon V2 Phoenix L +<br>6x 3.53&nbsp;GHz Oryon V2 Phoenix M
+|[[Adreno]] 830
+@1100&nbsp;MHz
+| rowspan="2" |12 GB<br>16&nbsp;GB
+<small>([[LPDDR|LPDDR5X]])</small>
+| rowspan="2" |256 GB<br>512&nbsp;GB<br>1&nbsp;TB
+<small>([[Universal Flash Storage|UFS]] 4.1)</small>
+|50 MP, f/1.9 +
+50 MP, f/2.2 <small>(telephoto)</small> +
+8 MP, f/2.2 <small>(ultrawide)</small>
+|20 MP
+|7100 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+| rowspan="2" |[[Android 16]]
+([[HyperOS]] 3)
+| rowspan="2" |[[Android 17]]
+([[HyperOS]] 4)
+|
+|-
+|Redmi K90 Pro Max<ref>{{Cite web |title=Xiaomi Redmi K90 Pro Max - Full phone specifications |url=https://www.gsmarena.com/xiaomi_redmi_k90_pro_max_5g-14252.php |access-date=2025-12-25 |website=www.gsmarena.com}}</ref>
+<small>''Global: POCO F8 Ultra''</small>
+|
+|
+|[[AMOLED]], 120 [[Hertz|Hz]]
+<small>Xiaomi Dragon Crystal Glass</small>
+|6.9"
+|1200 x 2608 px
+<small>(~416 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 8 Elite Gen 5
+2x 4.6&nbsp;GHz Oryon V3 Phoenix L +<br>6x 3.62&nbsp;GHz Oryon V3 Phoenix M
+|[[Adreno]] 840
+|50 MP, f/1.7 +
+50 MP, f/3.0 <small>(periscope telephoto)</small> +
+50 MP, f/2.4 <small>(ultrawide)</small>
+|32 MP, f/2.2
+|7560 [[Ampere hour|mAh]]
+<small>([[Research in lithium-ion batteries|Si/C]] [[Lithium-ion battery|Li-Ion]])</small>
+|
+|-
+!rowspan="2"|Model
+!rowspan="2"|Codename
+!rowspan="2"|Model number
+!rowspan="2"|Release date <!-- do not confuse announced date and release date -->
+!rowspan="2"|Display type
+!rowspan="2"|Display size
+!rowspan="2"|[[Display resolution]]
+!rowspan="2"|[[5G]] support
+!rowspan="2"|[[System on a chip|SoC]]
+!rowspan="2"|[[Graphics processing unit|GPU]]
+!rowspan="2"|[[RAM]]
+!rowspan="2"|Internal storage
+!Rear
+!Front
+!rowspan="2"|[[Electric battery|Battery]]
+!Initial
+!Current
+!rowspan="2"|Colours
+|-
+!colspan="2"|[[Camera]]
+!colspan="2"|[[Operating System]]
+|}
+
+=== Redmi A Series ===
+{{sticky header}}
+{{mw-datatable}}
+{|class="wikitable sortable mw-datatable mw-collapsible sticky-header-multi"
+!rowspan="2"|Model
+!rowspan="2"|Codename
+!rowspan="2"|Model number
+!rowspan="2"|Release date <!-- do not confuse announced date and release date -->
+!rowspan="2"|Display type
+!rowspan="2"|Display size
+!rowspan="2"|[[Display resolution]]
+!rowspan="2"|[[5G]] support
+!rowspan="2"|[[System on a chip|SoC]]
+!rowspan="2"|[[Graphics processing unit|GPU]]
+!rowspan="2"|[[RAM]]
+!rowspan="2"|Internal storage
+!colspan="2"|[[Camera]]
+!rowspan="2"|[[Electric battery|Battery]]
+!colspan="2"|[[Operating System]]
+!rowspan="2"|Colours
+|-
+!Rear
+!Front
+!Initial
+!Current
+|-
+
+|[[Redmi A1]]<ref>{{cite web|url=https://www.mi.com/global/product/redmi-a1|title=Redmi A1 &#124; Xiaomi Global }}</ref>
+|'''''ice'''''
+|220733SG
+220733SI
+220733SL
+|rowspan="2"|{{Date table sorting|2022|09}}
+|rowspan="2"|[[IPS panel|IPS LCD]]
+|rowspan="2"|6.52"
+|rowspan="2"|720 x 1600
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|rowspan="2"|No
+|rowspan="2"|[[Mediatek]] Helio A22
+4x 2.0&nbsp;GHz [[ARM Cortex-A53|Cortex-A53]]
+|rowspan="2"|[[PowerVR]] GE8300
+@660&nbsp;MHz
+|rowspan="2"|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|8 MP, f/2.0 +
+0.08 MP
+|rowspan="2"|5 MP, f/2.2
+|rowspan="2"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|colspan="2" rowspan="2"|[[Android 12]]
+''[[Android Go]]''
+|rowspan="2"|Light Green, Light Blue, Black
+|-
+
+|[[Redmi A1+]]<ref>{{cite web|url=https://www.mi.com/global/product/redmi-a1-plus|title=Redmi A1+ &#124; Xiaomi Global }}</ref>''<small>India: POCO C50</small>''
+|'''''snow'''''
+|220733SFG
+|-
+!colspan="18"|
+|-
+|Redmi A2
+|'''''cloud'''''
+|23026RN54G
+|rowspan="2"|{{Date table sorting|2023|03}}
+|rowspan="2"|[[IPS panel|IPS LCD]]
+|rowspan="2"|6.52"
+|rowspan="2"|720 x 1600
+<small>(HD+, ~269 [[Pixel density|ppi]])</small>
+|rowspan="2"|No
+|rowspan="2"|[[MediaTek]] Helio G36
+4x 2.2&nbsp;GHz Cortex-A53 +<br>4x 1.7&nbsp;GHz Cortex-A53
+|rowspan="2"|[[PowerVR]] GE8320
+@680&nbsp;MHz
+|rowspan="2"|2 GB<br>3&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|rowspan="2"|32 GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|rowspan="2"|8 MP, f/2.0 +
+0.08 MP
+|rowspan="2"|5 MP, f/2.2
+|rowspan="2"|5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|colspan="2" rowspan="2"|[[Android 13]]
+''[[Android Go]]''
+|rowspan="2"|Light Green, Light Blue, Black
+|-
+|Redmi A2+
+''<small>POCO C51</small>''
+|'''''water'''''
+|22026RN4DG
+22026RN4DH
+22026RN4DI
+|-
+! colspan="18" |
+|-
+|Redmi A3
+''<small>POCO C61</small>''
+|'''''blue'''''
+|23129RN51H
+23129RN51X
+2312CRNCCL
+|{{Date table sorting|2024|02}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 90&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |6.71"
+| rowspan="2" |720 x 1650
+<small>(HD+, ~268 [[Pixel density|ppi]])</small>
+| rowspan="3" |No
+|[[MediaTek]] Helio G36
+4x 2.2&nbsp;GHz Cortex-A53 +<br>4x 1.7&nbsp;GHz Cortex-A53
+|[[PowerVR]] GE8320
+@680&nbsp;MHz
+|3&nbsp;GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB
+128&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="2" |8 MP, f/2.0 +
+0.08 MP
+| rowspan="2" |5 MP, f/2.2
+| rowspan="2" |5000 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |[[Android 14]]
+| rowspan="2" |[[Android 16]]
+|Midnight Black, Forest/Olive Green, Star/Lake Blue
+|-
+|Redmi A3x
+|'''''klein'''''
+|24048RN6CG
+24048RN6CI
+|{{Date table sorting|2024|05}}
+|[[UNISOC]] T603
+2x 1.8&nbsp;GHz  +<br>6x 1.6&nbsp;GHz
+|
+|3&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|Midnight Black, Moonlight White, Aurora Green
+|-
+|Redmi A3 Pro
+<small>''Redmi 14C, POCO C75''</small>
+|'''''lake'''''
+'''''pond'''''
+|2409BRN2CG
+|{{Date table sorting|2024|10}}
+|[[IPS panel|IPS LCD]], 90&nbsp;[[Hertz|Hz]]
+|6.88"
+|720 x 1640
+<small>(HD+, ~260 [[Pixel density|ppi]])</small>
+|[[MediaTek]] Helio G81 Ultra
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G52 MC2
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|50 MP, f/1.8 +
+0.08 MP
+|13 MP, f/2.0
+|5160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 14]]
+([[HyperOS]])
+|[[Android 16]]
+([[HyperOS]] 3)
+|Black, Blue
+|-
+! colspan="18" |
+|-
+|Redmi A4 5G
+<small>''POCO C75 5G''</small>
+|'''''warm'''''
+|24116RNC1I
+|{{Date table sorting|2024|11}}
+|[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+|6.88"
+|720 x 1640
+<small>(HD+, ~260 [[Pixel density|ppi]])</small>
+|Yes
+|[[Qualcomm Snapdragon]] 4s Gen 2
+2x 2.0&nbsp;GHz [[ARM Cortex-A78|Cortex-A78]] +<br>6x 1.8&nbsp;GHz [[ARM Cortex-A55|Cortex-A55]]
+|[[Adreno]] 611
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB
+128&nbsp;GB
+
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|50 MP, f/1.8 +
+0.08 MP
+|5 MP, f/2.2
+|5160 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 14]]
+([[HyperOS]])
+|[[Android 16]]
+([[HyperOS]] 3.1)
+|Sparkle Purple, Starry Black
+|-
+! colspan="18" |
+|-
+|Redmi A5
+<small>''POCO C71''</small>
+|'''''serenity'''''
+|25028RN03A
+25028RN03G
+25028RN03I
+25028RN03L
+25028RN03Y
+|{{Date table sorting|2025|03}}
+|[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+|6.88"
+|720 x 1640
+<small>(HD+, ~260 [[Pixel density|ppi]])</small>
+|No
+|[[UNISOC]] T7250
+2x 1.8&nbsp;GHz Cortex-A75 +<br>6x 1.6&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MP1
+|4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB
+128&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|32 MP, f/1.8 +
+0.08 MP
+|8 MP, f/2.0
+|5200 [[Ampere hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| colspan="2" |[[Android 15]]
+''[[Android Go]]''
+|Midnight Black, Sandy Gold, Lake Green, Blue
+|-
+
+!rowspan="2"|Model
+!rowspan="2"|Codename
+!rowspan="2"|Model number
+!rowspan="2"|Release date <!-- do not confuse announced date and release date -->
+!rowspan="2"|Display type
+!rowspan="2"|Display size
+!rowspan="2"|[[Display resolution]]
+!rowspan="2"|[[5G]] support
+!rowspan="2"|[[System on a chip|SoC]]
+!rowspan="2"|[[System on a chip|GPU]]
+!rowspan="2"|[[Graphics processing unit|RAM]]
+!rowspan="2"|Internal storage
+!Rear
+!Front
+!rowspan="2"|[[Electric battery|Battery]]
+!Initial
+!Current
+!rowspan="2"|Colours
+|-
+!colspan="2"|[[Camera]]
+!colspan="2"|[[Operating System]]
+|}
+
+== Tablets ==
+{{sticky header}}
+{{mw-datatable}}
+{| class="wikitable sortable mw-datatable mw-collapsible sticky-header"
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Model number
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[LTE (telecommunication)|LTE]] support
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[RAM]]
+! rowspan="2" |Internal storage
+! colspan="2" |[[Camera]]
+! rowspan="2" |[[Electric battery|Battery]]
+! colspan="2" |[[Operating system]]
+! rowspan="2" |Colors
+|-
+!Rear
+!Front
+!Initial
+!Current
+|-
+|[[Redmi Pad]]
+|'''''yunluo'''''
+|22081283C <small>(China)</small>22081283G <small>(Global)</small>
+|{{Date table sorting|2022|10}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 90&nbsp;[[Hertz|Hz]]
+|10.61"
+|1200 x 2000 px
+<small>(~220 [[Pixel density|ppi]])</small>
+| rowspan="3" |N/A
+| rowspan="3" |N/A
+|[[MediaTek]] Helio G99
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+|[[Mali (GPU)|Mali]]-G57 MC2
+|3&nbsp;GB<br>4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|64&nbsp;GB<br>128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="7" |8&nbsp;MP, f/2.0
+|8&nbsp;MP, f/2.3
+| rowspan="2" |8000&nbsp;[[Ampere-hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|[[Android 12]]
+([[MIUI]] Pad 13)
+|[[Android 14]]
+([[HyperOS]])
+|Graphite Gray, Moonlight Silver, Mint Green
+|-
+|[[Redmi Pad SE]]
+|'''''xun'''''
+|23073RPBFC <small>(China)</small>23073RPBFG <small>(Global)</small>
+23073RPBFL <small>(Latin America)</small>
+|{{Date table sorting|2023|09}}
+|11.0"
+|1200 x 1920 px
+<small>(~207 [[Pixel density|ppi]])</small>
+|[[Qualcomm Snapdragon]] 680
+4x 2.4&nbsp;GHz Cortex-A73 +<br>4x 1.9&nbsp;GHz Cortex-A55
+|[[Adreno]] 610
+|4&nbsp;GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+256&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+|5&nbsp;MP, f/2.2
+|[[Android 13]]
+([[MIUI]] Pad 14)
+| rowspan="6" |[[Android 15]]
+([[HyperOS]] 2)
+|Graphite Gray, Mint Green, Lavender Purpl
+|-
+|[[Redmi Pad Pro]]
+''<small>POCO Pad</small>''
+|'''''dizi'''''
+|2405CRPFDC <small>(China)</small>2405CRPFDG <small>(</small><small>Global)</small>
+2405CRPFDI <small>(</small><small>India)</small>
+
+2405CRPFDL <small>(Latin America)</small>
+|{{Date table sorting|2024|04}}
+| rowspan="2" |[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="2" |12.1"
+| rowspan="2" |1600 x 2560 px
+<small>(~249 [[Pixel density|ppi]])</small>
+| rowspan="2" |[[Qualcomm Snapdragon]] 7s Gen 2
+4x 2.4&nbsp;GHz Cortex-A78 +<br>4x 1.95&nbsp;GHz Cortex-A55
+| rowspan="2" |[[Adreno]] 710
+| rowspan="2" |6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |8&nbsp;MP, f/2.3
+| rowspan="2" |10000&nbsp;[[Ampere-hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="5" |[[Android 14]]
+([[HyperOS]])
+|Graphite Gray, Mint Green, Ocean / Mist Blue
+|-
+|Redmi Pad Pro 5G
+''<small>POCO Pad 5G</small>''
+|'''''ruan'''''
+|24074RPD2C <small>(China)</small>24074RPD2G <small>(</small><small>Global)</small>
+|{{Date table sorting|2024|05}}
+| rowspan="3" |Yes
+|Yes
+|Graphite Gray, Mint Green, Quick Silver
+|-
+|Redmi Pad SE 4G
+''<small>Global: Redmi Pad  SE 8.7 4G</small>''
+| rowspan="2" |'''''spark'''''
+|24076RP19I
+|{{Date table sorting|2024|07}}
+| rowspan="3" |[[IPS panel|IPS LCD]], 90&nbsp;[[Hertz|Hz]]
+<small>Corning [[Gorilla Glass]] 3</small>
+| rowspan="3" |8.7"
+| rowspan="3" |800 x 1340 px
+<small>(~179 [[Pixel density|ppi]])</small>
+| rowspan="2" |No
+| rowspan="3" |[[MediaTek]] Helio G85
+2x 2.0&nbsp;GHz Cortex-A75 +<br>6x 1.8&nbsp;GHz Cortex-A55
+| rowspan="3" |[[Mali (GPU)|Mali]]-G52 MC2
+@1&nbsp;GHz
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="3" |64&nbsp;GB
+128&nbsp;GB
+
+<small>([[MultiMediaCard#eMMC|eMMC]] 5.1)</small>
+| rowspan="3" |5&nbsp;MP, f/2.2
+| rowspan="3" |6650&nbsp;[[Ampere-hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+|Forest Green, Ocean Blue, Urban Grey
+|-
+|Redmi Pad SE 8.7 4G
+''<small>India: Redmi Pad SE 4G</small>''
+|24076RP19G
+| rowspan="2" |{{Date table sorting|2024|08}}
+| rowspan="2" |4&nbsp;GB<br>6&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |Aurora Green, Sky Blue, Graphite Gray
+|-
+|Redmi Pad SE 8.7
+|'''''flare'''''
+|24075RP89G
+|N/A
+|N/A
+|-
+! colspan="19" |
+|-
+|Redmi Pad 2
+|'''''taiko'''''
+|25040RP0AC <small>(China)</small>
+25040RP0AE <small>(Europe</small><small>)</small>
+
+25040RP0AG <small>(</small><small>Global)</small>
+
+25040RP0AI <small>(India</small><small>)</small>
+
+25040RP0AL <small>(Latin America)</small>
+| rowspan="2" |{{Date table sorting|2025|07}}
+| rowspan="3" |[[IPS panel|IPS LCD]], 90&nbsp;[[Hertz|Hz]]
+| rowspan="3" |11.0"
+| rowspan="3" |1600 x 2560 px
+<small>(~274 [[Pixel density|ppi]])</small>
+|N/A
+|N/A
+| rowspan="3" |[[MediaTek]] Helio G100 Ultra
+2x 2.2&nbsp;GHz Cortex-A76 +<br>6x 2.0&nbsp;GHz Cortex-A55
+| rowspan="3" |[[Mali (GPU)|Mali]]-G57 MC2
+| rowspan="2" |4&nbsp;GB<br>6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="4" |8&nbsp;MP, f/2.0
+| rowspan="3" |5&nbsp;MP, f/2.2
+| rowspan="3" |9000&nbsp;[[Ampere-hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| colspan="2" rowspan="5" |[[Android 15]]
+([[HyperOS]] 2)
+| rowspan="2" |Graphite Gray, Mint Green, Lavender Purple, Sky Blue
+|-
+|Redmi Pad 2 4G
+|'''''koto'''''
+|2505DRP06C <small>(China)</small>
+2505DRP06E <small>(Europe</small><small>)</small>
+
+2505DRP06G <small>(</small><small>Global)</small>
+
+2505DRP06I <small>(India</small><small>)</small>
+|Yes
+|No
+|-
+|Redmi Pad 2 Play Bundle
+|'''''taiko'''''
+|25040RP0AG
+| rowspan="3" |{{Date table sorting|2025|09}}
+|N/A
+|N/A
+|4&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+|128&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+|Graphite Gray
+|-
+|Redmi Pad 2 Pro
+''<small>POCO Pad M1</small>''
+|'''''flute'''''
+|25099RP13C <small>(China)</small>25099RP13G <small>(</small><small>Global)</small>
+25099RP13I <small>(India</small><small>)</small>
+| rowspan="2" |[[IPS panel|IPS LCD]], 120&nbsp;[[Hertz|Hz]]
+| rowspan="2" |12.1"
+| rowspan="2" |1600 x 2560 px
+<small>(~249 [[Pixel density|ppi]])</small>
+|N/A
+|N/A
+| rowspan="2" |[[Qualcomm Snapdragon]] 7s Gen 3
+1x 2.7&nbsp;GHz Cortex-A720 +
+
+3x 2.4&nbsp;GHz Cortex-A720 +<br>4x 1.8&nbsp;GHz Cortex-A520
+| rowspan="2" |[[Adreno]] 810
+| rowspan="2" |6&nbsp;GB<br>8&nbsp;GB
+<small>([[LPDDR|LPDDR4X]])</small>
+| rowspan="2" |128&nbsp;GB<br>256&nbsp;GB
+<small>([[Universal Flash Storage|UFS]] 2.2)</small>
+| rowspan="2" |8&nbsp;MP, f/2.3
+| rowspan="2" |12000&nbsp;[[Ampere-hour|mAh]]
+<small>([[Lithium polymer battery|Li-Po]])</small>
+| rowspan="2" |Graphite Gray, Silver, Lavender Purple
+|-
+|Redmi Pad 2 Pro 5G
+|'''''organ'''''
+|2509BRP2DC <small>(China)</small>2509BRP2DG <small>(</small><small>Global)</small>
+2509BRP2DI <small>(India</small><small>)</small>
+|Yes
+|Yes
+|13&nbsp;MP, f/2.2
+|-
+
+! rowspan="2" |Model
+! rowspan="2" |Codename
+! rowspan="2" |Model number
+! rowspan="2" |Release date<!-- do not confuse announced date and release date -->
+! rowspan="2" |Display type
+! rowspan="2" |Display size
+! rowspan="2" |[[Display resolution]]
+! rowspan="2" |[[LTE (telecommunication)|LTE]] support
+! rowspan="2" |[[5G]] support
+! rowspan="2" |[[System on a chip|SoC]]
+! rowspan="2" |[[Graphics processing unit|GPU]]
+! rowspan="2" |[[RAM]]
+! rowspan="2" |Internal storage
+!Rear
+!Front
+! rowspan="2" |[[Electric battery|Battery]]
+!Initial
+!Current
+! rowspan="2" |Colours
+|-
+! colspan="2" |[[Camera]]
+! colspan="2" |[[Operating system]]
+|}
+
+== Redmi TV ==
+The first TV that Xiaomi introduced under the Redmi brand was the Redmi Smart TV 70-inch that debuted in China.
+
+The Beijing-based company later expanded its Redmi TV portfolio by bringing the Redmi Smart TV X50, Redmi Smart TV X55, and the Redmi Smart TV X65 in May 2020. The catalogue further expanded with the Redmi Smart TV A series and Redmi Smart TV A65.<ref>{{Cite web|title=Redmi TVs Set to Arrive in India Soon|url=https://gadgets.ndtv.com/tv/news/redmi-tv-india-launch-teaser-manu-kumar-jain-xiaomi-2383509|access-date=2021-06-27|website=NDTV Gadgets 360|date=4 March 2021|language=en}}</ref><ref>{{Cite web|last=Krishna|first=Sai|date=2021-03-04|title=Redmi TV India launch officially teased? Upcoming TV could be Redmi MAX TV|url=https://www.91mobiles.com/hub/redmi-tv-india-launch-teaser/|access-date=2021-06-27|language=en-US|archive-date=2021-06-29|archive-url=https://web.archive.org/web/20210629002310/https://www.91mobiles.com/hub/redmi-tv-india-launch-teaser/|url-status=dead}}</ref>
+
+As of October 2023, the screen size of Redmi TV ranges from 32" to 100", with price ranging from RMB 899 to RMB 19999.{{Citation needed|date=June 2020}}
+
+=== Redmi TV 70" ===
+The Redmi TV was launched with 4K HDR display, quad core processor and PatchWall interface. It had Dolby Audio and DTS-HD audio technologies. It went on sale in China for CNY 3,799.<ref>{{Cite web|title=Redmi TV 70 With 4K HDR Screen, Quad-Core SoC Launched|url=https://gadgets.ndtv.com/tv/news/redmi-tv-70-inch-price-cny-3799-specifications-features-xiaomi-release-date-september-3-2092338|access-date=2021-06-26|website=NDTV Gadgets 360|date=29 August 2019|language=en|archive-date=2021-03-11|archive-url=https://web.archive.org/web/20210311021125/https://gadgets.ndtv.com/tv/news/redmi-tv-70-inch-price-cny-3799-specifications-features-xiaomi-release-date-september-3-2092338|url-status=live}}</ref>
+
+=== Redmi TV MAX 98 ===
+Coming to the features, the Redmi Smart TV Max 98-inch features a 4K display with 85 percent NTSC, wide colour gamut and 192 dynamic backlight zones. The Redmi Smart TV Max 98-inch is powered by a customised 12&nbsp;nm chip, and it features MEMC motion compensation for smoother animation. The television packs 4&nbsp;GB of RAM, and offers 64&nbsp;GB of storage.<ref>{{Cite web|title=Redmi Smart TV Max With Giant 98-Inch 4K Display Launched|url=https://gadgets.ndtv.com/tv/news/redmi-smart-tv-max-98-inch-price-cny-19999-4k-display-memc-64gb-storage-launch-features-2199922|access-date=2021-06-26|website=NDTV Gadgets 360|date=24 March 2020|language=en|archive-date=2021-03-10|archive-url=https://web.archive.org/web/20210310030243/https://gadgets.ndtv.com/tv/news/redmi-smart-tv-max-98-inch-price-cny-19999-4k-display-memc-64gb-storage-launch-features-2199922|url-status=live}}</ref>
+
+=== Redmi TV X (50/55/65 inches) ===
+The TV has Reality Flow and Vivid Picture Engine as features meant to improve the viewing experience. Various sound formats are also supported, including Dolby Audio for the inbuilt speakers, Dolby Atmos pass-through over eARC, and DTS Virtual:X.
+
+The television runs on Android TV 10, with the stock Android TV launcher and access to Google Assistant. Like other televisions from Xiaomi, it's also possible to access the PatchWall UI on the Redmi TV X Series, that is Xiaomi's content-focused, curated user interface that is popular on its Mi TV range. There is also Google Chromecast built in, and the Redmi TV range is the first from the company to have the Mi Home app for IoT products supported on the TVs.<ref>{{Cite web|title=Redmi Smart TV X Series With Android TV 10 Launched in India|url=https://gadgets.ndtv.com/tv/news/redmi-smart-tv-x-price-in-india-rs-32999-launch-specifications-features-led-android-10-50-55-65-inch-xiaomi-2392549|access-date=2021-06-26|website=NDTV Gadgets 360|date=17 March 2021|language=en|archive-date=2021-05-07|archive-url=https://web.archive.org/web/20210507125140/https://gadgets.ndtv.com/tv/news/redmi-smart-tv-x-price-in-india-rs-32999-launch-specifications-features-led-android-10-50-55-65-inch-xiaomi-2392549|url-status=live}}</ref>
+
+=== Redmi TV A (32/43/50/55/65 inches) ===
+The TV packs 1.5&nbsp;GB of RAM and come with 8&nbsp;GB of internal storage. There's also Stereo Speakers that are claimed to offer more immersive sound, along with DTS decoding support.
+
+It is running the MIUI operating system based on Android which can also be used to control smart home devices through voice commands. The company has also introduced a new Minimalist Mode so that elders can easily navigate through the interface.<ref>{{Cite web|title=Redmi Smart TV A65 With 4K Display, 60Hz Refresh Rate Launched|url=https://gadgets.ndtv.com/tv/news/redmi-smart-tv-a65-price-cny-2599-launch-specifications-features-2308939|access-date=2021-06-26|website=NDTV Gadgets 360|date=12 October 2020|language=en}}</ref><ref>{{Cite web|last=Jeet|date=2020-09-17|title=Redmi Smart TV A55 is now up for reservation in China; priced at 1,999 yuan ($295)|url=https://www.gizmochina.com/2020/09/17/redmi-smart-tv-a55-pre-order-china/|access-date=2021-06-26|website=Gizmochina|language=en-US}}</ref>
+
+=== Redmi TV MAX 86 ===
+Released in February 2021
+
+=== Redmi TV MAX 100 ===
+Released in March 2022
+
+=== Redmi TV MAX 90 ===
+Released in April 2023
+
+== Redmi Washing Machine ==
+As of May 2020, Redmi has a total of 2 top load washer models.{{Citation needed|date=June 2020}}
+{|class="wikitable"
+|Redmi Fully-Automatic Top Load Washing Machine 1A 8&nbsp;kg
+|-
+|Redmi Fully-Automatic Top Load Washing Machine 1S 8&nbsp;kg
+|}
+
+== RedmiBook Laptop ==
+{|class="wikitable"
+|RedmiBook 14
+|-
+|RedmiBook 14 Enhanced Edition
+|-
+|RedmiBook 13
+|-
+|RedmiBook 14 II
+|-
+|RedmiBook 16
+|-
+|RedmiBook Air
+|-
+|Redmi G (2020)
+|-
+|RedmiBook Pro (2021)
+|-
+|Redmi G (2021)
+|-
+|Redmi Book Pro (2022)
+|-
+|Redmi G (2022)
+|-
+|Redmi G Pro (2022)
+|-
+|Redmi Book 15E
+|-
+|Redmi Book 14 (2023)
+|-
+|Redmi Book Pro 14 (2024)
+|-
+|Redmi Book 16 (2024)
+|-
+|Redmi Book Pro 16 (2024)
+|-
+|Redmi Book 16 (2025)
+|-
+|Redmi Book Pro 16 (2025)
+|-
+|Redmi Book 14 (2025)
+|-
+|Redmi Book Pro 14 (2025)
+|}
+
+== Redmi accessories ==
+Redmi accessories ranges from wireless earbuds, power banks, Internet routers to smart AI speakers.{{Citation needed|date=June 2020}}
+{|class="wikitable"
+|-
+|10000mAh Redmi Power Bank
+|-
+|20000mAh Redmi 18W Fast Charge Power Bank
+|-
+|Redmi AC2100 Gigabit Router
+|-
+|Redmi AX5 WiFi 6 Gigabit Router
+|-
+|Redmi AX6 WiFi 6 Gigabit Router
+|-
+|Redmi AX6S WiFi 6 Gigabit Router
+|-
+|Redmi XiaoAI Speaker Play
+|-
+|Redmi AirDots TWS <small>(Mi True Wireless Earbuds Basic)</small>
+|-
+|Redmi AirDots S <small>(Mi True Wireless Earbuds Basic S)</small>
+|-
+|Redmi AirDots 2 <small>(Mi True Wireless Earbuds Basic 2)</small>
+|-
+|Redmi AirDots 3/Earbuds 3 Pro<ref>{{Cite web|title=New Redmi Earbuds 3 Pro with Qualcomm aptX adaptive launched in India {{!}} Programming Nation|url=https://programmingnation.in/2021/09/07/redmi-earbuds-3-pro-launched-india/|access-date=2021-09-06|language=en-US|archive-date=2021-09-06|archive-url=https://web.archive.org/web/20210906183628/https://programmingnation.in/2021/09/07/redmi-earbuds-3-pro-launched-india/|url-status=usurped}}</ref>
+|-
+|Redmi AirDots 3 Pro/Buds 3 Pro
+|-
+|Redmi Buds 3
+|-
+|Redmi Buds 3 Lite
+|-
+|Redmi Buds 4
+|-
+|Redmi Buds 4 Pro
+|-
+|Redmi Buds 4 Lite
+|-
+|Redmi Buds 4 Active
+|-
+|Redmi Buds 5
+|-
+|Redmi Buds 5 Pro
+|-
+|Redmi Buds 6
+|- 
+|Redmi Buds 6 Pro
+|-
+|Redmi Buds 6 Lite
+|-
+|Redmi Buds 6 Active
+|-
+|Redmi Buds 6 Play
+|-
+|Redmi Buds 7S
+|-
+|Redmi Buds Essential 
+|-
+|Redmi Watch <small>(Mi Watch Lite)</small>
+|-
+|Redmi Watch 2 <small>(POCO Watch)</small>
+|-
+|Redmi Watch 2 Lite
+|-
+|Redmi Watch 3
+|-
+|Redmi Watch 3 Lite/Active
+|-
+|Redmi Watch 4
+|-
+|Redmi Watch 5
+|-
+|Redmi Watch 5 Lite
+|-
+|Redmi Watch 5 Active
+|-
+|Redmi Watch Move
+|}
+
+=== Smart bands ===
+
+{| class="wikitable"
+!Legend:
+|{{legend2|silver|{{abbr|Discontinued and unsupported|Device is discontinued and no longer sold}}|border=1px solid #AAAAAA}}
+|{{legend2|#f8eaba|{{abbr|Discontinued, but still supported	|Discontinued older device versions, not currently being sold but still supported.}}|border=1px solid #AAAAAA}}
+|{{legend2|#a4f4a4|{{abbr|Current|Current versions of devices being sold.}}|border=1px solid #AAAAAA}}
+|}
+
+{| class="wikitable" style="text-align:center; font-size:90%"
+|-
+! Model
+!Redmi Smart Band
+<small>Global: Mi Smart Band 4C</small>
+! Redmi Smart Band Pro<ref>{{Cite web |date=2025-05-03 |title=Redmi Smart Band Pro - Xiaomi Global Official |url=https://www.mi.com/global/product/redmi-smart-band-pro/specs |website=mi.com}}</ref>
+! style="background:#f8eaba;" | Redmi Smart Band 2
+<small>Also: Xiaomi Smart Band 8 Active</small>
+! style="background:#a4f4a4;" | [[Xiaomi Smart Band 9|Redmi Smart Band 3]]
+<small>Global: Xiaomi Smart Band 9 Active</small>
+|-
+| [[Satellite navigation]]
+| colspan="4" |No
+|-
+| [[Water Resistant mark|Water Resistant]]
+| colspan="4" |5 [[Standard atmosphere (unit)|ATM]]
+|-
+| [[Bluetooth]]
+| colspan="2" |Bluetooth 5.0 [[Bluetooth Low Energy|BLE]]
+|Bluetooth 5.1 [[Bluetooth Low Energy|BLE]]
+|Bluetooth 5.3 [[Bluetooth Low Energy|BLE]]
+|-
+| [[Heart rate monitor|Optical Heart Sensor]]
+| colspan="4" |PPG heart rate sensor
+|-
+| [[Electrocardiography|Electrical heart sensor (ECG/EKG)]]
+| colspan="4" |No
+|-
+| [[Oxygen saturation (medicine)|Blood oxygen sensor]]
+|No
+| colspan="3" |Yes
+|-
+| [[Accelerometer]]
+| colspan="2" |3-axis
+| colspan="2" |Yes
+|-
+| [[Gyroscope]]
+| colspan="2" |3-axis
+| colspan="2" |No
+|-
+| [[Ambient light sensor]]
+|No
+| Yes
+| colspan="2" |No
+|-
+| [[Altimeter]]
+| colspan="4" |No
+|-
+| [[Compass]]
+| colspan="4" |No
+|-
+| Display
+|1.08" [[Thin-film transistor|TFT]]<br />128*220 resolution
+236 PPI
+16-bit color depth<br />≥ 200 nits brightness, adjustable
+| 1.47" [[AMOLED]]<br />194*368 resolution<br />282 PPI
+8-bit color depth<br />up to 450 nits brightness, adjustable
+| colspan="2" | 1.47" [[Thin-film transistor|TFT]]<br />172*320 resolution<br />247 PPI<br />60&nbsp;Hz Refresh Rate<br />up to 450 nits brightness, adjustable
+|-
+| Requires
+|[[Android (operating system)|Android]] 4.4 or [[iOS]] 9.0 and above
+|[[Android (operating system)|Android]] 6.0 or [[iOS]] 10.0 and above
+|[[Android (operating system)|Android]] 6.0 or [[iOS]] 12.0 and above
+|[[Android (operating system)|Android]] 8.0 or [[iOS]] 12.0 and above
+|-
+| Battery
+|130 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 14 days
+| 200 [[Ampere-hour|mA·h]]<br />[[Lithium-ion battery|LiIon Battery]]<br />Battery life: ≥ 14 days
+| 210 [[Ampere-hour|mA·h]]<br />[[Lithium polymer battery|LiPo Battery]]<br />Battery life: ≥ 14 days
+|300 [[Ampere-hour|mA·h]]<br />Battery life: up to 18 days
+|-
+| Charge Times
+|≤ 2 hours to 100%
+USB-A
+| Magnetic charging
+|< 2 hours to 100%<br />Magnetic fast charging
+|< 2 hours to 100%<br />Magnetic fast charging
+|-
+| Weight
+|13.0 g
+| 15 g
+|14.9 g
+|16.5 g
+|-
+| Release Date
+|6 July 2020
+| 30 October 2021
+|1 February 2023
+|29 October 2024
+|}
+
+== Software ==
+
+=== Update policy ===
+The Android and MIUI/Xiaomi HyperOS update support may vary depending on the series model.<ref>{{Cite web |title=Xiaomi Security Center |url=https://trust.mi.com/misrc/updates/phone?tab=aerdata |access-date=2026-02-26 |website=trust.mi.com}}</ref>
+
+==== Smartphones ====
+{| class="wikitable"
+!Series
+!Models
+!Android
+!MIUI/Xiaomi HyperOS
+!Security updates
+|-
+! rowspan="13" |Redmi
+|9 (India)/9 Activ, 9C, 9AT/9A Sport/9i/9i Sport, 10A
+| rowspan="4" |0 major versions
+|0 major versions
+| rowspan="8" | +2 years
+|-
+|3/Prime, 4, 4 Prime
+| +2 major versions
+|-
+|2, 2A/2A Enhanced
+| +3 major versions
+|-
+|1S 4G
+| +4 major versions
+|-
+|9A, 9C NFC
+| rowspan="4" | +1 major version
+| +1 major version
+|-
+|4A, 5 series, 8A Dual/8A Pro
+| +2 major versions
+|-
+|2 Prime, 3S/3S Prime/3X, 4X/4 (India), 6 series, 7 series, 8, 8A
+| +3 major versions
+|-
+|Redmi, 1S
+| +4 major versions
+|-
+|10C/10 (India)/Power
+| rowspan="4" | +2 major versions
+| +1 major version
+| +3 years
+|-
+|9/Prime, 10/2022/Prime/Prime 2022, 10 5G, 11 Prime series
+| rowspan="2" | +2 major versions
+| +3 years
+|-
+|12 series, 13 series, 14 series, 15, 15 5G
+| +4 years
+|-
+|9T/Power
+| +3 major versions
+| +3 years
+|-
+|15C, 15C 5G, 15R, 17, 17 5G, 17C 5G
+| +4 major versions
+| +4 major versions
+| +6 years
+|-
+! rowspan="15" |Redmi Note
+|Note Prime, Note 3 (MediaTek), Note 4/4X (MediaTek), Note 5A, Note 5A Prime
+| rowspan="3" |0 major versions
+| +2 major versions
+| rowspan="5" | +2 years
+|-
+|Note 2 series
+| +3 major versions
+|-
+|Note 4G, Note 1S 4G
+| +4 major versions
+|-
+|Note 3 (Snapdragon)/Pro, Note 3 SE, Note 4/4X (Snapdragon), Note 5 (India), Note 10 Pro (India), Note 10 Pro Max
+| rowspan="4" | +1 major version
+| +2 major versions
+|-
+|Note 5, Note 6 Pro, Note 7 series
+| rowspan="2" | +3 major versions
+|-
+|Note 10
+| +3 years
+|-
+|Note (3G)
+| +4 major versions
+| +2 years
+|-
+|Note 5 Pro
+| rowspan="6" | +2 major versions
+| rowspan="3" | +2 major versions
+| +2 years
+|-
+|Note 8 (2021), Note 10S/11 SE, Note 10 Pro 5G, Note 11, Note 11S, Note 11 Pro, Note 11 Pro 5G/11 Pro+ (India)/11E Pro, Note 11E, Note 12, Note 12S
+| +3 years
+|-
+|Note 12R, Note 13, Note 13R, Note 15R
+| +4 years
+|-
+|Note 8, 8T, 8 Pro, Note 9, Note 9 4G, Note 9 5G, Note 9T, Note 9 Pro 5G, Note 10 5G/11SE, Note 10 Pro, Note 11 5G/11T, Note 11S 5G, Note 11 Pro (China), Note 11 Pro+, Note 11T Pro series
+| rowspan="2" | +3 major versions
+| +3 years
+|-
+|Note 13 5G, Note 14 5G/14 SE 5G/15R Pro
+| +4 years
+|-
+|Note 9S/9 Pro (India)/10 Lite, Note 9 Pro, Note 9 Pro Max
+| +4 major versions
+| +4 years
+|-
+|Note 13 Pro series, Note 14 Pro series
+| +3 major versions
+| +3 major versions
+| +4 years
+|-
+|Note 14, Note 15, Note 15 5G, Note 15 SE 5G, Note 15 Pro series, Note 17 series
+| +4 major versions
+| +4 major versions
+| +6 years
+|-
+! rowspan="6" |Redmi K
+|K40S
+| rowspan="3" | +2 major versions
+| +2 major versions
+| rowspan="2" | +3 years
+|-
+|K20 series, K30, K30 5G, K30i, K30 5G Racing, K30 Ultra series, K40, K40 Pro series, K40 Gaming, K50, K50 Pro, K50i, K60, K60 Pro, K60E
+| +3 major versions
+|-
+|K30 Pro series
+| +4 major versions
+| rowspan="2" | +4 years
+|-
+|K50 Ultra, K70, K70 Pro, K70E
+| +3 major versions
+| +4 major versions
+|-
+|K60 Ultra, K70 Ultra
+| rowspan="2" | +4 major versions
+| rowspan="2" | +5 major versions
+| +5 years
+|-
+|K80 series, K90 series, K100 series
+| +6 years
+|-
+! rowspan="2" |Redmi Turbo
+|Turbo 3, Turbo 4
+| +3 major versions
+| +4 major versions
+| +4 years
+|-
+|Turbo 4 Pro, Turbo 5 series
+| +4 major versions
+| +5 major versions
+| +6 years
+|-
+! rowspan="4" |Redmi A
+|A1 series, A2 series
+|0 major versions
+| rowspan="2" | -
+| rowspan="2" | +2 years
+|-
+|A3, A3x, A5
+| +1 major version
+|-
+|A3 Pro, A4 5G
+| +2 major version
+| +2 major versions
+| +4 years
+|-
+|A7 Pro
+| +4 major versions
+| +4 major versions
+| +6 years
+|-
+! rowspan="3" |Redmi Y series
+|Y1, Y1 Lite
+|0 major versions
+| +2 major versions
+| rowspan="3" | +2 years
+|-
+|Y2/S2
+| rowspan="2" |1 major version
+| +3 major versions
+|-
+|Y3
+| +2 major versions
+|-
+! rowspan="2" |Other
+|Go
+|0 major versions
+| -
+| +2 years
+|-
+|10X series
+| +2 major version
+| +2 major version
+| +3 years
+|}
+
+==== Tablets ====
+{| class="wikitable"
+!Models
+!Android
+!MIUI/Xiaomi HyperOS
+!Security updates
+|-
+|Pad series, K Pad
+| +2 major versions
+| +2 major versions
+| +3 years
+|-
+|Pad 2 series
+| +5 major versions
+| +5 or 6 major versions
+| +7 years
+|}
+
+==See also==
+*[[List of Realme products]]
+
+==References==
+{{reflist}}
+
+{{DEFAULTSORT:Redmi}}
+[[Category:Lists of mobile phones]]
+[[Category:Redmi smartphones| ]]
+[[Category:Smart TV]]
+[[Category:Xiaomi products|Redmi]]

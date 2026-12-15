@@ -1,0 +1,4113 @@
+{{short description|Products by Chinese company}}
+{{Incomplete list|date=June 2018}}
+{{Use dmy dates|date=June 2021}}
+The following is a list of products that Chinese consumer electronics manufacturer [[Oppo]], running in several countries.<ref>{{cite web|url=https://www.computerworld.com/article/3102111/smartphones/meet-oppo-the-fastest-growing-smartphone-brand-in-the-world.html|title=Meet OPPO, the fastest-growing smartphone brand in the world|first=Matt|last=Hamblen|date=29 July 2016|access-date=2018-06-19|archive-url=https://web.archive.org/web/20180619085916/https://www.computerworld.com/article/3102111/smartphones/meet-oppo-the-fastest-growing-smartphone-brand-in-the-world.html|archive-date=2018-06-19|url-status=live}}</ref>
+
+== Oppo F Series ==
+{{timeline of release years
+| range1 = 2016-
+| range1_color = #1EA366
+| 2016a = [[Oppo F1]]
+| 2016b = [[Oppo F1 Plus]]
+| 2016c = Oppo F1s
+| 2017a = [[Oppo F3]]
+| 2017b = [[Oppo F3 Plus]]
+| 2017c = Oppo F3 Lite
+| 2017d = [[Oppo F5]]
+| 2017e = [[Oppo F5|Oppo F5 Plus]]
+| 2017f = [[Oppo F5 Youth]]
+| 2018a = [[Oppo F7]]
+| 2018b = [[Oppo F7 Youth]]
+| 2018c = [[Oppo F9]]
+| 2018d = [[Oppo F9 Pro]]
+| 2019a = [[Oppo F11]]
+| 2019b = [[Oppo F11 Pro]]
+| 2020a = [[Oppo F15]]
+| 2020b = [[Oppo F17]]
+| 2020c = [[Oppo F17 Pro]]
+| 2021a = Oppo F19
+| 2021b = Oppo F19s
+| 2021c = Oppo F19 Pro
+| 2021d = [[Oppo Reno5 Z|Oppo F19 Pro+ 5G]]
+| 2022a = [[Oppo Reno7|Oppo F21 Pro]]
+| 2022b = Oppo F21 Pro 5G
+| 2022c = [[Oppo Reno7|Oppo F21s Pro]]
+| 2022d = Oppo F21s Pro 5G
+| 2023a = Oppo F23
+| 2024a = Oppo F25 Pro
+| 2024b = Oppo F27 Pro+
+| 2024c = Oppo F27
+| 2025a = Oppo F29
+| 2025b = Oppo F29 Pro
+| 2025c = Oppo F31 Pro
+| 2025d = Oppo F31 Pro+
+| 2026a = Oppo F33
+| 2026b = Oppo F33 Pro
+| 2026c = Oppo F35
+| 2026d = Oppo F35 Pro
+}}
+The Oppo F series are [[MediaTek]] or [[Qualcomm]] powered selfie-centered devices in which Oppo used their tagline "Selfie Expert".<ref>{{cite web|url=https://www.oppo.com/in/smartphone-f1/|title=OPPO F1 Selfie Expert|access-date=2018-09-20|archive-url=https://web.archive.org/web/20180920122800/https://www.oppo.com/in/smartphone-f1/|archive-date=20 September 2018|url-status=dead}}</ref>{{distinguish|Samsung Galaxy F series}}
+
+{| class="wikitable sortable" 
+! rowspan="2" | Model 
+! rowspan="2" | Release date
+! rowspan="2" | Display 
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" |Front camera
+! rowspan="2" | Operating system 
+! rowspan="2" | Battery
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| [[Oppo F1|F1]]
+| January 2016
+| 5.0" HD (720 x 1280 px) IPS LCD
+| Qualcomm Snapdragon 616
+| 16&nbsp;GB
+| 3&nbsp;GB
+| rowspan="3" | 13&nbsp;MP
+| 8&nbsp;MP
+| [[Android Lollipop|Android 5.1]]<br>ColorOS 2.1
+| 2500 mAh
+| 
+|-
+| [[Oppo F1 Plus|F1 Plus]]
+| March 2016
+| 5.5" FHD (1080 x 1920 px) AMOLED
+| MediaTek Helio P10 
+| 64&nbsp;GB
+| 4&nbsp;GB
+| rowspan="2" |16&nbsp;MP
+| [[Android Lollipop|Android 5.1]]<br>ColorOS 3
+| 2850 mAh
+| 
+|-
+| F1s
+| August 2016
+| 5.5" HD (720 x 1280 px) IPS LCD
+| MediaTek MT6750
+| 32/64&nbsp;GB
+| 3/4&nbsp;GB
+| [[Android Lollipop|Android 5.1]]<br>ColorOS 3
+| 3075 mAh
+| 
+|-
+! colspan="11" |
+|-
+| F3
+| May 2017
+| 5.5" FHD (1080 x 1920 px) IPS LCD
+| MediaTek MT6750T
+| rowspan="2" |64&nbsp;GB
+| 4&nbsp;GB
+| 13&nbsp;MP
+| rowspan="3" |16&nbsp;MP
+| rowspan="3" |[[Android Marshmallow|Android 6.0]]<br>ColorOS 3
+| 3200 mAh
+| 
+|-
+| F3 Plus
+| March 2017
+| 6" FHD (1080 x 1920 px) IPS LCD
+| Qualcomm Snapdragon 653
+| 4/6&nbsp;GB
+| 16&nbsp;MP
+| 4000 mAh
+| 
+|-
+| F3 Lite (A57)
+| October 2017
+| 5.2" HD (720 x 1280 px) IPS LCD
+| Qualcomm Snapdragon 435
+| 32&nbsp;GB
+| 3&nbsp;GB
+| 13&nbsp;MP
+| 2900 mAh
+| 
+|-
+! colspan="11" |
+|-
+| [[Oppo F5/F5 Youth|F5]] (A75)
+| rowspan="2" | October 2017
+| rowspan="3" | 6.0" FHD+ (1080 x 2160 px) IPS LCD
+| rowspan="3" | MediaTek Helio P23
+| 32/64&nbsp;GB
+| 4/6&nbsp;GB
+| rowspan="2" | 16&nbsp;MP
+| rowspan="2" | 20&nbsp;MP
+| rowspan="2" |[[Android Nougat|Android 7.1.1]]<br>ColorOS 3.2
+| rowspan="3" |3200 mAh
+| 
+|-
+| [[Oppo F5/F5 Youth|F5 Plus]]
+| 64&nbsp;GB
+| 6&nbsp;GB
+| 
+|-
+| [[Oppo F5/F5 Youth|F5 Youth]] (A73)
+| November 2017
+| 32&nbsp;GB
+| 3/4&nbsp;GB
+| 13&nbsp;MP
+| 16&nbsp;MP
+| [[Android Nougat|Android 7.1]]<br>ColorOS 3.2
+| 
+|-
+! colspan="11" |
+|-
+| [[Oppo F7|F7]]
+| March 2018
+| 6.23" FHD+ (1080 x 2280 px) IPS LCD
+| rowspan="2" |MediaTek Helio P60
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 16&nbsp;MP
+| 25&nbsp;MP
+| [[Android Oreo|Android 8.1]]<br>ColorOS 5
+| 3400 mAh
+| 
+|-
+| F7 Youth (A73s / realme 1)
+| May 2018
+| 6" FHD+ (1080 x 2160 px) IPS LCD
+| 64&nbsp;GB
+| 4&nbsp;GB
+| 13&nbsp;MP
+| 8&nbsp;MP
+| [[Android Oreo|Android 8.1]]<br>ColorOS 5.2
+| 3410 mAh
+| 
+|-
+! colspan="11" |
+|-
+| [[Oppo F9|F9]]
+| rowspan="2" | August 2018
+| rowspan="2" | 6.3" FHD+ (1080 x 2340 px) IPS LCD
+| rowspan="2" | MediaTek Helio P60
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| rowspan="2" | 16&nbsp;MP + 2&nbsp;MP
+| rowspan="2" | 25&nbsp;MP
+| rowspan="2" | [[Android Oreo|Android 8.1]]<br>ColorOS 5.2 
+| rowspan="2" | 3500 mAh
+| 
+|-
+| F9 Pro
+| 64&nbsp;GB
+| 6&nbsp;GB
+|
+|-
+! colspan="11" |
+|-
+| F11
+| rowspan="2" | May 2019
+| rowspan="2" | 6.53" FHD+ (1080 x 2340 px) IPS LCD
+| rowspan="2" | MediaTek Helio P70
+| rowspan="2" | 64/128&nbsp;GB
+| rowspan="2" | 4/6&nbsp;GB
+| rowspan="2" | 48&nbsp;MP + 5&nbsp;MP
+| rowspan="2" | 16&nbsp;MP
+| rowspan="2" | [[Android Pie|Android 9]]<br>ColorOS 6
+| 4020 mAh
+| 
+|-
+| F11 Pro
+| 4000 mAh
+|
+|-
+! colspan="11" |
+|-
+| F15 (A91)
+| 16 January 2020
+| 6.4" FHD+ (1080 x 2400 px) AMOLED
+| Mediatek Helio P70
+| 128&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| [[Android Pie|Android 9]]<br>ColorOS 6.1
+| 4025 mAh
+| 
+|-
+! colspan="11" |
+|-
+| F17 (A73 (2020))
+| rowspan="2"|2 September 2020
+| 6.44" FHD+ (1080 x 2400 px) Super AMOLED
+| Qualcomm Snapdragon 662
+| 64/128&nbsp;GB
+| 4/6/8&nbsp;GB
+| 16&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| rowspan="2" |[[Android 10]]<br>ColorOS 7.2
+| rowspan="2"|4015 mAh
+| 
+|-
+| [[Oppo F17 Pro|F17 Pro]] (Reno4 Lite)
+| 6.43" FHD+ (1080 x 2400 px) Super AMOLED
+| MediaTek Helio P95
+| 128&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP + 2&nbsp;MP
+| 
+|-
+! colspan="11" |
+|-
+| F19 (A74)
+| 1 April 2021
+| rowspan="4" |6.43" FHD+ (1080 x 2400 px) AMOLED
+| rowspan="2" |Qualcomm Snapdragon 662
+| rowspan="2" |128&nbsp;GB
+| rowspan="2" |6&nbsp;GB
+| rowspan="2" |48&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="4" |16&nbsp;MP
+| rowspan="4" |[[Android 11]]<br>ColorOS 11.1
+| rowspan="2" |5000 mAh
+| 
+|-
+| F19s (A95)
+| 27 September 2021
+| 
+|-
+|F19 Pro (A94 / Reno5 F / Reno5 Lite)
+| rowspan="2" |25 March 2021
+| MediaTek Helio P95
+| 128/256&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| rowspan="2" |48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |4310 mAh
+| 
+|-
+| [[Oppo Reno5 Z|F19 Pro+ 5G]]
+| Mediatek Dimensity 800U
+| 128&nbsp;GB
+| <ref>{{Cite web |title=OPPO F19 Pro+ Specifications and Price in India|url=https://gadgets.techly360.com/oppo-f19-pro-plus-5g/|website=Gadgets Techly360|access-date=2021-04-01}}</ref>
+|-
+! colspan="11" |
+|-
+| [[Oppo Reno7|F21 Pro]] (Reno7)
+| rowspan="2" |12 April 2022
+| rowspan="4" |6.43" FHD+ (1080 x 2400 px) AMOLED 
+| Qualcomm Snapdragon 680 4G
+| 128/256 GB
+| 6/8 GB
+| rowspan="4" |64&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 32&nbsp;MP
+| [[Android 12]]<br />ColorOS 12.1
+| rowspan="4" |4500mAh
+| 
+|-
+| F21 Pro 5G (Reno7 Z 5G / Reno 7 Lite / Reno8 Lite)
+| Qualcomm Snapdragon 695 5G
+| rowspan="3" |128 GB
+| rowspan="3" |8&nbsp;GB
+| 16&nbsp;MP
+| [[Android 11]]<br />ColorOS 12
+| 
+|-
+| [[Oppo Reno7|F21s Pro]] (Reno8)
+| rowspan="2" |15 September 2022
+| Qualcomm Snapdragon 680 4G
+| 32&nbsp;MP
+| rowspan="2" |[[Android 12]]<br />ColorOS 12.1
+| 
+|-
+| F21s Pro 5G (Reno8 Z)
+| Qualcomm Snapdragon 695 5G
+| 16&nbsp;MP
+| 
+|-
+! colspan="11" |
+|-
+| F23 (A98)
+| 15 May 2023
+| 6.72" 120&nbsp;Hz FHD+ (1080 x 2400 px) IPS LCD
+| Qualcomm Snapdragon 695 5G
+| 128/256 GB
+| 8&nbsp;GB
+| 64&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 32&nbsp;MP
+| [[Android 13]]<br />ColorOS 13.1
+| 5000 mAh
+| 
+|-
+! colspan="11" |
+|-
+| F25 Pro (Reno11 F)
+| 29 February 2024
+| 6.7" 120&nbsp;Hz FHD+ (1080 x 2412 px) AMOLED
+| MediaTek Dimensity 7050
+| 128/256 GB
+| 8&nbsp;GB
+| 64&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP
+| 32&nbsp;MP
+| [[Android 14]]<br />ColorOS 14
+| 5000 mAh
+| 
+|-
+! colspan="11" |
+|-
+| F27 Pro+ (A3 Pro (China))
+| 13 June 2024
+| 6.7" 120&nbsp;Hz FHD+ (1080 x 2412 px) AMOLED
+| MediaTek Dimensity 7050
+| rowspan="2" |128/256 GB
+| rowspan="2" |8&nbsp;GB
+| 64&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+| rowspan="2" |[[Android 14]]<br />ColorOS 14
+| rowspan="2" |5000 mAh
+| 
+|-
+| F27 (Reno 12F)
+| 20 August 2024
+| 6.67" 120&nbsp;Hz FHD+ (1080 x 2400 px) AMOLED
+| MediaTek Dimensity 6300
+| 50&nbsp;MP + 2&nbsp;MP
+| 32&nbsp;MP
+| 
+|-
+! colspan="11" |
+|-
+| F29
+| 27 March 2025
+| rowspan="2" |6.7" 120&nbsp;Hz FHD+ (1080 x 2412 px) AMOLED
+| Qualcomm Snapdragon 6 Gen 1
+| rowspan="2" |128/256 GB
+| 8&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |16&nbsp;MP
+| rowspan="2" |[[Android 15]]<br />ColorOS 15
+| 6500 mAh
+| rowspan="2" |<ref>{{Cite web |date=20 Mar 2025|title=Oppo F29 and F29 Pro announced with durable bodies, big batteries|url=https://www.gsmarena.com/oppo_f29_and_f29_pro_get_announced_with_durable_bodies_big_batteries-news-67033.php|website=GSMArena|access-date=2025-03-23}}</ref>
+|-
+| F29 Pro
+| 1 April 2025
+| MediaTek Dimensity 7300 Energy
+|8/12&nbsp;GB
+| 6000 mAh
+|-
+! colspan="11" |
+|-
+| F31 Pro
+| rowspan="2" |16 September 2025
+| 6.57" 120&nbsp;Hz FHD+ (1080 x 2372 px) AMOLED
+| MediaTek Dimensity 7300
+|128/256 GB
+| rowspan="2" |8/12&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |32&nbsp;MP
+| rowspan="2" |[[Android 15]]<br />ColorOS 15
+| rowspan="2" |7000 mAh
+| rowspan="2" |<ref>{{Cite web |date=24 August 2025|title=Oppo F31, F31 Pro, and F31 Pro+ are coming, main specs leak|url=https://m.gsmarena.com/oppo_f31_f31_pro_and_f31_pro_are_coming_main_specs_leak-news-69176.php|website=GSMArena|access-date=2025-10-05}}</ref>
+|-
+| F31 Pro+
+| 6.8" 120&nbsp;Hz FHD+  (1280 x 2800 px) AMOLED
+| Qualcomm Snapdragon 7 Gen 3
+| 256&nbsp;GB
+|-
+! colspan="11" |
+|-
+| F33
+| rowspan="2" |15 April 2026
+| rowspan="2" |6.57" 120&nbsp;Hz FHD+ (1080 x 2372 px) AMOLED
+| rowspan="2" |Mediatek Dimensity 6360 Max
+| rowspan="2" |128/256 GB
+| 6/8&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| rowspan="2" |[[Android 16]]<br />ColorOS 16
+| rowspan="2" |7000 mAh
+| rowspan="2" |<ref>{{Cite web |title=Compare Oppo F33 vs. Oppo F33 Pro - GSMArena.com |url=https://www.gsmarena.com/compare.php3?idPhone1=14602&idPhone2=14601 |access-date=2026-08-01 |website=www.gsmarena.com}}</ref>
+|-
+| F33 Pro
+| 8&nbsp;GB
+| 50&nbsp;MP
+|-
+! colspan="11" |
+|-
+| F35
+| rowspan="2" |5 October 2026
+| 6.57" 120&nbsp;Hz FHD+ (1080 x 2372 px) AMOLED
+| MediaTek Dimensity 6360 Max
+|128 GB
+| rowspan="2" |6/8&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |50&nbsp;MP
+| [[Android 16]]<br />ColorOS 16
+| rowspan="2" |8000 mAh
+| rowspan="2" |<ref>{{Cite web |title=Compare Oppo F35 vs. Oppo F35 Pro - GSMArena.com |url=https://www.gsmarena.com/compare.php3?idPhone1=14990&idPhone2=14859# |access-date=2026-10-11 |website=www.gsmarena.com}}</ref>
+|-
+| F35 Pro
+| 6.78" 120&nbsp;Hz FHD+ (1272 x 2772 px) AMOLED
+| MediaTek Dimensity 7360 Max
+|128/256 GB
+| 50&nbsp;MP + 8&nbsp;MP
+| [[Android 17]]<br />ColorOS 16.5
+|}
+
+== Oppo A Series ==
+The Oppo A series are from budget to entry-level, and mid-range smartphones.{{distinguish|Samsung Galaxy A series}}
+{| class="wikitable sortable" 
+! rowspan="2" | Model 
+! rowspan="2" | Release date
+! rowspan="2" | Display 
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" |Front camera
+! rowspan="2" | Operating system 
+! rowspan="2" | Battery
+|-
+! ROM
+! RAM
+|-
+| [[Oppo A31|A31]]
+| April 2015
+| 4.5" (480 × 854 px) IPS LCD
+| rowspan="2" | Qualcomm Snapdragon 410
+| 8&nbsp;GB
+| 1&nbsp;GB
+| rowspan="2" | 8&nbsp;MP
+| rowspan="3" | 5&nbsp;MP
+| [[Android KitKat|Android 4.4]]<br>ColorOS 2.0
+| 2000 mAh
+|-
+| [[Oppo Neo 7|A33]]
+| rowspan="2" |November 2015
+| 5.0" (540 × 960 px) IPS LCD
+| rowspan="3" |16&nbsp;GB
+| rowspan="2" |2&nbsp;GB
+| rowspan="3" | [[Android Lollipop|Android 5.1]]<br>ColorOS 2.1
+| 2400 mAh
+|-
+| A53
+| 5.5" HD (720 × 1280 px) IPS LCD
+| Qualcomm Snapdragon 616
+| rowspan="3" |13&nbsp;MP
+| 3075 mAh
+|-
+| [[OnePlus X|A30]]
+| February 2016
+| 5.0" FHD (1080 × 1920 px) AMOLED
+| Qualcomm Snapdragon 801
+| rowspan="2" |3&nbsp;GB
+| rowspan="2" |8&nbsp;MP
+| 2525 mAh
+|-
+| A59
+| rowspan="2" |June 2016
+| 5.5" HD (720 × 1280 px) IPS LCD
+| MediaTek MT6750
+| 32&nbsp;GB
+| rowspan="2" |[[Android Lollipop|Android 5.1]]<br>ColorOS 3
+| 3075 mAh
+|-
+| [[Oppo A37|A37]]
+| 5.0" HD (720 × 1280 px) IPS LCD
+| Qualcomm Snapdragon 410
+| 16&nbsp;GB
+| 2&nbsp;GB
+| 8&nbsp;MP
+| 5&nbsp;MP
+| 2630 mAh
+|-
+| A57 (F3 Lite)
+| November 2016
+| rowspan="2" |5.2" HD (720 × 1280 px) IPS LCD
+| Qualcomm Snapdragon 435
+| rowspan="2" | 32&nbsp;GB
+| rowspan="2" | 3&nbsp;GB
+| rowspan="4" |13&nbsp;MP
+| 16&nbsp;MP
+| [[Android Marshmallow|Android 6.0]]<br>ColorOS 3
+| rowspan="2" |2900 mAh
+|-
+| A39
+| March 2017
+| MediaTek MT6750
+| 5&nbsp;MP
+| [[Android Lollipop|Android 5.1]]<br>ColorOS 3
+|-
+| A77
+| May 2017 (MediaTek)<br>July 2017 (Snapdragon)
+| 5.5" FHD (1080 × 1920 px) IPS LCD
+| MediaTek MT6750T<br>Qualcomm Snapdragon 625
+| 64&nbsp;GB
+| 4&nbsp;GB
+| 16&nbsp;MP
+| [[Android Marshmallow|Android 6.0]]<br>ColorOS 3 (MediaTek)<br>[[Android Nougat|Android 7.1]]<br>ColorOS 3.1 (Snapdragon)
+| 3200 mAh
+|-
+| A71
+| September 2017
+| 5.2" HD (720 × 1280 px) IPS LCD
+| MediaTek MT6750
+| 16&nbsp;GB
+| 3&nbsp;GB
+| 5&nbsp;MP
+| [[Android Nougat|Android 7.1]]<br>ColorOS 3.1
+| rowspan="2" |3000 mAh
+|-
+| A79/A79t
+| 25 November 2017
+| 6.01" FHD+ (1080 × 2160 px) AMOLED
+| rowspan="6" |MediaTek Helio P23
+| 64&nbsp;GB
+| 4&nbsp;GB
+| 16&nbsp;MP
+| rowspan="2" |16&nbsp;MP
+| rowspan="6" |[[Android Nougat|Android 7.1]]<br>ColorOS 3.2
+|-
+| [[Oppo F5 Youth|A73]] (F5 Youth)
+| 17 December 2017
+| rowspan="3" |6.0" FHD+ (1080 × 2160 px) IPS LCD
+| rowspan="2" |32&nbsp;GB
+| 3/4&nbsp;GB
+| 13&nbsp;MP
+| rowspan="3" |3200 mAh
+|-
+| [[Oppo F5|A75]] (F5)
+| rowspan="2" |29 December 2017
+| rowspan="2" |4&nbsp;GB
+| rowspan="2" |16&nbsp;MP
+| rowspan="2" |20&nbsp;MP
+|-
+| A75s (A79)
+| 64&nbsp;GB
+|-
+| A83
+| rowspan="2" | January 2018
+| rowspan="2" | 5.7" HD+ (720 × 1440 px) IPS LCD
+| 16/32/64&nbsp;GB
+| 2/3/4&nbsp;GB
+| rowspan="5" |13&nbsp;MP
+| rowspan="2" | 8&nbsp;MP
+| 3180 mAh
+|-
+| A85
+| 32&nbsp;GB
+| 4&nbsp;GB
+| 3090 mAh
+|-
+| A71 (2018) (A71k)
+| rowspan="2" |February 2018
+| rowspan="2" |5.2" HD (720 × 1280 px) IPS LCD
+| rowspan="2" |Qualcomm Snapdragon 450
+| rowspan="2" |16&nbsp;GB
+| 2/3&nbsp;GB
+| rowspan="2" |5&nbsp;MP
+| rowspan="2" |[[Android Nougat|Android 7.1.1]]<br>ColorOS 3.2 
+| rowspan="2" |3000 mAh
+|-
+| A71k (A71 (2018))
+| 2&nbsp;GB
+|-
+| [[Oppo F7 Youth|A73s]] ([[Oppo F7 Youth|F7 Youth]] / [[realme 1]])
+| 20 June 2018
+| 6.0" FHD+ (1080 × 2160 px) IPS LCD
+| MediaTek Helio P60
+| 64&nbsp;GB
+| 4&nbsp;GB
+| 8&nbsp;MP
+| [[Android Oreo|Android 8.1]]<br>ColorOS 5.2
+| 3410 mAh
+|-
+! colspan="10" |
+|-
+| A1
+| March 2018
+| 5.7" HD+ (720 × 1440 px) S-IPS LCD
+| MediaTek Helio P23
+| 32/64&nbsp;GB
+| 3/4&nbsp;GB
+| 13&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| [[Android Nougat|Android 7.1.1]]<br>ColorOS 3.2
+| 3180 mAh
+|-
+| A3
+| April 2018
+| 6.2" FHD+ (1080 × 2280 px) IPS LCD
+| MediaTek Helio P60
+| 128&nbsp;GB
+| 4&nbsp;GB
+| 16&nbsp;MP
+| [[Android Oreo|Android 8.1]]<br>ColorOS 5.0
+| 3400 mAh
+|-
+| [[Oppo A5|A5 (AX5 / realme 2)]]
+| rowspan="2" |July 2018
+| rowspan="2" |6.2" HD+ (720 × 1520 px) IPS LCD
+| rowspan="2" |Qualcomm Snapdragon 450
+| 32/64&nbsp;GB
+| 3/4&nbsp;GB
+| rowspan="2" |13&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |[[Android Oreo|Android 8.1]]<br>ColorOS 5.1 
+| rowspan="2" |4230 mAh
+|-
+| A3s ([[Oppo A12e|A12e]] / [[realme C1]])
+| 16/32/64&nbsp;GB
+| 2/3/4&nbsp;GB
+|-
+| A7x
+| September 2018
+| 6.3" FHD+ (1080 × 2340 px) IPS LCD
+| MediaTek Helio P60
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| 16&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| rowspan="4" |[[Android Oreo|Android 8.1]]<br>ColorOS 5.2
+| 3500 mAh
+|-
+| A7
+| November 2018
+| 6.2" HD+ (720 × 1520 px) IPS LCD
+| Qualcomm Snapdragon 450
+| rowspan="2" |32/64&nbsp;GB
+| 3/4&nbsp;GB
+| rowspan="3" |13&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| rowspan="3" |4230 mAh
+|-
+| [[Oppo A5s|A5s (AX5s)]]
+| 18 March 2019
+| rowspan="2" |6.2" HD+ (720 × 1520 px) S-IPS LCD
+| rowspan="2" |MediaTek Helio P35
+| 2/3/4&nbsp;GB
+| 8&nbsp;MP
+|-
+| A7n
+| rowspan="3" |April 2019
+| 64&nbsp;GB
+| 4&nbsp;GB
+| 16&nbsp;MP
+|-
+| A1k
+| 6.1" HD+ (720 × 1560 px) IPS LCD
+| MediaTek Helio P22
+| 32&nbsp;GB
+| 2/3&nbsp;GB
+| 8&nbsp;MP
+| 5&nbsp;MP
+| rowspan="3" |[[Android Pie|Android 9]]<br>ColorOS 6.0
+| 4000 mAh
+|-
+| A9
+| rowspan="2" |6.53" FHD+ (1080 × 2340 px) IPS LCD
+| rowspan="2" |MediaTek Helio P70
+| rowspan="2" |128&nbsp;GB
+| 4/6/8&nbsp;GB
+| 16&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |16&nbsp;MP
+| rowspan="2" |4020 mAh
+|-
+| A9x
+| May 2019
+| 6&nbsp;GB
+| 48&nbsp;MP + 5&nbsp;MP
+|-
+| [[Oppo A9 2020|A9 (2020)]]
+| rowspan="2" |September 2019
+| rowspan="3" |6.5" HD+ (720 × 1600 px) IPS LCD
+| rowspan="2" |Qualcomm Snapdragon 665
+| 128&nbsp;GB
+| 4/8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |[[Android Pie|Android 9]]<br>ColorOS 6.1
+| rowspan="2" |5000 mAh
+|-
+| A5 (2020)
+| 32/64/128&nbsp;GB
+| 3/4/6&nbsp;GB
+| 12&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+|-
+| [[Oppo A31 (2020)|A8]]
+| December 2019
+| MediaTek Helio P35
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| 12&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| [[Android Pie|Android 9]]<br>ColorOS 6.1.2
+| 4230 mAh
+|-
+! colspan="10" |
+|-
+| A11
+| October 2019
+| rowspan="2" |6.5" HD+ (720 × 1600 px) IPS LCD
+| Qualcomm Snapdragon 665
+| 64/128/256&nbsp;GB
+| 4/6&nbsp;GB
+| 12&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| [[Android Pie|Android 9]]<br>ColorOS 6.1
+| 5000 mAh
+|-
+| [[Oppo A31 (2020)|A31]]
+| February 2020
+| rowspan="2" |MediaTek Helio P35
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 12&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |[[Android Pie|Android 9]]<br>ColorOS 6.1.2
+| rowspan="2" |4230 mAh
+|-
+| A11k
+| June 2020
+| 6.22" HD+ (720 x 1520 px) IPS LCD
+| 32&nbsp;GB
+| 2&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+| 5&nbsp;MP
+|-
+| [[Oppo A91|A91]]
+| 20 December 2019
+| 6.4" FHD+ (1080 × 2400 px) AMOLED
+| MediaTek Helio P70
+| 128/256&nbsp;GB
+| 4/8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| 4025 mAh
+|-
+| A11s
+| 27 December 2021
+| 6.5" HD+ (720 × 1600 px) IPS LCD
+| Qualcomm Snapdragon 460
+| 64/128&nbsp;GB
+| 4/8&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+| [[Android 10]]<br>ColorOS 7.2
+| 5000 mAh
+|-
+! colspan="10" |
+|-
+| [[Oppo A12|A12]]
+| rowspan="3" |20 April 2020
+| 6.22" HD+ (720 × 1520 px) IPS LCD
+| MediaTek Helio P35
+| 32/64&nbsp;GB
+| 3/4&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+| 5&nbsp;MP
+| [[Android Pie|Android 9]]<br>ColorOS 6.1.2
+| 4230 mAh
+|-
+| [[Oppo A52|A52]]
+| 6.5" FHD+ (1080 × 2400 px) IPS LCD
+| Qualcomm Snapdragon 665
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 12&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| rowspan="4" |[[Android 10]]<br>ColorOS 7.1
+| 5000 mAh
+|-
+| [[Oppo Reno4 Z|A92s]]
+| 6.57" FHD+ (1080 × 2400 px) IPS LCD
+| MediaTek Dimensity 800
+| 128/256&nbsp;GB
+| 6/8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP + 2&nbsp;MP
+| 4000 mAh
+|-
+| [[Oppo A72|A72]]
+| 21 April 2020
+| rowspan="2" |6.5" FHD+ (1080 × 2400 px) IPS LCD
+| rowspan="2" |Qualcomm Snapdragon 665
+| rowspan="2" |128&nbsp;GB
+| 4/8&nbsp;GB
+| rowspan="2" |48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |16&nbsp;MP
+| rowspan="2" |5000 mAh
+|-
+| [[Oppo A72|A92]]
+| 4 May 2020
+| 6/8&nbsp;GB
+|-
+| [[Oppo A12s|A12s]]
+| 14 July 2020
+| 6.22" HD+ (720 x 1520 px) IPS LCD
+| MediaTek Helio P35
+| 32&nbsp;GB
+| 3&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+| 5&nbsp;MP
+| [[Android Pie|Android 9]]<br>ColorOS 6.1.2
+| 4230 mAh
+|-
+| [[Oppo A72 5G|A72 5G]] (A53 5G / A73 5G)
+| 27 July 2020
+| 6.5" FHD+ (1080 × 2400 px) IPS LCD
+| MediaTek Dimensity 720
+| 128&nbsp;GB
+| 4/6/8&nbsp;GB
+| 16&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+| rowspan="2" |[[Android 10]]<br>ColorOS 7.2
+| 4040 mAh
+|-
+| A32 (A33 (2020))
+| 10 September 2020
+| 6.5" HD+ (720 × 1600 px) IPS LCD
+| Qualcomm Snapdragon 460
+| 64/128&nbsp;GB
+| 4/8&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| 5000 mAh
+|-
+| [[Oppo A12e|A12e]] (A3s / realme C1)
+| 3 April 2020
+| 6.2" HD+ (720 × 1520 px) IPS LCD
+| Qualcomm Snapdragon 450
+| 64&nbsp;GB
+| 3&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+| [[Android Oreo|Android 8.1]]<br>ColorOS 5.2
+| 4230 mAh
+|-
+! colspan="10" |
+|-
+| A53
+| 20 August 2020
+| rowspan="2" |6.5" HD+ (720 × 1600 px) IPS LCD
+| rowspan="2" |Qualcomm Snapdragon 460
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| rowspan="2" |13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| rowspan="6" |[[Android 10]]<br>ColorOS 7.2
+| rowspan="2" |5000 mAh
+|-
+| A33 (2020) (A32)
+| 28 September 2020
+| 32&nbsp;GB
+| 3/4&nbsp;GB
+| 8&nbsp;MP
+|-
+| A93
+| 1 October 2020
+| 6.43" FHD+ (1080 × 2400 px) Super AMOLED
+| MediaTek Helio P95
+| 128&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| 4310 mAh
+|-
+| A53s
+| 12 October 2020
+| 6.5" HD+ (720 × 1600 px) IPS LCD
+| Qualcomm Snapdragon 460
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="6" |8&nbsp;MP
+| 5000 mAh
+|-
+|[[Oppo A72 5G|A73 5G]] (A72 5G)
+|4 November 2020
+| rowspan="3" |6.5" FHD+ (1080 × 2400 px) IPS LCD
+| rowspan="2" |MediaTek Dimensity 720
+|128/265&nbsp;GB
+|8&nbsp;GB
+|16&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |4040 mAh
+|-
+| A53 5G
+| 18 December 2020
+| 128&nbsp;GB
+| 4/6/8&nbsp;GB
+| 16&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+|-
+| A93 (5G)
+| January 2021
+| Qualcomm Snapdragon 480 5G
+| 128/265&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |[[Android 11]]<br>ColorOS 11.1
+| rowspan="3" |5000 mAh
+|-
+| A53s 5G
+| 7 May 2021
+| rowspan="2" |6.52" HD+ (720 × 1600 px) IPS LCD
+| rowspan="2" |MediaTek Dimensity 700
+| 128&nbsp;GB
+| 6/8&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+|-
+| A93s (5G)
+| 30 July 2021
+| 128/265&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+|-
+! colspan="10" |
+|-
+| A94
+| 11 March 2021
+| 6.43" FHD+ (1080 × 2400 px) AMOLED
+| MediaTek Helio P95
+| 128&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP +2&nbsp;MP
+| 32&nbsp;MP
+| [[Android 11]]<br>ColorOS 11.1
+| 4310 mAh
+|-
+| [[Oppo A54|A54]]
+| 1 April 2021
+| 6.51" HD+ (720 × 1600 px) IPS LCD
+| MediaTek Helio P35
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="5" |16&nbsp;MP
+| [[Android 10]]<br>ColoOS 7.2
+| rowspan="3" |5000 mAh
+|-
+| A74 5G
+| 13 April 2021
+| rowspan="2" |6.5" FHD+ (1080 x 2400 px) IPS LCD
+| rowspan="2" | Qualcomm Snapdragon 480 5G
+| 128&nbsp;GB
+| 6/8&nbsp;GB
+| rowspan="2" |48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="5" |[[Android 11]]<br>ColorOS 11.1
+|-
+| A54 5G
+| 14 April 2021
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+|-
+| [[Oppo Reno5 Z|A94 5G]]
+| 3 May 2021
+| 6.43" FHD+ (1080p × 2400 px) Super AMOLED 
+| MediaTek Dimensity 800U
+| rowspan="2" |128&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 4310 mAh
+|-
+| A74
+| 10 May 2021
+| 6.43" FHD+ (1080 × 2400 px) AMOLED 
+| Qualcomm Snapdragon 662
+| 4/6/8&nbsp;GB
+| 48&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |5000 mAh
+|-
+| [[Oppo A16|A54s]]
+| 27 October 2021
+| 6.52" HD+ (720 × 1600 px) IPS LCD
+| MediaTek Helio G35
+| 128&nbsp;GB
+| 4/8&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+|-
+! colspan="10" |
+|-
+| A15
+| 15 October 2020
+| rowspan="2" |6.52" HD+ (720 × 1600 px) IPS LCD
+| rowspan="2" |MediaTek Helio P35
+| 32&nbsp;GB
+| 2/3&nbsp;GB
+| rowspan="4" |13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 5&nbsp;MP
+| rowspan="2" |[[Android 10]]<br>ColorOS 7.2
+| rowspan="2" |4230 mAh
+|-
+| A15s
+| 18 December 2020
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| rowspan="3" |8&nbsp;MP
+|-
+| A55 (5G)
+| 25 January 2021
+| 6.5" HD+ (720 × 1600 px) IPS LCD
+| MediaTek Dimensity 700
+| 128&nbsp;GB
+| 4/6/8&nbsp;GB
+| [[Android 11]]<br>ColorOS 11.1
+| 5000 mAh
+|-
+| A35
+| 26 April 2021
+| 6.52" HD+ (720 x 1600 px) IPS LCD
+| MediaTek Helio P35
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| [[Android 10]]<br>ColorOS 7.2
+| 4230 mAh
+|-
+| [[Oppo Reno5 Z|A95 (5G)]]
+| 8 May 2021
+| 6.43" FHD+ (1080 × 2400 px) AMOLED
+| MediaTek Dimensity 800U
+| 128/256&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |16&nbsp;MP
+| rowspan="4" |[[Android 11]]<br>ColorOS 11.1
+| 4310 mAh
+|-
+| [[Oppo A55|A55]]
+| 1 October 2021
+| 6.51" HD+ (720 × 1600 px) IPS LCD
+| MediaTek Helio G35
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |5000 mAh
+|-
+| A95
+| 16 November 2021
+| 6.43" FHD+ (1080 × 2400 px) AMOLED
+| Qualcomm Snapdragon 662
+| 128/256&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+|-
+| A55s
+| 18 April 2022
+| 6.5" HD+ (720 × 1600 px) IPS LCD
+| MediaTek Dimensity 700
+| 128&nbsp;GB
+| 6/8&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+|-
+! colspan="10" |
+|-
+| [[Oppo A16|A16]]
+| 7 July 2021
+| rowspan="3" |6.52" HD+ (720 × 1600 px) IPS LCD
+| rowspan="3" |MediaTek Helio G35
+| 32/64/256&nbsp;GB
+| 3/4&nbsp;GB
+| rowspan="2" |13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| rowspan="4" |[[Android 11]]<br>ColorOS 11.1
+| rowspan="2" |5000 mAh
+|-
+| [[Oppo A16|A16s]]
+| 14 August 2021
+| 64&nbsp;GB
+| 4&nbsp;GB
+|-
+| A16k
+| 8 November 2021
+| 32/64/128&nbsp;GB
+| 2/3/4/8&nbsp;GB
+| 13&nbsp;MP
+| 5&nbsp;MP
+| 4230 mAh
+|-
+| A56 (5G)
+| 16 November 2021
+| 6.5" HD+ (720 × 1600 px) IPS LCD
+| MediaTek Dimensity 700
+| 128&nbsp;GB
+| 4/6&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+| 5000 mAh
+|-
+| A96 (5G)
+| 12 January 2022
+| 6.43" FHD+ (1080 × 2400 px) AMOLED
+| Qualcomm Snapdragon 695 5G
+| rowspan="2" |128/256&nbsp;GB
+| 8/12&nbsp;GB
+| 48&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| [[Android 11]]<br>ColorOS 12
+| 4500 mAh
+|-
+| A36
+| 14 January 2022
+| rowspan="2" |6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| rowspan="2" |Qualcomm Snapdragon 680 4G
+| 6/8&nbsp;GB
+| rowspan="2" |13&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| rowspan="4" |[[Android 11]]<br>ColorOS 11.1
+| rowspan="2" |5000 mAh
+|-
+| A76
+| 18 February 2022
+| 128&nbsp;GB
+| 4/6&nbsp;GB
+|-
+| A96
+| 16 March 2022
+| 6.59" 90&nbsp;Hz FHD+ (1080 × 2412 px) IPS LCD
+| Qualcomm Snapdragon 680 4G
+| 128/256&nbsp;GB
+| 6/8&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| 5000 mAh
+|-
+| A16e
+| 24 March 2022
+| 6.52" HD+ (720 × 1600 px) IPS LCD
+| MediaTek Helio P22
+| 32/64&nbsp;GB
+| 3/4&nbsp;GB
+| 13&nbsp;MP
+| 5&nbsp;MP
+| 4230 mAh
+|-
+| A56s
+| 5 January 2023
+| 6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| MediaTek Dimensity 810
+| 128/256&nbsp;GB
+| 8&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+| [[Android 12]]<br>ColorOS 12.1
+| 5000 mAh
+|-
+! colspan="10" |
+|-
+| A57 (5G)
+| 15 April 2022
+| rowspan="3" |6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| MediaTek Dimensity 810
+| 128/256&nbsp;GB
+| 6/8&nbsp;GB
+| rowspan="2" |13&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |8&nbsp;MP
+| rowspan="10" |[[Android 12]]<br>ColorOS 12.1
+| rowspan="10" |5000 mAh
+|-
+| A57 (2022)
+| 27 May 2022
+| MediaTek Helio G35
+| rowspan="2" |64/128&nbsp;GB
+| 3/4&nbsp;GB
+|-
+| A77 5G
+| 1 June 2022
+| rowspan="2" |MediaTek Dimensity 810
+| 4/6&nbsp;GB
+| rowspan="2" |48&nbsp;MP + 2&nbsp;MP
+|-
+| A97
+| 12 July 2022
+| 6.6" FHD+ (1080 × 2408 px) IPS LCD
+| 256&nbsp;GB
+| 12&nbsp;GB
+| 12&nbsp;MP
+|-
+| A77 (OnePlus Nord N20 SE)
+| 3 August 2022
+| 6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| rowspan="4" |MediaTek Helio G35
+| rowspan="2" |64/128&nbsp;GB
+| 3/4&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |8&nbsp;MP
+|-
+| A57s
+| rowspan="2" |31 August 2022
+| rowspan="3" |6.56" HD+ (720 × 1612 px) IPS LCD
+| rowspan="2" |4&nbsp;GB
+|-
+| A57e
+| rowspan="2" |64&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+|-
+| [[Oppo A17|A17]]
+| 27 September 2022
+| 3/4&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+| 5&nbsp;MP
+|-
+| A77s
+| 5 October 2022
+| 6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| Qualcomm Snapdragon 680 4G
+| 128&nbsp;GB
+| 8&nbsp;GB
+| 8&nbsp;MP
+|-
+| [[Oppo A17|A17k]]
+| 13 October 2022
+| 6.56" HD+ (720 × 1612 px) IPS LCD
+| MediaTek Helio G35
+| 64&nbsp;GB
+| 3&nbsp;GB
+| 8&nbsp;MP
+| 5&nbsp;MP
+|-
+! colspan="10" |
+|-
+| [[Oppo A58 5G|A58 (5G)]] (A78 5G)
+| 8 November 2022
+| rowspan="3" |6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| rowspan="3" |MediaTek Dimensity 700
+| 128/256&nbsp;GB
+| 6/8&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |8&nbsp;MP
+| rowspan="3" |[[Android 12]]<br>ColorOS 12.1
+| rowspan="8" |5000 mAh
+|-
+| [[Oppo A58 5G|A58x]] (A1x)
+| 15 December 2022
+| 128&nbsp;GB
+| 6/8&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+|-
+| [[Oppo A58 5G|A78 5G]] (A58 5G in China)
+| 7 January 2023
+| 128/256&nbsp;GB
+| 4/8&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP
+|-
+| A98 (F23)
+| 9 May 2023
+| 6.72" 120&nbsp;Hz FHD+ (1080 × 2400 px) IPS LCD
+| Qualcomm Snapdragon 695 5G
+| 256&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| 64&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP
+| 32&nbsp;MP
+| rowspan="5" |[[Android 13]]<br>ColorOS 13.1
+|-
+| A78
+| 10 July 2023
+| 6.43" 90&nbsp;Hz FHD+ (1080 × 2400 px) IPS LCD
+| Qualcomm Snapdragon 680 4G
+| rowspan="2" |128/256&nbsp;GB
+| rowspan="3" |50&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+|-
+| [[Oppo A58|A58]]
+| 26 July 2023
+| 6.72" FHD+ (1080 × 2400 px) IPS LCD
+| rowspan="3" |MediaTek Helio G85
+| 6/8&nbsp;GB
+|-
+| [[Oppo A18|A38]]
+| 4 September 2023
+| rowspan="2" |6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| 128&nbsp;GB
+| 4/6&nbsp;GB
+| rowspan="2" |5&nbsp;MP
+|-
+| [[Oppo A18|A18]]
+| 27 September 2023
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| 8&nbsp;MP + 2&nbsp;MP
+|-
+! colspan="10" |
+|-
+| A1 Pro
+| 16 November 2022
+| 6.7" 120&nbsp;Hz FHD+ (1080 × 2412 px) OLED
+| Qualcomm Snapdragon 695 5G
+| 128/256&nbsp;GB
+| 8/12&nbsp;GB
+| 108&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| [[Android 13]]<br>ColorOS 13
+| 4800 mAh
+|-
+| [[Oppo A58 5G|A1x]] (A58x)
+| 31 March 2023
+| 6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| MediaTek Dimensity 700
+| 128&nbsp;GB
+| 6/8&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |8&nbsp;MP
+| [[Android 12]]<br>ColorOS 12.1
+| rowspan="4" |5000 mAh
+|-
+| A1
+| 4 April 2023
+| 6.72" 120&nbsp;Hz FHD+ (1080 × 2400 px) IPS LCD
+| Qualcomm Snapdragon 695 5G
+| 256&nbsp;GB
+| 8/12&nbsp;GB
+| rowspan="2" | 50&nbsp;MP + 2&nbsp;MP
+| rowspan="3" | [[Android 13]]<br>ColorOS 13.1
+|-
+|[[Oppo A79 5G|A1s]] (A2 / A79 5G / OnePlus Nord N30 SE 5G)
+| rowspan="2" |16 April 2024
+|6.72" 90&nbsp;Hz FHD+ (1080 × 2400 px) IPS LCD
+| rowspan="2" |MediaTek Dimensity 6020
+|256/512&nbsp;GB
+|4/8&nbsp;GB
+|-
+|A1i (A2x / A2m)
+|6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+|256&nbsp;GB
+|8/12&nbsp;GB
+|13&nbsp;MP
+|5&nbsp;MP
+|-
+! colspan="10" |
+|-
+| A2 Pro
+| 15 September 2022
+| 6.7" 120&nbsp;Hz FHD+ (1080 × 2412 px) AMOLED
+| MediaTek Dimensity 7050
+| 256/512&nbsp;GB
+| 8/12&nbsp;GB
+| 64&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+| rowspan="4" |[[Android 13]]<br>ColorOS 13.1
+| rowspan="4" |5000 mAh
+|-
+| A2x (A2m / A1i)
+| 12 October 2023
+| rowspan="2" |6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| rowspan="3" |MediaTek Dimensity 6020
+| rowspan="2" |128/256&nbsp;GB
+| 6/8&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+| rowspan="2" |5&nbsp;MP
+|-
+| A2m (A2x / A1i)
+| 25 October 2023
+| 4/6/8/12&nbsp;GB
+|-
+| [[Oppo A79 5G|A2]] (A1s / A79 5G / OnePlus Nord N30 SE 5G)
+| 3 November 2023
+| 6.72" 90&nbsp;Hz FHD+ (1080 × 2400 px) IPS LCD
+| 256/512&nbsp;GB
+| 12&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP
+| 8&nbsp;MP
+|-
+! colspan="10" |
+|-
+| [[Oppo A79 5G|A79 5G]] (A2 / A1s in China,  OnePlus Nord N30 SE 5G)
+| 27 October 2023
+| 6.72" 90&nbsp;Hz FHD+ (1080 × 2400 px) IPS LCD
+| rowspan="2" |MediaTek Dimensity 6020
+| 128/256&nbsp;GB
+| 4/8&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |[[Android 13]]<br>ColorOS 13.1
+| rowspan="2" |5000 mAh
+|-
+| A59 5G
+| 22 December 2023
+| 6.56" 90&nbsp;Hz HD+ (720 × 1612 px) IPS LCD
+| 128&nbsp;GB
+| 4/6&nbsp;GB
+| 13&nbsp;MP + 2&nbsp;MP
+|-
+! colspan="10" |
+|-
+| A3 Pro (China) (F27 Pro+ in India)
+| 12 April 2024
+| 6.7" 120&nbsp;Hz FHD+ (1080 × 2412 px) AMOLED
+| MediaTek Dimensity 7050
+| 256/512&nbsp;GB
+| 8/12&nbsp;GB
+| 64&nbsp;MP + 2&nbsp;MP
+| rowspan="4" |8&nbsp;MP
+| rowspan="8" |[[Android 14]]<br>ColorOS 14
+| 5000 mAh
+|-
+| A3 Pro (A80)
+| 21 June 2024
+| 6.67" 120&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| MediaTek Dimensity 6300
+| 128/256&nbsp;GB
+| 8&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+| 5100 mAh
+|-
+| A3 5G (China)
+| 2 July 2024
+| 6.7" 120&nbsp;Hz FHD+ (1080 × 2412 px) AMOLED
+| Qualcomm Snapdragon 695 5G
+| 256/512&nbsp;GB
+| 8/12&nbsp;GB
+| 5000 mAh
+|-
+| A3x (China) (K12x in India)
+| 27 July 2024
+| rowspan="5" |6.67" 120&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| rowspan="3" |MediaTek Dimensity 6300
+| 128/256/512&nbsp;GB
+| 4/6/8&nbsp;GB
+| 32&nbsp;MP + 2&nbsp;MP
+| rowspan="5" |5100 mAh
+|-
+| A3x 5G
+| 2 August 2024
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| 8&nbsp;MP + Auxiliary lens
+| rowspan="4" |5&nbsp;MP
+|-
+| A3 5G (A60 5G)
+| rowspan="3" |20 August 2024
+| 128&nbsp;GB
+| 6&nbsp;GB
+| 50&nbsp;MP + Auxiliary lens
+|-
+| A3x
+| rowspan="2" |Qualcomm Snapdragon 6s 4G Gen 1
+| 64/128/256&nbsp;GB
+| rowspan="2" |4/6/8&nbsp;GB
+| 8&nbsp;MP + Auxiliary lens
+|-
+| A3 (A40 / A40m / A60 (LATAM))
+| 128/256&nbsp;GB
+| 50&nbsp;MP + Auxiliary lens
+|-
+! colspan="10" |
+|-
+| A60
+| 26 April 2024
+| 6.67" 90&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| Qualcomm Snapdragon 680 4G
+| 128/256&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| rowspan="5" |[[Android 14]]<br>ColorOS 14
+| 5000 mAh
+|-
+| A80 (A3 Pro)
+| 2 September 2024
+| rowspan="4" |6.67" 120&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| rowspan="2" |MediaTek Dimensity 6300
+| 256&nbsp;GB
+| rowspan="4" |5100 mAh
+|-
+| A60 5G (A3 5G)
+| September 2024
+| 128&nbsp;GB
+| rowspan="2" |4&nbsp;GB
+| rowspan="3" |50&nbsp;MP + Auxiliary lens
+| rowspan="3" |5&nbsp;MP
+|-
+| A40 (A3)
+| rowspan="2" |October 2024
+| rowspan="2" |Qualcomm Snapdragon 6s 4G Gen 1
+| 128/256&nbsp;GB
+|-
+| A40m / A60 (LATAM)  (A3)
+| 256&nbsp;GB
+| 8&nbsp;GB
+|-
+! colspan="10" |
+|-
+| A5 Pro (China)
+| 27 December 2024
+| 6.7" 120&nbsp;Hz FHD+ (1080 × 2412 px) AMOLED
+| MediaTek Dimensity 7300
+| 256/512&nbsp;GB
+| 8/12&nbsp;GB
+| rowspan="5" |50&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| rowspan="9" |[[Android 15]]<br>ColorOS 15
+| 6000 mAh
+|-
+| A5 Pro
+| 25 February 2025
+| 6.67" 120&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| MediaTek Dimensity 6300
+| rowspan="2" |128/256&nbsp;GB
+| 6/8/12&nbsp;GB
+| rowspan="4" |8&nbsp;MP
+| rowspan="3" |5800 mAh
+|-
+| A5 Pro 4G
+| 17 March 2025
+| rowspan="2" |6.67" 90&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| Qualcomm Snapdragon 6s 4G Gen 1
+| 8&nbsp;GB
+|-
+| A5 Energy
+| 21 March 2025
+| MediaTek Dimensity 6300
+| 256/512&nbsp;GB
+| rowspan="2" |8/12&nbsp;GB
+|-
+| A5 (China)
+| 26 March 2025
+| 6.7" 120&nbsp;Hz FHD+ (1080 × 2412 px) AMOLED
+| Qualcomm Snapdragon 6 Gen 1
+| 128/256/512&nbsp;GB
+| 6500 mAh
+|-
+| A5x 4G
+| rowspan="3" | 15 May 2025
+| rowspan="2" | 6.67" 90&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| rowspan="2" | Qualcomm Snapdragon 6s 4G Gen1
+| 64/128&nbsp;GB
+| rowspan="3" | 4/6/8&nbsp;GB
+| 32&nbsp;MP
+| rowspan="2" | 5&nbsp;MP
+| rowspan="4" | 6000 mAh
+|-
+| [[Oppo A5 (2025)|A5 4G]]
+| rowspan="2" | 128/256&nbsp;GB
+| rowspan="2" | 50&nbsp;MP + 2&nbsp;MP
+|-
+| A5 (A6i (China))
+| rowspan="2" | 6.67" 120&nbsp;Hz HD+ (720 × 1604 px) IPS LCD
+| rowspan="2" | MediaTek Dimensity 6300
+| 8&nbsp;MP
+|-
+| A5x
+| 25 May 2025
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 32&nbsp;MP
+| 5&nbsp;MP
+|-
+! colspan="10" |
+|-
+| A6 Max (A6L)
+| 1 September 2025
+| rowspan="2" | 6.8" 120&nbsp;Hz 1280 × 2800 px AMOLED
+| rowspan="2" | Qualcomm Snapdragon 7 Gen 3
+| 256&nbsp;GB
+| 8&nbsp;GB
+| rowspan="5" | 50&nbsp;MP + 2&nbsp;MP
+| rowspan="2" | 32&nbsp;MP
+| rowspan="7" | [[Android 15]]<br>ColorOS 15
+| rowspan="5" | 7000 mAh
+|-
+| A6 GT
+| 9 September 2025
+| rowspan="2" | 256/512&nbsp;GB
+| 8/12&nbsp;GB
+|-
+| A6 Pro (China)
+| 12 September 2025
+| rowspan="3" | 6.57" 120&nbsp;Hz FHD+ (1080 x 2372 px) AMOLED
+| MediaTek Dimensity 7300
+| 8/12/16&nbsp;GB
+| rowspan="3" | 16&nbsp;MP
+|-
+| A6 Pro
+| 23 September 2025
+| MediaTek Helio G100
+| rowspan="2" | 128/256&nbsp;GB
+| 8&nbsp;GB
+|-
+| A6 Pro 5G
+| 29 September 2025
+| MediaTek Dimensity 6300
+| 6/8/12&nbsp;GB
+|-
+| A6x (A6t, A6c in China)
+| rowspan="2" | 2 December 2025
+| rowspan="12" | 6.75" 120&nbsp;Hz HD+ (720 × 1570 px) IPS LCD
+| Qualcomm Snapdragon 685
+| rowspan="2" | 64/128/256&nbsp;GB
+| rowspan="2" | 4/6&nbsp;GB
+| rowspan="2" | 13&nbsp;MP + QVGA
+| rowspan="2" | 5&nbsp;MP
+| rowspan="2" | 6500 mAh
+|-
+| A6x 5G (India)
+| rowspan="2" | MediaTek Dimensity 6300
+|-
+| A6 Pro 5G (India)
+| 5 January 2026
+| rowspan="6" |128/256&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| rowspan="6" |50&nbsp;MP + 2&nbsp;MP
+| rowspan="3" |16&nbsp;MP
+| rowspan="10" |[[Android 15]]<br>ColorOS 15
+| rowspan="3" |7000 mAh
+|-
+| A6s
+| 9 January 2026
+| Qualcomm Snapdragon 685
+|-
+| A6s 5G
+| rowspan="7" |13 January 2026
+| rowspan="2" |MediaTek Dimensity 6300
+| 6/8&nbsp;GB
+|-
+| A6x 5G
+| 4/6/8&nbsp;GB
+| 5&nbsp;MP
+| 6500 mAh
+|-
+| A6
+| Qualcomm Snapdragon 685
+| 4/6/8&nbsp;GB
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |7000 mAh
+|-
+| A6 5G
+| MediaTek Dimensity 6300
+| 6/8/12&nbsp;GB
+|-
+| A6t (A6x, A6c in China)
+| Qualcomm Snapdragon 685
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 13&nbsp;MP + QVGA
+| rowspan="2" |5&nbsp;MP
+| rowspan="2" |6500 mAh
+|-
+| A6t 5G
+| MediaTek Dimensity 6300
+| 128/256&nbsp;GB
+| 4/6/8&nbsp;GB
+| rowspan="2" |50&nbsp;MP + 2&nbsp;MP
+|-
+| A6t Pro
+| rowspan="2" |Qualcomm Snapdragon 685
+| rowspan="2" |128&nbsp;GB
+| 8&nbsp;GB
+| 8&nbsp;MP
+| 7000 mAh
+|-
+| A6c (China) (A6x, A6t)
+| 15 January 2026
+| 6&nbsp;GB
+| 13&nbsp;MP + QVGA
+| 5&nbsp;MP
+| 6500 mAh
+|-
+| A6s Pro
+| 3 March 2026
+| 6.57" 120&nbsp;Hz FHD+ (1080 × 2372 px) AMOLED
+| MediaTek Helio G100 Max
+| 256&nbsp;GB
+| 8&nbsp;GB
+| rowspan="3" | 50&nbsp;MP + 2&nbsp;MP
+| 50&nbsp;MP
+| [[Android 16]]<br>ColorOS 16
+| 7000 mAh
+|-
+| A6s 5G (India)
+| 18 March 2026
+| rowspan="3" |6.75" 120&nbsp;Hz HD+ (720 × 1570 px) IPS LCD
+| rowspan="2" |MediaTek Dimensity 6300
+| 128&nbsp;GB
+| 4/6&nbsp;GB
+| 5&nbsp;MP
+| rowspan="3" |[[Android 15]]<br>ColorOS 15
+| 6500 mAh
+|-
+| A6k (K14 in India)
+| rowspan="2" | 7 April 2026
+| 256&nbsp;GB
+| 8/12&nbsp;GB
+| 8&nbsp;MP
+| rowspan="3" | 7000 mAh
+|-
+| A6c
+| Unisoc T7250
+| 64/128&nbsp;GB
+| 4&nbsp;GB
+| 13&nbsp;MP + QVGA
+| 5&nbsp;MP
+|-
+| A6s Pro 5G
+| 17 April 2026
+| 6.57" 120&nbsp;Hz FHD+ (1080 × 2372 px) AMOLED
+| MediaTek Dimensity 6360 Max
+| 128/256/512&nbsp;GB
+| 8/12&nbsp;GB
+| 50&nbsp;MP + 2&nbsp;MP
+| 16&nbsp;MP
+| [[Android 16]]<br>ColorOS 16
+|-
+! colspan="10" |
+|-
+| A7 Pro Max
+| 07 August 2026
+| 6.78" 120&nbsp;Hz FHD+ (1272 × 2772 px) AMOLED
+| Qualcomm Snapdragon 4 Gen 5
+| 128/256/512&nbsp;GB
+| 6/8/12&nbsp;GB
+| rowspan="2" | 50&nbsp;MP + 2&nbsp;MP
+| 50&nbsp;MP
+| rowspan="2" | [[Android 16]]<br>ColorOS 16
+| 10000 mAh
+|-
+| A7 Pro
+| 11 September 2026
+| 6.57" 120&nbsp;Hz FHD+ (1080 × 2372 px) AMOLED
+| MediaTek Dimensity 6360 Max
+| 256&nbsp;GB
+| 6/8&nbsp;GB
+| 8&nbsp;MP
+| 8000 mAh
+|}
+
+== Oppo Find Series ==
+{{timeline of release years
+| range1 = 2011-
+| range1_color = #1EA366
+| 2011  = Oppo Find Me
+| 2012  = Oppo Finder
+| 2013a = Oppo Find 5
+| 2013b = Oppo Find Muse (''R821T'')
+| 2014a = Oppo Find 5 Mini
+| 2014b = Oppo Find 7
+| 2014c = Oppo Find 7a
+| 2018  = Oppo Find X
+| 2020a = Oppo Find X2
+| 2020b = Oppo Find X2 Pro
+| 2020c = Oppo Find X2 Neo
+| 2020d = Oppo Find X2 Lite
+| 2021a = Oppo Find X3
+| 2021b = Oppo Find X3 Pro
+| 2021c = Oppo Find X3 Neo
+| 2021d = Oppo Find X3 Lite
+| 2021e = Oppo Find N
+| 2022a = Oppo Find X5
+| 2022b = Oppo Find X5 Pro
+| 2022c = Oppo Find X5 Lite
+| 2022d = Oppo Find N2
+| 2022e = Oppo Find N2 Flip
+| 2023a = Oppo Find X6
+| 2023b = Oppo Find X6 Pro
+| 2023c = Oppo Find N3
+| 2023d = Oppo Find N3 Flip
+| 2024a = Oppo Find X7
+| 2024b = Oppo Find X7 Ultra
+| 2024c = Oppo Find X8
+| 2024d = Oppo Find X8 Pro
+| 2025a = Oppo Find N5
+| 2025b = Oppo Find X8s
+| 2025c = Oppo Find X8s+
+| 2025d = Oppo Find X8 Ultra
+| 2025e = Oppo Find X9
+| 2025f = Oppo Find X9 Pro
+| 2026a = Oppo Find N6
+| 2026b = Oppo Find X9s
+| 2026c = Oppo Find X9s Pro
+| 2026d = Oppo Find X9 Ultra
+| 2026e = Oppo Find X10 E
+| 2026f = Oppo Find X10
+| 2026g = Oppo Find X10 Pro Max
+}}
+
+=== Find 5 ===
+The Oppo Find 5 was released in America in February 2013. It featured clean lines, a thin rectangular shape, and an overall elegant appearance.<ref>{{cite web|url=http://reviews.cnet.com/smartphones/oppo-find-5/4505-6452_7-35604956.html|title=Oppo Find 5 is unlocked, stylish, and powerful|access-date=20 June 2017|archive-url=https://web.archive.org/web/20140301041225/http://reviews.cnet.com/smartphones/oppo-find-5/4505-6452_7-35604956.html|archive-date=1 March 2014|url-status=live}}</ref> The Oppo Find 5 had a pixel density of 441 ppm, which puts it in the highest range of [[List of mobile phones with HD display|the mobile phones with HD display]] at its release time. In July 2013, a refreshed Oppo Find 5 launched in China. The processor has been changed to Snapdragon 600 instead of the Snapdragon S4 Pro. The Android version was updated to Android 4.2.2 as well while other specifications remained the same.<ref>{{cite news|url=http://gsminsider.com/2013/07/refreshed-oppo-find-5-snapdragon-600/|title=Refreshed Oppo Find 5 Upgraded To Snapdragon 600 And Android 4.2 Jelly Bean|last1=Xiang|first1=Liu|date=4 July 2013|work=GSM Insider|access-date=4 July 2013|archive-url=https://web.archive.org/web/20130904031232/http://gsminsider.com/2013/07/refreshed-oppo-find-5-snapdragon-600/|archive-date=4 September 2013|url-status=usurped}}</ref>
+
+=== Find 7 ===
+[[File:OPPO Find 7.png|thumb|Oppo Find 7]]
+The Oppo Find 7 is a [[phablet]] with 3&nbsp;GB of RAM and a 2.5&nbsp; GHz Quad-Core processor.<ref>{{cite web|title=Oppo Find 7 vs. Samsung Galaxy Note 3: Spec by Spec Phablet Comparison|url=http://techmunchie.com/oppo-find-7-vs-samsung-galaxy-note-3-spec-by-spec-phablet-comparison|website=Techmunchie|access-date=24 March 2014|archive-url=https://web.archive.org/web/20140606210619/http://techmunchie.com/oppo-find-7-vs-samsung-galaxy-note-3-spec-by-spec-phablet-comparison|archive-date=6 June 2014|url-status=usurped}}</ref> The Oppo Find 7 is also available in another variant called the Find 7a, which has a 1080p screen and 2&nbsp;GB of RAM compared to the Find 7, which sports higher specs. It was announced on 19 March 2014 and released in April 2014. It is similar in design to the [[OnePlus One]] released in April 2014.
+
+=== Find X ===
+{{Main|Oppo Find X}}
+The Oppo Find X was launched on 19 June 2018 at Paris. The Find X features a design that is different from traditional smartphone designs. A pop up camera allows it to be a full screen smartphone with minimal bezels. It is powered by Qualcomm Snapdragon 845 processor and it operates on Android 8.1 (Oreo) with ColorOS 5.1.<ref>{{Cite web|url=https://www.gsmarena.com/oppo_find_x-7885.php|title=Oppo Find X - Full phone specifications|website=gsmarena.com|language=en-US|access-date=2018-06-21|archive-url=https://web.archive.org/web/20180620193235/https://www.gsmarena.com/oppo_find_x-7885.php|archive-date=2018-06-20|url-status=live}}</ref>
+
+=== Find X2 ===
+{{Main|Oppo Find X2}}
+The Oppo Find X2 & X2 Pro were launched globally on 6 March 2020, featuring the Qualcomm Snapdragon 865 processor, 65W SuperVOOC 2.0 Flash Charge, and on the Find X2 Pro, 10X hybrid zoom.
+{| class="wikitable sortable"
+|-
+! rowspan="2"|Model
+! rowspan="2"|Release date
+! rowspan="2"|Display
+! rowspan="2"|Chipset
+! colspan="2"|Memory
+! rowspan="2"|Rear camera
+! rowspan="2"|Front camera
+! rowspan="2"|Battery
+! rowspan="2"|Fast charging
+|-
+! ROM
+! RAM
+|-
+| Find X2 Lite
+| rowspan="2" | 21 May 2020
+| 6.4" Full HD+ (2400 × 1080 px) AMOLED
+| rowspan="2" | Qualcomm Snapdragon 765G
+| 128&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP + 8&nbsp;MP + 2 × 2&nbsp;MP
+| 32&nbsp;MP
+| rowspan="2" | 4025 mAh
+| rowspan="2" | 30W VOOC 4.0
+|-
+| Find X2 Neo
+| 6.5" Full HD+ (2400 × 1080 px) 90&nbsp;Hz AMOLED
+| 256&nbsp;GB
+| 12&nbsp;GB
+| 48&nbsp;MP + 13&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP
+| 44&nbsp;MP
+|-
+| Find X2
+| rowspan="2" | 6 March 2020
+| rowspan="2" | 6.7" Quad HD+ (3168 × 1440 px) 120&nbsp;Hz AMOLED
+| rowspan="2" | Qualcomm Snapdragon 865
+| 128/256&nbsp;GB
+| 8/12&nbsp;GB
+| 48&nbsp;MP + 13&nbsp;MP + 12&nbsp;MP
+| rowspan="2" | 32&nbsp;MP
+| 4200 mAh
+| rowspan="2" | 65W SuperVOOC 2.0
+|-
+| Find X2 Pro
+| 256/512&nbsp;GB
+| 12&nbsp;GB
+| 2 × 48&nbsp;MP + 13&nbsp;MP
+| 4260 mAh
+|}
+
+=== Find X3 ===
+{{Main|Oppo Find X3}}
+[[File:OPPO find x3 front.jpg|thumb|Oppo Find X3]]
+{| class="wikitable sortable"
+|-
+! rowspan="2"|Model
+! rowspan="2"|Release date
+! rowspan="2"|Display
+! rowspan="2"|Chipset
+! colspan="2"|Memory
+! rowspan="2"|Rear camera
+! rowspan="2"|Front camera
+! rowspan="2"|Battery
+! rowspan="2"|Fast charging
+|-
+! ROM
+! RAM
+|-
+| Find X3 Lite (Oppo Reno 5 5G)
+| rowspan="4" |March 2021
+| 6.43" Full HD+ (2400×1080 px) 90&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 765G
+| 128 GB
+| 8 GB
+| 64 MP (wide)
+8 MP (ultrawide)
+
+2x 2 MP (macro/depth)
+| rowspan="4" |32 MP
+| 4300 mAh
+| rowspan="2" |65 W SuperVOOC 2.0
+|-
+|Find X3 Neo (Oppo Reno 5 Pro+ 5G)
+| 6.55" Full HD+ (2400×1080 px) 90&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 865
+| 256 GB
+| 12 GB
+| 50 MP (wide)
+16 MP (ultrawide)
+
+13 MP (telephoto)
+
+2 MP (macro)
+| rowspan="3" |4500 mAh
+|-
+|Find X3
+| rowspan="2" |6.7" Quad HD+ (3216×1440 px) 120&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 870
+| 128/256 GB
+| 8 GB
+| rowspan="2" |50 MP (wide)
+50 MP (ultrawide)
+
+13 MP (telephoto)
+
+3 MP (macro)
+| rowspan="2" |65 W SuperVOOC 2.0<br>30 W Wireless
+|-
+|Find X3 Pro
+| Qualcomm Snapdragon 888
+| 256 GB
+|8/12&nbsp;GB
+|}
+
+=== Find N ===
+The Oppo Find N was released in December 2021. It was the world's first foldable with a creaseless display and with no gap. It also followed the footsteps of Samsung, with its ultra-thin-glass display on the main screen.
+{| class="wikitable sortable"
+|-
+! rowspan="2"|Model
+! rowspan="2"|Release date
+! rowspan="2"|Display
+! rowspan="2"|Chipset
+! colspan="2"|Memory
+! rowspan="2"|Rear camera
+! rowspan="2"|Front camera
+! rowspan="2"|Battery
+! rowspan="2"|Fast charging
+|-
+! ROM
+! RAM
+|-
+| Find N
+| December 2021
+| (folded) 5.49" 988×1972 px 60&nbsp;Hz AMOLED<br/>(unfolded) 7.1" 1792×1920 120&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 888
+| 256/512 GB
+| 8/12 GB
+| 50 MP (wide)
+16 MP (ultrawide)
+
+13 MP (Telephoto)
+| 32 MP (both front cameras)
+| 4500 mAh
+| 33 W (wired), 15 W (wireless), 10 W (reverse wireless charging)
+|-
+! colspan="10" |
+|-
+|Find N2
+| rowspan="2" |December 2022
+|(folded) 5.54" FHD+ (1080×2120 px) 120&nbsp;Hz AMOLED<br />(unfolded) 7.1" 1792×1920 120&nbsp;Hz LTPO AMOLED
+|Qualcomm Snapdragon 8+ Gen 1 (4&nbsp;nm)
+| rowspan="2" |256/512 GB
+|12/16 GB
+|50 MP (wide)
+32 MP (Telephoto)
+
+48 MP (ultrawide)
+|32 MP (both front cameras)
+|4520 mAh
+|67 W (wired), 10 W (reverse wired)
+|-
+|Find N2 Flip
+|(folded) 3.26" 382×720 px 60&nbsp;Hz AMOLED<br />(unfolded) 6.8" FHD+ (1080×2520 px) 120&nbsp;Hz LTPO AMOLED
+|MediaTek Dimensity 9000+
+|8/12/16 GB
+|50 MP (wide)
+8 MP (ultrawide)
+|32 MP
+|4300 mAh
+|44 W (wired)
+|-
+! colspan="10" |
+|-
+| [[OnePlus Open|Find N3]] (OnePlus Open)
+| November 2023
+| (folded) 7.82" QHD+ (2268x2440 px) 120&nbsp;Hz LTPO AMOLED
+| Qualcomm Snapdragon 8 Gen 2 (4&nbsp;nm)
+| 512 GB/1 TB
+| 12/16 GB
+| 48 MP (wide)
+64 MP (Telephoto)
+
+48 MP (ultrawide)
+| 32 MP (both front cameras)
+| 4805 mAh
+| 67 W (wired)
+|-
+|Find N3 Flip
+|August 2023
+|(folded) 3.26" 382×720 px 60&nbsp;Hz AMOLED<br />(unfolded) 6.8" FHD+ (1080×2520 px) 120&nbsp;Hz LTPO AMOLED
+|MediaTek Dimensity 9200
+|256/512 GB
+|12 GB
+|50 MP (wide)
+32 MP (Telephoto)
+
+48 MP (ultrawide)
+|32 MP
+|4300 mAh
+|44 W (wired)
+|}
+
+=== Find X5 ===
+{{Main|Oppo Find X5}}
+
+The Find X4 was skipped to the Find X5 as the number 4 in Chinese sounds like 'death'. The Find X5 Series was released on 24 February 2022. The Oppo Find X5 reuses the Snapdragon 888 chipset from 2021 while Find X5 Pro has the new Snapdragon 8 Gen 1 chipset (In China, the pro model uses Mediatek dimensity 9000 processor.) Both phones have no micro lens which was found on previous Find X3 phones (excluding Find X3 Lite and Neo models). An affordable version was also released, the Find X5 Lite aka Oppo Reno 7 5G. It has the same selfie camera, has microsd and a headphone jack that the flagship brothers do not have but has no stereo speaker, no telephoto lens and no wireless charging.
+{| class="wikitable sortable"
+|-
+! rowspan="2"|Model
+! rowspan="2"|Release date
+! rowspan="2"|Display
+! rowspan="2"|Chipset
+! colspan="2"|Memory
+! rowspan="2"|Rear camera
+! rowspan="2"|Front camera
+! rowspan="2"|Battery
+! rowspan="2"|Fast charging
+|-
+! ROM
+! RAM
+|-
+|Find X5 Lite (Oppo Reno 7 5G)
+| rowspan="3" |February 2022
+| 6.43" FHD+ (2400×1080 px) 90&nbsp;Hz AMOLED
+| MediaTek Dimensity 900
+| 256 GB
+| 8 GB
+|64 MP (wide)
+8 MP (ultrawide)
+
+2 MP (macro) 
+| rowspan="3" |32&nbsp;MP (wide)
+|4500 mAh
+|65 W SuperVOOC 2.0
+|-
+|Find X5
+| 6.55" FHD+ (2400×1080 px) 120&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 888
+| 128/256 GB
+| rowspan="2" |8 GB/12&nbsp;GB
+| rowspan="2" |50 MP (wide)
+50 MP (ultrawide)
+
+13 MP (telephoto) 
+|4800 mAh
+|80 W SuperVOOC 3.0<br>30 W Wireless
+|-
+|Find X5 Pro
+|6.7" QHD (3216×1440 px) 120&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 8 Gen 1
+| 256 GB/512&nbsp;GB
+|5000 mAh
+|80 W SuperVOOC 3.0<br>50 W Wireless
+|}
+
+=== Find X6 ===
+{{Main|Oppo Find X6}}
+[[File:Oppo Find X6 Pro.jpg|thumb|Oppo Find X6 Pro]]
+The Oppo Find X6 & X6 Pro were launched in [[China|mainland China]] on 21 March 2023, the only market where this series is available for sale.
+
+The Oppo Find X6 Pro utilises the [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon processors#Snapdragon 8 Gen 2 (2023)|8 Gen 2]], the highest specced Snapdragon chip in 2023. It features 5000 mAh battery capacity, an upgraded 100W SuperVOOC wired charging technology, and a triple lens setup headlined by the 1-inch type Sony IMX989 main sensor and Sony IMX890 sensors for both the ultrawide and the 2.8x-periscope telephoto lenses. The periscope telephoto lens is also capable of near-lossless 6 × hybrid zoom.<ref name=":0">{{Cite web |title=OPPO Launches New Find X6 Series with Three Main Camera System {{!}} OPPO Global |url=https://www.oppo.com/en/newsroom/press/find-x6-series-launch/ |access-date=2023-10-12 |website=OPPO |language=en-GB}}</ref><ref>{{Cite web |last=Sin |first=Ben |date=2023-03-27 |title=Oppo Find X6 Pro review: The new smartphone zoom king, but only in China |url=https://www.xda-developers.com/oppo-find-x6-pro-review/ |access-date=2023-10-12 |website=XDA Developers |language=en}}</ref>
+
+The Find X6 is powered by the [[List of MediaTek systems on chips#Dimensity 9000 Series|MediaTek Dimensity 9200]], with a battery capacity of 5000 mAh. Its triple lens setup also uses 50 MP sensors for all three lenses, but slightly downgrades the main and ultrawide sensors to the Sony IMX989 and ISOCELL JN1 respectively.
+
+Both phones are also equipped with custom-made MariSilicon X image processing NPU and software-based tuning co-developed with [[Hasselblad]].
+{| class="wikitable sortable"
+|-
+! rowspan="2" |Model
+! rowspan="2" |Release date
+! rowspan="2" |Display
+! rowspan="2" |Chipset
+! colspan="2" |Memory
+! rowspan="2" |Rear camera
+! rowspan="2" |Front camera
+! rowspan="2" |Battery
+! rowspan="2" |Fast charging
+|-
+! ROM
+! RAM
+|-
+| Find X6
+| rowspan="2" | 21 March 2023
+| 6.74" FHD+ (2772 × 1240 px) 120&nbsp;Hz AMOLED
+| MediaTek Dimensity 9200
+| rowspan="2" | 256/512&nbsp;GB
+| rowspan="2" | 12/16&nbsp;GB
+| rowspan="2" | 50&nbsp;MP + 50&nbsp;MP + 50&nbsp;MP
+| rowspan="2" | 32&nbsp;MP
+| 4800 mAh
+| 80W SuperVOOC
+|-
+| Find X6 Pro
+|6.82" Quad HD+ (3168 × 1440 px) 120&nbsp;Hz AMOLED
+|Qualcomm Snapdragon 8 Gen 2
+| 5000 mAh
+|100W SuperVOOC
+|}
+
+=== Find X7 ===
+{{Main|Oppo Find X7}}
+[[File:Oppo Find X7 Ultra.jpg|thumb|Oppo Find X7 Ultra]]
+The Oppo Find X7 & X7 Ultra were launched exclusively in [[China|mainland China]] on 8 January 2024.<ref name=":03">{{Cite web |last=Dayaram |first=Sareena |date=8 Jan 2024 |title=Oppo's 'Ultimate Camera Phone' Is Impressive, but You Can't Buy It |url=https://www.cnet.com/tech/mobile/oppos-ultimate-camera-phone-is-impressive-but-you-cant-buy-it/ |access-date=27 Jan 2024 |website=[[CNET]] |language=en}}</ref><ref name=":12">{{Cite web |last=Yordan |date=8 Jan 2024 |title=Oppo Find X7 Ultra is the first dual-periscope flagship, comes with second gen Sony 1-inch sensor |url=https://www.gsmarena.com/oppo_find_x7_ultra_is_the_first_dualperiscope_flagship_brings_new_sony_1inch_sensor-news-61141.php |access-date=27 Jan 2024 |website=GSMArena |language=en-US}}</ref>
+
+Touted as the first "Ultra" phone in the flagship Find X series, the Find X7 Ultra features a quad-camera setup that includes two [[Periscope lens|periscope telephoto lenses]], making it the first smartphone of its kind.<ref name=":03"/><ref name=":12"/><ref name=":2">{{Cite web |date=8 Jan 2024 |title=OPPO Find X7 Ultra Debuts World-First Quad Main Camera with HyperTone Image Engine {{!}} OPPO Global |url=https://www.oppo.com/en/newsroom/press/oppo-find-x7-ultra-hypertone-camera-system/ |access-date=27 Jan 2024 |website=[[Oppo]] |language=en-GB}}</ref> Oppo claimed that this quad-camera system is capable of covering between 14mm to 270mm equivalent focal lengths.<ref name=":2" /> The phone is powered by the [[Qualcomm Snapdragon]] [[List of Qualcomm Snapdragon processors#Snapdragon 8 Gen 3 (2024)|8 Gen 3]], the highest specced Snapdragon chip in 2024.{{citation needed|date=October 2024}}
+
+The Find X7 is powered by the [[List of MediaTek systems on chips#Dimensity 9000 Series|MediaTek Dimensity 9300]]. Its triple lens setup uses a 50 MP main sensor, a 50 MP ultrawide sensor and a 64 MP periscope telephoto lens capable of 3 × optical zoom.<ref name="vanilla">{{Cite web |title=Oppo Find X7 - Full phone specifications |url=https://www.gsmarena.com/oppo_find_x7-12778.php |access-date=2024-01-27 |website=www.gsmarena.com}}</ref> Both phones are also equipped with software-based tuning co-developed with [[Hasselblad]], as well as purported enhancements in computational photography.<ref name=":3">{{Cite web |title=Oppo teases the Find X7 and Find X7 Ultra, set to launch in China on 8 January |url=https://soyacincau.com/2023/12/29/oppo-teases-the-find-x7-and-find-x7-ultra-set-to-launch-in-china-on-8-january/ |access-date=2024-01-27 |website=SoyaCincau |language=en-US}}</ref><ref>{{Cite web |last=Dayaram |first=Sareena |date=9 Nov 2023 |title=Oppo Find X7 Series to Debut New Hasselblad Camera System |url=https://www.cnet.com/tech/mobile/oppo-find-x7-series-to-debut-new-hasselblad-camera-system/ |access-date=27 Jan 2024 |website=[[CNET]] |language=en}}</ref>
+{| class="wikitable sortable"
+|-
+! rowspan="2" |Model
+! rowspan="2" |Release date
+! rowspan="2" |Display
+! rowspan="2" |Chipset
+! colspan="2" |Memory
+! rowspan="2" |Rear camera
+! rowspan="2" |Front camera
+! rowspan="2" |Battery
+! rowspan="2" |Fast charging
+|-
+! ROM
+! RAM
+|-
+| Find X7
+| rowspan="2" | 8 January 2024
+| 6.78" FHD+ (2780 × 1274 px) 120&nbsp;Hz AMOLED
+| MediaTek Dimensity 9300
+| 256/512&nbsp;GB/1TB
+| rowspan="2" | 12/16&nbsp;GB
+| 50&nbsp;MP + 50&nbsp;MP + 64&nbsp;MP
+| rowspan="2" | 32&nbsp;MP
+| rowspan="2" | 5000 mAh
+| rowspan="2" | 100W SuperVOOC
+|-
+| Find X7 Ultra
+|6.82" Quad HD+ (3168 × 1440 px) 120&nbsp;Hz AMOLED
+|Qualcomm Snapdragon 8 Gen 3
+|256/512&nbsp;GB
+|50&nbsp;MP + 50&nbsp;MP + 50&nbsp;MP + 50&nbsp;MP
+|}
+
+=== Find X8 and X8 Pro ===
+{{Main|Oppo Find X8}}
+[[File:Star Grey Oppo Find X8.jpg|thumb|Oppo Find X8]]
+The Oppo Find X8 & X8 Pro was released on 21 November 2024.<ref name="The Times of India">{{Cite news |date=2024-11-21 |title=Oppo Find X8 series launched in India: Price, specs and more |url=https://timesofindia.indiatimes.com/technology/mobiles-tabs/oppo-find-x8-series-launched-in-india-price-specs-and-more/articleshow/115518583.cms |access-date=2024-11-22 |work=The Times of India |issn=0971-8257}}</ref>
+
+With a 1.5K 120&nbsp;Hz LTPO AMOLED display, an IP68 + IP69 rating, and a huge 5910 mAh battery that is bigger than the Find X7 Ultra, this phone is the first in India to feature the MediaTek Dimensity 9400 SoC.<ref name=":4">{{Cite web |date=2024-11-22 |title=Oppo Find X8 Pro price in India, Full review and Specs |url=https://techdroit360.com/b89-oppo-find-x8-pro-price-in-india-specs-review/ |access-date=2024-11-22 |language=en-US |archive-date=20 March 2025 |archive-url=https://web.archive.org/web/20250320203626/https://techdroit360.com/b89-oppo-find-x8-pro-price-in-india-specs-review/ |url-status=dead }}</ref><ref name="The Times of India"/>
+
+This time, Oppo chose to adopt the MediaTek chipset, which includes the most recent MediaTek Dimensity 9400. The CPU of the X8 and X8 Pro is same. The powerful Immortalis G925 GPU is included with the X8 Pro.<ref name=":4" /><ref name="The Times of India"/>
+
+The price of the Oppo Find X8 Pro, which will come in a single 16GB RAM + 512GB storage configuration, is Rs 99,999. In the meanwhile, there will be two RAM and storage options for the standard Oppo Find X8: 12GB + 256GB and 16GB + 512GB. These will retail for Rs 69,999 and Rs 79,999, respectively.<ref name="The Times of India"/>
+{| class="wikitable sortable"
+|-
+! rowspan="2" |Model
+! rowspan="2" |Release date
+! rowspan="2" |Display
+! rowspan="2" |Chipset
+! colspan="2" |Memory
+! rowspan="2" |Rear camera
+! rowspan="2" |Front camera
+! rowspan="2" |Battery
+! rowspan="2" |Fast charging
+|-
+! ROM
+! RAM
+|-
+| Find X8
+| rowspan="2" | 21 November 2024
+| 6.59 inches"  1256 x 2760 pixels 120&nbsp;Hz AMOLED
+| MediaTek Dimensity 9400
+| 256/512&nbsp;GB/1TB
+| rowspan="2" | 12/16&nbsp;GB
+| 50&nbsp;MP + 50&nbsp;MP + 50&nbsp;MP +
+| rowspan="2" | 32&nbsp;MP
+| 5630 mAh
+| rowspan="2" | 80W wired
+|-
+| Find X8 Pro
+|6.78 inches,  (1264 x 2780 pixel) 120&nbsp;Hz AMOLED
+|MediaTek Dimensity 9400
+|256/512&nbsp;GB
+|50&nbsp;MP + 50&nbsp;MP + 50&nbsp;MP + 50&nbsp;MP
+|5910 mAh
+|}
+
+=== Find X9 ===
+{{Main|Oppo Find X9}}
+[[File:Oppo Find X9 Titanium Grey.jpg|thumb|Oppo Find X9]]
+The OPPO Find X9 series was launched globally on October 28, 2025.
+
+=== Find X10 ===
+{{Main|Oppo Find X10}}
+The OPPO Find X10 series was launched globally on October 21, 2026.
+
+
+== Oppo Pad Series ==
+{{timeline of release years
+| range1 = 2022-
+| range1_color = #1EA366
+| 2022a = Oppo Pad
+| 2022b = Oppo Pad Air
+| 2023a = Oppo Pad 2
+| 2023b = Oppo Pad Air 2
+| 2024a = Oppo Pad Neo
+| 2024b = Oppo Pad 3 Pro
+| 2024c = Oppo Pad 3
+| 2025a = Oppo Pad 4 Pro
+| 2025b = Oppo Pad SE
+| 2025c = Oppo Pad 5
+| 2025d = Oppo Pad Air 5
+| 2026a = Oppo Pad 5 Pro
+| 2026b = Oppo Pad Mini
+| 2026c = Oppo Pad 6
+|2026d=Oppo Pad Air 6}}This was released in 2022 to compete with other Chinese tablets, like Xiaomi Mi Pad.
+{| class="wikitable sortable" 
+! rowspan="2" | Model 
+! rowspan="2" | Release date
+! rowspan="2" | Display 
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" |Front camera
+! rowspan="2" | Operating system 
+! rowspan="2" | Battery
+! rowspan="2" | Charging
+|-
+! ROM
+! RAM
+|-
+| Pad
+| 3 March 2022
+| 11.0" 120&nbsp;Hz WQXGA (1600 × 2560 px) IPS LCD
+| Qualcomm Snapdragon 870
+| 128/256&nbsp;GB
+| 6/8&nbsp;GB
+| 13&nbsp;MP
+| 8&nbsp;MP
+| [[Android 11]]<br>[[ColorOS|ColorOS 12]]
+| 8360 mAh
+| 33W
+|-
+| [[Oppo Pad Air|Pad Air]]
+| 1 June 2022
+| 10.36" (1200 × 2000 px) IPS LCD
+| Qualcomm Snapdragon 680
+| 64/128&nbsp;GB
+| 4/6&nbsp;GB
+| 8&nbsp;MP
+| 5&nbsp;MP
+| [[Android 12]]<br>[[ColorOS|ColorOS 12]]
+| 7100 mAh
+| 18W
+|-
+| Pad 2
+| 24 March 2023
+| 11.61" 144&nbsp;Hz (2000 × 2800 px) IPS LCD
+| MediaTek Dimensity 9000
+| 256/512&nbsp;GB
+| 8/12&nbsp;GB
+| 13&nbsp;MP
+| 8&nbsp;MP
+| [[Android 13]]<br>[[ColorOS|ColorOS 13.1]]
+| 9510 mAh
+| 67W
+|-
+| Pad Air2
+| 27 November 2023
+| rowspan="2" | 11.4" 90&nbsp;Hz (1720 × 2408 px) IPS LCD
+| rowspan="2" | MediaTek Helio G99
+| 128/256&nbsp;GB
+| rowspan="2" | 6/8&nbsp;GB
+| rowspan="2" | 8&nbsp;MP
+| rowspan="2" | 8&nbsp;MP
+| rowspan="2" |[[Android 13]]<br>[[ColorOS|ColorOS 13.2]]
+| rowspan="2" |8000 mAh
+| rowspan="2" | 33W
+|-
+| [[Oppo Pad Neo|Pad Neo]]
+| 16 January 2024
+| 128&nbsp;GB
+|-
+| Pad 3 Pro
+| 30 October 2024
+| 12.1" 144&nbsp;Hz (2120 × 3000 px) IPS LCD
+| Qualcomm Snapdragon 8 Gen 3
+| 256/512&nbsp;GB/1TB
+| 8/12/16&nbsp;GB
+| 13&nbsp;MP
+| 8&nbsp;MP
+| [[Android 14]]<br>[[ColorOS|ColorOS 14.1]]
+| 9510 mAh
+| rowspan="3" | 67W
+|-
+| Pad 3
+| 29 November 2024
+| 11.61" 144&nbsp;Hz (2000 × 2800 px) IPS LCD
+| MediaTek Dimensity 8350
+| 128/256/512&nbsp;GB
+| 8/12&nbsp;GB
+| 8&nbsp;MP
+| 8&nbsp;MP
+| [[Android 15]]<br>[[ColorOS|ColorOS 15]]
+| 9520 mAh
+|-
+| Pad 4 Pro
+| 10 April 2025
+| 13.2" 144&nbsp;Hz (2400 × 3392 px) IPS LCD
+| Qualcomm Snapdragon 8 Elite
+| 256/512&nbsp;GB
+| 8/12/16&nbsp;GB
+| 13&nbsp;MP
+| 8&nbsp;MP
+| [[Android 15]]<br>[[ColorOS|ColorOS 15]]
+| 12140 mAh
+|-
+| Pad SE
+| 23 May 2025
+| 11.0" 90&nbsp;Hz WUXGA (1200 × 1920 px) IPS LCD
+| MediaTek Helio G100
+| 128/256&nbsp;GB
+| 4/6/8&nbsp;GB
+| 5&nbsp;MP
+| 5&nbsp;MP
+| [[Android 15]]<br>[[ColorOS|ColorOS 15]]
+| 9340 mAh
+| 33W
+|-
+| Pad 5
+| 22 October 2025
+| 12.1" 144&nbsp;Hz (2120 × 3000 px) IPS LCD
+| MediaTek Dimensity 9400+
+| 128/256/512&nbsp;GB
+| 8/12/16&nbsp;GB
+| rowspan="2" | 8&nbsp;MP
+| rowspan="2" | 8&nbsp;MP
+| rowspan="5" | [[Android 16]]<br>[[ColorOS|ColorOS 16]]
+| 10420 mAh
+| 67W
+|-
+| Pad Air5 
+| 31 December 2025
+| 12.1" 120&nbsp;Hz (1980 × 2800 px) IPS LCD
+| MediaTek Dimensity 7300 Ultra
+| 128/256&nbsp;GB
+| 8/12&nbsp;GB
+| 10050 mAh
+| 33W
+|-
+| Pad 5 Pro
+| rowspan="2" | 21 April 2026
+| 13.2" 144&nbsp;Hz (2120 x 3000 px) IPS LCD
+| Qualcomm Snapdragon 8 Elite Gen 5
+| rowspan="3" | 256/512&nbsp;GB
+| 8/12/16&nbsp;GB
+| rowspan="2" | 13&nbsp;MP
+| rowspan="3" | 8&nbsp;MP
+| 13380 mAh
+| rowspan="3" | 67W
+|-
+| Pad Mini
+| 8.8" 144&nbsp;Hz (1680 x 2520 px) AMOLED
+| Qualcomm Snapdragon 8 Gen 5
+| 8/12&nbsp;GB
+| 8000 mAh
+|-
+| Pad 6
+| 29 May 2026
+| 12.1" 144&nbsp;Hz (2120 x 3000 px) IPS LCD
+| MediaTek Dimensity 9500s
+| 8/12/16&nbsp;GB
+| 8&nbsp;MP
+| 10420 mAh
+|}
+
+== Oppo Neo Series ==
+{{timeline of release years
+| range1 = 2014-
+| range1_color = #1EA366
+| 2014a  = [[Oppo Neo]]
+| 2014b  = [[Oppo Neo 3]]
+| 2014c = [[Oppo Neo 5]]
+| 2015a = [[Oppo Neo 5 (2015)|Oppo Neo 5s]]
+| 2015b = [[Oppo Neo 5 (2015)]]
+| 2015c = [[Oppo Neo 7]]
+}}
+The '''Oppo Neo''' series was a line of budget-friendly, entry-level smartphones, primarily active between 2014 and 2015.
+
+{| class="wikitable sortable" 
+! rowspan="2" | Model 
+! rowspan="2" | Release date
+! rowspan="2" | Display 
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! colspan="2" | Camera
+! rowspan="2" | Operating system 
+! rowspan="2" | Battery
+! rowspan="2" | Charging
+|-
+! ROM
+! RAM
+! Rear camera 
+! Front camera
+|-
+| [[Oppo Neo|Neo]]
+| February 2014
+| 4.5" WVGA (480 × 800 px) IPS LCD
+| rowspan="2" | MediaTek MT6572
+| rowspan="3" | 4&nbsp;GB
+| 512&nbsp;MB
+| rowspan="3" | 5&nbsp;MP
+| rowspan="5" | 2&nbsp;MP
+| rowspan="2" | [[Android Jelly Bean|Android 4.2]]<br>[[ColorOS]]
+| rowspan="3" | 1900 mAh
+| rowspan="6" | 5W
+|-
+| [[Oppo Neo 3|Neo 3]]
+| rowspan="2" | August 2014
+| rowspan="4" | 4.5" FWVGA (480 x 854 px) IPS LCD
+| rowspan="5" | 1&nbsp;GB
+|-
+| [[Oppo Neo 5|Neo 5]]
+| Qualcomm Snapdragon 400
+| [[Android Jelly Bean|Android 4.3]]<br>[[ColorOS|ColorOS 1.4]]
+|-
+| [[Oppo Neo 5 (2015)|Neo 5s]]
+| May 2015
+| Qualcomm Snapdragon 410
+| 8&nbsp;GB
+| rowspan="3" | 8&nbsp;MP
+| rowspan="2" | [[Android KitKat|Android 4.4.2]]<br>[[ColorOS|ColorOS 2.0]]
+| rowspan="2" | 2000 mAh
+|-
+| [[Oppo Neo 5 (2015)|Neo 5 (2015)]]
+| August 2015
+| MediaTek MT6582
+| 8/16&nbsp;GB
+|-
+| [[Oppo Neo 7|Neo 7]]
+| October 2015
+| 5.0" qHD (540 × 960 px) IPS LCD
+| MediaTek MT6582 (3G model)<br>Qualcomm Snapdragon 410 (4G model)
+| 16&nbsp;GB
+| 5&nbsp;MP
+| [[Android Lollipop|Android 5.1]]<br>[[ColorOS|ColorOS 2.1]]
+| 2420 mAh
+|}
+
+== Oppo N Series ==
+=== N1 ===
+{{Main|Oppo N1}}
+
+[[File:OPPO N1 (15059746038).jpg|thumb|Oppo N1]]
+On 23 September 2013, Oppo announced the N1, which has a 5.9″ 1080p display (373 ppi), 1.7&nbsp;GHz Qualcomm Snapdragon 600 processor,  3,610mAh battery, 16&nbsp;GB or 32&nbsp;GB of storage, 2&nbsp;GB RAM, and a 13&nbsp;MP camera that can rotate, touch-panel on the back, and option to flash [[CyanogenMod]].<ref>{{cite news|url=http://www.droid-life.com/2013/09/23/oppo-announces-the-n1-ships-with-option-to-flash-cyanogenmod/|title=Oppo Announces the N1, Ships With Option to Flash CyanogenMod|date=23 September 2013|website=Droid Life|access-date=20 June 2017|archive-url=https://web.archive.org/web/20161002141540/http://www.droid-life.com/2013/09/23/oppo-announces-the-n1-ships-with-option-to-flash-cyanogenmod/|archive-date=2 October 2016|url-status=live|author1=Kellen }}</ref> It was released in December 2013.
+
+=== N1 mini ===
+Oppo announced the N1 mini in August 2014, The N1 mini uses a 5.0" IPS LCD HD 720p Display, powered by the Qualcomm Snapdragon 400 1.6&nbsp;GHz. The N1 mini uses a 2,140mAh battery. It has 16&nbsp;GB of storage, 2&nbsp;GB RAM. The N1 mini uses a 13&nbsp;MP rotating pop-up main camera. It runs on [[Android Jelly Bean|Android 4.3 Jelly Bean]], [[ColorOS|ColorOS 1.4]] UI.
+
+=== N3 ===
+{{Main|Oppo N3}}
+
+A successor, the Oppo N3, is priced at $449 as of early 2016. The N3 has a slightly smaller 5.5" Full HD screen compared to 5.9" screen on the N1. It also has more powerful specs with Qualcomm Snapdragon 801 processor with 3&nbsp;GB of RAM and 32&nbsp;GB of storage. The Oppo N3 has a rotate 16&nbsp;MP camera with Schneider lens which can rotate 180° to the front as selfie camera. It runs on Android 4.4 KitKat with customized ColorOS 2.1 UI. The N3 has a 3000mAh battery and a fingerprint scanner on the back.
+{| class="wikitable"
+|+
+! rowspan="2" |Model
+! rowspan="2" |Release date
+! rowspan="2" |Display
+! rowspan="2" |Chipset
+! colspan="2" |Memory
+! rowspan="2" |Rotating camera (rear + front)
+! rowspan="2" |OS
+! rowspan="2" |Battery
+|-
+!ROM
+!RAM
+|-
+|N1
+|December 2013
+|5.9" Full HD (1080x1920) IPS LCD 
+|Qualcomm Snapdragon 600 (S4 Pro)
+|16/32GB
+| rowspan="3" |2GB
+| rowspan="2" |13 MP
+|Android 4.2 (4.3 if using CyanogenMod)
+|3610mAh
+|-
+|N1 mini
+|August 2014
+|5" HD (720x1280) IPS LCD
+|Qualcomm Snapdragon 400
+|16GB
+|Android 4.3 (ColorOS 1.4)
+|2140mAh
+|-
+|N3
+|January 2015
+|5.5" Full HD (1080x1920) IPS LCD
+|Qualcomm Snapdragon 801
+|32GB
+|16 MP
+|Android 4.4 (ColorOS 2)
+|3000mAh
+|}
+
+== Oppo R Series ==
+The Oppo R Series focused on mobile photography. The Oppo R Series was discontinued in 2019 and was replaced by the Oppo Reno Series.<ref>{{Cite web|url=https://www.oppo.com/en/events/stories-of-r-series/|title=OPPO - The Stories of R Series Smartphone {{!}} OPPO Global|website=oppo.com|access-date=2018-10-06|archive-url=https://web.archive.org/web/20181006075744/https://www.oppo.com/en/events/stories-of-r-series/|archive-date=2018-10-06|url-status=live}}</ref>
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | OS
+! rowspan="2" | Battery
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+|R1
+|April 2014
+| rowspan="4" | 5" HD (720x1280)
+IPS LCD
+|MediaTek MT6582
+| rowspan="3" | 16&nbsp;GB
+| rowspan="2" | 1&nbsp;GB
+|8&nbsp;MP
+| rowspan="6" | 5&nbsp;MP
+|[[Android Jelly Bean|Android 4.2]]
+| rowspan="2" | 2410mAh
+|
+|-
+|R1s
+|June 2014
+|Qualcomm Snapdragon 400
+| rowspan="2" | 13&nbsp;MP
+|[[Android Jelly Bean|Android 4.3]]
+|<ref>{{cite web|url=https://www.gsmarena.com/oppo_r1s-6329.php|title=Oppo R1S - Full phone specifications|website=gsmarena.com|access-date=2018-06-14|archive-url=https://web.archive.org/web/20180614144257/https://www.gsmarena.com/oppo_r1s-6329.php|archive-date=2018-06-14|url-status=live}}</ref>
+|-
+|R1x
+|Jan 2015
+|Qualcomm Snapdragon 615
+|2&nbsp;GB
+|[[Android KitKat|Android 4.4]]
+|2420mAh
+|
+|-
+|R3
+|June 2014
+|Qualcomm Snapdragon 400
+|8&nbsp;GB
+|1&nbsp;GB
+|8&nbsp;MP
+|Android 4.3
+|2410mAh
+|<ref>{{cite web|url=https://www.gsmarena.com/oppo_r3-6437.php|title=OPPO R3 Specs|access-date=2018-06-14|archive-url=https://web.archive.org/web/20180614144312/https://www.gsmarena.com/oppo_r3-6437.php|archive-date=2018-06-14|url-status=live}}</ref>
+|-
+|R5
+|October 2014
+| rowspan="2" | 5.2" Full HD (1080x1920) AMOLED
+| rowspan="6" | Qualcomm Snapdragon 615
+|16&nbsp;GB
+|2&nbsp;GB
+| rowspan="7" | 13&nbsp;MP
+| rowspan="2" | Android 4.4.4
+| rowspan="2" | 2000mAh
+|<ref>{{cite web|url=https://www.gsmarena.com/oppo_r5-6753.php|title=OPPO R5 Specs|access-date=2018-06-14|archive-url=https://web.archive.org/web/20180614144301/https://www.gsmarena.com/oppo_r5-6753.php|archive-date=2018-06-14|url-status=live}}</ref>
+|-
+|R5s
+|August 2015
+|32&nbsp;GB
+| rowspan="2" | 3&nbsp;GB
+|
+|-
+|[[Oppo R7|R7]]
+| rowspan="2" | May 2015
+|5" Full HD (1080x1920) AMOLED
+|16&nbsp;GB
+| rowspan="4" | 8&nbsp;MP
+| rowspan="2" | Android 4.4.2
+|2320mAh
+|
+|-
+|R7+
+|6" Full HD (1080x1920) AMOLED
+|32&nbsp;GB/
+64&nbsp;GB
+|3&nbsp;GB/
+4&nbsp;GB
+|4100mAh
+|
+|-
+|[[Oppo R7s|R7s]]
+| rowspan="2" | October 2015
+|5.5" Full HD (1080x1920) AMOLED
+|32&nbsp;GB
+|4&nbsp;GB
+| rowspan="4" | Android 5.1
+|3070mAh
+|
+|-
+|R7 Lite
+|5" HD
+(720x1080) AMOLED
+|16&nbsp;GB
+|2&nbsp;GB
+|2320mAh
+|
+|-
+|R9 (F1 Plus)
+| rowspan="2" | March 2016
+|5.5" Full HD (1080x1920)
+AMOLED
+|MediaTek MT6755
+|64&nbsp;GB
+| rowspan="3" | 4&nbsp;GB
+| rowspan="4" | 16&nbsp;MP
+|2850mAh
+|
+|-
+|R9+
+|6" Full HD (1080x1920) IPS LCD
+|Qualcomm Snapdragon 652
+|64&nbsp;GB
+/128&nbsp;GB
+| rowspan="3" | 16&nbsp;MP
+|4120mAh
+|
+|-
+|R9s
+| rowspan="2" | October 2016
+|5.5" Full HD (1080x1920) AMOLED
+|Qualcomm Snapdragon 625
+| rowspan="2" | 64&nbsp;GB
+| rowspan="2" | Android 6.0.1
+|3010mAh
+|
+|-
+|R9s+
+|6" Full HD (1080x1920) AMOLED
+|Qualcomm Snapdragon 653
+|6&nbsp;GB
+|4000mAh
+|
+|-
+|[[Oppo R11|R11]]
+| rowspan="2" | June 2017
+|5.5" Full HD (1080x1920) AMOLED
+| rowspan="4" | Qualcomm Snapdragon 660
+|64&nbsp;GB
+/128&nbsp;GB
+|4&nbsp;GB
+/6&nbsp;GB
+| rowspan="4" | 16&nbsp;MP +
+20&nbsp;MP
+| rowspan="6" | 20&nbsp;MP
+| rowspan="4" | Android 7.1
+|3000mAh
+|
+|-
+|R11+
+|6" Full HD (1080x1920) IPS LCD
+| rowspan="3" | 64&nbsp;GB
+|6&nbsp;GB
+|4000mAh
+|
+|-
+|R11s
+| rowspan="2" | October 2017
+|6" Full HD+ (1080x2160) AMOLED
+|4&nbsp;GB
+|3200mAh
+|
+|-
+|R11s+
+|6.43" Full HD+ (1080x2160) AMOLED
+|6&nbsp;GB
+|4000mAh
+|
+|-
+|R15
+| rowspan="2" | March 2018
+| rowspan="2" | 6.28" Full HD+ (1080x2280) AMOLED
+|MediaTek Helio P60
+| rowspan="6" | 128&nbsp;GB
+|4&nbsp;GB
+/8&nbsp;GB
+|16&nbsp;MP + 5&nbsp;MP
+| rowspan="6" | Android 8.1
+|3450mAh
+|
+|-
+|[[Oppo R15 Pro|R15 Pro]]
+| rowspan="2" | Qualcomm Snapdragon 660
+| rowspan="2" | 6&nbsp;GB
+|16&nbsp;MP +
+20&nbsp;MP
+|3430mAh
+|
+|-
+|R15x
+|October 2018
+| rowspan="3" | 6.4" Full HD+ (1080x2340) AMOLED
+|16&nbsp;MP + 2&nbsp;MP
+| rowspan="4" | 25&nbsp;MP
+|3600mAh
+|
+|-
+|[[Oppo R17|R17]]
+| rowspan="2" | August 2018
+|Qualcomm Snapdragon 670
+| rowspan="2" | 6&nbsp;GB
+/8&nbsp;GB
+|16&nbsp;MP + 5&nbsp;MP
+|3500mAh
+|
+|-
+|[[Oppo R17|R17 Pro]]
+|Qualcomm Snapdragon 710
+|12&nbsp;MP + 20&nbsp;MP + TOF
+|3700mAh
+|
+|-
+|[[Oppo R17|R17 Neo]]
+|November 2018
+|6.41" Full HD+ (1080x2340) AMOLED
+|Qualcomm Snapdragon 660
+|4&nbsp;GB
+|16&nbsp;MP + 2&nbsp;MP
+|3600mAh
+|
+|}
+
+== Oppo K Series ==
+The Oppo K Series is a new smartphone series by Oppo which focuses on gaming devices.<ref name= note>The Oppo K1 will compete with the Huawei Mate 20x, having Oppo's answer to Huawei's GPU Turbo, which is Hyper Boost Tech.</ref> The first phone that will be launched on the K Series is the Oppo K1.
+
+=== Oppo K1 ===
+The Oppo K1 was announced at Oppo's special event in China on 10 October 2018.<ref>{{cite web|url=https://www.firstpost.com/tech/news-analysis/oppo-to-launch-a-new-k-series-phone-with-in-display-fingerprint-sensor-on-10-oct-5290491.html|title=OPPO TO LAUNCH A NEW K-SERIES PHONE WITH IN-DISPLAY FINGERPRINT SENSOR ON 10 OCT|date=30 September 2018|access-date=2018-10-06|archive-url=https://web.archive.org/web/20181006154801/https://www.firstpost.com/tech/news-analysis/oppo-to-launch-a-new-k-series-phone-with-in-display-fingerprint-sensor-on-10-oct-5290491.html|archive-date=2018-10-06|url-status=live}}</ref> It features the Water-drop notch design language of Oppo and Vivo phones and an under-display fingerprint sensor. Its main difference from the other Oppo series is its chipset, sporting a Snapdragon 660 processor.<ref>{{Cite news|url=https://www.androidauthority.com/oppo-k1-announced-913086/|title=Oppo K1 announced: The most affordable phone with an in-display fingerprint sensor?|date=2018-10-11|work=Android Authority|access-date=2018-10-11|language=en-US|archive-url=https://web.archive.org/web/20181011170054/https://www.androidauthority.com/oppo-k1-announced-913086/|archive-date=2018-10-11|url-status=live}}</ref> Oppo K1 comes with 6.41-inch Full HD+ AMOLED display. It also has 4&nbsp;GB RAM and 64&nbsp;GB storage. The phone features 16 MP + 2 MP dual camera along with 25 MP selfie camera. It also packs a 3600 mAh battery.<ref>{{Cite web|url=https://gadgets.techlomedia.in/oppo-k1-4626.html|title=Oppo K1 Specifications and Price|date=2019-02-25|work=Techlomedia gadgets|access-date=2019-02-25|language=en-US}}</ref>
+
+=== Oppo K3 ===
+The Oppo K3 was officially released in May 2019, but made available to buy on 23 July via Amazon in India.<ref>{{Cite web|url=https://www.businesstoday.in/technology/launch/oppo-k3-with-pop-up-selfie-camera-snapdragon-710-soc-launched-in-india-check-price-specifications-launch-offers/story/366098.html|title=Oppo K3 with pop-up selfie camera, Snapdragon 710 SoC launched in India: Check price, specifications, launch offers|website=www.businesstoday.in|date=20 July 2019 |access-date=2019-07-21|archive-url=https://web.archive.org/web/20190721064734/https://www.businesstoday.in/technology/launch/oppo-k3-with-pop-up-selfie-camera-snapdragon-710-soc-launched-in-india-check-price-specifications-launch-offers/story/366098.html|archive-date=2019-07-21|url-status=live}}</ref> The phone features 6.5-inch full-screen FHD+ AMOLED and waterdrop notch. Besides, the K3 shares similar design, hardware specs and software to Realme X, the Snapdragon 710 SoC, ColorOS 6.0 based on Android 9.0 Pie and under-display fingerprint scanner. It comes with either 6 or 8 GB RAM, and 64 or 128 GB storage. There's a dual-camera 16 MP + 2 MP setup on the back and 16 MP motorized pop-up camera on the front. It packs a 3765mAh battery with VOOC 3.0 fast charging tech.
+
+=== Oppo K5 ===
+The Oppo K5 was announced on 10 October 2019. The phone features a 6.4" AMOLED screen with Full HD+ resolution with 19.5:9 aspect ratio. It also features an under-display fingerprint scanner. Oppo K5 is powered by the Qualcomm Snapdragon 730G processor with 6 or 8&nbsp;GB of RAM and 128/256&nbsp;GB of storage, packing a 4000mAh battery with VOOC 4.0 30W fast charging, which can charged from 0 to 67% in 30 minutes and fully charged in 73 minutes. It also has a quad-camera setup of 64&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP and a 32&nbsp;MP selfie camera on the waterdrop notch. The K5 runs Android 9.0 Pie with customized ColorOS 6.1 UI.
+
+=== Oppo K7 5G ===
+Oppo K7 5G is a smartphone first announced on 4 August 2020. It has a 6.4" FHD+ AMOLED display. Oppo K7 5G uses an octa-core, 2.4&nbsp;GHz, 7&nbsp;nm Snapdragon 765G processor. The smartphone comes with 8 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 48 megapixels, accompanied by an 8 MP ultrawide camera, a 2 MP depth sensor, and a 2 MP monochrome camera. The primary front camera is 32 MP. The battery size is 4200 mAh.
+
+=== Oppo K7x ===
+Oppo K7x is a smartphone first announced on 4 November 2020. It has a 6.5" FHD+ IPS display running at a 90&nbsp;Hz refresh rate. Oppo K7x uses an octa-core, 2.0&nbsp;GHz, 7&nbsp;nm Dimensity 720 processor. The smartphone comes with either 6 or 8 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 48 megapixels, accompanied by an 8 MP ultrawide camera, a 2 MP depth sensor, and a 2 MP macro camera. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K9 ===
+Oppo K9 is a smartphone first announced on 6 May 2021. It has a 6.43" FHD+ AMOLED display running at a 90&nbsp;Hz refresh rate. Oppo K9 uses an octa-core, 2.8&nbsp;GHz, 7&nbsp;nm Snapdragon 768G processor. The smartphone comes with 8 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 64 megapixels, accompanied by an 8 MP ultrawide camera, and a 2 MP macro camera. The primary front camera is 32 MP. The battery size is 4300 mAh.
+
+=== Oppo K9 Pro ===
+Oppo K9 Pro is a smartphone first announced on 26 September 2021. It has a 6.43" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K9 Pro uses an octa-core, 3.0&nbsp;GHz, 6&nbsp;nm Dimensity 1200 processor. The smartphone comes with 8/12 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 64 megapixels, accompanied by an 8 MP ultrawide camera, and a 2 MP macro camera. The primary front camera is 32 MP. The battery size is 4500 mAh.
+
+=== Oppo K9s ===
+Oppo K9s is a smartphone first announced on 20 October 2021. It has a 6.59" FHD+ IPS LCD running at a 120&nbsp;Hz refresh rate. Oppo K9s uses an octa-core, 2.4&nbsp;GHz, 6&nbsp;nm Snapdragon 778G processor. The smartphone comes with either 6 or 8 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 64 megapixels, accompanied by an 8 MP ultrawide camera, and a 2 MP macro camera. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K9x ===
+Oppo K9x is a smartphone first announced on 23 December 2021. It has a 6.49" FHD+ IPS LCD running at a 90&nbsp;Hz refresh rate. Oppo K9x uses an octa-core, 2.4&nbsp;GHz, 6&nbsp;nm Dimensity 810 processor. The smartphone comes with either 6 or 8 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 64 megapixels, accompanied by an 2 MP depth camera, and a 2 MP macro camera. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K10 ===
+Oppo K10 is a smartphone first announced on 23 March 2022. It has a 6.59" FHD+ IPS LCD running at a 90&nbsp;Hz refresh rate. Oppo K10 uses an octa-core, 2.4&nbsp;GHz, 6&nbsp;nm Snapdragon 680 processor. The smartphone comes with 6 or 8 GB of RAM, and 128 GB of storage. The primary camera is 50 megapixels, accompanied by an 2 MP macro camera, and a 2 MP depth sensor. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K10 Pro ===
+Oppo K10 Pro is a smartphone first announced on 24 April 2022. It has a 6.62" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K10 Pro uses an octa-core, 2.84&nbsp;GHz, 5&nbsp;nm Snapdragon 888 processor. The smartphone comes with 8 or 12 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 50 megapixels, accompanied by an 8 MP ultrawide camera, and a 2 MP macro sensor. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K10 5G (China) ===
+Oppo K10 5G (China) is a smartphone first announced on 24 April 2022. It has a 6.59" FHD+ IPS LCD running at a 120&nbsp;Hz refresh rate. Oppo K10 5G (China) uses an octa-core, 2.75&nbsp;GHz, 5&nbsp;nm Dimensity 8000 Max. The smartphone comes with 8 or 12 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 64 megapixels, accompanied by an 8 MP ultrawide camera, and a 2 MP macro sensor. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K10 5G (Global) ===
+Oppo K10 5G (Global) is a smartphone first announced on 1 June 2022. It has a 6.56" HD+ IPS LCD running at a 90&nbsp;Hz refresh rate. Oppo K10 5G (Global) uses an octa-core, 2.4&nbsp;GHz, 6&nbsp;nm Dimensity 810. The smartphone comes with 6 or 8 GB of RAM, and 128 GB of storage. The primary camera is 48 megapixels, and a 2 MP depth camera. The primary front camera is 8 MP. The battery size is 5000 mAh.
+
+=== Oppo K10x ===
+Oppo K10x is a smartphone first announced on 16 September 2022. It has a 6.59" FHD+ IPS LCD running at a 120&nbsp;Hz refresh rate. Oppo K10x uses an octa-core, 2.2&nbsp;GHz, 6&nbsp;nm Snapdragon 695. The smartphone comes with 6/12 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 64 megapixels, accompanied by an 2 MP macro camera, and a 2 MP depth sensor. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K11x ===
+Oppo K11x is a smartphone first announced on 25 May 2023. It has a 6.72" FHD+ IPS LCD running at a 120&nbsp;Hz refresh rate. Oppo K11x uses an octa-core, 2.2&nbsp;GHz, 6&nbsp;nm Snapdragon 695. The smartphone comes with 8 or 12 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 108 megapixels, and a 2 MP depth camera. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K11 ===
+Oppo K11 is a smartphone first announced on 25 July 2023. It has a 6.7" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K11 uses an octa-core, 2.7&nbsp;GHz, 6&nbsp;nm Snapdragon 782G. The smartphone comes with 8 or 12 GB of RAM, and either 256 or 512 GB of storage. The primary camera is 50 megapixels, accompanied by an 8 MP ultrawide camera, and a 2 MP macro sensor. The primary front camera is 16 MP. The battery size is 5000 mAh.
+
+=== Oppo K12x (China) ===
+Oppo K12x (China) is a smartphone first announced on 14 March 2024. It has a 6.67" FHD+ OLED display running at a 120&nbsp;Hz refresh rate. Oppo K12x (China) uses an octa-core, 2.2&nbsp;GHz, 6&nbsp;nm Snapdragon 695. The smartphone comes with 8 or 12 GB of RAM, and either 128, 256 or 512 GB of storage. The primary camera is 50 megapixels, and a 2 MP depth camera. The primary front camera is 16 MP. The battery size is 5500 mAh.
+
+=== Oppo K12 ===
+Oppo K12 is a smartphone first announced on 24 April 2024. It has a 6.7" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K12 uses an octa-core, 2.63&nbsp;GHz, 4&nbsp;nm Snapdragon 7 Gen 3. The smartphone comes with 8 or 12 GB of RAM, and either 256 or 512 GB of storage. The primary camera is 50 megapixels, and a 8 MP ultrawide camera. The primary front camera is 16 MP. The battery size is 5500 mAh.
+
+=== Oppo K12x (Global) ===
+Oppo K12x (Global) is a smartphone first announced on 29 July 2024. It has a 6.67" HD+ IPS LCD running at a 120&nbsp;Hz refresh rate. Oppo K12x (Global) uses an octa-core, 2.4&nbsp;GHz, 6&nbsp;nm Dimensity 6300. The smartphone comes with 6 or 8 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 32 megapixels, and a 2 MP depth camera. The primary front camera is 8 MP. The battery size is 5100 mAh.
+
+=== Oppo K12 Plus ===
+Oppo K12 Plus is a smartphone first announced on 12 October 2024. It has a 6.7" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K12 Plus uses an octa-core, 2.63&nbsp;GHz, 4&nbsp;nm Snapdragon 7 Gen 3. The smartphone comes with 8 or 12 GB of RAM, and either 256 or 512 GB of storage. The primary camera is 50 megapixels, and a 8 MP ultrawide camera. The primary front camera is 16 MP. The battery size is 6400 mAh.
+
+=== Oppo K13 (Also known as K13x/K12s for China market) ===
+Oppo K13 is a smartphone first announced on 21 April 2025. It has a 6.67" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K13 uses an octa-core, 2.3&nbsp;GHz, 4&nbsp;nm Snapdragon 6 Gen 4. The smartphone comes with 8 or 12 GB of RAM, and either 128, 256 or 512 GB of storage. The primary camera is 50 megapixels, and a 2 MP depth camera. The primary front camera is 16 MP. The battery size is 7000 mAh.
+
+=== Oppo K13x (Global) ===
+Oppo K13x (Global) is a smartphone first announced on 23 June 2025. It has a 6.67" HD+ IPS LCD running at a 120&nbsp;Hz refresh rate. Oppo K13x (Global) uses an octa-core, 2.4&nbsp;GHz, 6&nbsp;nm Dimensity 6300. The smartphone comes with 4, 6 or 8 GB of RAM, and either 128 or 256 GB of storage. The primary camera is 50 megapixels, and a 2 MP depth camera. The primary front camera is 8 MP. The battery size is 6000 mAh.
+
+=== Oppo K13 Turbo Pro ===
+Oppo K13 Turbo Pro is a smartphone first announced on 21 July 2025. It has a 6.8" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K13 Turbo Pro uses an octa-core, 3.21&nbsp;GHz, 4&nbsp;nm Snapdragon 8s Gen 4. The smartphone comes with 8, 12 or 16 GB of RAM, and either 256 or 512 GB of storage. The primary camera is 50 megapixels, and a 2 MP depth camera. The primary front camera is 16 MP. The battery size is 7000 mAh.
+
+=== Oppo K13 Turbo ===
+[[File:Oppo K13 Turbo in Purple.jpg|thumb|Oppo K13 Turbo]]
+Oppo K13 Turbo is a smartphone first announced on 21 July 2025. It has a 6.8" FHD+ AMOLED display running at a 120&nbsp;Hz refresh rate. Oppo K13 Turbo uses an octa-core, 3.25&nbsp;GHz, 4&nbsp;nm Dimensity 8450. The smartphone comes with 8, 12 or 16 GB of RAM, and either 128, 256 or 512 GB of storage. The primary camera is 50 megapixels, and a 2 MP depth camera. The primary front camera is 16 MP. The battery size is 7000 mAh.
+
+=== Oppo K14x 5G ===
+Oppo K14x 5G is a smartphone first announced on 10 February 2026. It has a 6.75" HD+ IPS LCD running at a 120&nbsp;Hz refresh rate. Oppo K14x 5G uses an octa-core, 2.4&nbsp;GHz, 6&nbsp;nm Dimensity 6300. The smartphone comes with 4 or 6 GB of RAM, and 128 GB of storage. The primary camera is 50 megapixels, and a 2 MP depth camera. The primary front camera is 5 MP. The battery size is 6500 mAh.
+
+== Oppo Reno Series ==
+The Oppo Reno Series smartphone series by Oppo focuses on "Portrait Photography", successor of Oppo R Series.
+
+=== Oppo Reno ===
+{{main|Oppo Reno}}
+
+In May 2019, Oppo released the Reno. The Oppo Reno has a 6.6-inch FHD+ AMOLED Display which is protected by Gorilla Glass 6. The phone is powered by Qualcomm Snapdragon 855 SoC which is coupled with 8&nbsp;GB ram and 256&nbsp;GB internal storage. As for the software, the phone came with Android 9.0 which is customized by the layer of ColorOS 6. In photographic section it has 48 MP + 13 MP + 8 MP rear camera along with 16 MP motorized pop-up for selfies.
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+|-
+! ROM
+! RAM
+|-
+| Reno Z
+| June 2019
+| rowspan="3" | 6.4" 2340×1080 AMOLED
+| MediaTek Helio P70
+| rowspan="2" | 128/256&nbsp;GB
+| 4/6/8&nbsp;GB
+| rowspan="2" |48&nbsp;MP (Wide)
+5&nbsp;MP (Depth)
+| 32&nbsp;MP
+| 4035 mAh
+| 20W VOOC 3.0
+|-
+| Reno 
+| April 2019
+| rowspan="2" |Qualcomm Snapdragon 710
+| 6/8&nbsp;GB
+| 16&nbsp;MP
+| 3765 mAh
+| 20W VOOC
+|-
+| Reno A
+| October 2019
+| 128&nbsp;GB
+| 6&nbsp;GB
+| 16&nbsp;MP (Wide)
+2&nbsp;MP (Depth)
+| 25&nbsp;MP
+| 3600 mAh
+| {{N/a}}
+|-
+| Reno 10x Zoom
+| June 2019
+| rowspan="2"|6.6" 2340×1080 AMOLED
+| rowspan="2"|Qualcomm Snapdragon 855
+| 128/256&nbsp;GB
+| 6/8/12&nbsp;GB
+| rowspan="2"|48&nbsp;MP (Wide)
+13&nbsp;MP (Telephoto with 10 × Hybrid Zoom)
+8&nbsp;MP (Ultrawide)
+| rowspan="2"|16&nbsp;MP
+| rowspan="2"|4065 mAh
+| rowspan="2"|20W VOOC 3.0
+|-
+| Reno 5G
+| May 2019
+| 256&nbsp;GB
+| 8&nbsp;GB
+|}
+
+=== Oppo Reno2 ===
+{{main|Oppo Reno2}}
+
+In October 2019, Oppo has revealed the second-generation of the Oppo Reno line-up phones, the Reno 2, Reno 2F along with India-exclusive Reno 2Z. The Reno 2 series has the same panoramic screen design. Reno 2 has an 6.55" Full HD+ Sunlight AMOLED display with Qualcomm Snapdragon 730G processor, 8&nbsp;GB of RAM and 256&nbsp;GB of Storage. It also has a quad-camera setup with a main 48&nbsp;MP Sony IMX586 sensor + 13&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP. The Reno 2F has a 6.5" Full HD+ AMOLED display, powered by mid-range Mediatek Helio P70 processor with same amount of RAM and 128&nbsp;GB of storage. It has a quad camera system with primary 48&nbsp;MP + 8&nbsp;MP + 2&nbsp;MP + 2&nbsp;MP. The Reno 2Z has a waterdrop 6.5" Full HD+ AMOLED display, powered by Mediatek Helio P90 chipset with 8&nbsp;GB of RAM with 128&nbsp;GB of storage. All three phones have a 16&nbsp;MP selfie camera and 4000mAh battery with VOOC 3.0 20W fast charging.
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+|-
+! ROM
+! RAM
+|-
+| Reno2 F
+| October 2019
+| rowspan="2"|6.5" Full HD+ (2340 × 1080 pixel) AMOLED
+| MediaTek Helio P70
+| 128&nbsp;GB
+| rowspan="3" | 8&nbsp;GB
+| rowspan="2" |48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Depth)
+2&nbsp;MP (Mono)
+| rowspan="3" | 16&nbsp;MP
+| rowspan="3" |4000 mAh
+| rowspan="3" | 20W VOOC 3.0
+|-
+| Reno2 Z
+| rowspan="2"|September 2019
+| MediaTek Helio P90
+| rowspan="2" |128/256&nbsp;GB
+|-
+| Reno2
+| 6.5" Full HD+ (2400 × 1080 pixel) AMOLED
+| Qualcomm Snapdragon 730G
+| 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+13&nbsp;MP (Telephoto with 20 × Zoom)
+2&nbsp;MP (Depth)
+|}
+
+=== Oppo Ace ===
+In October 2019, Oppo released Reno Ace in China. It is powered by Qualcomm Snapdragon 855+ SoC and used a 6.5-inch AMOLED capacitive touchscreen display, which is protected by Gorilla Glass 6 technology. It either comes with 8GB or 12GB of RAM (256GB model only) and 128GB or 256GB of storage. The phone features Quad (48 MP + 13 MP + 8 MP + 2 MP) camera on the rear along with 16 MP selfie camera. It also packs a 4,000 mAh battery which charges to 100% in just 30 minutes by using 65W fast charging technology.
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+|-
+! ROM
+! RAM
+|-
+| Reno Ace
+| October 2019
+| 6.5" 2400×1080 90&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 855+
+| rowspan="2"| 128/256&nbsp;GB
+| rowspan="2"| 8/12&nbsp;GB
+| 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+13&nbsp;MP (Telephoto)
+2&nbsp;MP (Monochrome)
+| rowspan="2"| 16&nbsp;MP
+| rowspan="2"| 4000 mAh
+| rowspan="2"| 65W SuperVOOC 2.0
+|-
+| Ace2
+| April 2020
+| 6.55" 2400×1080 90&nbsp;Hz AMOLED
+| Qualcomm Snapdragon 865
+| 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Depth)
+2&nbsp;MP (Monochrome)
+|}
+
+=== Oppo Reno3 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+|-
+! ROM
+! RAM
+|-
+| Reno3 5G
+| rowspan="2"|December 2019
+| 6.4" Full HD+ (2400 × 1080 px) AMOLED
+| MediaTek Dimensity 1000L
+| 128&nbsp;GB
+| rowspan="2"|8/12&nbsp;GB
+| 64&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Monochrome)
+2&nbsp;MP (Depth)
+| rowspan="2"|32&nbsp;MP
+| rowspan="5"|4025 mAh
+| rowspan="2"|30W VOOC 4.0
+|-
+| Reno3 Pro 5G
+| 6.5" 90&nbsp;Hz Full HD+ (2400 × 1080 px) AMOLED
+| Qualcomm Snapdragon 765G
+| 128/256&nbsp;GB
+| rowspan="2"|48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+13&nbsp;MP (Telephoto)
+2&nbsp;MP (Monochrome)
+|-
+| [[Oppo Reno3|Reno3]]
+| rowspan="2" | March 2020
+| rowspan="3"|6.4" Full HD+ (2400 × 1080 px) AMOLED
+| MediaTek Helio P90
+| 128&nbsp;GB
+| rowspan="2" | 8&nbsp;GB
+| 44&nbsp;MP
+| 20W VOOC 3.0
+|-
+| Reno3 Pro
+| MediaTek Helio P95
+| 128/256&nbsp;GB
+| 64&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+13&nbsp;MP (Telephoto)
+2&nbsp;MP (Depth)
+| 44&nbsp;MP (Wide)
+2&nbsp;MP (Depth)
+| rowspan="2"|30W VOOC 4.0
+|-
+| Reno3 Youth
+| February 2020
+| Qualcomm Snapdragon 765G
+| 128&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Monochrome)
+2&nbsp;MP (Depth)
+| 32&nbsp;MP
+|}
+
+=== Oppo Reno4 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+|-
+! ROM
+! RAM
+|-
+| Reno4 5G
+| rowspan="2"|June 2020
+| 6.43" Full HD+ (2400 × 1080) AMOLED
+| rowspan="2"|Qualcomm Snapdragon 765G
+| rowspan="2"|128/256&nbsp;GB
+| 8&nbsp;GB
+| 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Depth)
+| 32&nbsp;MP (Wide)
+2&nbsp;MP (Depth)
+| rowspan="2"|4000 mAh
+| rowspan="2"|65W SuperVOOC 2.0
+|-
+| Reno4 Pro 5G
+| 6.55" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| 8/12&nbsp;GB
+| 48&nbsp;MP (Wide)
+12&nbsp;MP (Ultrawide)
+13&nbsp;MP (Telephoto)
+| 32&nbsp;MP
+|-
+| Reno4
+| rowspan="2" | August 2020
+| 6.4" Full HD+ (2400 × 1080) AMOLED
+| rowspan="2" | Qualcomm Snapdragon 720G
+| 128&nbsp;GB
+| rowspan="6" | 8&nbsp;GB
+| rowspan="2" | 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Macro)
+2&nbsp;MP (Monochrome)
+| 32&nbsp;MP (Wide)
+2&nbsp;MP (Depth)
+| 4015 mAh
+| 30W VOOC 4.0
+|-
+| Reno4 Pro
+| 6.5" 90&nbsp;Hz Full HD+ (2400 × 1080) AMOLED
+| rowspan="2"|128/256&nbsp;GB
+| rowspan="2"|32&nbsp;MP
+| 4000 mAh
+| rowspan="2"|65W SuperVOOC 2.0
+|-
+| Reno4 SE
+| rowspan="2"| September 2020
+| rowspan="3"| 6.43" Full HD+ (2400 × 1080) AMOLED
+| MediaTek Dimensity 720
+| 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Depth)
+|4300mAh
+|-
+| Reno4 Lite (Oppo F17 Pro)
+| rowspan="2"| MediaTek Helio P95
+| rowspan="3"| 128&nbsp;GB
+| rowspan="3"| 48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Macro)
+2&nbsp;MP (Depth)
+| rowspan="3" | 16&nbsp;MP (Wide)
+2&nbsp;MP (Depth)
+|4015mAh
+|30W VOOC 4.0
+|-
+| Reno4 F
+| rowspan="2"| October 2020
+| rowspan="2"| 4000mAh
+| rowspan="2"| 18W
+|-
+| [[Oppo Reno4 Z|Reno4 Z 5G]] (Oppo A92s)
+| 6.57" 120&nbsp;Hz Full HD+ (2400 × 1080) LTPS IPS LCD
+| MediaTek Dimensity 800
+|}
+
+=== Oppo Reno5 ===
+
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" |{{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno5 4G
+| January 2021
+| rowspan="2"| 6.43" 90&nbsp;Hz Full HD+ (2400 × 1080) AMOLED
+| Qualcomm Snapdragon 720G
+| 128 GB
+| 8 GB
+| rowspan="5"| 64&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Macro)
+2&nbsp;MP (Depth)
+| 44 MP
+| rowspan="2"| 4300 mAh
+| 50 W SuperVOOC
+|
+|-
+| Reno5 K
+| March 2021
+| Qualcomm Snapdragon 750G
+| 128/256 GB
+| 8/12 GB
+| 32 MP
+| 65 W SuperVOOC 2.0
+|
+|-
+| Reno5 A
+| May 2021
+| 6.5" 90&nbsp;Hz Full HD+ (2400 × 1080) IPS LCD
+| rowspan="2"| Qualcomm Snapdragon 765G
+| 128 GB
+| 6 GB
+| 16 MP
+| 4000 mAh
+| 18 W
+|
+|-
+| Reno5 5G (Find X3 Lite)
+| rowspan="3"| January 2021
+| 6.43" 90&nbsp;Hz Full HD+ (2400 × 1080) AMOLED
+| rowspan="3"| 128/256 GB
+| rowspan="3"| 8/12 GB
+| rowspan="3"| 32 MP
+| 4300 mAh
+| rowspan="3"| 65 W SuperVOOC 2.0
+|
+|-
+| Reno5 Pro 5G
+| rowspan="2"| 6.55" 90&nbsp;Hz Full HD+ (2400 × 1080) AMOLED
+| MediaTek Dimensity 1000+
+| 4350 mAh
+|
+|-
+| Reno5 Pro+ 5G (Find X3 Neo)
+| Qualcomm Snapdragon 865
+| 50&nbsp;MP (Wide)
+13&nbsp;MP (Telephoto)
+16&nbsp;MP (Ultrawide)
+2&nbsp;MP (Macro)
+| 4500 mAh
+|
+|-
+| Reno5 F (Reno5 Lite)
+|March 2021
+| rowspan="2"|6.43" Full HD+ (2400 × 1080) AMOLED
+|MediaTek Helio P95
+| rowspan="2"|128 GB
+| rowspan="2"|8 GB
+| rowspan="2"|48&nbsp;MP (Wide)
+8&nbsp;MP (Ultrawide)
+2&nbsp;MP (Macro)
+2&nbsp;MP (Depth)
+|32&nbsp;MP
+| rowspan="2"|4310 mAh
+| rowspan="2"|30 W VOOC Flash Charge 4.0
+|<ref>{{Cite web|date=2021-03-17|title=Oppo Reno 5F announced with MediaTek Helio P95 chipset, rear quad-camera setup|url=https://www.themobileindian.com/news/oppo-reno-5f-announced-with-mediatek-helio-p95-chipset-rear-quad-camera-setup-35311|access-date=2021-03-17|website=The Mobile Indian}}</ref><ref>{{Cite web|title=Oppo Reno5 F - Price In Kenya {{!}} Best Prices at Gadgets Leo|url=https://gadgetsleo.com/product/oppo-reno-5f/|access-date=2021-03-17|language=en-US}}</ref><ref>{{Cite web|title=Oppo Reno5 F - Full phone specifications|url=https://www.gsmarena.com/oppo_reno5_f-10763.php|access-date=2021-03-17|website=www.gsmarena.com}}</ref>
+|-
+| [[Oppo Reno5 Z|Reno5 Z]] (Oppo A94 5G)
+|April 2021
+|MediaTek Dimensity 800U
+|16 MP
+|
+|}
+
+=== Oppo Reno6 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" |{{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno6 5G
+| rowspan="3"| June 2021
+| 6.43" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| MediaTek Dimensity 900
+| rowspan="3"| 128/256 GB
+| rowspan="3"| 8/12 GB
+| 64 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| rowspan="3"| 32 MP
+| 4300 mAh
+| rowspan="3"| 65 W SuperVOOC 2.0
+|
+|-
+| Reno6 Pro 5G
+| rowspan="2"| 6.55" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| MediaTek Dimensity 1200
+| 64 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+2 MP (depth)
+| rowspan="2"| 4500 mAh
+|
+|-
+| Reno6 Pro+ 5G
+| Qualcomm Snapdragon 870
+| 50 MP (wide)
+13 MP (telephoto)
+16 MP (ultrawide)
+2 MP (macro)
+|
+|-
+| Reno6
+| July 2021
+| 6.4" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| Qualcomm Snapdragon 720G
+| 128 GB
+| rowspan="2"| 8 GB
+| 64 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+2 MP (depth)
+| 44 MP
+| rowspan="2"| 4310 mAh
+| 50 W
+|
+|-
+| Reno6 Z
+| August 2021
+| 6.4" Full HD+ (2400×1080) AMOLED
+| MediaTek Dimensity 800U
+| 128/256 GB
+| 64 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| 32 MP
+| 30 W
+|
+|}
+
+=== Oppo Reno7 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno7 SE 5G
+| December 2021
+| rowspan="4"| 6.43" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| MediaTek Dimensity 900
+| 128/256 GB
+| 8 GB
+| 48 MP (wide) 2 MP (macro) 2 MP (depth)
+| 16 MP
+| rowspan="7" | 4500 mAh
+| rowspan="2"| 33 W
+|
+|-
+| Reno7 (F21 Pro)
+| March 2022
+| Qualcomm Snapdragon 680 4G
+| 256 GB
+| 8 GB
+| 64 MP (wide) 2 MP (microscope) 2 MP (depth)
+| rowspan="4"| 32 MP (IMX709)
+
+|-
+| Reno7 5G (China Version)
+| December 2021
+| Qualcomm Snapdragon 778G
+| 128/256 GB
+| 8/12 GB
+| rowspan="2" |64 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| rowspan="3"|65W
+|
+|-
+| Reno7 5G (Find X5 Lite)
+| February 2022
+| MediaTek Dimensity 900
+| 256 GB
+| 8 GB
+|
+|-
+| Reno7 Pro 5G
+|December 2021
+| 6.55" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| MediaTek Dimensity 1200 Max
+|512 GB
+| 8/12 GB
+| 50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+|
+|-
+|Reno7 Z 5G (Reno 7 Lite, Reno8 Lite, F21 Pro 5G)
+| Reno 7 Z: March 2022<br/>Reno 7 Lite: April 2022
+| 6.43" Full HD+ (2400×1080) OLED
+| rowspan="2" | Qualcomm Snapdragon 695 5G
+| rowspan="2" | 128 GB
+| 8 GB
+| 64 MP (wide)
+2 MP (macro)
+2 MP (depth)
+| rowspan="2" | 16 MP
+| 33 W
+|
+|-
+|Reno7 A
+|June 2022
+|6.4" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+|6 GB
+|48 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+|18 W
+|
+|}
+
+=== Oppo Reno8 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno8 5G (China Version)
+| rowspan="3" | May 2022
+| 6.43" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| MediaTek Dimensity 1300
+| rowspan="2" | 128/256 GB
+| rowspan="6" | 8/12 GB
+| 50 MP (wide) 2 MP (macro) 2 MP (depth)
+| rowspan="3" | 32 MP (IMX709)
+| rowspan="8" | 4500 mAh
+| rowspan="3" | 80W
+|
+|-
+| Reno8 Pro (China Version)
+|6.62" 120&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| Qualcomm Snapdragon 7 Gen 1
+| rowspan="2" | 50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+
+|-
+| Reno8 Pro+ (Reno8 Pro)
+|6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+| MediaTek Dimensity 8100 Max
+| 256 GB
+|
+|-
+|Reno8 Lite 5G (Reno 7 Z, Reno7 Lite, F21 Pro 5G)
+|June 2022
+|6.43" Full HD+ (2400×1080) OLED
+|Qualcomm Snapdragon 695 5G
+|128 GB
+|64 MP (wide)
+2 MP (macro)
+2 MP (depth)
+|16 MP
+|33W
+|
+|-
+| Reno8 5G
+| rowspan="2" |July 2022
+| 6.4" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+| MediaTek Dimensity 1300
+| 256 GB
+| rowspan="2" | 50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| rowspan="2" |32 MP (IMX709)
+| rowspan="2" |80W
+|
+|-
+|Reno 8 Pro (Reno8 Pro+)
+|6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+|MediaTek Dimensity 8100 Max
+|256 GB
+|
+|-
+|Reno8 Z 5G (F21s Pro 5G)
+| rowspan="2" | August 2022
+| 6.43" Full HD+ (2400×1080) OLED
+| Qualcomm Snapdragon 695 5G
+| 128/256 GB
+| rowspan="4" | 8 GB
+| 64 MP (wide)
+2 MP (macro)
+2 MP (depth)
+| 16 MP
+| rowspan="3" | 33W
+|
+|-
+|Reno8 (F21s Pro)
+| rowspan="2" |6.43" 90&nbsp;Hz Full HD+ (2400×1080) AMOLED
+|Qualcomm Snapdragon 680 4G
+|256 GB
+|64 MP (wide) 2 MP (microscope) 2 MP (depth)
+| rowspan="3" |32 MP (IMX709)
+|
+|-
+|Reno8 T
+| rowspan="2" |February 2023
+|MediaTek Helio G99
+| rowspan="2" |128/256 GB
+|100 MP (wide) 2 MP (microscope) 2 MP (depth)
+|5000 mAh
+|
+|-
+|Reno8 T 5G
+|6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+|Qualcomm Snapdragon 695 5G
+|108 MP (wide) 2 MP (microscope) 2 MP (depth)
+|4800 mAh
+|67W
+|
+|}
+
+=== Oppo Reno9 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno9
+| rowspan="3" | November 2022
+| rowspan="3" | 6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+| Qualcomm Snapdragon 778G
+| rowspan="3" | 256/512 GB
+| 8/12 GB
+| 64 MP (wide) 2 MP (depth)
+| rowspan="3" | 32 MP (IMX709)
+| rowspan="2" | 4500 mAh
+| rowspan="2" | 67W
+|
+|-
+| Reno9 Pro
+| MediaTek Dimensity 8100 Max
+| rowspan="2" |16 GB
+| 50 MP (wide)
+8 MP (ultrawide)
+
+|-
+| Reno9 Pro+
+| Qualcomm Snapdragon 8+ Gen 1
+|50 MP (wide)
+8 MP (ultrawide)
+2 MP (depth)
+|4700 mAh
+|80W
+|
+|}
+
+=== Oppo Reno10 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno10 (China Version)
+| rowspan="3" | May 2023
+| 6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+| Qualcomm Snapdragon 778G
+| rowspan="2" | 256/512 GB
+| 8/12 GB
+| 64 MP (wide)
+32 MP (telephoto)
+8 MP (ultrawide)
+| rowspan="5" | 32 MP (IMX709)
+| rowspan="2" | 4600 mAh
+| 80W
+|
+|-
+| Reno10 Pro (China Version)
+| rowspan="2" |6.74" 120&nbsp;Hz 2772×1270 AMOLED
+| MediaTek Dimensity 8200
+|16 GB
+| 50 MP (wide)
+32 MP (telephoto)
+8 MP (ultrawide)
+| rowspan="2" |100W
+|-
+| Reno10 Pro+
+| Qualcomm Snapdragon 8+ Gen 1
+|128/256/512 GB
+|12/16 GB
+|50 MP (wide)
+64 MP (periscope telephoto)
+8 MP (ultrawide)
+|4700 mAh
+|
+|-
+|Reno10
+| rowspan="2" |July 2023
+| rowspan="2" |6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+|MediaTek Dimensity 7050
+|128/256 GB
+|8 GB
+|64 MP (wide)
+32 MP (telephoto)
+8 MP (ultrawide)
+|5000 mAh
+|67W
+|
+|-
+|Reno10 Pro
+|Qualcomm Snapdragon 778G
+|256 GB
+|8/12 GB
+|50 MP (wide)
+32 MP (telephoto)
+8 MP (ultrawide)
+|4600 mAh
+|80W
+|
+|}
+
+=== Oppo Reno11 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno11 (China Version)
+| rowspan="2" | November 2023
+| 6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+| MediaTek Dimensity 8200
+| rowspan="2" | 256/512 GB
+| 8/12 GB
+| rowspan="3" | 50 MP (wide)
+32 MP (telephoto)
+8 MP (ultrawide)
+| rowspan="7" | 32 MP (IMX709)
+| rowspan="2" | 4600 mAh
+| 67W
+|
+|-
+| Reno11 Pro (China Version)
+|6.74" 120&nbsp;Hz 2772×1270 AMOLED
+|Qualcomm Snapdragon 8+ Gen 1
+|16 GB
+|80W
+|-
+|Reno11
+| rowspan="2" |January 2024
+| rowspan="4" |6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+|MediaTek Dimensity 7050
+|128/256 GB
+|8/12 GB
+|5000 mAh
+|67W
+|
+|-
+|Reno11 Pro
+|MediaTek Dimensity 8200
+|256/512 GB
+|12 GB
+|50 MP (wide)
+32 MP (telephoto)
+8 MP (ultrawide)
+|4600 mAh
+|80W
+|
+|-
+|Reno11 F (F25 Pro)
+|February 2024
+| rowspan="2" |MediaTek Dimensity 7050
+|256 GB
+| rowspan="3" |8 GB
+| rowspan="2" |64 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| rowspan="2" |5000 mAh
+| rowspan="2" |67W
+|
+|-
+|Reno11 A
+|June 2024
+|128GB
+|<ref>{{Cite web |title=OPPO Reno11 A スペック・仕様 - 価格.com |url=https://kakaku.com/keitai/smartphone/model/M0000001076/spec/ |access-date=2024-12-07 |website=kakaku.com}}</ref>
+|-
+|Reno11 FS (Reno12 F)
+|November 2024
+|6.67" 120&nbsp;Hz Full HD+ (2400×1080) AMOLED
+|Qualcomm Snapdragon 685 4G
+|256 GB
+|50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+|
+|45W
+|<ref>{{Cite web |title=OPPO Reno11 FS Özellikleri {{!}} OPPO Türkiye |url=https://www.oppo.com/tr/smartphones/series-reno/reno11-fs/specs/ |access-date=2024-12-07 |website=OPPO |language=tr-TR}}</ref>
+|}
+
+=== Oppo Reno12 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno12 (China Version)
+| rowspan="2" | May 2024
+| rowspan="4" | 6.7" 120&nbsp;Hz Full HD+ (2412×1080) AMOLED
+| MediaTek Dimensity 8250
+| rowspan="6" | 256/512 GB
+| rowspan="2" | 12/16 GB
+| rowspan="2" | 50 MP (wide)
+50 MP (telephoto)
+8 MP (ultrawide)
+| rowspan="2" | 50 MP
+| rowspan="4" | 5000 mAh
+| rowspan="3" | 80W
+|<ref>{{Cite web |title=Oppo Reno12 (China) - Full phone specifications |url=https://www.gsmarena.com/oppo_reno12_(china)-13046.php |access-date=2024-11-15 |website=www.gsmarena.com}}</ref>
+|-
+| Reno12 Pro (China Version)
+|MediaTek Dimensity 9200+
+|<ref>{{Cite web |title=Oppo Reno12 Pro (China) - Full phone specifications |url=https://www.gsmarena.com/oppo_reno12_pro_(china)-13045.php |access-date=2024-11-15 |website=www.gsmarena.com}}</ref>
+|-
+|Reno12
+| rowspan="2" |June 2024
+| rowspan="2" |MediaTek Dimensity 7300 Energy
+|8/12 GB
+|50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+|32 MP
+|<ref>{{Cite web |title=Oppo Reno12 - Full phone specifications |url=https://www.gsmarena.com/oppo_reno12-13133.php |access-date=2024-11-15 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Oppo Reno 12 Price in Pakistan and Specs - November 2024 |url=https://phonebolee.com/Oppo-Reno-12-Price-in-Pakistan/ |access-date=2024-11-15 |website=Phonebolee |language=en}}</ref>
+|-
+|Reno12 Pro
+|12 GB
+|50 MP (wide)
+50 MP (telephoto)
+8 MP (ultrawide)
+|50 MP
+|80W
+|<ref>{{Cite web |title=Oppo Reno12 Pro - Full phone specifications |url=https://www.gsmarena.com/oppo_reno12_pro-13132.php |access-date=2024-11-15 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Oppo Reno 12 Pro Price in Pakistan and Specs - November 2024 |url=https://phonebolee.com/Oppo-Reno-12-Pro-Price-in-Pakistan/ |access-date=2024-11-15 |website=Phonebolee |language=en}}</ref>
+|-
+|Reno12 F (Reno11 FS)
+| rowspan="3" |June 2024
+| rowspan="3" |6.67" 120&nbsp;Hz Full HD+ (2400×1080) AMOLED
+|Qualcomm Snapdragon 685 4G
+| rowspan="2" |8/12 GB
+| rowspan="3" |50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| rowspan="3" |32 MP (IMX709)
+| rowspan="3" |5000 mAh
+| rowspan="3" |45W
+|<ref>{{Cite web |title=Oppo Reno12 F 4G - Full phone specifications |url=https://www.gsmarena.com/oppo_reno12_f_4g-13216.php |access-date=2024-11-15 |website=www.gsmarena.com}}</ref>
+|-
+|Reno12 F 5G
+| rowspan="2" |MediaTek Dimensity 6300
+|<ref>{{Cite web |title=Oppo Reno12 F - Full phone specifications |url=https://www.gsmarena.com/oppo_reno12_f-13182.php |access-date=2024-11-15 |website=www.gsmarena.com}}</ref>
+|-
+|Reno12 FS 5G
+|512 GB
+|12 GB
+|<ref>{{Cite web |title=Oppo Reno 12 FS Price in Pakistan and Specs - November 2024 |url=https://phonebolee.com/Oppo-Reno-12-FS-Price-in-Pakistan/ |access-date=2024-11-15 |website=Phonebolee |language=en}}</ref>
+|}
+
+=== Oppo Reno13 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno13
+| rowspan="2" | November 2024
+| 6.59" 120&nbsp;Hz 2760×1256 AMOLED
+| rowspan="2" | MediaTek Dimensity 8350
+| rowspan="2" | 256/512 GB/1 TB
+| rowspan="2" | 12/16 GB
+| 50 MP (wide)
+8 MP (ultrawide)
+| rowspan="2" | 50 MP
+| 5600 mAh
+| 80W
+|<ref>{{Cite web |title=Oppo Reno13 (China) - Full phone specifications |url=https://www.gsmarena.com/oppo_reno13_(china)-13515.php |access-date=2024-12-07 |website=www.gsmarena.com}}</ref>
+|-
+| Reno13 Pro
+|6.83" 120&nbsp;Hz Full HD+ 2800×1272 AMOLED
+|50 MP (wide)
+50 MP (telephoto)
+8 MP (ultrawide)
+| rowspan="3" |5800 mAh
+|80W<br>50W Wireless
+|<ref>{{Cite web |title=Oppo Reno13 Pro (China) - Full phone specifications |url=https://www.gsmarena.com/oppo_reno13_pro_(china)-13514.php |access-date=2024-12-07 |website=www.gsmarena.com}}</ref>
+|-
+|Reno13 F
+| rowspan="2" |January 2025
+| rowspan="2" |6.67" 120&nbsp;Hz Full HD+ (2400×1080) AMOLED
+|MediaTek Helio G100
+|256/512 GB
+|8 GB
+| rowspan="2" |50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| rowspan="2" |32 MP (IMX709)
+| rowspan="2" |45W
+|<ref>{{Cite web |title=Oppo Reno13 F 4G - Full phone specifications |url=https://www.gsmarena.com/oppo_reno13_f_4g-13608.php |access-date=2025-01-07 |website=www.gsmarena.com}}</ref>
+|-
+|Reno13 F 5G
+|Qualcomm Snapdragon 6 Gen 1
+|128/256/512 GB
+|8/12 GB
+|<ref>{{Cite web |title=Oppo Reno13 F - Full phone specifications |url=https://www.gsmarena.com/oppo_reno13_f-13607.php |access-date=2025-01-07 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Oppo Reno14 ===
+{{main|Oppo Reno14}}
+
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno14
+| rowspan="2" | May 2025
+| 6.59" 120&nbsp;Hz 2760×1256 AMOLED
+| MediaTek Dimensity 8350
+| rowspan="2" | 256/512 GB/1 TB
+| 8/12/16 GB
+| 50 MP (wide)
+50 MP (telephoto)
+8 MP (ultrawide)
+| rowspan="2" | 50 MP
+| 6000 mAh
+| 80W
+|<ref>{{Cite web |title=Oppo Reno14 - Full phone specifications |url=https://www.gsmarena.com/oppo_reno14_5g-13866.php |access-date=2025-10-20 |website=www.gsmarena.com}}</ref>
+|-
+| Reno14 Pro
+| 6.83" 120&nbsp;Hz 2800×1272 AMOLED
+| MediaTek Dimensity 8450
+| 12/16 GB
+| 50 MP (wide)
+50 MP (periscope telephoto)
+50 MP (ultrawide)
+| 6200 mAh
+| 80W<br>50W Wireless
+|<ref>{{Cite web |title=Oppo Reno14 Pro - Full phone specifications |url=https://www.gsmarena.com/oppo_reno14_pro_5g-13865.php |access-date=2025-10-20 |website=www.gsmarena.com}}</ref>
+|-
+| Reno14 F
+| July 2025
+| 6.57" 120&nbsp;Hz 2372×1080 AMOLED
+| Qualcomm Snapdragon 6 Gen 1
+| 128/256/512 GB
+| 8/12 GB
+| 50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| 32 MP
+| 6000 mAh
+| 45W
+|<ref>{{Cite web |title=Oppo Reno14 F - Full phone specifications |url=https://www.gsmarena.com/oppo_reno14_f_5g-13977.php |access-date=2025-10-20 |website=www.gsmarena.com}}</ref>
+|}
+
+=== Oppo Reno15 ===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Display
+! rowspan="2" | Chipset
+! colspan="2" | Memory
+! rowspan="2" | Rear camera
+! rowspan="2" | Front camera
+! rowspan="2" | Battery
+! rowspan="2" | Fast charging
+! rowspan="2" | {{Reference column heading}}
+|-
+! ROM
+! RAM
+|-
+| Reno15 (China)
+| rowspan="2" | November 2025
+| 6.32" 120&nbsp;Hz 2640×1216 AMOLED
+| rowspan="2" | MediaTek Dimensity 8450
+| rowspan="2" | 256/512 GB/1 TB
+| rowspan="2" | 12/16 GB
+| rowspan="2" | 200 MP (wide)
+50 MP (telephoto)
+50 MP (ultrawide)
+| rowspan="8" | 50 MP
+| 6200 mAh
+| 80W
+|<ref>{{Cite web |title=Oppo Reno15 (China) - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_5g-14288.php |access-date=2025-11-24 |website=www.gsmarena.com}}</ref>
+|-
+| Reno15 Pro (China)
+| 6.78" 120&nbsp;Hz 2772×1272 LTPO AMOLED
+| rowspan="2" | 6500 mAh
+| 80W<br>50W Wireless
+|<ref>{{Cite web |title=Oppo Reno15 Pro (China) - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_pro_5g-14286.php |access-date=2025-11-24 |website=www.gsmarena.com}}</ref>
+|-
+| Reno 15c
+| December 2025
+| 6.59" 120&nbsp;Hz 2760x1256 AMOLED
+| Qualcomm Snapdragon 7 Gen 4
+| 256/512 GB
+| 12 GB
+| 50 MP (wide)
+50 MP (telephoto)
+8 MP (ultrawide)
+| rowspan="4" | 80W
+|<ref>{{Cite web |title=Oppo Reno 15c - Full phone specifications |url=https://www.gsmarena.com/oppo_reno_15c_5g-14347.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref>
+|-
+| Reno15 F
+| rowspan="5" | January 2026
+| 6.57" 120&nbsp;Hz 2372x1080 AMOLED
+| Qualcomm Snapdragon 6 Gen 1
+| 128/256/512 GB
+| rowspan="2" | 8/12 GB
+| 50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| 7000 mAh
+|<ref>{{Cite web |title=Oppo Reno15 F - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_f_5g-14396.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref>
+|-
+| Reno15 (Global)
+| 6.59" 120&nbsp;Hz 2760x1256 AMOLED
+| Qualcomm Snapdragon 7 Gen 4
+| rowspan="4" | 256/512 GB
+| 50 MP (wide)
+50 MP (telephoto)
+8 MP (ultrawide)
+| 6500 mAh
+|<ref>{{Cite web |title=Oppo Reno15 - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_5g_(global)-14395.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref>
+|-
+| Reno15 Pro (Global) (Reno15 Pro Mini)
+| 6.32" 120&nbsp;Hz 2640x1216 AMOLED
+| rowspan="2" | MediaTek Dimensity 8450
+| rowspan="2" | 12 GB
+| rowspan="2" | 200 MP (wide)
+50 MP (telephoto)
+50 MP (ultrawide)
+| 6200 mAh
+|<ref>{{Cite web |title=Oppo Reno15 Pro - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_pro_5g_(global)-14394.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Oppo Reno15 Pro Mini - Full phone specifications |url=https://m.gsmarena.com/oppo_reno15_pro_mini_5g-14393.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref>
+|-
+| Reno15 Pro Max (Reno15 Pro (India))
+| 6.78" 120&nbsp;Hz 2772x1272 AMOLED
+| rowspan="2" | 6500 mAh
+| 80W<br>50W Wireless
+|<ref>{{Cite web |title=Oppo Reno15 Pro Max - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_pro_max_5g-14220.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref><ref>{{Cite web |title=Oppo Reno15 Pro (India) - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_pro_5g_(india)-14406.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref>
+|-
+| Reno15 FS
+| 6.57" 120&nbsp;Hz 2372x1080 AMOLED
+| Qualcomm Snapdragon 6 Gen 1
+| 8 GB
+| 50 MP (wide)
+8 MP (ultrawide)
+2 MP (macro)
+| 80W
+|<ref>{{Cite web |title=Oppo Reno15 FS - Full phone specifications |url=https://www.gsmarena.com/oppo_reno15_fs_5g-14373.php |access-date=2026-01-23 |website=www.gsmarena.com}}</ref>
+|}
+
+==Oppo Digital==
+{{Main|Oppo Digital}}
+
+===Media players===
+{| class="wikitable sortable"
+|-
+! rowspan="2" | Model
+! rowspan="2" | Release date
+! rowspan="2" | Media
+! rowspan="2" | {{Reference column heading}}
+|-
+| [[Oppo BDP-83|BDP-83]]
+| May 2009
+| rowspan="7" | [[Blu-ray]]
+|<ref name="Engadget-BDP83">{{cite web |last1=Lawler |first1=Richard |title=OPPO BDP-83 Blu-ray players shipping to invited customers |url=https://www.engadget.com/2009-04-29-oppo-bdp-83-blu-ray-players-shipping-to-invited-customers.html |website=[[Engadget]] |publisher=[[Yahoo! Inc. (2017–present)|Yahoo! Inc.]] |access-date=9 August 2025 |archive-url=https://web.archive.org/web/20210620141335/https://www.engadget.com/2009-04-29-oppo-bdp-83-blu-ray-players-shipping-to-invited-customers.html |archive-date=20 June 2021 |date=29 April 2009 |url-status=live}}</ref>
+|-
+| BDP-80
+| January 2010
+|<ref name="Globe-BDP80">{{cite web |title=OPPO Releases New BDP-80 Blu-ray Disc Player |url=https://www.globenewswire.com/news-release/2010/01/25/1007496/0/en/OPPO-Releases-New-BDP-80-Blu-ray-Disc-Player.html |website=[[GlobeNewswire]] |access-date=9 August 2025 |archive-url=https://web.archive.org/web/20250809061042/https://www.globenewswire.com/news-release/2010/01/25/1007496/0/en/OPPO-Releases-New-BDP-80-Blu-ray-Disc-Player.html |archive-date=9 August 2025 |location=[[Mountain View, California]] |date=25 January 2010 |url-status=live}}</ref>
+|-
+| [[Oppo BDP-93|BDP-93]]
+| December 2010
+|<ref name="HighDef-BDP93">{{cite web |last1=Ward |first1=Dick |title=The Oppo BDP-93 is Finally Here - Just in Time for Christmas |url=https://www.highdefdigest.com/news/show/High-Def_Retailing/Blu-ray_Players/Oppo/The_Oppo_BDP-93_is_Finally_Here_-_Just_in_Time_for_Christmas/6038 |website=High-Def Digest |publisher=[[Internet Brands]] |access-date=9 August 2025 |archive-url=https://web.archive.org/web/20101224062554/https://www.highdefdigest.com/news/show/High-Def_Retailing/Blu-ray_Players/Oppo/The_Oppo_BDP-93_is_Finally_Here_-_Just_in_Time_for_Christmas/6038 |archive-date=24 December 2010 |date=20 December 2010 |url-status=live}}</ref>
+|-
+| [[Oppo BDP-95|BDP-95]]
+| February 2011
+|<ref name="HighDef-BDP95">{{cite web |last1=Ward |first1=Dick |title=Early-Purchase Oppo BDP-95 Players Sold Out - Shipping in February |url=https://www.highdefdigest.com/news/show/BDP-95/Oppo/Early-Purchase_Oppo_BDP-95_Players_Sold_Out_-_Shipping_in_February/6247 |website=High-Def Digest |publisher=[[Internet Brands]] |access-date=9 August 2025 |archive-url=https://web.archive.org/web/20110204064604/https://www.highdefdigest.com/news/show/BDP-95/Oppo/Early-Purchase_Oppo_BDP-95_Players_Sold_Out_-_Shipping_in_February/6247 |archive-date=4 February 2011 |date=31 January 2011 |url-status=live}}</ref>
+|-
+| [[Oppo BDP-103|BDP-103/D]]
+| October 2012
+|<ref name="Engadget-BDP103105">{{cite web |last1=Drawbaugh |first1=Ben |title=Oppo continues its legacy with two new top end Blu-ray players |url=https://www.engadget.com/2012-09-20-oppo-continues-its-legacy-with-two-new-top-end-blu-ray-players.html |website=[[Engadget]] |publisher=[[Yahoo! Inc. (2017–present)|Yahoo! Inc.]] |access-date=9 August 2025 |archive-url=https://web.archive.org/web/20201021224730/https://www.engadget.com/2012-09-20-oppo-continues-its-legacy-with-two-new-top-end-blu-ray-players.html |archive-date=21 October 2020 |date=20 September 2012 |url-status=live}}</ref>
+|-
+| [[Oppo BDP-105|BDP-105/D]]
+| Late 2012
+|<ref name="Engadget-BDP103105"/>
+|-
+| BDT-101CI
+| October 26, 2015
+|<ref name="BDT-101CI">{{cite web |title=Product Support - BDT-101CI |url=https://www.oppodigital.com/support/blu-ray-bdt-101ci/blu-ray-BDT-101CI-Support.aspx |website=[[Oppo Digital]] |access-date=9 August 2025 |archive-url=https://web.archive.org/web/20170608064011/https://www.oppodigital.com/support/blu-ray-bdt-101ci/blu-ray-BDT-101CI-Support.aspx |archive-date=8 June 2017 |url-status=live}}</ref>
+|-
+| [[Oppo UDP-203|UDP-203]]
+| December 12, 2016
+| rowspan="2" | [[Ultra HD Blu-ray]]
+|<ref>{{cite web |title=OPPO Releases UDP-203 4K Ultra HD Blu-ray Disc Player |url=https://www.globenewswire.com/news-release/2016/12/12/1007455/0/en/OPPO-Releases-UDP-203-4K-Ultra-HD-Blu-ray-Disc-Player.html |website=[[GlobeNewswire]] |access-date=15 November 2024 |archive-url=https://web.archive.org/web/20190908210944/https://www.globenewswire.com/news-release/2016/12/12/1007455/0/en/OPPO-Releases-UDP-203-4K-Ultra-HD-Blu-ray-Disc-Player.html |archive-date=8 September 2019 |date=12 December 2016 |url-status=live}}</ref>
+|-
+| [[Oppo UDP-205|UDP-205]]
+| April 2017
+|<ref>{{cite web |title=It's coming... OPPO's UDP-205 4K UHD Audiophile Blu-ray disc player is arriving in April 2017*. |url=https://www.oppodigital.com/blu-ray-udp-205/default.aspx |website=Oppo |access-date=22 June 2025 |archive-url=https://web.archive.org/web/20250622130310/https://www.oppodigital.com/blu-ray-udp-205/default.aspx |archive-date=22 June 2025 |url-status=live}}</ref>
+|}
+
+==See also==
+
+* [[List of Android smartphones]]
+* [[List of OnePlus products#Smartphones]]
+* [[List of Realme products#Smartphones]]
+
+{{Reflist
+|colwidth=100em|group=note}}
+
+== References ==
+{{reflist}}
+
+{{Oppo}}
+
+[[Category:Oppo mobile phones| ]]
+[[Category:Android (operating system) devices]]
+[[Category:Lists of mobile phones]]
+[[Category:CyanogenMod]]

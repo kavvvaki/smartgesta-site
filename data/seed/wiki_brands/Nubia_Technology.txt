@@ -1,0 +1,776 @@
+{{Short description|Chinese smartphone manufacturer}}
+{{Use dmy dates|date=October 2019}}
+{{Distinguish|Nokia}}
+{{Infobox company
+| name                = Nubia Technology Co., Ltd.
+| native_name         =
+| type                = 
+| logo                = 
+| founded             = {{start date and age|2015}}
+| founder             = 
+| headquarters_location = [[Shenzhen]], [[Guangdong]], [[China]]
+| key_people          = 
+| area_served         = Worldwide
+| num_employees       = 
+| industry            = [[Consumer electronics]]
+| products            = [[Smartphones]]
+| slogan              = 
+| subsidiaries        = 
+| website             = {{URL|https://www.nubia.com/en|nubia.com/en}} (Global)<br>{{URL|https://www.nubia.com/index|nubia.com/index}} (China)
+| module              = {{Chinese|child=yes|s=努比亚技术有限公司|altname=Chinese short name|s2=努比亚|order=st}} 
+}}
+'''Nubia Technology Co., Ltd.''' is a Chinese [[smartphone]] manufacturer headquartered in [[Shenzhen]], Guangdong. Originally established as a wholly owned subsidiary of [[ZTE]] in 2012, it became an independent company in 2015<ref>{{cite news|url=https://www.scmp.com/tech/enterprises/article/1819590/chinas-nubia-becomes-independent-brand-gain-traction-red-hot|title=China's Nubia becomes independent from ZTE to gain traction in smartphone market|date=10 June 2015|access-date=11 April 2018|work=South China Morning Post|location=Hong Kong}}</ref> and received a significant investment from [[Suning Holdings Group]] and [[Suning Commerce Group]] in 2016.<ref>{{cite web|url=http://www.suning.cn/static///snsite/contentresource/2016-04-30/4a866977-bf23-4d98-b998-f479a0c0bae8.pdf|title=关于受让股权的关联交易公告|trans-title=Announcement on related-party transaction for buying equity stake in a company|date=30 April 2016|access-date=7 June 2016|publisher=Suning Commerce Group|language=Chinese}}</ref> ZTE reduced its stake in Nubia to 49.9% in 2017. Officially, this meant Nubia was no longer considered a subsidiary of ZTE, but rather an [[associate company]].<ref>[http://res.www.zte.com.cn/mediares/zte/Investor/20170727/E3.pdf Disposal of 10.1% of the equity interest in Nubia Technology Limited], ZTE Corporation, 27 July 2017, Retrieved on 8 April 2018</ref>
+
+In February 2016 Nubia became a sponsor of [[Jiangsu Suning F.C.]] for a reported {{CNY|150 million}}.<ref>{{cite web|url=http://en.ytsports.cn/news-2164.html|title=Nubia to sponsor Jiangsu Suning FC for RMB150m|date=18 February 2016|access-date=11 April 2016|website=ytsports.cn}}</ref>
+
+The company hired footballer [[Cristiano Ronaldo]] to promote the mobile phone of the company in May 2016.<ref>{{cite news|url=https://www.scmp.com/tech/china-tech/article/2017252/ztes-nubia-aims-become-top-five-smartphone-brand-globally|title=ZTE's Nubia aims to become top five smartphone brand globally|date=7 September 2016|access-date=12 August 2017|work=South China Morning Post|location=Hong Kong}}</ref>
+
+In 2017, ''[[China Daily]]'' reported that Nubia would build a factory in [[Nanchang]], Jiangxi Province.<ref>{{cite news|url=http://www.chinadaily.com.cn/business/2017-08/09/content_30389845.htm|title=Smartphone maker Nubia plans plant in Jiangxi|date=9 August 2017|access-date=20 August 2017|work=China Daily}}</ref>
+
+In April 2018, Nubia Technology launched a gaming sub-brand, named [[REDMAGIC]] (红魔).<ref>{{cite news|url=https://www.theverge.com/circuitbreaker/2018/4/19/17257974/nubia-red-magic-smartphone-gaming-led-lights-zte-android|title=Nubia's Red Magic smartphone is designed for gaming, down to the glowing LEDs on the back|date=19 April 2018|access-date=15 April 2020|work=The Verge}}</ref> REDMAGIC announced its new 5G compatible device REDMAGIC 5G on 12 March 2020, in Shanghai. REDMAGIC is known for being the first smartphone brand to put [[Active cooling|cooling fans]] inside their phones.<ref>{{Cite web|title=Nubia Just Stuffed the First Active Fan Inside a Smartphone - ExtremeTech|url=https://www.extremetech.com/mobile/290683-nubia-just-stuffed-the-first-active-fan-inside-a-smartphone|access-date=2020-09-07|website=www.extremetech.com}}</ref><ref>{{Cite web|last=Amadeo|first=Ron|date=2020-03-13|title=Red Magic 5G gaming smartphone has 144hz display, internal cooling fan|url=https://arstechnica.com/gadgets/2020/03/red-magic-5g-gaming-smartphone-has-144hz-display-internal-cooling-fan/|access-date=2020-09-07|website=Ars Technica|language=en-us}}</ref> The company also unveiled a partnership with Chinese esport team [[Royal Never Give Up]], to further expand its brand among esport enthusiasts.<ref>{{Cite web |title=We're teaming up with Royal Never Give Up |url=https://eu.redmagic.gg/blogs/news/we-re-teaming-up-with-royal-never-give-up |access-date=2022-07-01 |website=RedMagic |date=29 December 2018 |language=en}}</ref><ref>{{Cite web |title=努比亚红魔Mars电竞手机RNG六周年纪念版明天发售：3299元 |url=https://news.mydrivers.com/1/610/610327.htm |access-date=2022-07-01 |website=快科技}}</ref>
+
+On 13 April 2020, the company unveiled a brand new logo as well as its new brand vision.<ref>{{Cite web|title=Nubia unveils new logo and brand vision as it expands product categories|url=https://www.gizmochina.com/2020/04/13/nubia-new-logo-brand-vision/|last=Jeet|date=2020-04-13|website=Gizmochina|language=en-US|access-date=2020-05-10}}</ref>
+
+In March 2022, Nubia unveiled the first gaming phone featuring an under-display camera technology, the REDMAGIC 7 Pro.<ref>{{Cite web |title=The Nubia Red Magic 7 Pro packs an under-display camera, RGB lighting, and more |url=https://www.techspot.com/news/94176-nubia-red-magic-7-pro-packs-under-display.html |access-date=2022-07-01 |website=TechSpot |date=13 April 2022 |language=en-US}}</ref>
+
+In 2023, Nubia released the Red Magic 8S Pro, touted as the strongest gaming phone to date.
+
+In 2024, Nubia released the Red Magic 9S Pro+ with the highest [[AnTuTu|Antutu]] smartphone score to date.{{as of when|date=August 2026}}<ref>{{Cite web |title=标准版性能_手机性能排行榜_安兔兔跑分排行_安兔兔 |url=https://www.antutu.com/ranking/rank1.htm |access-date=2024-08-20 |website=www.antutu.com}}</ref> In July 2024, RedMagic announced its entry in the computer category with its first gaming laptop, the Titan 16 Pro,<ref>{{Cite web |last=Vlad |title=Red Magic Titan 16 Pro laptop launches with Intel Core i9 and RTX4060 or RTX4070 graphics |url=https://www.gsmarena.com/red_magic_titan_16_pro_laptop_launches_with_intel_core_i9_and_rtx4060_or_rtx4070_graphics-news-63562.php |access-date=2024-09-16 |website=GSMArena.com |language=en-US}}</ref> available in China and global markets, while in September, they launched their first gaming tablet, the Nova gaming pad.<ref>{{Cite web |last=Vasile |first=Cosmin |date=2024-09-05 |title=Meet the Red Magic Nova, Nubia's new gaming tablet |url=https://www.phonearena.com/news/red-magic-nova-gaming-tablet-official_id162264 |access-date=2024-09-16 |website=PhoneArena |language=en-US}}</ref>
+
+==Products==
+===Smartphone===
+==== RedMagic sub-brand ====
+{| class="wikitable sortable"
+!model
+!SoC
+!CPU and specifications
+!GPU
+!RAM specifications
+!Storage specifications
+!Underlying operating system
+!UI
+!size
+!weight
+!battery capacity
+!Charging power
+!Screen specifications
+!Rear camera
+!Front camera
+!Unlocking method
+!Screen form
+|-
+|RedMagic 11 Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite Gen 5]]
+|Octa-core<br />(2x 4.60 GHz Oryon Prime +<br />6x 3.80 GHz Oryon Performance)
+|Adreno 840 (RedCore R4)
+|12/16/24 GB LPDDR5T
+|256/512/1024 GB UFS 4.1 Pro
+|Android 16
+|REDMAGIC OS 11
+|163.82 x 76.54 x 8.9 mm
+|230 g
+|7500 mAh
+|Fast charging 80W wired and wireless
+|6.85 inches FHD+, 144Hz, 1216x2688, 20:9, AMOLED BOE X10, 2000 nits max brightness, 100% DCI-P3
+|50MP, OIS<br />50MP, ultrawide<br />2MP, macro
+|16MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 10S Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite (Leading Version)]]
+|Octa-core<br />(2x 4.47 GHz Oryon V2 Phoenix L +<br />6x 3.53 GHz Oryon V2 Phoenix M)
+|Adreno 830 (RedCore R3 Pro)
+|12/16/24 GB LPDDR5T
+|256/512/1024 GB UFS 4.1 Pro
+|Android 15
+|REDMAGIC OS 10
+|163.42 x 76.14 x 8.9 mm
+|229 g
+|7050 mAh
+|Fast charging up to 100W
+|6.85 inches FHD+, 144Hz, 1216x2688, 20:9, AMOLED BOE Q9+, 2000 nits max brightness, 100% DCI-P3
+|50MP, OIS<br />50MP, ultrawide<br />2MP, macro
+|16MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 10 Pro+
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite]]
+|Octa-core<br />(2x 4.32 GHz Oryon V2 Phoenix L +<br />6x 3.53 GHz Oryon V2 Phoenix M)
+|Adreno 830
+|16/24 GB LPDDR5X
+|512/1024 GB UFS 4.0 Pro
+|Android 15
+|REDMAGIC OS 10
+|163.4 x 76.1 x 8.9 mm
+|229 g
+|7050 mAh
+|Fast charging 120W
+|6.85 inches FHD+, 144Hz, 1216x2688, 20:9, AMOLED BOE Q9+, 2000 nits max brightness, 100% DCI-P3
+|50MP, f/1.9, OIS<br />50MP, f/2.2, ultrawide<br />2MP, f/2.4, macro
+|16MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 10 Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite]]
+|Octa-core<br />(2x 4.32 GHz Oryon V2 Phoenix L +<br />6x 3.53 GHz Oryon V2 Phoenix M)
+|Adreno 830
+|12/16/24 GB LPDDR5X
+|256/512/1024 GB UFS 4.1 Pro
+|Android 15
+|REDMAGIC OS 10
+|163.42 x 76.14 x 8.9 mm
+|229 g
+|7050 mAh
+|Fast charging 100W - Chinese Model,<br />80W - Global Model
+|6.85 inches FHD+, 144Hz, 1216x2688, 20:9, AMOLED BOE Q9+, 2000 nits max brightness, 100% DCI-P3
+|50MP, f/1.9, OIS<br />50MP, f/2.2, ultrawide<br />2MP, f/2.4, macro
+|16MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 9S Pro+
+|[[List of Qualcomm Snapdragon systems on chips|Qualcomm Snapdragon 8 Gen 3 Leading Version]]
+|1× 3.40 GHz Kryo Prime ([[ARM Cortex-X4|Cortex-X4]]) +<br />3× 3.15 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.96 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.27 GHz Kryo Silver ([[ARM Cortex-A520|Cortex-A520]])
+|[[Adreno]] 750
+|16/24 GB LPDDR5X
+|512/1024 GB UFS 4.0
+|Android 14
+|REDMAGIC OS 9.5
+|164 x 76.4 x 8.9 mm
+|229 g
+|5500 mAh
+|Fast charging 165W wired
+|6.8 inches AMOLED, 120Hz, 1116x2480, 20:9, 1600 nits max brightness, Corning Gorilla Glass 5
+|50 MP, f/1.9 (wide), OIS<br />50 MP, f/2.2 (ultrawide)<br />2 MP, f/2.4 (macro)
+|16 MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 9S Pro
+|[[List of Qualcomm Snapdragon systems on chips|Qualcomm Snapdragon 8 Gen 3 Leading Version]]
+|1× 3.40 GHz Kryo Prime ([[ARM Cortex-X4|Cortex-X4]]) +<br />3× 3.15 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.96 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.27 GHz Kryo Silver ([[ARM Cortex-A520|Cortex-A520]])
+|[[Adreno]] 750
+|12/16 GB LPDDR5X
+|256/512 GB UFS 4.0
+|Android 14
+|REDMAGIC OS 9.5
+|164 x 76.4 x 8.9 mm
+|229 g
+|6500 mAh
+|Fast charging 80W wired
+|6.8 inches AMOLED, 120Hz, 1116x2480, 20:9, 1600 nits max brightness, Corning Gorilla Glass 5
+|50 MP, f/1.9 (wide), OIS<br />50 MP, f/2.2 (ultrawide)<br />2 MP, f/2.4 (macro)
+|16 MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 9 Pro+
+|[[List of Qualcomm Snapdragon systems on chips|Qualcomm Snapdragon 8 Gen 3]]
+|1× 3.30 GHz Kryo Prime ([[ARM Cortex-X4|Cortex-X4]]) +<br />3× 3.15 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.96 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.27 GHz Kryo Silver ([[ARM Cortex-A520|Cortex-A520]])
+|[[Adreno]] 750
+|16/24 GB LPDDR5X
+|256/512/1024 GB UFS 4.0
+|Android 14
+|REDMAGIC OS 9.0
+|164 x 76.4 x 8.9 mm
+|229 g
+|5500 mAh
+|Fast charging 165W wired
+|6.8 inches AMOLED, 120Hz, 1116x2480, 20:9, 1600 nits max brightness, Corning Gorilla Glass 5
+|50 MP, f/1.9 (wide), OIS<br />50 MP, f/2.2 (ultrawide)<br />2 MP, f/2.4 (macro)
+|16 MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 9 Pro
+|[[List of Qualcomm Snapdragon systems on chips|Qualcomm Snapdragon 8 Gen 3]]
+|1× 3.30 GHz Kryo Prime ([[ARM Cortex-X4|Cortex-X4]]) +<br />3× 3.15 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.96 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.27 GHz Kryo Silver ([[ARM Cortex-A520|Cortex-A520]])
+|[[Adreno]] 750
+|8/12/16 GB LPDDR5X
+|256/512 GB UFS 4.0
+|Android 14
+|REDMAGIC OS 9.0
+|164 x 76.4 x 8.9 mm
+|229 g
+|6500 mAh
+|Fast charging 80W wired
+|6.8 inches AMOLED, 120Hz, 1116x2480, 20:9, 1600 nits max brightness, Corning Gorilla Glass 5
+|50 MP, f/1.9 (wide), OIS<br />50 MP, f/2.2 (ultrawide)<br />2 MP, f/2.4 (macro)
+|16 MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 8S Pro+
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2 Leading Version]]
+|Cortex-X3 (3.36&nbsp;GHz) +<br />2× 2.8 GHz Cortex-A715 +<br />2× 2.8 GHz Cortex-A710 +<br />3× 2.0 GHz Cortex-A510
+|Adreno 740
+|16/24 GB LPDDR5X
+|256/512/1024 GB UFS 4.0
+|Android 13.0
+|REDMAGIC OS 8.0
+|163.98 x 76.35 x 8.9 mm
+|230 g
+|5000 mAh
+|Fast charging 165W wired (Chinese Model)
+|6.8 inches FHD+, 120Hz, 960Hz multi-touch sampling rate, 1116x2480, 20:9, AMOLED, Corning Gorilla Glass 5, 100% DCI-P3, color accuracy △E＜1
+|Samsung GN 5 sensor 1/1.57"<br />50MP, 82°, f/1.88<br />8MP, 120°, f/2.2<br />2MP, 78°, f/2.4<br />7680x4320@30fps
+|16MP, 2nd generation under-display-camera (UDC)<br />Pixel Size: 1.12μm<br />Aperture: 2.0
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 8S Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2 Leading Version]]
+|Cortex-X3 (3.36&nbsp;GHz) +<br />2× 2.8 GHz Cortex-A715 +<br />2× 2.8 GHz Cortex-A710 +<br />3× 2.0 GHz Cortex-A510
+|Adreno 740
+|12/16 GB LPDDR5X
+|256/512 GB UFS 4.0
+|Android 13.0
+|REDMAGIC OS 8.0
+|163.98 x 76.35 x 9.47 mm
+|228 g
+|6000 mAh
+|Fast charging 80W - Chinese Model,<br />60W - Global Model
+|6.8 inches FHD+, 120Hz, 960Hz multi-touch sampling rate, 1116x2480, 20:9, AMOLED, 1300 nits max brightness, Corning Gorilla Glass 5, 100% DCI-P3, color accuracy △E＜1
+|Samsung GN 5 sensor 1/1.57"<br />50MP, 82°, f/1.88<br />8MP, 120°, f/2.2<br />2MP, 78°, f/2.4<br />7680x4320@30fps
+|16MP, 2nd generation under-display-camera (UDC)<br />Pixel Size: 1.12μm<br />Aperture: 2.0
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 8 Pro+
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2]]
+|Cortex-X3 (3.20&nbsp;GHz) +<br />2× 2.8 GHz Cortex-A715 +<br />2× 2.8 GHz Cortex-A710 +<br />3× 2.0 GHz Cortex-A510
+|Adreno 740
+|12/16 GB LPDDR5X
+|256/512/1024 GB UFS 4.0
+|Android 13.0
+|REDMAGIC OS 6.0
+|164.5 x 77 x 8.9 mm
+|230 g
+|5000 mAh
+|Fast charging 165W wired (Chinese Model)
+|6.8 inches FHD+, 120Hz, 1116x2480, 20:9, AMOLED, 1300 nits max brightness, Corning Gorilla Glass 5
+|50MP, f/1.9 (wide)<br />8MP, f/2.2 (ultrawide)<br />2MP, f/2.4 (macro)
+|16MP, under-display-camera (UDC), f/2.0
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 8 Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2]]
+|Cortex-X3 (3.20&nbsp;GHz) +<br />2× 2.8 GHz Cortex-A715 +<br />2× 2.8 GHz Cortex-A710 +<br />3× 2.0 GHz Cortex-A510
+|Adreno 740
+|8/12/16 GB LPDDR5X
+|128/256/512 GB UFS 4.0
+|Android 13.0
+|REDMAGIC OS 6.0
+|164.5 x 77 x 9.5 mm
+|228 g
+|6000 mAh
+|Fast charging 80W - Chinese Model,<br />65W - Global Model
+|6.8 inches FHD+, 120Hz, 1116x2480, 20:9, AMOLED, 1300 nits max brightness, Corning Gorilla Glass 5
+|50MP, f/1.9 (wide)<br />8MP, f/2.2 (ultrawide)<br />2MP, f/2.4 (macro)
+|16MP, under-display-camera (UDC), f/2.0
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 7S Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8+ Gen 1]]
+|Cortex-X2 (3.19&nbsp;GHz) +<br />3× 2.75 GHz Cortex-A710 +<br />4× 1.80 GHz Cortex-A510
+|Adreno 730
+|12/16/18 GB LPDDR5
+|256/512/1024 GB UFS 3.1
+|Android 12
+|REDMAGIC OS 5.5
+|166.3 x 77.1 x 10 mm
+|235 g
+|5000 mAh
+|Fast charging 135W - Chinese Model,<br />65W - Global Model
+|6.8 inches FHD+, 120Hz, 1080x2400, 20:9, AMOLED, 600 nits max brightness, Corning Gorilla Glass 5
+|64MP, f/1.8 (wide)<br />8MP, f/2.2 (ultrawide)<br />2MP, f/2.4 (macro)
+|16MP, under-display-camera (UDC), f/2.0
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 7S
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8+ Gen 1]]
+|Cortex-X2 (3.19&nbsp;GHz) +<br />3× 2.75 GHz Cortex-A710 +<br />4× 1.80 GHz Cortex-A510
+|Adreno 730
+|8/12/16 GB LPDDR5
+|128/256/512 GB UFS 3.1
+|Android 12
+|REDMAGIC OS 5.5
+|170.6 x 78.3 x 9.5 mm
+|215 g
+|4500 mAh
+|Fast charging 120W wired
+|6.8 inches FHD+, 165Hz, 1080x2400, 20:9, AMOLED, 700 nits max brightness, Corning Gorilla Glass 5
+|64MP, f/1.8 (wide)<br />8MP, f/2.2 (ultrawide)<br />2MP, f/2.4 (macro)
+|8MP, f/2.0 (wide)
+|Fingerprint (under display, optical)
+|Notch-less flat display (symmetric bezels)
+|-
+|RedMagic 7 Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 1]]
+|Cortex-X2 (3.00&nbsp;GHz) +<br />3× 2.50 GHz Cortex-A710 +<br />4× 1.80 GHz Cortex-A510
+|Adreno 730
+|12/16/18 GB LPDDR5
+|128/256/512/1024 GB UFS 3.1
+|Android 12
+|REDMAGIC OS 5.0
+|166.3 x 77.1 x 10 mm
+|235 g
+|5000 mAh
+|Fast charging 135W - Chinese Model,<br />65W - Global Model
+|6.8 inches FHD+, 120Hz, 1080x2400, 20:9, AMOLED, 600 nits max brightness, Corning Gorilla Glass 5
+|64MP, f/1.8 (wide)<br />8MP, f/2.2 (ultrawide)<br />2MP, f/2.4 (macro)
+|16MP, under-display-camera (UDC), f/2.0
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|RedMagic 7
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 1]]
+|Cortex-X2 (3.00&nbsp;GHz) +<br />3× 2.50 GHz Cortex-A710 +<br />4× 1.80 GHz Cortex-A510
+|Adreno 730
+|8/12/16/18 GB LPDDR5
+|128/256/512 GB UFS 3.1
+|Android 12
+|REDMAGIC OS 5.0
+|170.6 x 78.3 x 9.5 mm
+|215 g
+|4500 mAh
+|Fast charging 120W - Chinese Model,<br />65W - Global Model
+|6.8 inches FHD+, 165Hz, 1080x2400, 20:9, AMOLED, 700 nits max brightness, Corning Gorilla Glass 5
+|64MP, f/1.8 (wide)<br />8MP, f/2.2 (ultrawide)<br />2MP, f/2.4 (macro)
+|8MP, f/2.0 (wide)
+|Fingerprint (under display, optical)
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic 6S Pro<ref>{{Cite web|date=September 6, 2021|title=Red Magic 6S Pro Announced! Full Specifications and Price|url=https://goriber.tech/red-magic-6s-pro-announced-full-specifications-and-price/|access-date=September 6, 2021|website=Goriber Tech}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888 Plus]]
+|Cortex-X1 (2.995&nbsp;GHz) +<br />3× 2.42 GHz Cortex-A78 +<br />4× 1.80 GHz Cortex-A55
+|Adreno 660
+|12/16/18 GB LPDDR5
+|128/256/512 GB UFS 3.1
+|Android 11
+|RedMagic OS 4.5
+|169.9 x 77.2 x 9.5&nbsp;mm
+|215 g
+|5,050 mAh
+|Fast charging 120W - Chinese Model,<br />66W - Global Model
+|1080 x 2400 pixels, 20:9 ratio (~387 ppi density), 6.8 inches, 111.6&nbsp;cm<sup>2</sup> (~85.1% screen-to-body ratio), AMOLED, 1B colors, 165&nbsp;Hz, 700 nits (typ)
+|64 MP, f/1.8, 26mm (wide), 1/1.97", 0.7&nbsp;μm, PDAF<br />8 MP, f/2.0, 120˚, 13mm (ultrawide), 1/4.0", 1.12&nbsp;μm<br />2 MP, (macro)
+|8 MP, f/2.0, (wide), 1/4.0", 1.12&nbsp;μm
+|Fingerprint (under display, optical)
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic 6 Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|Cortex-X1 (2.84&nbsp;GHz) +<br />3× 2.42 GHz Cortex-A78 +<br />4× 1.80 GHz Cortex-A55
+|Adreno 660
+|12/16/18 GB LPDDR5
+|128/256/512 GB UFS 3.1
+|Android 11
+|Redmagic 4.0
+|169 x 77.1 x 9.8&nbsp;mm
+|220 g
+|4500 mAh (China) / 5050 mAh (Global)
+|Fast charging 120W (China) / 66W (Global)<br />Power Delivery 3.0<br />Quick Charge 5
+|1080 x 2400 pixels, 20:9 ratio<br />AMOLED, 1B colors, 165&nbsp;Hz, 500&nbsp;Hz single touch sampling rate, 360&nbsp;Hz multi-touch sampling rate
+|64 MP, f/1.8, 26mm (wide), 1/1.72", 0.8&nbsp;μm, PDAF<br />8 MP, f/2.0, 120˚, 13mm (ultrawide), 1.12&nbsp;μm<br />2 MP, (macro)
+|8 MP, f/2.0, (wide), 1.12&nbsp;μm
+|Fingerprint (under display, optical)
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic 6
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|Cortex-X1 (2.84&nbsp;GHz) +<br />3× 2.42 GHz Cortex-A78 +<br />4× 1.80 GHz Cortex-A55
+|Adreno 660
+|8/12 GB LPDDR5
+|128/256 GB UFS 3.1
+|Android 11
+|Redmagic 4.0
+|169 x 77.1 x 9.7&nbsp;mm
+|220 g
+|5050 mAh
+|Fast charging 66W wired
+|1080 x 2400 pixels, 20:9 ratio<br />AMOLED, 1B colors, 165&nbsp;Hz, 500&nbsp;Hz single touch sampling rate, 360&nbsp;Hz multi-touch sampling rate
+|64 MP, f/1.8, 26mm (wide)<br />8 MP, f/2.0, 120˚, 13mm (ultrawide)<br />2 MP, (macro)
+|8 MP, f/2.0, (wide)
+|Fingerprint (under display, optical)
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic 6R
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888]]
+|Cortex-X1 (2.84&nbsp;GHz) +<br />3× 2.42 GHz Cortex-A78 +<br />4× 1.80 GHz Cortex-A55
+|Adreno 660
+|6/8/12 GB LPDDR5
+|128/256 GB UFS 3.1
+|Android 11
+|Redmagic 4.0
+|163 x 75.3 x 7.8&nbsp;mm
+|186 g
+|4200 mAh
+|Fast charging 55W (China) / 30W (Global)
+|1080 x 2400 pixels, 20:9 ratio<br />AMOLED, 1B colors, 144&nbsp;Hz
+|64 MP, f/1.8 (wide)<br />8 MP, f/2.2 (ultrawide)<br />5 MP, f/2.4 (macro)<br />2 MP, f/2.4 (depth)
+|16 MP, f/2.0, (wide)
+|Fingerprint (under display, optical)
+|Notch-less flat display (punch-hole)
+|-
+|Nubia RedMagic 5S
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 865]]
+|Eight cores,<br />Kryo 585, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 650
+|8/12/16 GB LPDDR5
+|128/256 GB UFS 3.1
+|[[Android 10]]
+|Redmagic OS 3.0
+|168.6 x 78 x 9.8&nbsp;mm
+|220 g
+|4500 mAh
+|USB-C, 55W
+|6.65", 2340x1080, 144&nbsp;Hz AMOLED
+|64 MP main camera +<br />8 MP ultra wide angle +<br />2 MP macro
+|8MP
+|Under-screen optical fingerprint
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic 5G<ref>{{Cite web|title=ZTE nubia Red Magic 5G - Full phone specifications|url=https://www.gsmarena.com/zte_nubia_red_magic_5g-10071.php|access-date=2021-03-05|website=www.gsmarena.com}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 865]]
+|Eight cores,<br />Kryo 585, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 650
+|8/12/16 GB LPDDR5
+|128/256 GB UFS 3.0
+|[[Android 10]]
+|Redmagic OS 3.0
+|168.6 x 78 x 9.8&nbsp;mm
+|218g
+|4500 mAh
+|USB-C, 55W
+|6.65", 2340x1080, 144&nbsp;Hz AMOLED
+|Three lenses at the rear<br />64 MP main camera +<br />8 MP ultra wide angle +<br />2 MP macro
+|8MP
+|Under-screen optical fingerprint
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic 3S<ref>{{Cite web|title=ZTE nubia Red Magic 3s - Full phone specifications|url=https://www.gsmarena.com/zte_nubia_red_magic_3s-9839.php|access-date=2021-03-05|website=www.gsmarena.com}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855+]]
+|Eight cores,<br />Kryo 485, 1 + 3 + 4 cores (2.96&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 640
+|8/12 GB
+|128/256 GB UFS 3.0
+|[[Android Pie|Android 9.0 "Pie"]]
+|Redmagic OS 2.1
+|171.7 x 78.5 x 9.7&nbsp;mm
+|215g
+|5000 mAh
+|USB-C, 27W
+|6.65", 2340x1080, 90&nbsp;Hz AMOLED
+|48 MP main camera
+|16MP
+|Back-mounted fingerprint
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic 3<ref>{{Cite web|title=ZTE nubia Red Magic 3 - Full phone specifications|url=https://www.gsmarena.com/zte_nubia_red_magic_3-9692.php|access-date=2021-03-05|website=www.gsmarena.com}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855]]
+|Eight cores,<br />Kryo 485, 1 + 3 + 4 cores (2.84&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 640
+|6/8/12 GB
+|64/128/256 GB
+|[[Android Pie|Android 9.0 "Pie"]]
+|Redmagic OS 2.0
+|171.7 x 78.5 x 9.7&nbsp;mm
+|215g
+|5000 mAh
+|USB-C, 27W
+|6.65", 2340x1080, 90&nbsp;Hz AMOLED
+|48 MP main camera
+|16MP
+|Back-mounted fingerprint
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic Mars
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 845]]
+|Octa-core<br />(4x 2.80 GHz Kryo 385 Gold +<br />4x 1.80 GHz Kryo 385 Silver)
+|Adreno 630
+|6/8/10 GB
+|64/128/256 GB
+|[[Android Pie|Android 9.0 "Pie"]]
+|Redmagic OS 1.6
+|158.3 x 75 x 9.8&nbsp;mm
+|193g
+|3800 mAh
+|USB-C, 18W
+|6.0", 2160x1080, LTPS IPS LCD
+|16 MP, f/1.8, PDAF
+|8MP, f/2.0
+|Back-mounted fingerprint
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia RedMagic
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 835]]
+|Octa-core<br />(4x 2.35 GHz Kryo +<br />4x 1.90 GHz Kryo)
+|Adreno 540
+|8 GB
+|128 GB
+|Android 8.1 "Oreo"
+|Redmagic OS 1.0
+|158.1 x 74.9 x 9.7&nbsp;mm
+|185g
+|3800 mAh
+|USB-C, 18W
+|6.0", 2160x1080, LTPS IPS LCD
+|24 MP, f/1.7, PDAF
+|8MP, f/2.0
+|Back-mounted fingerprint
+|Notch-less flat display (symmetric bezels)
+|}
+
+==== Nubia ====
+{| class="wikitable sortable"
+!model
+!SoC
+!CPU and specifications
+!GPU
+!RAM specifications
+!Storage specifications
+!Underlying operating system
+!UI
+!size
+!weight
+!battery capacity
+!Charging power
+!Screen specifications
+!Rear camera
+!Front camera
+!Unlocking method
+!Screen form
+|-
+|Nubia Z80 Ultra
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite Gen 5]]
+|Octa-core<br />(2x 4.60 GHz Oryon Prime +<br />6x 3.80 GHz Oryon Performance)
+|Adreno 840
+|12/16 GB LPDDR5X
+|256/512/1024 GB UFS 4.1
+|Android 16
+|MyOS 16
+|164.5 x 77.2 x 8.6 mm
+|227 g
+|7200 mAh
+|Fast charging 80W wired and wireless
+|6.85 inches AMOLED, 144Hz, 1216x2688, 20:9
+|50 MP, f/1.7 (35mm), OIS +<br />50 MP, f/1.8 (ultrawide) +<br />64 MP, f/2.48 (periscope telephoto), OIS
+|16 MP under-display (UDC)
+|Fingerprint (under display, ultrasonic)
+|Notch-less flat display (UDC)
+|-
+|Nubia Neo 3 GT 5G
+|[[Unisoc|Unisoc Tiger T9100]]
+|Octa-core<br />(1x 2.7 GHz Cortex-A76 +<br />3x 2.3 GHz Cortex-A76 +<br />4x 2.1 GHz Cortex-A55)
+|Mali-G57
+|8/12 GB
+|256 GB UFS 3.1
+|Android 15
+|MyOS 15
+|166.0 x 76.1 x 8.5 mm
+|208 g
+|6000 mAh
+|Fast charging 80W wired
+|6.8 inches OLED, 120Hz, 1080x2392, 20:9
+|50 MP, f/1.8 (wide) +<br />2 MP, f/2.4 (depth)
+|16 MP, f/2.0
+|Fingerprint (side-mounted)
+|Punch-hole display
+|-
+|Nubia Z70S Ultra<br /><small>(incl. Photographer Edition)</small>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite]]
+|Octa-core<br />(2x 4.32 GHz Oryon V2 Phoenix L +<br />6x 3.53 GHz Oryon V2 Phoenix M)
+|Adreno 830
+|12/16/24 GB LPDDR5X
+|256/512/1024 GB UFS 4.0 Pro
+|Android 15
+|MyOS 15
+|164 x 76.3 x 8.6 mm
+|241 g
+|6000 mAh
+|Fast charging 80W wired
+|6.8 inches AMOLED, 120Hz, 1216x2688, 20:9, 1500 nits max brightness
+|50 MP, f/1.6 (35mm), OIS +<br />50 MP, f/2.0 (ultrawide) +<br />64 MP, f/3.3 (85mm periscope)
+|16 MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|Nubia Z70S Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Elite]]
+|Octa-core<br />(2x 4.32 GHz Oryon V2 Phoenix L +<br />6x 3.53 GHz Oryon V2 Phoenix M)
+|Adreno 830
+|12/16 GB LPDDR5X
+|256/512/1024 GB UFS 4.0
+|Android 15
+|MyOS 15
+|163.6 x 75.9 x 8.7 mm
+|225 g
+|5500 mAh
+|Fast charging 80W wired
+|6.78 inches AMOLED, 120Hz, 1260x2800, 20:9
+|50 MP, f/1.6 (35mm), OIS +<br />50 MP, f/2.0 (ultrawide) +<br />8 MP (telephoto)
+|16 MP, f/2.4
+|Fingerprint (under display, optical)
+|Punch-hole display
+|-
+|Nubia Neo 2 5G
+|[[Unisoc|Unisoc T820]]
+|Octa-core<br />(1x 2.7 GHz Cortex-A76 +<br />3x 2.3 GHz Cortex-A76 +<br />4x 2.1 GHz Cortex-A55)
+|Mali-G57 PB4
+|8 GB
+|256 GB UFS 3.1
+|Android 13
+|MyOS 13
+|166 x 76.1 x 8.5 mm
+|208 g
+|6000 mAh
+|Fast charging 33W wired
+|6.72 inches IPS LCD, 120Hz, 1080x2400, 20:9
+|50 MP, f/1.8 (wide) +<br />2 MP, f/2.4 (depth)
+|16 MP, f/2.0
+|Fingerprint (side-mounted)
+|Punch-hole display
+|-
+|Nubia Z60 Ultra
+|[[List of Qualcomm Snapdragon systems on chips|Qualcomm Snapdragon 8 Gen 3]]
+|1× 3.30 GHz Kryo Prime ([[ARM Cortex-X4|Cortex-X4]]) +<br />3× 3.15 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.96 GHz Kryo Gold ([[ARM Cortex-A720|Cortex-A720]]) +<br />2× 2.27 GHz Kryo Silver ([[ARM Cortex-A520|Cortex-A520]])
+|[[Adreno]] 750
+|8/12/16/24 GB LPDDR5X
+|256/512/1024 GB UFS 4.0
+|Android 14
+|MyOS 14
+|163.9 x 76.3 x 8.8 mm
+|246 g
+|6000 mAh
+|Fast charging 80W wired
+|6.8 inches AMOLED, 120Hz, 1116x2480, 20:9, 1500 nits max brightness
+|50 MP, f/1.6 (35mm), OIS +<br />50 MP, f/1.8 (18mm ultrawide) +<br />64 MP, f/3.3 (85mm periscope)
+|12 MP or 16 MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|Nubia Z50 Ultra
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 2]]
+|Cortex-X3 (3.20&nbsp;GHz) +<br />2× 2.8 GHz Cortex-A715 +<br />2× 2.8 GHz Cortex-A710 +<br />3× 2.0 GHz Cortex-A510
+|Adreno 740
+|8/12/16 GB LPDDR5X
+|256/512/1024 GB UFS 4.0
+|Android 13
+|MyOS 13
+|163.9 x 76.3 x 8.3 mm
+|228 g
+|5000 mAh
+|Fast charging 80W wired
+|6.8 inches AMOLED, 120Hz, 1116x2480, 20:9, 1500 nits max brightness
+|64 MP, f/1.6 (35mm), OIS +<br />50 MP, f/2.2 (14mm ultrawide) +<br />64 MP, f/3.3 (85mm periscope)
+|16 MP under-display (UDC)
+|Fingerprint (under display, optical)
+|Notch-less flat display (UDC)
+|-
+|Nubia Z40 Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 8 Gen 1]]
+|Cortex-X2 (3.00&nbsp;GHz) +<br />3× 2.50 GHz Cortex-A710 +<br />4× 1.80 GHz Cortex-A510
+|Adreno 730
+|8/12/16 GB LPDDR5
+|128/256/512/1024 GB UFS 3.1
+|Android 12
+|MyOS 12
+|161.9 x 72.9 x 8.4 mm
+|199 g
+|5000 mAh
+|Fast charging 80W wired
+|6.67 inches AMOLED, 144Hz, 1080x2400, 20:9
+|64 MP, f/1.6 (35mm), OIS +<br />50 MP, f/2.2 (14mm ultrawide) +<br />8 MP, f/3.4 (125mm periscope)
+|16 MP, f/2.5
+|Fingerprint (under display, optical)
+|Curved punch-hole display
+|-
+|Nubia Z30 Pro
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 888 5G]]
+|Cortex-X1 (2.84&nbsp;GHz) +<br />3× 2.42 GHz Cortex-A78 +<br />4× 1.80 GHz Cortex-A55
+|Adreno 660
+|8/12/16 GB LPDDR5
+|256/512 GB UFS 3.1
+|Android 11
+|Nubia UI 9.0
+|161.8 x 73 x 8.5 mm
+|198 g
+|4200 mAh
+|Fast charging 120W wired
+|6.67 inches AMOLED, 144Hz, 1080x2400, 20:9
+|64 MP, f/1.6 (wide) +<br />64 MP, f/1.9 (standard) +<br />64 MP, f/2.2 (ultrawide) +<br />8 MP, f/3.4 (123mm periscope)
+|16 MP
+|Fingerprint (under display, optical)
+|Curved punch-hole display
+|-
+|Nubia Play<ref>{{Cite web|title=ZTE nubia Play - Full phone specifications|url=https://www.gsmarena.com/zte_nubia_play-10193.php|access-date=2021-03-05|website=www.gsmarena.com}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 765G]]
+|Eight cores,<br />Kryo 475, 1 + 1 + 6 cores (2.4&nbsp;GHz + 2.2&nbsp;GHz + 1.8&nbsp;GHz)
+|Adreno 620
+|6/8 GB
+|128/256 GB UFS 2.1
+|[[Android 10]]
+|Nubia UI 8.0
+|171.7 x 78.5 x 9.1&nbsp;mm
+|210 g
+|5100 mAh
+|USB-C, 30W
+|6.65", 2340x1080, 144&nbsp;Hz AMOLED
+|48 MP main camera +<br />8 MP ultra wide angle +<br />2 MP macro +<br />2 MP depth
+|12MP
+|Under-screen optical fingerprint
+|Notch-less flat display (symmetric bezels)
+|-
+|Nubia Z20<ref>{{Cite web|title=ZTE nubia Z20 - Full phone specifications|url=https://www.gsmarena.com/zte_nubia_z20-9780.php|access-date=2021-03-05|website=www.gsmarena.com}}</ref>
+|[[List of Qualcomm Snapdragon processors|Qualcomm Snapdragon 855+]]
+|Eight cores,<br />Kryo 485, 1 + 3 + 4 cores (2.96&nbsp;GHz + 2.42&nbsp;GHz + 1.80&nbsp;GHz)
+|Adreno 640
+|6/8 GB
+|128/512 GB UFS 3.0
+|[[Android Pie|Android 9.0 "Pie"]]
+|Nubia UI 7
+|158.6 x 75.2 x 9.2&nbsp;mm
+|186g
+|4000 mAh
+|USB-C, 27W
+|6.42", 2340x1080, AMOLED +<br />Secondary: 5.1", 1520x720, AMOLED
+|Dual screen, front and rear camera in one, three cameras:<br />48 MP main + 16 MP ultra wide + 8 MP telephoto
+|Uses main cameras
+|Double side fingerprints
+|Dual screen notch-less display
+|}
+
+===== Neo =====
+Gaming and esports products of a lower tier than [[Redmagic#Redmagic|RedMagic]].
+*Neo
+*Neo 2
+*Neo 3
+*Neo 3 GT
+*Neo 5
+*Neo 5 Pro<ref>{{Cite web |title=nubia Neo 5 Pro |url=https://www.nubia.com/en/products/smartphones/nubia/nubia-neo-5-pro.html |access-date=2026-06-29 |website=www.nubia.com}}</ref>
+*Neo 5 GT<ref>{{Cite web |title=nubia Neo 5 GT |url=https://www.nubia.com/en/products/smartphones/nubia/nubia-neo-5-gt.html |access-date=2026-06-29 |website=www.nubia.com}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+{{Portal|Technology|Companies}}
+* {{Official website}}
+
+{{Electronics industry in China}}
+
+[[Category:Manufacturing companies based in Shenzhen]]
+[[Category:Mobile phone companies of China]]
+[[Category:Mobile phone manufacturers]]
+[[Category:Electronics companies of China]]
+[[Category:Chinese brands]]
+[[Category:Flexible displays]]
+[[Category:2015 in Shenzhen]]
+[[Category:ZTE]]

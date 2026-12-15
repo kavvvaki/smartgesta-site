@@ -1,0 +1,79 @@
+{{short description|Smartphone model released in 2018}}
+{{Infobox mobile phone
+| name             = Oppo Find X
+| logo             = Oppo Find X wordmark.svg
+| image            = 
+| image_size       = 250px
+| alt              = Oppo Find X
+| caption          = 
+| brand            = [[Oppo]]
+| manufacturer     = [[Oppo|Oppo Electronics Corporation]]
+| type             = [[Phablet]]
+| series           = Find X
+| family           = [[Phones of OPPO#Oppo Find Series|Find]]
+| released         = 18 July 2018
+| available        = 19 July 2018: <br>[[France]]<br>29 June 2019: <br> [[China]]<br>30 July 2018: <br> [[Taiwan]] <br>1 August 2018:<br>[[Singapore]]<br>3 August 2018: <br>[[India]]<br> 4 August 2018: <br> [[Pakistan]]<br>
+11 August 2018: <br>[[Philippines]]<br>29 January 2019: <br>[[United Kingdom]]
+| discontinued     = 
+| units_sold       = 
+| units_shipped    = 
+| predecessor      = [[Oppo Find 7]]
+| successor        = [[Oppo Find X2]]
+| related          = 
+| networks            = [[2G]], [[3G]], [[LTE (telecommunication)|LTE]], [[LTE-A]]
+| form_factor      = [[Slate phone|Slate]]
+| dimensions       = {{convert|156.7 x 74.2 x 9.6|mm|in|abbr=on}}
+| weight           = {{convert|186|g|oz|abbr=on}}
+| os               = '''Original:''' [[Android (operating system)|Android]] [[Android Oreo|8.1 "Oreo"]] with [[ColorOS]] 5.0 <br /> '''Current:''' [[Android 10]] with ColorOS 7.0
+| soc              = [[Qualcomm]] [[List of Qualcomm Snapdragon systems on chips#Snapdragon 8 series|Snapdragon 845]]
+| cpu              = '''Snapdragon:''' Octa-core (4x2.8 GHz Kryo 385 Gold & 4x1.7 GHz Kryo 385 Silver)
+| gpu              = [[Adreno]] 630
+| modem            = [[Qualcomm]] [[List of Qualcomm Snapdragon modems#Snapdragon X20 LTE|Snapdragon X20 LTE]]
+| memory           = 8&nbsp;GB
+| storage          = 256 GB, 512&nbsp;GB (Lamborghini edition)&nbsp;
+| memory_card      = 
+| battery          = 3,730&nbsp;mAh
+| input            = 
+| display          = {{ubl
+|2340×1080 [[1080p]] AMOLED capacitive touchscreen with 93.8% screen to body ratio
+|Corning Gorilla Glass 5
+|{{convert|6.42|in|mm|abbr=on}}, {{val|401|u=ppi}}
+|Aspect ratio: 19.5:9
+}}
+| rear_camera      = Dual: 16 MP (f/2.0, 1/2.6", 1.22μm, PDAF, OIS) + 20 MP (f/2.0, 1/2.8", 1.0μm), phase detection autofocus, dual-LED dual-tone flash, Geo-tagging, touch focus, face detection, HDR, panorama, [[Optical image stabilization|OIS]], [[4K resolution|4K]] at 60 fps, [[1080p]] at 240 fps, [[720p]] at 960 fps
+| front_camera     = {{val|25|ul=Megapixel{{!}}MP}} (f/2.0), portrait mode, face detection, beauty mode, palm selfie, wide Selfie, [[1080p]] at 30 fps
+| sound            = Vibration; MP3, WAV ringtones
+| connectivity     = [[Wi-Fi]] 802.11 a/b/g/n/ac (2.4/5GHz), VHT80, [[MU-MIMO]], 1024-QAM
+[[Bluetooth 5.0]] (LE up to 2&nbsp;Mbit/s), ANT+, [[USB-C]], [[Near-field communication|NFC]], location ([[Global Positioning System|GPS]], [[Galileo (satellite navigation)|Galileo]], [[GLONASS]], [[BeiDou Navigation Satellite System|BeiDou]])
+| website          = {{URL|https://www.oppo.com/en/smartphone-find_x}}
+| references       = 
+}}
+
+The '''Oppo Find X '''is the 2018 flagship [[smartphone]] from the [[Oppo phones#Oppo Find Series|Oppo Find]] series and was launched on 19 June 2018 in Paris by [[Oppo]]. The Find X features a different design from traditional smartphones, as it has a mechanic pop-up camera.<ref>{{Cite news|url=https://www.techradar.com/news/oppo-find-x-launches-with-no-notch-almost-no-bezel-and-three-pop-up-cameras|title=Oppo Find X launches with no notch, almost no bezel and three pop-up cameras|work=TechRadar|access-date=2018-06-23|language=en}}</ref> The phone has a screen to body ratio of 87%, the thinnest [[bezel (screen)|bezels]] in the market when it launched, and is considered the first "all screen" smartphone to be released.<ref>{{Cite news|url=https://www.digitaltrends.com/mobile/bezel-less-phone-comparison/|title=Here's our comparison of the most bezel-less designs among smartphones|date=2018-06-22|work=Digital Trends|access-date=2018-06-23|language=en-US}}</ref>
+
+==Specifications==
+===Hardware===
+It is powered by [[Qualcomm Snapdragon]] 845 processor, 8&nbsp;GB of [[RAM]], and 256&nbsp;GB of storage.<ref>{{cite web|url=https://www.gsmarena.com/oppo_find_x-7885.php|title=Oppo Find X - Full phone specifications|website=www.gsmarena.com|language=en-US|access-date=2018-06-21}}</ref> The pop-up contains both the 25&nbsp;MP front camera and dual 16&nbsp;MP + 20&nbsp;MP rear cameras. It also has a 3,730&nbsp;[[mAh]] battery and is powered by [[VOOC]] fast wired charging. The [[Lamborghini]] edition of the phone comes with 512&nbsp;GB storage and supports SuperVOOC fast wired charging which can charge from 0 to 100% in 35 minutes.<ref>{{cite web|url=https://www.androidauthority.com/oppo-find-x-lamborghini-edition-877748/|title=Oppo Find X Lamborghini Edition revealed with super-fast battery charging|website=www.androidauthority.com|date=19 June 2018 |language=en-US|access-date=2018-06-21}}</ref> According to Oppo, Find X will be its first phone to have global [[LTE (telecommunication)|LTE]] compatibility which is crucial for the company to enter the European and North American market, the phone supports no [[fingerprint scanner]] to unlock the device and instead relies on [[Facial recognition system|facial recognition]] known as O-Face, which is done by the pop up taking as little as 0.5&nbsp;s to pop up and unlock the phone.<ref>{{cite web|url=https://www.theverge.com/circuitbreaker/2018/6/19/17476338/oppo-find-x-phone-announcement-specs-price|title=Oppo's Find X ditches the notch for pop-up cameras|website=www.theverge.com|date=19 June 2018 |language=en-US|access-date=2018-06-21}}</ref> It is the first phone to feature an entirely virtualized (software-driven) proximity sensor, as there was no space on the front face to include such a physical sensor.
+
+The selfie camera has 3D Smart Selfie Capture that can simulate various lighting effects for portrait lighting and it has an 3D OMoji feature while the dual rear camera can recognize 800 scenes in 20 scenarios (Food, Pets, Snow, etc.).<ref>{{cite web |url=http://manilastandardtoday.com/tech/gadgets/268547/oppo-find-x-exploring-infinite-potential-of-technology-and-art.html |title=OPPO Find X: Exploring Infinite Potential of Technology and Art - Manila Standard |publisher=Manilastandardtoday.com |date=2018-06-20 |access-date=2018-09-04 |archive-date=2018-06-30 |archive-url=https://web.archive.org/web/20180630133113/http://manilastandardtoday.com/tech/gadgets/268547/oppo-find-x-exploring-infinite-potential-of-technology-and-art.html |url-status=dead }}</ref>
+
+==== Battery ====
+The Oppo Find X battery configuration varies by model. The standard model has a non-removable 3730&nbsp;mAh Li-Ion battery, supported by 20&nbsp;W wired charging. The Super Flash Edition utilizes a 3400&nbsp;mAh Li-Ion battery and a 50&nbsp;W wired charging (SuperVOOC Flash Charge), fully recharging battery in 35 minutes.
+
+===Software===
+Oppo Find X ships with [[ColorOS]] 5.0 based on [[Android Oreo|Android 8.1 "Oreo"]]<ref name=":0">{{Cite web |last=Công ty Cổ phần Thế Giới Di Động |title=OPPO Find X9 Ultra ra mắt, tặng quà tổng trị giá 22 triệu |url=https://www.thegioididong.com/dtdd/oppo-find-x9-ultra |archive-url=https://web.archive.org/web/20260505023839/https://www.thegioididong.com/dtdd/oppo-find-x9-ultra |archive-date=2026-05-05 |access-date=2026-05-21 |website=Thegioididong.com |language=vi-VN}}</ref> and later was updated to ColorOS 7.0 based on [[Android 10]].<ref>{{Cite web |last=Peter |title=Oppo releases ColorOS 7 (Android 10) update to its phones in India |url=https://www.gsmarena.com/oppo_releases_coloros_7_android_10_update_to_its_phones_in_india-news-43469.php |access-date=2026-12-02 |website=GSMArena.com |language=en-US}}</ref>
+
+== See also ==
+* [[List of Oppo products]]
+
+== References ==
+{{reflist}}
+
+{{BBK Electronics}}
+
+[[Category:Android (operating system) devices]]
+[[Category:Mobile phones introduced in 2018]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Discontinued flagship smartphones]]
+[[Category:Oppo smartphones|Find X]]

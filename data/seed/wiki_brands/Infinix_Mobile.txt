@@ -1,0 +1,488 @@
+{{short description|Smartphone manufacturer based in Hong Kong}}
+{{Infobox company
+| name                = Infinix Mobility Limited
+| logo                = Infinix logo.svg
+| logo_alt            = Infinix's Logo
+| logo_caption        =
+| logo_padding        = 
+| logo_class          = skin-invert
+| image               = 
+| image_alt           = 
+| image_caption       = 
+| trade_name          = '''Infinix Mobility'''
+| native_name         = 
+| native_name_lang    = <!-- Use ISO 639-1 code, e.g. "fr" for French. For multiple names in different languages, use {{Lang|[code]|[name]}}. -->
+| romanized_name      = 
+| former_name         = 
+| type                = [[Subsidiary]]
+| traded_as           = 
+| isin                = 
+| industry            = [[Mobile phone]]s
+| genre               = 
+| fate                = 
+| predecessor         = <!-- or: | predecessors = -->
+| successor           = <!-- or: | successors = -->
+| founded             = {{start date and age|2013|04|df=y}}
+| founder             = [[Transsion]]
+| defunct             = <!-- {{End date|YYYY|MM|DD}} -->
+| headquarters_location = [[New Territories]], [[Hong Kong]]<ref>{{cite web |url=https://fcc.report/FCC-ID/2AIZN-X6515/6215246.pdf |title=FCC Report for 2AIZN-X6515 |publisher=FCC |date=2022-10-09 |access-date=2025-08-13}}</ref><br/>([[registered office]])
+* [[Shenzhen]], China (Operational  headquarters)
+| num_locations       = 
+| num_locations_year  = <!-- Year of num_locations data (if known) -->
+| area_served         = [[Africa]] (except [[Eritrea]], [[Namibia]] and [[South Africa]])<br>[[Southeast Asia]]<br>[[South Asia]]<br>[[Middle East]]<br>[[Latin America]]<br>[[France]]<br>[[Poland]]<br>[[Czech Republic]]<br>[[Romania]]<br>[[Russia]]<br>[[Ukraine]]
+| key_people          = Benjamin Jiang (founder & CEO)
+| products            = [[Smartphone]]s<br>[[Tablet computer]]s<br>[[Earphones]]<br>[[Battery charger#Power bank|Powerbanks]]<br>[[Mobile phone accessories#Cases|Phone cases]]<br>[[Bags]]<br>[[Smart TV]]s<br>[[Smartwatch]]es<br>[[Laptop]]s
+| brands              = 
+| production_output   = 
+| production_output_year = <!-- Year of production data (if known) -->
+| services            = 
+| revenue             = 
+| revenue_year        = <!-- Year of revenue data (if known) -->
+| operating_income    = 
+| operating_income_year = <!-- Year of operating_income data (if known) -->
+| net_income          = <!-- or: | net_income = -->
+| net_income_year     = <!-- or: | net_income_year = --><!-- Year of net_income/profit data (if known) -->
+| aum                 = <!-- Only for financial-service companies -->
+| total_assets        = 
+| total_assets_year   = <!-- Year of assets data (if known) -->
+| total_equity        = 
+| total_equity_year   = <!-- Year of equity data (if known) -->
+| owner               = <!-- or: | owners = -->
+| num_members         = 
+| num_members_year    = <!-- Year of members data (if known) -->
+| num_employees       = 
+| num_employees_year  = <!-- Year of num_employees data (if known) -->
+| parent              = [[Transsion Holdings]]
+| divisions           = 
+| subsidiaries        = 
+| module              = <!-- Used to embed other templates -->
+| capital_ratio       = <!-- Basel III ratio, for BANKS ONLY -->
+| rating              = <!-- credit rating, for BANKS ONLY -->
+| website             = {{URL|https://www.infinixmobility.com/|infinixmobility.com}}
+| footnotes           =  
+}}
+
+'''Infinix Mobile''' is a Hong Kong–based Chinese smartphone company, founded in April 2013 by [[Transsion]].<ref name="ROW">{{Cite web |last=Deck |first=Andrew |date=2020-06-23 |title=Your guide to Transsion, Africa's biggest mobile phone supplier |url=https://restofworld.org/2020/transsion-from-china-to-africa/ |url-status=live |archive-url=https://web.archive.org/web/20200810082819/https://restofworld.org/2020/transsion-from-china-to-africa/ |archive-date=2020-08-10 |access-date=2020-08-08 |website=Rest of World |language=en-US |quote=Transsion operates three brands from its headquarters: Infinix, Itel, and Tecno.}}</ref><ref>{{Cite web |last=Adepoju |first=Paul |title=How thinking and acting local took Africa's top-selling phone maker to a multibillion-dollar IPO |url=https://qz.com/africa/1720711/transsions-tecno-infinix-are-africas-favorites-boosts-ipo/ |url-status=live |archive-url=https://web.archive.org/web/20200821223021/https://qz.com/africa/1720711/transsions-tecno-infinix-are-africas-favorites-boosts-ipo/ |archive-date=2020-08-21 |access-date=2020-08-08 |website=Quartz Africa |date=3 October 2019 |language=en}}</ref><ref>{{Cite web |last=www.ETTelecom.com |title=Transsion's online-only smartphone brand Infinix aims 8-10% online market share - ET Telecom |url=http://telecom.economictimes.indiatimes.com/news/transsions-online-only-smartphone-brand-infinix-aims-8-10-online-market-share/59865128 |url-status=live |archive-url=https://web.archive.org/web/20210628174733/https://telecom.economictimes.indiatimes.com/news/transsions-online-only-smartphone-brand-infinix-aims-8-10-online-market-share/59865128 |archive-date=2021-06-28 |access-date=2021-06-26 |website=ETTelecom.com |language=en}}</ref><ref>{{Cite web |title=Infinix - About - Global |url=https://www.infinixmobility.com/about/story |access-date=2026-02-06 |website=www.infinixmobility.com}}</ref>
+
+The company has research and development centers in [[Africa]] and [[China]] and designs their phones in Nigeria. Infinix Mobile is available in [[Asia]] and approximately 30 countries in the [[Middle East]] and [[Africa]].<ref>{{Cite web |title=Iraq |url=https://www.infinixmobility.com/iq/ |url-status=live |archive-url=https://web.archive.org/web/20201201021949/https://www.infinixmobility.com/iq/ |archive-date=2020-12-01 |access-date=2020-12-30 |website=Infinix |language=ar}}</ref><ref>{{Cite news |date=2016-12-04 |title=Hong Kong's mobile brand Infinix sets foot in Bangladesh |language=en |work=The Daily Star |url=http://www.thedailystar.net/business/chinas-mobile-brand-infinix-sets-foot-bangladesh-1324741 |url-status=live |access-date=2017-03-14 |archive-url=https://web.archive.org/web/20180217052639/http://www.thedailystar.net/business/chinas-mobile-brand-infinix-sets-foot-bangladesh-1324741 |archive-date=2018-02-17}}</ref> The company was also the first brand of smartphones to be manufactured in Pakistan.<ref>{{Cite news |date=2020-02-29|title=Infinix becomes first smartphone brand manufacturer in Pakistan|language=en |work=The Daily Star |url=https://www.brecorder.com/news/575831|url-status=live|access-date=2023-02-28|archive-url=https://web.archive.org/web/20180217052639/http://www.thedailystar.net/business/chinas-mobile-brand-infinix-sets-foot-bangladesh-1324741 |archive-date=2018-02-17}}</ref>
+
+Its operating system, [[XOS (operating system)|XOS]], remains [[closed source]].
+
+==History==
+
+In 2017, the company saw an increase in market share in Egypt, positioning itself as the third-largest brand after [[Samsung]] and [[Huawei]].<ref>{{Cite news |date=2018-01-20 |title=Egyptian Reviewer: من هى شركة infinix - انفينكس |url=https://www.egyptionreviewer.com/2018/01/infinix.html |url-status=dead |archive-url=https://web.archive.org/web/20180826005030/https://www.egyptionreviewer.com/2018/01/infinix.html |archive-date=2018-08-26 |access-date=2018-01-21 |work=Egyptian Reviewer |language=ar-EG}}</ref>
+
+Infinix was a sponsor of the [[Indian Super League]] team [[Mumbai City FC|Mumbai City]] during the 2017{{En dash}}2018 season.<ref>{{Cite news |title=Infinix Smartphone partners with Mumbai City FC |language=en |work=Tvnews4u |url=https://tvnews4u.com/infinix-smartphone-partners-mumbai-city-fc-hero-isl-season-4/ |url-status=live |access-date=2017-11-22 |archive-url=https://web.archive.org/web/20180520124802/https://tvnews4u.com/infinix-smartphone-partners-mumbai-city-fc-hero-isl-season-4/ |archive-date=2018-05-20}}</ref><ref>{{Cite news |title=Infinix might be releasing a New Phone that comes with 160W Charging |language=en |work=OutNow.com.ng |url=https://outnow.com.ng/news/infinix-might-be-releasing-a-new-phone-that-comes-with-160w-charging/ |url-status=live |access-date=2021-06-23 |archive-url=https://web.archive.org/web/20210627092325/https://outnow.com.ng/news/infinix-might-be-releasing-a-new-phone-that-comes-with-160w-charging/ |archive-date=2021-06-27}}</ref>
+
+On May 8, 2018, Infinix Mobile Nigeria entered an endorsement agreement with musician [[Davido]] to serve as the [[Brand ambassador|brand's ambassador]] in Nigeria.<ref>{{Cite web |last=Releases |first=Press |date=2018-05-09 |title=A collaboration of premium entities — Infinix Mobility Limited signs Davido as brand ambassador |url=https://techpoint.africa/2018/05/09/infinix-mobility-limited-signs-davido-as-brand-ambassador/ |url-status=live |archive-url=https://web.archive.org/web/20200801215853/https://techpoint.africa/2018/05/09/infinix-mobility-limited-signs-davido-as-brand-ambassador/ |archive-date=2020-08-01 |access-date=2020-05-29 |website=Techpoint.Africa |language=en-US}}</ref>
+
+In June 2020, Infinix Mobility introduced its first range of smart TVs to the Nigerian electronics market.<ref>{{Cite web |date=2019-12-13 |title=Infinix to foray into the smart TV market; to increase focus on accessories business |url=https://telecom.economictimes.indiatimes.com/news/infinix-to-foray-into-the-smart-tv-market-to-increase-focus-on-accessories-business/72523529 |url-status=live |archive-url=https://web.archive.org/web/20191213145306/https://telecom.economictimes.indiatimes.com/news/infinix-to-foray-into-the-smart-tv-market-to-increase-focus-on-accessories-business/72523529 |archive-date=2019-12-13 |access-date=2019-12-13 |website=indiatimes.com |language=en}}</ref>
+
+==Products==
+[[File:Infinix HOT 50 4G.jpg|thumb|250x250px|Infinix HOT 50 4G, one of the smartphones released by Infinix]]
+[[File:Infinix Note 50 Pro 4G.jpg|thumb|330x330px|Infinix Note 50 Pro 4G, one of the phones released by Infinix in the Note series]]
+{{Dynamic list}}
+List of Infinix mobile phones:<ref>{{Cite web|title=All Infinix phones|url=https://m.gsmarena.com/infinix-phones-119.php|access-date=2022-01-20|website=m.gsmarena.com|archive-date=2022-01-20|archive-url=https://web.archive.org/web/20220120043358/https://m.gsmarena.com/infinix-phones-119.php|url-status=live}}</ref><ref>{{Cite web |title=Infinix - Global |url=https://wap.infinixmobility.com/ |access-date=2025-11-13 |website=wap.infinixmobility.com}}</ref>
+{{Div col}}
+
+=== Phones ===
+==== ZERO Series ====
+{{div col|colwidth=20em}}
+*Infinix Zero
+*Infinix Zero 2
+*Infinix Zero 3
+*Infinix Zero 4
+**Infinix Zero 4 Plus
+*Infinix Zero 5
+**Infinix Zero 5 Pro
+*Infinix Zero 6
+**Infinix Zero 6 Pro
+*Infinix Zero 8
+**Infinix Zero 8i
+*Infinix Zero 9
+*Infinix Zero X
+**Infinix Zero X Pro
+**Infinix Zero X Neo
+*Infinix Zero 5G
+*Infinix Zero 20
+*Infinix Zero 5G 2023
+*Infinix Zero Ultra
+*Infinix Zero 30
+*Infinix Zero 30 5G
+*Infinix Zero 40
+*Infinix Zero 40 5G
+*Infinix Zero Flip
+
+==== NOTE series ====
+*''Infinix Hot Note''
+*Infinix Note 2
+*[[Infinix Note 3]]
+**Infinix Note 3 Pro
+*Infinix Note 4
+**Infinix Note 4 Pro
+*Infinix Note 5
+**Infinix Note 5 Stylus
+*Infinix Note 6
+*Infinix Note 7
+**Infinix Note 7 Lite
+*Infinix Note 8
+**Infinix Note 8i
+*Infinix Note 9
+*Infinix Note 10
+**Infinix Note 10 Pro
+*Infinix Note 11
+**Infinix Note 11 Pro
+***''Infinix Note 11 Pro NFC''
+**Infinix Note 11i
+**Infinix Note 11s
+*Infinix Note 12
+**Infinix Note 12 5G
+**Infinix Note 12 Pro
+***Infinix Note 12 Pro 5G
+**Infinix Note 12 G96
+**Infinix Note 12i
+***Infinix Note 12i 2022
+**Infinix Note 12 2023
+**Infinix Note 12 VIP
+*Infinix Note 30
+**Infinix Note 30 Pro
+**Infinix Note 30 5G
+**Infinix Note 30 VIP
+**Infinix Note 30i
+*Infinix Note 40
+**Infinix Note 40 5G
+**Infinix Note 40 Pro
+***Infinix Note 40 Pro 5G
+***Infinix Note 40 Pro+ 5G
+**Infinix Note 40X 5G
+**Infinix Note 40S
+**Infinix Note 40 Series Racing Edition
+*Infinix Note 50
+**Infinix Note 50 Pro
+**Infinix Note 50 Pro+ 5G
+**Infinix Note 50X 5G+
+**Infinix Note 50S 5G+
+*Infinix Note Edge
+*[[Infinix Note 60]]
+**[[Infinix Note 60 Pro]]
+**Infinix Note 60 Ultra
+
+==== HOT series ====
+*''Infinix Hot Note''
+*Infinix Hot 2
+*Infinix Hot 3
+*''Infinix Hot S''
+*Infinix Hot 4
+**Infinix Hot 4 Pro
+*Infinix Hot 5
+**Infinix Hot 5 Lite
+*''Infinix Hot S3''
+*Infinix Hot 6
+**Infinix Hot 6 Pro
+**Infinix Hot 6X
+*Infinix Hot 7
+**Infinix Hot 7 Pro
+*Infinix Hot 8
+*Infinix Hot 9
+**Infinix Hot 9 Play
+**[[Infinix Hot 9 Pro]]
+*Infinix Hot 10
+**Infinix Hot 10i
+**Infinix Hot 10T
+**Infinix Hot 10s
+***''Infinix Hot 10s NFC''
+**Infinix Hot 10 Lite
+**Infinix Hot 10 Play
+*Infinix Hot 11
+**Infinix Hot 11 Play
+**Infinix Hot 11s
+**Infinix Hot 11 2022
+*Infinix Hot 12
+**Infinix Hot 12 Play
+**Infinix Hot 12 Pro
+**Infinix Hot 12i
+*Infinix Hot 20
+**Infinix Hot 20 Play
+**Infinix Hot 20s
+**Infinix Hot 20 5G
+**Infinix Hot 20i
+*Infinix Hot 30
+**Infinix Hot 30i
+**Infinix Hot 30i NFC
+**Infinix Hot 30 Play
+**Infinix Hot 30 5G
+*Infinix Hot 40
+**Infinix Hot 40i
+**Infinix Hot 40 Pro
+*Infinix Hot 50
+**Infinix Hot 50i
+**Infinix Hot 50 5G
+**Infinix Hot 50 Pro
+**Infinix Hot 50 Pro+
+*Infinix Hot 60
+**Infinix Hot 60i
+**Infinix Hot 60 5G+
+**Infinix Hot 60 Pro
+**Infinix Hot 60 Pro+
+*Infinix Hot 70
+**Infinix Hot 70 Pro
+
+==== S series ====
+*''Infinix Hot S''
+*Infinix S2
+*''Infinix Hot S3''
+**Infinix S3X
+*Infinix S4
+*Infinix S5
+**Infinix S5 Lite
+**Infinix S5 Pro
+
+==== SMART series ====
+*Infinix Smart
+*Infinix Smart 2
+*Infinix Smart 2 HD
+*Infinix Smart 2 Pro
+*Infinix Smart 3
+*Infinix Smart 3 Plus
+*Infinix Smart 4c
+*Infinix Smart 4
+*Infinix Smart 5
+*Infinix Smart 6
+*Infinix Smart 6 HD
+*Infinix Smart 6 Plus
+*Infinix Smart 7
+*Infinix Smart 7 HD
+*[[Infinix Smart 8]]
+*Infinix Smart 8 HD
+*Infinix Smart 8 Pro
+*Infinix Smart 8 Plus
+*Infinix Smart 9
+*Infinix Smart 9 HD
+*Infinix Smart 10
+*Infinix Smart 10 Plus
+*Infinix Smart 10 Pro
+*Infinix Smart 10 HD
+*Infinix Smart 20
+*Infinix Smart 20e
+
+==== GT series ====
+*Infinix GT 10 Pro
+*[[Infinix GT 20 Pro]]
+*Infinix GT 30 Pro
+*Infinix GT 30 5G
+*Infinix GT 50 Pro{{div col end}}
+
+=== Laptop ===
+==== Inbook series ====
+*Infinix Inbook XI Slim
+*Infinix Inbook X1
+*Infinix Inbook X2
+*Infinix Inbook X3
+*Infinix Inbook Air
+*Infinix Inbook (2025)
+{{Div col end}}
+
+==== Zerobook series ====
+
+*Infinix Zerobook
+
+==== GT series ====
+*Infinix GT Book
+
+=== Tablets ===
+
+==== XPad series ====
+*Infinix XPad 10
+*Infinix XPad GT
+*Infinix XPad Edge
+*Infinix XPad 20
+*Infinix XPad 20 Pro
+*Infinix XPad 30E
+*Infinix XPad 30 Pro
+
+=== Accessories ===
+
+==== MagPower series ====
+* Infinix MagPower (XPower Go)
+* Infinix MagPower 5
+* Infinix MagPower Hub (Discontinued)
+* Infinix MagPower Turbo
+* Infinix MagPower Speaker
+
+==== MagPad Series ====
+* Infinix MagPad (15W) (2024)
+* Infinix MagPad (20W) (2024)
+* Infinix MagPad Car Charger (20W)
+* Infinix MagPad (20W) (2025)
+* Infinix MagPad (30W) (2025)
+* Infinix MagPad (30W) (2026)
+
+==== GT MagCharge Cooler series ====
+* Infinix GT MagCooler (GT 20 Pro)
+* Infinix GT MagCharge Cooler (GT 30 Pro)
+* Infinix GT MagCooler (GT 30 5G)
+* Infinix GT MagCharge Cooler 2.0 (GT 50 Pro)
+
+==== AIoT series ====
+* Infinix AI Buds
+* Infinix AI Ring
+* Infinix AI Glasses
+
+==== XPencil Series ====
+
+* XPencil 20
+
+==== Wearables ====
+
+===== GT Watch series =====
+* Infinix GTWatch 5 Pro
+* Infinix XWatch 3 GT
+
+===== XWatch series =====
+* Infinix XWatch N5 Pro
+* Infinix XWatch H5 Pro
+* Infinix XWatch N4 Pro
+* Infinix XWatch N4
+* Infinix XWatch H4
+* Infinix XWatch 3
+* Infinix XWatch 3 Plus
+* Infinix XWatch 3 WE
+* Infinix XWatch 3 Chic
+* Infinix XWatch Pods
+
+===== Watch series =====
+* Infinix Watch GT Pro
+* Infinix Watch S5
+* Infinix Watch Pro
+* Infinix Watch 1
+* Infinix Watch XW2
+
+===== Band series =====
+* Infinix XBand
+
+==== TV ====
+
+===== X series =====
+* Infinix TV X6G Pro
+* Infinix TV X5W
+* Infinix TV X5L 43”
+* Infinix TV 43X3
+* Infinix TV X3
+* Infinix TV X1
+
+===== Y series =====
+* Infinix TV Y1
+* Infinix 32Y1
+* Infinix 32Y1A
+* Infinix 24Y1
+* Infinix 43Y1
+
+===== Zero series =====
+* Infinix Zero 55X3 QLED
+* Infinix Zero 55 QLED
+
+==== Hair Dryers ====
+* Infinix High Speed Hair Dryer
+
+==== Power Banks ====
+
+===== GT Power series =====
+* Infinix GTPower Pod 10K
+* Infinix GT Power
+
+===== XPower series =====
+
+* Infinix XPower Go (MagPower)
+* Infinix XPower 05 (XP05)
+* Infinix XPower 10 Pro
+* Infinix XPower 10 Go
+
+==== TWS ====
+
+===== GTBuds series =====
+* GTBUDS 5
+* GTBUDS 4
+* GTBUDS 3
+
+===== XBuds series =====
+* XBUDS H5
+* XBUDS N5
+* XBUDS N4 Pro
+* XBUDS 3 Loop
+* XBUDS 3 WE
+* XBUDS 3 GT
+* XBUDS 3
+* XBUDS 3 Lite
+
+===== Buds series =====
+* AI BUDS
+* BUDS Lite
+* BUDS NC
+
+===== XE series =====
+* XE 25
+* XE 27
+* XE22
+
+===== ZClip series =====
+* ZCLIP
+
+==== Chargers ====
+* 68W GaN Fast Charger (Gen2)
+* 68W GaN Fast Charger
+* 33W GaN Fast Charger
+* XC02
+
+==== Phone & Tablet Cases ====
+
+===== PhoneCase series =====
+
+* Infinix PhoneCase B2 (NOTE 50 Pro+)
+* Infinix PhoneCase D1 Black (NOTE 50 Pro) 
+* Infinix PhoneCase Green (NOTE 50 Pro)
+* Infinix PhoneCase B1 (NOTE 50 Pro)
+* Infinix PhoneCase B2 Brown  (NOTE 50 Pro)
+* Infinix PhoneCase Multilayer (HOT 60 Pro)
+
+===== XPadCase series =====
+
+* Infinix XPad 20 Keyboard & Case
+* Infinix XPad 10 Keyboard & Case
+* Infinix XPad 10 Silicone Protective Cover
+
+==== Bags ====
+
+* Infinix Chest Bag
+* Infinix PUBG Bag
+* Infinix Limited Edition Backpack
+* Infinix Limited Edition Black Backpack
+
+==== Hats ====
+
+* Infinix NOTE 50 Series CODM Limited Edition Bucket Hat
+
+==== Tumblers ====
+
+* Infinix NOTE Edge Tumbler
+
+== See also ==
+
+*[[XOS (operating system)]]
+
+==References==
+{{Reflist}}
+
+==External links==
+*{{Official website}}
+
+{{Electronics industry in China}}
+{{Major mobile device companies}}
+
+[[Category:Companies based in Shenzhen]]
+[[Category:Electronics companies established in 2013]]
+[[Category:Mobile phone manufacturers]]
+[[Category:Infinix smartphones| ]]
+[[Category:Chinese brands]]
+[[Category:Transsion]]
+[[Category:2013 establishments in China]]
+[[Category:Chinese companies established in 2013]]

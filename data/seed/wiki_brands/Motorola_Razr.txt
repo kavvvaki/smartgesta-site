@@ -1,0 +1,176 @@
+{{Short description|Series of mobile phones by Motorola Mobility}}
+{{Redirect-distinguish|Razr|Razer Inc.|Motorola Rizr}}
+{{Use American English|date=March 2026}}
+{{Use mdy dates|date=March 2017}}
+{{Infobox information appliance
+| logo = [[File:Motorola Razr logo (2019).png|frameless|class=skin-invert]]
+| logo_caption = Current logo
+| image = File:Motorola RAZR V3i 01.JPG
+| caption = The Razr V3i was sold during the height of the popularity of the Razr series.
+| release_date = '''Motorola Razr V3:''' {{Start date and age|2004}}<br />'''Motorola Razr2:''' {{Start date and age|2007}}<br />'''Motorola Droid Razr:''' {{Start date and age|2011}} <br />'''Motorola Razr:''' {{Start date and age|2020}}
+| related = [[Motorola KRZR]], [[Motorola PEBL]], [[Motorola Moto]]
+| os = Various
+| lifespan = 2004–2015, 2019–present
+| type = [[Mobile phone]]
+| predecessor = [[Motorola StarTAC]]<br>[[Motorola V phone|Motorola V series]]
+| developer = [[Motorola]] (2004–2011), [[Motorola Mobility]] (2011–present)
+}}
+
+The '''Motorola Razr''' (pronounced {{IPAc-en|ˈ|r|eɪ|z|ər}} like "razor"), also stylized '''motorola razr''', is a brand of [[mobile device]]s manufactured by [[Motorola Mobility]] (previously [[Motorola]], now [[Motorola#After_2000|a division]] of [[Lenovo]]), currently consisting of [[foldable smartphone]]s.
+
+The Razr name was introduced with the [[Motorola RAZR V3|V3]] model (then styled '''RAZR''' or '''MOTORAZR''') in 2004, which became extremely popular. The line was succeeded by the [[Motorola Razr2]] flip phones in 2007. The Razr later evolved into a line of non-clamshell devices in 2011, [[Droid Razr]] (known simply as the "Motorola RAZR" on non-Verizon networks), bearing design similarities to the originals. Razr was revived again in 2019, this time evolving into a line of all-screen clamshell foldables that continues to this day.
+
+==First generation - Razr V3 (2004-2007)==
+{{main|Motorola Razr V3}}
+[[File:MOTORAZR.png|thumb|MOTORAZR logo used for the first RAZR series]]
+[[File:Motorola razr v3xx flip phone at&t wireless taken 2023.jpg|thumb|Two RAZR V3xx phones (2006)]]
+The Razr V3 was introduced in 2004 and became wildly popular. Motorola released several upgraded versions, including the Razr V3x in 2005 (which featured [[3G]] connectivity), the Razr V3i, and the Razr v3xx in 2006, along with various variants. Motorola also released the [[Motorola RAZR maxx|Motorola RAZR maxx V6]].
+
+==Second generation - Razr2 (2007-2009)==
+{{Main|Motorola Razr2}}
+
+The Razr2 was the successor to the Razr series. The Razr2 was 2&nbsp;mm thinner than its predecessor but slightly wider. Some versions featured Motorola's [[MotoMagx]] operational platform, based on the [[MontaVista]] [[Linux]] OS. The Razr2 was available on every US carrier, and EVDO, GSM, and HSDPA versions were released by late 2007. The Razr2 line consisted of 4 models: V8, V9, V9m, and V9x.<ref>{{cite news |last=Ziegler |first=Chris |date=May 15, 2007 |title=The Motorola RAZR 2 |work=[[Engadget]] |url=https://www.engadget.com/2007-05-15-the-motorola-razr-2.html |access-date=June 13, 2022}}</ref>
+
+The phone improved picture quality, speed, and multimedia capabilities over the original Razr. It also featured an external screen with touch-sensitive buttons, which allowed users to use some of the phone's features without opening it, and Motorola's CrystalTalk technology to improve call quality and help reduce background noise.<ref>{{cite web|url=http://direct.motorola.com/hellomoto/crystaltalk/|title=motorola US – unlocked cell phones & modular smartphones|website=direct.motorola.com}}</ref> Different color variants were released, including a Luxury Edition and a [[Ferrari]] Edition.
+
+However, Razr2 sales were not as strong as those of the original V3 series, as consumers moved to competing products.<ref>{{cite web |date=January 5, 2008 |title=Thin Razr 2 sales cause slide in Motorola share price |url=http://www.canada.com/story_print.html?id=b4d411f1-2906-4fa7-a8a6-a44453019aa0&sponsor= |url-status=dead |archive-url=https://web.archive.org/web/20160110171002/http://www.canada.com/story_print.html?id=b4d411f1-2906-4fa7-a8a6-a44453019aa0&sponsor= |archive-date=January 10, 2016 |work=[[Ottawa Citizen]] |publisher=[[Postmedia Network|Canada.com]]}}</ref> Because Motorola relied so long upon the Razr and its derivatives<ref>{{cite web |last=Crockett |first=Roger |date=January 24, 2010 |title=What Can Brown Do for Motorola? |url=http://www.businessweek.com/print/technology/content/jan2008/tc20080123_229575.htm |url-status=dead |archive-url=https://archive.today/20120604030502/http://www.businessweek.com/print/technology/content/jan2008/tc20080123_229575.htm |archive-date=June 4, 2012 |access-date=December 15, 2010 |work=Business Week}}</ref><ref>{{cite web |last=Reardon |first=Marguerite |date=May 15, 2007 |title=Is Motorola's cell phone revamp enough? |url=https://www.cnet.com/tech/mobile/is-motorolas-cell-phone-revamp-enough/ |access-date=December 15, 2010 |publisher=[[CNET]]}}</ref> and was slow to develop new products in the growing market for feature-rich touchscreen and 3G phones,<ref>{{cite web |last=Lappin |first=Joan |date=February 20, 2007 |title=Motorola's Zander Has Real Trouble Now |url=https://www.forbes.com/2007/02/20/motorola-dell-zander-pf-ii-in_jl_0220soapbox_inl.html |access-date=December 15, 2010 |work=Forbes}}</ref> the Razr appeal declined, leading Motorola to drop behind [[Samsung Electronics|Samsung]] eventually and [[LG]] in market share for mobile phones.<ref name="bloomberg2008.03.26">{{cite web |date=March 26, 2008 |title=Motorola to Split Into Two After Phone Sales Slide (Update10) |url=https://www.bloomberg.com/apps/news?pid=20601087&refer=home&sid=ayxGSpH9aIiE |access-date=April 2, 2009 |publisher=Bloomberg}}</ref> Motorola's strategy of grabbing market share by selling tens of millions of low-cost Razrs cut into margins and resulted in heavy losses in the cellular division.<ref>{{cite web |last=Bartash |first=Jeffry |date=November 30, 2007 |title=Struggling Motorola back in a familiar position |url=https://www.marketwatch.com/story/struggling-motorola-back-in-a-familiar-position |access-date=June 11, 2022 |publisher=Market Watch}}</ref><ref>{{cite web |last=Reardon |first=Marguerite |date=February 13, 2008 |title=Motorola hopes to revive cell phone biz |url=https://www.cnet.com/culture/motorola-hopes-to-revive-cell-phone-biz/ |access-date=June 11, 2022 |publisher=[[CNET]]}}</ref> The cell phone division became part of Motorola Mobility in 2011 as a result of the Motorola split.<ref>{{Cite web |last=Ante |first=Spencer E. |date=2011-01-04 |title=Motorola Split Will Impart More Focus |url=https://www.wsj.com/articles/SB10001424052748704111504576059863418814674 |archive-url=https://web.archive.org/web/20110106033238/http://online.wsj.com/article/SB10001424052748704111504576059863418814674.html |archive-date=2011-01-06 |access-date=2023-04-02 |website=The Wall Street Journal |language=en-US}}</ref>
+
+==Third generation - Droid Razr (2011-2013)==
+[[File:Motorola RAZR XT910.jpg|thumb|Motorola RAZR (XT910)]]
+The Razr brand returned in 2011 with the introduction of the Motorola [[Droid Razr]] smartphone (the "Droid" name only used by [[Verizon]] in the USA). The line shared its trademark thinness and stylized tapered corners with the original.<ref name="mashable">{{cite web |last=Banks |first=Emily |date=October 18, 2011 |title=Motorola Unveils Droid Razr, World's Thinnest Smartphone |url=https://mashable.com/archive/droid-razr |access-date=November 18, 2011 |publisher=[[Mashable]]}}</ref><ref>{{cite web |last=Shukla |first=Gaurav |date=October 18, 2011 |title=Motorola Razr debuts, coming in November |url=http://androidos.in/2011/10/motorola-droid-razr-announced-packs-4-3-inch-qhd-1-2ghz-dual-core/ |access-date=November 19, 2011 |publisher=AndroidOS.in}}</ref> The line included:
+*[[Droid Razr]], flagship successor of the [[Droid Bionic]]
+**Droid Razr Maxx, variant with a larger battery
+*[[Motorola Razr V]], a cheaper Droid Razr released in Canada
+*[[Droid Razr HD]], new flagship introduced in 2012
+**Droid Razr Maxx HD, variant with a larger battery
+*[[Droid Razr M]], same internals as Droid Razr HD but in a smaller body
+**[[Motorola RAZR i]], variant with an [[Intel Atom]]-powered chip and no 4G
+*[[Motorola Razr D1]] and [[Motorola Razr D3|D3]], entry-level products released in Brazil in 2013
+
+The Droid Razr HD and Droid Razr M were succeeded by the [[Droid MAXX]] and [[Droid Mini]], respectively.
+
+== Fourth generation - Razr foldable smartphones (2019-present)==
+[[File:Motorola Razr 40.jpg|thumb|Motorola Razr 40 / Razr (2023)]]The Razr was revived again in 2020 with the release of the Razr [[foldable smartphone]] (flip phone) with a flexible folding interior display, styled after the clamshell form factor of the original models.<ref name="Gartenberg">{{Cite web |last=Gartenberg |first=Chaim |date=2019-11-13 |title=Motorola resurrects the Razr as a foldable Android smartphone |url=https://www.theverge.com/2019/11/13/20963294/motorola-razr-new-foldable-smartphone-android-hands-on-flip-phone-photos-video |access-date=2019-11-15 |website=The Verge |language=en}}</ref><ref name="engadget.com">{{Cite web |title=Motorola's revived RAZR is a fashion-forward foldable |url=https://www.engadget.com/2019/11/13/motorola-razr-foldable-hands-on-preview-2019/ |access-date=2019-11-15 |website=Engadget |language=en}}</ref> Announced in November 2019, the new Razr has a design reminiscent of the classic Razr V3.<ref name="gsmarena">{{Cite web|title=Motorola Razr 2019 – Full phone specifications|url=https://www.gsmarena.com/motorola_razr_2019-9630.php|access-date=2021-12-22|website=www.gsmarena.com}}</ref> A full successor did not come out until 2022 and since then Motorola has annually updated this series of new Razr foldables. The line includes:
+{{Clear}}
+
+=== Clamshell-style foldables ===
+{| class="wikitable"
+|+
+!Generation
+!Announced
+!Model name
+!Model name in the US and Canada
+!Exterior material/finish
+!Exterior display
+|-
+! rowspan="2" |Razr 2020
+|November 2019
+| colspan="2" |[[Motorola Razr (2020)]]
+|Glass and aluminium
+|2.7" AMOLED
+|-
+|September 2020
+| colspan="2" |Motorola Razr 5G
+|Glass and aluminium
+|2.7" AMOLED
+|-
+!Razr 2022
+|August 2022
+| colspan="2" |Motorola Razr (2022)
+|Glass and aluminium
+|2.7" AMOLED
+|-
+! rowspan="2" |Razr 40
+| rowspan="2" |June 2023<ref name="Phelan">{{Cite web |last=Phelan |first=David |title=Motorola Launches RAZR 2023 Phone With Features Samsung Can’t Beat |url=https://www.forbes.com/sites/davidphelan/2023/06/02/motorola-launches-razr-2023-phone-with-features-samsung-cant-beat-razr-40-ultra-razr-plus/ |access-date=2023-07-14 |website=Forbes |language=en}}</ref>
+|Motorola Razr 40
+|Motorola Razr
+|Synthetic leather and aluminum
+|1.5" AMOLED
+|-
+|Motorola Razr 40 Ultra
+|Motorola Razr+
+|Glass or synthetic leather
+|3.6" pOLED
+|-
+! rowspan="2" |Razr 50
+| rowspan="2" |June 2024
+|[[Motorola Razr 50]]
+|Motorola Razr 2024
+|Synthetic leather and aluminum
+|3.6" pOLED
+|-
+|Motorola Razr 50 Ultra
+|Motorola Razr+ 2024
+|Synthetic leather and aluminum
+|4.0" LTPO flexible AMOLED
+|-
+! rowspan="3" |Razr 60
+| rowspan="3" |April 2025
+|Motorola Razr 60
+|Motorola Razr 2025
+|Matte plastic and aluminum
+|3.6" pOLED
+|-
+|Motorola Razr 60 Plus
+|Motorola Razr Plus 2025
+|Textured plastic and aluminum
+|3.6" pOLED
+|-
+|Motorola Razr 60 Ultra
+|Motorola Razr Ultra 2025
+|Synthetic microfiber and aluminum
+|4.0" LTPO flexible AMOLED
+|-
+! rowspan="3" |Razr 70
+| rowspan="3" |April 2026
+|[[Motorola Razr 70]]
+|Motorola Razr 2026
+|Ceramic-coated glass and aluminum
+|3.8" pOLED
+|-
+|Motorola Razr 70 Plus
+|Motorola Razr Plus 2026
+|Synthetic leather and aluminum
+|3.8" pOLED
+|-
+|Motorola Razr 70 Ultra
+|Motorola Razr Ultra 2026
+|Wood or synthetic microfiber
+|4.0" LTPO flexible AMOLED
+|}
+
+=== Book-style foldables ===
+In March 2026, the [[Motorola Razr Fold]] was announced, which marked Motorola's first book-style foldable rather than clamshell-style foldable as the rest of the Razr line.<ref>{{Cite web |last=Akhtar |first=Iyaz |date=2026-04-10 |title=The Motorola Razr Fold Is So Good, It Has Me Rethinking the Galaxy Z Fold 7 |url=https://www.pcmag.com/opinions/the-motorola-razr-fold-is-so-good-it-has-me-rethinking-the-galaxy-z-fold |access-date=2026-08-16 |website=PCMAG |language=en}}</ref>
+
+== See also ==
+{{Portal|Electronics}}
+
+* [[Motorola StarTAC]]
+* [[Samsung Galaxy Z series]]
+* [[Communicator (Star Trek)|Star Trek Communicator]] (1964)
+* [[Grillo telephone]] (1965)
+
+==References==
+{{Reflist|30em}}
+
+==External links==
+{{Commons category|Motorola RAZR}}
+* [https://www.motorola.com/consumer/v/index.jsp?vgnextoid=706eab651780b010VgnVCM1000008206b00aRCRD&show=productHome Motorola Razr V3]
+* [https://www.motorola.com/motoinfo/product/details/0,,127,00.html Motorola Razr V3 Blue]
+* [https://www.motorola.com/consumer/v/index.jsp?vgnextoid=6f2b0be12c3dd010VgnVCM1000008206b00aRCRD&show=productHome Motorola Razr V3i]
+* [https://www.motorola.com/consumer/v/index.jsp?vgnextoid=c0322c1cef62d010VgnVCM1000008206b00aRCRD&show=productHome Motorola Razr V3i DG]
+* [http://direct.motorola.com/eng/web_producthome.asp?Country=GBR&language=ENG&productid=30519 Motorola Razr V3im]
+* [https://www.motorola.com/consumer/v/index.jsp?vgnextoid=46b12c1cef62d010VgnVCM1000008206b00aRCRD&show=productHome Motorola Razr V3m]
+* [https://www.motorola.com/consumer/v/index.jsp?vgnextoid=fb1eab651780b010VgnVCM1000008206b00aRCRD&show=productHome Motorola Razr V3c]
+* [https://www.motorola.com/consumer/v/index.jsp?vgnextoid=6853756582c2b010VgnVCM1000008206b00aRCRD&show=productHome Motorola Razr V3x]
+* [https://www.motorola.com/consumer/v/index.jsp?vgnextoid=3a7424031d090110VgnVCM1000008206b00aRCRD&show=productHome Motorola Razr V3xx]
+
+* {{webarchive |url=https://web.archive.org/web/20071022090655/http://www.motorola.com/consumer/v/index.jsp?vgnextoid=4786493c9dcd1110VgnVCM1000008206b00aRCRD&show=productHome |date=October 22, 2007 |title=Motorola Razr maxx Ve}}
+* {{webarchive |url=https://web.archive.org/web/20080405084939/http://developer.motorola.com/products/handsets/?num=all |date=April 05, 2008 |title=Motorola Developer handsets}}
+
+===Reviews===
+* [http://www.cnet.com.au/tags/0,239034281,1230082413o,00.htm Motorola Razr Reviews – CNET.com.au]
+
+{{Motorola phones|4ltr=yes|a=yes|android=yes|tablets=yes|c=yes|cdd=yes|e=yes|i=yes|international=yes|m=yes|mpx=yes|other=yes|q=yes|t=yes|tac=yes|v=yes|ve=yes|w=yes}}
+
+[[Category:Mobile phones introduced in 2004]]

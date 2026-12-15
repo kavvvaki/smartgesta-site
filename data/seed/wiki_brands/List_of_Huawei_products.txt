@@ -1,0 +1,2253 @@
+{{Short description|none}}
+[[File:Huawei wordmark 2019.svg|thumb|Huawei Brand logo]]
+
+The following is a list of [[Huawei]] products, such as smartphones, tablets, laptops, wearable devices, TVs and others. The date in brackets is the date of initial release.
+
+== Smartphones ==
+=== A-LA ===
+{| class="wikitable sortable" style="width:69%"
+|-
+! Model !! Version !! Launch date !! Discontinued?
+|-
+| Ascend || M680 || October 2010<ref>{{Cite web|url=https://gadgets.ndtv.com/huawei-ascend-m860-80|title = Huawei Ascend M860 Price in India, Specifications (1st March 2022)}}</ref> || Yes
+|-
+| Ascend || II || July 2011<ref>{{Cite web|url=https://www.gsmarena.com/huawei_ascend_ii-4057.php|title = Huawei Ascend II - Full phone specifications}}</ref> || Yes
+|}
+
+=== G series ===
+'''List of G series phones (discontinued)'''
+* [[Huawei Ascend G300]] (2012)
+* [[Huawei Ascend G312]] (2012)
+* [[Huawei Ascend G330]] (2012)
+* Huawei Ascend G510-0010 (2013)
+* Huawei Ascend G525 (2013)
+* Huawei Ascend G526 (2013)
+* Huawei Ascend G535 (2014)
+* [[Huawei Ascend G600|Huawei Ascend g750 u10]] (2012)
+* [[Huawei Ascend G6]] (2014)
+* Huawei Ascend G610 (2013)
+* Huawei Ascend G615 (2013)
+* Huawei Ascend G620s (2014)
+* Huawei Ascend G630 (2014)
+* Huawei Ascend G7 (2014)
+* Huawei Ascend G700 (2013)
+* Huawei Ascend G740 (2013)
+* Huawei G Play (2015, known as [[Honor 4X]])
+* Huawei G Play Mini (2015, known as [[Huawei Honor 4C|Honor 4C]])
+* [[Huawei G8]] (G7 Plus in China) (2015)
+* Huawei G9 lite (P9 lite) (2016)
+* Huawei G9 Plus (2016, the Chinese version of [[Huawei Nova|Huawei Nova Plus]])
+* Huawei GR3  (2016, Huawei Enjoy 5S in China)
+* Huawei GR5 (2016, known as [[Honor 5X]])
+* Huawei GR5 2017 (known as Honor 6X)
+* Huawei GR3 2017
+* Huawei GT3 (known as GR5 mini, Honor 5C and Honor 7 Lite)
+
+=== Mate series ===
+{{Main|Huawei Mate series}}
+*[[Huawei Ascend Mate]] (2013)
+*[[Huawei Ascend Mate 2 4G|Huawei Ascend Mate 2 (4G)]] (2014)
+*Huawei Ascend Mate 7
+*[[Huawei Mate S]] (2015)
+*Huawei Mate SE (2017)
+*[[Huawei Mate 8]] (2015)
+*[[Huawei Mate 9]] (2016)
+*Huawei Mate 9 Lite (also called Honor 6X)
+*Huawei Mate 9 Pro (2016)
+*[[Huawei Mate 10]] (2017)
+*[[Huawei Mate 10 Pro]] (2017)
+*[[Huawei Mate 10#Huawei Mate 10 Lite|Huawei Mate 10 Lite]] [also known as Huawei Nova 2i or Huawei Maimang 6 or Honor 9i (in India)] (2017)
+*[[Huawei Mate 20]] (2018)<ref>{{Cite news|url=https://www.fileshippoo.com/2019/01/huawei-y9-2019/|title=Huawei Mate 20 pro,la batterie et plus des détails Mate 20|date=2018-09-29|work=GEEK-WIN|access-date=2018-09-29|language=fr-FR|archive-date=2019-02-07|archive-url=https://web.archive.org/web/20190207072218/https://www.fileshippoo.com/2019/01/huawei-y9-2019/|url-status=dead}}</ref>
+*Huawei Mate 20 Pro (2018)
+*Huawei Mate 20 Lite (2018)
+*Huawei Mate 20 X (2018)
+*[[Huawei Mate 30]] (2019)
+*Huawei Mate 30 Pro (2019)
+*Huawei Mate 30 (5G) (2019)
+*Huawei Mate 30 Pro (5G) (2019)
+*Huawei Mate 30E Pro 5G (2020)
+*Huawei Mate 30 RS (2019)
+*[[Huawei Mate 40]] (2020)
+*Huawei Mate 40 Pro (2020)
+*Huawei Mate 40 Pro+ (2020)
+*Huawei Mate 40 RS (2020)
+*Huawei Mate 40E (2021)
+*Huawei Mate 40E 4G (2021)
+*Huawei Mate 40 Pro 4G (2021)
+*[[Huawei Mate 50]] (2022)
+*[[Huawei Mate 50 Pro]] (2022)
+*[[Huawei Mate 60]] (2023)
+*Huawei Mate 60 Pro (2023)
+*Huawei Mate 60 Pro+ (2023)
+*[[Huawei Mate 70]] (2024)
+*Huawei Mate 70 Pro (2024)
+*Huawei Mate 70 Pro+ (2024)
+*Huawei Mate 70 Air (2025)
+*[[Huawei Mate 80]] (2025)
+*Huawei Mate 80 Pro (2025)
+*Huawei Mate 80 Pro Max (2025)
+*[[Huawei Mate 90]] (2026)
+*Huawei Mate 90 Pro (2026)
+*Huawei Mate 90 Pro Max (2026)
+*[[Huawei Mate X]] (2019)
+*Huawei Mate Xs (2020)
+*[[Huawei Mate X2]] (2021)
+*Huawei Mate X2 4G (2021)
+*Huawei Mate Xs2 (2022)
+*Huawei Mate X3 (2023)
+*Huawei Mate X5 (2023)
+*Huawei Mate X6 (2024)
+*Huawei Mate X7 (2025)
+
+===Porsche design/Ultimate design===
+*Huawei Porsche Design Mate 9
+*[[Huawei Porsche Design Mate 10]] (2017)
+*Huawei Porsche Design Mate RS (2018)
+*Huawei Mate 20 Porsche RS (2018)
+*[[Huawei Mate 50 RS Porsche Design]] (2022)
+*Huawei Mate 60 RS Ultimate Design (2023)
+*[[Huawei Mate XT|Huawei Mate XT Ultimate Design]] (2024)
+*Huawei Mate 70 RS Ultimate Design (2024)
+*Huawei Mate XTs Ultimate Design (2025)
+*Huawei Mate 80 RS Ultimate Design (2025)
+*Huawei Mate XT 2 Ultimate Design (2026)
+*Huawei Mate 90 RS Ultimate Design (2026)
+
+=== Pura series ===
+{{Main|Huawei Pura series}}
+
+* [[Huawei Ascend P1]] (2012, discontinued)
+* Huawei Ascend P1 LTE (2012, discontinued)
+* Huawei Ascend P1 S (2012, discontinued)
+* Huawei Ascend P1 XL (2012, discontinued)
+* [[Huawei Ascend P2]] (2013, discontinued)
+* [[Huawei Ascend P6]] (2013, discontinued)
+* [[Huawei Ascend P7]] (2014)
+* Huawei Ascend P7 mini (2014, discontinued)
+* Huawei Ascend P7 Sapphire Edition (2014, discontinued)
+* [[Huawei P8]] (2015, discontinued)
+* [[Huawei P8]] Max (2015, discontinued)
+* [[Huawei P8]] lite (2015, discontinued)
+* Huawei P8 lite (Honor 8 Lite / P9 Lite 2017 / Nova Lite / GR3 2017) (2017, discontinued)
+* [[Huawei P9]] (2016, discontinued)
+* Huawei P9 lite (Huawei G9) (2016, discontinued)
+* Huawei P9 lite mini (2017, discontinued) (Nova Lite 2017)
+* Huawei P9 Plus (2016, discontinued)
+* [[Huawei P10]] (2017, discontinued)
+* Huawei P10 Plus (2017, discontinued)
+* Huawei P10 lite (Nova Youth) (2017, discontinued)
+* Huawei P Smart (2017, discontinued)
+* Huawei P Smart Pro (2018, discontinued)
+* [[Huawei P20]] (2018, discontinued)
+* [[Huawei P20 Pro]] (2018, discontinued)
+* Huawei P20 lite (also called Nova 3e)<ref>{{Cite web|url=https://www.huaweip20.eu/|title=Huawei P20 information page|date=2018-06-10|access-date=2018-06-10|archive-url=https://web.archive.org/web/20180804012408/https://www.huaweip20.eu/|archive-date=2018-08-04|url-status=dead}}</ref>  (2018, discontinued)
+* Huawei P Smart + ([[Huawei Nova 3i|Nova 3i]]) (2018, discontinued)
+* [[Huawei P Smart 2019|Huawei P Smart]] (2019, discontinued)
+* [[Huawei P Smart Z]] (2019, discontinued)
+* [[Huawei P30]] (2019, discontinued)
+* Huawei P30 Pro (2019, discontinued)                                                                                                                                  
+* Huawei P30 lite (2019, discontinued) (known as Nova 4e)
+* Huawei P30 New Edition (2020, discontinued)
+* Huawei P30 lite New Edition (2020, discontinued)
+* [[Huawei P Smart 2020|Huawei P Smart]] (2020, discontinued)
+* Huawei P Smart S (2020, discontinued) (known as Enjoy 10s / Y8p)
+* [[Huawei P40]] (2020, discontinued)
+* Huawei P40 lite (2020, discontinued) (known as Nova 6 SE / [[Huawei Nova 7i|Nova 7i]])
+* Huawei P40 lite E (2020, discontinued) (known as Y7p)
+* Huawei P40 Pro (2020, discontinued)
+* Huawei P40 Pro+ (2020, discontinued)
+* Huawei P40 lite 5G (2020, discontinued) (known as Nova 7 SE)
+* Huawei P40 4G (2021, discontinued)
+* Huawei P Smart 2021 (2020, discontinued) (known as Y7a, models PPA-LX1 and PPA-LX2)<ref>{{Cite web |title=HUAWAI P Smart Benutzerhandbuch |url=https://consumer-tkb.huawei.com/weknow/servlet/show/knowAttachmentServlet?knowId=de-de15767552 |access-date=2025-09-16}}</ref>
+*[[Huawei P50]] (2021, discontinued)
+* Huawei P50 Pro (2021, discontinued)<ref>{{Cite web|date=30 July 2021|title=HUAWEI P50 series with Snapdragon 888 chip, Price, Release Date|url=https://goriber.tech/huawei-p50-series-with-snapdragon-888-chip-price-release-date/|access-date=30 July 2021|website=Goriber.Tech|archive-date=31 July 2021|archive-url=https://web.archive.org/web/20210731120725/https://goriber.tech/huawei-p50-series-with-snapdragon-888-chip-price-release-date/|url-status=dead}}</ref>
+* Huawei P50 Pocket (2021)
+* Huawei P50E (2022)
+* Huawei P60 (2023)
+* Huawei P60 Pro (2023)
+* Huawei P60 Art (2023)
+* [[Huawei Pura 70|Huawei Pura70]] (2024)
+* Huawei Pura70 Pro (2024)
+* Huawei Pura70 Pro+ (2024)
+* Huawei Pura70 Ultra (2024)<ref>{{Cite web |last=Michail |title=Huawei Pura 70 series officially teased |url=https://www.gsmarena.com/huawei_pura_70_series_officially_teased-news-62439.php |access-date=2024-04-15 |website=GSMArena.com |language=en-US}}</ref>
+* [[Huawei Pura X]] (2025)
+* [[Huawei Pura 80|Huawei Pura80]] (2025)
+* Huawei Pura80 Pro (2025)
+* Huawei Pura80 Pro+ (2025)
+* Huawei Pura80 Ultra (2025)<ref>{{Cite web |title=华为发布HUAWEI Pura 80系列，让影像远超想象|url=https://www.huawei.com/cn/news/2025/5/pura80|access-date=2025-06-14 |website=Huawei |language=zh-CN}}</ref>
+* Huawei Pura90 (2026)
+* Huawei Pura90 Pro (2026)
+* Huawei Pura90 Pro Max (2026)
+* Huawei Pura X Max (2026)
+* Huawei Pura X View (2026)
+
+=== Pocket series ===
+* Huawei Pocket S (2022)
+* Huawei Pocket 2 (2024)<ref>{{Cite web |title=Huawei Pocket 2 - Full phone specifications |url=https://www.gsmarena.com/huawei_pocket_2-12837.php |access-date=2024-04-15 |website=www.gsmarena.com}}</ref>
+
+=== Ascend W series ===
+'''List of W series phones (discontinued)'''
+* [[Huawei Ascend W1]] (2013)
+* [[Huawei Ascend W2]] (2013)
+
+=== Ascend Y series/Y series ===
+'''List of Y series phones (discontinued)'''
+* Huawei Ascend Y (2012)
+* Huawei Ascend Y100 (2012)
+* Huawei Ascend Y200 (2012)
+* Huawei Ascend Y201
+* Huawei Ascend Y201 Pro (2012)
+* Huawei Ascend Y210D (2013)
+* Huawei Ascend Y220 (2014)
+* Huawei Ascend Y221 (2014)
+* [[Huawei Ascend Y300]] (2013)
+* Huawei Y300II (2014)
+* Huawei Ascend Y320 (2013)
+* Huawei Ascend Y321
+* Huawei Ascend Y330 (2014)
+* Huawei Ascend Y511 (2013)
+* Huawei Ascend Y520 (2014)
+* [[Huawei Ascend Y530]] (2014)
+* Huawei Ascend Y540 (2015)
+* Huawei Ascend Y550 (2014)
+* [[Huawei Ascend Y600]] (2014)
+* Huawei Y635 (2015)
+
+{| class="wikitable sortable"
+|-
+! Model
+!Released
+! Processor
+!Internal storage
+!RAM
+!Rear Camera
+!Front Camera
+!Charging Speed
+! Battery
+|-
+|Y360 (also known as Y3)
+|March 2015 
+|MediaTek MT6582
+|4&nbsp;GB
+|512&nbsp;MB
+| rowspan="2" |5&nbsp;MP
+| rowspan="4" |2&nbsp;MP
+|2.75&nbsp;W
+|1730 mAh
+|-
+|[[Huawei Y5|Y560]] (also known as Y5)
+|June 2015
+|Snapdragon 210
+| rowspan="2" |8&nbsp;GB
+| rowspan="2" |1&nbsp;GB
+| rowspan="3" |5&nbsp;W
+|2000 mAh
+|-
+|[[Huawei Y5c|Y5c]] (also known as Honor Bee in India)
+| rowspan="2" |July 2015
+|Spreadtrum SC7731
+| rowspan="2" |8&nbsp;MP
+|1730 mAh
+|-
+|Y6 (also known as Honor 4A in China)
+|Snapdragon 210
+|8&nbsp;GB
+|1/2&nbsp;GB
+|2200 mAh
+|-
+|Y6 Pro (also known as Enjoy 5 and Honor Play 5X)
+|October 2015
+|Mediatek MT6735P
+|16&nbsp;GB
+|2&nbsp;GB
+|13&nbsp;MP
+|5&nbsp;MP
+|10&nbsp;W
+|4000 mAh
+|-
+|Y3 II
+| rowspan="2" |April 2016
+|MediaTek MT6582M
+| rowspan="2" |8&nbsp;GB
+| rowspan="2" |1&nbsp;GB
+|5&nbsp;MP
+| rowspan="2" |2&nbsp;MP
+|
+|2100 mAh
+|-
+|Y5 II (also known as Honor 5)
+|MediaTek MT6582
+|8&nbsp;MP
+|
+|2200 mAh
+|-
+|Y6 II (also known as Honor Holly 3 in India and Honor 5A in Malaysia)
+|August 2016
+|Kirin 620
+| rowspan="2" |16&nbsp;GB
+| rowspan="2" |2&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+|8&nbsp;MP
+| rowspan="2" |10&nbsp;W
+|3100 mAh
+|-
+|Y6 II Compact (also known as Honor 5A)
+|September 2016
+|Mediatek MT6735
+|5&nbsp;MP
+|2200 mAh
+|-
+|[[Huawei Y3 (2017)|Y3 2017]] (also known as Y5 lite 2017 in Latin America)
+|May 2017
+|MediaTek MT6737M 
+MT6580M 
+|8/32&nbsp;GB
+|1&nbsp;GB
+| rowspan="2" |8&nbsp;MP
+|2&nbsp;MP
+|
+|2200 mAh
+|-
+|[[Huawei Y5 (2017)|Y5 2017]]
+|April 2017
+| rowspan="2" |MediaTek MT6737T 
+|16&nbsp;GB
+|2&nbsp;GB
+| rowspan="2" |5&nbsp;MP
+|
+| rowspan="2" |3000 mAh
+|-
+|[[Huawei Y6 (2017)|Y6 2017]] (also known as Nova Young in Italy)
+| rowspan="2" |May 2017
+| rowspan="2" |16&nbsp;GB
+| rowspan="2" |2&nbsp;GB
+| rowspan="3" |13&nbsp;MP
+| rowspan="4" |10&nbsp;W
+|-
+|Y7 (also known as Ascend XT2 in the US and Nova Lite+ in Italy)
+| rowspan="2" |Snapdragon 435
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |4000 mAh
+|-
+|Y7 Prime (also known as Enjoy 7 Plus in China and Honor Holly 4 Plus in India)
+|June 2017
+|32&nbsp;GB
+|3&nbsp;GB
+|-
+|Y6 Pro 2017 (also known as Nova lite 2017 and P9 lite mini)
+|October 2017
+|Snapdragon 425
+|16&nbsp;GB
+|2&nbsp;GB
+|13&nbsp;MP
+|5&nbsp;MP
+|3020 mAh
+|-
+|Y7 2018
+| rowspan="4" |March 2018
+| rowspan="3" |Snapdragon 430
+|16&nbsp;GB
+|2&nbsp;GB
+|13&nbsp;MP
+| rowspan="3" |8&nbsp;MP
+| rowspan="4" |10&nbsp;W
+| rowspan="3" |3000 mAh
+|-
+|Y7 Prime 2018 (also known as Enjoy 8 in China and Nova 2 lite)
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+2&nbsp;MP (depth)
+|-
+|Y7 Pro 2018
+|32&nbsp;GB
+|3&nbsp;GB
+|-
+|Y9 2018 (also known as Enjoy 8 Plus in China)
+|Kirin 659
+|32/64/128&nbsp;GB
+|3/4&nbsp;GB
+|16&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|13&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|4000 mAh
+|-
+|Y6 2018
+| rowspan="2" |April 2018
+| rowspan="2" |Snapdragon 425
+|16&nbsp;GB
+| rowspan="2" |2/3&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+|5&nbsp;MP
+| rowspan="2" |10&nbsp;W
+| rowspan="2" |3000 mAh
+|-
+|Y6 Prime 2018
+|16/32&nbsp;GB
+|8&nbsp;MP
+|-
+|Y3 2018
+|May 2018
+|MT6737M
+|8&nbsp;GB
+|1&nbsp;GB
+|8&nbsp;MP
+|2&nbsp;MP
+|
+|2280 mAh
+|-
+|[[Huawei Y5 (2018)|Y5 Prime 2018]] (also known as Enjoy 8e Youth)
+|May 2018
+| rowspan="3" |MediaTek MT6739
+|16/32&nbsp;GB
+|2&nbsp;GB
+|13&nbsp;MP
+| rowspan="3" |5&nbsp;MP
+| rowspan="3" |
+| rowspan="3" |3020 mAh
+|-
+|[[Huawei Y5 (2018)|Y5 2018]] 
+|June 2018
+| rowspan="2" |16&nbsp;GB
+|1/2&nbsp;GB
+| rowspan="2" |8&nbsp;MP
+|-
+|[[Huawei Y5 lite|Y5 lite]]
+|December 2018
+|1&nbsp;GB
+|-
+|Y9 2019 (also known as Enjoy 9 Plus in China)
+|October 2018
+|Kirin 710
+| rowspan="2" |64/128&nbsp;GB
+|3/4/6&nbsp;GB
+|13&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|16&nbsp;MP (wide)
+2&nbsp;MP (depth)
+| rowspan="8" |10&nbsp;W
+|4000 mAh
+|-
+|Y Max (also known as Enjoy Max in China)
+|November 2018
+|Snapdragon 660
+|4&nbsp;GB
+|16&nbsp;MP
+2&nbsp;MP (depth)
+|8&nbsp;MP
+|5000 mAh
+|-
+|Y7 Prime 2019
+| rowspan="2" |January 2019
+| rowspan="2" |Qualcomm Snapdragon 450
+|32/64&nbsp;GB
+|3&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+2&nbsp;MP (depth)
+| rowspan="2" |16&nbsp;MP
+| rowspan="2" |4000 mAh
+|-
+|Y7 Pro 2019
+|32/64/128&nbsp;GB
+|3/4&nbsp;GB
+|-
+|Y6 2019
+| rowspan="2" |February 2019
+| rowspan="2" |MediaTek Helio A22
+| rowspan="2" |32&nbsp;GB
+|2&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+| rowspan="4" |8&nbsp;MP
+| rowspan="2" |3020 mAh
+|-
+|Y6 Pro 2019
+|3&nbsp;GB
+|-
+|Y7 2019
+| rowspan="2" |March 2019
+|Snapdragon 450
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+|13&nbsp;MP
+2&nbsp;MP (depth)
+|4000 mAh
+|-
+|Y6 Prime 2019
+|MediaTek Helio A22
+|64&nbsp;GB
+|3&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+| rowspan="2" |3020 mAh
+|-
+|Y5 2019
+|April 2019
+|MediaTek Helio A22 
+|16/32&nbsp;GB
+|2&nbsp;GB
+|5&nbsp;MP
+|
+|-
+|[[Huawei P Smart Z|Y9 Prime 2019]]
+|August 2019
+|Kirin 710F
+|64/128&nbsp;GB
+|4&nbsp;GB
+|16&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|10&nbsp;W
+|4000 mAh
+|-
+|Y6s (also known as Honor 8A, Honor 8A Pro, Honor 8A Prime and Honor 8A 2020)
+|January 2020
+|MediaTek Helio P35
+|32/64&nbsp;GB
+|3&nbsp;GB
+|13&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+| rowspan="6" |10&nbsp;W
+|3020 mAh
+|-
+|Y7p (also known as P40 lite E)
+|February 2020
+|Kirin 710F
+|64&nbsp;GB
+|4&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|4000 mAh
+|-
+|Y5p (also known as Honor 9S)
+| rowspan="4" |May 2020
+| rowspan="2" |MediaTek Helio P22
+|32&nbsp;GB
+|2&nbsp;GB
+|8&nbsp;MP
+|5&nbsp;MP
+|3020 mAh
+|-
+|[[Huawei Y6p|Y6p]]
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+|13&nbsp;MP (wide)
+5&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|8&nbsp;MP
+|5000 mAh
+|-
+|Y8s
+|Kirin 710
+|64/128&nbsp;GB
+|4&nbsp;GB
+|48&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|8&nbsp;MP (wide)
+2&nbsp;MP (depth)
+| rowspan="2" |4000 mAh
+|-
+| Y8p
+|Kirin 710F
+|128&nbsp;GB
+|4/6&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|-
+| rowspan="2" |Y9a (also known as Nova Y9a)
+| rowspan="2" |September 2020
+| rowspan="2" |MediaTek Helio G80
+| rowspan="2" |128&nbsp;GB
+| rowspan="2" |6/8&nbsp;GB
+| rowspan="2" |64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+| rowspan="2" |16&nbsp;MP
+|22.5&nbsp;W HUAWEI Supercharge
+|4200 mAh
+|-
+|40&nbsp;W HUAWEI Supercharge
+|4300 mAh
+|-
+|Y7a (also known as P Smart 2021 in Europe and Honor 10X Lite)
+|October 2020
+|Kirin 710A
+|64/128&nbsp;GB
+|4&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|8&nbsp;MP
+|22.5&nbsp;W HUAWEI Supercharge 
+|5000 mAh
+|}
+
+=== Nova series ===
+The Nova series is aimed at mobile selfie enthusiasts
+
+'''List of Nova series phones'''
+{| class="wikitable sortable"
+|-
+! Model
+!Year released 
+!Processor 
+!Internal storage
+!RAM
+!Rear camera
+!Front camera
+!Charging 
+!Battery Capacity 
+!5G Connectivity 
+|-
+|Nova
+| rowspan="2" |October 2016
+| rowspan="2" |Snapdragon 625 
+| rowspan="2" |32&nbsp;GB
+| rowspan="2" |3&nbsp;GB
+|12&nbsp;MP
+| rowspan="3" |8&nbsp;MP
+| rowspan="2" |18&nbsp;W HUAWEI Quick Charge
+|3020 mAh
+| rowspan="10" |No
+|-
+|[[Huawei Nova Plus|Nova Plus]] (also known as G9 Plus and Maimang 5)
+|16&nbsp;MP
+|3340 mAh
+|-
+|[[Huawei Nova lite|Nova lite]] (also known as P8 lite 2017, P9 lite 2017 and Honor 8 Lite)
+|February 2017
+|Kirin 655
+|16/32/64&nbsp;GB
+|3/4&nbsp;GB
+|12&nbsp;MP
+|
+|3000 mAh
+|-
+|Nova Smart (also known as Enjoy 6S and Honor 6C)
+|April 2017
+|Snapdragon 435
+|16&nbsp;GB
+|2&nbsp;GB
+|13&nbsp;MP
+|5&nbsp;MP
+|
+|3020 mAh
+|-
+|Nova Youth (also known as P10 lite)
+|May 2017
+|Kirin 658
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+| rowspan="2" |12&nbsp;MP
+| rowspan="2" |8&nbsp;MP
+|18&nbsp;W HUAWEI Quick Charge
+|3000 mAh
+|-
+|Nova lite+ (also known as Y7)
+| rowspan="3" |August 2017
+|Snapdragon 435
+| rowspan="3" |16&nbsp;GB
+| rowspan="3" |2&nbsp;GB
+|
+|4000 mAh
+|-
+|Nova Young (P10 lite)
+|MT6737T
+| rowspan="2" |13&nbsp;MP
+| rowspan="2" |5&nbsp;MP
+|
+|3000 mAh
+|-
+|Nova lite 2017 (also known as P9 lite mini and Y6 Pro 2017)
+|Snapdragon 425
+|
+|3020 mAh
+|-
+|Nova lite 3 (also known as P Smart 2019)
+|January 2019
+| rowspan="2" |Kirin 710
+|32&nbsp;GB
+|3&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+2&nbsp;MP (depth)
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |10&nbsp;W
+| rowspan="2" |3400 mAh
+|-
+|Nova lite 3+ (also known as P Smart 2020)
+|May 2020
+|128&nbsp;GB
+|4&nbsp;GB
+|-
+! colspan="10" |
+|-
+| Nova 2
+|June 2017
+| rowspan="2" |Kirin 659
+|64&nbsp;GB
+| rowspan="3" |4&nbsp;GB
+| rowspan="2" |12&nbsp;MP
+8&nbsp;MP
+| rowspan="2" |20&nbsp;MP
+| rowspan="2" |18&nbsp;W HUAWEI Quick Charge 
+|2950 mAh
+| rowspan="5" |No
+|-
+| Nova 2 Plus
+|June 2017
+|64/128&nbsp;GB
+|3340 mAh
+|-
+| Nova 2i (Also known as Mate 10 lite, Maimang 6 & Honor 9i India) 
+|March 2018
+|Snapdragon 430
+|64&nbsp;GB
+|16&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|13&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|
+|3000 mAh
+|-
+|Nova 2s
+|December 2017
+|Kirin 960
+|64/128&nbsp;GB
+|4/6&nbsp;GB
+|16&nbsp;MP
+20&nbsp;MP (B/W, wide)
+|32&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|18&nbsp;W HUAWEI Quick Charge 
+|3340 mAh
+|-
+|Nova 2 lite 
+(also known as Y7 Prime 2018) 
+|March 2018
+|Snapdragon 430
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+|13&nbsp;MP
+2&nbsp;MP (depth)
+|8&nbsp;MP
+|
+|3000 mAh
+|-
+|Nova 3i (also known as P Smart+) 
+|July 2018
+|Kirin 710
+| rowspan="3" |64/128&nbsp;GB
+| rowspan="2" |4/6&nbsp;GB
+|16&nbsp;MP
+2&nbsp;MP (depth)
+| rowspan="2" |24&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|10&nbsp;W
+|3340 mAh
+| rowspan="3" |No
+|-
+|Nova 3
+|August 2018
+|Kirin 970
+|16&nbsp;MP (wide)
+24&nbsp;MP (B/W, wide)
+| rowspan="2" |18&nbsp;W HUAWEI Quick Charge 
+|3750 mAh
+|-
+| Nova 3e (Also known as P20 lite) 
+|March 2018
+|Kirin 659
+|4&nbsp;GB
+|16&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|24&nbsp;MP (wide) 
+|3000 mAh
+|-
+! colspan="10" |
+|-
+| Nova 4
+|December 2018
+|Kirin 970
+|128&nbsp;GB
+|6/8&nbsp;GB
+|48&nbsp;MP (wide)
+16&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|25&nbsp;MP
+|18&nbsp;W HUAWEI Quick Charge 
+|3750 mAh
+|No
+|-
+|Nova 4e (also known as P30 lite) 
+|March 2019
+|Kirin 710
+|128&nbsp;GB
+|6/8&nbsp;GB
+|24&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|32&nbsp;MP
+|18&nbsp;W HUAWEI Quick Charge 
+|3750 mAh
+|No
+|-
+! colspan="10" |
+|-
+| Nova 5i (also known as P20 lite 2019) 
+|June 2019
+|Kirin 710F
+| rowspan="2" |128&nbsp;GB
+|6/8&nbsp;GB
+|24&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|24&nbsp;MP
+|10&nbsp;W
+|4000 mAh
+| rowspan="6" |No
+|-
+|Nova 5
+|June 2019
+|Kirin 810
+| rowspan="2" |8&nbsp;GB
+| rowspan="2" |48&nbsp;MP (wide)
+16&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+| rowspan="5" |32&nbsp;MP
+| rowspan="2" |40&nbsp;W HUAWEI Supercharge 
+| rowspan="2" |3500 mAh
+|-
+| Nova 5 Pro
+|June 2019
+|Kirin 985
+| rowspan="2" |128/256&nbsp;GB
+|-
+| Nova 5i Pro 
+|July 2019
+|Kirin 810
+| rowspan="2" |6/8&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|20&nbsp;W HUAWEI Quick Charge 
+|4000 mAh
+|-
+|Nova 5T 
+|September 2019
+|Kirin 980 
+|
+|48&nbsp;MP (wide)
+16&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|22.5w HUAWEI Supercharge 
+|3750 mAh
+|-
+|Nova 5z
+|November 2019
+|Kirin 810
+|64/128&nbsp;GB
+|6&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|20&nbsp;W HUAWEI Quick Charge
+|4000 mAh
+|-
+! colspan="10" |
+|-
+|[[Huawei Nova 7i|Nova 6 SE]] (also known as P40 lite in Europe) 
+|December 2019 
+|Kirin 810
+| rowspan="2" |128&nbsp;GB
+| rowspan="3" |8&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|40w HUAWEI Supercharge 
+|4200 mAh
+| rowspan="2" |No 
+|-
+| Nova 6
+| rowspan="2" |December 2019
+|Kirin 990
+| rowspan="2" |40&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+8&nbsp;MP (Telephoto)
+| rowspan="2" |32&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+| rowspan="2" |40w HUAWEI Supercharge 
+|4100 mAh
+|-
+|Nova 6 5G
+|Kirin 990 5G
+|128/256&nbsp;GB
+|4200 mAh
+|Yes
+|-
+! colspan="10" |
+|-
+|[[Huawei Nova 7i|Nova 7i]] (also known as P40 lite in Europe)
+|February 2020
+|Kirin 810
+|128&nbsp;GB
+|8&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+| rowspan="2" |16&nbsp;MP
+|40w HUAWEI Supercharge 
+|4200 mAh
+| rowspan="5" |Yes
+|-
+|Nova 7 SE 5G (also known as P40 lite 5G in Europe) 
+| rowspan="3" |April 2020 
+|Kirin 820 5G
+| rowspan="3" |128/256&nbsp;GB
+|6/8&nbsp;GB
+|64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|40w HUAWEI Supercharge 
+5w Reverse Charging 
+| rowspan="4" |4000 mAh
+|-
+|Nova 7 5G
+| rowspan="2" |Kirin 985 5G
+| rowspan="3" |8&nbsp;GB
+|64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+8&nbsp;MP (Telephoto)
+2&nbsp;MP (macro)
+|32&nbsp;MP
+| rowspan="2" |40w HUAWEI Supercharge 
+5w Reverse Charging 
+|-
+|Nova 7 Pro 5G
+|64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+8&nbsp;MP (Periscope telephoto)
+2&nbsp;MP (macro)
+|32&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+|-
+| Nova 7 SE 5G Youth 
+|October 2020
+|Dimensity 800U
+|128&nbsp;GB
+|64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|40w HUAWEI Supercharge 
+|-
+! colspan="10" |
+|-
+| Nova 8 SE 5G
+|November 2020
+|Dimensity 720
+Dimensity 800U
+|128&nbsp;GB
+| rowspan="4" |8&nbsp;GB
+| rowspan="6" |64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|66&nbsp;W HUAWEI Supercharge 
+|3600 mAh
+|Yes
+|-
+| Nova 8 5G
+| rowspan="2" |January 2021
+| rowspan="2" |Kirin 985 5G
+| rowspan="3" |128/256&nbsp;GB
+|32&nbsp;MP
+| rowspan="3" |66&nbsp;W HUAWEI Supercharge 
+5&nbsp;W Reverse Charging 
+|3800 mAh
+| rowspan="2" |Yes
+|-
+|Nova 8 Pro 5G
+| rowspan="2" |16&nbsp;MP (wide)
+32&nbsp;MP (ultrawide)
+| rowspan="2" |4000 mAh
+|-
+| Nova 8 Pro 4G
+|June 2021
+|Kirin 985 4G 
+| rowspan="5" |No
+|-
+| Nova 8i
+|July 2021
+|Snapdragon 662
+|128&nbsp;GB
+|6/8&nbsp;GB
+|16&nbsp;MP
+|66&nbsp;W HUAWEI Supercharge 
+|4300 mAh 
+|-
+|Nova 8
+| rowspan="2" |August 2021
+|Kirin 820E
+|128/256&nbsp;GB
+| rowspan="3" |8&nbsp;GB
+|32&nbsp;MP
+|66&nbsp;W HUAWEI Supercharge
+5&nbsp;W Reverse Charging 
+|3800 mAh
+|-
+| Nova 8 SE Youth 
+| rowspan="2" |Kirin 710A
+| rowspan="2" |128&nbsp;GB
+|48&nbsp;MP (wide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+| rowspan="2" |16&nbsp;MP
+|40&nbsp;W HUAWEI Supercharge 
+|4000 mAh 
+|-
+|Nova 8 SE 4G
+|November 2021
+|64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|66&nbsp;W HUAWEI Supercharge
+|3600 mAh
+|-
+! colspan="10" |
+|-
+| Nova Y60
+|September 2021
+|Helio P35
+|64&nbsp;GB
+|4&nbsp;GB
+|13&nbsp;MP (wide)
+5&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|8&nbsp;MP
+|10&nbsp;W
+|5000 mAh
+| rowspan="5" |No
+|-
+| rowspan="2" |Nova Y9a (also known as Y9a)
+| rowspan="2" |January 2022
+| rowspan="2" |Helio G80
+| rowspan="2" |128&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| rowspan="2" |64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+| rowspan="2" |16&nbsp;MP
+|22.5&nbsp;W HUAWEI Supercharge
+|4200 mAh
+|-
+|40&nbsp;W HUAWEI Supercharge
+|4300 mAh
+|-
+|Nova Y70 (also known as Nova Y70 Plus in South East Asia and South Africa)
+|May 2022
+|Kirin 710A
+|64/128&nbsp;GB
+|4&nbsp;GB
+|48&nbsp;MP (wide)
+5&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+| rowspan="2" |8&nbsp;MP
+|22.5&nbsp;W HUAWEI Supercharge
+|6000 mAh
+|-
+| Nova Y90
+|July 2022 
+|Snapdragon 680 4G
+|128&nbsp;GB
+|4/6/8&nbsp;GB
+|50&nbsp;MP (wide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|40&nbsp;W HUAWEI Supercharge 
+|5000 mAh
+|-
+! colspan="10" |
+|-
+|Nova 9
+| rowspan="2" |September 2021
+| rowspan="2" |Snapdragon 778 4G
+| rowspan="2" |128/256&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| rowspan="2" |50&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|32&nbsp;MP
+|66&nbsp;W HUAWEI Supercharge/
+Reverse Charging 
+|4300 mAh
+| rowspan="3" |No
+|-
+|Nova 9 Pro
+|32&nbsp;MP (wide)
+32&nbsp;MP (ultrawide)
+|100w HUAWEI Supercharge/
+Reverse Charging 
+| rowspan="2" |4000 mAh
+|-
+|Nova 9 SE
+|March 2022
+|Snapdragon 680 4G 
+|128/256/512&nbsp;GB
+|6/8&nbsp;GB
+|108&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|66&nbsp;W HUAWEI Supercharge/
+Reverse Charging 
+|-
+! colspan="10" |
+|-
+|Nova 10
+| rowspan="2" |July 2022
+| rowspan="2" |Snapdragon 778 4G
+| rowspan="5" |128/256&nbsp;GB
+|6/8&nbsp;GB
+| rowspan="2" |50&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+|60&nbsp;MP (ultrawide)
+|66&nbsp;W HUAWEI Supercharge/
+Reverse Charging 
+|4000 mAh
+| rowspan="5" |No
+|-
+|Nova 10 Pro
+| rowspan="2" |8&nbsp;GB
+|60&nbsp;MP (ultrawide)
+8&nbsp;MP (Telephoto)
+|100w HUAWEI Supercharge/
+Reverse Charging 
+|4500 mAh
+|-
+|Nova 10z
+|September 2022
+|Kirin 710A
+|64&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+| rowspan="3" |16&nbsp;MP
+| rowspan="2" |66&nbsp;W HUAWEI Supercharge
+|4000 mAh
+|-
+|Nova 10 SE
+|October 2022
+| rowspan="2" |Snapdragon 680 4G
+|6/8&nbsp;GB
+|108&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+|4500 mAh
+|-
+|Nova 10 Youth
+|March 2023
+|8&nbsp;GB
+|108&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|40&nbsp;W HUAWEI Supercharge
+|4000 mAh
+|-
+! colspan="10" |
+|-
+|Nova Y61 (also known as Nova Y62/Y62 Plus in South Africa and Enjoy 50z in China)
+|November 2022
+|
+|64&nbsp;GB
+|4/6&nbsp;GB
+|50&nbsp;MP (wide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+|5&nbsp;MP
+| rowspan="3" |22.5&nbsp;W HUAWEI Supercharge
+|5000 mAh
+| rowspan="3" |No
+|-
+|Nova Y71
+| rowspan="2" |May 2023
+|Kirin 710A
+|128&nbsp;GB
+|8&nbsp;GB
+|48&nbsp;MP (wide)
+5&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+| rowspan="2" |8&nbsp;MP
+|6000 mAh
+|-
+|Nova Y91
+|Snapdragon 680
+|128/256&nbsp;GB
+|6/8&nbsp;GB
+|50&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|7000 mAh
+|-
+! colspan="10" |
+|-
+|Nova 11
+| rowspan="3" |April 2023
+| rowspan="3" |Snapdragon 778 4G
+|128/256/512&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| rowspan="3" |50&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+|60&nbsp;MP (ultrawide)
+|66&nbsp;W HUAWEI Supercharge/
+Reverse Charging 
+| rowspan="3" |4500 mAh
+| rowspan="3" |No
+|-
+|Nova 11 Pro
+|256/512&nbsp;GB
+| rowspan="2" |60&nbsp;MP (ultrawide)
+8&nbsp;MP (Telephoto)
+| rowspan="2" |100w HUAWEI Supercharge/
+Reverse Charging 
+|-
+|Nova 11 Utra
+|512&nbsp;GB
+|12&nbsp;GB
+|-
+|Nova 11i
+|May 2023
+|Snapdragon 680
+|128/256&nbsp;GB
+|8&nbsp;GB
+|108&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|40&nbsp;W HUAWEI Supercharge
+|5000 mAh
+|No
+|-
+|Nova 11 SE
+|October 2023
+|Snapdragon 680
+|256/512&nbsp;GB
+|8&nbsp;GB
+|108&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+|32&nbsp;MP
+|66&nbsp;W HUAWEI Supercharge
+|4500 mAh
+|No
+|-
+! colspan="10" |
+|-
+|Nova 12
+| rowspan="3" |December 2023
+|Kirin 830
+|256/512&nbsp;GB
+| rowspan="2" |8&nbsp;GB
+| rowspan="4" |50&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+|60&nbsp;MP (ultrawide)
+|66&nbsp;W HUAWEI Supercharge/
+Reverse Charging 
+| rowspan="3" |4600 mAh
+| rowspan="3" |Yes
+|-
+|Nova 12 Pro
+| rowspan="2" |Kirin 9000S
+|256/512&nbsp;GB
+| rowspan="2" |60&nbsp;MP (ultrawide)
+8&nbsp;MP (Telephoto)
+| rowspan="2" |100&nbsp;W HUAWEI Supercharge/
+Reverse Charging 
+|-
+|Nova 12 Ultra
+|512&nbsp;GB
+1&nbsp;TB
+|12&nbsp;GB
+|-
+|Nova 12s (also known as Nova 12 Lite in China)
+| rowspan="3" |March 2024
+|Snapdragon 778 4G
+|256/512&nbsp;GB
+| rowspan="3" |8&nbsp;GB
+|60&nbsp;MP (ultrawide)
+|66&nbsp;W HUAWEI Supercharge/
+Reverse Charging 
+|4500 mAh
+| rowspan="3" |No
+|-
+|Nova 12i
+| rowspan="2" |Snapdragon 680
+|128/256&nbsp;GB
+|108&nbsp;MP (wide)
+2&nbsp;MP (depth)
+| rowspan="2" |32&nbsp;MP
+|40&nbsp;W HUAWEI Supercharge
+|5000 mAh
+|-
+|Nova 12 SE
+|256&nbsp;GB
+|108&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+|66&nbsp;W HUAWEI Supercharge
+|4500 mAh
+|-
+! colspan="10" |
+|-
+|Nova Y62 (also known as Nova Y61 and Enjoy 50z in China)
+| rowspan="2" |December 2023
+|
+| rowspan="2" |128&nbsp;GB
+|4&nbsp;GB
+| rowspan="2" |50&nbsp;MP (wide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+| rowspan="2" |5&nbsp;MP
+| rowspan="4" |22.5&nbsp;W HUAWEI Supercharge
+| rowspan="2" |5000 mAh
+| rowspan="4" |No
+|-
+|Nova Y62 Plus (also known as Nova Y61 and Enjoy 50z in China)
+|
+| rowspan="3" |8&nbsp;GB
+|-
+|Nova Y72 (also known as Enjoy 70 in China)
+|January 2024
+|Kirin 710A
+| rowspan="2" |128/256&nbsp;GB
+| rowspan="2" |50&nbsp;MP (wide)
+2&nbsp;MP (depth)
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |6000 mAh
+|-
+|Nova Y72S (also known as Enjoy 70S in China)
+|December 2024
+|Snapdragon 680
+|-
+! colspan="10" |
+|-
+|Nova Flip
+|August 2024
+|
+|256/512&nbsp;GB
+1&nbsp;TB
+|12&nbsp;GB
+|50&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+|32&nbsp;MP
+|66&nbsp;W HUAWEI Supercharge/
+5&nbsp;W reverse charging 
+|4400 mAh
+|No
+|-
+! colspan="10" |
+|-
+|Nova 13
+| rowspan="2" |October 2024
+| rowspan="2" |Kirin 8000
+| rowspan="2" |256/512&nbsp;GB
+1&nbsp;TB
+| rowspan="2" |12&nbsp;GB
+|50&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+|60&nbsp;MP (ultrawide)
+| rowspan="2" |100&nbsp;W HUAWEI Supercharge/
+5&nbsp;W reverse charging 
+| rowspan="3" |5000 mAh
+| rowspan="2" |Yes
+|-
+|Nova 13 Pro
+|50&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+12&nbsp;MP (Telephoto)
+|60&nbsp;MP (ultrawide)
+8&nbsp;MP (Telephoto)
+|-
+|Nova 13i
+|December 2024
+|Snapdragon 680
+|128/256&nbsp;GB
+|8&nbsp;GB
+|108&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|8&nbsp;MP
+|40&nbsp;W HUAWEI Supercharge
+|No
+|}
+
+=== Ascend GX series ===
+'''List of Ascend GX series phones (discontinued)'''
+* Huawei Ascend GX (2014)
+* Huawei Ascend GX-2 
+* Huawei Ascend GX-3
+* Huawei Ascend GX-4
+* Huawei Ascend GX-5
+* Huawei Ascend GX-6
+* Huawei Ascend GX-7
+* Huawei Ascend GX-8
+* Huawei Ascend GX-9
+
+=== T Series ===
+'''List of T series phones (discontinued)'''
+
+* Huawei T120
+* Huawei T161L 
+* Huawei T156 
+* Huawei T158 
+* Huawei T201 
+* Huawei T208 
+* Huawei T211 
+* Huawei T261L
+* Huawei T330
+* Huawei T552
+
+=== U Series ===
+'''List of U series phones (discontinued)'''
+
+* Huawei U1000<ref>{{cite web|url=http://www.gsmarena.com/huawei_u1000-2633.php|title=Huawei U1000|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U1100<ref>{{cite web|url=http://www.gsmarena.com/huawei_u1100-2634.php|title=Huawei U1100|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U1270<ref>{{cite web|url=http://www.gsmarena.com/huawei_u1270-3751.php|title=Huawei U1270|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U3300<ref>{{cite web|url=http://www.gsmarena.com/huawei_u3300-2636.php|title=Huawei U3300|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U7310<ref>{{cite web|url=http://www.gsmarena.com/huawei_u7310-2639.php|title=Huawei U7310|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U7510<ref>{{cite web|url=http://www.gsmarena.com/huawei_u7510-3025.php|title=Huawei U7510|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* [[Huawei U8100]]<ref>{{cite web|url=http://www.gsmarena.com/huawei_u8100-3157.php|title=Huawei U8100|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U8110<ref>{{cite web|url=http://www.gsmarena.com/huawei_u8110-3158.php|title=Huawei U8110|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U9130 Compass<ref>{{cite web|url=http://www.gsmarena.com/huawei_u9130_compass-3339.php|title=Huawei U9130 Compass|work=gsmarena.com|access-date=14 November 2015}}</ref>
+* Huawei U9150<ref>{{cite web|url=http://www.gsmarena.com/huawei_u9150-3027.php|title=Huawei U9150|work=gsmarena.com|access-date=14 November 2015}}</ref>
+
+=== Honor series (former sub-brand of Huawei) ===
+The appeal of [[Honor (brand)|Honor]], formerly a sub-brand in Huawei's broader smartphone portfolio aimed at the youth market, is that it packs many of the advanced features of the company's premium line of Huawei-brand phones at significantly lower cost.<ref>{{cite news|url=https://uk.reuters.com/article/us-huawei-tech-smartphone-honor/huawei-seeks-to-defend-european-gains-with-mid-priced-honor-10-phone-idUKKCN1IG2PU|archive-url=https://web.archive.org/web/20180515214632/https://uk.reuters.com/article/us-huawei-tech-smartphone-honor/huawei-seeks-to-defend-european-gains-with-mid-priced-honor-10-phone-idUKKCN1IG2PU|url-status=dead|archive-date=May 15, 2018|title=Huawei seeks to defend European gains with mid-priced Honor 10 phone|first=Eric|last=Auchard|newspaper=Reuters|date=15 May 2018}}</ref>
+
+* Honor ([[Huawei U8860 Honor|Huawei U8860]]) (2011)<ref>{{cite web|url=https://www.gsmarena.com/huawei_u8860_honor-4197.php|title=Huawei U8860 Honor - Full phone specifications|website=www.gsmarena.com}}</ref>
+* Honor 2 (Huawei U9508) (2012)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_2-5092.php|title=Huawei Honor 2 - Full phone specifications|website=www.gsmarena.com}}</ref>
+* Honor 3 outdoor (2013)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_3-5664.php|title=Huawei Honor 3 - Full phone specifications|website=www.gsmarena.com}}</ref>
+* [[Huawei Honor 3C|Honor 3C]] (2013)
+* [[Huawei Honor 3X|Honor 3X]] (2013)
+*Honor 3C 4G (2014)
+*Honor 3C Play (2014)
+*[[Honor 4X]] (2014)
+*[[Huawei Honor 4C|Honor 4C]] (2015)
+* Honor 4A (2015)
+* [[Honor 5X]] (2015)
+* [[Huawei Honor 6|Honor 6]] (2014)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_6-6461.php|title=Huawei Honor 6 - Full phone specifications|website=www.gsmarena.com}}</ref>
+* [[Honor 6 Plus]] (2014)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_6_plus-6777.php|title=Huawei Honor 6 Plus - Full phone specifications|website=www.gsmarena.com}}</ref>
+* Honor 6X (2016)
+* [[Honor 7]] (2015)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_7-7269.php|title=Huawei Honor 7 - Full phone specifications|website=www.gsmarena.com}}</ref>
+* Honor 7A (also called Honor Play 7A in China and Honor 7A Pro) (2018)
+* Honor 7i (2015)
+* Honor 7X (2017)<ref>{{cite web|url=https://m.gsmarena.com/huawei_honor_7x-8880.php|title=Huawei Honor 7X - Full phone specifications|website=m.gsmarena.com}}</ref>
+* Honor 7C (also called Honor Play 7C in China) (2018)
+* Honor 7S (also called Honor Play 7 and Honor 7A) (2018)
+* [[Honor 8]] (2016)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_8-8195.php|title=Huawei Honor 8 - Full phone specifications|website=www.gsmarena.com}}</ref>
+* Honor 8 Lite (2017)
+* Honor V8 (2016)
+* Honor 8 Pro (also called Honor V9 in China) (2017)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_8_pro-8568.php|title=Huawei Honor 8 Pro - Full phone specifications|website=www.gsmarena.com}}</ref>
+* [[Honor 9]] (2017)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_9-8704.php|title=Huawei Honor 9 - Full phone specifications|website=www.gsmarena.com}}</ref>
+* [[Honor 9 Lite]] (2017)
+* Honor 9i (a.k.a. Honor 9N in India) (2018)
+* Honor 9i (for India) (a.k.a. Huawei Mate 10 Lite, Maimang 6, Nova 2i)
+* Honor View 10 (2017) (also called Honor V10 in China)
+* Honor View 20 (2018) (also called Honor V20 in China)
+*Honor View 30 (2019) (also called Honor V30 in China)
+*Honor View 30 Pro (2019) (also called Honor V30 Pro in China)
+* [[Honor 10]] (2018)<ref>{{cite web|url=https://www.gsmarena.com/huawei_honor_10-9157.php|title=Huawei Honor 10 - Full phone specifications|website=www.gsmarena.com}}</ref>
+* Honor 10 GT (2018)
+* Honor 10 Lite (2018)
+*Honor 20 (2019)
+*Honor 20 Pro (2019)
+*Honor 20 Lite (2019)
+*[[Honor 30]] (2020)
+*Honor 30 Pro (2020)
+*Honor 30 Pro+ (2020)
+*Honor 30S (2020)
+*Honor 30 Lite (2020)
+*Honor 30i (2020)
+* Honor Play (2018)
+*Honor Play 3 (2019)
+*Honor Play 3e (2019)
+*Honor Play 4 (2020)
+*Honor Play 4 Pro (2020)
+*Honor Play 4T (2020)
+*Honor Play 4T Pro (2020)
+* Honor Note 10 (2018)
+* [[Honor 8x|Honor 8X]] (2018)
+* Honor 8X Max (2018)
+* Honor 8C (2018)
+* Honor Magic (2016)
+* Honor Magic 2 (2018)
+* Honor 8A (2019) (also called Honor 8A Pro, Honor 8A Prime, Honor 8A 2020)
+* Honor 8S (2019) (also called Honor 8S 2020)
+* Honor X10 (2020)
+*Honor X10 Max (2020)
+*Honor 10X Lite (2020)
+
+=== Enjoy series ===
+The Huawei Enjoy series is a series of phones sold exclusively in China. The Enjoy series actually encompasses many different phones from other Huawei phone series, primarily the Huawei Y series, however it also has phones from the Honor sub-brand and the P series. The Enjoy series phones are completely identical to the phones they reflect in other series, with the only difference being software (Chinese ROM) and branding.
+
+There is only one phone exclusive to the Enjoy series:
+{| class="wikitable sortable"
+|-
+! Model
+! Processor
+! Internal storage
+!RAM
+! Rear Camera
+! Front Camera
+! Battery
+! 5G Connectivity
+|-
+|Enjoy 5 (also known as Y6 Pro)
+|Mediatek MT6735P
+| rowspan="2" |16&nbsp;GB
+| rowspan="2" |2&nbsp;GB
+| rowspan="2" |13 MP (wide)
+| rowspan="2" |5&nbsp;MP
+|4000 mAh
+| rowspan="2" |No
+|-
+|Enjoy 5S (also known as GR3)
+|Mediatek MT6753T
+|2200 mAh
+|-
+! colspan="8" |
+|-
+|Enjoy 6
+|Mediatek MT6750
+| rowspan="2" |16&nbsp;GB
+|3&nbsp;GB
+| rowspan="2" |13 MP
+| rowspan="2" |5&nbsp;MP
+|4100 mAh
+| rowspan="2" |No
+|-
+|Enjoy 6S (also known as Honor 6C, Nova Smart)
+|Qualcomm Snapdragon 435
+|2&nbsp;GB
+|3020 mAh
+|-
+! colspan="8" |
+|-
+|Enjoy 7 Plus (also known as Y7 Prime)
+|Qualcomm Snapdragon 435
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+|12 MP
+| rowspan="3" |8&nbsp;MP
+|4000 mAh
+| rowspan="3" |No
+|-
+|Enjoy 7
+|Qualcomm Snapdragon 425
+|32&nbsp;GB
+|3&nbsp;GB
+|13 MP
+|3020 mAh
+|-
+|Enjoy 7S (also known as P Smart)
+|Kirin 659
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+|13&nbsp;MP
+2&nbsp;MP (depth)
+|3000 mAh
+|-
+! colspan="8" |
+|-
+|Enjoy 8 Plus (also known as Y9 2018)
+|Kirin 659
+|32/64/128&nbsp;GB
+|3/4&nbsp;GB
+|16&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|13&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|4000 mAh
+| rowspan="4" |No
+|-
+|Enjoy 8 (also known as Y7 Prime 2018 and Nova 2 lite)
+| rowspan="2" |Qualcomm Snapdragon 430
+| rowspan="3" |32&nbsp;GB
+| rowspan="2" |3&nbsp;GB
+|12&nbsp;MP
+2&nbsp;MP (depth)
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |3000 mAh
+|-
+|Enjoy 8e (also known as Honor Play 7A, Honor 7A, and Honor 7C)
+|13&nbsp;MP
+2&nbsp;MP (depth)
+|-
+|Enjoy 8e Youth Edition (also known as Y5 Prime 2018)
+|Mediatek MT6739
+|2&nbsp;GB
+|13 MP
+|5&nbsp;MP
+|3020 mAh
+|-
+! colspan="8" |
+|-
+|Enjoy Max (also known as Huawei Y Max and Honor 8X Max)
+|Qualcomm Snapdragon 660
+|128&nbsp;GB
+|4&nbsp;GB
+|16&nbsp;MP
+2&nbsp;MP (depth)
+| rowspan="2" |8&nbsp;MP
+|5000 mAh
+| rowspan="5" |No
+|-
+|Enjoy 9
+|Qualcomm Snapdragon 450
+|32/64&nbsp;GB
+|3/4&nbsp;GB
+| rowspan="2" |13&nbsp;MP
+2&nbsp;MP (depth)
+| rowspan="2" |4000 mAh
+|-
+|Enjoy 9 Plus (also known as Y9 2019)
+| rowspan="2" |Kirin 710
+|128&nbsp;GB
+| rowspan="2" |4/6&nbsp;GB
+|16&nbsp;MP
+2&nbsp;MP (depth)
+|-
+|Enjoy 9S (also known as P Smart+ 2019 in Europe)
+|64/128&nbsp;GB
+|24&nbsp;MP
+16&nbsp;MP (ultrawide)
+
+2&nbsp;MP (depth)
+| rowspan="2" |8&nbsp;MP
+|3400 mAh
+|-
+|Enjoy 9e
+|Mediatek Helio P35
+|32/64&nbsp;GB
+|3&nbsp;GB
+|13&nbsp;MP
+|3020 mAh
+|-
+! colspan="8" |
+|-
+|Enjoy 10
+| rowspan="3" |Kirin 710F
+|64/128&nbsp;GB
+|4/6&nbsp;GB
+|48&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|8&nbsp;MP
+| rowspan="3" |4000 mAh
+| rowspan="4" |No
+|-
+|Enjoy 10 Plus
+|128&nbsp;GB
+|4/6/8&nbsp;GB
+| rowspan="2" |48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+| rowspan="2" |16&nbsp;MP
+|-
+|Enjoy 10S (also known as P Smart S in Europe and Y8p)
+|64&nbsp;GB
+|6&nbsp;GB
+|-
+|Enjoy 10e
+|Mediatek Helio P35
+|64/128&nbsp;GB
+|4&nbsp;GB
+|13&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|8&nbsp;MP
+|5000 mAh
+|-
+! colspan="8" |
+|-
+|Enjoy Z 5G
+|MediaTek Dimensity 800 5G
+|64/128&nbsp;GB
+|8&nbsp;GB
+|48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (depth)
+|16&nbsp;MP
+|4000 mAh
+| rowspan="4" |Yes
+|-
+|Enjoy 20 5G
+| rowspan="2" |MediaTek Dimensity 720 5G
+| rowspan="4" |128&nbsp;GB
+|4/6 GB
+|13&nbsp;MP (wide)
+5&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+|8&nbsp;MP
+|5000 mAh
+|-
+|Enjoy 20 Plus 5G
+| rowspan="2" |6/8 GB
+| rowspan="2" |48&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+| rowspan="2" |16&nbsp;MP
+|4200 mAh
+|-
+|Enjoy 20 Pro 5G
+|MediaTek Dimensity 800 5G
+|4000 mAh
+|-
+|Enjoy 20 SE
+|Kirin 710A
+|4/8 GB
+|13&nbsp;MP (wide)
+8&nbsp;MP (ultrawide)
+2&nbsp;MP (macro)
+| rowspan="2" |8&nbsp;MP
+| rowspan="2" |5000 mAh
+| rowspan="2" |No
+|-
+|Enjoy 20e
+|Mediatek Helio P35
+Kirin 710A
+|64/128&nbsp;GB
+|4/6 GB
+|13&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|-
+! colspan="8" |
+|-
+|Enjoy 50
+|Kirin 710A
+| rowspan="3" |128/256&nbsp;GB
+|6/8 GB
+|13&nbsp;MP (wide)
+2&nbsp;MP (macro)
+| rowspan="2" |8&nbsp;MP
+|6000 mAh
+| rowspan="3" |No
+|-
+|Enjoy 50 Pro (also known as Nova Y90)
+|Qualcomm Snapdragon 680
+|8 GB
+| rowspan="2" |50&nbsp;MP (wide)
+2&nbsp;MP (macro)
+2&nbsp;MP (depth)
+| rowspan="2" |5000 mAh
+|-
+|Enjoy 50z (also known as Nova Y61 and Nova Y62/Y62 Plus in South Africa)
+|
+|6/8 GB
+|5&nbsp;MP
+|-
+! colspan="8" |
+|-
+|Enjoy 60
+|Kirin 710A
+|128/256&nbsp;GB
+| rowspan="3" |8 GB
+|48&nbsp;MP (wide)
+2&nbsp;MP (depth)
+| rowspan="3" |8&nbsp;MP
+|6000 mAh
+| rowspan="3" |No
+|-
+|Enjoy 60X (also known as Nova Y91)
+| rowspan="2" |Qualcomm Snapdragon 680
+|128/256/512&nbsp;GB
+|50&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|7000 mAh
+|-
+|Enjoy 60 Pro (also known as Nova 11i)
+|128/256&nbsp;GB
+|48&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|5000 mAh
+|-
+! colspan="8" |
+|-
+|Enjoy 70 (also known as Nova Y72)
+|Kirin 710A
+| rowspan="3" |128/256&nbsp;GB
+| rowspan="4" |8 GB
+|50&nbsp;MP (wide)
+2&nbsp;MP (depth)
+| rowspan="4" |8&nbsp;MP
+|6000 mAh
+| rowspan="3" |No
+|-
+|Enjoy 70 Pro (also known as Nova 12i)
+|Qualcomm Snapdragon 680
+|108&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|5000 mAh
+|-
+|Enjoy 70z
+|Kirin 710A
+|13&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|6000 mAh
+|-
+|Enjoy 70X
+|Kirin 8000A
+|128/256/512&nbsp;GB
+|50&nbsp;MP (wide)
+2&nbsp;MP (depth)
+|6100 mAh
+|Yes
+|}
+
+=== Maimang ===
+麦芒 is smartphone brand founded in 2013, by China Telecom, Huawei and Tencent. Maimang is manufactured by Huawei and sold at Huawei physical stores in China.<ref>{{Cite AV media |url=https://www.bilibili.com/video/BV1kRLg6gEP8/ |title=都是1900多块，都在华为店里卖！畅享90 Pro Max和麦芒40的性价比有多少差别？ 华为Pura 70_哔哩哔哩_bilibili |date=2026-05-16 |last=瓜哥说手机 |language=zh-Hans |access-date=2026-08-05 |via=www.bilibili.com}}</ref>
+
+== PCs ==
+=== MateBook series ===
+{{Main|Huawei MateBook}}
+{| class="wikitable"
+|+
+<ref>{{Cite web|title=Huawei United Kingdom - Building a Fully Connected, Intelligent World|url=https://www.huawei.com/uk/|website=huawei|language=en|access-date=2020-06-01}}</ref>
+!Name
+!Release date
+!Processor
+!RAM
+!Storage
+!Screen size
+!Colours
+|-
+|MateBook Fold ULTIMATE DESIGN (2026)
+|2026
+| Huawei Kirin X90 Plus
+|24&nbsp;GB/32&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB/2&nbsp;TB
+|18 inches
+|Black/White/Blue
+|-
+|MateBook Pro S
+|2026
+| Huawei Kirin XE90
+|16&nbsp;GB/24&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|14.2 inches
+|Black/White
+|-
+|MateBook Pro (2026)
+|2026
+| Huawei Kirin X90 Plus
+|24&nbsp;GB/32&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|14.2 inches
+|Black/White/Blue
+|-
+|MateBook 14 HarmonyOS Edition
+|2026
+| Huawei Kirin X90
+|
+|1&nbsp;TB/TB
+|18 inches
+|Black/White/Blue
+|-
+|MateBook Fold ULTIMATE DESIGN
+|2025
+| Huawei Kirin X90
+|32&nbsp;GB
+|1&nbsp;TB/2&nbsp;TB
+|18 inches
+|Black/White/Blue
+|-
+|MateBook Pro
+|2025
+| Huawei Kirin X90
+|24&nbsp;GB/32&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB/2&nbsp;TB
+|14.2 inches
+|Black/White/Blue
+|-
+|MateBook X Pro 2024<ref>{{Cite web |title=MSN |url=https://www.msn.com/ |access-date=2024-05-11 |website=www.msn.com}}</ref>
+|2024
+|Intel Core Ultra 9
+|16&nbsp;GB/32&nbsp;GB
+|1&nbsp;TB/2&nbsp;TB
+|14.2 inches/360&nbsp;mm
+|Black/White/Morandi Blue
+|-
+|MateBook 14 2024
+|2024
+|Intel Core Ultra 5/7
+|16&nbsp;GB
+|512&nbsp;GB
+|14.2 inches/360&nbsp;mm
+|Green/Space Grey
+|-
+|MateBook D14 2024
+|2024
+|Intel H/Intel Core i5
+|16&nbsp;GB
+|512&nbsp;GB
+|14 inches/355&nbsp;mm
+|Bright Moon Silver/Deep Space Gray
+|-
+|MateBook D 16 2024
+|2024
+|Intel Core i9/i7/i5
+|16&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|16 inches/355&nbsp;mm
+|Space Gray
+|-
+|MateBook 14 2023
+|2023
+|Intel Core i7
+|16&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|14 inches/355&nbsp;mm
+|Space Gray
+|-
+|[[Huawei MateBook X Pro|MateBook X Pro 2023]]
+|2023
+|Intel Core i7
+|16&nbsp;GB
+|1&nbsp;TB
+|14.2 inches/360&nbsp;mm
+|Dragonfly-like Ink Blue/White/Space Gray
+|-
+|MateBook D 16 2023
+|April 2023
+|Intel Core i9/i5/i7
+|16&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|16 inches/355&nbsp;mm
+|Space Gray
+|-
+|MateBook 16s (2023)
+|2023
+|Intel Core i9
+|16&nbsp;GB
+|1&nbsp;TB
+|16 inches/406&nbsp;mm
+|Space Gray
+|-
+|MateBook 14 2022
+|2022
+|Intel Core i7
+|16&nbsp;GB
+|512&nbsp;GB
+|14 inches/355&nbsp;mm
+|Space Gray
+|-
+|[[Huawei MateBook X Pro|MateBook X Pro 2022]]
+|2022
+|Intel Core i7
+|16&nbsp;GB
+|1&nbsp;TB
+|14 inches/355&nbsp;mm
+|Dragonfly-like Ink Blue/White/Space Gray
+|-
+|MateBook E 2022
+|2022
+|Intel Core i5
+|8&nbsp;GB/16&nbsp;GB
+|128&nbsp;GB/256&nbsp;GB/512&nbsp;GB
+|12.6 inches/355&nbsp;mm
+|Nebula Grey
+|-
+|MateBook D 16 2022
+|2022
+|Intel Core i7/i5
+|16&nbsp;GB
+|512&nbsp;GB/256&nbsp;GB
+|16 inches/355&nbsp;mm
+|Space Gray
+|-
+|MateBook 16
+|2022
+|AMD Ryzen 7
+|16&nbsp;GB
+|512&nbsp;GB
+|16 inches/406&nbsp;mm
+|Space Gray
+|-
+|MateBook 14 2021
+|2022
+|AMD Ryzen 5
+|16&nbsp;GB
+|512&nbsp;GB
+|14 inches/355&nbsp;mm
+|Space Gray
+|-
+|MateBook D15 (2021)
+|2021
+|AMD Ryzen 5
+|8&nbsp;GB
+|512&nbsp;GB
+|15.6 inches/396&nbsp;mm
+|Space Grey
+|-
+|MateBook 14s 2021
+|2021
+|Intel Core i7
+|16&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|14.2 inches/360&nbsp;mm
+|Spruce Green
+|-
+|[[Huawei MateBook X Pro|MateBook X Pro 2021]]
+|2021
+|Intel Core i5 11th Gen/
+Intel Core i7 11th Gen
+|16&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|13.9 inches/353&nbsp;mm
+|Space Gray
+|-
+|[[Huawei MateBook X Pro|MateBook X Pro 2020]]
+|24 February 2020
+|Intel Core i5 10th Gen/
+Intel Core i7 10th Gen
+|16&nbsp;GB
+|512&nbsp;GB/1&nbsp;TB
+|13.9 inches/353&nbsp;mm
+|Space Gray
+|-
+|MateBook 13 2020
+|7 February 2020
+|Intel Core i5 10th Gen/
+Intel Core i7 10th Gen/
+
+AMD Ryzen 5
+|8&nbsp;GB/16&nbsp;GB
+|256&nbsp;GB/512&nbsp;GB
+|13 inches/330&nbsp;mm
+|Space Gray
+|-
+|MateBook D 14
+|26 November 2019
+|AMD Ryzen 5
+|8&nbsp;GB
+|512&nbsp;GB
+|14 inches/355&nbsp;mm
+|Space Gray
+|-
+|MateBook D 15
+|26 November 2019
+|AMD Ryzen 5
+|8&nbsp;GB
+|256&nbsp;GB
+|15.6 inches/396&nbsp;mm
+|Space Gray
+|-
+|MateBook X Pro 2019
+|24 February 2019
+|Intel Core i5 8th Gen/
+Intel Core i7 8h Gen
+|8&nbsp;GB
+|512&nbsp;GB
+|13.9 inches/353&nbsp;mm
+|Space Gray
+|-
+|MateBook 13 2019
+|24 February 2019
+|Intel Core i5 8th Gen
+|8&nbsp;GB
+|512&nbsp;GB
+|13 inches/330&nbsp;mm
+|Mystic Silver/Space Grey
+|-
+| MateBook D
+| August 2018
+| AMD Ryzen 5 
+| 8&nbsp;GB
+| 256&nbsp;GB
+| 14 inches/355&nbsp;mm
+| Space Gray
+|-
+| MateBook X Pro 2018
+| March 2018
+| Intel Core i7
+| 16&nbsp;GB 
+| 256&nbsp;GB
+| 13 inches/330&nbsp;mm
+| Space Gray
+|-
+| MateBook X Pro 2018
+| March 2018
+| Intel Core i7
+| 16&nbsp;GB 
+| 256&nbsp;GB
+| 13 inches/330&nbsp;mm
+| Space Gray
+|-
+| MateBook D 15 
+| 2018
+| Intel Core i5
+| 16&nbsp;GB 
+| 500&nbsp;GB/1&nbsp;TB
+| 15 inches/381&nbsp;mm
+| Gold
+|-
+| MateBook D 
+| June 2017
+| Intel i7
+| 8&nbsp;GB
+| 128&nbsp;GB/1&nbsp;TB
+| 15 inches/381&nbsp;mm
+| Space Gray
+|-
+| MateBook X
+| 2017
+| Intel i5
+| 8&nbsp;GB
+| 128&nbsp;GB/1&nbsp;TB
+| 13 inches/330&nbsp;mm
+| Space Gray
+|-
+| MateBook E
+| 2017
+| Intel i5
+| 4&nbsp;GB/8&nbsp;GB
+| 128&nbsp;GB(entry)/256 GB
+| 12 inches/304&nbsp;mm
+| White
+|-
+| MateBook 
+| February 21, 2016
+| Intel Core M
+| 8&nbsp;GB
+| 512&nbsp;GB
+| 12 inches/304&nbsp;mm
+| White
+|}
+
+=== MateStation ===
+{{Main|Huawei MateStation}}
+{| class="wikitable"
+|+
+!Name
+!Release date
+!Processor
+!RAM
+!Storage
+!Screen size
+!Colours
+|-
+|MateStation X 2023<ref>{{cite web |title=Huawei MateStation X (2023) - Price and Specs |url=https://www.laptop6.com/laptops/huawei/matestation-x-(2023)-10945#:~:text=Full%20Specification%20HUAWEI%20MateStation%20X%20All%20in%20One,187%20mm%20Physical%20Dimension%20and%209%20kg%20Weight. |website=Laptop6 |access-date=26 January 2024}}</ref>
+|November 2, 2023
+|Intel Core i9-12900H Processor
+|16GB
+|512GB
+|28.2 inch/614.16&nbsp;mm 
+|Space Gray
+|-
+|MateStation X 2022
+|November 2, 2022
+|AMD Ryzen 7 5800H Processor
+|16GB
+|512GB
+|28.2 inch/614.16&nbsp;mm 
+|Space Gray
+|-
+|MateStation S
+|April 2022
+| Intel 10th Gen i5 processor/ i7
+|8GB/16GB
+|1TB/256GB
+| -
+|Space Gray
+|-
+|MateStation X 
+|September 23, 2021
+|AMD Ryzen 5 5600H Processor
+|16GB
+|512GB
+|28.2 inch/614.16&nbsp;mm 
+|Space Gray
+|-
+|MateStation S
+|September 13, 2021
+|AMD Ryzen 5 4600G processor
+|8GB
+|256GB
+| -
+|Space Gray
+|}
+
+== Tablets ==
+=== MatePad Edge series ===
+* Huawei MatePad Edge (2026)
+
+=== MatePad Pro series ===
+* [[Huawei MatePad Pro]] (2019)
+* Huawei MatePad Pro 2021 (2021)
+* Huawei MatePad Pro 11 (2022)
+* Huawei MatePad Pro 13.2 (2023)
+* Huawei MatePad Pro Max 13.2 (2026)
+* Huawei MatePad Pro 12 (2026)
+
+=== MatePad Air series ===
+* Huawei MatePad Air (2023)
+
+=== MatePad series ===
+* Huawei MatePad (2020)
+* Huawei MatePad 11 (2021)
+* Huawei MatePad 2022 (2022)
+* Huawei MatePad 11 2023 (2023)
+* Huawei MatePad 11.5 (2023)
+* Huawei MatePad 11.5 S (2024)
+
+=== MatePad SE series ===
+* Huawei MatePad SE (2022)
+
+== Wearables ==
+=== Watch Ultimate Series ===
+* Watch Ultimate Design (2023)
+
+=== Watch Series ===
+* Watch 5 (2025)
+
+=== Watch GT Series ===
+* Watch GT 4 (2023)
+
+=== Watch Fit Series ===
+* Watch Fit (2020)
+* Watch Fit 2 (2022)
+* Watch Fit 4 (2025)
+* Watch Fit 4 Pro (2025)
+
+== Harmony Intelligent Mobility Alliance ==
+{{Main|List of HIMA vehicles}}
+
+==See also==
+*[[Motorola Moto#Smartphones]]
+*[[Samsung Galaxy#Phones]]
+*[[List of Xiaomi products]]
+*[[List of Apple products]]
+*[[List of LG mobile phones]]
+
+== References ==
+{{Reflist}}
+ 
+{{Huawei|phones=yes|tablets=yes|laptops=yes|wearables=yes|cpu=yes|os=yes|services=yes|people=yes|other=yes|below=yes}}
+
+[[Category:Huawei mobile phones| ]]
+[[Category:Lists of mobile phones|Huawei]]

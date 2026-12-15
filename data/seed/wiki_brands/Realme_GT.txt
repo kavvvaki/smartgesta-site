@@ -1,0 +1,102 @@
+{{Lowercase title}}{{Short description|Android 5G smartphone}}
+{{Infobox mobile phone
+| name = realme GT / realme GT Neo<br /><small>(realme X7 Max in India)</small><br />realme GT Neo Flash Edition<br />realme GT Neo2T
+| image = 
+| caption = 
+| manufacturer = 
+| brand = [[realme]]
+| series = GT series<br />X series
+| networks = [[GSM]], [[3G]], 4G ([[LTE (telecommunication)|LTE]]), [[5G]]
+| released = '''GT:''' {{Release date and age|2021|03|04|df=y}}<br />'''GT Neo:''' {{Release date and age|2021|03|31|df=y}}<br />'''GT Neo Flash:''' {{Release date and age|2021|05|25|df=y}}<br />'''X7 Max:''' {{Release date and age|2021|05|31|df=y}}<br />'''GT Neo2T:''' {{Release date and age|2021|10|19|df=y}}
+| available = '''GT:''' Worldwide<br />'''GT Neo/Neo Flash/Neo2T:''' {{flag|China}}<br />'''X7 Max:''' {{flag|India}}
+| discontinued = <!-- {{End date|YYYY|MM|DD}} -->
+| predecessor = [[realme X50 Pro]]
+| successor = [[realme GT2]]
+| related = [[realme GT Master Edition]]<br />[[realme X7]]<br />[[realme X7 Pro]]<br />[[realme Q3 Pro]]
+| type = [[Smartphone]]
+| form_factor = [[Slate phone|Slate]]
+| dimensions = 158.5 × 73.3 × 8.4 mm
+| weight = '''GT/Neo2T:''' 186 g<br />'''GT Neo/Neo Flash/X7 Max:''' 179 g
+| os = '''Initial:''' [[Android 11]] with realme UI 2.0<br />'''Current:''' [[Android 13]] with realme UI 4.0
+| cpu = '''GT:''' [[Qualcomm]] [[Snapdragon 888]] (5 nm), Octa-core (1×2.84 GHz Kryo 680 & 3×2.42 GHz Kryo 680 & 4×1.80 GHz Kryo 680)<br />'''GT Neo/Neo Flash/Neo2T/X7 Max:''' [[MediaTek]] [[Dimensity 1200]] (6 nm), Octa-core (1×3.0 GHz Cortex-A78 & 3×2.6 GHz Cortex-A78 & 4×2.0 GHz Cortex-A55)
+| gpu = '''GT:''' [[Adreno]] 660<br />'''GT Neo/Neo Flash/Neo2T/X7 Max:''' [[Mali (GPU)|Mali]]-G77 MC9
+| memory = '''GT/Neo Flash/Neo2T/X7 Max:''' 8/12 GB<br />'''GT Neo:''' 6/8/12 GB<br />LPDDR5
+| storage = '''GT/Neo/Neo2T/X7 Max:''' 128/256 GB<br />'''GT Neo Flash:''' 256 GB<br />UFS 3.1
+| battery = Non-removable [[Lithium polymer battery|Li-Po]] 4500 mAh
+| charging = '''GT/GT Neo Flash:''' 65W fast charging, 100% in 35 min (advertised)<br />'''GT Neo/X7 Max:''' 50W fast charging, 50% in 16 min (advertised)<br />'''GT Neo2T:''' 65W fast charging, 2.5W reverse charging
+| input = [[Multi-touch]], 2 microphones, [[accelerometer]], [[gyroscope]], proximity sensor, [[compass]], color temperature sensor
+| display = [[Super AMOLED]] 6.43", 2400 × 1080 ([[1080p|FullHD+]]), 20:9 ratio, 409 ppi, 120 Hz
+| rear_camera = 64 MP Sony IMX682, {{F/|1.8}}, 26mm (wide), 1/1.73", 0.8 µm, PDAF + 8 MP, {{F/|2.3}}, 15.7mm, 119° (ultrawide), 1/4.0", 1.12 µm, PDAF + 2 MP, {{F/|2.4}}, 21.88mm, 88.8° (macro), 1/5.0", 1.75 µm<br />Dual-LED dual-tone flash, HDR, panorama<br />'''Video:''' [[4K resolution|4K]]@30/60fps, [[1080p]]@30/60/240fps, [[720p]]@30/60/480fps; gyro-EIS
+| front_camera = 16 MP, {{F/|2.5}}, 26mm (wide), 1/3.0", 1.0 µm<br />HDR, panorama<br />'''Video:''' [[1080p]]@30fps
+| connectivity = [[USB-C]] 2.0, [[Phone connector (audio)|3.5 mm jack]], [[Bluetooth]] 5.1 (''GT Neo/Neo Flash/Neo2T/X7 Max'')/5.2 (''GT''), ([[A2DP]], [[Bluetooth Low Energy|LE]], aptX HD), [[Near-field communication|NFC]], [[Wi-Fi]] 802.11 a/b/g/n/[[IEEE 802.11ac|ac]]/[[Wi-Fi 6|6]] (dual-band, Wi-Fi Direct, hotspot), [[GPS]], [[A-GPS]], [[GLONASS]], [[Galileo (satellite navigation)|Galileo]], [[BeiDou]]
+| other = Fingerprint (under display, optical)
+| references = <ref>{{Cite web|title=Realme GT 5G - Full phone specifications|url=https://www.gsmarena.com/realme_gt_5g-10689.php|website=www.gsmarena.com|access-date=2026-06-14}}</ref><ref>{{Cite web|title=Realme GT Neo - Full phone specifications|url=https://www.gsmarena.com/realme_gt_neo-10812.php|website=www.gsmarena.com|access-date=2026-06-14}}</ref><ref>{{Cite web|title=Realme X7 Max 5G - Full phone specifications|url=https://www.gsmarena.com/realme_x7_max_5g-10883.php|access-date=2026-06-14}}</ref><ref>{{Cite web|title=Realme GT Neo Flash - Full phone specifications|url=https://www.gsmarena.com/realme_gt_neo_flash-10921.php|website=www.gsmarena.com|access-date=2026-06-14}}</ref><ref>{{Cite web|title=Realme GT Neo2T - Full phone specifications|url=https://www.gsmarena.com/realme_gt_neo2t-11163.php|website=www.gsmarena.com|access-date=2026-06-14}}</ref>
+| model_number = '''GT:''' RMX2202<br />'''GT Neo/X7 Max:''' RMX3031<br />'''GT Neo Flash:''' RMX3350<br />'''GT Neo2T:''' RMX3357
+| codename = '''GT:''' cupid<br />'''GT Neo:''' cupida
+}}
+
+The '''realme GT''' is a line of [[Android (operating system)|Android]]-based [[Smartphone|smartphones]] produced by [[realme]], forming part of the flagship GT series. The model range consists of the '''realme GT''', '''GT Neo''' and the '''GT Neo Flash Edition'''. 
+
+The realme GT was introduced on March 4, the GT Neo on March 31, and the GT Neo Flash Edition on May 25, 2021. In India, the realme GT Neo is sold as the '''realme X7 Max'''.<ref>{{Cite web |date=2021-05-31 |title=realme X7 Max 5G launched: MediaTek-powered flagship hits India |url=https://www.androidauthority.com/realme-x7-max-5g-1230741/ |access-date=2026-06-14 |website=Android Authority |language=en}}</ref><ref>{{Cite web |title=Realme X7 Max 5G announced, Smart TV 4K tags along |url=https://www.gsmarena.com/realme_x7_max_5g_announced_smart_tv_4k_tags_along-news-49379.php |access-date=2026-06-14 |website=GSMArena.com |language=en-US}}</ref> Additionally, on October 19, 2021, the '''realme GT Neo2T''' was unveiled alongside the realme Q3s.<ref>{{Cite web |last=O&#039;Donnell |first=Deirdre |date=2021-10-09 |title=Realme will launch a Dimensity 1200-powered version of the GT Neo2 soon |url=https://www.notebookcheck.net/Realme-will-launch-a-Dimensity-1200-powered-version-of-the-GT-Neo2-soon.571124.0.html |access-date=2026-06-14 |website=Notebookcheck |language=en}}</ref><ref>{{Cite news |date=2021-10-19 |title=Realme GT Neo 2T with up to 12GB RAM, 65W fast charging support launched |url=https://timesofindia.indiatimes.com/gadgets-news/realme-gt-neo2t-with-up-to-12gb-ram-65w-fast-charging-support-launched/articleshow/87134321.cms |access-date=2026-06-14 |work=The Times of India |issn=0971-8257}}</ref><ref name=":0">{{Cite web |title=Realme GT Neo 2T and Realme Q3s unveiled |url=https://www.gsmarena.com/realme_gt_neo_2t_and_realme_q3s_unveiled__-news-51485.php |access-date=2026-06-14 |website=GSMArena.com |language=en-US}}</ref> It is positioned as a simplified version of the [[Realme GT2|realme GT Neo2]] and is very similar to the realme GT Neo Flash Edition, differing primarily in colors and support for reverse charging.<ref>{{Cite web |last=Sudarshan |date=2021-10-19 |title=Realme GT Neo 2T is a Realme GT Neo in disguise |url=https://www.gizmochina.com/2021/10/19/the-curious-case-of-realme-gt-neo-2t-in-china/ |access-date=2026-06-14 |website=Gizmochina |language=en-US}}</ref>
+
+== Design ==
+The screen is protected by Dragontrail glass. The back panel is made of glossy plastic or eco-leather, with a black glossy plastic stripe featured on the yellow version of the realme GT and GT Neo Flash Edition. The frame is constructed from plastic.
+
+The bottom houses a [[USB-C]] port, speaker, microphone, and a [[Phone connector (audio)|3.5 mm audio jack]]. An additional microphone is located at the top. The left side contains the volume buttons and a dual [[SIM card]] slot, while the power button is located on the right.
+
+* '''realme GT:''' Available in Black, Blue, and Yellow.
+* '''realme GT Neo:''' Available in Black, Silver, and Aurora (Orange-Purple).
+* '''realme GT Neo Flash Edition:''' Available in Yellow, Black, Silver, and Aurora.
+* '''realme X7 Max:''' Available in Asteroid Black, Mercury Silver, and Milky Way.
+* '''realme GT Neo2T:''' Available in Black and White.
+
+== Technical specifications ==
+
+=== Hardware ===
+The realme GT is powered by the [[Qualcomm]] [[Snapdragon 888]] processor with an Adreno 660 GPU. The other models in the series utilize the [[MediaTek]] [[Dimensity 1200]] processor paired with a Mali-G77 MC9 GPU.<ref name=":0" />
+
+=== Battery and charging ===
+All models feature a 4500 mAh battery. The realme GT, GT Neo Flash Edition, and GT Neo2T support 65W fast charging, while the GT Neo and X7 Max support 50W fast charging. The GT Neo2T also supports 2.5W reverse wired charging.<ref name=":0" />
+
+=== Camera ===
+All smartphone models feature a triple rear camera setup:
+
+* 64 MP primary, {{F/|1.8}} (wide) with PDAF
+* 8 MP ultrawide, {{F/|2.3}}
+* 2 MP macro / in-depth
+
+The rear camera supports [[4K resolution|4K]] video recording at 60fps. The front-facing camera is 16 MP, {{F/|2.5}} (wide), supporting [[1080p]] video at 30fps.
+
+=== Display ===
+The device features a 6.43-inch [[Super AMOLED]] display with [[1080p|FullHD+]] resolution (2400 × 1080), a 120 Hz refresh rate, and a pixel density of 409 ppi. It includes a punch-hole cutout for the front camera in the upper left corner and an integrated optical fingerprint scanner.
+
+=== Audio ===
+The series includes stereo speakers, where the earpiece doubles as a second speaker.
+
+=== Memory and storage ===
+The memory configurations differ from the following models:
+
+* '''realme GT / X7 Max:''' 8/128 GB or 12/256 GB.
+* '''realme GT Neo:''' 6/128 GB, 8/128 GB, or 12/256 GB.
+* '''realme GT Neo Flash Edition:''' 8/256 GB or 12/256 GB.
+* '''realme GT Neo2T:''' 8/128 GB, 8/256 GB, or 12/256 GB.
+
+=== Software ===
+The devices were launched with realme UI 2.0 based on [[Android 11]].<ref>{{Cite web |title=Realme GT 5G announced |url=https://www.gsmarena.com/realme_gt_5g_announced-news-47999.php |access-date=2026-06-14 |website=GSMArena.com |language=en-US}}</ref> They have since been updated to realme UI 4.0 based on [[Android 13]].
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official|https://www.realme.com/global/realme-gt|name=Official website (Global)}}
+* {{Official|https://www.realme.com/in/realme-x7-max|name=Official website (India)}}
+
+{{Realme}}
+{{BBK Electronics}}
+[[Category:Discontinued flagship smartphones]]
+[[Category:Mobile phones introduced in 2021]]
+[[Category:Mobile phones with 4K video recording]]
+[[Category:Mobile phones with multiple rear cameras]]
+[[Category:Android (operating system) devices]]
+[[Category:Realme mobile phones]]
+[[Category:Flagship smartphones]]

@@ -1,0 +1,87 @@
+{{short description|Chinese consumer electronics manufacturer, a subsidiary of Oppo}}
+{{lowercase title}}
+{{Distinguish|Redmi}}
+{{Infobox company
+| name = Realme Chongqing Mobile Telecommunications Co., Ltd.
+| trade_name = realme
+| native_name = 真我
+| native_name_lang = zh
+| romanized_name = Zhēn wǒ
+| type = [[Subsidiary]]
+| logo = Realme 2024 logo.svg
+| industry = [[Consumer electronics]]
+| founded = {{start date and age|2018|5|4|df=y}}
+| founder = Sky Li
+| headquarters_location = [[Shenzhen]], [[Guangdong]], [[China]]
+| area_served = Worldwide
+| products = [[Smart phone]]s<br />[[Tablet computers]]<br />[[Earphones]]<br />[[Battery charger#Power bank|Powerbanks]]<br />[[Mobile phone accessories#Cases|Phone cases]]<br />[[Bags]]<br />[[Smart TV]]s<br />[[Smart Watch]]<br />[[Laptop]]
+| website = {{URL|https://www.realme.com/|realme.com}}
+| key_people = {{unbulleted list| Sky Li ({{lang|zh|李炳忠}}) (Founder and Global CEO)|Xu Qi ({{lang|zh|徐起}}) ([[chief marketing officer|CMO]])|Yao Kun ({{lang|zh|姚坤}}) ([[Chief Technology Officer|CTO]])|Wang Wei ({{lang|zh|王伟}}) ([[chief product officer|CPO]])}}
+| num_employees = 4,100 (consolidated, as of 2025)
+| parent = [[Oppo]]
+| divisions = realme Techlife<br />realme Dizo
+}}
+'''Realme''' (stylized in [[lowercase]] "realme") is a multinational Chinese [[consumer electronics]] manufacturer backed by [[Oppo]] based in [[Shenzhen]], [[Guangdong]]. In 2021, realme was the sixth‑largest smartphone vendor worldwide in terms of shipments in the overall global smartphone market.<ref>{{Cite news |title=China's Realme eyes Europe's high-end smartphone market with new launch |url=https://www.reuters.com/business/media-telecom/chinas-realme-eyes-europes-high-end-smartphone-market-with-new-launch-2022-01-25/ |access-date=2026-06-12 |website=[[Reuters]]|date=2022-01-26 |last1=David |first1=Kirton }}</ref><ref>{{cite web |title=Realme ranks among the Top 6 smartphone brands globally with 15 million shipments and 135.1% growth in Q2 |url=https://www.itvoice.in/realme-ranks-among-the-top-6-smartphone-brands-globally-with-15-million-shipments-and-135-1-growth-in-q2 |website= }}</ref> In 2026, it was reintegrated into [[Oppo]] as a sub-brand.<ref>{{Cite web |date=7 January 2026|title=Chinese smartphone maker Realme set to become an Oppo subbrand |url=https://www.reuters.com/world/asia-pacific/chinese-smartphone-maker-realme-set-become-an-oppo-subbrand-2026-01-07/ |website=[[Reuters]]}}</ref><ref>{{Cite web |title=Chinese smartphone maker Realme set to become an Oppo subbrand |url=https://www.thestandard.com.hk/finance/article/321029/Chinese-smartphone-maker-realme-set-to-become-an-Oppo-subbrand |access-date=2026-06-15 |website= |date=2026-07-01 |last1=  |first1= }}</ref>
+
+== History ==
+=== 2018–2020 ===
+Realme company was founded on May 4, 2018.<ref>{{cite web|date=2019-07-29|title=Vivo ships 5.8 million smartphones to India in Q2 2019; breaks its own record|url=https://www.canalys.com/newsroom/canalys-vivo-ships-58-million-smartphones-to-india-in-q2-2019-breaks-its-own-record|access-date=2019-07-29|website=www.canaly.coms|archive-date=2019-12-12|archive-url=https://web.archive.org/web/20191212103635/https://www.canalys.com/newsroom/canalys-vivo-ships-58-million-smartphones-to-india-in-q2-2019-breaks-its-own-record|url-status=live}}</ref> Previously, it was a sub-brand of [[Oppo]], which is itself a subsidiary of [[BBK Electronics]],<ref>{{cite web|last=Prado|first=Phillip|date=2018-10-31|title=BBK Group could soon surpass Samsung as top dog|url=https://www.androidauthority.com/bbk-group-vs-samsung-1049104/|access-date=2019-11-21|publisher=Android Authority|archive-date=2019-12-18|archive-url=https://web.archive.org/web/20191218125817/https://www.androidauthority.com/bbk-group-vs-samsung-1049104/|url-status=live}}</ref> until its formation as a spinoff on May 4, 2018.<ref>{{cite web|last=Artashyan|first=Argam|date=2018-07-30|title=Realme Separates From OPPO: Another OnePlus?|url=https://www.gizchina.com/2018/07/30/realme-seperates-from-oppo-another-oneplus/|access-date=2018-07-30|website=GizChina|publisher=Gizchina Media|archive-date=2019-04-30|archive-url=https://web.archive.org/web/20190430094826/https://www.gizchina.com/2018/07/30/realme-seperates-from-oppo-another-oneplus/|url-status=live}}</ref><ref>{{cite web |last1=Hazarika |first1=Skanda |title=Realme 2 Pro and Realme 5/5s/5i Android 10 kernel source code now available |url=https://www.xda-developers.com/realme-2-pro-and-realme-5-5s-5i-android-10-kernel-source-code-now-available/ |website=xda-developers |access-date=15 August 2020 |date=29 July 2020 |archive-date=14 August 2020 |archive-url=https://web.archive.org/web/20200814215814/https://www.xda-developers.com/realme-2-pro-and-realme-5-5s-5i-android-10-kernel-source-code-now-available/ |url-status=live }}</ref> In May 2018, they released their first phone, Realme 1.{{citation needed|date=August 2026}}
+
+On July 30, 2018, Sky Li announced his resignation from [[Oppo]], and his intention to establish Realme as an independent brand, on [[Sina Weibo]].<ref>{{Cite journal|last=Yordan|date=2018-07-31|title=Oppo VP moves to become Realme CEO, targets global brand expansion|url=https://www.gsmarena.com/oppo_vp_switches_to_realme_ceo_targets_global_brand_expansion-news-32524.php|website=GSMArena.com|language=en-US|access-date=2018-08-30|archive-date=2019-06-16|archive-url=https://web.archive.org/web/20190616162230/https://www.gsmarena.com/oppo_vp_switches_to_realme_ceo_targets_global_brand_expansion-news-32524.php|url-status=live}}</ref> On August 28, 2018, Realme was officially established as an independent entity, and the Realme 2 was released in India.<ref>{{cite web |title=Realme 2 India launch set for August 28: Everything you need to know about the Realme 1 successor |url=https://www.indiatoday.in/technology/features/story/realme-2-india-launch-august-28-everything-you-need-to-know-1323814-2018-08-27 |website= }}</ref><ref>{{cite web |title=Realme 2 to launch on 28 August on Flipkart: Here's everything we know |url=https://www.firstpost.com/tech/news-analysis/realme-2-to-launch-on-28-august-on-flipkart-heres-everything-we-know-5056421.html |website= }}</ref>
+
+In August 2019, Realme had surpassed 10 million users globally.<ref>{{cite web |title=Realme shipped over 10 million smartphones in Q3 2019 |url=https://www.indiatoday.in/technology/news/story/realme-10-million-smartphones-shipment-q3-2019-counterpoint-report-1613445-2019-10-28 |website= }}</ref><ref>{{cite web |title=realme just hit 10 million users, confirms 64MP quad camera phone this week |url=https://www.androidauthority.com/realme-ten-million-users-1016123/ |website= }}</ref>
+
+In November 2019, Realme was reported as one of the top five smartphone brands in India and the fastest-growing smartphone brand in Spain.<ref>{{cite web |title=Realme Enters Top 5 Smartphone Brand in Spain |url=https://counterpointresearch.com/en/insights/realme-enters-top-5-smartphone-brand-spain |website= }}</ref>
+
+In October 2020, Realme was reported as the world's fastest smartphone brand to reach 50 million cumulative sales.<ref>{{cite web |title=Realme becomes fastest smartphone brand to reach 50 million product sales, according to Counterpoint Research |url=https://www.prnewswire.com/news-releases/realme-becomes-fastest-smartphone-brand-to-reach-50-million-product-sales-according-to-counterpoint-research-301163670.html |website= }}</ref>
+
+=== 2021–2025 ===
+In February 2021, the company ranked among the top five smartphone brands in 14 global markets, according to Canalys.<ref>{{cite web |title=Realme claims to be one of the Top 5 smartphone brands in 15 regions according to Q4 2020 Canalys global shipment report |url=https://www.prnewswire.com/news-releases/realme-claims-to-be-one-of-the-top-5-smartphone-brands-in-15-regions-according-to-q4-2020-canalys-global-shipment-report-301231681.html |website= }}</ref>
+
+In August 2021, Realme became the fastest smartphone brand to reach 100 million cumulative shipments globally.<ref>{{cite web |title=Realme is the fastest smartphone brand to sell 100 million units worldwide, Global GT Master Edition Series to launch on August 18 |url=https://www.gizguide.com/2021/08/realme-number-1-ph-100-million-units-sold-worldwide.html |website= }}</ref>
+
+In December 2021, it ranked among the top five in 21 markets worldwide and was reported to be the fastest-growing 5G smartphone brand.<ref>{{cite web |title=Realme Was the Fastest Growing 5G Android Smartphone Brand in Q3 2021 |url=https://counterpointresearch.com/en/insights/realme-fastest-growing-5g-android-smartphone-brand-q3-2021 |website= }}</ref> At the time, it became the second largest smartphone brand, just behind Samsung.<ref>{{Cite web | title=Realme overtakes Samsung, grabs second spot in smartphone market | work= Business Standard (Company News) | url=https://www.business-standard.com/article/companies/realme-overtakes-samsung-grabs-second-spot-in-smartphone-market-121121200690_1.html | archive-url=https://web.archive.org/web/20260809001559/https://www.business-standard.com/amp/article/companies/realme-overtakes-samsung-grabs-second-spot-in-smartphone-market-121121200690_1.html | access-date=2026-08-20 | archive-date=2026-08-09}}</ref>
+
+In February 2022, Realme made its debut at Mobile World Congress (MWC), where it introduced the GT 2 series, its entry into the high-end smartphone segment.<ref>{{cite web |title=Chinese upstart Realme looks to take on Apple, Samsung as it launches its first high-end smartphone overseas |url=https://www.cnbc.com/2022/02/23/chinas-realme-to-launch-first-high-end-smartphone-overseas.html |website= }}</ref><ref>{{cite web |title=Realme to debut GT 2 Series at MWC Barcelona 2022 |url=https://www.gadgetmatch.com/realme-to-debut-gt-2-series-at-mwc-barcelona-2022/ |website= }}</ref>
+
+In May 2023, Realme released the Realme 11 series, highlighting improvements in imaging technology, including higher-resolution sensors, larger lenses, and multiple focal lengths.<ref>{{cite web |title=Realme 11 series launched in China with gorgeous new design & up to 200MP camera |url=https://www.gizmochina.com/2023/05/10/realme-11-series-china-launch/ |website= }}</ref><ref>{{cite web |title=Realme 11 series with 200MP camera flagship set for May 2023 launch |url=https://www.notebookcheck.net/Realme-11-series-with-200MP-camera-flagship-set-for-May-2023-launch.710450.0.html |website= }}</ref>
+
+In November 2023, Realme reported that its cumulative global smartphone shipments had exceeded 200 million units,<ref>{{Cite news |title=China's Realme hits 200 million shipment milestone, to launch premium phones |url=https://www.reuters.com/technology/chinas-realme-hits-200-mln-shipment-milestone-launch-premium-phones-2023-11-26/ |access-date=2026-06-12 |website=[[Reuters]] |date=2023-11-27 |last1=Josh |first1=Ye }}</ref> maintaining a position among the top ten global smartphone brands for five consecutive years, according to Counterpoint Research.<ref>{{cite web |title=Realme surpasses 200 million smartphone shipments, eyes premium market |url=https://www.fonearena.com/blog/411263/realme-200-million-smartphone-shipments.html |website= }}</ref>
+
+In June 2024, Realme released the GT 6 smartphone globally.<ref>{{cite web |title=Realme's new flagship killer GT 6 to launch globally and in PH on June 20 |url=https://techandlifestylejournal.com/realme-flagship-gt-6-launch-announcement/ |website= }}</ref><ref>{{cite web |title=Realme GT 6 smartphone to launch in India on June 2o:Here's what the smartphone may offer |url=https://timesofindia.indiatimes.com/technology/mobiles-tabs/realme-gt-6-smartphone-to-launch-in-india-on-june-20-heres-what-the-smartphone-may-offer/articleshow/110662347.cms |website= }}</ref>
+
+In November 2024, realme released the GT 7 Pro, powered by the Snapdragon 8 Elite chipset.<ref>{{cite web |title=realme GT 7 Pro with next generation Snapdragon 8 Elite coming to Malaysia 18 November 2024 |url=https://hitechcentury.com/realme-gt-7-pro-malaysia-2024/ |website= }}</ref>
+
+In 2025, Realme unveiled concept smartphones featuring battery capacities of up to 10,000mAh<ref>{{Cite news |title=This Concept Phone Packs A 10,000mAh Battery And Weighs Less Than An iPhone |url=https://www.forbes.com/sites/prakharkhanna/2025/05/06/this-concept-phone-packs-a-10000mah-battery-and-weighs-less-than-an-iphone/ |access-date=2026-06-15 |website=[[Forbes]]|date=2025-05-06 |last1=Prakhar |first1=Khanna }}</ref>  and 15,000mAh, as part of its exploration of extended battery technologies.<ref>{{Cite news |title=Realme's new concept phone houses a massive 15,000mAh battery |url=https://www.deccanherald.com/technology/gadgets/realmes-new-concept-phone-houses-a-massive-15000mah-battery-3699415 |access-date=2026-06-15 |website=deccanherald.com |date=2025-08-27 |last1=Rohit  |first1=KVN }}</ref>
+
+The company introduced in August 2025 that it had reached over 300 million global users.<ref>{{Cite web |title=Realme Hits 300 Million Users Worldwide, Adds 100 Million Since 2023 |url=https://digitalterminal.in/tech-companies/realme-hits-300-million-users-worldwide-adds-100-million-since-2023 |access-date=2026-06-15 |website= |date=2025-08-05  |last1=Rajeev  |first1=Ranjan}}</ref>
+
+=== 2026–present ===
+On 7 January 2026, Realme announced that it would be integrated into Oppo as a sub-brand.<ref>{{cite web |title=After 8 years, Realme is going back to where it started |url=https://timesofindia.indiatimes.com/technology/tech-news/realme-to-become-an-oppo-sub-brand-report/articleshow/126399106.cms |website= }}</ref>
+
+In July 2026, Realme announced that it would stop launching new products in China and focus its resources on overseas markets. Oppo would handle continued sales and warranty support for existing Realme devices in China, while [[List of Realme products#Realme UI|Realme UI]] would be replaced by [[ColorOS]] on supported devices.<ref>{{Cite web |date=2026-07-16 |title=It's settled: OnePlus is officially exiting North America and Europe |url=https://www.androidauthority.com/oneplus-north-america-europe-exit-plans-reasons-future-3687095/ |access-date=2026-07-16 |website=Android Authority |language=en}}</ref><ref>{{Cite web |last=Schoon |first=Ben |date=2026-07-16 |title=Realme confirms it will shut down in China to focus on global markets |url=https://9to5google.com/2026/07/16/realme-confirms-it-will-shut-down-in-china-to-focus-on-global-markets/ |access-date=2026-07-16 |website=9to5Google |language=en-US}}</ref>
+
+== See also==
+{{Portal|Technology|Companies}}
+* [[List of Realme products]]
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* {{Official website}}
+
+{{BBK Electronics|brands=yes|oppo=yes|vivo=yes|oneplus=yes|realme=yes|iqoo=yes}}
+{{Electronics industry in China}}
+{{Major mobile device companies}}
+{{authority control}}
+
+[[Category:Realme| ]]
+[[Category:Chinese brands]]
+[[Category:Mobile phone manufacturers]]
+[[Category:Chinese companies established in 2018]]
+[[Category:Electronics companies of China]]
+[[Category:Privately held companies of China]]
+[[Category:Mobile phone companies of China]]
+[[Category:2018 establishments in China]]
+[[Category:Mobile phones introduced in 2018]]
