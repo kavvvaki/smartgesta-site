@@ -7,7 +7,7 @@ cut = a[a.index("--cut") + 1] if "--cut" in a else None
 car = a[a.index("--car") + 1] if "--car" in a else None
 names = {str(m["id"]): m["name"] for m in json.load(open(a[a.index("--models") + 1]))} if "--models" in a else {}
 def ccode(c):
-    c = re.sub(r"(left|right|front|back|side|top|bottom|open|closed|folded|unfolded)+$", "", c.lower())
+    c = re.sub(r"(fronttable|sidetable|table|closedr|closed|wide|left|right|front|back|side|top|bottom|open|folded|unfolded)+$", "", c.lower())
     return re.sub(r"[^a-z]", "", c)
 def pretty(code):
     try:
@@ -26,7 +26,7 @@ for d in smp:
         it = items.setdefault(mid, {"name": names.get(mid, m["name"]), "brand": "Samsung", "page": m.get("page", ""), "colors": {}})
         for col, c in m["colors"].items():
             code = ccode(col)
-            if code in ("eco", "box", "package", "packaging"): continue
+            if code in ("", "eco", "box", "package", "packaging"): continue
             for im in c["imgs"]:
                 fn = os.path.basename(im["f"])[:-4]
                 f = cuts.get((mid, fn))
@@ -40,6 +40,7 @@ if car and os.path.exists(f"{car}/carriers.json"):
         for col, lst in cols.items():
             code = ccode(col)
             nm = it["name"].lower()
+            if code in ("", "eco", "box", "package", "packaging"): continue
             if (code.startswith("ult") and "ultra" not in nm) or (code.startswith("plus") and "+" not in nm): continue
             code = next((c for c in it["colors"] if c != code and (c.endswith(code) or code.endswith(c))), code)
             dst = it["colors"].setdefault(code, {"name": pretty(code), "imgs": []})["imgs"]

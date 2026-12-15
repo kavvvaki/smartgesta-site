@@ -59,6 +59,14 @@ def hexof(frs):
     if not px: return "#888888"
     c = np.median(px, 0).astype(int); return "#%02x%02x%02x" % tuple(c)
 
+def card(fr):
+    """Карточка-табличка (например «эко-упаковка»): светлый прямоугольник без скруглений, шире, чем выше. Это не телефон."""
+    a = np.array(fr); al = a[..., 3] > 128; ys, xs = np.where(al)
+    if not len(xs): return True
+    w, h = xs.max() - xs.min() + 1, ys.max() - ys.min() + 1
+    fill = al.sum() / (w * h); lum = a[..., :3][al].mean()
+    return w > 1.2 * h and fill > 0.93 and lum > 200
+
 def build(items, mid):
     it = items[mid]; cols = {}
     for code, c in it["colors"].items():
@@ -66,7 +74,7 @@ def build(items, mid):
         for x in c["imgs"]:
             try: fr = frame(Image.open(x["f"]))
             except Exception as e: print("  ошибка", x["f"], e); continue
-            if fr is None: continue
+            if fr is None or card(fr): continue
             s = sig(fr)
             if any(same(s, t) for t in sigs): continue
             sigs.append(s); frs.append(dict(fr=fr, v=view(fr), src=[x.get("who", ""), x.get("src", ""), "", x.get("lic", "© производитель, пресс-материалы")]))
