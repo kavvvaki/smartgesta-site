@@ -37,3 +37,21 @@ Fold8, Fold8 Ultra, Flip8, Flip7, Flip7 FE, Fold7, S25/S25+/S25 Ultra/S25 Edge/S
 ## Редактор (для владельца)
 В режиме редактора на фото есть кнопка «🗑 Удалить фото», а в «✎ Фото модели» — сетка всех официальных фото: нажатие скрывает/возвращает.
 Скрытые хранятся в браузере владельца; «Экспорт всех правок» сохраняет их в файл (поле hidden) — по нему кадры удаляются из данных сайта.
+
+## 15.12 (Claude B) — новый конвейер
+- Каталог выверен: **194 телефона Samsung с 2020 года** (`data/seed/samsung_phones_canonical.py`), новые сверху, дубли слиты
+  (`tools/site/samsung_catalog_fix.py`, журнал `data/seed/samsung_catalog_overrides.json`).
+- Удаление фона: **BiRefNet** (rembg 2.0.92, birefnet-general, MIT) в GitHub Actions — `.github/workflows/bg-remove.yml`
+  (входные снимки кладутся в ветку `bg-in-*`, результат — артефакты). Локально не хватает памяти.
+- Сборка ленты: `tools/media/samsung_items.py` (SMP + операторы, цвета без суффиксов left/right/table, без «эко-упаковки»)
+  → `tools/media/pack_cutouts.py` (без изменения кадров; одна картинка-сетка 8×N на модель; таблички отсеиваются).
+- Старые ленты переведены в сетки (`tools/media/press_regrid.py`): файлов сайта 408 из 512. Запас — ассеты артефакта
+  (поле `u` в press.txt, функция `pressSrc` в app.js), объявлена способность assets.
+- Чужие фото убраны: общий набор у S25/S25 Edge/S25 FE, у Flip7/Flip7 FE, у S26/S26+/S26 FE, у A15 5G/A25 5G (там были Fold/Flip).
+- Фото с официальной вырезкой: 55 моделей. Без фото: ~99 (индийские M/F, старые 2020–2021) — пробуем Samsung Newsroom (`tools/media/newsroom.py`, теги моделей).
+- Видео: официальные каналы Samsung разных стран (`tools/media/yt_brand.py`, `videos_merge.py`) — 123 модели; остальные — обзоры после сброса квоты.
+- Характеристики: Samsung Mobile Press (67 моделей, `samsung_smp_specs_2026-12-15.json`) + инфобоксы Википедии (`samsung_wiki_specs_2026-12-15.json`).
+  Меньше 5 характеристик: A08, A21 (Japan), A22 5G (Japan), A23 5G (Japan).
+- 3D: Sketchfab по просьбе владельца (секрет SKETCHFAB_API_TOKEN, `tools/media/sketchfab_fetch.py`, workflow `sketchfab.yml`).
+  Только скачиваемые модели с CC0/CC BY/CC BY-SA, без NC/ND. Отбор вручную по снимкам; автор и лицензия показываются на вкладке 3D.
+  Поставлено 16 моделей (`data/seed/samsung_3d_sketchfab.json`). Вкладка «Поворот» переименована в «3D-модель».
