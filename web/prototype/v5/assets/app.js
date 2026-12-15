@@ -139,7 +139,8 @@ async function pressAll(id){if(PFR[id])return PFR[id];const p=PRESS[id];if(!p)re
   const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=src});const cols=Math.round(im.naturalWidth/F),n=Math.min(cols*Math.round(im.naturalHeight/F),p.gc?(p.n||1e9)-k*(p.per||1e9):1e9);
   for(let j=0;j<n;j++){g.clearRect(0,0,F,F);g.drawImage(im,(j%cols)*F,Math.floor(j/cols)*F,F,F,0,0,F,F);out.push(await new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.92)))}}
  return PFR[id]=out}
-async function pressFirst(id){const p=PRESS[id];if(!p)return null;const first=(Object.values(p.c)[0]||{i:p.g||[0]}).i[0]??0;if(PFR[id])return PFR[id][first];
+const THF={},THN=8;function thumbOf(id){const k=(+id)%THN;THF[k]=THF[k]||fetch(`data/th/${k}.txt`).then(r=>r.ok?r.json():{}).catch(()=>({}));return THF[k].then(t=>t[id]||null)}
+async function pressFirst(id){const p=PRESS[id];if(!p)return null;{const t=await thumbOf(id);if(t)return t}const first=(Object.values(p.c)[0]||{i:p.g||[0]}).i[0]??0;if(PFR[id])return PFR[id][first];
  const F=p.f,k=Math.floor(first/(p.per||99)),j=first%(p.per||99);
  const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=pressSrc(p,id,k)});
  const cv=document.createElement('canvas');cv.width=F;cv.height=F;cv.getContext('2d').drawImage(im,(j%(p.gc||1e9))*F,Math.floor(j/(p.gc||1e9))*F,F,F,0,0,F,F);return new Promise(ok=>cv.toBlob(b=>ok(URL.createObjectURL(b)),'image/webp',.9))}
