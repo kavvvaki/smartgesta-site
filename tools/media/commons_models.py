@@ -24,11 +24,11 @@ for m in M:
             lic = re.sub("<[^>]+>", "", md.get("LicenseShortName", {}).get("value", ""))
             if ii.get("mime") not in ("image/jpeg", "image/png") or not OK.match(lic) or min(ii.get("width", 0), ii.get("height", 0)) < 800: continue
             files.append({"title": p["title"], "url": ii.get("thumburl") or ii["url"], "page": ii.get("descriptionurl"), "license": lic,
-                          "author": re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()[:120], "cat": c})
+                          "ext": "png" if ii.get("mime") == "image/png" else "jpg", "author": re.sub("<[^>]+>", "", md.get("Artist", {}).get("value", "")).strip()[:120], "cat": c})
         time.sleep(1)
     got = []
     for k, f in enumerate(files[:20]):
-        fn = f"{OUT}/{m['id']}/{k:03d}.{f['url'].rsplit('.', 1)[-1].lower()[:4]}"; os.makedirs(os.path.dirname(fn), exist_ok=True)
+        fn = f"{OUT}/{m['id']}/{k:03d}.{f['ext']}"; os.makedirs(os.path.dirname(fn), exist_ok=True)
         try:
             open(fn, "wb").write(urllib.request.urlopen(urllib.request.Request(f["url"], headers=UA), timeout=60).read())
             f["f"] = fn; got.append(f)
