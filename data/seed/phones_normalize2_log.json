@@ -1,0 +1,2198 @@
+{
+ "renamed": {
+  "18662": [
+   "ROG Phone 5 5G Base Edition",
+   "ROG Phone 5 5G"
+  ],
+  "18667": [
+   "ROG Phone 5s 5G Base Edition",
+   "ROG Phone 5s 5G"
+  ],
+  "18679": [
+   "ROG Phone 6 5G Base Edition",
+   "ROG Phone 6 5G"
+  ],
+  "18689": [
+   "Zenfone 9 5G Base Edition",
+   "Zenfone 9 5G"
+  ],
+  "23168": [
+   "Honor Play 30 Plus 5G Standard",
+   "Honor Play 30 Plus 5G"
+  ],
+  "23229": [
+   "Honor Play 30 5G Standard",
+   "Honor Play 30 5G"
+  ],
+  "23231": [
+   "Honor Play 40 Plus 5G Standard",
+   "Honor Play 40 Plus 5G"
+  ],
+  "23233": [
+   "Honor Play 6C 5G Standard",
+   "Honor Play 6C 5G"
+  ],
+  "23299": [
+   "Honor Magic 5 5G Base Edition",
+   "Honor Magic 5 5G"
+  ],
+  "23301": [
+   "Honor Magic 5 Pro 5G Base Edition",
+   "Honor Magic 5 Pro 5G"
+  ],
+  "23966": [
+   "3",
+   "iQOO 3"
+  ],
+  "23967": [
+   "3 Pro",
+   "iQOO 3 Pro"
+  ],
+  "23968": [
+   "5",
+   "iQOO 5"
+  ],
+  "23969": [
+   "U1",
+   "iQOO U1"
+  ],
+  "23970": [
+   "Neo 3 5G",
+   "iQOO Neo 3 5G"
+  ],
+  "23972": [
+   "U3",
+   "iQOO U3"
+  ],
+  "23974": [
+   "Z1",
+   "iQOO Z1"
+  ],
+  "23975": [
+   "Z1 Nautical King Limited Edition",
+   "iQOO Z1 Nautical King Limited Edition"
+  ],
+  "23976": [
+   "Z1x",
+   "iQOO Z1x"
+  ],
+  "23977": [
+   "7",
+   "iQOO 7"
+  ],
+  "23978": [
+   "7 Legend",
+   "iQOO 7 Legend"
+  ],
+  "23979": [
+   "8 5G",
+   "iQOO 8 5G"
+  ],
+  "23980": [
+   "Neo 5 SE 5G",
+   "iQOO Neo 5 SE 5G"
+  ],
+  "23981": [
+   "Neo 5 Vitality Edition",
+   "iQOO Neo 5 Vitality Edition"
+  ],
+  "23982": [
+   "Neo 5s 5G",
+   "iQOO Neo 5s 5G"
+  ],
+  "23984": [
+   "U3x",
+   "iQOO U3x"
+  ],
+  "23985": [
+   "U5 5G",
+   "iQOO U5 5G"
+  ],
+  "23987": [
+   "Z3",
+   "iQOO Z3"
+  ],
+  "23988": [
+   "Z5 5G",
+   "iQOO Z5 5G"
+  ],
+  "23989": [
+   "Z5x 5G",
+   "iQOO Z5x 5G"
+  ],
+  "23990": [
+   "9 5G",
+   "iQOO 9 5G"
+  ],
+  "23991": [
+   "9 SE",
+   "iQOO 9 SE"
+  ],
+  "23993": [
+   "Z6 Lite",
+   "iQOO Z6 Lite"
+  ],
+  "23994": [
+   "Neo 6 5G",
+   "iQOO Neo 6 5G"
+  ],
+  "23995": [
+   "Neo 6 SE 5G",
+   "iQOO Neo 6 SE 5G"
+  ],
+  "23996": [
+   "Neo 7 5G",
+   "iQOO Neo 7 5G"
+  ],
+  "23997": [
+   "Neo 7 SE 5G",
+   "iQOO Neo 7 SE 5G"
+  ],
+  "23998": [
+   "Z6 4G",
+   "iQOO Z6 4G"
+  ],
+  "24002": [
+   "Z6 Pro 5G",
+   "iQOO Z6 Pro 5G"
+  ],
+  "24003": [
+   "Neo9",
+   "iQOO Neo9"
+  ],
+  "24005": [
+   "Neo 8 Pro",
+   "iQOO Neo 8 Pro"
+  ],
+  "24006": [
+   "Z7 5G",
+   "iQOO Z7 5G"
+  ],
+  "24007": [
+   "Z7 Pro 5G",
+   "iQOO Z7 Pro 5G"
+  ],
+  "24009": [
+   "Z7s",
+   "iQOO Z7s"
+  ],
+  "24010": [
+   "Z7x",
+   "iQOO Z7x"
+  ],
+  "24011": [
+   "Z8 5G",
+   "iQOO Z8 5G"
+  ],
+  "24012": [
+   "13",
+   "iQOO 13"
+  ],
+  "24015": [
+   "Neo 10 Pro 5G",
+   "iQOO Neo 10 Pro 5G"
+  ],
+  "24016": [
+   "Neo 9S Pro 5G",
+   "iQOO Neo 9S Pro 5G"
+  ],
+  "24017": [
+   "Z9 5G",
+   "iQOO Z9 5G"
+  ],
+  "24018": [
+   "Z9 Lite 5G",
+   "iQOO Z9 Lite 5G"
+  ],
+  "24019": [
+   "Z9 Turbo Plus",
+   "iQOO Z9 Turbo Plus"
+  ],
+  "24020": [
+   "Z9s",
+   "iQOO Z9s"
+  ],
+  "24022": [
+   "15",
+   "iQOO 15"
+  ],
+  "24023": [
+   "Neo 10",
+   "iQOO Neo 10"
+  ],
+  "24025": [
+   "Neo10 Pro Plus",
+   "iQOO Neo10 Pro Plus"
+  ],
+  "24026": [
+   "Neo10 Pro Plus (China)",
+   "iQOO Neo10 Pro Plus (China)"
+  ],
+  "24027": [
+   "Z10 5G",
+   "iQOO Z10"
+  ],
+  "24028": [
+   "Z10 Lite 5G",
+   "iQOO Z10 Lite 5G"
+  ],
+  "24030": [
+   "Z10 Turbo Plus",
+   "iQOO Z10 Turbo Plus"
+  ],
+  "24031": [
+   "Z10 Turbo Pro",
+   "iQOO Z10 Turbo Pro"
+  ],
+  "24032": [
+   "Z10 Turbo",
+   "iQOO Z10 Turbo"
+  ],
+  "24034": [
+   "Z10R",
+   "iQOO Z10R"
+  ],
+  "24036": [
+   "Z10x",
+   "iQOO Z10x"
+  ],
+  "24037": [
+   "16",
+   "iQOO 16"
+  ],
+  "24038": [
+   "Z11x 5G",
+   "iQOO Z11x 5G"
+  ],
+  "29941": [
+   "Moto Edge S30 5G 2021 Base Edition",
+   "Moto Edge S30"
+  ],
+  "30157": [
+   "Moto G24 4G 2024 Base Edition",
+   "Moto G24 4G 2024"
+  ],
+  "30159": [
+   "Moto G24 Power 4G 2024 Base Edition",
+   "Moto G24 Power 4G 2024"
+  ],
+  "30166": [
+   "Moto G64y 5G 2024 Base Edition",
+   "Moto G64y 5G 2024"
+  ],
+  "32660": [
+   "realme GT Neo3 5G 2022 80W Base Edition",
+   "realme GT Neo3 5G 2022 80W"
+  ],
+  "32756": [
+   "realme C55 2023 Base Edition",
+   "realme C55 2023"
+  ],
+  "32761": [
+   "realme GT Neo 5 5G 2023 150W Base Edition",
+   "realme GT Neo 5 5G 2023 150W"
+  ],
+  "32828": [
+   "Reno12 5G 2024 Base Edition",
+   "Reno12 5G 2024"
+  ],
+  "32879": [
+   "Reno13 5G 2025 Base Edition",
+   "Reno13 5G 2025"
+  ],
+  "42476": [
+   "Y30 Standard",
+   "Y30"
+  ],
+  "42489": [
+   "BBK vivo iQOO 8 5G",
+   "iQOO 8 5G"
+  ],
+  "42490": [
+   "BBK vivo iQOO 8 Pro 5G",
+   "iQOO 8 Pro 5G"
+  ],
+  "42491": [
+   "BBK vivo iQOO Neo 5S 5G",
+   "iQOO Neo5 S"
+  ],
+  "42497": [
+   "BBK vivo iQOO Z3 5G",
+   "iQOO Z3"
+  ],
+  "42498": [
+   "BBK vivo iQOO Z5 5G",
+   "iQOO Z5"
+  ],
+  "42530": [
+   "BBK vivo Y31s 5G",
+   "Y31s 5G"
+  ],
+  "42533": [
+   "BBK vivo Y32 2021 4G",
+   "Y32"
+  ],
+  "42537": [
+   "BBK vivo Y52s t1 version 5G",
+   "Y52s t1 version 5G"
+  ],
+  "42539": [
+   "BBK vivo Y53s 5G",
+   "Y53s 5G"
+  ],
+  "42554": [
+   "iQOO U3x Standard",
+   "iQOO U3x"
+  ],
+  "42587": [
+   "iQOO U3x Normal 2021",
+   "iQOO U3x 2021"
+  ],
+  "42613": [
+   "Y31s standard version 5G",
+   "Y31s 5G"
+  ],
+  "42670": [
+   "BBK iQOO U5e 5G 2022",
+   "iQOO U5e 5G 2022"
+  ],
+  "42671": [
+   "BBK iQOO Z6x 5G 2022",
+   "iQOO Z6x 5G 2022"
+  ],
+  "42672": [
+   "BBK vivo iQOO 10 5G",
+   "iQOO 10 5G"
+  ],
+  "42673": [
+   "BBK vivo iQOO 10 Pro 5G",
+   "iQOO 10 Pro"
+  ],
+  "42674": [
+   "BBK vivo iQOO 11 5G",
+   "iQOO 11 5G"
+  ],
+  "42675": [
+   "BBK vivo iQOO 11 Pro 5G",
+   "iQOO 11 Pro 5G"
+  ],
+  "42676": [
+   "BBK vivo iQOO 9 5G",
+   "iQOO 9 5G"
+  ],
+  "42677": [
+   "BBK vivo iQOO 9 Pro 5G",
+   "iQOO 9 Pro 5G"
+  ],
+  "42678": [
+   "BBK vivo iQOO 9 SE 5G",
+   "iQOO 9 SE 5G"
+  ],
+  "42679": [
+   "BBK vivo iQOO 9T 5G",
+   "iQOO 9T 5G"
+  ],
+  "42685": [
+   "BBK vivo iQOO U5x 2022 4G",
+   "iQOO U5x"
+  ],
+  "42714": [
+   "BBK vivo Y21A 2021 4G",
+   "Y21A 2021 4G"
+  ],
+  "42715": [
+   "BBK vivo Y21e 2021 4G",
+   "Y21e 2021 4G"
+  ],
+  "42717": [
+   "BBK vivo Y21T 2021 4G",
+   "Y21T 2021 4G"
+  ],
+  "42720": [
+   "BBK vivo Y32t 2022 4G",
+   "Y32t 2022 4G"
+  ],
+  "42721": [
+   "Y33e 5G Base Edition",
+   "Y33e 5G"
+  ],
+  "42723": [
+   "Y33s 5G Base Edition",
+   "Y33s 5G"
+  ],
+  "42725": [
+   "BBK vivo Y33T 2022",
+   "Y33T"
+  ],
+  "42726": [
+   "BBK vivo Y35 2022 4G",
+   "Y35 2022 4G"
+  ],
+  "42735": [
+   "Y77 5G 2022 Base Edition",
+   "Y77 5G 2022"
+  ],
+  "42880": [
+   "BBK vivo iQOO 11S 5G",
+   "iQOO 11S 5G"
+  ],
+  "42881": [
+   "BBK vivo iQOO 12 5G",
+   "iQOO 12 5G"
+  ],
+  "42882": [
+   "BBK vivo iQOO 12 Pro 5G",
+   "iQOO 12 Pro 5G"
+  ],
+  "42959": [
+   "X100 (16GB/512GB) Price in Bangladesh",
+   "X100"
+  ],
+  "42985": [
+   "BBK vivo X100 Ultra 5G",
+   "X100 Ultra 5G"
+  ],
+  "43940": [
+   "Redmi 10A Base Edition",
+   "Redmi 10A"
+  ],
+  "43954": [
+   "Redmi K50 Extreme Edition Standard 5G",
+   "Redmi K50 Extreme Edition 5G"
+  ],
+  "43993": [
+   "Redmi Note 12 5G Base Edition",
+   "Redmi Note 12 5G"
+  ],
+  "44016": [
+   "12",
+   "iQOO 12"
+  ],
+  "44078": [
+   "Mi 14 5G Base Edition",
+   "Mi 14 5G"
+  ],
+  "44088": [
+   "Redmi K60 Extreme Edition Standard 5G",
+   "Redmi K60 Extreme Edition 5G"
+  ],
+  "44094": [
+   "Redmi Note 13 5G Base Edition",
+   "Redmi Note 13 5G"
+  ],
+  "44166": [
+   "Poco X6 Pro 5G Base Edition",
+   "Poco X6 Pro 5G"
+  ],
+  "44175": [
+   "Redmi K70 Extreme Edition Standard 5G",
+   "Redmi K70 Extreme Edition"
+  ],
+  "44187": [
+   "Neo 11",
+   "iQOO Neo 11"
+  ],
+  "44233": [
+   "Redmi K80 Extreme Edition Standard 5G",
+   "Redmi K80 Extreme Edition 5G"
+  ],
+  "45129": [
+   "Nubia Z30Pro 5G Base Edition",
+   "Nubia Z30Pro 5G"
+  ],
+  "45168": [
+   "Nubia Red Magic 7 5G Base Edition",
+   "Nubia Red Magic 7 5G"
+  ],
+  "45172": [
+   "Nubia Red Magic 7S 5G Base Edition",
+   "Nubia Red Magic 7S 5G"
+  ],
+  "45245": [
+   "Nubia Red Magic 9 Pro 5G Base Edition",
+   "Nubia Red Magic 9 Pro 5G"
+  ],
+  "45275": [
+   "Libero Flip 5G Base Edition",
+   "Libero Flip 5G"
+  ],
+  "42404": [
+   "iQOO 3 5G",
+   "iQOO 3"
+  ],
+  "42405": [
+   "iQOO 5 5G",
+   "iQOO 5"
+  ],
+  "42367": [
+   "iQOO Z1x 5G",
+   "iQOO Z1x"
+  ],
+  "42580": [
+   "iQOO 7 Legend 5G",
+   "iQOO 7 Legend"
+  ],
+  "42493": [
+   "iQOO Neo5 SE 5G",
+   "iQOO Neo5 SE"
+  ],
+  "42586": [
+   "iQOO U3x 5G",
+   "iQOO U3x"
+  ],
+  "42496": [
+   "iQOO U5 5G 2021",
+   "iQOO U5 5G"
+  ],
+  "42681": [
+   "iQOO Neo6 SE 5G",
+   "iQOO Neo6 SE"
+  ],
+  "42686": [
+   "iQOO Z6 2022 5G",
+   "iQOO Z6"
+  ],
+  "42689": [
+   "iQOO Z6 Pro 2022 5G",
+   "iQOO Z6 Pro"
+  ],
+  "29928": [
+   "Moto Edge 20 Lite 5G 2021",
+   "Moto Edge 20 Lite"
+  ],
+  "29930": [
+   "Moto Edge 20 Pro 5G 2021",
+   "Moto Edge 20 Pro"
+  ],
+  "29939": [
+   "Moto Edge S Pro 5G 2021",
+   "Moto Edge S Pro"
+  ],
+  "29945": [
+   "Moto Edge X30 5G 2021",
+   "Moto Edge X30"
+  ],
+  "29976": [
+   "Moto G50 5G 2021",
+   "Moto G50"
+  ],
+  "30017": [
+   "Moto Edge 30 Pro 5G 2022",
+   "Moto Edge 30 Pro"
+  ],
+  "30090": [
+   "Moto G53y 5G 2023",
+   "Moto G53y"
+  ],
+  "30122": [
+   "ThinkPhone 5G 2023",
+   "ThinkPhone"
+  ],
+  "30151": [
+   "Moto Edge 50 Neo 5G 2024",
+   "Moto Edge 50 Neo"
+  ],
+  "30164": [
+   "Moto G55 5G 2024",
+   "Moto G55"
+  ],
+  "31583": [
+   "8.3 2020 5G",
+   "8.3 5G"
+  ],
+  "31620": [
+   "G50 2021 5G",
+   "G50"
+  ],
+  "31630": [
+   "X20 2021 5G",
+   "X20"
+  ],
+  "31631": [
+   "XR20 2021 5G",
+   "XR20"
+  ],
+  "31664": [
+   "G60 2022 5G",
+   "G60"
+  ],
+  "31673": [
+   "X30 2022 5G",
+   "X30"
+  ],
+  "31700": [
+   "XR21 2023 5G",
+   "XR21"
+  ],
+  "31946": [
+   "10R 5G 2022 150W",
+   "10R 150W"
+  ],
+  "32315": [
+   "A72 5G 2020",
+   "A72"
+  ],
+  "32325": [
+   "A92s 5G 2020",
+   "A92s"
+  ],
+  "32352": [
+   "K7 2020",
+   "K7 5G"
+  ],
+  "32354": [
+   "K7x 2020 5G",
+   "K7x"
+  ],
+  "32479": [
+   "Find N 2021 5G",
+   "Find N 5G"
+  ],
+  "32489": [
+   "K9 2021 5G",
+   "K9"
+  ],
+  "32492": [
+   "K9 Pro 5G 2021",
+   "K9 Pro"
+  ],
+  "32498": [
+   "K9x 5G 2021",
+   "K9x"
+  ],
+  "32533": [
+   "Reno 6Z 5G 2021",
+   "Reno6 Z"
+  ],
+  "32614": [
+   "Find N2 2022 5G",
+   "Find N2"
+  ],
+  "32633": [
+   "K10x 5G 2022",
+   "K10x"
+  ],
+  "32656": [
+   "realme GT Neo 3 5G 2022 80W",
+   "realme GT Neo3 5G 2022 80W"
+  ],
+  "32680": [
+   "Reno8 Pro+ 5G 2022",
+   "Reno8 Pro+"
+  ],
+  "32737": [
+   "A79 5G 2023",
+   "A79"
+  ],
+  "32771": [
+   "Reno10 5G 2023",
+   "Reno10"
+  ],
+  "32781": [
+   "Reno9 A 5G 2023",
+   "Reno 9A"
+  ],
+  "32826": [
+   "Reno11 F 5G 2024",
+   "Reno11 F"
+  ],
+  "45115": [
+   "Nubia Red Magic 6 Pro 5G",
+   "Nubia Red Magic 6 Pro"
+  ],
+  "45114": [
+   "Nubia Red Magic 6 5G",
+   "Nubia Red Magic 6"
+  ],
+  "45117": [
+   "Nubia Red Magic 6R 5G",
+   "Nubia Red Magic 6R"
+  ],
+  "42457": [
+   "Y52s 5G 2020",
+   "Y52s"
+  ],
+  "42460": [
+   "Y73s 5G 2020",
+   "Y73s"
+  ],
+  "42690": [
+   "S15 5G 2022",
+   "S15"
+  ],
+  "42701": [
+   "X Fold+ 5G 2022",
+   "X Fold+"
+  ],
+  "42883": [
+   "S17 5G 2023",
+   "S17"
+  ],
+  "42891": [
+   "X Fold2 5G 2023",
+   "X Fold2"
+  ],
+  "42898": [
+   "Y100A 5G 2023",
+   "Y100A"
+  ],
+  "42900": [
+   "Y100i 5G 2023",
+   "Y100i"
+  ],
+  "42901": [
+   "Y35+ 5G 2023",
+   "Y35+"
+  ],
+  "42904": [
+   "Y53t 5G 2023",
+   "Y53t"
+  ],
+  "42907": [
+   "Y77t 5G 2023",
+   "Y77t"
+  ],
+  "42908": [
+   "Y78+ 5G 2023",
+   "Y78+"
+  ],
+  "42910": [
+   "Y78t 5G 2023",
+   "Y78t"
+  ],
+  "42995": [
+   "Y38 5G 2024",
+   "Y38"
+  ],
+  "43936": [
+   "Redmi 10 Power 2022 4G",
+   "Redmi 10 Power"
+  ]
+ },
+ "merged": {
+  "18662": [
+   "ROG Phone 5 5G",
+   [
+    "ROG Phone 5 5G"
+   ]
+  ],
+  "18667": [
+   "ROG Phone 5s 5G",
+   [
+    "ROG Phone 5s 5G"
+   ]
+  ],
+  "18682": [
+   "ROG Phone 6 5G",
+   [
+    "ROG Phone 6 5G"
+   ]
+  ],
+  "18690": [
+   "Zenfone 9 5G",
+   [
+    "Zenfone 9 5G"
+   ]
+  ],
+  "23299": [
+   "Honor Magic 5 5G",
+   [
+    "Honor Magic 5 5G"
+   ]
+  ],
+  "23301": [
+   "Honor Magic 5 Pro 5G",
+   [
+    "Honor Magic 5 Pro 5G"
+   ]
+  ],
+  "42404": [
+   "iQOO 3",
+   [
+    "iQOO 3",
+    "iQOO 3"
+   ]
+  ],
+  "42405": [
+   "iQOO 5",
+   [
+    "iQOO 5"
+   ]
+  ],
+  "42408": [
+   "iQOO U1",
+   [
+    "iQOO U1"
+   ]
+  ],
+  "42407": [
+   "iQOO Neo3 5G",
+   [
+    "iQOO Neo 3 5G"
+   ]
+  ],
+  "42410": [
+   "iQOO U3",
+   [
+    "iQOO U3 5G",
+    "iQOO U3"
+   ]
+  ],
+  "42411": [
+   "iQOO Z1",
+   [
+    "iQOO Z1 5G",
+    "iQOO Z1"
+   ]
+  ],
+  "42367": [
+   "iQOO Z1x",
+   [
+    "iQOO Z1x"
+   ]
+  ],
+  "42547": [
+   "iQOO 7",
+   [
+    "iQOO 7"
+   ]
+  ],
+  "42580": [
+   "iQOO 7 Legend",
+   [
+    "iQOO 7 Legend"
+   ]
+  ],
+  "42549": [
+   "iQOO 8",
+   [
+    "iQOO 8 5G",
+    "iQOO 8 5G"
+   ]
+  ],
+  "42493": [
+   "iQOO Neo5 SE",
+   [
+    "iQOO Neo5 SE",
+    "iQOO Neo 5 SE 5G"
+   ]
+  ],
+  "42491": [
+   "iQOO Neo5 S",
+   [
+    "iQOO Neo5 S",
+    "iQOO Neo 5s 5G"
+   ]
+  ],
+  "42586": [
+   "iQOO U3x",
+   [
+    "iQOO U3x"
+   ]
+  ],
+  "42496": [
+   "iQOO U5 5G",
+   [
+    "iQOO U5 5G"
+   ]
+  ],
+  "42497": [
+   "iQOO Z3",
+   [
+    "iQOO Z3 5G",
+    "iQOO Z3"
+   ]
+  ],
+  "42498": [
+   "iQOO Z5",
+   [
+    "iQOO Z5",
+    "iQOO Z5 5G"
+   ]
+  ],
+  "42559": [
+   "iQOO Z5x",
+   [
+    "iQOO Z5x 5G 2021",
+    "iQOO Z5x 5G"
+   ]
+  ],
+  "42744": [
+   "iQOO 9",
+   [
+    "iQOO 9 5G"
+   ]
+  ],
+  "42743": [
+   "iQOO 9 SE",
+   [
+    "iQOO 9 SE 5G",
+    "iQOO 9 SE"
+   ]
+  ],
+  "42756": [
+   "iQOO Z6 Lite",
+   [
+    "iQOO Z6 Lite 2022 5G",
+    "iQOO Z6 Lite"
+   ]
+  ],
+  "42681": [
+   "iQOO Neo6 SE",
+   [
+    "iQOO Neo6 SE",
+    "iQOO Neo 6 SE 5G"
+   ]
+  ],
+  "42750": [
+   "iQOO Neo7 SE",
+   [
+    "iQOO Neo7 SE 5G",
+    "iQOO Neo 7 SE 5G"
+   ]
+  ],
+  "42686": [
+   "iQOO Z6",
+   [
+    "iQOO Z6"
+   ]
+  ],
+  "42689": [
+   "iQOO Z6 Pro",
+   [
+    "iQOO Z6 Pro",
+    "iQOO Z6 Pro 5G"
+   ]
+  ],
+  "42920": [
+   "iQOO Neo9",
+   [
+    "iQOO Neo9"
+   ]
+  ],
+  "42917": [
+   "iQOO Neo8 Pro",
+   [
+    "iQOO Neo 8 Pro"
+   ]
+  ],
+  "42922": [
+   "iQOO Z7",
+   [
+    "iQOO Z7 5G"
+   ]
+  ],
+  "42921": [
+   "iQOO Z7 Pro",
+   [
+    "iQOO Z7 Pro 5G"
+   ]
+  ],
+  "42923": [
+   "iQOO Z7s",
+   [
+    "iQOO Z7s"
+   ]
+  ],
+  "42924": [
+   "iQOO Z7x",
+   [
+    "iQOO Z7x"
+   ]
+  ],
+  "42925": [
+   "iQOO Z8",
+   [
+    "iQOO Z8 5G"
+   ]
+  ],
+  "24012": [
+   "iQOO 13",
+   [
+    "iQOO 13"
+   ]
+  ],
+  "42998": [
+   "iQOO Neo10 Pro",
+   [
+    "iQOO Neo 10 Pro 5G"
+   ]
+  ],
+  "43001": [
+   "iQOO Neo9s Pro",
+   [
+    "iQOO Neo 9S Pro 5G"
+   ]
+  ],
+  "43005": [
+   "iQOO Z9",
+   [
+    "iQOO Z9 5G"
+   ]
+  ],
+  "43002": [
+   "iQOO Z9 Lite",
+   [
+    "iQOO Z9 Lite 5G"
+   ]
+  ],
+  "43007": [
+   "iQOO Z9s",
+   [
+    "iQOO Z9s"
+   ]
+  ],
+  "24027": [
+   "iQOO Z10",
+   [
+    "iQOO Z10"
+   ]
+  ],
+  "24031": [
+   "iQOO Z10 Turbo Pro",
+   [
+    "iQOO Z10 Turbo Pro"
+   ]
+  ],
+  "24032": [
+   "iQOO Z10 Turbo",
+   [
+    "iQOO Z10 Turbo"
+   ]
+  ],
+  "24036": [
+   "iQOO Z10x",
+   [
+    "iQOO Z10x"
+   ]
+  ],
+  "29932": [
+   "Moto Edge 20",
+   [
+    "Moto Edge 20 5G 2021"
+   ]
+  ],
+  "29928": [
+   "Moto Edge 20 Lite",
+   [
+    "Moto Edge 20 Lite"
+   ]
+  ],
+  "29930": [
+   "Moto Edge 20 Pro",
+   [
+    "Moto Edge 20 Pro"
+   ]
+  ],
+  "29939": [
+   "Moto Edge S Pro",
+   [
+    "Moto Edge S Pro"
+   ]
+  ],
+  "29941": [
+   "Moto Edge S30",
+   [
+    "Moto Edge S30 5G 2021",
+    "Moto Edge S30"
+   ]
+  ],
+  "29945": [
+   "Moto Edge X30",
+   [
+    "Moto Edge X30"
+   ]
+  ],
+  "29976": [
+   "Moto G50",
+   [
+    "Moto G50"
+   ]
+  ],
+  "30019": [
+   "Moto Edge 30",
+   [
+    "Moto Edge 30 5G 2022"
+   ]
+  ],
+  "30017": [
+   "Moto Edge 30 Pro",
+   [
+    "Moto Edge 30 Pro"
+   ]
+  ],
+  "30043": [
+   "Moto G52j",
+   [
+    "Moto G52j 5G 2022"
+   ]
+  ],
+  "30044": [
+   "Moto G53",
+   [
+    "Moto G53 5G 2022"
+   ]
+  ],
+  "30047": [
+   "Moto G62",
+   [
+    "Moto G62 5G 2022"
+   ]
+  ],
+  "30055": [
+   "Moto G82",
+   [
+    "Moto G82 5G 2022"
+   ]
+  ],
+  "30057": [
+   "Moto X30 Pro",
+   [
+    "Moto X30 Pro 5G 2022"
+   ]
+  ],
+  "30082": [
+   "Moto G34",
+   [
+    "Moto G34 5G 2023"
+   ]
+  ],
+  "30084": [
+   "Moto G52j II",
+   [
+    "Moto G52j II 5G 2023"
+   ]
+  ],
+  "30087": [
+   "Moto G53j",
+   [
+    "Moto G53j 5G 2023"
+   ]
+  ],
+  "30089": [
+   "Moto G53s",
+   [
+    "Moto G53s 5G 2023"
+   ]
+  ],
+  "30090": [
+   "Moto G53y",
+   [
+    "Moto G53y"
+   ]
+  ],
+  "30095": [
+   "Moto G73",
+   [
+    "Moto G73 5G 2023"
+   ]
+  ],
+  "30097": [
+   "Moto G84",
+   [
+    "Moto G84 5G 2023"
+   ]
+  ],
+  "30124": [
+   "Razr 40",
+   [
+    "RAZR 40 5G 2023"
+   ]
+  ],
+  "30122": [
+   "ThinkPhone",
+   [
+    "ThinkPhone"
+   ]
+  ],
+  "30151": [
+   "Moto Edge 50 Neo",
+   [
+    "Moto Edge 50 Neo"
+   ]
+  ],
+  "30137": [
+   "Moto G24 Power",
+   [
+    "Moto G24 Power 4G 2024",
+    "Moto G24 Power 4G 2024"
+   ]
+  ],
+  "30138": [
+   "Moto G24",
+   [
+    "Moto G24 4G 2024",
+    "Moto G24 4G 2024"
+   ]
+  ],
+  "30140": [
+   "Moto G45",
+   [
+    "Moto G45 5G 2024"
+   ]
+  ],
+  "30164": [
+   "Moto G55",
+   [
+    "Moto G55"
+   ]
+  ],
+  "30142": [
+   "Moto G64",
+   [
+    "Moto G64 5G 2024"
+   ]
+  ],
+  "30145": [
+   "Moto G85",
+   [
+    "Moto G85 5G 2024"
+   ]
+  ],
+  "31583": [
+   "8.3 5G",
+   [
+    "8.3 5G"
+   ]
+  ],
+  "31620": [
+   "G50",
+   [
+    "G50"
+   ]
+  ],
+  "31630": [
+   "X20",
+   [
+    "X20"
+   ]
+  ],
+  "31631": [
+   "XR20",
+   [
+    "XR20"
+   ]
+  ],
+  "31664": [
+   "G60",
+   [
+    "G60"
+   ]
+  ],
+  "31687": [
+   "G22",
+   [
+    "G22 2023"
+   ]
+  ],
+  "31673": [
+   "X30",
+   [
+    "X30"
+   ]
+  ],
+  "31700": [
+   "XR21",
+   [
+    "XR21"
+   ]
+  ],
+  "31702": [
+   "XR21 Limited Edition",
+   [
+    "XR21 2023 5G Limited Edition"
+   ]
+  ],
+  "31946": [
+   "10R 150W",
+   [
+    "10R 150W"
+   ]
+  ],
+  "31957": [
+   "Ace",
+   [
+    "Ace 5G 2022"
+   ]
+  ],
+  "31956": [
+   "Ace Racing",
+   [
+    "Ace Racing 5G 2022"
+   ]
+  ],
+  "32003": [
+   "Open",
+   [
+    "Open 5G 2023"
+   ]
+  ],
+  "32315": [
+   "A72",
+   [
+    "A72"
+   ]
+  ],
+  "32325": [
+   "A92s",
+   [
+    "A92s"
+   ]
+  ],
+  "32352": [
+   "K7 5G",
+   [
+    "K7 5G"
+   ]
+  ],
+  "32354": [
+   "K7x",
+   [
+    "K7x"
+   ]
+  ],
+  "32479": [
+   "Find N 5G",
+   [
+    "Find N 5G"
+   ]
+  ],
+  "32489": [
+   "K9",
+   [
+    "K9"
+   ]
+  ],
+  "32492": [
+   "K9 Pro",
+   [
+    "K9 Pro"
+   ]
+  ],
+  "32497": [
+   "K9s",
+   [
+    "K9s 5G 2021"
+   ]
+  ],
+  "32498": [
+   "K9x",
+   [
+    "K9x"
+   ]
+  ],
+  "32559": [
+   "Reno5 Z",
+   [
+    "Reno 5Z 5G 2021"
+   ]
+  ],
+  "32533": [
+   "Reno6 Z",
+   [
+    "Reno6 Z"
+   ]
+  ],
+  "32575": [
+   "A17",
+   [
+    "A17 4G 2022"
+   ]
+  ],
+  "32577": [
+   "A17k",
+   [
+    "A17k 4G 2022"
+   ]
+  ],
+  "32587": [
+   "A57s",
+   [
+    "A57s 4G 2022"
+   ]
+  ],
+  "32590": [
+   "A58",
+   [
+    "A58 5G"
+   ]
+  ],
+  "32592": [
+   "A58x",
+   [
+    "A58x 5G 2022"
+   ]
+  ],
+  "32600": [
+   "A77s",
+   [
+    "A77s 4G 2022"
+   ]
+  ],
+  "32606": [
+   "A97",
+   [
+    "A97 5G 2022"
+   ]
+  ],
+  "32610": [
+   "F21 Pro",
+   [
+    "F21 Pro 5G 2022"
+   ]
+  ],
+  "32613": [
+   "F21s Pro",
+   [
+    "F21s Pro 5G 2022"
+   ]
+  ],
+  "32614": [
+   "Find N2",
+   [
+    "Find N2"
+   ]
+  ],
+  "32632": [
+   "K10 Pro",
+   [
+    "K10 Pro 5G 2022"
+   ]
+  ],
+  "32633": [
+   "K10x",
+   [
+    "K10x"
+   ]
+  ],
+  "32656": [
+   "realme GT Neo3 5G 2022 80W",
+   [
+    "realme GT Neo3 5G 2022 80W"
+   ]
+  ],
+  "32686": [
+   "Reno 7 A",
+   [
+    "Reno 7 A 5G 2022"
+   ]
+  ],
+  "32700": [
+   "Reno8 Lite",
+   [
+    "Reno 8 Lite 5G 2022"
+   ]
+  ],
+  "32680": [
+   "Reno8 Pro+",
+   [
+    "Reno8 Pro+"
+   ]
+  ],
+  "32705": [
+   "Reno8 Z",
+   [
+    "Reno8 Z 5G 2022"
+   ]
+  ],
+  "32710": [
+   "Reno9",
+   [
+    "Reno9 5G 2022"
+   ]
+  ],
+  "32709": [
+   "Reno9 Pro",
+   [
+    "Reno9 Pro 5G 2022"
+   ]
+  ],
+  "32737": [
+   "A79",
+   [
+    "A79"
+   ]
+  ],
+  "32731": [
+   "Find N3",
+   [
+    "Find N3 5G 2023"
+   ]
+  ],
+  "32736": [
+   "K11x",
+   [
+    "K11x 5G 2023"
+   ]
+  ],
+  "32756": [
+   "realme C55 2023",
+   [
+    "realme C55 2023"
+   ]
+  ],
+  "32761": [
+   "realme GT Neo 5 5G 2023 150W",
+   [
+    "realme GT Neo 5 5G 2023 150W"
+   ]
+  ],
+  "32771": [
+   "Reno10",
+   [
+    "Reno10"
+   ]
+  ],
+  "32786": [
+   "Reno10 Pro",
+   [
+    "Reno10 Pro 5G 2023"
+   ]
+  ],
+  "32781": [
+   "Reno 9A",
+   [
+    "Reno 9A"
+   ]
+  ],
+  "32826": [
+   "Reno11 F",
+   [
+    "Reno11 F"
+   ]
+  ],
+  "32846": [
+   "Reno12",
+   [
+    "Reno12 5G 2024",
+    "Reno12 5G 2024"
+   ]
+  ],
+  "32834": [
+   "Reno13 5G 2025",
+   [
+    "Reno13 5G 2025"
+   ]
+  ],
+  "45115": [
+   "Nubia Red Magic 6 Pro",
+   [
+    "Nubia Red Magic 6 Pro"
+   ]
+  ],
+  "45114": [
+   "Nubia Red Magic 6",
+   [
+    "Nubia Red Magic 6"
+   ]
+  ],
+  "45117": [
+   "Nubia Red Magic 6R",
+   [
+    "Nubia Red Magic 6R"
+   ]
+  ],
+  "40790": [
+   "Xperia Pro-I",
+   [
+    "Xperia Pro-I 2021 5G"
+   ]
+  ],
+  "42424": [
+   "V20 Pro",
+   [
+    "V20 Pro 5G"
+   ]
+  ],
+  "42462": [
+   "X50 Pro+",
+   [
+    "X50 Pro+ 5G"
+   ]
+  ],
+  "42481": [
+   "Y51s",
+   [
+    "Y51s 5G"
+   ]
+  ],
+  "42419": [
+   "S7e",
+   [
+    "S7e 5G 2020"
+   ]
+  ],
+  "42457": [
+   "Y52s",
+   [
+    "Y52s"
+   ]
+  ],
+  "42460": [
+   "Y73s",
+   [
+    "Y73s"
+   ]
+  ],
+  "42475": [
+   "Y30",
+   [
+    "Y30"
+   ]
+  ],
+  "42548": [
+   "iQOO 8 Pro",
+   [
+    "iQOO 8 Pro 5G"
+   ]
+  ],
+  "42564": [
+   "S10e",
+   [
+    "S10e 5G 2021"
+   ]
+  ],
+  "42572": [
+   "T1x",
+   [
+    "T1x 5G 2021"
+   ]
+  ],
+  "42638": [
+   "X60 Pro+",
+   [
+    "X60 Pro+ 5G"
+   ]
+  ],
+  "42641": [
+   "X60t Pro+",
+   [
+    "X60t Pro+ 5G"
+   ]
+  ],
+  "42654": [
+   "Y31s",
+   [
+    "Y31s 5G"
+   ]
+  ],
+  "42533": [
+   "Y32",
+   [
+    "Y32 2021 4G",
+    "Y32"
+   ]
+  ],
+  "42617": [
+   "Y52s t1 version 5G",
+   [
+    "Y52s t1 version 5G"
+   ]
+  ],
+  "42661": [
+   "Y53s",
+   [
+    "Y53s 4G"
+   ]
+  ],
+  "42662": [
+   "Y54s",
+   [
+    "Y54s 5G"
+   ]
+  ],
+  "42664": [
+   "Y71t",
+   [
+    "Y71t 5G 2021"
+   ]
+  ],
+  "42666": [
+   "Y74s",
+   [
+    "Y74s 5G 2021"
+   ]
+  ],
+  "42669": [
+   "Y76s",
+   [
+    "Y76s 5G 2021"
+   ]
+  ],
+  "42562": [
+   "S10 Pro",
+   [
+    "S10 Pro 5G 2021"
+   ]
+  ],
+  "42563": [
+   "S10",
+   [
+    "S10 5G 2021"
+   ]
+  ],
+  "42569": [
+   "S9",
+   [
+    "S9 5G 2021"
+   ]
+  ],
+  "42652": [
+   "Y21T",
+   [
+    "Y21T 2021 4G",
+    "Y21T 2021 4G"
+   ]
+  ],
+  "42753": [
+   "iQOO U5e",
+   [
+    "iQOO U5e 5G 2022",
+    "iQOO U5e 5G 2022"
+   ]
+  ],
+  "42760": [
+   "iQOO Z6x",
+   [
+    "iQOO Z6x 5G 2022",
+    "iQOO Z6x 5G 2022"
+   ]
+  ],
+  "42672": [
+   "iQOO 10 5G",
+   [
+    "iQOO 10 5G"
+   ]
+  ],
+  "42673": [
+   "iQOO 10 Pro",
+   [
+    "iQOO 10 Pro"
+   ]
+  ],
+  "42741": [
+   "iQOO 11",
+   [
+    "iQOO 11 5G"
+   ]
+  ],
+  "42740": [
+   "iQOO 11 Pro",
+   [
+    "iQOO 11 Pro 5G"
+   ]
+  ],
+  "42677": [
+   "iQOO 9 Pro 5G",
+   [
+    "iQOO 9 Pro 5G"
+   ]
+  ],
+  "42745": [
+   "iQOO 9T",
+   [
+    "iQOO 9T 5G"
+   ]
+  ],
+  "42685": [
+   "iQOO U5x",
+   [
+    "iQOO U5x",
+    "iQOO U5x 2022 4G"
+   ]
+  ],
+  "42690": [
+   "S15",
+   [
+    "S15"
+   ]
+  ],
+  "42762": [
+   "S15 Pro",
+   [
+    "S15 Pro 5G 2022"
+   ]
+  ],
+  "42764": [
+   "S15e",
+   [
+    "S15e 5G"
+   ]
+  ],
+  "42766": [
+   "S16",
+   [
+    "S16 5G 2022"
+   ]
+  ],
+  "42765": [
+   "S16 Pro",
+   [
+    "S16 Pro 5G"
+   ]
+  ],
+  "42767": [
+   "S16e",
+   [
+    "S16e 5G"
+   ]
+  ],
+  "42779": [
+   "V23 Pro",
+   [
+    "V23 Pro 5G"
+   ]
+  ],
+  "42780": [
+   "V25",
+   [
+    "V25 5G 2022"
+   ]
+  ],
+  "42701": [
+   "X Fold+",
+   [
+    "X Fold+"
+   ]
+  ],
+  "42850": [
+   "X Note",
+   [
+    "X Note 5G 2022"
+   ]
+  ],
+  "42852": [
+   "X80",
+   [
+    "X80 5G"
+   ]
+  ],
+  "42851": [
+   "X80 Lite",
+   [
+    "X80 Lite 5G 2022"
+   ]
+  ],
+  "42807": [
+   "X80 Pro",
+   [
+    "X80 Pro 5G"
+   ]
+  ],
+  "42809": [
+   "X90",
+   [
+    "X90 5G"
+   ]
+  ],
+  "42853": [
+   "X90 Pro+",
+   [
+    "X90 Pro+ 5G"
+   ]
+  ],
+  "42808": [
+   "X90 Pro",
+   [
+    "X90 Pro 5G"
+   ]
+  ],
+  "42714": [
+   "Y21A 2021 4G",
+   [
+    "Y21A 2021 4G"
+   ]
+  ],
+  "42715": [
+   "Y21e 2021 4G",
+   [
+    "Y21e 2021 4G"
+   ]
+  ],
+  "42720": [
+   "Y32t 2022 4G",
+   [
+    "Y32t 2022 4G"
+   ]
+  ],
+  "42867": [
+   "Y33e",
+   [
+    "Y33e 5G",
+    "Y33e 5G"
+   ]
+  ],
+  "42837": [
+   "Y33s 5G",
+   [
+    "Y33s 5G"
+   ]
+  ],
+  "42725": [
+   "Y33T",
+   [
+    "Y33T"
+   ]
+  ],
+  "42726": [
+   "Y35 2022 4G",
+   [
+    "Y35 2022 4G"
+   ]
+  ],
+  "42870": [
+   "Y52t",
+   [
+    "Y52t 5G 2022"
+   ]
+  ],
+  "42735": [
+   "Y77 5G 2022",
+   [
+    "Y77 5G 2022"
+   ]
+  ],
+  "42879": [
+   "Y77e",
+   [
+    "Y77e 5G 2022"
+   ]
+  ],
+  "42911": [
+   "iQOO 11s",
+   [
+    "iQOO 11S 5G"
+   ]
+  ],
+  "42913": [
+   "iQOO 12",
+   [
+    "iQOO 12",
+    "iQOO 12 5G"
+   ]
+  ],
+  "42912": [
+   "iQOO 12 Pro",
+   [
+    "iQOO 12 Pro 5G"
+   ]
+  ],
+  "42883": [
+   "S17",
+   [
+    "S17"
+   ]
+  ],
+  "42927": [
+   "S17 Pro",
+   [
+    "S17 Pro 5G 2023"
+   ]
+  ],
+  "42929": [
+   "S17e",
+   [
+    "S17e 5G"
+   ]
+  ],
+  "42930": [
+   "S17t",
+   [
+    "S17t 5G 2023"
+   ]
+  ],
+  "42938": [
+   "V27",
+   [
+    "V27 5G"
+   ]
+  ],
+  "42940": [
+   "V27 Pro",
+   [
+    "V27 Pro 5G"
+   ]
+  ],
+  "42956": [
+   "X Flip",
+   [
+    "X Flip 5G"
+   ]
+  ],
+  "42891": [
+   "X Fold2",
+   [
+    "X Fold2"
+   ]
+  ],
+  "42950": [
+   "X100",
+   [
+    "X100",
+    "X100 5G"
+   ]
+  ],
+  "42949": [
+   "X100 Pro",
+   [
+    "X100 Pro 5G"
+   ]
+  ],
+  "42961": [
+   "X90s",
+   [
+    "X90s 5G"
+   ]
+  ],
+  "42898": [
+   "Y100A",
+   [
+    "Y100A"
+   ]
+  ],
+  "42900": [
+   "Y100i",
+   [
+    "Y100i"
+   ]
+  ],
+  "42901": [
+   "Y35+",
+   [
+    "Y35+"
+   ]
+  ],
+  "42904": [
+   "Y53t",
+   [
+    "Y53t"
+   ]
+  ],
+  "42980": [
+   "Y56",
+   [
+    "Y56 5G 2023"
+   ]
+  ],
+  "42907": [
+   "Y77t",
+   [
+    "Y77t"
+   ]
+  ],
+  "42908": [
+   "Y78+",
+   [
+    "Y78+"
+   ]
+  ],
+  "42910": [
+   "Y78t",
+   [
+    "Y78t"
+   ]
+  ],
+  "43039": [
+   "X100 Ultra",
+   [
+    "X100 Ultra 5G"
+   ]
+  ],
+  "43064": [
+   "Y28e",
+   [
+    "Y28e 5G 2024"
+   ]
+  ],
+  "43066": [
+   "Y28s",
+   [
+    "Y28s 5G"
+   ]
+  ],
+  "42995": [
+   "Y38",
+   [
+    "Y38"
+   ]
+  ],
+  "43817": [
+   "Mi Mix Fold",
+   [
+    "Mi Mix Fold 2021 5G"
+   ]
+  ],
+  "43936": [
+   "Redmi 10 Power",
+   [
+    "Redmi 10 Power"
+   ]
+  ],
+  "43939": [
+   "Redmi 10A",
+   [
+    "Redmi 10A"
+   ]
+  ],
+  "43994": [
+   "Redmi Note 12 5G",
+   [
+    "Redmi Note 12 5G"
+   ]
+  ],
+  "44078": [
+   "Mi 14 5G",
+   [
+    "Mi 14 5G"
+   ]
+  ],
+  "44095": [
+   "Redmi Note 13 5G",
+   [
+    "Redmi Note 13 5G"
+   ]
+  ],
+  "44175": [
+   "Redmi K70 Extreme Edition",
+   [
+    "Redmi K70 Extreme Edition"
+   ]
+  ],
+  "44148": [
+   "Redmi Turbo 3",
+   [
+    "Redmi Turbo 3 5G 2024"
+   ]
+  ],
+  "45129": [
+   "Nubia Z30Pro 5G",
+   [
+    "Nubia Z30Pro 5G"
+   ]
+  ],
+  "45160": [
+   "Blade A72s",
+   [
+    "Blade A72s 2022 4G"
+   ]
+  ],
+  "45168": [
+   "Nubia Red Magic 7 5G",
+   [
+    "Nubia Red Magic 7 5G"
+   ]
+  ],
+  "45172": [
+   "Nubia Red Magic 7S 5G",
+   [
+    "Nubia Red Magic 7S 5G"
+   ]
+  ],
+  "45247": [
+   "Nubia Red Magic 9 Pro 5G",
+   [
+    "Nubia Red Magic 9 Pro 5G"
+   ]
+  ]
+ }
+}
