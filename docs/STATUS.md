@@ -137,3 +137,10 @@
 - 14.12 02:15 UTC: v8.7 — Samsung India (A/M/F по страницам цветов) +5 моделей, дубли кадров убираются (press_pack sigs), 45 моделей с офиц. фото.
   Google Store: render_gallery даёт смесь товаров (бадсы, часы, другие Pixel) — НЕ публиковать; нужен отбор по URL/товару. Kaggle: конфликт diffusers dev ↔ transformers<5 → поставлен diffusers>=0.36, перезапуск.
   Дубли моделей: слиты 970 (телефоны/планшеты/часы), 89 пар 4G/5G разлиты обратно. Бэкап БД: /home/claude/atlas_after_dedupe2.dump (только в этом чате).
+
+## 16.12.2026 — чистка каталога телефонов (Claude B)
+- Телефонов было 4845, стало 3913: дубли из-за суббрендов, артикулов операторов, подписей 4G/5G/года и коллекционных выпусков.
+  Скрипты: `tools/site/phones_normalize.py`, `phones_normalize2.py`, `phones_brand_fix.py`; журналы в `data/seed/phones_*log*.json`.
+- Правила: iQOO→vivo, Redmi/POCO→Xiaomi, Red Magic→Nubia; HONOR и realme — отдельные бренды; разные чипы = разные телефоны.
+- Xiaomi/Redmi сверены со списками Википедии (`data/seed/wiki_xiaomi_redmi_models.json`, `tools/site/wiki_table_models.py`).
+- Скорость: превью карточек `data/th/*.txt` (`tools/media/press_thumbs.py`) — пересобирать после любых изменений фото.
