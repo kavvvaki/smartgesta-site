@@ -55,3 +55,10 @@ Fold8, Fold8 Ultra, Flip8, Flip7, Flip7 FE, Fold7, S25/S25+/S25 Ultra/S25 Edge/S
 - 3D: Sketchfab по просьбе владельца (секрет SKETCHFAB_API_TOKEN, `tools/media/sketchfab_fetch.py`, workflow `sketchfab.yml`).
   Только скачиваемые модели с CC0/CC BY/CC BY-SA, без NC/ND. Отбор вручную по снимкам; автор и лицензия показываются на вкладке 3D.
   Поставлено 16 моделей (`data/seed/samsung_3d_sketchfab.json`). Вкладка «Поворот» переименована в «3D-модель».
+
+## 15.12 вечер
+- Видео: 187 из 194 (обзоры для 64 моделей после сброса квоты). Без видео: M14 4G, M44 5G, A21 Simple, F52 5G, A71 5G, M21s, S10 Lite.
+- Фото: 130 из 194. Добавлены снимки Samsung Newsroom (in и global) и Wikimedia Commons (автор и лицензия на сайте).
+  Отбор вручную: `data/seed/samsung_newsroom_selection*.json`, `samsung_commons_selection.json`.
+- Без фото 64 модели: в основном индийские M/F 2022–2026 (в Newsroom только рекламные баннеры), S20, S21, S21+, Note20, A01/A11/A21, японские версии.
+- Файлов сайта 471 из 512: новые фото дальше — через ассеты артефакта (поле `u` в press.txt уже поддерживается).
