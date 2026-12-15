@@ -9,6 +9,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python tools/media/commons_fetch.py "${{ inputs.models }}" out
+      - run: python tools/media/commons_models.py "${{ inputs.models }}" out
       - uses: actions/upload-artifact@v4
         with: { name: commons, path: out, retention-days: 7 }
