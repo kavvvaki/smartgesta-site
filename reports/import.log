@@ -1,0 +1,3 @@
+import:vehiclesdb {'brands': 977, 'models': 16453, 'variants': 0, 'refs': 16453, 'claims': 22496, 'claims_rejected': 0, 'unresolved': 0, 'seconds': 1.8}
+import:techapi {'brands': 421, 'models': 48127, 'variants': 120433, 'refs': 120433, 'claims': 1107253, 'claims_rejected': 31, 'unresolved': 31, 'seconds': 63.4}
+import:excel-gpt {'brands': 225, 'models': 4754, 'variants': 0, 'refs': 4761, 'claims': 0, 'claims_rejected': 0, 'unresolved': 700, 'seconds': 0.8}
