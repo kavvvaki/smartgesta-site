@@ -1,0 +1,46 @@
+       slug        | models | publishable 
+-------------------+--------+-------------
+ phones            |  28855 |       20669
+ cars              |   6685 |           0
+ motorcycles       |   6509 |           0
+ cpus              |   6461 |        5901
+ laptops           |   5948 |        1426
+ gpus              |   2893 |        2532
+ tablets           |   1557 |        1180
+ mopeds-scooters   |   1529 |           0
+ mobile-chips      |   1433 |         102
+ trucks            |   1286 |           0
+ vans              |    812 |           0
+ pdas              |    454 |          94
+ buses             |    451 |           0
+ monitors          |    416 |         164
+ smartwatches      |    374 |         213
+ home-appliances   |    231 |           0
+ boats-yachts      |    219 |           0
+ tvs               |    166 |           0
+ networking        |    162 |           0
+ robots            |    162 |           0
+ pc-components     |    110 |           0
+ excavators        |    104 |           0
+ tractors          |     99 |           0
+ cameras           |     95 |           0
+ aircraft          |     89 |           0
+ drones            |     79 |           0
+ loaders           |     49 |           0
+ rail              |     46 |           0
+ desktops          |     34 |           0
+ servers           |     31 |           0
+ 3d-printers       |     30 |           0
+ aircraft-engines  |     29 |           0
+ helicopters       |     28 |           0
+ combines          |     26 |           0
+ cranes            |     22 |           0
+ power-tools       |     21 |           0
+ compact-equipment |     20 |           0
+ headphones        |     18 |           0
+ e-bikes           |     15 |           0
+ mining-trucks     |     13 |           0
+ e-readers         |     12 |           0
+ fitness-trackers  |     10 |           0
+(42 rows)
+
